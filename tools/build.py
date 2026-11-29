@@ -79,7 +79,7 @@ def hero_canvas(which):
 
 
 # The pages about the site itself, linked from the footer of every page (see info_pages(), near the end of this file)
-INFO = [("about", "About"), ("contact", "Contact"), ("privacy", "Privacy")]
+INFO = [("videos", "Videos"), ("about", "About"), ("contact", "Contact"), ("privacy", "Privacy")]   # the links at the foot of every page
 
 
 def frame(rel, title, body, course=None, tail="", cls="site", head="", foot=True):
@@ -905,13 +905,15 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
 <div class="mt-3"><span class="chip">{e(x.get("label", "Practice"))}</span></div></a>''' for x in supplements]) + "</section>"
     back = f'<a class="btn mt-4 py-1.5" data-nav href="{r}{parent["url"]}">&larr; {e(parent.get("title", ""))}</a>' if parent else ""
     goes = ""   # at the top, so that a visitor sent here by a video sees at once what else goes with the lesson
-    rows = [("Goes with this lesson", [(related_label(x), x) for x in related]),
-            ("This lesson in other languages", [(f'{C["courses"][x["course"]]["name"]}: {x.get("title", x["slug"])}', x) for x in L.get("_langs", ())])]
-    if any(links for _, links in rows):
+    videos = [L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())   # "video": the lesson's video on YouTube. A link, never the video itself
+    rows = [("Goes with this lesson", "".join(f'<a class="btn py-1.5" href="{r}{x["url"]}">{e(related_label(x))}</a>' for x in related)),
+            ("This lesson in other languages", "".join(f'<a class="btn py-1.5" href="{r}{x["url"]}">{e(C["courses"][x["course"]]["name"])}: {e(x.get("title", x["slug"]))}</a>' for x in L.get("_langs", ()))),
+            ("The video of this lesson", "".join(f'<a class="btn py-1.5" href="{e(v)}" target="_blank" rel="noopener">&#9654; Watch on YouTube</a>' for v in videos))]
+    rows = [(name, links) for name, links in rows if links]
+    if rows:
         goes = '<section class="mt-5 rounded-2xl border border-line bg-card p-3" data-nav>' + "".join(
-            f'<h2 class="{"mt-3 " if i and rows[0][1] else ""}text-sm font-bold text-muted">{name}</h2><div class="mt-2 flex flex-wrap gap-2">'
-            + "".join(f'<a class="btn py-1.5" href="{r}{x["url"]}">{e(label)}</a>' for label, x in links) + "</div>"
-            for i, (name, links) in enumerate(rows) if links) + "</section>"
+            f'<h2 class="{"mt-3 " if i else ""}text-sm font-bold text-muted">{name}</h2><div class="mt-2 flex flex-wrap gap-2">{links}</div>'
+            for i, (name, links) in enumerate(rows)) + "</section>"
     pdf = ""   # the printable transcript, when tools/transcript.py has made one
     if os.path.exists(os.path.join(ROOT, L["course"], L["strand"], L["slug"] + ".pdf")):
         pdf = f'<p class="mt-4" data-nav><a class="btn py-1.5" href="{e(L["slug"])}.pdf" download>&darr; Transcript (PDF)</a></p>'
@@ -1235,6 +1237,36 @@ def info_pages():
     write("contact.html", frame("contact.html", f"Contact | {C['site_name']}", body, tail=CONTACT_JS))
 
 
+def videos_page(all_lessons):
+    """videos.html: every lesson that has a "video", by course, each with its YouTube link and its lesson.
+    The site shows no video itself: this page and the button on each lesson page are how the two are tied together."""
+    def addresses(L):
+        return [L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())
+    sections, n = [], 0
+    for k, c in C["courses"].items():
+        ls = sorted((L for L in all_lessons if L["course"] == k and addresses(L)), key=lambda L: (code_of(L) or ("~", 0))[1])
+        if not ls:
+            continue
+        n += len(ls)
+        cards = []
+        for L in ls:
+            chips = ([f'<span class="chip">{e(str(L["code"]).strip().upper())}</span>'] if code_of(L) else []) + [f'<span class="chip">{e(C["strands"][L["strand"]][0])}</span>']
+            watch = "".join(f'<a class="btn py-1.5" href="{e(v)}" target="_blank" rel="noopener">&#9654; Watch on YouTube</a>' for v in addresses(L))
+            cards.append(f'''<div class="tile" data-reveal>
+<div class="flex items-start justify-between gap-2"><h3 class="text-lg font-semibold leading-snug">{e(L.get("title", L["slug"]))}</h3>
+<span class="chip chip-accent">{lv(L.get("level"))}</span></div>
+{f'<p class="mt-1 text-sm text-muted">{e(L["subtitle"])}</p>' if L.get("subtitle") else ""}
+<div class="mt-3 flex flex-wrap gap-1.5">{"".join(chips)}</div>
+<div class="mt-3 flex flex-wrap gap-2">{watch}<a class="btn py-1.5" href="{L["url"]}">Open the lesson</a></div></div>''')
+        sections.append(f'<section class="mt-12" id="{k}"><h2 class="text-2xl font-semibold">{e(c["name"])}</h2><p class="mt-1 text-muted">{len(ls)} video{"" if len(ls) == 1 else "s"}</p>{grid(cards)}</section>')
+    lead = ("The videos are on YouTube. Each one has a lesson here, with the words line by line, the sound, notes and a quiz. "
+            "The code at the end of a video's title is its lesson: F13 is curiouslingua.com/f13.")
+    body = (f'<main>\n{info_head("Videos", "Every video, with its lesson", lead)}\n<div class="wrap pb-4">'
+            + ("".join(sections) if sections else soon("No videos yet.")) + "</div>\n</main>")
+    write("videos.html", frame("videos.html", f"Videos | {C['site_name']}", body))
+    return n
+
+
 def offline_index(all_lessons, have):
     rel = "offline/index.html"
     body = '''<main class="wrap py-8 sm:py-12"><h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">Offline lessons</h1>
@@ -1361,13 +1393,14 @@ def main():
         course_home(k, items)
     home(all_lessons)
     info_pages()
+    videos = videos_page(all_lessons)
     old = os.path.join(ROOT, "offline", "index.html")   # the site no longer has a downloads page (see lesson_page)
     if os.path.exists(old):
         os.remove(old)
         print("  removed offline/index.html")
     fwd = forward_pages(all_lessons + extras)
     write("assets/data/catalog.json", json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
-    print(f"built {len(catalog)} lesson pages and {len(extras)} supplement pages, {len(have)} with an offline copy, {fwd} forwarding pages")
+    print(f"built {len(catalog)} lesson pages and {len(extras)} supplement pages, {len(have)} with an offline copy, {fwd} forwarding pages, {videos} videos listed on videos.html")
 
 
 if __name__ == "__main__":

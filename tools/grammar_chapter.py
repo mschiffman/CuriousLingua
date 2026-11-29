@@ -104,7 +104,8 @@ def one(path):
                 break
 
     code = str(doc.get("code") or "").strip()
-    L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""))
+    videos = [doc["video"]] if isinstance(doc.get("video"), str) else list(doc.get("video") or ())   # "video": the chapter's video on YouTube, shown as a link
+    L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos)
     base = C["media_base"].rstrip("/") + "/" + doc["aud_dir"].strip("/") + "/"
     page = (open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
             .replace("__TITLE__", f"{doc['title']} | {C['site_name']}")

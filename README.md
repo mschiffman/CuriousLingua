@@ -85,6 +85,7 @@ Only one answer may be right for each blank, and nothing may be asked that the t
 
 Three lines in the lesson file go with the name:
 
+- `"video": "https://www.youtube.com/shorts/alMgbZ4bXyA"`: the lesson's video on YouTube. The lesson page gets a "Watch on YouTube" button under "The video of this lesson" (a link that opens YouTube: the site does not show the videos itself). Two videos: a list of addresses. The lesson is also listed on the Videos page (`videos.html`, linked at the foot of every page), which the build writes from these lines: every video by course, with its YouTube link and its lesson. Any lesson may have it; a grammar chapter shows the button under its title (run `7_grammar.bat` after adding it).
 - `"code": "F13"`: the short address shown in the videos. The build writes `f13.html` and `f013.html` at the top of the site, so `curiouslingua.com/f13` opens the lesson. It says so when two lessons have the same code.
 - `"scene": 13`: the number alone.
 - `"was": ["jy_crois_pas"]`: the names the file had before. Each old address forwards to the lesson, so links already given out go on working. When you rename a lesson, add its old name here. Take a name out and the next build no longer writes its forwarding page (delete the old `.html` by hand).

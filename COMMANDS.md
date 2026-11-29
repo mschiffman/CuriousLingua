@@ -168,6 +168,16 @@ Finds every chunk inside its clip and writes its `"t": [start, end]`, then rebui
 - New takes are saved with their timings. Clips recorded before November 2026 are timed by Whisper the first time, which is a little less exact.
 - After a `--redo` of a dialogue clip, run `chunks` again for its shadowing lesson: the timings of the new take are different.
 
+### Link a lesson to its YouTube video
+
+The videos are not shown on the site; each lesson page links to its own. After posting a video, add its address to the lesson file, under `"code"`:
+
+```
+ "video": "https://www.youtube.com/shorts/alMgbZ4bXyA",
+```
+
+Then `5_publish.bat` (for a grammar chapter, `7_grammar.bat` first). The page shows a "Watch on YouTube" button, and the lesson joins the Videos page (`videos.html`, linked at the foot of every page), which lists every video with its lesson.
+
 ### Make or change a grammar chapter
 
 A grammar chapter (`content\eng\grammar\g001_present_simple.json`; `README.md`, "Grammar chapters") has its own page tool. In this order:
