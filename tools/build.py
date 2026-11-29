@@ -1018,7 +1018,7 @@ def course_home(k, items):
 <h1 class="mt-4 text-5xl font-semibold tracking-tight sm:text-6xl" data-split>{e(c["name"])} <span class="font-display italic text-accent" lang="{c.get("native_lang", c["lang"])}">{e(c["native"])}</span></h1>
 <p class="mt-4 max-w-2xl text-xl text-muted" data-reveal>{e(c["tagline"])}</p>
 <div class="mt-6 flex flex-wrap gap-3" data-reveal><a class="btn btn-primary" href="#levels">Start where you are</a><a class="btn" href="#skills">Pick a skill</a>{f'<a class="btn" href="{e(c["offline_url"])}" target="_blank" rel="noopener">Offline lessons</a>' if c.get("offline_url") else ""}</div>
-{'<p class="mt-3 max-w-2xl text-sm text-muted">No internet? Every lesson is also one file you can download from Google Drive and open on a tablet or computer, with its pictures and sound inside.</p>' if c.get("offline_url") else ""}
+{'<p class="mt-3 max-w-2xl text-sm text-muted">No internet? Every lesson is also one file you can download from Google Drive and open on a tablet or computer, with its pictures and sound inside.</p>' if c.get("offline_url") else '<p class="mt-3 max-w-2xl text-sm text-muted">No internet later? Every lesson has a &ldquo;Download for offline use&rdquo; button: one file, with its pictures and sound inside, that opens on a tablet or computer.</p>' if c.get("offline_give") else ""}
 </div></section>
 <section id="levels" class="wrap scroll-mt-28 py-12"><h2 class="text-3xl font-semibold" data-reveal>Start where you are</h2>
 <p class="mt-1 text-muted" data-reveal>Not sure of your level? Pick the one whose lessons look just slightly too hard.</p>{grid([levels])}</section>
