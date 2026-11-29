@@ -30,6 +30,16 @@
 .hs-good{background:rgb(27 117 80/.4)}.hs-good::after{background:#1B7550}
 .hs-bad{background:rgb(179 38 30/.5);animation:hs-shake .3s}
 @keyframes hs-shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hs-dot.hs-box{margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
+.hs-dot.hs-box::after{display:none}
+.hs-dot.hs-box:hover{transform:translate(-50%,-50%);border-color:rgb(255 255 255/.8)}
+.hs-dot.hs-box.hs-on{border-color:rgb(var(--accent));background:rgb(var(--accent)/.18)}
+.hs-dot.hs-box.hs-good{border-color:#1B7550;background:rgb(27 117 80/.25)}
+.hs-dot.hs-box.hs-bad{border-color:#B3261E;background:rgb(179 38 30/.25);animation:hs-shake-box .3s}
+@keyframes hs-shake-box{25%{transform:translate(calc(-50% - 5px),-50%)}75%{transform:translate(calc(-50% + 5px),-50%)}}
+.hs-word{text-transform:uppercase;letter-spacing:.03em;color:rgb(var(--accent))}
+.hs-gap{display:inline-block;min-width:5.5em;margin:0 .15em;border-bottom:3px solid rgb(var(--accent));text-align:center;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgb(var(--accent))}
+.hs-gap:empty::before{content:"\00a0"}
 .hs-thumbs{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.25rem}
 .hs-thumb{flex:none;width:5.5rem;padding:0;border:2px solid #E4DCCF;border-radius:.6rem;overflow:hidden;background:#fff;line-height:0;cursor:pointer}
 .hs-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
@@ -111,7 +121,7 @@
 <span>Free for everyone. No account, no paywall.</span><a class="hover:text-accent" href="https://drive.google.com/drive/folders/1muLyAmx-wRvD1Fj1bXswh5zyvkpzlfKk?usp=sharing" target="_blank" rel="noopener">Offline lessons (Google Drive)</a>
 <nav class="flex flex-wrap gap-x-5 gap-y-2 sm:ml-auto" aria-label="About this site"><a class="hover:text-accent" href="../../videos.html">Videos</a><a class="hover:text-accent" href="../../about.html">About</a><a class="hover:text-accent" href="../../contact.html">Contact</a><a class="hover:text-accent" href="../../privacy.html">Privacy</a></nav></div></footer>
 <script>window.ROOT="../../";window.MEDIA_BASE="https://languages.rmlives.com/";window.LESSON={"title":"The Alphabet","subtitle":"The 26 letters","level":"a1","topic":"Alphabet","order":10,"type":"words","review":"Written by Claude, modelled on the French fundamentals. Check the IPA (British) and any Burmese before using it with learners. No audio yet: record with `audio.py words`.","glossary_dir":"eng/fundamentals/alphabet/","audio_ver":"2611231447","voices":["KImSbfszwPjEhg77C2Td"],"listen_pick":"fr","groups":[{"title":"The letters","sub":"A to Z","notes":["A, E, I, O and U are the vowels. The other letters are consonants.","G is /dʒiː/ and J is /dʒeɪ/. Learners often mix them up.","Z is zed in British English and zee in American English."],"words":[{"fr":"A","ipa":"/eɪ/","en":"","audio":"a.mp3","n":1},{"fr":"B","ipa":"/biː/","en":"","audio":"b.mp3","n":2},{"fr":"C","ipa":"/siː/","en":"","audio":"c.mp3","n":3},{"fr":"D","ipa":"/diː/","en":"","audio":"d.mp3","n":4},{"fr":"E","ipa":"/iː/","en":"","audio":"e.mp3","n":5},{"fr":"F","ipa":"/ef/","en":"","audio":"f.mp3","n":6},{"fr":"G","ipa":"/dʒiː/","en":"","audio":"g.mp3","n":7},{"fr":"H","ipa":"/eɪtʃ/","en":"","audio":"h.mp3","n":8},{"fr":"I","ipa":"/aɪ/","en":"","audio":"i.mp3","n":9},{"fr":"J","ipa":"/dʒeɪ/","en":"","audio":"j.mp3","n":10},{"fr":"K","ipa":"/keɪ/","en":"","audio":"k.mp3","n":11},{"fr":"L","ipa":"/el/","en":"","audio":"l.mp3","n":12},{"fr":"M","ipa":"/em/","en":"","audio":"m.mp3","n":13},{"fr":"N","ipa":"/en/","en":"","audio":"n.mp3","n":14},{"fr":"O","ipa":"/əʊ/","en":"","audio":"o.mp3","n":15},{"fr":"P","ipa":"/piː/","en":"","audio":"p.mp3","n":16},{"fr":"Q","ipa":"/kjuː/","en":"","audio":"q.mp3","n":17},{"fr":"R","ipa":"/ɑː/","en":"","audio":"r.mp3","n":18},{"fr":"S","ipa":"/es/","en":"","audio":"s.mp3","n":19},{"fr":"T","ipa":"/tiː/","en":"","audio":"t.mp3","n":20},{"fr":"U","ipa":"/juː/","en":"","audio":"u.mp3","n":21},{"fr":"V","ipa":"/viː/","en":"","audio":"v.mp3","n":22},{"fr":"W","ipa":"/ˈdʌbəl juː/","en":"","audio":"w.mp3","n":23},{"fr":"X","ipa":"/eks/","en":"","audio":"x.mp3","n":24},{"fr":"Y","ipa":"/waɪ/","en":"","audio":"y.mp3","n":25},{"fr":"Z","ipa":"/zed/","en":"","audio":"z.mp3","n":26}]}],"course":"eng","strand":"fundamentals","slug":"alphabet"};</script>
-<script src="../../assets/js/site.js?v=6b79867a"></script>
+<script src="../../assets/js/site.js?v=419ebd1a"></script>
 <script defer src="../../assets/js/alpine.min.js"></script>
 <script defer src="../../assets/vendor/gsap.min.js"></script>
 <script defer src="../../assets/vendor/ScrollTrigger.min.js"></script>

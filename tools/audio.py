@@ -559,11 +559,18 @@ def named_words(doc):
             + list(doc.get("terms", {}).values()))
 
 
+def sentence_clips(doc):
+    """the example sentences and Quiz questions ("ask_audio") of a hotspot page that have a clip, as {"audio": name} (the shape of a named word)"""
+    return [{"audio": p[k]} for s in doc.get("slides", []) for p in s.get("spots", []) for k in ("sentence_audio", "ask_audio") if p.get(k)]
+
+
 def words(L, redo=()):
     """A word list or a hotspot page: records every word that has no clip yet, as a named file in "glossary_dir"
     (maison.mp3), and writes its name into the lesson file as "audio". A word list and its hotspot page share the
     folder, so a word is recorded once. Single words are made with the course's "word_model" in voices.json
-    (eleven_v3 for English, which reads short sounds better; eleven_v4 when none is set)."""
+    (eleven_v3 for English, which reads short sounds better; eleven_v4 when none is set).
+    A hotspot with a "sentence" gets a second clip, the sentence, named after the word's clip (fridge_s.mp3) and written
+    in as "sentence_audio". Sentences are read with the course's usual "model"."""
     if L.get("type") not in ("words", "hotspots", "family") or not L.get("glossary_dir"):
         sys.exit(f'{L["id"]}: this command is for a word list, hotspot page or family tree with "glossary_dir" set, e.g. "lessons/noun/house/"')
     v, gd = VOICES[L["course"]], L["glossary_dir"]
@@ -600,8 +607,21 @@ def words(L, redo=()):
             level(os.path.join(raw, name), dest, v["lufs"], stereo=L["course"] == "eng")
             made[name] = say
         w["audio"] = name
+    for p in [p for s in doc.get("slides", []) for p in s.get("spots", []) if p.get("sentence")]:   # the example sentence of a hotspot
+        say = lib.spoken(p.get("sentence_say") or p["sentence"])
+        name = p.get("sentence_audio") or p["audio"][:-4] + "_s.mp3"
+        dest = os.path.join(media, name)
+        if name not in made and (not os.path.exists(dest) or name in redo):
+            if os.path.exists(dest):
+                aside = os.path.join(raw, "_replaced_" + datetime.datetime.now().strftime("%y%m%d-%H%M%S"))
+                os.makedirs(aside, exist_ok=True)
+                shutil.move(dest, os.path.join(aside, name))
+            tts(say, p.get("voice") or first, v["model"], os.path.join(raw, name))
+            level(os.path.join(raw, name), dest, v["lufs"], stereo=L["course"] == "eng")
+            made[name] = say
+        p["sentence_audio"] = name
     open(L["file"], "w", encoding="utf-8", newline="\n").write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-    total = len({w["audio"] for w in named_words(doc)})
+    total = len({w["audio"] for w in named_words(doc) + sentence_clips(doc)})
     print(f"{L['id']}: {len(made)} clip(s) made ({sum(map(len, made.values()))} characters), {total - len(made)} already there")
     if made:
         bad = 0
@@ -641,7 +661,7 @@ def upload_recording(L):
     gd = L.get("glossary_dir", "")
     heads = [{"audio": L["title_audio"]}] if L.get("title_audio") else []   # the recorded title and group headings of a word list
     heads += [{"audio": g["audio"]} for g in L.get("groups", []) if g.get("audio")]
-    for w in named_words(L) + heads:   # a word list or hotspot page: its named clips
+    for w in named_words(L) + heads + sentence_clips(L):   # a word list or hotspot page: its named clips, and a hotspot's sentences
         if gd and w.get("audio"):
             p = lib.find("media/" + gd + w["audio"])
             if not p:

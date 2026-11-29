@@ -103,6 +103,7 @@ def one(L):
         else:
             missing.append(L["audio_file"])
     named = [w for g in L.get("groups", []) for w in g.get("words", []) if w.get("audio")] + [p for s in L.get("slides", []) for p in s.get("spots", []) if p.get("audio")]
+    named += [{"audio": p[k]} for s in L.get("slides", []) for p in s.get("spots", []) for k in ("sentence_audio", "ask_audio") if p.get(k)]   # a hotspot's example sentences and Quiz questions
     for g in L.get("glossary", []) + [{"audio": x} for x in dict.fromkeys(w["audio"] for w in named)]:   # word lists and hotspot pictures play named files too
         name = g.get("audio") or g["word"]
         name = name if "." in name else name + ".mp3"

@@ -30,6 +30,16 @@
 .hs-good{background:rgb(27 117 80/.4)}.hs-good::after{background:#1B7550}
 .hs-bad{background:rgb(179 38 30/.5);animation:hs-shake .3s}
 @keyframes hs-shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hs-dot.hs-box{margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
+.hs-dot.hs-box::after{display:none}
+.hs-dot.hs-box:hover{transform:translate(-50%,-50%);border-color:rgb(255 255 255/.8)}
+.hs-dot.hs-box.hs-on{border-color:rgb(var(--accent));background:rgb(var(--accent)/.18)}
+.hs-dot.hs-box.hs-good{border-color:#1B7550;background:rgb(27 117 80/.25)}
+.hs-dot.hs-box.hs-bad{border-color:#B3261E;background:rgb(179 38 30/.25);animation:hs-shake-box .3s}
+@keyframes hs-shake-box{25%{transform:translate(calc(-50% - 5px),-50%)}75%{transform:translate(calc(-50% + 5px),-50%)}}
+.hs-word{text-transform:uppercase;letter-spacing:.03em;color:rgb(var(--accent))}
+.hs-gap{display:inline-block;min-width:5.5em;margin:0 .15em;border-bottom:3px solid rgb(var(--accent));text-align:center;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgb(var(--accent))}
+.hs-gap:empty::before{content:"\00a0"}
 .hs-thumbs{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.25rem}
 .hs-thumb{flex:none;width:5.5rem;padding:0;border:2px solid #E4DCCF;border-radius:.6rem;overflow:hidden;background:#fff;line-height:0;cursor:pointer}
 .hs-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
@@ -111,7 +121,7 @@
 <span>Free for everyone. No account, no paywall.</span><a class="hover:text-accent" href="https://drive.google.com/drive/folders/1muLyAmx-wRvD1Fj1bXswh5zyvkpzlfKk?usp=sharing" target="_blank" rel="noopener">Offline lessons (Google Drive)</a>
 <nav class="flex flex-wrap gap-x-5 gap-y-2 sm:ml-auto" aria-label="About this site"><a class="hover:text-accent" href="../../videos.html">Videos</a><a class="hover:text-accent" href="../../about.html">About</a><a class="hover:text-accent" href="../../contact.html">Contact</a><a class="hover:text-accent" href="../../privacy.html">Privacy</a></nav></div></footer>
 <script>window.ROOT="../../";window.MEDIA_BASE="https://languages.rmlives.com/";window.LESSON={"title":"Numbers from 100 to 1,000","subtitle":"Hundreds and thousands","level":"a1","topic":"Numbers","order":20.3,"type":"words","review":"Written by Claude, modelled on the French fundamentals. Check the IPA (British) and any Burmese before using it with learners. No audio yet: record with `audio.py words`.","glossary_dir":"eng/fundamentals/numbers/","audio_ver":"2611231534","voices":["KImSbfszwPjEhg77C2Td"],"groups":[{"title":"The hundreds","sub":"100 to 999","notes":["British English says and after hundred: one hundred and ten. American English often leaves it out.","No s on hundred after a number: two hundred, not two hundreds.","You can also say a hundred for one hundred."],"words":[{"fr":"one hundred","ipa":"/wʌn ˈhʌndrəd/","en":"100","audio":"one_hundred.mp3","n":1},{"fr":"one hundred and one","en":"101","audio":"one_hundred_and_one.mp3","n":2},{"fr":"one hundred and ten","en":"110","audio":"one_hundred_and_ten.mp3","n":3},{"fr":"one hundred and fifty","en":"150","audio":"one_hundred_and_fifty.mp3","n":4},{"fr":"two hundred","en":"200","audio":"two_hundred.mp3","n":5},{"fr":"two hundred and twenty-five","en":"225","audio":"two_hundred_and_twenty_five.mp3","n":6},{"fr":"three hundred","en":"300","audio":"three_hundred.mp3","n":7},{"fr":"five hundred","en":"500","audio":"five_hundred.mp3","n":8},{"fr":"nine hundred and ninety-nine","en":"999","audio":"nine_hundred_and_ninety_nine.mp3","n":9}]},{"title":"Bigger numbers","sub":"1,000 and more","notes":["English writes a comma in big numbers: 1,000 and 10,000."],"words":[{"fr":"one thousand","ipa":"/wʌn ˈθaʊzənd/","en":"1,000","audio":"one_thousand.mp3","n":10},{"fr":"two thousand","en":"2,000","audio":"two_thousand.mp3","n":11},{"fr":"ten thousand","en":"10,000","audio":"ten_thousand.mp3","n":12},{"fr":"one hundred thousand","en":"100,000","audio":"one_hundred_thousand.mp3","n":13},{"fr":"one million","ipa":"/wʌn ˈmɪljən/","en":"1,000,000","audio":"one_million.mp3","n":14}]}],"course":"eng","strand":"fundamentals","slug":"numbers_100_1000"};</script>
-<script src="../../assets/js/site.js?v=6b79867a"></script>
+<script src="../../assets/js/site.js?v=419ebd1a"></script>
 <script defer src="../../assets/js/alpine.min.js"></script>
 <script defer src="../../assets/vendor/gsap.min.js"></script>
 <script defer src="../../assets/vendor/ScrollTrigger.min.js"></script>

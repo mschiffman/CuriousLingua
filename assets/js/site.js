@@ -25,7 +25,7 @@
   const getFile = () => fileEl || (fileEl = new Audio(FILE));
   /* glossary clips are named by word (ambre.mp3), in LESSON.glossary_dir */
   const wordUrl = (name) => media(BASE + (L.glossary_dir || "") + (name.includes(".") ? name : name + ".mp3") + VER);
-  function playWord(name) { stop(); if (wordEl) wordEl.pause(); wordEl = new Audio(wordUrl(name)); wordEl.play().catch(() => {}); }
+  function playWord(name) { stop(); if (wordEl) { wordEl.onended = null; wordEl.pause(); } wordEl = new Audio(wordUrl(name)); wordEl.play().catch(() => {}); return wordEl; }
   const pending = !FILE && (!L.aud_dir || /pending/.test(L.aud_ext || ""));
   const clipUrl = (n) => (/^https?:/.test(L.aud_dir) ? "" : BASE) + L.aud_dir + pad(n) + "." + (L.aud_ext || "mp3");
   const imgUrl = (n) => media(ROOT + (L.img_dir || "") + n + "." + (L.img_ext || "jpg"));
@@ -338,35 +338,60 @@
       optClass(o) { return !this.picked ? "" : o.n === this.q.w.n ? "btn-on" : o.n === this.picked ? "wl-wrong" : "opacity-40"; },
     }));
 
-    /* ---- hotspots: pictures with dots. Explore them, or be asked a word and tap where it is ---- */
+    /* ---- hotspots: pictures with dots (or unseen boxes: a spot with "w" and "h"). Explore them, or be asked a word and tap where it is.
+       Spots with a "sentence" add Use it: the sentence is shown with its word missing, tap the thing that fills it.
+       "sentence_audio" is the sentence's clip, a named file like the word's; "ask_audio" is the question the Quiz plays in place of the word; "gap" is the word as the sentence spells it, when it differs from "fr". ---- */
     Alpine.data("hotspots", () => ({
       slides: L.slides || [], i: 0, mode: "explore", pick: null, t: -1, queue: [], done: [], bad: -1, first: 0, missed: false, wait: false, listen: false, last: null,
+      total: 0, solved: false, run: 0,
       get slide() { return this.slides[this.i] || { spots: [] }; },
       get target() { return this.t >= 0 ? this.slide.spots[this.t] : null; },
+      get canUse() { return this.slide.spots.some((p) => p.sentence); },
+      get boxes() { return this.slide.spots.some((p) => p.w); },
       src(img) { return media(ROOT + img); },
       hear(p) { if (p && p.audio) playWord(p.audio); },
-      go(k) { this.i = Math.max(0, Math.min(this.slides.length - 1, k)); this.pick = null; if (this.mode === "quiz") this.startQuiz(); },
-      setMode(m) { this.mode = m; this.pick = null; if (m === "quiz") this.startQuiz(); },
-      startQuiz() {
-        const q = this.slide.spots.map((_, k) => k);
+      hearS(p) { if (p && p.sentence_audio) playWord(p.sentence_audio); },
+      ask(p) { if (p && (p.ask_audio || p.audio)) playWord(p.ask_audio || p.audio); },   // the Quiz question: its own clip ("Where's the fridge?"), or the word
+      /* the sentence in three parts: before the word, the word, after it */
+      cut(p) {
+        if (!p || !p.sentence) return ["", "", ""];
+        const w = p.gap || p.fr || "", k = w ? p.sentence.toLowerCase().indexOf(w.toLowerCase()) : -1;
+        return k < 0 ? [p.sentence, "", ""] : [p.sentence.slice(0, k), p.sentence.slice(k, k + w.length), p.sentence.slice(k + w.length)];
+      },
+      go(k) {
+        this.i = Math.max(0, Math.min(this.slides.length - 1, k)); this.pick = null;
+        if (this.mode === "use" && !this.canUse) this.mode = "explore";
+        if (this.mode === "quiz") this.startQuiz(); else if (this.mode === "use") this.startUse(); else this.run++;
+      },
+      setMode(m) { this.mode = m; this.pick = null; if (m === "quiz") this.startQuiz(); else if (m === "use") this.startUse(); else this.run++; },
+      startQuiz() { this.begin(this.slide.spots.map((_, k) => k)); },
+      startUse() { this.begin(this.slide.spots.map((p, k) => (p.sentence ? k : -1)).filter((k) => k >= 0)); },
+      begin(q) {
         for (let a = q.length - 1; a > 0; a--) { const b = Math.floor(Math.random() * (a + 1)); [q[a], q[b]] = [q[b], q[a]]; }
-        this.queue = q; this.done = []; this.first = 0; this.last = null; this.wait = false; this.bad = -1;
+        this.run++; this.queue = q; this.total = q.length; this.done = []; this.first = 0; this.last = null; this.wait = false; this.bad = -1;
         this.next();
       },
-      next() { this.missed = false; this.t = this.queue.length ? this.queue.shift() : -1; if (this.t >= 0) this.hear(this.target); },
+      next() { this.missed = false; this.solved = false; this.t = this.queue.length ? this.queue.shift() : -1; if (this.t >= 0 && this.mode === "quiz") this.ask(this.target); },
       tap(k) {
         const p = this.slide.spots[k];
-        if (this.mode === "explore") { this.pick = p; this.hear(p); return; }
+        if (this.mode === "explore") {   // the word, then its sentence
+          this.pick = p;
+          const a = p.audio ? playWord(p.audio) : null;
+          if (p.sentence_audio) { if (a) a.onended = () => { if (this.pick === p && this.mode === "explore") playWord(p.sentence_audio); }; else playWord(p.sentence_audio); }
+          return;
+        }
         if (this.t < 0 || this.wait || this.done.includes(k)) return;
         if (k === this.t) {
+          const use = this.mode === "use", r = this.run;
           this.done.push(k); this.last = p; if (!this.missed) this.first++;
-          this.wait = true; setTimeout(() => { this.wait = false; this.next(); }, 800);
+          if (use) { this.solved = true; this.hearS(p); }
+          this.wait = true; setTimeout(() => { if (r !== this.run) return; this.wait = false; this.next(); }, use ? 2800 : 800);
         } else {
           this.missed = true; this.bad = k; setTimeout(() => { if (this.bad === k) this.bad = -1; }, 600);
         }
       },
       dotClass(k) {
-        if (this.mode === "quiz") return this.done.includes(k) ? "hs-good" : this.bad === k ? "hs-bad" : "";
+        if (this.mode !== "explore") return this.done.includes(k) ? "hs-good" : this.bad === k ? "hs-bad" : "";
         return this.pick === this.slide.spots[k] ? "hs-on" : "";
       },
     }));

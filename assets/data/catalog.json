@@ -3165,6 +3165,21 @@
   "quiz": true
  },
  {
+  "id": "eng/vocabulary/kitchen_hotspots",
+  "url": "eng/vocabulary/kitchen_hotspots.html",
+  "course": "eng",
+  "strand": "vocabulary",
+  "level": "a1",
+  "level_provisional": true,
+  "topic": "Picture words",
+  "type": "hotspots",
+  "title": "In the Kitchen",
+  "clips": 0,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/vocabulary/voc_animals_1",
   "url": "eng/vocabulary/voc_animals_1.html",
   "course": "eng",
