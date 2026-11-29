@@ -1,0 +1,935 @@
+{
+ "code": "G4",
+ "title": "Past Simple",
+ "subtitle": "Things that happened and finished",
+ "level": "a2",
+ "topic": "Grammar chapters",
+ "type": "game",
+ "order": 4,
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "intro": "Emma cleaned the kitchen, Lucas went for milk and came back with ice cream, and a plant died. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+ "aud_dir": "eng/grammar/g004_past_simple/",
+ "aud_ext": "mp3?v=2611280859",
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "related": [
+  "eng/grammar/past_simple"
+ ],
+ "clips": [
+  "I cleaned the kitchen yesterday. I washed the floor. I cooked dinner.",
+  "I helped.",
+  "You watched.",
+  "I watched carefully.",
+  "You went to the shop this morning.",
+  "Yes. I went for milk.",
+  "I saw chocolate, chips and ice cream in the bag.",
+  "I bought them. They looked sad.",
+  "And the milk?",
+  "I forgot the milk.",
+  "Lucas, my plant died.",
+  "I didn't touch it.",
+  "You didn't water it.",
+  "You didn't ask me.",
+  "I asked you three times.",
+  "I didn't hear the first two.",
+  "Where were you last night?",
+  "Outside. I was at the door for an hour.",
+  "Did you lose your keys?",
+  "No.",
+  "Did you forget them?",
+  "No. They were in my hand.",
+  "washed",
+  "cooked",
+  "cleaned",
+  "played",
+  "wanted",
+  "needed",
+  "wash",
+  "help",
+  "I cleaned the kitchen.",
+  "I washed the floor.",
+  "I didn't touch it.",
+  "They were in my hand."
+ ],
+ "clip_who": [
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ "chapter": {
+  "langs": [
+   "my",
+   "en",
+   "es",
+   "hi",
+   "vi"
+  ],
+  "subtitle": {
+   "my": "ဖြစ်ပြီး ပြီးဆုံးသွားသော အရာများ",
+   "en": "Things that happened and finished",
+   "es": "Cosas que pasaron y terminaron",
+   "hi": "जो हुआ और ख़त्म हो गया",
+   "vi": "Những việc đã xảy ra và kết thúc"
+  },
+  "scenes": [
+   {
+    "title": "The Weekend",
+    "image_note": "A spotless kitchen. Emma holding a mop, tired; Lucas on a chair with a cup of tea, looking pleased.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "I [[cleaned]] the kitchen yesterday. I [[washed]] the floor. I [[cooked]] dinner.",
+      "tr": {
+       "my": "မနေ့က ကျွန်မ မီးဖိုချောင် သန့်ရှင်းရေးလုပ်တယ်။ ကြမ်းပြင် ဆေးတယ်။ ညစာ ချက်တယ်။",
+       "es": "Ayer limpié la cocina. Lavé el piso. Preparé la cena.",
+       "hi": "कल मैंने रसोई साफ़ की। फ़र्श धोया। रात का खाना बनाया।",
+       "vi": "Hôm qua em đã dọn bếp. Em lau sàn. Em nấu bữa tối."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[helped]].",
+      "tr": {
+       "my": "ကျွန်တော် ကူညီတယ်လေ။",
+       "es": "Yo ayudé.",
+       "hi": "मैंने मदद की।",
+       "vi": "Anh đã giúp mà."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You [[watched]].",
+      "tr": {
+       "my": "ရှင်က ကြည့်နေတာ။",
+       "es": "Tú miraste.",
+       "hi": "तुमने देखा।",
+       "vi": "Anh chỉ đứng nhìn."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[watched]] carefully.",
+      "tr": {
+       "my": "သေသေချာချာ ကြည့်တာ။",
+       "es": "Miré con mucha atención.",
+       "hi": "मैंने ध्यान से देखा।",
+       "vi": "Anh nhìn rất chăm chú."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Shopping",
+    "image_note": "Lucas at the door with a shopping bag; Emma looking into it at chocolate, chips and ice cream.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "You [[went]] to the shop this morning.",
+      "tr": {
+       "my": "ရှင် ဒီမနက် ဈေးဆိုင် သွားတယ်နော်။",
+       "es": "Fuiste a la tienda esta mañana.",
+       "hi": "तुम आज सुबह दुकान गए थे।",
+       "vi": "Sáng nay anh đã đi cửa hàng."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Yes. I [[went]] for milk.",
+      "tr": {
+       "my": "ဟုတ်တယ်။ နို့ဝယ်ဖို့ သွားတာ။",
+       "es": "Sí. Fui por leche.",
+       "hi": "हाँ। मैं दूध लेने गया था।",
+       "vi": "Ừ. Anh đi mua sữa."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I [[saw]] chocolate, chips and ice cream in the bag.",
+      "tr": {
+       "my": "အိတ်ထဲမှာ ချောကလက်၊ အာလူးကြော်နဲ့ ရေခဲမုန့် တွေ့တယ်။",
+       "es": "Vi chocolate, papas y helado en la bolsa.",
+       "hi": "मैंने थैले में चॉकलेट, चिप्स और आइसक्रीम देखी।",
+       "vi": "Em thấy sô-cô-la, khoai tây chiên và kem trong túi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[bought]] them. They [[looked]] sad.",
+      "tr": {
+       "my": "ဝယ်ခဲ့တာ။ သူတို့က ဝမ်းနည်းနေပုံရလို့။",
+       "es": "Los compré. Se veían tristes.",
+       "hi": "मैंने वे ख़रीद लिए। वे उदास लग रहे थे।",
+       "vi": "Anh mua chúng. Trông chúng buồn lắm."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "And the milk?",
+      "tr": {
+       "my": "နို့ကရော။",
+       "es": "¿Y la leche?",
+       "hi": "और दूध?",
+       "vi": "Thế còn sữa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[forgot]] the milk.",
+      "tr": {
+       "my": "နို့ မေ့ခဲ့တယ်။",
+       "es": "Se me olvidó la leche.",
+       "hi": "दूध मैं भूल गया।",
+       "vi": "Anh quên sữa rồi."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Plant",
+    "image_note": "Living room. Emma holding a pot with a dead brown plant; Lucas with his hands up, innocent.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "Lucas, my plant [[died]].",
+      "tr": {
+       "my": "လူးကပ်စ်၊ ကျွန်မ အပင် သေသွားပြီ။",
+       "es": "Lucas, mi planta se murió.",
+       "hi": "लुकास, मेरा पौधा मर गया।",
+       "vi": "Lucas, cây của em chết rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[didn't touch]] it.",
+      "tr": {
+       "my": "ကျွန်တော် မထိခဲ့ဘူး။",
+       "es": "Yo no la toqué.",
+       "hi": "मैंने उसे छुआ नहीं।",
+       "vi": "Anh không đụng vào nó."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You [[didn't water]] it.",
+      "tr": {
+       "my": "ရှင် ရေမလောင်းခဲ့ဘူး။",
+       "es": "No la regaste.",
+       "hi": "तुमने उसे पानी नहीं दिया।",
+       "vi": "Anh đã không tưới nó."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "You [[didn't ask]] me.",
+      "tr": {
+       "my": "မင်း ကျွန်တော့်ကို မပြောခဲ့ဘူးလေ။",
+       "es": "No me lo pediste.",
+       "hi": "तुमने मुझसे कहा नहीं।",
+       "vi": "Em có nhờ anh đâu."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I [[asked]] you three times.",
+      "tr": {
+       "my": "သုံးခါ ပြောခဲ့တယ်။",
+       "es": "Te lo pedí tres veces.",
+       "hi": "मैंने तीन बार कहा था।",
+       "vi": "Em nhờ anh ba lần rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[didn't hear]] the first two.",
+      "tr": {
+       "my": "ပထမ နှစ်ခါကို မကြားလိုက်ဘူး။",
+       "es": "Las dos primeras no las oí.",
+       "hi": "पहली दो बार मैंने सुना नहीं।",
+       "vi": "Hai lần đầu anh không nghe thấy."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Keys",
+    "image_note": "Morning, front door. Lucas rumpled and tired, holding up a bunch of keys; Emma in a dressing gown with arms folded.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "Where [[were]] you last night?",
+      "tr": {
+       "my": "မနေ့ညက ရှင် ဘယ်မှာလဲ။",
+       "es": "¿Dónde estabas anoche?",
+       "hi": "कल रात तुम कहाँ थे?",
+       "vi": "Tối qua anh ở đâu?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Outside. I [[was]] at the door for an hour.",
+      "tr": {
+       "my": "အပြင်မှာ။ တံခါးဝမှာ တစ်နာရီ ရှိနေတာ။",
+       "es": "Afuera. Estuve una hora en la puerta.",
+       "hi": "बाहर। मैं एक घंटा दरवाज़े पर था।",
+       "vi": "Ở ngoài. Anh đứng ở cửa một tiếng."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Did]] you [[lose]] your keys?",
+      "tr": {
+       "my": "သော့ ပျောက်သွားလို့လား။",
+       "es": "¿Perdiste las llaves?",
+       "hi": "क्या तुमने चाबियाँ खो दीं?",
+       "vi": "Anh làm mất chìa khóa à?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "No.",
+      "tr": {
+       "my": "မဟုတ်ဘူး။",
+       "es": "No.",
+       "hi": "नहीं।",
+       "vi": "Không."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Did]] you [[forget]] them?",
+      "tr": {
+       "my": "မေ့ခဲ့လို့လား။",
+       "es": "¿Se te olvidaron?",
+       "hi": "क्या तुम उन्हें भूल गए?",
+       "vi": "Anh quên mang à?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "No. They [[were]] in my hand.",
+      "tr": {
+       "my": "မဟုတ်ဘူး။ ကျွန်တော့်လက်ထဲမှာ ရှိနေတာ။",
+       "es": "No. Las tenía en la mano.",
+       "hi": "नहीं। वे मेरे हाथ में थीं।",
+       "vi": "Không. Chúng ở ngay trong tay anh."
+      }
+     }
+    ]
+   }
+  ],
+  "notice": [
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ တွင် ကြိယာများ၏ အဆုံး၌ ဘာပါသလဲ။",
+     "en": "Scene 1: what is on the end of the verbs?",
+     "es": "Escena 1: ¿en qué terminan los verbos?",
+     "hi": "दृश्य 1: क्रियाओं के अंत में क्या है?",
+     "vi": "Cảnh 1: các động từ kết thúc bằng gì?"
+    },
+    "a": {
+     "my": "[[-ed]] ပါသည် − cleaned, washed, cooked။",
+     "en": "[[-ed]]: cleaned, washed, cooked.",
+     "es": "En [[-ed]]: cleaned, washed, cooked.",
+     "hi": "[[-ed]]: cleaned, washed, cooked.",
+     "vi": "Bằng [[-ed]]: cleaned, washed, cooked."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၂ တွင် went, bought, saw တို့သည် -ed ဖြင့် ဆုံးသလား။",
+     "en": "Scene 2: do went, bought and saw end in -ed?",
+     "es": "Escena 2: ¿went, bought y saw terminan en -ed?",
+     "hi": "दृश्य 2: क्या went, bought, saw के अंत में -ed है?",
+     "vi": "Cảnh 2: went, bought, saw có kết thúc bằng -ed không?"
+    },
+    "a": {
+     "my": "မဆုံးပါ။ ပုံမမှန်ကြိယာများ ဖြစ်သည် − go → [[went]]၊ buy → [[bought]]၊ see → [[saw]]၊ forget → [[forgot]]။ တစ်လုံးချင်း ကျက်ရသည်။",
+     "en": "No. They are irregular: go → [[went]], buy → [[bought]], see → [[saw]], forget → [[forgot]]. Learn them one by one.",
+     "es": "No. Son irregulares: go → [[went]], buy → [[bought]], see → [[saw]], forget → [[forgot]]. Se aprenden uno por uno.",
+     "hi": "नहीं। ये अनियमित क्रियाएँ हैं: go → [[went]], buy → [[bought]], see → [[saw]], forget → [[forgot]]. इन्हें एक-एक करके याद करना पड़ता है।",
+     "vi": "Không. Đây là động từ bất quy tắc: go → [[went]], buy → [[bought]], see → [[saw]], forget → [[forgot]]. Phải học thuộc từng từ."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၃ တွင် didn't နောက်က ကြိယာ၌ -ed ပါသလား။",
+     "en": "Scene 3: is there an -ed on the verb after didn't?",
+     "es": "Escena 3: ¿el verbo lleva -ed después de didn't?",
+     "hi": "दृश्य 3: क्या didn't के बाद क्रिया में -ed है?",
+     "vi": "Cảnh 3: sau didn't, động từ có -ed không?"
+    },
+    "a": {
+     "my": "မပါပါ။ didn't [[touch]]၊ didn't [[water]]။",
+     "en": "No. didn't [[touch]], didn't [[water]].",
+     "es": "No. didn't [[touch]], didn't [[water]].",
+     "hi": "नहीं। didn't [[touch]], didn't [[water]].",
+     "vi": "Không. didn't [[touch]], didn't [[water]]."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၄ တွင် အတိတ်မေးခွန်းကို ဘယ်လို မေးသလဲ။ am / is / are ၏ အတိတ်ပုံစံက ဘာလဲ။",
+     "en": "Scene 4: how do they ask about the past? What is the past of am / is / are?",
+     "es": "Escena 4: ¿cómo se pregunta en pasado? ¿Cuál es el pasado de am / is / are?",
+     "hi": "दृश्य 4: भूतकाल में प्रश्न कैसे बनता है? am / is / are का भूतकाल क्या है?",
+     "vi": "Cảnh 4: câu hỏi ở quá khứ được đặt thế nào? Quá khứ của am / is / are là gì?"
+    },
+    "a": {
+     "my": "[[Did]] + ကတ္တား + ကြိယာ မူရင်းပုံစံ။ am / is / are ၏ အတိတ်မှာ [[was]] / [[were]]။",
+     "en": "[[Did]] + subject + basic verb. The past of am / is / are is [[was]] / [[were]].",
+     "es": "[[Did]] + sujeto + verbo base. El pasado de am / is / are es [[was]] / [[were]].",
+     "hi": "[[Did]] + कर्ता + क्रिया का मूल रूप। am / is / are का भूतकाल [[was]] / [[were]] है।",
+     "vi": "[[Did]] + chủ ngữ + động từ nguyên mẫu. Quá khứ của am / is / are là [[was]] / [[were]]."
+    }
+   }
+  ],
+  "rule": {
+   "points": {
+    "my": [
+     "မနေ့က၊ မနေ့ညက၊ တနင်္လာနေ့က စသည့် အတိတ်တွင် ပြီးဆုံးသွားသော လုပ်ရပ်များအတွက် Past Simple ကို သုံးသည်။",
+     "ပုံမှန်ကြိယာများတွင် [[-ed]] ထည့်သည်။ clean → clean[[ed]]။ I, you, he, she, we, they အားလုံးအတွက် အတူတူပင်။",
+     "မြန်မာလို 'ခဲ့' ထည့်သကဲ့သို့ အင်္ဂလိပ်တွင် ကြိယာပုံစံကိုယ်တိုင် ပြောင်းရသည်။ yesterday ပါရုံနှင့် မလုံလောက်ပါ။",
+     "အသုံးများသော ကြိယာအများအပြားမှာ ပုံမမှန်ပါ − go → [[went]]၊ buy → [[bought]]၊ see → [[saw]]။ တစ်လုံးချင်း ကျက်ရသည်။",
+     "အငြင်း − [[didn't]] + ကြိယာ မူရင်းပုံစံ (-ed မပါ)။ မေးခွန်း − [[Did]] + ကတ္တား + ကြိယာ မူရင်းပုံစံ။",
+     "am / is / are ၏ အတိတ်မှာ [[was]] / [[were]] ဖြစ်သည်။ did မလိုပါ − [[Were]] you there?"
+    ],
+    "en": [
+     "Use the past simple for finished actions in the past: yesterday, last night, on Monday.",
+     "Regular verbs: add [[-ed]]. clean → clean[[ed]]. It is the same for I, you, he, she, we and they.",
+     "A time word like yesterday is not enough. The verb itself must change.",
+     "Many common verbs are irregular: go → [[went]], buy → [[bought]], see → [[saw]]. Learn them one by one.",
+     "Negative: [[didn't]] + basic verb (no -ed). Question: [[Did]] + subject + basic verb.",
+     "The past of am / is / are is [[was]] / [[were]]. No did: [[Were]] you there?"
+    ],
+    "es": [
+     "Usa el past simple para acciones terminadas en el pasado: yesterday, last night, on Monday.",
+     "Verbos regulares: añade [[-ed]]. clean → clean[[ed]]. Es igual para I, you, he, she, we y they.",
+     "En español cada persona cambia (fui, fue, fuimos). En inglés hay una sola forma para todos: I went, she went, we went.",
+     "Muchos verbos comunes son irregulares: go → [[went]], buy → [[bought]], see → [[saw]]. Se aprenden uno por uno.",
+     "Negación: [[didn't]] + verbo base (sin -ed). Pregunta: [[Did]] + sujeto + verbo base.",
+     "El pasado de am / is / are es [[was]] / [[were]]. Sin did: [[Were]] you there?"
+    ],
+    "hi": [
+     "भूतकाल में पूरे हो चुके कामों के लिए past simple का प्रयोग करें: yesterday, last night, on Monday.",
+     "नियमित क्रियाओं में [[-ed]] जोड़ें। clean → clean[[ed]]. I, you, he, she, we, they सबके लिए एक ही रूप।",
+     "हिंदी में क्रिया लिंग और वचन से बदलती है (गया, गई, गए)। अंग्रेज़ी में सबके लिए एक ही रूप है: I went, she went, they went.",
+     "कई आम क्रियाएँ अनियमित हैं: go → [[went]], buy → [[bought]], see → [[saw]]. इन्हें एक-एक करके याद करें।",
+     "नकारात्मक: [[didn't]] + क्रिया का मूल रूप (बिना -ed)। प्रश्न: [[Did]] + कर्ता + क्रिया का मूल रूप।",
+     "am / is / are का भूतकाल [[was]] / [[were]] है। यहाँ did नहीं लगता: [[Were]] you there?"
+    ],
+    "vi": [
+     "Dùng thì quá khứ đơn cho hành động đã kết thúc trong quá khứ: yesterday, last night, on Monday.",
+     "Động từ có quy tắc: thêm [[-ed]]. clean → clean[[ed]]. Giống nhau cho I, you, he, she, we và they.",
+     "Tiếng Việt dùng 'đã' hoặc 'hôm qua'. Tiếng Anh phải đổi dạng động từ. Có yesterday thôi thì chưa đủ.",
+     "Nhiều động từ thông dụng là bất quy tắc: go → [[went]], buy → [[bought]], see → [[saw]]. Phải học thuộc từng từ.",
+     "Phủ định: [[didn't]] + động từ nguyên mẫu (không có -ed). Câu hỏi: [[Did]] + chủ ngữ + động từ nguyên mẫu.",
+     "Quá khứ của am / is / are là [[was]] / [[were]]. Không dùng did: [[Were]] you there?"
+    ]
+   },
+   "tables": [
+    {
+     "title": "Positive",
+     "rows": [
+      [
+       "I / you / he / she / we / they",
+       "clean[[ed]] · [[went]]"
+      ]
+     ]
+    },
+    {
+     "title": "Negative",
+     "rows": [
+      [
+       "I / you / he / she / we / they",
+       "[[didn't]] clean · [[didn't]] go"
+      ]
+     ]
+    },
+    {
+     "title": "Question",
+     "rows": [
+      [
+       "[[Did]] I / you / he / she / we / they",
+       "clean? · go?"
+      ]
+     ]
+    },
+    {
+     "title": "was / were",
+     "rows": [
+      [
+       "I / he / she / it",
+       "[[was]] · [[wasn't]]"
+      ],
+      [
+       "you / we / they",
+       "[[were]] · [[weren't]]"
+      ]
+     ]
+    },
+    {
+     "title": "Irregular verbs",
+     "rows": [
+      [
+       "go → [[went]]",
+       "buy → [[bought]]"
+      ],
+      [
+       "see → [[saw]]",
+       "forget → [[forgot]]"
+      ],
+      [
+       "find → [[found]]",
+       "lose → [[lost]]"
+      ],
+      [
+       "have → [[had]]",
+       "eat → [[ate]]"
+      ]
+     ]
+    }
+   ]
+  },
+  "sounds": {
+   "intro": {
+    "my": "[[-ed]] ကို အသံသုံးမျိုး ထွက်သည်။ t သို့မဟုတ် d နောက်တွင်သာ ဝဏ္ဏအသစ် ဖြစ်သည် (want-ed)။ နှိပ်၍ နားထောင်ပါ။ အဆုံးသံကို မဖြုတ်ပါနှင့်။",
+    "en": "The [[-ed]] ending has three sounds. It is a new syllable only after t or d: want-ed. Tap to listen, and do not drop the ending.",
+    "es": "La terminación [[-ed]] tiene tres sonidos. Solo es una sílaba nueva después de t o d: want-ed. Toca para escuchar y no te comas el final.",
+    "hi": "[[-ed]] की तीन ध्वनियाँ होती हैं। सिर्फ़ t या d के बाद यह नया अक्षर बनता है: want-ed. सुनने के लिए टैप करें, और अंत की ध्वनि न छोड़ें।",
+    "vi": "Đuôi [[-ed]] có ba cách đọc. Chỉ sau t hoặc d mới thành một âm tiết mới: want-ed. Chạm để nghe, và đừng bỏ âm cuối."
+   },
+   "items": [
+    {
+     "word": "washed",
+     "ipa": "/t/"
+    },
+    {
+     "word": "cooked",
+     "ipa": "/t/"
+    },
+    {
+     "word": "cleaned",
+     "ipa": "/d/"
+    },
+    {
+     "word": "played",
+     "ipa": "/d/"
+    },
+    {
+     "word": "wanted",
+     "ipa": "/ɪd/"
+    },
+    {
+     "word": "needed",
+     "ipa": "/ɪd/"
+    }
+   ]
+  },
+  "mistakes": [
+   {
+    "langs": [
+     "es"
+    ],
+    "wrong": "Went to the shop.",
+    "right": "[[I]] went to the shop.",
+    "note": {
+     "es": "En inglés el sujeto siempre se dice."
+    }
+   },
+   {
+    "langs": [
+     "hi"
+    ],
+    "wrong": "I had gone to the market yesterday.",
+    "right": "I [[went]] to the market yesterday.",
+    "note": {
+     "hi": "कल की बात के लिए past simple; had gone नहीं।"
+    }
+   },
+   {
+    "langs": [
+     "vi"
+    ],
+    "wrong": "Yesterday I already eat.",
+    "right": "Yesterday I [[ate]].",
+    "note": {
+     "vi": "Không dùng already thay cho thì quá khứ. Phải đổi động từ: eat → ate."
+    }
+   },
+   {
+    "wrong": "I clean the kitchen yesterday.",
+    "right": "I clean[[ed]] the kitchen yesterday.",
+    "note": {
+     "my": "yesterday ပါလျှင် ကြိယာတွင် -ed လိုသည်။",
+     "en": "With yesterday, the verb needs -ed.",
+     "es": "Con yesterday, el verbo necesita -ed.",
+     "hi": "yesterday के साथ क्रिया में -ed चाहिए।",
+     "vi": "Có yesterday thì động từ cần -ed."
+    }
+   },
+   {
+    "wrong": "He goed to the shop.",
+    "right": "He [[went]] to the shop.",
+    "note": {
+     "my": "go သည် ပုံမမှန်ကြိယာ − went။",
+     "en": "go is irregular: went.",
+     "es": "go es irregular: went.",
+     "hi": "go अनियमित है: went.",
+     "vi": "go là động từ bất quy tắc: went."
+    }
+   },
+   {
+    "wrong": "I didn't went.",
+    "right": "I didn't [[go]].",
+    "note": {
+     "my": "didn't နောက်တွင် ကြိယာ မူရင်းပုံစံကို သုံးပါ။",
+     "en": "After didn't, use the basic verb.",
+     "es": "Después de didn't, verbo base.",
+     "hi": "didn't के बाद क्रिया का मूल रूप।",
+     "vi": "Sau didn't, dùng động từ nguyên mẫu."
+    }
+   },
+   {
+    "wrong": "Did you lost your keys?",
+    "right": "Did you [[lose]] your keys?",
+    "note": {
+     "my": "Did နောက်တွင် ကြိယာ မူရင်းပုံစံကို သုံးပါ။",
+     "en": "After Did, use the basic verb.",
+     "es": "Después de Did, verbo base.",
+     "hi": "Did के बाद क्रिया का मूल रूप।",
+     "vi": "Sau Did, dùng động từ nguyên mẫu."
+    }
+   },
+   {
+    "wrong": "They was at home.",
+    "right": "They [[were]] at home.",
+    "note": {
+     "my": "you / we / they နှင့် were ကို သုံးပါ။",
+     "en": "Use were with you / we / they.",
+     "es": "Con you / we / they se usa were.",
+     "hi": "you / we / they के साथ were लगाएँ।",
+     "vi": "Với you / we / they, dùng were."
+    }
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "items": [
+     {
+      "s": "Emma ___ the kitchen yesterday.",
+      "options": [
+       "clean",
+       "cleaned",
+       "cleaning"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "Lucas ___ to the shop.",
+      "options": [
+       "goed",
+       "went",
+       "go"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "He didn't ___ the plant.",
+      "options": [
+       "water",
+       "watered",
+       "waters"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "___ you lose your keys?",
+      "options": [
+       "Do",
+       "Did",
+       "Were"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "They ___ in my hand.",
+      "options": [
+       "was",
+       "were",
+       "did"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "I ___ the milk.",
+      "options": [
+       "forget",
+       "forgot",
+       "forgetted"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "sort",
+    "prompt": {
+     "my": "ပုံမှန် (-ed) လား၊ ပုံမမှန်လား",
+     "en": "Regular (-ed) or irregular?",
+     "es": "¿Regular (-ed) o irregular?",
+     "hi": "नियमित (-ed) या अनियमित?",
+     "vi": "Có quy tắc (-ed) hay bất quy tắc?"
+    },
+    "labels": [
+     "-ed",
+     "irregular"
+    ],
+    "items": [
+     {
+      "s": "clean",
+      "answer": 0
+     },
+     {
+      "s": "go",
+      "answer": 1
+     },
+     {
+      "s": "wash",
+      "answer": 0
+     },
+     {
+      "s": "buy",
+      "answer": 1
+     },
+     {
+      "s": "see",
+      "answer": 1
+     },
+     {
+      "s": "cook",
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "items": [
+     {
+      "s": "Emma ___ (wash) the floor.",
+      "answers": [
+       "washed"
+      ]
+     },
+     {
+      "s": "Lucas ___ (buy) ice cream.",
+      "answers": [
+       "bought"
+      ]
+     },
+     {
+      "s": "Emma ___ (see) the chocolate.",
+      "answers": [
+       "saw"
+      ]
+     },
+     {
+      "s": "I ___ (not / hear) you.",
+      "answers": [
+       "didn't hear",
+       "did not hear"
+      ]
+     },
+     {
+      "s": "Where ___ (be) you last night?",
+      "answers": [
+       "were"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "fix",
+    "items": [
+     {
+      "s": "I didn't touched it.",
+      "answers": [
+       "I didn't touch it.",
+       "I did not touch it."
+      ]
+     },
+     {
+      "s": "Lucas forgetted the milk.",
+      "answers": [
+       "Lucas forgot the milk."
+      ]
+     },
+     {
+      "s": "Did you forgot them?",
+      "answers": [
+       "Did you forget them?"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "hear",
+    "items": [
+     {
+      "say": "cleaned",
+      "options": [
+       "clean",
+       "cleaned"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "wash",
+      "options": [
+       "wash",
+       "washed"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "cooked",
+      "options": [
+       "cook",
+       "cooked"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "wanted",
+      "options": [
+       "want",
+       "wanted"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "help",
+      "options": [
+       "help",
+       "helped"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "speak": [
+   "I [[cleaned]] the kitchen.",
+   "I [[washed]] the floor.",
+   "I [[didn't]] touch it.",
+   "They [[were]] in my hand."
+  ],
+  "quiz": [
+   {
+    "s": "Yesterday Emma ___ dinner.",
+    "options": [
+     "cook",
+     "cooks",
+     "cooked"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "Lucas ___ chocolate and chips.",
+    "options": [
+     "buyed",
+     "bought",
+     "buy"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "He ___ the milk.",
+    "options": [
+     "forgot",
+     "forget",
+     "forgets"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I didn't ___ it.",
+    "options": [
+     "touched",
+     "touch",
+     "touching"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "___ you water the plant?",
+    "options": [
+     "Did",
+     "Do",
+     "Was"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "Where ___ you last night?",
+    "options": [
+     "was",
+     "did",
+     "were"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "I ___ at the door for an hour.",
+    "options": [
+     "were",
+     "was",
+     "did"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "She ___ him three times.",
+    "options": [
+     "asks",
+     "ask",
+     "asked"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,875 @@
+{
+ "code": "G7",
+ "title": "Ever and Never",
+ "subtitle": "Things you have done in your life",
+ "level": "a2",
+ "topic": "Grammar chapters",
+ "type": "game",
+ "order": 7,
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "intro": "Lucas has never eaten snails, has been to Japan twice (in a way), and has just cooked for the first time. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+ "aud_dir": "eng/grammar/g007_ever_never/",
+ "aud_ext": "mp3?v=2611280900",
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "related": [
+  "eng/grammar/present_perfect"
+ ],
+ "clips": [
+  "Have you ever eaten snails?",
+  "No. I have never eaten snails.",
+  "Have you ever tried?",
+  "I have never wanted to try.",
+  "You have just eaten one. It was in the soup.",
+  "Have you ever been to Japan?",
+  "Yes. I have been to Japan twice.",
+  "Really? When?",
+  "I have been to the Japanese restaurant twice.",
+  "That is not Japan.",
+  "I have never been to the real one.",
+  "You have had four coffees today.",
+  "Three.",
+  "I have counted. Four.",
+  "I haven't slept this week.",
+  "Why?",
+  "I have had too much coffee.",
+  "I have made dinner.",
+  "You? You have never cooked before.",
+  "This is the first time I have cooked.",
+  "I can smell it.",
+  "It is also the first time I have used the fire extinguisher.",
+  "I've been",
+  "he's never cooked",
+  "have you ever",
+  "I've never eaten",
+  "I have never been to Japan.",
+  "I have been there twice.",
+  "This is the first time I have cooked."
+ ],
+ "clip_who": [
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ "chapter": {
+  "langs": [
+   "my",
+   "en",
+   "es",
+   "hi",
+   "vi"
+  ],
+  "subtitle": {
+   "my": "ဘဝမှာ လုပ်ဖူးသော အရာများ",
+   "en": "Things you have done in your life",
+   "es": "Cosas que has hecho en tu vida",
+   "hi": "जो आपने जीवन में किया है",
+   "vi": "Những việc bạn đã từng làm"
+  },
+  "scenes": [
+   {
+    "title": "The Snails",
+    "image_note": "Restaurant table. Lucas with an empty soup bowl, spoon in the air, alarmed; Emma calmly holding a menu.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[ever eaten]] snails?",
+      "tr": {
+       "my": "ခရု စားဖူးလား။",
+       "es": "¿Alguna vez has comido caracoles?",
+       "hi": "क्या तुमने कभी घोंघे खाए हैं?",
+       "vi": "Anh đã bao giờ ăn ốc sên chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "No. I [[have never eaten]] snails.",
+      "tr": {
+       "my": "ဟင့်အင်း။ ခရု တစ်ခါမှ မစားဖူးဘူး။",
+       "es": "No. Nunca he comido caracoles.",
+       "hi": "नहीं। मैंने कभी घोंघे नहीं खाए।",
+       "vi": "Chưa. Anh chưa bao giờ ăn ốc sên."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[ever tried]]?",
+      "tr": {
+       "my": "စမ်းစားကြည့်ဖူးလား။",
+       "es": "¿Alguna vez los has probado?",
+       "hi": "कभी चखकर देखा है?",
+       "vi": "Anh đã bao giờ thử chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have never wanted]] to try.",
+      "tr": {
+       "my": "စမ်းချင်စိတ်တောင် တစ်ခါမှ မရှိဖူးဘူး။",
+       "es": "Nunca he querido probarlos.",
+       "hi": "मैंने कभी चखना चाहा ही नहीं।",
+       "vi": "Anh chưa bao giờ muốn thử."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You [[have just eaten]] one. It was in the soup.",
+      "tr": {
+       "my": "ရှင် အခုလေးတင် တစ်ကောင် စားလိုက်ပြီ။ ဟင်းချိုထဲမှာ ပါတာ။",
+       "es": "Te acabas de comer uno. Estaba en la sopa.",
+       "hi": "तुमने अभी-अभी एक खाया है। वह सूप में था।",
+       "vi": "Anh vừa ăn một con đấy. Nó ở trong súp."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Japan",
+    "image_note": "Street outside a small Japanese restaurant with a red lantern. Lucas pointing at it proudly; Emma unimpressed.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[ever been]] to Japan?",
+      "tr": {
+       "my": "ဂျပန် ရောက်ဖူးလား။",
+       "es": "¿Alguna vez has estado en Japón?",
+       "hi": "क्या तुम कभी जापान गए हो?",
+       "vi": "Anh đã bao giờ đến Nhật chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Yes. I [[have been]] to Japan twice.",
+      "tr": {
+       "my": "ရောက်ဖူးတယ်။ နှစ်ခါ ရောက်ဖူးတယ်။",
+       "es": "Sí. He estado en Japón dos veces.",
+       "hi": "हाँ। मैं दो बार जापान गया हूँ।",
+       "vi": "Rồi. Anh đã đến Nhật hai lần."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Really? When?",
+      "tr": {
+       "my": "တကယ်လား။ ဘယ်တုန်းကလဲ။",
+       "es": "¿En serio? ¿Cuándo?",
+       "hi": "सच में? कब?",
+       "vi": "Thật à? Khi nào?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have been]] to the Japanese restaurant twice.",
+      "tr": {
+       "my": "ဂျပန်စားသောက်ဆိုင်ကို နှစ်ခါ ရောက်ဖူးတာ။",
+       "es": "He estado dos veces en el restaurante japonés.",
+       "hi": "मैं दो बार जापानी रेस्तराँ गया हूँ।",
+       "vi": "Anh đã đến nhà hàng Nhật hai lần."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "That is not Japan.",
+      "tr": {
+       "my": "အဲဒါ ဂျပန် မဟုတ်ဘူး။",
+       "es": "Eso no es Japón.",
+       "hi": "वह जापान नहीं है।",
+       "vi": "Đó đâu phải là Nhật."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have never been]] to the real one.",
+      "tr": {
+       "my": "တကယ့်ဂျပန်ကိုတော့ တစ်ခါမှ မရောက်ဖူးဘူး။",
+       "es": "Nunca he estado en el de verdad.",
+       "hi": "असली वाले में मैं कभी नहीं गया।",
+       "vi": "Nhật thật thì anh chưa bao giờ đến."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Coffee",
+    "image_note": "Desk with four empty coffee cups in a row. Lucas wide-eyed and jittery; Emma counting the cups with one finger.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "You [[have had]] four coffees today.",
+      "tr": {
+       "my": "ရှင် ဒီနေ့ ကော်ဖီ လေးခွက် သောက်ပြီးပြီ။",
+       "es": "Hoy te has tomado cuatro cafés.",
+       "hi": "तुमने आज चार कॉफ़ी पी ली हैं।",
+       "vi": "Hôm nay anh đã uống bốn ly cà phê rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Three.",
+      "tr": {
+       "my": "သုံးခွက်။",
+       "es": "Tres.",
+       "hi": "तीन।",
+       "vi": "Ba."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I [[have counted]]. Four.",
+      "tr": {
+       "my": "ကျွန်မ ရေထားတယ်။ လေးခွက်။",
+       "es": "Los he contado. Cuatro.",
+       "hi": "मैंने गिनी हैं। चार।",
+       "vi": "Em đếm rồi. Bốn."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[haven't slept]] this week.",
+      "tr": {
+       "my": "ဒီတစ်ပတ်လုံး ကျွန်တော် မအိပ်ရသေးဘူး။",
+       "es": "No he dormido esta semana.",
+       "hi": "मैं इस हफ़्ते सोया नहीं हूँ।",
+       "vi": "Cả tuần nay anh chưa ngủ."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Why?",
+      "tr": {
+       "my": "ဘာလို့လဲ။",
+       "es": "¿Por qué?",
+       "hi": "क्यों?",
+       "vi": "Tại sao?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have had]] too much coffee.",
+      "tr": {
+       "my": "ကော်ဖီ အများကြီး သောက်ထားလို့။",
+       "es": "He tomado demasiado café.",
+       "hi": "मैंने बहुत ज़्यादा कॉफ़ी पी ली है।",
+       "vi": "Anh uống quá nhiều cà phê."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Dinner",
+    "image_note": "Smoky kitchen. Lucas in an apron holding a fire extinguisher, proud; a blackened pan on the stove; Emma in the doorway waving smoke away.",
+    "lines": [
+     {
+      "who": "Lucas",
+      "text": "I [[have made]] dinner.",
+      "tr": {
+       "my": "ကျွန်တော် ညစာ ချက်ပြီးပြီ။",
+       "es": "He preparado la cena.",
+       "hi": "मैंने रात का खाना बनाया है।",
+       "vi": "Anh nấu bữa tối rồi."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You? You [[have never cooked]] before.",
+      "tr": {
+       "my": "ရှင်လား။ ရှင် အရင်က တစ်ခါမှ မချက်ဖူးဘူး။",
+       "es": "¿Tú? Tú nunca has cocinado antes.",
+       "hi": "तुमने? तुमने पहले कभी खाना नहीं बनाया।",
+       "vi": "Anh á? Trước giờ anh chưa bao giờ nấu ăn."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "This is the first time I [[have cooked]].",
+      "tr": {
+       "my": "ဒါ ကျွန်တော် ပထမဆုံးအကြိမ် ချက်ဖူးတာ။",
+       "es": "Es la primera vez que cocino.",
+       "hi": "मैंने पहली बार खाना बनाया है।",
+       "vi": "Đây là lần đầu tiên anh nấu ăn."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I can smell it.",
+      "tr": {
+       "my": "အနံ့ ရတယ်။",
+       "es": "Ya lo huelo.",
+       "hi": "महक आ रही है।",
+       "vi": "Em ngửi thấy rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "It is also the first time I [[have used]] the fire extinguisher.",
+      "tr": {
+       "my": "မီးသတ်ဆေးဘူးကိုလည်း ပထမဆုံးအကြိမ် သုံးဖူးတာ။",
+       "es": "También es la primera vez que uso el extintor.",
+       "hi": "और मैंने पहली बार आग बुझाने वाला यंत्र भी इस्तेमाल किया है।",
+       "vi": "Đây cũng là lần đầu tiên anh dùng bình chữa cháy."
+      }
+     }
+    ]
+   }
+  ],
+  "notice": [
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ တွင် ever ၏ အဓိပ္ပာယ်က ဘာလဲ။ ဘယ်နေရာမှာ ထားသလဲ။",
+     "en": "Scene 1: what does ever mean, and where does it go?",
+     "es": "Escena 1: ¿qué significa ever y dónde va?",
+     "hi": "दृश्य 1: ever का क्या मतलब है, और वह कहाँ आता है?",
+     "vi": "Cảnh 1: ever nghĩa là gì và đứng ở đâu?"
+    },
+    "a": {
+     "my": "[[ever]] = ဘဝတစ်လျှောက် တစ်ခါတလေ ('ဖူး')။ မေးခွန်းတွင် ကြိယာ၏ ရှေ့၌ ထားသည်။",
+     "en": "[[ever]] = at any time in your life. It goes before the verb, in questions.",
+     "es": "[[ever]] = alguna vez en la vida. Va antes del verbo, en preguntas.",
+     "hi": "[[ever]] = जीवन में कभी भी। यह प्रश्न में क्रिया से पहले आता है।",
+     "vi": "[[ever]] = đã bao giờ, đã từng. Nó đứng trước động từ, trong câu hỏi."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ တွင် never နှင့်အတူ not ပါသလား။",
+     "en": "Scene 1: is there a not with never?",
+     "es": "Escena 1: ¿hay un not con never?",
+     "hi": "दृश्य 1: क्या never के साथ not है?",
+     "vi": "Cảnh 1: đi với never có not không?"
+    },
+    "a": {
+     "my": "မပါပါ။ [[never]] ကိုယ်တိုင်က 'တစ်ခါမှ မ' ဟု အဓိပ္ပာယ်ရသည် − I have never eaten။",
+     "en": "No. [[never]] already means not: I have never eaten.",
+     "es": "No. [[never]] ya significa no: I have never eaten.",
+     "hi": "नहीं। [[never]] का मतलब ही 'कभी नहीं' है: I have never eaten.",
+     "vi": "Không. [[never]] đã có nghĩa là không: I have never eaten."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၂ − I have been to Japan။ အခု သူ ဂျပန်မှာ ရှိသလား။",
+     "en": "Scene 2: I have been to Japan. Is he in Japan now?",
+     "es": "Escena 2: I have been to Japan. ¿Está en Japón ahora?",
+     "hi": "दृश्य 2: I have been to Japan. क्या वह अभी जापान में है?",
+     "vi": "Cảnh 2: I have been to Japan. Bây giờ anh ấy có ở Nhật không?"
+    },
+    "a": {
+     "my": "မရှိပါ။ [[been to]] = သွားပြီး ပြန်လာပြီ။",
+     "en": "No. [[been to]] = he went there and came back.",
+     "es": "No. [[been to]] = fue y regresó.",
+     "hi": "नहीं। [[been to]] = वह गया और लौट आया।",
+     "vi": "Không. [[been to]] = đã đến đó và đã về."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၃ − today၊ this week။ ပြီးဆုံးသွားပြီလား။",
+     "en": "Scene 3: today, this week. Are they finished?",
+     "es": "Escena 3: today, this week. ¿Ya terminaron?",
+     "hi": "दृश्य 3: today, this week. क्या ये ख़त्म हो गए हैं?",
+     "vi": "Cảnh 3: today, this week. Chúng đã kết thúc chưa?"
+    },
+    "a": {
+     "my": "မပြီးသေးပါ။ နေ့ မကုန်သေးသောကြောင့် I [[have had]] four coffees today ဟု ပြောသည်။",
+     "en": "No. The day is not over, so we say I [[have had]] four coffees today.",
+     "es": "No. El día no ha terminado, por eso se dice I [[have had]] four coffees today.",
+     "hi": "नहीं। दिन अभी बाक़ी है, इसलिए I [[have had]] four coffees today कहते हैं।",
+     "vi": "Chưa. Ngày chưa hết, nên nói I [[have had]] four coffees today."
+    }
+   }
+  ],
+  "rule": {
+   "points": {
+    "my": [
+     "မွေးကတည်းက အခုထိ ဘဝအတွေ့အကြုံအတွက် Present Perfect ကို သုံးသည်။ ဘယ်အချိန်ကဟု မပြောပါ။",
+     "[[ever]] = တစ်ခါတလေ ('ဖူး')။ မေးခွန်းတွင် သုံးသည် − Have you [[ever]] eaten snails? (ခရု စားဖူးလား)",
+     "[[never]] = တစ်ခါမှ မ...ဖူး။ not ထပ်မထည့်ရ − I have [[never]] eaten snails။",
+     "မြန်မာလို 'ဖူး' နှင့် ဆင်တူသည်။ အကြိမ်ရေကို once, twice, three times ဖြင့် ပြောသည် − I have been there [[twice]]။",
+     "[[been to]] = သွားပြီး ပြန်လာပြီ − I have [[been to]] Japan (ဂျပန် ရောက်ဖူးတယ်)။",
+     "မပြီးသေးသော အချိန်များဖြစ်သည့် [[today]], [[this week]], [[this year]] နှင့်လည်း သုံးသည်။ the first time နောက်တွင်လည်း သုံးသည် − This is the first time I [[have cooked]]။"
+    ],
+    "en": [
+     "Use the present perfect for your life until now. We do not say when.",
+     "[[ever]] = at any time. Use it in questions: Have you [[ever]] eaten snails?",
+     "[[never]] = not at any time. No second not: I have [[never]] eaten snails.",
+     "Say how many times with once, twice, three times: I have been there [[twice]].",
+     "[[been to]] = went there and came back: I have [[been to]] Japan.",
+     "Use it with [[today]], [[this week]], [[this year]] when the time is not finished, and after the first time: This is the first time I [[have cooked]]."
+    ],
+    "es": [
+     "Usa el present perfect para tu vida hasta ahora. No se dice cuándo.",
+     "[[ever]] = alguna vez. Se usa en preguntas: Have you [[ever]] eaten snails?",
+     "[[never]] = nunca. Sin un segundo not: I have [[never]] eaten snails (no 'I haven't never').",
+     "Di cuántas veces con once, twice, three times: I have been there [[twice]].",
+     "[[been to]] = fue y regresó: I have [[been to]] Japan.",
+     "Se usa con [[today]], [[this week]], [[this year]] cuando el tiempo no ha terminado, y después de the first time: This is the first time I [[have cooked]]."
+    ],
+    "hi": [
+     "अब तक के जीवन के अनुभव के लिए present perfect का प्रयोग करें। कब हुआ, यह नहीं बताते।",
+     "[[ever]] = कभी। इसे प्रश्न में लगाएँ: Have you [[ever]] eaten snails? (क्या तुमने कभी घोंघे खाए हैं?)",
+     "[[never]] = कभी नहीं। दूसरा not नहीं लगता: I have [[never]] eaten snails.",
+     "कितनी बार, यह once, twice, three times से बताएँ: I have been there [[twice]].",
+     "[[been to]] = गए और लौट आए: I have [[been to]] Japan. gone to का मतलब है अभी वहीं हैं।",
+     "जो समय अभी ख़त्म नहीं हुआ, उसके साथ भी लगाएँ: [[today]], [[this week]], [[this year]]. और the first time के बाद: This is the first time I [[have cooked]]."
+    ],
+    "vi": [
+     "Dùng thì hiện tại hoàn thành cho trải nghiệm từ trước đến nay. Không nói thời điểm.",
+     "[[ever]] = đã bao giờ. Dùng trong câu hỏi: Have you [[ever]] eaten snails? (Bạn đã bao giờ ăn ốc sên chưa?)",
+     "[[never]] = chưa bao giờ. Không thêm not: I have [[never]] eaten snails.",
+     "Nói số lần bằng once, twice, three times: I have been there [[twice]].",
+     "[[been to]] = đã đến và đã về: I have [[been to]] Japan.",
+     "Dùng với [[today]], [[this week]], [[this year]] khi thời gian chưa kết thúc, và sau the first time: This is the first time I [[have cooked]]."
+    ]
+   },
+   "tables": [
+    {
+     "title": "Ever and never",
+     "rows": [
+      [
+       "[[Have]] you [[ever]] been to Japan?",
+       "Yes, I [[have]]. / No, I [[haven't]]."
+      ],
+      [
+       "I have [[never]] eaten snails.",
+       "She has [[never]] cooked."
+      ]
+     ]
+    },
+    {
+     "title": "How many times",
+     "rows": [
+      [
+       "once · twice · three times",
+       "I have been there [[twice]]."
+      ]
+     ]
+    },
+    {
+     "title": "Compare",
+     "rows": [
+      [
+       "I [[have been]] to Japan. (in my life)",
+       "I [[went]] to Japan in 2020. (we say when)"
+      ]
+     ]
+    }
+   ]
+  },
+  "mistakes": [
+   {
+    "langs": [
+     "my"
+    ],
+    "wrong": "I never go to Japan.",
+    "right": "I [[have never been]] to Japan.",
+    "note": {
+     "my": "ဘဝအတွေ့အကြုံအတွက် have never + past participle ကို သုံးပါ။"
+    }
+   },
+   {
+    "langs": [
+     "vi"
+    ],
+    "wrong": "I have ever been to Japan.",
+    "right": "I [[have been]] to Japan.",
+    "note": {
+     "vi": "Không dùng ever trong câu khẳng định. ever dùng cho câu hỏi."
+    }
+   },
+   {
+    "langs": [
+     "hi"
+    ],
+    "wrong": "I have gone to Japan twice.",
+    "right": "I have [[been]] to Japan twice.",
+    "note": {
+     "hi": "जाकर लौट आए हों तो been to; gone to का मतलब है अभी वहीं हैं।"
+    }
+   },
+   {
+    "langs": [
+     "es"
+    ],
+    "wrong": "I never have eaten snails.",
+    "right": "I have [[never]] eaten snails.",
+    "note": {
+     "es": "never va entre have y el verbo."
+    }
+   },
+   {
+    "wrong": "Have you ever eat snails?",
+    "right": "Have you ever [[eaten]] snails?",
+    "note": {
+     "my": "have နောက်တွင် past participle ကို သုံးပါ။",
+     "en": "After have, use the past participle.",
+     "es": "Después de have va el participio.",
+     "hi": "have के बाद past participle लगाएँ।",
+     "vi": "Sau have, dùng quá khứ phân từ."
+    }
+   },
+   {
+    "wrong": "I haven't never been to Japan.",
+    "right": "I have [[never]] been to Japan.",
+    "note": {
+     "my": "never ကိုယ်တိုင်က အငြင်းဖြစ်သည်။ not ထပ်မထည့်ရ။",
+     "en": "never already means not. No second not.",
+     "es": "never ya significa no. Sin segundo not.",
+     "hi": "never का मतलब ही 'नहीं' है। दूसरा not नहीं।",
+     "vi": "never đã là phủ định. Không thêm not."
+    }
+   },
+   {
+    "wrong": "I have been to Japan in 2020.",
+    "right": "I [[went]] to Japan in 2020.",
+    "note": {
+     "my": "ဘယ်အချိန်ကဟု ပြောလျှင် Past Simple ကို သုံးပါ။",
+     "en": "If you say when, use the past simple.",
+     "es": "Si dices cuándo, usa el past simple.",
+     "hi": "समय बताएँ तो past simple लगाएँ।",
+     "vi": "Nếu nói thời điểm, dùng quá khứ đơn."
+    }
+   },
+   {
+    "wrong": "Did you ever been to Japan?",
+    "right": "[[Have]] you ever been to Japan?",
+    "note": {
+     "my": "ever been နှင့် Did မဟုတ်ဘဲ Have ကို သုံးပါ။",
+     "en": "Use Have, not Did, with ever been.",
+     "es": "Con ever been se usa Have, no Did.",
+     "hi": "ever been के साथ Did नहीं, Have लगाएँ।",
+     "vi": "Với ever been, dùng Have, không dùng Did."
+    }
+   },
+   {
+    "wrong": "This is the first time I cook.",
+    "right": "This is the first time I [[have cooked]].",
+    "note": {
+     "my": "the first time နောက်တွင် Present Perfect ကို သုံးပါ။",
+     "en": "After the first time, use the present perfect.",
+     "es": "Después de the first time va el present perfect.",
+     "hi": "the first time के बाद present perfect लगाएँ।",
+     "vi": "Sau the first time, dùng hiện tại hoàn thành."
+    }
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "items": [
+     {
+      "s": "Have you ___ eaten snails?",
+      "options": [
+       "never",
+       "ever",
+       "yet"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "I have ___ been to Japan.",
+      "options": [
+       "never",
+       "ever",
+       "not never"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "I have been to the restaurant ___.",
+      "options": [
+       "two",
+       "twice",
+       "second"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "You have ___ four coffees today.",
+      "options": [
+       "have",
+       "has",
+       "had"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "This is the first time I ___ cooked.",
+      "options": [
+       "am",
+       "did",
+       "have"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "I ___ to Japan in 2020.",
+      "options": [
+       "have been",
+       "went",
+       "have gone"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "sort",
+    "prompt": {
+     "my": "Present Perfect လား၊ Past Simple လား",
+     "en": "Present perfect or past simple?",
+     "es": "¿Present perfect o past simple?",
+     "hi": "Present perfect या past simple?",
+     "vi": "Hiện tại hoàn thành hay quá khứ đơn?"
+    },
+    "labels": [
+     "have / has + verb",
+     "past simple"
+    ],
+    "items": [
+     {
+      "s": "in my life",
+      "answer": 0
+     },
+     {
+      "s": "yesterday",
+      "answer": 1
+     },
+     {
+      "s": "today (it is 3 p.m.)",
+      "answer": 0
+     },
+     {
+      "s": "last week",
+      "answer": 1
+     },
+     {
+      "s": "this week",
+      "answer": 0
+     },
+     {
+      "s": "in 2020",
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "prompt": {
+     "my": "have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has + the verb",
+     "es": "Escribe have / has + el verbo",
+     "hi": "have / has + क्रिया लिखें",
+     "vi": "Gõ have / has + động từ"
+    },
+    "items": [
+     {
+      "s": "I ___ (never / eat) snails.",
+      "answers": [
+       "have never eaten",
+       "'ve never eaten"
+      ]
+     },
+     {
+      "s": "___ (you / ever / be) to Japan?",
+      "answers": [
+       "Have you ever been"
+      ]
+     },
+     {
+      "s": "Lucas ___ (have) four coffees today.",
+      "answers": [
+       "has had",
+       "'s had"
+      ]
+     },
+     {
+      "s": "He ___ (never / cook) before.",
+      "answers": [
+       "has never cooked",
+       "'s never cooked"
+      ]
+     },
+     {
+      "s": "We ___ (be) there twice.",
+      "answers": [
+       "have been",
+       "'ve been"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "fix",
+    "items": [
+     {
+      "s": "I haven't never tried.",
+      "answers": [
+       "I have never tried.",
+       "I've never tried.",
+       "I haven't ever tried."
+      ]
+     },
+     {
+      "s": "Have you ever went to Japan?",
+      "answers": [
+       "Have you ever been to Japan?",
+       "Have you ever gone to Japan?"
+      ]
+     },
+     {
+      "s": "I have slept not this week.",
+      "answers": [
+       "I haven't slept this week.",
+       "I have not slept this week."
+      ]
+     }
+    ]
+   },
+   {
+    "type": "hear",
+    "items": [
+     {
+      "say": "I've been",
+      "options": [
+       "I been",
+       "I've been"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "he's never cooked",
+      "options": [
+       "he never cooked",
+       "he's never cooked"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "have you ever",
+      "options": [
+       "have you ever",
+       "you ever"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "I've never eaten",
+      "options": [
+       "I never eat",
+       "I've never eaten"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "speak": [
+   "Have you [[ever]] eaten snails?",
+   "I have [[never]] been to Japan.",
+   "I have been there [[twice]].",
+   "This is the first time I [[have cooked]]."
+  ],
+  "quiz": [
+   {
+    "s": "___ you ever been to Japan?",
+    "options": [
+     "Did",
+     "Have",
+     "Are"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "I have ___ eaten snails. Never!",
+    "options": [
+     "ever",
+     "never",
+     "yet"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "Lucas has ___ to the restaurant twice.",
+    "options": [
+     "been",
+     "be",
+     "went"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I ___ slept this week.",
+    "options": [
+     "didn't",
+     "haven't",
+     "wasn't"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "She has had four coffees ___.",
+    "options": [
+     "yesterday",
+     "today",
+     "last week"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "It is the first time he ___ cooked.",
+    "options": [
+     "has",
+     "have",
+     "did"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I ___ to Japan last year.",
+    "options": [
+     "have been",
+     "went",
+     "have gone"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "Have you ever ___ dinner?",
+    "options": [
+     "make",
+     "made",
+     "making"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

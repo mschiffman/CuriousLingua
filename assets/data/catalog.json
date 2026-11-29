@@ -3750,6 +3750,36 @@
   "quiz": false
  },
  {
+  "id": "eng/grammar/g004_past_simple",
+  "url": "eng/grammar/g004_past_simple.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Past Simple",
+  "clips": 34,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/grammar/g005_past_continuous",
+  "url": "eng/grammar/g005_past_continuous.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Past Continuous",
+  "clips": 31,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/grammar/will",
   "url": "eng/grammar/will.html",
   "course": "eng",
@@ -3765,6 +3795,21 @@
   "quiz": false
  },
  {
+  "id": "eng/grammar/g006_present_perfect",
+  "url": "eng/grammar/g006_present_perfect.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Present Perfect",
+  "clips": 30,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/grammar/past_continuous",
   "url": "eng/grammar/past_continuous.html",
   "course": "eng",
@@ -3775,6 +3820,21 @@
   "type": "grammar",
   "title": "The past continuous",
   "clips": 0,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/grammar/g007_ever_never",
+  "url": "eng/grammar/g007_ever_never.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Ever and Never",
+  "clips": 29,
   "images": 0,
   "audio": "wired",
   "quiz": false

@@ -1,0 +1,913 @@
+{
+ "code": "G6",
+ "title": "Present Perfect",
+ "subtitle": "Just, already, yet: the past that matters now",
+ "level": "a2",
+ "topic": "Grammar chapters",
+ "type": "game",
+ "order": 6,
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "intro": "Lucas has lost his key, has just walked on a wet floor, and has not paid the bill yet. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+ "aud_dir": "eng/grammar/g006_present_perfect/",
+ "aud_ext": "mp3?v=2611280900",
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "related": [
+  "eng/grammar/present_perfect"
+ ],
+ "clips": [
+  "Emma, I have lost my key.",
+  "Again?",
+  "I have looked everywhere.",
+  "Have you looked in the door?",
+  "I have found my key.",
+  "Stop! I have just washed the floor.",
+  "I have just come in.",
+  "I see. You have just made six footprints.",
+  "Seven. I have just counted.",
+  "Have you paid the bill yet?",
+  "No, I haven't paid it yet.",
+  "Have you called your mother yet?",
+  "Not yet.",
+  "Have you done anything today?",
+  "Yes. I have already eaten lunch. Twice.",
+  "Lucas, the cake has gone.",
+  "Has it?",
+  "Somebody has eaten it.",
+  "The cat has been in the kitchen.",
+  "The cat hasn't eaten it. You have chocolate on your face.",
+  "The cat has put it there.",
+  "I've lost",
+  "you've made",
+  "he's eaten",
+  "it's gone",
+  "they found",
+  "I have lost my key.",
+  "I have just washed the floor.",
+  "I haven't paid it yet.",
+  "The cake has gone."
+ ],
+ "clip_who": [
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ "chapter": {
+  "langs": [
+   "my",
+   "en",
+   "es",
+   "hi",
+   "vi"
+  ],
+  "subtitle": {
+   "my": "just, already, yet − အခုအတွက် အရေးပါသော အတိတ်",
+   "en": "Just, already, yet: the past that matters now",
+   "es": "Just, already, yet: el pasado que importa ahora",
+   "hi": "just, already, yet: बीती बात जो अभी मायने रखती है",
+   "vi": "just, already, yet: việc đã qua còn liên quan đến bây giờ"
+  },
+  "scenes": [
+   {
+    "title": "The Key",
+    "image_note": "Hallway. Lucas searching his pockets, a drawer open; Emma pointing calmly at the front door, where a key hangs in the lock.",
+    "lines": [
+     {
+      "who": "Lucas",
+      "text": "Emma, I [[have lost]] my key.",
+      "tr": {
+       "my": "အမ်မာ၊ ကျွန်တော့်သော့ ပျောက်သွားပြီ။",
+       "es": "Emma, he perdido mi llave.",
+       "hi": "एम्मा, मेरी चाबी खो गई है।",
+       "vi": "Emma, anh làm mất chìa khóa rồi."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Again?",
+      "tr": {
+       "my": "ထပ်ပြီးလား။",
+       "es": "¿Otra vez?",
+       "hi": "फिर से?",
+       "vi": "Lại nữa à?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have looked]] everywhere.",
+      "tr": {
+       "my": "နေရာတိုင်း ရှာပြီးပြီ။",
+       "es": "He buscado por todos lados.",
+       "hi": "मैंने हर जगह देख लिया है।",
+       "vi": "Anh tìm khắp nơi rồi."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[looked]] in the door?",
+      "tr": {
+       "my": "တံခါးမှာ ကြည့်ပြီးပြီလား။",
+       "es": "¿Has buscado en la puerta?",
+       "hi": "क्या तुमने दरवाज़े में देखा है?",
+       "vi": "Anh đã xem ở ổ khóa cửa chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have found]] my key.",
+      "tr": {
+       "my": "သော့ တွေ့ပြီ။",
+       "es": "He encontrado mi llave.",
+       "hi": "मुझे चाबी मिल गई है।",
+       "vi": "Anh tìm thấy chìa khóa rồi."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Floor",
+    "image_note": "A shining wet kitchen floor with a line of muddy footprints. Emma with a mop; Lucas frozen mid-step in his shoes.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "Stop! I [[have just washed]] the floor.",
+      "tr": {
+       "my": "ရပ်! ကြမ်းပြင်ကို အခုလေးတင် ဆေးပြီးတာ။",
+       "es": "¡Alto! Acabo de lavar el piso.",
+       "hi": "रुको! मैंने अभी-अभी फ़र्श धोया है।",
+       "vi": "Dừng lại! Em vừa lau sàn xong."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have just come]] in.",
+      "tr": {
+       "my": "ကျွန်တော် အခုလေးတင် ဝင်လာတာ။",
+       "es": "Acabo de entrar.",
+       "hi": "मैं अभी-अभी अंदर आया हूँ।",
+       "vi": "Anh vừa vào xong."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I see. You [[have just made]] six footprints.",
+      "tr": {
+       "my": "တွေ့ပါတယ်။ ရှင် ခြေရာ ခြောက်ခု လုပ်လိုက်ပြီ။",
+       "es": "Ya veo. Acabas de dejar seis huellas.",
+       "hi": "दिख रहा है। तुमने अभी-अभी छह निशान बनाए हैं।",
+       "vi": "Em thấy rồi. Anh vừa in sáu dấu chân."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Seven. I [[have just counted]].",
+      "tr": {
+       "my": "ခုနစ်ခု။ အခုလေးတင် ရေပြီးပြီ။",
+       "es": "Siete. Las acabo de contar.",
+       "hi": "सात। मैंने अभी-अभी गिने हैं।",
+       "vi": "Bảy. Anh vừa đếm xong."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The List",
+    "image_note": "Emma holding a to-do list with nothing ticked; Lucas on the sofa with two empty plates beside him.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[paid]] the bill [[yet]]?",
+      "tr": {
+       "my": "ဘေလ် ပေးပြီးပြီလား။",
+       "es": "¿Ya pagaste el recibo?",
+       "hi": "क्या तुमने बिल भर दिया है?",
+       "vi": "Anh trả hóa đơn chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "No, I [[haven't paid]] it [[yet]].",
+      "tr": {
+       "my": "ဟင့်အင်း၊ မပေးရသေးဘူး။",
+       "es": "No, todavía no lo he pagado.",
+       "hi": "नहीं, अभी तक नहीं भरा।",
+       "vi": "Chưa, anh chưa trả."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[called]] your mother [[yet]]?",
+      "tr": {
+       "my": "အမေ့ဆီ ဖုန်းဆက်ပြီးပြီလား။",
+       "es": "¿Ya le llamaste a tu mamá?",
+       "hi": "क्या तुमने अपनी माँ को फ़ोन किया है?",
+       "vi": "Anh gọi cho mẹ chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Not [[yet]].",
+      "tr": {
+       "my": "မဆက်ရသေးဘူး။",
+       "es": "Todavía no.",
+       "hi": "अभी नहीं।",
+       "vi": "Chưa."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "[[Have]] you [[done]] anything today?",
+      "tr": {
+       "my": "ဒီနေ့ ဘာတစ်ခုမှ လုပ်ပြီးပြီလား။",
+       "es": "¿Has hecho algo hoy?",
+       "hi": "आज तुमने कुछ किया भी है?",
+       "vi": "Hôm nay anh đã làm được gì chưa?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Yes. I [[have already eaten]] lunch. Twice.",
+      "tr": {
+       "my": "လုပ်ပြီးပြီ။ နေ့လယ်စာ စားပြီးပြီ။ နှစ်ခါတောင်။",
+       "es": "Sí. Ya comí. Dos veces.",
+       "hi": "हाँ। मैं दोपहर का खाना खा चुका हूँ। दो बार।",
+       "vi": "Rồi. Anh ăn trưa rồi. Hai lần."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Cake",
+    "image_note": "Kitchen table with an empty cake plate and crumbs. Lucas with chocolate on his face; the cat sitting on a chair, perfectly clean.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "Lucas, the cake [[has gone]].",
+      "tr": {
+       "my": "လူးကပ်စ်၊ ကိတ်မုန့် မရှိတော့ဘူး။",
+       "es": "Lucas, el pastel ha desaparecido.",
+       "hi": "लुकास, केक ग़ायब हो गया है।",
+       "vi": "Lucas, cái bánh biến mất rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "[[Has]] it?",
+      "tr": {
+       "my": "ဟုတ်လား။",
+       "es": "¿Ah, sí?",
+       "hi": "अच्छा?",
+       "vi": "Thế à?"
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Somebody [[has eaten]] it.",
+      "tr": {
+       "my": "တစ်ယောက်ယောက် စားသွားပြီ။",
+       "es": "Alguien se lo ha comido.",
+       "hi": "किसी ने उसे खा लिया है।",
+       "vi": "Có người ăn mất rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "The cat [[has been]] in the kitchen.",
+      "tr": {
+       "my": "ကြောင်က မီးဖိုချောင်ထဲ ရောက်နေခဲ့တယ်။",
+       "es": "La gata ha estado en la cocina.",
+       "hi": "बिल्ली रसोई में आई थी।",
+       "vi": "Con mèo đã vào bếp đấy."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "The cat [[hasn't eaten]] it. You have chocolate on your face.",
+      "tr": {
+       "my": "ကြောင်က မစားပါဘူး။ ရှင့်မျက်နှာမှာ ချောကလက် ပေနေတယ်။",
+       "es": "La gata no se lo ha comido. Tienes chocolate en la cara.",
+       "hi": "बिल्ली ने नहीं खाया। चॉकलेट तुम्हारे चेहरे पर लगी है।",
+       "vi": "Con mèo không ăn. Mặt anh dính sô-cô-la kìa."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "The cat [[has put]] it there.",
+      "tr": {
+       "my": "ကြောင်က လာသုတ်သွားတာ။",
+       "es": "La gata me lo ha puesto ahí.",
+       "hi": "बिल्ली ने वहाँ लगा दी है।",
+       "vi": "Con mèo bôi lên đấy."
+      }
+     }
+    ]
+   }
+  ],
+  "notice": [
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ တွင် ဤကာလကို ဘယ်အပိုင်းနှစ်ပိုင်းဖြင့် ဖွဲ့သလဲ။",
+     "en": "Scene 1: which two parts make this tense?",
+     "es": "Escena 1: ¿qué dos partes forman este tiempo?",
+     "hi": "दृश्य 1: यह काल किन दो हिस्सों से बनता है?",
+     "vi": "Cảnh 1: thì này gồm hai phần nào?"
+    },
+    "a": {
+     "my": "[[have]] / [[has]] + past participle − lost, looked, found။",
+     "en": "[[have]] / [[has]] + past participle: lost, looked, found.",
+     "es": "[[have]] / [[has]] + participio: lost, looked, found.",
+     "hi": "[[have]] / [[has]] + past participle: lost, looked, found.",
+     "vi": "[[have]] / [[has]] + quá khứ phân từ: lost, looked, found."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ − I have lost my key။ အခု သူ့ဆီမှာ သော့ ရှိသလား။",
+     "en": "Scene 1: I have lost my key. Does he have the key now?",
+     "es": "Escena 1: I have lost my key. ¿Tiene la llave ahora?",
+     "hi": "दृश्य 1: I have lost my key. क्या चाबी अभी उसके पास है?",
+     "vi": "Cảnh 1: I have lost my key. Bây giờ anh ấy có chìa khóa không?"
+    },
+    "a": {
+     "my": "မရှိပါ။ Present Perfect သည် [[အခု]] အခြေအနေကို ပြောသည် − သော့ မရှိတော့ပါ။",
+     "en": "No. The present perfect tells us about [[now]]: the key is not here.",
+     "es": "No. El present perfect habla de [[ahora]]: la llave no está.",
+     "hi": "नहीं। present perfect [[अभी]] की बात बताता है: चाबी यहाँ नहीं है।",
+     "vi": "Không. Thì hiện tại hoàn thành nói về [[bây giờ]]: chìa khóa không còn ở đây."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၂ တွင် just ၏ အဓိပ္ပာယ်က ဘာလဲ။ ဘယ်နေရာမှာ ထားသလဲ။",
+     "en": "Scene 2: what does just mean, and where does it go?",
+     "es": "Escena 2: ¿qué significa just y dónde va?",
+     "hi": "दृश्य 2: just का क्या मतलब है, और वह कहाँ आता है?",
+     "vi": "Cảnh 2: just nghĩa là gì và đứng ở đâu?"
+    },
+    "a": {
+     "my": "[[just]] = အခုလေးတင်။ have နှင့် ကြိယာကြားတွင် ထားသည်။",
+     "en": "[[just]] = a very short time ago. It goes between have and the verb.",
+     "es": "[[just]] = hace un momento (acabo de). Va entre have y el verbo.",
+     "hi": "[[just]] = अभी-अभी। यह have और क्रिया के बीच आता है।",
+     "vi": "[[just]] = vừa mới. Nó đứng giữa have và động từ."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၃ တွင် yet ကို ဘယ်နေရာ ထားသလဲ။ already ကိုရော။",
+     "en": "Scene 3: where does yet go? Where does already go?",
+     "es": "Escena 3: ¿dónde va yet? ¿Y already?",
+     "hi": "दृश्य 3: yet कहाँ आता है? और already?",
+     "vi": "Cảnh 3: yet đứng ở đâu? Còn already?"
+    },
+    "a": {
+     "my": "[[yet]] ကို အဆုံးတွင် ထားသည်။ [[already]] ကို have နှင့် ကြိယာကြားတွင် ထားသည်။",
+     "en": "[[yet]] goes at the end. [[already]] goes between have and the verb.",
+     "es": "[[yet]] va al final. [[already]] va entre have y el verbo.",
+     "hi": "[[yet]] अंत में आता है। [[already]] have और क्रिया के बीच आता है।",
+     "vi": "[[yet]] đứng cuối câu. [[already]] đứng giữa have và động từ."
+    }
+   }
+  ],
+  "rule": {
+   "points": {
+    "my": [
+     "အတိတ်က လုပ်ရပ်တစ်ခုသည် အခုအတွက် အရေးပါလျှင် Present Perfect ကို သုံးသည် − I [[have lost]] my key = အခု သော့ မရှိတော့ပါ။",
+     "ပုံစံ − [[have / has]] + past participle။ ပုံမှန်ကြိယာ − -ed (wash[[ed]])။ ပုံမမှန် − lost, found, eaten, gone, done။",
+     "မြန်မာလို 'ပြီ' နှင့် ဆင်တူသည် (စားပြီးပြီ = I have eaten)။ ဘယ်အချိန်ကဟု မပြောပါ။ yesterday ပါလျှင် Past Simple ကို သုံးပါ − I lost it yesterday။",
+     "[[just]] = အခုလေးတင်။ [[already]] = ထင်ထားသည်ထက် စော၍ ပြီးနှင့်ပြီ။ နှစ်ခုလုံးကို have နှင့် ကြိယာကြားတွင် ထားသည်။",
+     "[[yet]] = အခုထိ။ မေးခွန်းနှင့် အငြင်းဝါကျ၏ အဆုံးတွင် ထားသည် − Have you paid [[yet]]? I haven't paid [[yet]]။",
+     "he / she / it နှင့် [[has]] ကို သုံးသည် − The cake [[has]] gone။"
+    ],
+    "en": [
+     "Use the present perfect when a past action matters now: I [[have lost]] my key = I do not have it now.",
+     "Form: [[have / has]] + past participle. Regular verbs: -ed (wash[[ed]]). Irregular: lost, found, eaten, gone, done.",
+     "We do not say when. If you say when (yesterday, at six), use the past simple: I lost it yesterday.",
+     "[[just]] = a very short time ago. [[already]] = sooner than you think. Both go between have and the verb.",
+     "[[yet]] = until now. It goes at the end, in questions and negatives: Have you paid [[yet]]? I haven't paid [[yet]].",
+     "he / she / it takes [[has]]: The cake [[has]] gone."
+    ],
+    "es": [
+     "Usa el present perfect cuando una acción pasada importa ahora: I [[have lost]] my key = ahora no la tengo.",
+     "Forma: [[have / has]] + participio. Verbos regulares: -ed (wash[[ed]]). Irregulares: lost, found, eaten, gone, done.",
+     "Se parece a 'he perdido', pero en inglés no se usa con yesterday o last week: ahí va el past simple (I lost it yesterday).",
+     "[[just]] = hace un momento (acabo de). [[already]] = ya. Los dos van entre have y el verbo.",
+     "[[yet]] = todavía / ya. Va al final, en preguntas y negaciones: Have you paid [[yet]]? I haven't paid [[yet]].",
+     "Con he / she / it se usa [[has]]: The cake [[has]] gone."
+    ],
+    "hi": [
+     "जब भूतकाल का कोई काम अभी के लिए मायने रखता है, तब present perfect का प्रयोग करें: I [[have lost]] my key = चाबी अभी मेरे पास नहीं है।",
+     "रूप: [[have / has]] + past participle. नियमित क्रियाएँ: -ed (wash[[ed]]). अनियमित: lost, found, eaten, gone, done.",
+     "यह हिंदी के 'चुका हूँ / लिया है' जैसा है। पर yesterday जैसे समय के साथ नहीं: I lost it yesterday, I have lost it yesterday नहीं।",
+     "[[just]] = अभी-अभी। [[already]] = पहले ही। दोनों have और क्रिया के बीच आते हैं।",
+     "[[yet]] = अब तक। यह प्रश्न और नकारात्मक वाक्य के अंत में आता है: Have you paid [[yet]]? I haven't paid [[yet]].",
+     "he / she / it के साथ [[has]] लगता है: The cake [[has]] gone."
+    ],
+    "vi": [
+     "Dùng thì hiện tại hoàn thành khi một việc trong quá khứ còn quan trọng với hiện tại: I [[have lost]] my key = bây giờ tôi không có chìa khóa.",
+     "Cấu trúc: [[have / has]] + quá khứ phân từ. Động từ có quy tắc: -ed (wash[[ed]]). Bất quy tắc: lost, found, eaten, gone, done.",
+     "Giống chữ 'rồi' trong tiếng Việt (ăn rồi = I have eaten). Không nói thời điểm; nếu có yesterday thì dùng quá khứ đơn: I lost it yesterday.",
+     "[[just]] = vừa mới. [[already]] = đã ... rồi. Cả hai đứng giữa have và động từ.",
+     "[[yet]] = chưa / đã ... chưa. Đứng cuối câu hỏi và câu phủ định: Have you paid [[yet]]? I haven't paid [[yet]].",
+     "he / she / it đi với [[has]]: The cake [[has]] gone."
+    ]
+   },
+   "tables": [
+    {
+     "title": "Positive",
+     "rows": [
+      [
+       "I / you / we / they",
+       "[[have]] lost  (I've lost)"
+      ],
+      [
+       "he / she / it",
+       "[[has]] lost  (she's lost)"
+      ]
+     ]
+    },
+    {
+     "title": "Negative",
+     "rows": [
+      [
+       "I / you / we / they",
+       "[[haven't]] lost"
+      ],
+      [
+       "he / she / it",
+       "[[hasn't]] lost"
+      ]
+     ]
+    },
+    {
+     "title": "Question",
+     "rows": [
+      [
+       "[[Have]] I / you / we / they",
+       "lost ...?"
+      ],
+      [
+       "[[Has]] he / she / it",
+       "lost ...?"
+      ]
+     ]
+    },
+    {
+     "title": "Past participles",
+     "rows": [
+      [
+       "lose → [[lost]]",
+       "find → [[found]]"
+      ],
+      [
+       "eat → [[eaten]]",
+       "go → [[gone]]"
+      ],
+      [
+       "do → [[done]]",
+       "see → [[seen]]"
+      ],
+      [
+       "be → [[been]]",
+       "come → [[come]]"
+      ]
+     ]
+    }
+   ]
+  },
+  "sounds": {
+   "intro": {
+    "my": "စကားပြောတွင် have နှင့် has ကို တိုတိုလေး ထွက်သည် − [[I've]]၊ [[he's]]။ အသံလေးကို နားထောင်ပြီး လိုက်ပြောပါ။",
+    "en": "In speech, have and has are short: [[I've]], [[he's]]. Listen for the small sound, and say it.",
+    "es": "Al hablar, have y has se acortan: [[I've]], [[he's]]. Escucha ese sonido pequeño y dilo.",
+    "hi": "बोलते समय have और has छोटे हो जाते हैं: [[I've]], [[he's]]. उस छोटी ध्वनि को सुनें और बोलें।",
+    "vi": "Khi nói, have và has được rút gọn: [[I've]], [[he's]]. Hãy nghe âm nhỏ đó và nói theo."
+   },
+   "items": [
+    {
+     "word": "I've lost",
+     "ipa": "/aɪv/"
+    },
+    {
+     "word": "you've made",
+     "ipa": "/juːv/"
+    },
+    {
+     "word": "he's eaten",
+     "ipa": "/hiːz/"
+    },
+    {
+     "word": "it's gone",
+     "ipa": "/ɪts/"
+    }
+   ]
+  },
+  "mistakes": [
+   {
+    "langs": [
+     "my"
+    ],
+    "wrong": "I already eat lunch.",
+    "right": "I [[have]] already [[eaten]] lunch.",
+    "note": {
+     "my": "already ထည့်ရုံနှင့် မရပါ။ have + past participle လိုသည်။"
+    }
+   },
+   {
+    "langs": [
+     "vi"
+    ],
+    "wrong": "I eat already.",
+    "right": "I [[have already eaten]].",
+    "note": {
+     "vi": "Không chỉ thêm already. Cần have + quá khứ phân từ."
+    }
+   },
+   {
+    "langs": [
+     "es"
+    ],
+    "wrong": "Has gone the cake.",
+    "right": "The cake [[has gone]].",
+    "note": {
+     "es": "El sujeto va antes de has."
+    }
+   },
+   {
+    "wrong": "I have lose my key.",
+    "right": "I have [[lost]] my key.",
+    "note": {
+     "my": "have နောက်တွင် past participle ကို သုံးပါ။",
+     "en": "After have, use the past participle.",
+     "es": "Después de have va el participio.",
+     "hi": "have के बाद past participle लगाएँ।",
+     "vi": "Sau have, dùng quá khứ phân từ."
+    }
+   },
+   {
+    "wrong": "She have eaten the cake.",
+    "right": "She [[has]] eaten the cake.",
+    "note": {
+     "my": "he / she / it နှင့် has ကို သုံးပါ။",
+     "en": "Use has with he / she / it.",
+     "es": "Con he / she / it se usa has.",
+     "hi": "he / she / it के साथ has लगाएँ।",
+     "vi": "Với he / she / it, dùng has."
+    }
+   },
+   {
+    "wrong": "I have lost my key yesterday.",
+    "right": "I [[lost]] my key yesterday.",
+    "note": {
+     "my": "yesterday ပါလျှင် Past Simple ကို သုံးပါ။",
+     "en": "With yesterday, use the past simple.",
+     "es": "Con yesterday, past simple.",
+     "hi": "yesterday के साथ past simple.",
+     "vi": "Có yesterday thì dùng quá khứ đơn."
+    }
+   },
+   {
+    "wrong": "I have washed just the floor.",
+    "right": "I have [[just]] washed the floor.",
+    "note": {
+     "my": "just ကို have နှင့် ကြိယာကြားတွင် ထားပါ။",
+     "en": "just goes between have and the verb.",
+     "es": "just va entre have y el verbo.",
+     "hi": "just, have और क्रिया के बीच आता है।",
+     "vi": "just đứng giữa have và động từ."
+    }
+   },
+   {
+    "wrong": "Have you yet paid the bill?",
+    "right": "Have you paid the bill [[yet]]?",
+    "note": {
+     "my": "yet ကို အဆုံးတွင် ထားပါ။",
+     "en": "yet goes at the end.",
+     "es": "yet va al final.",
+     "hi": "yet अंत में आता है।",
+     "vi": "yet đứng cuối câu."
+    }
+   }
+  ],
+  "practice": [
+   {
+    "type": "sort",
+    "prompt": {
+     "my": "have လား၊ has လား",
+     "en": "have or has?",
+     "es": "¿have o has?",
+     "hi": "have या has?",
+     "vi": "have hay has?"
+    },
+    "labels": [
+     "have",
+     "has"
+    ],
+    "items": [
+     {
+      "s": "I ___ lost my key.",
+      "answer": 0
+     },
+     {
+      "s": "The cake ___ gone.",
+      "answer": 1
+     },
+     {
+      "s": "You ___ made six footprints.",
+      "answer": 0
+     },
+     {
+      "s": "Somebody ___ eaten it.",
+      "answer": 1
+     },
+     {
+      "s": "The cat ___ been in the kitchen.",
+      "answer": 1
+     },
+     {
+      "s": "We ___ paid the bill.",
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "items": [
+     {
+      "s": "I have ___ my key.",
+      "options": [
+       "lose",
+       "lost",
+       "losing"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "Lucas has ___ lunch.",
+      "options": [
+       "eat",
+       "ate",
+       "eaten"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "I have ___ washed the floor.",
+      "options": [
+       "just",
+       "yet",
+       "ever"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "Have you paid the bill ___?",
+      "options": [
+       "just",
+       "yet",
+       "already"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "The cat ___ eaten the cake.",
+      "options": [
+       "haven't",
+       "hasn't",
+       "didn't"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "___ you looked in the door?",
+      "options": [
+       "Have",
+       "Has",
+       "Did"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "prompt": {
+     "my": "have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has + the verb",
+     "es": "Escribe have / has + el verbo",
+     "hi": "have / has + क्रिया लिखें",
+     "vi": "Gõ have / has + động từ"
+    },
+    "items": [
+     {
+      "s": "Lucas ___ (lose) his key.",
+      "answers": [
+       "has lost",
+       "'s lost"
+      ]
+     },
+     {
+      "s": "I ___ (find) it.",
+      "answers": [
+       "have found",
+       "'ve found"
+      ]
+     },
+     {
+      "s": "Somebody ___ (eat) the cake.",
+      "answers": [
+       "has eaten",
+       "'s eaten"
+      ]
+     },
+     {
+      "s": "I ___ (not / pay) the bill yet.",
+      "answers": [
+       "haven't paid",
+       "have not paid",
+       "'ve not paid"
+      ]
+     },
+     {
+      "s": "The cake ___ (go).",
+      "answers": [
+       "has gone",
+       "'s gone"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "fix",
+    "items": [
+     {
+      "s": "I have see the floor.",
+      "answers": [
+       "I have seen the floor.",
+       "I've seen the floor."
+      ]
+     },
+     {
+      "s": "He have lost his key.",
+      "answers": [
+       "He has lost his key.",
+       "He's lost his key."
+      ]
+     },
+     {
+      "s": "Have you called yet your mother?",
+      "answers": [
+       "Have you called your mother yet?"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "hear",
+    "items": [
+     {
+      "say": "I've lost",
+      "options": [
+       "I lost",
+       "I've lost"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "he's eaten",
+      "options": [
+       "he's eaten",
+       "he eaten"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "they found",
+      "options": [
+       "they found",
+       "they've found"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "you've made",
+      "options": [
+       "you made",
+       "you've made"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "speak": [
+   "I [[have lost]] my key.",
+   "I [[have just washed]] the floor.",
+   "I [[haven't paid]] it yet.",
+   "The cake [[has gone]]."
+  ],
+  "quiz": [
+   {
+    "s": "I ___ lost my key.",
+    "options": [
+     "have",
+     "has",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "The cake ___ gone.",
+    "options": [
+     "have",
+     "has",
+     "did"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "Lucas has ___ lunch twice.",
+    "options": [
+     "eat",
+     "ate",
+     "eaten"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "I have ___ come in.",
+    "options": [
+     "yet",
+     "just",
+     "ever"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "Have you called your mother ___?",
+    "options": [
+     "yet",
+     "just",
+     "already"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I ___ paid the bill yet.",
+    "options": [
+     "haven't",
+     "hasn't",
+     "didn't"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I ___ my key yesterday.",
+    "options": [
+     "have lost",
+     "lost",
+     "has lost"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "___ the cat eaten the cake?",
+    "options": [
+     "Have",
+     "Has",
+     "Did"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

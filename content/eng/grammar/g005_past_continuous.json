@@ -1,0 +1,889 @@
+{
+ "code": "G5",
+ "title": "Past Continuous",
+ "subtitle": "In the middle of something, in the past",
+ "level": "a2",
+ "topic": "Grammar chapters",
+ "type": "game",
+ "order": 5,
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "intro": "At eight o'clock Lucas was working, the neighbours were watching football, and somebody was shouting \"Goal!\". Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+ "aud_dir": "eng/grammar/g005_past_continuous/",
+ "aud_ext": "mp3?v=2611280859",
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "related": [
+  "eng/grammar/past_continuous"
+ ],
+ "clips": [
+  "I called you at eight. What were you doing?",
+  "I was working.",
+  "I heard a football game.",
+  "The neighbours were watching football.",
+  "You were shouting \"Goal!\"",
+  "I was helping the neighbours.",
+  "I was making soup when the phone rang.",
+  "Yes. You were talking for a long time.",
+  "And what were you doing when I came back?",
+  "I was helping.",
+  "You were eating the soup.",
+  "I was checking the soup.",
+  "Who broke this glass?",
+  "I wasn't touching it.",
+  "It was on the table when I left.",
+  "The cat was walking on the table.",
+  "The cat was sleeping on my bed.",
+  "Then it was a very fast cat.",
+  "Were you sleeping during the film?",
+  "No. I was watching.",
+  "What was happening at the end?",
+  "They were talking.",
+  "The house was burning, Lucas.",
+  "They were talking about the fire.",
+  "was working",
+  "were talking",
+  "is sleeping",
+  "was burning",
+  "I was working.",
+  "I wasn't touching it.",
+  "What were you doing?"
+ ],
+ "clip_who": [
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ "chapter": {
+  "langs": [
+   "my",
+   "en",
+   "es",
+   "hi",
+   "vi"
+  ],
+  "subtitle": {
+   "my": "အတိတ်က လုပ်နေဆဲ၊ ဖြစ်နေဆဲ အရာများ",
+   "en": "In the middle of something, in the past",
+   "es": "En medio de algo, en el pasado",
+   "hi": "भूतकाल में जो चल रहा था",
+   "vi": "Việc đang diễn ra trong quá khứ"
+  },
+  "scenes": [
+   {
+    "title": "The Phone Call",
+    "image_note": "Emma holding up her phone showing a missed call; Lucas on the sofa in a football scarf, a laptop closed beside him.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "I called you at eight. What [[were]] you [[doing]]?",
+      "tr": {
+       "my": "ရှစ်နာရီမှာ ဖုန်းဆက်တယ်။ ရှင် ဘာလုပ်နေတာလဲ။",
+       "es": "Te llamé a las ocho. ¿Qué estabas haciendo?",
+       "hi": "मैंने आठ बजे फ़ोन किया था। तुम क्या कर रहे थे?",
+       "vi": "Em gọi anh lúc tám giờ. Lúc đó anh đang làm gì?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[was working]].",
+      "tr": {
+       "my": "အလုပ်လုပ်နေတာ။",
+       "es": "Estaba trabajando.",
+       "hi": "मैं काम कर रहा था।",
+       "vi": "Anh đang làm việc."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "I heard a football game.",
+      "tr": {
+       "my": "ဘောလုံးပွဲသံ ကြားတယ်။",
+       "es": "Oí un partido de fútbol.",
+       "hi": "मुझे फ़ुटबॉल मैच सुनाई दिया।",
+       "vi": "Em nghe thấy tiếng trận bóng đá."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "The neighbours [[were watching]] football.",
+      "tr": {
+       "my": "အိမ်နီးချင်းတွေ ဘောလုံးပွဲ ကြည့်နေကြတာ။",
+       "es": "Los vecinos estaban viendo fútbol.",
+       "hi": "पड़ोसी फ़ुटबॉल देख रहे थे।",
+       "vi": "Hàng xóm đang xem bóng đá."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You [[were shouting]] \"Goal!\"",
+      "tr": {
+       "my": "ရှင် \"ဂိုး!\" လို့ အော်နေတာ။",
+       "es": "Tú estabas gritando «¡Gol!».",
+       "hi": "तुम \"गोल!\" चिल्ला रहे थे।",
+       "vi": "Anh đang hét \"Vào!\" mà."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[was helping]] the neighbours.",
+      "tr": {
+       "my": "အိမ်နီးချင်းတွေကို ကူညီနေတာ။",
+       "es": "Estaba ayudando a los vecinos.",
+       "hi": "मैं पड़ोसियों की मदद कर रहा था।",
+       "vi": "Anh đang giúp hàng xóm."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Soup",
+    "image_note": "Kitchen. A nearly empty soup pot; Lucas holding a spoon; Emma in the doorway with the phone still in her hand.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "I [[was making]] soup when the phone rang.",
+      "tr": {
+       "my": "ဖုန်းမြည်တုန်းက ကျွန်မ ဟင်းချို ချက်နေတာ။",
+       "es": "Estaba haciendo sopa cuando sonó el teléfono.",
+       "hi": "जब फ़ोन बजा, मैं सूप बना रही थी।",
+       "vi": "Em đang nấu súp thì điện thoại reo."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Yes. You [[were talking]] for a long time.",
+      "tr": {
+       "my": "ဟုတ်တယ်။ မင်း အကြာကြီး စကားပြောနေတာ။",
+       "es": "Sí. Estuviste hablando mucho rato.",
+       "hi": "हाँ। तुम बहुत देर तक बात कर रही थीं।",
+       "vi": "Ừ. Em nói chuyện lâu lắm."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "And what [[were]] you [[doing]] when I came back?",
+      "tr": {
+       "my": "ကျွန်မ ပြန်လာတော့ ရှင် ဘာလုပ်နေတာလဲ။",
+       "es": "¿Y qué estabas haciendo cuando regresé?",
+       "hi": "और जब मैं लौटी, तुम क्या कर रहे थे?",
+       "vi": "Thế lúc em quay lại, anh đang làm gì?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[was helping]].",
+      "tr": {
+       "my": "ကူညီနေတာ။",
+       "es": "Estaba ayudando.",
+       "hi": "मैं मदद कर रहा था।",
+       "vi": "Anh đang giúp."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "You [[were eating]] the soup.",
+      "tr": {
+       "my": "ရှင် ဟင်းချို သောက်နေတာ။",
+       "es": "Te estabas comiendo la sopa.",
+       "hi": "तुम सूप पी रहे थे।",
+       "vi": "Anh đang ăn súp."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[was checking]] the soup.",
+      "tr": {
+       "my": "ဟင်းချိုကို စစ်ဆေးနေတာ။",
+       "es": "Estaba revisando la sopa.",
+       "hi": "मैं सूप की जाँच कर रहा था।",
+       "vi": "Anh đang kiểm tra súp."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Glass",
+    "image_note": "A broken glass on the floor by the table. Emma pointing at it; Lucas pointing at the cat, who is asleep on a cushion.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "Who broke this glass?",
+      "tr": {
+       "my": "ဒီဖန်ခွက် ဘယ်သူ ခွဲတာလဲ။",
+       "es": "¿Quién rompió este vaso?",
+       "hi": "यह गिलास किसने तोड़ा?",
+       "vi": "Ai làm vỡ cái ly này?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[wasn't touching]] it.",
+      "tr": {
+       "my": "ကျွန်တော် မထိနေပါဘူး။",
+       "es": "Yo no lo estaba tocando.",
+       "hi": "मैं उसे छू नहीं रहा था।",
+       "vi": "Anh có đụng vào nó đâu."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "It was on the table when I left.",
+      "tr": {
+       "my": "ကျွန်မ ထွက်သွားတုန်းက စားပွဲပေါ်မှာ ရှိတယ်။",
+       "es": "Estaba en la mesa cuando me fui.",
+       "hi": "जब मैं गई, वह मेज़ पर था।",
+       "vi": "Lúc em đi nó vẫn ở trên bàn."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "The cat [[was walking]] on the table.",
+      "tr": {
+       "my": "ကြောင်က စားပွဲပေါ် လျှောက်နေတာ။",
+       "es": "La gata estaba caminando sobre la mesa.",
+       "hi": "बिल्ली मेज़ पर चल रही थी।",
+       "vi": "Con mèo đang đi trên bàn."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "The cat [[was sleeping]] on my bed.",
+      "tr": {
+       "my": "ကြောင်က ကျွန်မ အိပ်ရာပေါ်မှာ အိပ်နေတာ။",
+       "es": "La gata estaba durmiendo en mi cama.",
+       "hi": "बिल्ली मेरे बिस्तर पर सो रही थी।",
+       "vi": "Con mèo đang ngủ trên giường em."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Then it was a very fast cat.",
+      "tr": {
+       "my": "ဒါဆို တော်တော်မြန်တဲ့ ကြောင်ပဲ။",
+       "es": "Entonces fue una gata muy rápida.",
+       "hi": "तो फिर वह बहुत तेज़ बिल्ली थी।",
+       "vi": "Thế thì con mèo đó nhanh thật."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Film",
+    "image_note": "Sofa, credits rolling on the TV. Lucas rubbing his eyes, a blanket over him; Emma with the remote, eyebrows raised.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "[[Were]] you [[sleeping]] during the film?",
+      "tr": {
+       "my": "ရုပ်ရှင်ကြည့်တုန်း ရှင် အိပ်နေတာလား။",
+       "es": "¿Estabas durmiendo durante la película?",
+       "hi": "क्या तुम फ़िल्म के दौरान सो रहे थे?",
+       "vi": "Lúc xem phim anh ngủ à?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "No. I [[was watching]].",
+      "tr": {
+       "my": "မဟုတ်ဘူး။ ကြည့်နေတာ။",
+       "es": "No. Estaba viendo.",
+       "hi": "नहीं। मैं देख रहा था।",
+       "vi": "Không. Anh đang xem."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "What [[was happening]] at the end?",
+      "tr": {
+       "my": "အဆုံးမှာ ဘာဖြစ်နေတာလဲ။",
+       "es": "¿Qué estaba pasando al final?",
+       "hi": "अंत में क्या हो रहा था?",
+       "vi": "Đoạn cuối có chuyện gì?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "They [[were talking]].",
+      "tr": {
+       "my": "သူတို့ စကားပြောနေကြတာ။",
+       "es": "Estaban hablando.",
+       "hi": "वे बात कर रहे थे।",
+       "vi": "Họ đang nói chuyện."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "The house [[was burning]], Lucas.",
+      "tr": {
+       "my": "အိမ်က မီးလောင်နေတာ၊ လူးကပ်စ်။",
+       "es": "La casa se estaba quemando, Lucas.",
+       "hi": "घर जल रहा था, लुकास।",
+       "vi": "Ngôi nhà đang cháy mà, Lucas."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "They [[were talking]] about the fire.",
+      "tr": {
+       "my": "မီးအကြောင်း ပြောနေကြတာ။",
+       "es": "Estaban hablando del incendio.",
+       "hi": "वे आग के बारे में बात कर रहे थे।",
+       "vi": "Họ đang nói về đám cháy."
+      }
+     }
+    ]
+   }
+  ],
+  "notice": [
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ တွင် ဤကာလကို ဘယ်အပိုင်းနှစ်ပိုင်းဖြင့် ဖွဲ့သလဲ။",
+     "en": "Scene 1: which two parts make this tense?",
+     "es": "Escena 1: ¿qué dos partes forman este tiempo?",
+     "hi": "दृश्य 1: यह काल किन दो हिस्सों से बनता है?",
+     "vi": "Cảnh 1: thì này gồm hai phần nào?"
+    },
+    "a": {
+     "my": "[[was]] / [[were]] + ကြိယာ[[-ing]]။",
+     "en": "[[was]] / [[were]] + verb[[-ing]].",
+     "es": "[[was]] / [[were]] + verbo[[-ing]].",
+     "hi": "[[was]] / [[were]] + क्रिया[[-ing]].",
+     "vi": "[[was]] / [[were]] + động từ[[-ing]]."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၂ − I was making soup when the phone rang။ ဘယ်လုပ်ရပ်က ဖြစ်နေဆဲလဲ။",
+     "en": "Scene 2: I was making soup when the phone rang. Which action was already going on?",
+     "es": "Escena 2: I was making soup when the phone rang. ¿Qué acción ya estaba en marcha?",
+     "hi": "दृश्य 2: I was making soup when the phone rang. कौन सा काम पहले से चल रहा था?",
+     "vi": "Cảnh 2: I was making soup when the phone rang. Hành động nào đang diễn ra?"
+    },
+    "a": {
+     "my": "[[was making]] က ဖြစ်နေဆဲ။ [[rang]] က ထိုအလယ်တွင် ဖြစ်သွားသည်။",
+     "en": "[[was making]] was going on. [[rang]] happened in the middle of it.",
+     "es": "[[was making]] estaba en marcha. [[rang]] pasó en medio.",
+     "hi": "[[was making]] चल रहा था। [[rang]] उसके बीच में हुआ।",
+     "vi": "[[was making]] đang diễn ra. [[rang]] xảy ra giữa chừng."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၃ တွင် အငြင်းကို ဘယ်လို ပြောသလဲ။",
+     "en": "Scene 3: how do they say not?",
+     "es": "Escena 3: ¿cómo dicen 'no'?",
+     "hi": "दृश्य 3: वे 'नहीं' कैसे कहते हैं?",
+     "vi": "Cảnh 3: họ nói 'không' như thế nào?"
+    },
+    "a": {
+     "my": "[[wasn't]] / [[weren't]] + -ing။",
+     "en": "[[wasn't]] / [[weren't]] + -ing.",
+     "es": "[[wasn't]] / [[weren't]] + -ing.",
+     "hi": "[[wasn't]] / [[weren't]] + -ing.",
+     "vi": "[[wasn't]] / [[weren't]] + -ing."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၄ ၏ မေးခွန်းများတွင် was / were သည် ဘယ်နေရာ ရောက်သလဲ။",
+     "en": "Scene 4: where do was / were go in a question?",
+     "es": "Escena 4: ¿dónde van was / were en una pregunta?",
+     "hi": "दृश्य 4: प्रश्न में was / were कहाँ जाते हैं?",
+     "vi": "Cảnh 4: trong câu hỏi, was / were đứng ở đâu?"
+    },
+    "a": {
+     "my": "ကတ္တား၏ ရှေ့သို့။ [[Were]] you sleeping? What [[was]] happening?",
+     "en": "Before the subject. [[Were]] you sleeping? What [[was]] happening?",
+     "es": "Antes del sujeto. [[Were]] you sleeping? What [[was]] happening?",
+     "hi": "कर्ता से पहले। [[Were]] you sleeping? What [[was]] happening?",
+     "vi": "Trước chủ ngữ. [[Were]] you sleeping? What [[was]] happening?"
+    }
+   }
+  ],
+  "rule": {
+   "points": {
+    "my": [
+     "အတိတ်က အချိန်တစ်ခုတွင် ဖြစ်နေဆဲ၊ လုပ်နေဆဲ အရာအတွက် Past Continuous ကို သုံးသည် − ရှစ်နာရီမှာ၊ ဖုန်းဆက်တုန်းက။",
+     "ပုံစံ − [[was / were]] + ကြိယာ[[-ing]]။",
+     "မြန်မာလို 'လုပ်နေခဲ့တယ်' နှင့် ဆင်တူသည်။ was / were ကိုလည်း မဖြုတ်ရ၊ -ing ကိုလည်း မဖြုတ်ရ။",
+     "ရှည်သောလုပ်ရပ်နှင့် တိုသောလုပ်ရပ် − I [[was making]] soup (ရှည်) when the phone [[rang]] (တို)။",
+     "အငြင်း − [[wasn't / weren't]] + -ing။ မေးခွန်း − [[Was / Were]] + ကတ္တား + -ing?",
+     "want, know, like, need တို့ကို -ing ဖြင့် မသုံးပါ − I [[wanted]] soup ဟု ပြောသည်၊ I was wanting မဟုတ်ပါ။"
+    ],
+    "en": [
+     "Use the past continuous for something that was in the middle of happening at a time in the past: at eight, when you called.",
+     "Form: [[was / were]] + verb[[-ing]].",
+     "You need both parts: was / were, and -ing.",
+     "A long action and a short one: I [[was making]] soup (long) when the phone [[rang]] (short).",
+     "Negative: [[wasn't / weren't]] + -ing. Question: [[Was / Were]] + subject + -ing?",
+     "want, know, like and need do not take -ing: I [[wanted]] soup, not I was wanting."
+    ],
+    "es": [
+     "Usa el past continuous para algo que estaba pasando en un momento del pasado: at eight, when you called.",
+     "Forma: [[was / were]] + verbo[[-ing]].",
+     "Es como estaba + -ando / -iendo: estaba cocinando = I [[was]] cook[[ing]]. Pero el sujeto siempre se dice.",
+     "Una acción larga y una corta: I [[was making]] soup (larga) when the phone [[rang]] (corta).",
+     "Negación: [[wasn't / weren't]] + -ing. Pregunta: [[Was / Were]] + sujeto + -ing?",
+     "want, know, like y need no llevan -ing: I [[wanted]] soup, no I was wanting."
+    ],
+    "hi": [
+     "भूतकाल के किसी समय पर जो काम चल रहा था, उसके लिए past continuous का प्रयोग करें: at eight, when you called.",
+     "रूप: [[was / were]] + क्रिया[[-ing]].",
+     "यह हिंदी के 'रहा था / रही थी / रहे थे' जैसा है: मैं काम कर रहा था = I [[was]] work[[ing]].",
+     "एक लंबा काम और एक छोटा: I [[was making]] soup (लंबा) when the phone [[rang]] (छोटा)।",
+     "नकारात्मक: [[wasn't / weren't]] + -ing. प्रश्न: [[Was / Were]] + कर्ता + -ing?",
+     "want, know, like, need में -ing नहीं लगता: I [[wanted]] soup, I was wanting नहीं।"
+    ],
+    "vi": [
+     "Dùng thì quá khứ tiếp diễn cho việc đang diễn ra tại một thời điểm trong quá khứ: at eight, when you called.",
+     "Cấu trúc: [[was / were]] + động từ[[-ing]].",
+     "Giống 'lúc đó đang ...' trong tiếng Việt, nhưng tiếng Anh cần cả was / were và -ing.",
+     "Một hành động dài và một hành động ngắn: I [[was making]] soup (dài) when the phone [[rang]] (ngắn).",
+     "Phủ định: [[wasn't / weren't]] + -ing. Câu hỏi: [[Was / Were]] + chủ ngữ + -ing?",
+     "want, know, like, need không thêm -ing: I [[wanted]] soup, không nói I was wanting."
+    ]
+   },
+   "tables": [
+    {
+     "title": "Positive",
+     "rows": [
+      [
+       "I / he / she / it",
+       "[[was]] work[[ing]]"
+      ],
+      [
+       "you / we / they",
+       "[[were]] work[[ing]]"
+      ]
+     ]
+    },
+    {
+     "title": "Negative",
+     "rows": [
+      [
+       "I / he / she / it",
+       "[[wasn't]] working"
+      ],
+      [
+       "you / we / they",
+       "[[weren't]] working"
+      ]
+     ]
+    },
+    {
+     "title": "Question",
+     "rows": [
+      [
+       "[[Was]] I / he / she / it",
+       "working?"
+      ],
+      [
+       "[[Were]] you / we / they",
+       "working?"
+      ]
+     ]
+    },
+    {
+     "title": "Compare",
+     "rows": [
+      [
+       "I [[was making]] soup when the phone rang.",
+       "I [[made]] soup. Then the phone rang."
+      ]
+     ]
+    }
+   ]
+  },
+  "mistakes": [
+   {
+    "langs": [
+     "es"
+    ],
+    "wrong": "Was raining.",
+    "right": "[[It]] was raining.",
+    "note": {
+     "es": "En inglés hace falta el sujeto: it."
+    }
+   },
+   {
+    "langs": [
+     "hi"
+    ],
+    "wrong": "I was knowing him.",
+    "right": "I [[knew]] him.",
+    "note": {
+     "hi": "know में -ing नहीं लगता।"
+    }
+   },
+   {
+    "wrong": "I working at eight.",
+    "right": "I [[was]] working at eight.",
+    "note": {
+     "my": "was ကို မဖြုတ်ပါနှင့်။",
+     "en": "Do not drop was.",
+     "es": "No quites was.",
+     "hi": "was न छोड़ें।",
+     "vi": "Đừng bỏ was."
+    }
+   },
+   {
+    "wrong": "They was watching football.",
+    "right": "They [[were]] watching football.",
+    "note": {
+     "my": "you / we / they နှင့် were ကို သုံးပါ။",
+     "en": "Use were with you / we / they.",
+     "es": "Con you / we / they se usa were.",
+     "hi": "you / we / they के साथ were लगाएँ।",
+     "vi": "Với you / we / they, dùng were."
+    }
+   },
+   {
+    "wrong": "I was cook when you came.",
+    "right": "I was cook[[ing]] when you came.",
+    "note": {
+     "my": "ကြိယာတွင် -ing ထည့်ပါ။",
+     "en": "Add -ing to the verb.",
+     "es": "Añade -ing al verbo.",
+     "hi": "क्रिया में -ing जोड़ें।",
+     "vi": "Thêm -ing vào động từ."
+    }
+   },
+   {
+    "wrong": "What you were doing?",
+    "right": "What [[were you]] doing?",
+    "note": {
+     "my": "မေးခွန်းတွင် were ကို you ၏ ရှေ့၌ ထားပါ။",
+     "en": "In a question, were comes before you.",
+     "es": "En la pregunta, were va antes de you.",
+     "hi": "प्रश्न में were, you से पहले आता है।",
+     "vi": "Trong câu hỏi, were đứng trước you."
+    }
+   },
+   {
+    "wrong": "I was wanting soup.",
+    "right": "I [[wanted]] soup.",
+    "note": {
+     "my": "want ကို -ing ဖြင့် မသုံးပါ။",
+     "en": "want does not take -ing.",
+     "es": "want no lleva -ing.",
+     "hi": "want में -ing नहीं लगता।",
+     "vi": "want không thêm -ing."
+    }
+   }
+  ],
+  "practice": [
+   {
+    "type": "sort",
+    "prompt": {
+     "my": "was လား၊ were လား",
+     "en": "was or were?",
+     "es": "¿was o were?",
+     "hi": "was या were?",
+     "vi": "was hay were?"
+    },
+    "labels": [
+     "was",
+     "were"
+    ],
+    "items": [
+     {
+      "s": "I ___ working.",
+      "answer": 0
+     },
+     {
+      "s": "The neighbours ___ watching football.",
+      "answer": 1
+     },
+     {
+      "s": "You ___ eating the soup.",
+      "answer": 1
+     },
+     {
+      "s": "The cat ___ sleeping.",
+      "answer": 0
+     },
+     {
+      "s": "They ___ talking.",
+      "answer": 1
+     },
+     {
+      "s": "The house ___ burning.",
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "items": [
+     {
+      "s": "I was ___ soup when the phone rang.",
+      "options": [
+       "make",
+       "made",
+       "making"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "I was making soup when the phone ___.",
+      "options": [
+       "rang",
+       "was ringing",
+       "ring"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "The cat ___ touching the glass.",
+      "options": [
+       "wasn't",
+       "weren't",
+       "didn't"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "___ you sleeping during the film?",
+      "options": [
+       "Did",
+       "Was",
+       "Were"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "What ___ happening at the end?",
+      "options": [
+       "was",
+       "were",
+       "did"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "At eight, the neighbours ___ football.",
+      "options": [
+       "watched",
+       "were watching",
+       "was watching"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "prompt": {
+     "my": "was / were + -ing ဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type was / were + -ing",
+     "es": "Escribe was / were + -ing",
+     "hi": "was / were + -ing के साथ लिखें",
+     "vi": "Gõ was / were + -ing"
+    },
+    "items": [
+     {
+      "s": "At eight Lucas ___ (work).",
+      "answers": [
+       "was working"
+      ]
+     },
+     {
+      "s": "They ___ (talk) about the fire.",
+      "answers": [
+       "were talking"
+      ]
+     },
+     {
+      "s": "The cat ___ (sleep) on my bed.",
+      "answers": [
+       "was sleeping"
+      ]
+     },
+     {
+      "s": "I ___ (not / touch) it.",
+      "answers": [
+       "wasn't touching",
+       "was not touching"
+      ]
+     },
+     {
+      "s": "You ___ (eat) the soup.",
+      "answers": [
+       "were eating"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "fix",
+    "items": [
+     {
+      "s": "The cat walking on the table.",
+      "answers": [
+       "The cat was walking on the table."
+      ]
+     },
+     {
+      "s": "They was talking.",
+      "answers": [
+       "They were talking."
+      ]
+     },
+     {
+      "s": "Were you sleep?",
+      "answers": [
+       "Were you sleeping?"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "hear",
+    "items": [
+     {
+      "say": "was working",
+      "options": [
+       "is working",
+       "was working"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "were talking",
+      "options": [
+       "are talking",
+       "were talking"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "is sleeping",
+      "options": [
+       "is sleeping",
+       "was sleeping"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "was burning",
+      "options": [
+       "was burning",
+       "is burning"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "speak": [
+   "I [[was working]].",
+   "You [[were eating]] the soup.",
+   "I [[wasn't touching]] it.",
+   "What [[were]] you [[doing]]?"
+  ],
+  "quiz": [
+   {
+    "s": "At eight I ___ working.",
+    "options": [
+     "was",
+     "were",
+     "am"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "The neighbours ___ watching football.",
+    "options": [
+     "was",
+     "were",
+     "is"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "I was ___ soup.",
+    "options": [
+     "make",
+     "made",
+     "making"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "She was cooking when Lucas ___ home.",
+    "options": [
+     "came",
+     "was coming",
+     "comes"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "The cat ___ sleeping on the bed.",
+    "options": [
+     "were",
+     "was",
+     "did"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "___ you watching the film?",
+    "options": [
+     "Were",
+     "Was",
+     "Did"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "I ___ touching the glass.",
+    "options": [
+     "weren't",
+     "wasn't",
+     "didn't"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "What ___ they doing?",
+    "options": [
+     "was",
+     "did",
+     "were"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}
