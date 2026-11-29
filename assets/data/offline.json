@@ -1,0 +1,914 @@
+{
+ "eng/expressions/advice": {
+  "bytes": 1933906,
+  "v": "dcdbdb2ac9"
+ },
+ "eng/expressions/agree_disagree": {
+  "bytes": 2178657,
+  "v": "fdee289ce0"
+ },
+ "eng/expressions/apology": {
+  "bytes": 1965759,
+  "v": "4e4a11eb74"
+ },
+ "eng/expressions/ask": {
+  "bytes": 2078779,
+  "v": "9099274040"
+ },
+ "eng/expressions/classroom": {
+  "bytes": 1876634,
+  "v": "d96db1548c"
+ },
+ "eng/expressions/comfort": {
+  "bytes": 1938743,
+  "v": "22fd715612"
+ },
+ "eng/expressions/compliments": {
+  "bytes": 1994415,
+  "v": "1b37f7f9cd"
+ },
+ "eng/expressions/concern": {
+  "bytes": 1830595,
+  "v": "9cd5484b9d"
+ },
+ "eng/expressions/directions": {
+  "bytes": 1938433,
+  "v": "686a00076c"
+ },
+ "eng/expressions/disbelief": {
+  "bytes": 1913978,
+  "v": "b42f4a8f2d"
+ },
+ "eng/expressions/emergency": {
+  "bytes": 1889699,
+  "v": "e4ea36cc27"
+ },
+ "eng/expressions/exclamation": {
+  "bytes": 1976814,
+  "v": "a1b00e0e59"
+ },
+ "eng/expressions/greet_goodbye": {
+  "bytes": 1951509,
+  "v": "7a5c421d09"
+ },
+ "eng/expressions/health": {
+  "bytes": 1909068,
+  "v": "7c18f3b85e"
+ },
+ "eng/expressions/i_mean": {
+  "bytes": 1769179,
+  "v": "d7b0c96052"
+ },
+ "eng/expressions/invitations": {
+  "bytes": 2095488,
+  "v": "0d08026719"
+ },
+ "eng/expressions/likes_dislikes": {
+  "bytes": 2049999,
+  "v": "a48cfc709f"
+ },
+ "eng/expressions/not_understanding": {
+  "bytes": 2171764,
+  "v": "e99f9ccb84"
+ },
+ "eng/expressions/offer_accept": {
+  "bytes": 2071998,
+  "v": "d059759dbc"
+ },
+ "eng/expressions/opinion": {
+  "bytes": 2114142,
+  "v": "88f8a01c53"
+ },
+ "eng/expressions/phone": {
+  "bytes": 1871720,
+  "v": "8064ce9fec"
+ },
+ "eng/expressions/polite_refusal": {
+  "bytes": 2117336,
+  "v": "00965cf23d"
+ },
+ "eng/expressions/restaurant": {
+  "bytes": 1885563,
+  "v": "48b2baae66"
+ },
+ "eng/expressions/shopping": {
+  "bytes": 1927525,
+  "v": "caeb967f6c"
+ },
+ "eng/expressions/small_talk": {
+  "bytes": 2179339,
+  "v": "97d4321380"
+ },
+ "eng/expressions/thank": {
+  "bytes": 1902999,
+  "v": "623bd5cd03"
+ },
+ "eng/expressions/wishes_celebrations": {
+  "bytes": 1993294,
+  "v": "1d9e31bd3c"
+ },
+ "eng/fundamentals/alphabet": {
+  "bytes": 1376171,
+  "v": "4a9e36171b"
+ },
+ "eng/fundamentals/alphabet_spelling": {
+  "bytes": 1792436,
+  "v": "2c593380ed"
+ },
+ "eng/fundamentals/dates_date": {
+  "bytes": 1425671,
+  "v": "4e8fdb6edc"
+ },
+ "eng/fundamentals/dates_days": {
+  "bytes": 1421475,
+  "v": "83ffdc68df"
+ },
+ "eng/fundamentals/dates_months": {
+  "bytes": 1541565,
+  "v": "adf8c29a03"
+ },
+ "eng/fundamentals/numbers_0_20": {
+  "bytes": 1231073,
+  "v": "b801defaf8"
+ },
+ "eng/fundamentals/numbers_100_1000": {
+  "bytes": 1376929,
+  "v": "cfd708bb52"
+ },
+ "eng/fundamentals/numbers_21_100": {
+  "bytes": 1420097,
+  "v": "72ea727a82"
+ },
+ "eng/fundamentals/numbers_ordinals": {
+  "bytes": 1310158,
+  "v": "d7a80badc1"
+ },
+ "eng/fundamentals/time_clock": {
+  "bytes": 1444671,
+  "v": "0c4478a6c2"
+ },
+ "eng/fundamentals/time_day": {
+  "bytes": 1344175,
+  "v": "e13bb249f4"
+ },
+ "eng/fundamentals/time_when": {
+  "bytes": 1440892,
+  "v": "9bab5b689e"
+ },
+ "eng/grammar/be_going_to": {
+  "bytes": 397712,
+  "v": "b39338983c"
+ },
+ "eng/grammar/be_going_to_exercises": {
+  "bytes": 394492,
+  "v": "342253f522"
+ },
+ "eng/grammar/past_continuous": {
+  "bytes": 399166,
+  "v": "c4ab9b14ea"
+ },
+ "eng/grammar/past_continuous_exercises": {
+  "bytes": 394709,
+  "v": "97a30ed86b"
+ },
+ "eng/grammar/past_perfect": {
+  "bytes": 398526,
+  "v": "5027c1ac87"
+ },
+ "eng/grammar/past_perfect_exercises": {
+  "bytes": 394781,
+  "v": "a0a020cd4d"
+ },
+ "eng/grammar/past_simple": {
+  "bytes": 404239,
+  "v": "4d08807531"
+ },
+ "eng/grammar/past_simple_exercises": {
+  "bytes": 394733,
+  "v": "13abc1fe1f"
+ },
+ "eng/grammar/present_continuous": {
+  "bytes": 401233,
+  "v": "dd6245176c"
+ },
+ "eng/grammar/present_continuous_exercises": {
+  "bytes": 394793,
+  "v": "9d860c1f42"
+ },
+ "eng/grammar/present_perfect": {
+  "bytes": 405123,
+  "v": "c158a70b4c"
+ },
+ "eng/grammar/present_perfect_exercises": {
+  "bytes": 395200,
+  "v": "a9403a5433"
+ },
+ "eng/grammar/present_simple": {
+  "bytes": 401068,
+  "v": "2a536d463c"
+ },
+ "eng/grammar/present_simple_exercises": {
+  "bytes": 394708,
+  "v": "cdbe758ca0"
+ },
+ "eng/grammar/tenses": {
+  "bytes": 394784,
+  "v": "0f5f3926a3"
+ },
+ "eng/grammar/tenses_builder": {
+  "bytes": 397007,
+  "v": "127c41ac6c"
+ },
+ "eng/grammar/wheres_the_ball": {
+  "bytes": 4608746,
+  "v": "748ff3ea80"
+ },
+ "eng/grammar/will": {
+  "bytes": 398956,
+  "v": "0d31778c03"
+ },
+ "eng/grammar/will_exercises": {
+  "bytes": 394728,
+  "v": "bb51b883f0"
+ },
+ "eng/listening/clean_up": {
+  "bytes": 809123,
+  "v": "39c5fa0cc8"
+ },
+ "eng/pronunciation/shadow_busy_morning": {
+  "bytes": 1902556,
+  "v": "3ff1baac92"
+ },
+ "eng/reading/1.10_iHave": {
+  "bytes": 1417744,
+  "v": "fc194f3011"
+ },
+ "eng/reading/1.11_heSheHas": {
+  "bytes": 1659865,
+  "v": "38d7597867"
+ },
+ "eng/reading/1.12_doesnt": {
+  "bytes": 1550342,
+  "v": "f4334bbcb9"
+ },
+ "eng/reading/1.2_words": {
+  "bytes": 2001626,
+  "v": "4f6bf7b416"
+ },
+ "eng/reading/1.3_aORan": {
+  "bytes": 1542046,
+  "v": "2cd78dcf07"
+ },
+ "eng/reading/1.4_what": {
+  "bytes": 1226855,
+  "v": "530dcfe7c0"
+ },
+ "eng/reading/1.5_thisThat": {
+  "bytes": 1344978,
+  "v": "5c86a36e61"
+ },
+ "eng/reading/1.6_singularPlural": {
+  "bytes": 3287580,
+  "v": "de0598543a"
+ },
+ "eng/reading/1.7_they": {
+  "bytes": 1399084,
+  "v": "9a6e38f158"
+ },
+ "eng/reading/1.8_theseThose": {
+  "bytes": 1449410,
+  "v": "11d9d96adc"
+ },
+ "eng/reading/1.9_doYouHave": {
+  "bytes": 1510501,
+  "v": "5bed1e6e12"
+ },
+ "eng/reading/2.10_day": {
+  "bytes": 1652811,
+  "v": "b7bb027d9a"
+ },
+ "eng/reading/2.10_day_cloze": {
+  "bytes": 392875,
+  "v": "897b45c56f"
+ },
+ "eng/reading/2.10_day_exercises": {
+  "bytes": 394103,
+  "v": "1cf3c459a3"
+ },
+ "eng/reading/2.11_zoo": {
+  "bytes": 2179277,
+  "v": "1273d77961"
+ },
+ "eng/reading/2.11_zoo_cloze": {
+  "bytes": 392978,
+  "v": "4ea5a3b709"
+ },
+ "eng/reading/2.11_zoo_exercises": {
+  "bytes": 394467,
+  "v": "915656a110"
+ },
+ "eng/reading/2.1_busyMorning": {
+  "bytes": 1739448,
+  "v": "20fde4b288"
+ },
+ "eng/reading/2.1_busyMorning_cloze": {
+  "bytes": 392893,
+  "v": "a84b12292c"
+ },
+ "eng/reading/2.1_busyMorning_exercises": {
+  "bytes": 394101,
+  "v": "9e3568e810"
+ },
+ "eng/reading/2.2_whereShoes": {
+  "bytes": 1629317,
+  "v": "469b199788"
+ },
+ "eng/reading/2.2_whereShoes_cloze": {
+  "bytes": 392850,
+  "v": "bc5745e19b"
+ },
+ "eng/reading/2.2_whereShoes_exercises": {
+  "bytes": 394171,
+  "v": "aef8515fdf"
+ },
+ "eng/reading/2.3_breakfast": {
+  "bytes": 1719692,
+  "v": "c40b7526fb"
+ },
+ "eng/reading/2.3_breakfast_cloze": {
+  "bytes": 392894,
+  "v": "d7d5fb01fc"
+ },
+ "eng/reading/2.3_breakfast_exercises": {
+  "bytes": 394130,
+  "v": "951bb7b216"
+ },
+ "eng/reading/2.4_getReady": {
+  "bytes": 1718788,
+  "v": "2e421c225f"
+ },
+ "eng/reading/2.4_getReady_cloze": {
+  "bytes": 392937,
+  "v": "9ad689d0f0"
+ },
+ "eng/reading/2.4_getReady_exercises": {
+  "bytes": 394260,
+  "v": "094906381a"
+ },
+ "eng/reading/2.5_late": {
+  "bytes": 1667523,
+  "v": "da79018411"
+ },
+ "eng/reading/2.5_late_cloze": {
+  "bytes": 392849,
+  "v": "815d1d43e4"
+ },
+ "eng/reading/2.5_late_exercises": {
+  "bytes": 394192,
+  "v": "3d35ad4015"
+ },
+ "eng/reading/2.6_afterSchool": {
+  "bytes": 1802506,
+  "v": "3982d77ddc"
+ },
+ "eng/reading/2.6_afterSchool_cloze": {
+  "bytes": 392903,
+  "v": "71e460513b"
+ },
+ "eng/reading/2.6_afterSchool_exercises": {
+  "bytes": 394122,
+  "v": "14e1e55d51"
+ },
+ "eng/reading/2.7_clean": {
+  "bytes": 1853956,
+  "v": "4987ec3325"
+ },
+ "eng/reading/2.7_clean_cloze": {
+  "bytes": 392911,
+  "v": "b08393e9ea"
+ },
+ "eng/reading/2.7_clean_exercises": {
+  "bytes": 394146,
+  "v": "75571a2a09"
+ },
+ "eng/reading/2.8_do": {
+  "bytes": 1935338,
+  "v": "f2d7c4384f"
+ },
+ "eng/reading/2.8_do_cloze": {
+  "bytes": 392917,
+  "v": "5bbef18c9d"
+ },
+ "eng/reading/2.8_do_exercises": {
+  "bytes": 394145,
+  "v": "a68cf2c5b8"
+ },
+ "eng/reading/2.9_tired": {
+  "bytes": 1791465,
+  "v": "554c86151a"
+ },
+ "eng/reading/2.9_tired_cloze": {
+  "bytes": 392877,
+  "v": "3833276a63"
+ },
+ "eng/reading/2.9_tired_exercises": {
+  "bytes": 393996,
+  "v": "c1861745e8"
+ },
+ "eng/reading/Aladdin_lamp": {
+  "bytes": 3727587,
+  "v": "f48a009860"
+ },
+ "eng/reading/Aladdin_lamp_cloze": {
+  "bytes": 393080,
+  "v": "32233a0f81"
+ },
+ "eng/reading/Aladdin_lamp_exercises": {
+  "bytes": 395079,
+  "v": "f6f3841666"
+ },
+ "eng/reading/Clover_valley": {
+  "bytes": 5430004,
+  "v": "5b2a720452"
+ },
+ "eng/reading/Clover_valley_cloze": {
+  "bytes": 393092,
+  "v": "c9266a18e1"
+ },
+ "eng/reading/Clover_valley_exercises": {
+  "bytes": 395214,
+  "v": "7864ee2ff4"
+ },
+ "eng/reading/Hansel_Gretel": {
+  "bytes": 6726093,
+  "v": "5a748c6882"
+ },
+ "eng/reading/Hansel_Gretel_cloze": {
+  "bytes": 393137,
+  "v": "0c3f6a752e"
+ },
+ "eng/reading/Hansel_Gretel_exercises": {
+  "bytes": 395391,
+  "v": "5761dd9d39"
+ },
+ "eng/reading/Jack_beanstalk": {
+  "bytes": 4071630,
+  "v": "5ddc9b88e2"
+ },
+ "eng/reading/Jack_beanstalk_cloze": {
+  "bytes": 393125,
+  "v": "9909960a3f"
+ },
+ "eng/reading/Jack_beanstalk_exercises": {
+  "bytes": 394952,
+  "v": "27f9079976"
+ },
+ "eng/reading/Mushroom_house_orchestra": {
+  "bytes": 4483075,
+  "v": "250d1bbf83"
+ },
+ "eng/reading/Mushroom_house_orchestra_cloze": {
+  "bytes": 393147,
+  "v": "d311609f3f"
+ },
+ "eng/reading/Mushroom_house_orchestra_exercises": {
+  "bytes": 395198,
+  "v": "f8c58d43b1"
+ },
+ "eng/reading/The_Dog_and_the_Shadow": {
+  "bytes": 3449106,
+  "v": "bbd095f57f"
+ },
+ "eng/reading/The_Dog_and_the_Shadow_cloze": {
+  "bytes": 393084,
+  "v": "5f9f32e838"
+ },
+ "eng/reading/The_Dog_and_the_Shadow_exercises": {
+  "bytes": 395115,
+  "v": "666bddc41c"
+ },
+ "eng/reading/Tinkerbell_light": {
+  "bytes": 4682676,
+  "v": "3e86ac64c3"
+ },
+ "eng/reading/Tinkerbell_light_cloze": {
+  "bytes": 393113,
+  "v": "9726064908"
+ },
+ "eng/reading/Tinkerbell_light_exercises": {
+  "bytes": 395233,
+  "v": "0a80ee2260"
+ },
+ "eng/reading/ant_grasshopper": {
+  "bytes": 3943677,
+  "v": "513c0f2c3a"
+ },
+ "eng/reading/ant_grasshopper_cloze": {
+  "bytes": 393105,
+  "v": "bf553af5b7"
+ },
+ "eng/reading/ant_grasshopper_exercises": {
+  "bytes": 395039,
+  "v": "937d359928"
+ },
+ "eng/reading/boy_wolf": {
+  "bytes": 3993066,
+  "v": "aeac03983b"
+ },
+ "eng/reading/boy_wolf_cloze": {
+  "bytes": 393063,
+  "v": "9c84a3a36a"
+ },
+ "eng/reading/boy_wolf_exercises": {
+  "bytes": 395070,
+  "v": "d1688bf226"
+ },
+ "eng/reading/bundle_sticks": {
+  "bytes": 2781166,
+  "v": "57ebc36d01"
+ },
+ "eng/reading/bundle_sticks_cloze": {
+  "bytes": 392993,
+  "v": "0eb94c3d8d"
+ },
+ "eng/reading/bundle_sticks_exercises": {
+  "bytes": 394820,
+  "v": "0272083c03"
+ },
+ "eng/reading/butterfly": {
+  "bytes": 6341116,
+  "v": "55b20b4d0a"
+ },
+ "eng/reading/butterfly_cloze": {
+  "bytes": 393044,
+  "v": "7a399ef98d"
+ },
+ "eng/reading/butterfly_exercises": {
+  "bytes": 395007,
+  "v": "0e39b5dc82"
+ },
+ "eng/reading/fox_grapes": {
+  "bytes": 3641417,
+  "v": "5d82b18f31"
+ },
+ "eng/reading/fox_grapes_cloze": {
+  "bytes": 393056,
+  "v": "335157252d"
+ },
+ "eng/reading/fox_grapes_exercises": {
+  "bytes": 394960,
+  "v": "242db2a16c"
+ },
+ "eng/reading/goose_golden_eggs": {
+  "bytes": 3650545,
+  "v": "5989aaac1d"
+ },
+ "eng/reading/goose_golden_eggs_cloze": {
+  "bytes": 393066,
+  "v": "f1b3ef8b73"
+ },
+ "eng/reading/goose_golden_eggs_exercises": {
+  "bytes": 394763,
+  "v": "d03597a5a3"
+ },
+ "eng/reading/hare_tortoise": {
+  "bytes": 2716078,
+  "v": "61d38cea1f"
+ },
+ "eng/reading/hare_tortoise_cloze": {
+  "bytes": 393030,
+  "v": "faff539ad4"
+ },
+ "eng/reading/hare_tortoise_exercises": {
+  "bytes": 394668,
+  "v": "9dec0342e8"
+ },
+ "eng/reading/hb1.1_heart": {
+  "bytes": 3267620,
+  "v": "e59744ba0e"
+ },
+ "eng/reading/hb1.1_heart_cloze": {
+  "bytes": 393111,
+  "v": "ee561780ca"
+ },
+ "eng/reading/hb1.1_heart_exercises": {
+  "bytes": 395007,
+  "v": "5321f08266"
+ },
+ "eng/reading/lion_mouse": {
+  "bytes": 1527121,
+  "v": "28d8f329f3"
+ },
+ "eng/reading/lion_mouse_cloze": {
+  "bytes": 393042,
+  "v": "ee657bdaaf"
+ },
+ "eng/reading/lion_mouse_exercises": {
+  "bytes": 394648,
+  "v": "b5cfd73e5b"
+ },
+ "eng/reading/mushroom_house": {
+  "bytes": 5260541,
+  "v": "3762115178"
+ },
+ "eng/reading/mushroom_house_cloze": {
+  "bytes": 393079,
+  "v": "8c4a2bbdfc"
+ },
+ "eng/reading/mushroom_house_exercises": {
+  "bytes": 395101,
+  "v": "4d4330f4c7"
+ },
+ "eng/reading/s1.1_sky": {
+  "bytes": 2365514,
+  "v": "0a69c62112"
+ },
+ "eng/reading/s1.1_sky_cloze": {
+  "bytes": 393062,
+  "v": "0e9ce28e94"
+ },
+ "eng/reading/s1.1_sky_exercises": {
+  "bytes": 394891,
+  "v": "e44b16b5b8"
+ },
+ "eng/reading/s1.2_grass": {
+  "bytes": 2483655,
+  "v": "1962dc8c5a"
+ },
+ "eng/reading/s1.2_grass_cloze": {
+  "bytes": 393028,
+  "v": "0f0e04c914"
+ },
+ "eng/reading/s1.2_grass_exercises": {
+  "bytes": 394654,
+  "v": "e7fc8a8401"
+ },
+ "eng/reading/s1.3_seeds": {
+  "bytes": 3230808,
+  "v": "28570bd0dd"
+ },
+ "eng/reading/s1.3_seeds_cloze": {
+  "bytes": 393041,
+  "v": "a843849cb4"
+ },
+ "eng/reading/s1.3_seeds_exercises": {
+  "bytes": 394679,
+  "v": "7fbc4d09e0"
+ },
+ "eng/reading/s1.4_plantFood": {
+  "bytes": 3097485,
+  "v": "170e0608a1"
+ },
+ "eng/reading/s1.4_plantFood_cloze": {
+  "bytes": 393082,
+  "v": "b53bfcc832"
+ },
+ "eng/reading/s1.4_plantFood_exercises": {
+  "bytes": 394757,
+  "v": "c848016452"
+ },
+ "eng/reading/s1.5_dayNight": {
+  "bytes": 2503176,
+  "v": "e2d969e273"
+ },
+ "eng/reading/s1.5_dayNight_cloze": {
+  "bytes": 393001,
+  "v": "df935b3bd1"
+ },
+ "eng/reading/s1.5_dayNight_exercises": {
+  "bytes": 394764,
+  "v": "c35479957b"
+ },
+ "eng/reading/s1.6_beesHoney": {
+  "bytes": 3601682,
+  "v": "24ba1c7aea"
+ },
+ "eng/reading/s1.6_beesHoney_cloze": {
+  "bytes": 393023,
+  "v": "1d4a358a4c"
+ },
+ "eng/reading/s1.6_beesHoney_exercises": {
+  "bytes": 395153,
+  "v": "4fba492778"
+ },
+ "eng/reading/s1.7_leafcutterAnt": {
+  "bytes": 4619232,
+  "v": "8114fe9457"
+ },
+ "eng/reading/s1.7_leafcutterAnt_cloze": {
+  "bytes": 393057,
+  "v": "88ab086fb5"
+ },
+ "eng/reading/s1.7_leafcutterAnt_exercises": {
+  "bytes": 395232,
+  "v": "2fda7a359d"
+ },
+ "eng/reading/s1.8_weaver": {
+  "bytes": 5069629,
+  "v": "8ac46f16b7"
+ },
+ "eng/reading/s1.8_weaver_cloze": {
+  "bytes": 393094,
+  "v": "af7aacff34"
+ },
+ "eng/reading/s1.8_weaver_exercises": {
+  "bytes": 394886,
+  "v": "47bd218daf"
+ },
+ "eng/reading/s1.9_beavers": {
+  "bytes": 4384877,
+  "v": "57ba3e4093"
+ },
+ "eng/reading/s1.9_beavers_cloze": {
+  "bytes": 393078,
+  "v": "3291b7c7ef"
+ },
+ "eng/reading/s1.9_beavers_exercises": {
+  "bytes": 395038,
+  "v": "c53063f016"
+ },
+ "eng/reading/s2.0_otters": {
+  "bytes": 4323315,
+  "v": "ff9b2a03a3"
+ },
+ "eng/reading/s2.0_otters_cloze": {
+  "bytes": 393072,
+  "v": "9ed4f2ae7d"
+ },
+ "eng/reading/s2.0_otters_exercises": {
+  "bytes": 394907,
+  "v": "503503edd2"
+ },
+ "eng/reading/s2.1_prairieDog": {
+  "bytes": 4703066,
+  "v": "cb764eff27"
+ },
+ "eng/reading/s2.1_prairieDog_cloze": {
+  "bytes": 393060,
+  "v": "1cf185555d"
+ },
+ "eng/reading/s2.1_prairieDog_exercises": {
+  "bytes": 394964,
+  "v": "9774b4b063"
+ },
+ "eng/reading/s2.2_rainbow": {
+  "bytes": 4724993,
+  "v": "aa8483317c"
+ },
+ "eng/reading/s2.2_rainbow_cloze": {
+  "bytes": 393104,
+  "v": "8a9fa8a86b"
+ },
+ "eng/reading/s2.2_rainbow_exercises": {
+  "bytes": 395268,
+  "v": "0cdbccc707"
+ },
+ "eng/reading/s2.3_pitcher": {
+  "bytes": 6005126,
+  "v": "f0af984de7"
+ },
+ "eng/reading/s2.3_pitcher_cloze": {
+  "bytes": 393109,
+  "v": "26a252e607"
+ },
+ "eng/reading/s2.3_pitcher_exercises": {
+  "bytes": 395122,
+  "v": "e7b53e2e19"
+ },
+ "eng/reading/s2.4_underground": {
+  "bytes": 4895567,
+  "v": "01afde7734"
+ },
+ "eng/reading/s2.4_underground_cloze": {
+  "bytes": 393151,
+  "v": "c9fce12f97"
+ },
+ "eng/reading/s2.4_underground_exercises": {
+  "bytes": 395140,
+  "v": "d4cc990f5f"
+ },
+ "eng/reading/s2.5_amber": {
+  "bytes": 6639796,
+  "v": "087738e045"
+ },
+ "eng/reading/s2.5_amber_cloze": {
+  "bytes": 393173,
+  "v": "ca2f2bfb14"
+ },
+ "eng/reading/s2.5_amber_exercises": {
+  "bytes": 395149,
+  "v": "6311e775bb"
+ },
+ "eng/reading/s2.6_newton": {
+  "bytes": 5170117,
+  "v": "6c42cbb549"
+ },
+ "eng/reading/s2.6_newton_cloze": {
+  "bytes": 393098,
+  "v": "1ea591abcf"
+ },
+ "eng/reading/s2.6_newton_exercises": {
+  "bytes": 395032,
+  "v": "3f7157e227"
+ },
+ "eng/reading/three_pigs": {
+  "bytes": 3928153,
+  "v": "43704cf0fc"
+ },
+ "eng/reading/three_pigs_cloze": {
+  "bytes": 393084,
+  "v": "befb4f920f"
+ },
+ "eng/reading/three_pigs_exercises": {
+  "bytes": 395041,
+  "v": "f87e42964d"
+ },
+ "eng/reading/time": {
+  "bytes": 1622805,
+  "v": "206c9078a7"
+ },
+ "eng/reading/time_cloze": {
+  "bytes": 392953,
+  "v": "a31f817ccc"
+ },
+ "eng/reading/time_exercises": {
+  "bytes": 394274,
+  "v": "a7cb609792"
+ },
+ "eng/speaking/e003_thank": {
+  "bytes": 1549849,
+  "v": "62d6bfe1ba"
+ },
+ "eng/speaking/e004_time": {
+  "bytes": 1343604,
+  "v": "c040d72b40"
+ },
+ "eng/speaking/e006_greet_goodbye": {
+  "bytes": 1591068,
+  "v": "a243f5762d"
+ },
+ "eng/speaking/e007_well_done": {
+  "bytes": 1635361,
+  "v": "2119670262"
+ },
+ "eng/speaking/e008_whats_wrong": {
+  "bytes": 1780223,
+  "v": "6d28984b8d"
+ },
+ "eng/speaking/e009_agree": {
+  "bytes": 1609706,
+  "v": "8e86729d3e"
+ },
+ "eng/speaking/e010_market_shopping": {
+  "bytes": 1918054,
+  "v": "74f64ef45e"
+ },
+ "eng/speaking/e011_not_feeling_well": {
+  "bytes": 1738129,
+  "v": "5a09a16077"
+ },
+ "eng/speaking/e012_disagree": {
+  "bytes": 1735618,
+  "v": "94dec9bed2"
+ },
+ "eng/speaking/e013_disbelief": {
+  "bytes": 2080587,
+  "v": "098eefd3a3"
+ },
+ "eng/speaking/e014_i_mean": {
+  "bytes": 1575298,
+  "v": "0ccbbacfa4"
+ },
+ "eng/speaking/e015_disbelief_2": {
+  "bytes": 1812832,
+  "v": "0169ddeb38"
+ },
+ "eng/speaking/e017_opinion": {
+  "bytes": 1640651,
+  "v": "cbef8d7cbf"
+ },
+ "eng/speaking/e018_pharmacy": {
+  "bytes": 1574204,
+  "v": "701efbe28d"
+ },
+ "eng/vocabulary/kitchen_hotspots": {
+  "bytes": 1956880,
+  "v": "0634923de4"
+ },
+ "eng/vocabulary/voc_animals_1": {
+  "bytes": 2060515,
+  "v": "26fb8fb3d3"
+ },
+ "eng/vocabulary/voc_animals_2": {
+  "bytes": 1986961,
+  "v": "b3cba8d069"
+ },
+ "eng/vocabulary/voc_atSchool": {
+  "bytes": 2329565,
+  "v": "304fbfe1a7"
+ },
+ "eng/vocabulary/voc_family": {
+  "bytes": 3755631,
+  "v": "b4bb11838d"
+ }
+}

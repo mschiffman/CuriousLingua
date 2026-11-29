@@ -41,7 +41,7 @@
 </div></template>
 <p x-show="pending" x-cloak class="text-sm text-muted">The audio for this lesson is not recorded yet.</p>
 <div x-show="i === pages.length - 1" x-cloak class="space-y-4 pb-2 pt-4"><div class="flex flex-wrap items-center gap-3" x-data="progress('eng/reading/1.5_thisThat')" data-nav>
-<button class="btn" :class="on && 'btn-on'" @click="toggle()" x-text="on ? '\u2713 Done' : 'Mark as done'"></button>
+<button class="btn" :class="on && 'btn-on'" @click="toggle()" x-text="on ? '\u2713 Done' : 'Mark as done'"></button><a class="btn" data-offline-copy href="https://languages.rmlives.com/offline/eng/reading__1.5_thisThat.html?v=5c86a36e61" rel="noopener">&darr; Download for offline use (1.3 MB)</a>
 
 <a class="btn" href="../../eng/reading/1.6_singularPlural.html">Next: Singular and Plural &rarr;</a></div></div>
 </div>

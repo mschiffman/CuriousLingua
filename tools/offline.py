@@ -1,12 +1,19 @@
 """Builds the offline single-file copy of lesson pages: one .html with the styles, scripts, fonts,
 pictures and audio inside. Open it on the tablet from the file manager ("Open with" a browser).
 
-    python tools/offline.py --changed           every lesson whose copy is missing or out of date
-    python tools/offline.py all                 every lesson
+    python tools/offline.py --changed           every lesson whose copy is missing or out of date, in the courses given away
+    python tools/offline.py all                 every lesson of those courses
     python tools/offline.py fr/expressions/greetings eng/reading/2.7_clean
-    python tools/offline.py eng/reading         a whole strand (or a whole course: eng)
+    python tools/offline.py eng/reading         a whole strand (or a whole course: eng, fr)
+    add --upload or --no-upload to answer the upload question beforehand
+    add --keep to copy what was built into your own folder of copies ("singles_dir" in site.json), one folder per
+    language (FRENCH, JAPANESE ...), and open it. What my_single.bat does.
 
 Output: <course>/single/<strand>__<slug>.html (not in git).
+A course with "offline_give": true in site.json (English) is given away: --changed and all build that course only, and
+its copies are then sent to the audio storage (R2, offline/<course>/...), after a yes. assets/data/offline.json lists what
+is online there; the build gives every listed lesson a "Download for offline use" button. Another course's copies are
+made only when it is named, and stay on this computer.
 A game page ("type": "game") gets two things: its clips, small, in <course>/<strand>/<slug>_audio/ beside
 the page (which plays them before the online ones), and a one-file copy in <course>/single/ like every other
 lesson, with its scripts and clips inside.
@@ -77,6 +84,7 @@ def one(L):
         return "<style>" + fonts(css, fam) + "</style>"
     src = re.sub(r'<link rel="stylesheet" href="([^"]+)">', style, src)
     src = icon(src)
+    src = re.sub(r'\s*<a [^>]*data-offline-copy[^>]*>.*?</a>', "", src, flags=re.S)   # the copy does not offer itself (and so does not change when its own tag does)
 
     embed, missing, full = {}, [], L["course"] != "eng" or L.get("type") == "shadow" or bool(L.get("audio_file"))
     aud = L.get("aud_dir") or ""
@@ -202,24 +210,103 @@ def stale(L):
     return any(os.path.exists(f) and os.path.getmtime(f) > t for f in files)
 
 
+GIVEN = [k for k, c in C["courses"].items() if c.get("offline_give")]   # the courses whose copies are given away
+LIST = os.path.join(ROOT, "assets", "data", "offline.json")
+
+
+def give(answer=None):
+    """Sends the copies of the courses given away to the audio storage, where a page's Download button fetches them, and
+    writes assets/data/offline.json: what is online there now. Only new and changed files are sent. It asks first
+    (answer: True or False says it beforehand). A grammar chapter is left out: its page has its own copy, on the site."""
+    mine = {}
+    for L in lib.lessons():
+        f = single_file(L)
+        if L["course"] in GIVEN and not L.get("chapter") and os.path.exists(f):
+            mine[f"offline/{L['course']}/{L['strand']}__{L['slug']}.html"] = (L["id"], f)
+    if not mine:
+        return
+    try:
+        import audio
+        s3 = audio.r2()   # first: it sets up the certificates, which must happen before boto3 is loaded (else: "maximum recursion depth exceeded")
+        from boto3.s3.transfer import TransferConfig
+    except Exception as err:   # no keys, or boto3 is not installed
+        print(f"upload skipped: could not open the storage ({type(err).__name__}: {err})")
+        return
+    online = {}
+    for course in GIVEN:
+        for pg in s3.get_paginator("list_objects_v2").paginate(Bucket=audio.BUCKET, Prefix=f"offline/{course}/"):
+            online.update({o["Key"]: (o["ETag"].strip('"'), o["Size"]) for o in pg.get("Contents", [])})
+    md5 = lambda p: hashlib.md5(open(p, "rb").read()).hexdigest()
+    sums = {k: md5(f) for k, (_, f) in mine.items()}
+    todo = [k for k in mine if online.get(k, ("",))[0] != sums[k]]
+    if todo:
+        size = sum(os.path.getsize(mine[k][1]) for k in todo) / 1048576
+        if answer is None and not (sys.stdin and sys.stdin.isatty()):   # run from a window with nobody to ask (lesson_app.bat)
+            print(f"{len(todo)} offline file(s), {size:.0f} MB, are new or changed and not uploaded yet: run 3_offline.bat to send them")
+            answer = False
+        if answer is None:
+            answer = input(f"{len(todo)} offline file(s), {size:.0f} MB, are new or changed. Upload them, so their pages can offer them? (Y/N) ").strip().lower().startswith("y")
+        if answer:
+            one_piece = TransferConfig(multipart_threshold=5 * 1024 ** 3)   # sent whole: the storage's tag is then the file's checksum, which is how a changed file is told
+            for i, k in enumerate(todo, 1):
+                s3.upload_file(mine[k][1], audio.BUCKET, k, Config=one_piece, ExtraArgs={
+                    "ContentType": "text/html; charset=utf-8", "ContentDisposition": f'attachment; filename="{k.rsplit("/", 1)[1]}"'})
+                online[k] = (sums[k], os.path.getsize(mine[k][1]))
+                print(f"  sent {i}/{len(todo)}  {k}")
+        else:
+            print("not uploaded: the pages go on offering the copies that are online now")
+    listed = {mine[k][0]: {"v": online[k][0][:10], "bytes": online[k][1]} for k in sorted(mine) if k in online}
+    old = json.load(open(LIST, encoding="utf-8")) if os.path.exists(LIST) else {}
+    if listed != old:
+        open(LIST, "w", encoding="utf-8", newline="\n").write(json.dumps(listed, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    print(f"offline copies online: {len(listed)} of {len(mine)} (assets/data/offline.json). 5_publish.bat puts the buttons on the site.")
+
+
+def keep(lessons):
+    """Copies the copies just built into "singles_dir" (site.json), in a folder named after the language, and opens it."""
+    import shutil
+    root = C.get("singles_dir")
+    if not root or not os.path.isdir(root):
+        print(f'not copied: "singles_dir" in site.json is {root or "not set"}' + (", which is not there" if root else ""))
+        return
+    last = None
+    for L in lessons:
+        f = single_file(L)
+        if os.path.exists(f):
+            last = os.path.join(root, C["courses"][L["course"]]["name"].upper())
+            os.makedirs(last, exist_ok=True)
+            shutil.copy2(f, os.path.join(last, os.path.basename(f)))
+            print(f"  copied to {os.path.join(last, os.path.basename(f))}")
+    if last and hasattr(os, "startfile"):
+        os.startfile(last)
+
+
 def main():
     args = [a.replace("\\", "/").strip("/") for a in sys.argv[1:]]
+    answer = True if "--upload" in args else False if "--no-upload" in args else None
+    kept = "--keep" in args
+    args = [a for a in args if a not in ("--upload", "--no-upload", "--keep")]
     if not args:
         sys.exit(__doc__)
     build.main()   # the copies are made from freshly built pages
     todo = [L for L in lib.lessons() if L["course"] in C["courses"] and L["strand"] in C["courses"][L["course"]]["strands"]
             and L.get("type") not in ("page", "link") and (L.get("type") != "game" or L.get("clips"))]   # hand-made pages: only a game with recordings has something to copy
     if args == ["--changed"]:
-        todo = [L for L in todo if stale(L)]
-    elif args != ["all"]:
+        todo = [L for L in todo if L["course"] in GIVEN and stale(L)]
+    elif args == ["all"]:
+        todo = [L for L in todo if L["course"] in GIVEN]
+    else:
         todo = [L for L in todo if any(L["id"] == a or L["id"].startswith(a + "/") for a in args)]
     if not todo:
         print("nothing to build")
-        return
     for L in todo:
         game(L) if L.get("type") == "game" else one(L)
-    build.main()   # so the pages and offline/index.html link to the new copies
-    print(f"{len(todo)} offline file(s) written")
+    if todo:
+        print(f"{len(todo)} offline file(s) written")
+    if kept:
+        keep(todo)
+    give(answer)
+    build.main()   # so the pages link to the copies that are online
 
 
 if __name__ == "__main__":

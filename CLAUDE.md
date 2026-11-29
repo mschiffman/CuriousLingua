@@ -28,7 +28,7 @@ A free language-learning site, curiouslingua.com, with five courses (French, Eng
 | `assets\data\voices.json` | The voice, model and loudness of each course |
 | `media\` | Local copy of the audio; the live copy is on R2 (`media_base` in `site.json`). Not in git |
 | `img\` | Pictures. `img\ytstory\<name>\` holds a picture story's `1.jpg`, `2.jpg` … |
-| `<course>\single\` | Offline single-file lessons. Not in git; shared on Google Drive. Only the grammar chapters' copies are in git and on the site (their pages have a Download button) |
+| `<course>\single\` | Offline single-file lessons. Not in git. English is given away: `3_offline.bat` uploads its copies to R2 and each page gets a Download button (`assets\data\offline.json` lists what is online). The other courses' copies are made on request and shared on Google Drive. The grammar chapters' copies are in git and on the site |
 | `workflows\` | Standards for voices and pictures |
 | `G:\My Drive\_VIDEO` | Where the videos are made: `make_video.bat`, with its own `README.md` |
 | `G:\My Drive\_YOUTUBE\<folder>` | The original pictures (PNG), moved there by `1_images.bat` |

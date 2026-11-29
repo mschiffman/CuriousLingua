@@ -31,7 +31,8 @@ Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files
 | `record_pending.bat` | Record, check and upload every card page, dialogue and grammar chapter whose audio is still pending. It lists them and asks before using any characters | `tools\pending.py` |
 | `record_scenes.bat` | Record a dialogue scene by scene (one ElevenLabs dialogue request per section), level each scene, cut it into the lesson's clips, check, offer to upload. Also saves each whole scene with an `.srt` for the video, in `G:\My Drive\_VIDEO\<course>-<slug>\` | `tools\scene.py` |
 | `pitch.bat` | Check the pitch of a Japanese lesson's clips: draws each clip's pitch curve beside the same line read by AivisSpeech (open it first), marks the lines to listen to, and opens the report | `tools\pitch.py` |
-| `3_offline.bat` | Build single-file offline lessons in `<course>\single\`. For grammar chapters, run it before `5_publish.bat`: their copies are published | `tools\offline.py` |
+| `my_single.bat` | Build an offline copy for yourself, of any course, without uploading it: type a lesson, a strand or a course (`fr/vocabulary/marche`). The copy lands in `G:\My Drive\SINGLES\<LANGUAGE>\` | `tools\offline.py` |
+| `3_offline.bat` | Build single-file offline lessons in `<course>\single\`: English by default, and it offers to upload them so each English page gets its Download button. For grammar chapters, run it before `5_publish.bat`: their copies are published | `tools\offline.py` |
 | `4_check.bat` | Write and open the status report | `tools\check.py` |
 | `vocab_video.bat` | Write a hotspot picture's reel files (a lit close-up, sound and caption per word, then a recall round) into `G:\My Drive\_VIDEO`, ready for `make_video.bat`. It asks for the lesson, or: `vocab_video.bat eng/vocabulary/kitchen_hotspots` | `tools\spot_video.py` |
 | `grammar_video.bat` | Write a grammar chapter's reel files (scene audio joined from its clips, captions, script) into `G:\My Drive\_VIDEO`, ready for `make_video.bat` | `tools\chapter_video.py` |
@@ -207,6 +208,8 @@ python -E tools\offline.py eng/reading
 ```
 
 Each lesson becomes one `.html` with fonts, pictures and audio inside, in `<course>\single\`.
+
+`--changed` (Enter in the window) and `all` cover the courses that are given away, which is English. When it has built, the tool compares the English copies with the ones in the audio storage and asks before sending the new and changed ones (`--upload` / `--no-upload` answer beforehand; the first time is every English file). Then `5_publish.bat`: each English page offers its own copy, "Download for offline use". Say no and the pages go on offering the copies already online. French, Japanese, Korean and Spanish copies are made only when you name the lesson, strand or course, and are not uploaded.
 
 A game gets a one-file copy too (`eng\single\grammar__wheres_the_ball.html`, about 4 MB, with the 3D library and all its clips inside), and one more thing: Its clips are written, small, into a folder beside the page (`eng\grammar\wheres_the_ball_audio\`), and the page plays those first and the online ones only if the folder is missing. So the game has its voice without internet as long as the page, `three.min.js` and that folder stay together. After a new take of a game clip, run `python -E tools\offline.py eng/grammar/wheres_the_ball` (or `--changed`) to refresh the folder.
 

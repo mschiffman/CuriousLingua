@@ -1,6 +1,7 @@
 {
   "site_name": "Languages",
   "media_base": "https://languages.rmlives.com/",
+  "singles_dir": "G:\\My Drive\\SINGLES",
   "contact": {
     "service": "web3forms",
     "access_key": "8f667bbc-7233-4c09-b7d0-feae0666facf"
@@ -59,6 +60,7 @@
       "range": "Starter to B2",
       "tagline": "Stories, pictures and everyday English, with Burmese when you need it.",
       "offline_url": "https://drive.google.com/drive/folders/1muLyAmx-wRvD1Fj1bXswh5zyvkpzlfKk?usp=sharing",
+      "offline_give": true,
       "levels": ["pre-a1", "a1", "a2", "b1", "b2"],
       "strands": [
         "reading",

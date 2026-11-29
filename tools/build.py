@@ -6,7 +6,7 @@ Writes index.html, <course>/index.html, <course>/level/<level>.html, <course>/<s
 one page per lesson and assets/data/catalog.json. Every page is generated:
 edit the lesson files in content/, never the .html. Standard library only.
 """
-import html, json, os, re, sys
+import html, json, os, re, sys, urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
@@ -831,6 +831,17 @@ def related_label(x):
     return f'{C["strands"][x["strand"]][0]}: {x.get("title", x["slug"])}'
 
 
+def drive_download(link):
+    """The address that downloads a file kept on Google Drive straight to the device, without showing Drive.
+    `link` is the file's share link (https://drive.google.com/file/d/<id>/view?usp=sharing), or just its id.
+    Any other address is used as it is. The file must be shared with "Anyone with the link"."""
+    link = (link or "").strip()
+    if not link:
+        return ""
+    m = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?(?:[^#]*&)?id=)([-\w]{20,})", link) or re.fullmatch(r"([-\w]{20,})", link)
+    return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else link
+
+
 def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     rel, r = L["url"], up(L["url"])
     related = L.get("_rel", ())   # the lessons this one names in "related", and the ones that name it
@@ -840,7 +851,20 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     pager += f'<a class="btn" href="{r}{prev["url"]}">&larr; {e(prev.get("title", ""))}</a>' if prev else ""
     pager += f'<a class="btn ml-auto" href="{r}{nxt["url"]}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""
     pager += "</div>"
-    off = ""   # offline copies are handed out on a Google Drive shared drive: the site offers no downloads
+    # The page's own offline copy, one click to download it:
+    #   a course with "offline_give" in site.json: 3_offline.bat uploads its copies to the audio storage and lists them in
+    #   assets/data/offline.json; every listed lesson gets the button. The storage sends the file as a download.
+    #   any lesson with "offline_file": a copy kept on Google Drive (see drive_download).
+    # The other courses' copies are handed out on Google Drive (the course's "offline_url").
+    off, off_href, off_size = "", "", ""
+    if L["id"] in OFFLINE:
+        got = OFFLINE[L["id"]]
+        off_href = f'{C["media_base"]}offline/{L["course"]}/{urllib.parse.quote(L["strand"] + "__" + L["slug"])}.html?v={got["v"]}'
+        off_size = f' ({got["bytes"] / 1048576:.1f} MB)'
+    elif drive_download(L.get("offline_file")):
+        off_href = drive_download(L["offline_file"])
+    if off_href:   # data-offline-copy: tools/offline.py takes the button out of the copy itself
+        off = f'<a class="btn" data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>'
 
     if L.get("type") == "cards":   # the expression-page design, kept as it was
         aud = L.get("aud_dir") or ""
@@ -874,7 +898,8 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
 <p class="text-xs uppercase tracking-widest" style="color:rgba(255,255,255,.25);font-family:'Space Mono',monospace"><span id="count">{n}</span> expressions &middot; {e(title)}</p>
 <p class="mt-6 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest" style="font-family:'Space Mono',monospace" data-nav>
 {f'<a {link} href="{r}{prev["url"]}">&larr; {e(prev.get("title", ""))}</a>' if prev else ""}
-{f'<a {link} href="{r}{nxt["url"]}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""}</p>{goes}
+{f'<a {link} href="{r}{nxt["url"]}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""}
+{f'<a {link} data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>' if off_href else ""}</p>{goes}
 </div></div>'''
         data = f'const AUD_DIR={js(aud)};const AUD_EXT={js(L.get("aud_ext", "mp3?v=pending"))};const categories={js(L["categories"])};'
         if len(L.get("langs") or []) > 1:   # the explanation languages a visitor can choose (expression-flash.js)
@@ -1358,7 +1383,18 @@ def forward_pages(all_lessons):
     return n
 
 
+def offline_copies():
+    """The offline copies that are online, as 3_offline.bat left them: { "<lesson id>": { "v": "<tag>", "bytes": n } }"""
+    p = os.path.join(ROOT, "assets", "data", "offline.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+OFFLINE = {}
+
+
 def main():
+    global OFFLINE
+    OFFLINE = offline_copies()
     all_lessons = lib.lessons()
     have = {}
     for L in all_lessons:
