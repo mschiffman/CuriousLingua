@@ -1,0 +1,888 @@
+{
+ "code": "G10",
+ "title": "How Long? For and Since",
+ "subtitle": "How long have you ...? for, since, and when",
+ "level": "b1",
+ "topic": "Grammar chapters",
+ "type": "game",
+ "order": 10,
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+ "intro": "Lucas has been on the sofa since breakfast, has had a gym card since January, and his friend Max has had his bike for ten years. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+ "aud_dir": "eng/grammar/g010_for_and_since/",
+ "aud_ext": "mp3?v=2611290827",
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "related": [
+  "eng/grammar/present_perfect"
+ ],
+ "clips": [
+  "How long have you been on that sofa?",
+  "Since breakfast.",
+  "It is five o'clock. You have been there for eight hours.",
+  "I have been very busy.",
+  "Doing what?",
+  "I have been thinking about getting up.",
+  "You have had this gym card since January.",
+  "Yes. It is a very good gym.",
+  "When did you last go?",
+  "In January.",
+  "So you haven't been there for ten months.",
+  "But I have paid every month.",
+  "How long have you known Max?",
+  "Since school. For thirty years.",
+  "When did you last see him?",
+  "Ten years ago. He borrowed my bike.",
+  "And?",
+  "He has had it for ten years.",
+  "It has been three days since you washed the dishes.",
+  "I know. I have been busy since Monday.",
+  "Today is Monday.",
+  "It has been a very long Monday.",
+  "I've known him",
+  "I'm here",
+  "he's had it",
+  "we've been busy",
+  "How long have you been here?",
+  "I have been here since breakfast.",
+  "I have known him for thirty years.",
+  "I haven't been there for ten months."
+ ],
+ "clip_who": [
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "L",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E",
+  "E"
+ ],
+ "chapter": {
+  "langs": [
+   "my",
+   "en",
+   "es",
+   "hi",
+   "vi"
+  ],
+  "subtitle": {
+   "my": "How long have you ...? − for, since နှင့် when",
+   "en": "How long have you ...? for, since, and when",
+   "es": "How long have you ...? for, since y when",
+   "hi": "How long have you ...? for, since और when",
+   "vi": "How long have you ...? for, since và when"
+  },
+  "scenes": [
+   {
+    "title": "The Sofa",
+    "image_note": "Living room in late afternoon light. Lucas lying on the sofa in pajamas, breakfast dishes on the floor beside him; Emma pointing at a wall clock that shows five.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "How long [[have]] you [[been]] on that sofa?",
+      "tr": {
+       "my": "အဲဒီဆိုဖာပေါ်မှာ ရှိနေတာ ဘယ်လောက်ကြာပြီလဲ။",
+       "es": "¿Cuánto tiempo llevas en ese sofá?",
+       "hi": "तुम उस सोफ़े पर कब से हो?",
+       "vi": "Anh nằm trên ghế sofa đó bao lâu rồi?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "[[Since]] breakfast.",
+      "tr": {
+       "my": "မနက်စာ စားပြီးကတည်းက။",
+       "es": "Desde el desayuno.",
+       "hi": "नाश्ते के बाद से।",
+       "vi": "Từ bữa sáng."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "It is five o'clock. You [[have been]] there [[for]] eight hours.",
+      "tr": {
+       "my": "အခု ငါးနာရီရှိပြီ။ ရှင် အဲဒီမှာ ရှိနေတာ ရှစ်နာရီရှိပြီ။",
+       "es": "Son las cinco. Llevas ocho horas ahí.",
+       "hi": "पाँच बज गए हैं। तुम आठ घंटे से वहाँ हो।",
+       "vi": "Năm giờ rồi. Anh nằm đó tám tiếng rồi."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have been]] very busy.",
+      "tr": {
+       "my": "ကျွန်တော် အရမ်း အလုပ်များနေတာ။",
+       "es": "He estado muy ocupado.",
+       "hi": "मैं बहुत व्यस्त रहा हूँ।",
+       "vi": "Anh bận lắm mà."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Doing what?",
+      "tr": {
+       "my": "ဘာလုပ်လို့လဲ။",
+       "es": "¿Haciendo qué?",
+       "hi": "क्या करते हुए?",
+       "vi": "Bận làm gì?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I [[have been thinking]] about getting up.",
+      "tr": {
+       "my": "ထရမလား စဉ်းစားနေတာ။",
+       "es": "He estado pensando en levantarme.",
+       "hi": "मैं उठने के बारे में सोच रहा हूँ।",
+       "vi": "Anh đang nghĩ xem có nên dậy không."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Gym Card",
+    "image_note": "Hallway. Emma holding up a shiny, unused gym card; Lucas eating a donut next to a sports bag that still has its price tag.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "You [[have had]] this gym card [[since]] January.",
+      "tr": {
+       "my": "ရှင့်မှာ ဒီ gym ကတ် ရှိတာ ဇန်နဝါရီကတည်းကပဲ။",
+       "es": "Tienes esta tarjeta del gimnasio desde enero.",
+       "hi": "तुम्हारे पास यह जिम कार्ड जनवरी से है।",
+       "vi": "Anh có thẻ tập gym này từ tháng Một."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Yes. It is a very good gym.",
+      "tr": {
+       "my": "ဟုတ်တယ်။ အရမ်းကောင်းတဲ့ gym ပဲ။",
+       "es": "Sí. Es un gimnasio muy bueno.",
+       "hi": "हाँ। बहुत अच्छा जिम है।",
+       "vi": "Ừ. Phòng gym đó tốt lắm."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "When [[did]] you last [[go]]?",
+      "tr": {
+       "my": "နောက်ဆုံး ဘယ်တုန်းက သွားခဲ့တာလဲ။",
+       "es": "¿Cuándo fuiste por última vez?",
+       "hi": "तुम पिछली बार कब गए थे?",
+       "vi": "Lần cuối anh đi là khi nào?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "In January.",
+      "tr": {
+       "my": "ဇန်နဝါရီမှာ။",
+       "es": "En enero.",
+       "hi": "जनवरी में।",
+       "vi": "Tháng Một."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "So you [[haven't been]] there [[for]] ten months.",
+      "tr": {
+       "my": "ဒါဆို ရှင် အဲဒီကို မရောက်တာ ဆယ်လရှိပြီပေါ့။",
+       "es": "O sea que no has ido en diez meses.",
+       "hi": "तो तुम दस महीने से वहाँ नहीं गए हो।",
+       "vi": "Vậy là mười tháng rồi anh không đến đó."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "But I [[have paid]] every month.",
+      "tr": {
+       "my": "ဒါပေမဲ့ လတိုင်း ပိုက်ဆံပေးထားတယ်လေ။",
+       "es": "Pero he pagado todos los meses.",
+       "hi": "पर मैंने हर महीने पैसे दिए हैं।",
+       "vi": "Nhưng tháng nào anh cũng đóng tiền mà."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Bike",
+    "image_note": "Living room. Lucas holding an old school photo of two boys with a bicycle; Emma beside him; an empty bike hook on the wall behind.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "How long [[have]] you [[known]] Max?",
+      "tr": {
+       "my": "မက်စ်ကို သိတာ ဘယ်လောက်ကြာပြီလဲ။",
+       "es": "¿Desde cuándo conoces a Max?",
+       "hi": "तुम मैक्स को कब से जानते हो?",
+       "vi": "Anh quen Max bao lâu rồi?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "[[Since]] school. [[For]] thirty years.",
+      "tr": {
+       "my": "ကျောင်းသားဘဝကတည်းက။ အနှစ်သုံးဆယ်ရှိပြီ။",
+       "es": "Desde la escuela. Desde hace treinta años.",
+       "hi": "स्कूल के दिनों से। तीस साल से।",
+       "vi": "Từ hồi đi học. Ba mươi năm rồi."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "When [[did]] you last [[see]] him?",
+      "tr": {
+       "my": "နောက်ဆုံး ဘယ်တုန်းက တွေ့ခဲ့တာလဲ။",
+       "es": "¿Cuándo lo viste por última vez?",
+       "hi": "तुम उससे पिछली बार कब मिले थे?",
+       "vi": "Lần cuối anh gặp anh ấy là khi nào?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "Ten years ago. He [[borrowed]] my bike.",
+      "tr": {
+       "my": "လွန်ခဲ့တဲ့ ဆယ်နှစ်က။ သူ ကျွန်တော့်စက်ဘီး ငှားသွားတယ်။",
+       "es": "Hace diez años. Me pidió prestada la bici.",
+       "hi": "दस साल पहले। उसने मेरी साइकिल उधार ली थी।",
+       "vi": "Mười năm trước. Cậu ấy mượn xe đạp của anh."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "And?",
+      "tr": {
+       "my": "ပြီးတော့ရော။",
+       "es": "¿Y?",
+       "hi": "और फिर?",
+       "vi": "Rồi sao?"
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "He [[has had]] it [[for]] ten years.",
+      "tr": {
+       "my": "အဲဒီစက်ဘီး သူ့ဆီမှာ ရှိနေတာ ဆယ်နှစ်ရှိပြီ။",
+       "es": "La tiene desde hace diez años.",
+       "hi": "वह दस साल से उसी के पास है।",
+       "vi": "Cậu ấy giữ nó mười năm rồi."
+      }
+     }
+    ]
+   },
+   {
+    "title": "The Dishes",
+    "image_note": "Kitchen sink piled high with dirty dishes. Emma pointing at the pile; Lucas studying a wall calendar very seriously.",
+    "lines": [
+     {
+      "who": "Emma",
+      "text": "It [[has been]] three days [[since]] you washed the dishes.",
+      "tr": {
+       "my": "ရှင် ပန်းကန်မဆေးတာ သုံးရက်ရှိပြီ။",
+       "es": "Han pasado tres días desde que lavaste los platos.",
+       "hi": "तुम्हें बर्तन धोए तीन दिन हो गए हैं।",
+       "vi": "Đã ba ngày rồi kể từ lần cuối anh rửa bát."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "I know. I [[have been]] busy [[since]] Monday.",
+      "tr": {
+       "my": "သိပါတယ်။ တနင်္လာနေ့ကတည်းက အလုပ်များနေတာ။",
+       "es": "Ya sé. He estado ocupado desde el lunes.",
+       "hi": "पता है। मैं सोमवार से व्यस्त हूँ।",
+       "vi": "Anh biết. Anh bận từ thứ Hai đến giờ."
+      }
+     },
+     {
+      "who": "Emma",
+      "text": "Today is Monday.",
+      "tr": {
+       "my": "ဒီနေ့က တနင်္လာနေ့လေ။",
+       "es": "Hoy es lunes.",
+       "hi": "आज सोमवार ही है।",
+       "vi": "Hôm nay là thứ Hai mà."
+      }
+     },
+     {
+      "who": "Lucas",
+      "text": "It [[has been]] a very long Monday.",
+      "tr": {
+       "my": "အရမ်းရှည်တဲ့ တနင်္လာနေ့ပဲ။",
+       "es": "Ha sido un lunes muy largo.",
+       "hi": "यह बहुत लंबा सोमवार रहा है।",
+       "vi": "Thứ Hai hôm nay dài lắm."
+      }
+     }
+    ]
+   }
+  ],
+  "notice": [
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ − လူးကပ်စ်သည် အခု ဆိုဖာပေါ်မှာ ရှိသည်။ အခုထိ ကြာချိန်ကို အမ်မာ ဘယ်လို မေးသလဲ။",
+     "en": "Scene 1: Lucas is on the sofa now. How does Emma ask about the time until now?",
+     "es": "Escena 1: Lucas está en el sofá ahora. ¿Cómo pregunta Emma por el tiempo hasta ahora?",
+     "hi": "दृश्य 1: लुकास अभी सोफ़े पर है। एम्मा अब तक के समय के बारे में कैसे पूछती है?",
+     "vi": "Cảnh 1: bây giờ Lucas đang ở trên ghế sofa. Emma hỏi về khoảng thời gian cho đến bây giờ thế nào?"
+    },
+    "a": {
+     "my": "How long [[have]] you [[been]] ...? ဟု မေးသည်။ How long are you ...? ဟု မမေးပါ။",
+     "en": "How long [[have]] you [[been]] ...? Not: How long are you ...?",
+     "es": "How long [[have]] you [[been]] ...? No: How long are you ...?",
+     "hi": "How long [[have]] you [[been]] ...? How long are you ...? नहीं।",
+     "vi": "How long [[have]] you [[been]] ...? Không nói: How long are you ...?"
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၁ မှ ၃ တွင် for နောက်မှာ ဘာလာသလဲ။ since နောက်မှာရော။",
+     "en": "Scenes 1 to 3: what comes after for? What comes after since?",
+     "es": "Escenas 1 a 3: ¿qué va después de for? ¿Y después de since?",
+     "hi": "दृश्य 1 से 3: for के बाद क्या आता है? और since के बाद?",
+     "vi": "Cảnh 1 đến 3: sau for là gì? Còn sau since?"
+    },
+    "a": {
+     "my": "[[for]] + ကြာချိန် − eight hours, ten months။ [[since]] + စသည့်အချိန် − breakfast, January။",
+     "en": "[[for]] + a length of time: eight hours, ten months. [[since]] + the start: breakfast, January.",
+     "es": "[[for]] + duración: eight hours, ten months. [[since]] + el inicio: breakfast, January.",
+     "hi": "[[for]] + अवधि: eight hours, ten months. [[since]] + शुरुआत: breakfast, January.",
+     "vi": "[[for]] + khoảng thời gian: eight hours, ten months. [[since]] + mốc bắt đầu: breakfast, January."
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၃ တွင် When နှင့် ဘယ်ကာလ တွဲသလဲ။ How long နှင့်ရော။",
+     "en": "Scene 3: which tense goes with When? Which with How long?",
+     "es": "Escena 3: ¿qué tiempo va con When? ¿Y con How long?",
+     "hi": "दृश्य 3: When के साथ कौन-सा काल आता है? और How long के साथ?",
+     "vi": "Cảnh 3: thì nào đi với When? Còn với How long?"
+    },
+    "a": {
+     "my": "When + Past Simple − When [[did]] you see him? How long + Present Perfect − How long [[have]] you known him?",
+     "en": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
+     "es": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
+     "hi": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
+     "vi": "When + quá khứ đơn: When [[did]] you see him? How long + hiện tại hoàn thành: How long [[have]] you known him?"
+    }
+   },
+   {
+    "q": {
+     "my": "ဇာတ်ကွက် ၂ − You haven't been there for ten months။ နောက်ဆုံးအကြိမ်က ဘယ်တုန်းကလဲ။",
+     "en": "Scene 2: You haven't been there for ten months. When was the last time?",
+     "es": "Escena 2: You haven't been there for ten months. ¿Cuándo fue la última vez?",
+     "hi": "दृश्य 2: You haven't been there for ten months. पिछली बार कब थी?",
+     "vi": "Cảnh 2: You haven't been there for ten months. Lần cuối là khi nào?"
+    },
+    "a": {
+     "my": "လွန်ခဲ့သော ဆယ်လက၊ ဇန်နဝါရီတွင်။ [[haven't]] + for / since = နောက်ဆုံးအကြိမ်မှ အခုထိ ကြာချိန်။",
+     "en": "Ten months ago, in January. [[haven't]] + for / since = the time from the last time until now.",
+     "es": "Hace diez meses, en enero. [[haven't]] + for / since = el tiempo desde la última vez hasta ahora.",
+     "hi": "दस महीने पहले, जनवरी में। [[haven't]] + for / since = पिछली बार से अब तक का समय।",
+     "vi": "Mười tháng trước, vào tháng Một. [[haven't]] + for / since = khoảng thời gian từ lần cuối đến bây giờ."
+    }
+   }
+  ],
+  "rule": {
+   "points": {
+    "my": [
+     "အတိတ်က စခဲ့ပြီး အခုထိ မှန်နေသောအရာအတွက် Present Perfect ကို သုံးသည် − I [[have been]] here since breakfast ('ရှိနေတာ ... ကတည်းက')။ I am here since breakfast ဟု မပြောပါ။",
+     "[[for]] + ကြာချိန် − for eight hours, for ten years, for a long time။",
+     "[[since]] + စသည့်အချိန် ('ကတည်းက') − since breakfast, since January, since Monday, since school။",
+     "know၊ have (= ပိုင်ဆိုင်)၊ be တို့ကို -ing မတွဲပါ − I [[have known]] him for thirty years. He [[has had]] my bike for ten years။",
+     "[[When]] ...? သည် စသည့်အချိန်ကို မေးပြီး Past Simple နှင့် တွဲသည် − When [[did]] you see him? Ten years ago။ [[How long]] ...? သည် အခုထိ ကြာချိန်ကို မေးသည် − How long [[have]] you known him?",
+     "I [[haven't been]] there for ten months = နောက်ဆုံးအကြိမ်သည် လွန်ခဲ့သော ဆယ်လက ဖြစ်သည်။ ထို့အတူ − It [[has been]] three days [[since]] you washed the dishes။"
+    ],
+    "en": [
+     "For something that started in the past and is still true now, use the present perfect: I [[have been]] here since breakfast. Not: I am here since breakfast.",
+     "[[for]] + a length of time: for eight hours, for ten years, for a long time.",
+     "[[since]] + the start: since breakfast, since January, since Monday, since school.",
+     "know, have (= own) and be do not take -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
+     "[[When]] ...? asks for the start, with the past simple: When [[did]] you see him? Ten years ago. [[How long]] ...? asks for the time until now: How long [[have]] you known him?",
+     "I [[haven't been]] there for ten months = the last time was ten months ago. Also: It [[has been]] three days [[since]] you washed the dishes."
+    ],
+    "es": [
+     "Para algo que empezó en el pasado y sigue siendo cierto, usa el present perfect: I [[have been]] here since breakfast. En español decimos 'estoy aquí desde...'; en inglés no: I am here since breakfast.",
+     "[[for]] + duración ('desde hace', 'durante'): for eight hours, for ten years, for a long time.",
+     "[[since]] + el inicio ('desde'): since breakfast, since January, since Monday, since school.",
+     "know, have (= tener) y be no llevan -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
+     "[[When]] ...? pregunta por el inicio, con past simple: When [[did]] you see him? Ten years ago. [[How long]] ...? pregunta por el tiempo hasta ahora: How long [[have]] you known him?",
+     "I [[haven't been]] there for ten months = la última vez fue hace diez meses. También: It [[has been]] three days [[since]] you washed the dishes."
+    ],
+    "hi": [
+     "जो बात पहले शुरू हुई और अब भी सच है, उसके लिए present perfect: I [[have been]] here since breakfast. हिंदी में 'नाश्ते से यहाँ हूँ' कहते हैं, पर अंग्रेज़ी में I am here since breakfast नहीं।",
+     "[[for]] + अवधि: for eight hours, for ten years, for a long time. हिंदी का 'से' यहाँ for है।",
+     "[[since]] + शुरुआत: since breakfast, since January, since Monday, since school. हिंदी का 'से' यहाँ since है।",
+     "know, have (= पास होना) और be के साथ -ing नहीं लगता: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
+     "[[When]] ...? शुरुआत पूछता है, past simple के साथ: When [[did]] you see him? Ten years ago. [[How long]] ...? अब तक का समय पूछता है: How long [[have]] you known him?",
+     "I [[haven't been]] there for ten months = पिछली बार दस महीने पहले थी। ऐसे भी: It [[has been]] three days [[since]] you washed the dishes."
+    ],
+    "vi": [
+     "Với việc bắt đầu trong quá khứ và bây giờ vẫn đúng, dùng hiện tại hoàn thành: I [[have been]] here since breakfast. Không nói: I am here since breakfast.",
+     "[[for]] + khoảng thời gian: for eight hours, for ten years, for a long time.",
+     "[[since]] + mốc bắt đầu ('từ'): since breakfast, since January, since Monday, since school.",
+     "know, have (= có) và be không thêm -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
+     "[[When]] ...? hỏi mốc bắt đầu, dùng quá khứ đơn: When [[did]] you see him? Ten years ago. [[How long]] ...? hỏi khoảng thời gian đến bây giờ: How long [[have]] you known him?",
+     "I [[haven't been]] there for ten months = lần cuối là mười tháng trước. Cũng nói: It [[has been]] three days [[since]] you washed the dishes."
+    ]
+   },
+   "tables": [
+    {
+     "title": "for / since",
+     "rows": [
+      [
+       "[[for]]",
+       "eight hours · ten months · thirty years · a long time"
+      ],
+      [
+       "[[since]]",
+       "breakfast · January · Monday · school · 2020"
+      ]
+     ]
+    },
+    {
+     "title": "Now → until now",
+     "rows": [
+      [
+       "I am here.",
+       "I [[have been]] here since breakfast."
+      ],
+      [
+       "I know Max.",
+       "I [[have known]] Max for thirty years."
+      ],
+      [
+       "He has my bike.",
+       "He [[has had]] it for ten years."
+      ]
+     ]
+    },
+    {
+     "title": "When? / How long?",
+     "rows": [
+      [
+       "When [[did]] it start?",
+       "Ten years [[ago]]. In January."
+      ],
+      [
+       "How long [[has]] it been?",
+       "[[For]] ten years. [[Since]] January."
+      ]
+     ]
+    }
+   ]
+  },
+  "mistakes": [
+   {
+    "wrong": "I am here since breakfast.",
+    "right": "I [[have been]] here since breakfast.",
+    "note": {
+     "my": "အခုထိ − have / has + past participle။",
+     "en": "Until now: have / has + past participle.",
+     "es": "Hasta ahora: have / has + participio.",
+     "hi": "अब तक: have / has + past participle.",
+     "vi": "Cho đến bây giờ: have / has + quá khứ phân từ."
+    }
+   },
+   {
+    "wrong": "I know Max for thirty years.",
+    "right": "I [[have known]] Max for thirty years.",
+    "note": {
+     "my": "အခုထိ for / since ပါလျှင် have known ကို သုံးပါ။",
+     "en": "With for / since until now, use have known.",
+     "es": "Con for / since hasta ahora, usa have known.",
+     "hi": "अब तक के for / since के साथ have known लगाएँ।",
+     "vi": "Với for / since đến bây giờ, dùng have known."
+    }
+   },
+   {
+    "wrong": "He has had it since ten years.",
+    "right": "He has had it [[for]] ten years.",
+    "note": {
+     "my": "ten years သည် ကြာချိန်ဖြစ်သည် − for။",
+     "en": "ten years is a length of time: for.",
+     "es": "ten years es una duración: for.",
+     "hi": "ten years एक अवधि है: for.",
+     "vi": "ten years là khoảng thời gian: for."
+    }
+   },
+   {
+    "wrong": "How long are you on that sofa?",
+    "right": "How long [[have]] you [[been]] on that sofa?",
+    "note": {
+     "my": "အခုထိ ဘယ်လောက်ကြာပြီလဲဟု မေးလျှင် have you been ကို သုံးပါ။",
+     "en": "How long ... until now? Use have you been.",
+     "es": "¿Cuánto tiempo hasta ahora? Usa have you been.",
+     "hi": "अब तक कितनी देर? have you been लगाएँ।",
+     "vi": "Bao lâu cho đến bây giờ? Dùng have you been."
+    }
+   },
+   {
+    "wrong": "When have you seen him?",
+    "right": "When [[did]] you [[see]] him?",
+    "note": {
+     "my": "When + Past Simple။",
+     "en": "When + past simple.",
+     "es": "When + past simple.",
+     "hi": "When + past simple.",
+     "vi": "When + quá khứ đơn."
+    }
+   },
+   {
+    "langs": [
+     "es"
+    ],
+    "wrong": "I know Max since thirty years.",
+    "right": "I [[have known]] Max [[for]] thirty years.",
+    "note": {
+     "es": "'desde hace' + duración = for. 'desde' + inicio = since."
+    }
+   },
+   {
+    "langs": [
+     "hi"
+    ],
+    "wrong": "I am knowing Max since thirty years.",
+    "right": "I [[have known]] Max [[for]] thirty years.",
+    "note": {
+     "hi": "'से' के लिए दो शब्द हैं: अवधि के साथ for, शुरुआत के साथ since."
+    }
+   },
+   {
+    "langs": [
+     "my",
+     "vi"
+    ],
+    "wrong": "I know Max thirty years already.",
+    "right": "I [[have known]] Max [[for]] thirty years.",
+    "note": {
+     "my": "'သိတာ အနှစ်သုံးဆယ်ရှိပြီ' = have known ... for thirty years။",
+     "vi": "'quen ba mươi năm rồi' = have known ... for thirty years."
+    }
+   }
+  ],
+  "practice": [
+   {
+    "type": "sort",
+    "prompt": {
+     "my": "for လား၊ since လား",
+     "en": "for or since?",
+     "es": "¿for o since?",
+     "hi": "for या since?",
+     "vi": "for hay since?"
+    },
+    "labels": [
+     "for",
+     "since"
+    ],
+    "items": [
+     {
+      "s": "___ eight hours",
+      "answer": 0
+     },
+     {
+      "s": "___ breakfast",
+      "answer": 1
+     },
+     {
+      "s": "___ ten months",
+      "answer": 0
+     },
+     {
+      "s": "___ January",
+      "answer": 1
+     },
+     {
+      "s": "___ a long time",
+      "answer": 0
+     },
+     {
+      "s": "___ Monday",
+      "answer": 1
+     },
+     {
+      "s": "___ thirty years",
+      "answer": 0
+     },
+     {
+      "s": "___ I was a child",
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "items": [
+     {
+      "s": "How long ___ you been on that sofa?",
+      "options": [
+       "are",
+       "have",
+       "do"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "I have known Max ___ thirty years.",
+      "options": [
+       "for",
+       "since",
+       "ago"
+      ],
+      "answer": 0
+     },
+     {
+      "s": "He has had my bike ___ 2015.",
+      "options": [
+       "for",
+       "since",
+       "in"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "When ___ you last see him?",
+      "options": [
+       "have",
+       "did",
+       "are"
+      ],
+      "answer": 1
+     },
+     {
+      "s": "I ___ here since breakfast.",
+      "options": [
+       "am",
+       "was",
+       "have been"
+      ],
+      "answer": 2
+     },
+     {
+      "s": "It has been three days ___ you washed the dishes.",
+      "options": [
+       "for",
+       "since",
+       "ago"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "prompt": {
+     "my": "have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has + the verb",
+     "es": "Escribe have / has + el verbo",
+     "hi": "have / has + क्रिया लिखें",
+     "vi": "Gõ have / has + động từ"
+    },
+    "items": [
+     {
+      "s": "I ___ (be) here since breakfast.",
+      "answers": [
+       "have been",
+       "'ve been"
+      ]
+     },
+     {
+      "s": "Lucas ___ (know) Max for thirty years.",
+      "answers": [
+       "has known",
+       "'s known"
+      ]
+     },
+     {
+      "s": "Max ___ (have) the bike for ten years.",
+      "answers": [
+       "has had",
+       "'s had"
+      ]
+     },
+     {
+      "s": "He ___ (not / be) to the gym for ten months.",
+      "answers": [
+       "hasn't been",
+       "has not been",
+       "'s not been"
+      ]
+     },
+     {
+      "s": "How long ___ (you / have) that card?",
+      "answers": [
+       "have you had"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "fix",
+    "items": [
+     {
+      "s": "I am here since Monday.",
+      "answers": [
+       "I have been here since Monday.",
+       "I've been here since Monday."
+      ]
+     },
+     {
+      "s": "I know him since ten years.",
+      "answers": [
+       "I have known him for ten years.",
+       "I've known him for ten years."
+      ]
+     },
+     {
+      "s": "When have you bought it?",
+      "answers": [
+       "When did you buy it?"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "hear",
+    "items": [
+     {
+      "say": "I've known him",
+      "options": [
+       "I know him",
+       "I've known him"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "I'm here",
+      "options": [
+       "I'm here",
+       "I've been here"
+      ],
+      "answer": 0
+     },
+     {
+      "say": "he's had it",
+      "options": [
+       "he had it",
+       "he's had it"
+      ],
+      "answer": 1
+     },
+     {
+      "say": "we've been busy",
+      "options": [
+       "we're busy",
+       "we've been busy"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "speak": [
+   "How long [[have]] you [[been]] here?",
+   "I [[have been]] here [[since]] breakfast.",
+   "I [[have known]] him [[for]] thirty years.",
+   "I [[haven't been]] there [[for]] ten months."
+  ],
+  "quiz": [
+   {
+    "s": "I have been here ___ breakfast.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "You have been there ___ eight hours.",
+    "options": [
+     "for",
+     "since",
+     "at"
+    ],
+    "answer": 0
+   },
+   {
+    "s": "How long ___ you known Max?",
+    "options": [
+     "do",
+     "are",
+     "have"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "When ___ he borrow the bike?",
+    "options": [
+     "has",
+     "did",
+     "have"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "He ___ my bike for ten years.",
+    "options": [
+     "has",
+     "has had",
+     "is having"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "I ___ Max since school.",
+    "options": [
+     "know",
+     "am knowing",
+     "have known"
+    ],
+    "answer": 2
+   },
+   {
+    "s": "I haven't been to the gym ___ January.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 1
+   },
+   {
+    "s": "He borrowed it ten years ___.",
+    "options": [
+     "for",
+     "since",
+     "ago"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

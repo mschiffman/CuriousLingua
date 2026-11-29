@@ -132,3 +132,79 @@ Desk with four empty coffee cups in a row. Lucas wide-eyed and jittery; Emma cou
 **4. The Dinner** (4.jpg)
 
 Smoky kitchen. Lucas in an apron holding a fire extinguisher, proud; a blackened pan on the stove; Emma in the doorway waving smoke away.
+
+## G8: Present Perfect Continuous
+Folder: img\grammar\eng\g008_present_perfect_continuous\
+
+**1. The Run** (1.jpg)
+
+Kitchen. Lucas red in the face and out of breath, leaning on the open fridge door with a sandwich in his hand; Emma watching, one eyebrow up.
+
+**2. The Garden** (2.jpg)
+
+Garden. Emma with muddy hands and a spade beside a new flower bed; Lucas in a deck chair with a cold drink, watching the plants.
+
+**3. The Restaurant** (3.jpg)
+
+Evening, outside a restaurant. Emma alone at a table for two, looking at her watch, an empty glass in front of her; Lucas arriving late with an innocent smile.
+
+**4. The Guitar** (4.jpg)
+
+Living room. Lucas playing a guitar with great feeling; Emma with her fingers in her ears; through the window, a neighbor closing the shutters.
+
+## G9: Done or Been Doing?
+Folder: img\grammar\eng\g009_done_or_been_doing\
+
+**1. The Paint** (1.jpg)
+
+Bedroom with two walls freshly yellow and two still white. Emma holding a roller, paint in her hair; a cat with a yellow tail walking out; Lucas in the doorway.
+
+**2. The Book** (2.jpg)
+
+Sofa. Lucas holding a very thick book, open near the beginning, with a bookmark; Emma looking at how thin the read part is.
+
+**3. The Emails** (3.jpg)
+
+Desk. Lucas at a laptop, exhausted, three empty coffee cups beside him; Emma holding up her phone, which shows one new message.
+
+**4. The Neighbor** (4.jpg)
+
+Front garden fence. A friendly older neighbor waving from next door; Lucas waving back warmly; Emma whispering to Lucas behind her hand.
+
+## G10: How Long? For and Since
+Folder: img\grammar\eng\g010_for_and_since\
+
+**1. The Sofa** (1.jpg)
+
+Living room in late afternoon light. Lucas lying on the sofa in pajamas, breakfast dishes on the floor beside him; Emma pointing at a wall clock that shows five.
+
+**2. The Gym Card** (2.jpg)
+
+Hallway. Emma holding up a shiny, unused gym card; Lucas eating a donut next to a sports bag that still has its price tag.
+
+**3. The Bike** (3.jpg)
+
+Living room. Lucas holding an old school photo of two boys with a bicycle; Emma beside him; an empty bike hook on the wall behind.
+
+**4. The Dishes** (4.jpg)
+
+Kitchen sink piled high with dirty dishes. Emma pointing at the pile; Lucas studying a wall calendar very seriously.
+
+## G11: Present Perfect or Past Simple?
+Folder: img\grammar\eng\g011_perfect_or_past\
+
+**1. The Vase** (1.jpg)
+
+Living room. A broken vase on the floor next to a soccer ball; Emma holding one piece; Lucas standing very straight, one foot hiding the ball.
+
+**2. The Movie** (2.jpg)
+
+Sofa in front of a TV showing the opening of a movie. Emma holding the remote; Lucas under a blanket, already yawning.
+
+**3. Today** (3.jpg)
+
+Living room at night, a clock showing eleven. Lucas in pajamas on the sofa with a game controller; Emma at a table with a laptop and a pile of finished papers.
+
+**4. The Apartment** (4.jpg)
+
+Hallway. Water running out from under a bathroom door; Emma with a mop and bucket; Lucas holding a rubber duck, looking thoughtful.
