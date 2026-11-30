@@ -28,8 +28,9 @@ Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files
 | `lesson_app.bat` | Take a `.md` file all the way to a lesson, in one window: lesson file, pictures, audio, upload, offline copy. Steps already done are skipped | `tools\from_md.py`, `convert.py`, `audio.py`, `offline.py` |
 | `1_images.bat` | Move the numbered PNGs from Downloads to `G:\My Drive\_YOUTUBE\<folder>` and convert them to JPG in `img\ytstory` | `tools\convert.py` |
 | `2_audio.bat` | Open the audio menu: lessons needing clips, make clips, new takes, Whisper check, upload | `tools\audio.py` |
-| `record_pending.bat` | Record, check and upload every card page, dialogue and grammar chapter whose audio is still pending. It lists them and asks before using any characters | `tools\pending.py` |
-| `record_scenes.bat` | Record a dialogue scene by scene (one ElevenLabs dialogue request per section), level each scene, cut it into the lesson's clips, check, offer to upload. Also saves each whole scene with an `.srt` for the video, in `G:\My Drive\_VIDEO\<course>-<slug>\` | `tools\scene.py` |
+| `record_pending.bat` | Record, check and upload every card page, dialogue and grammar chapter whose audio is still pending, line by line. It lists them and asks before using any characters. Not for a speaking lesson: use `record_scenes.bat` | `tools\pending.py` |
+| `record_scenes.bat` | **For a speaking lesson.** Record a dialogue scene by scene (one ElevenLabs dialogue request per section), level each scene, cut it into the lesson's clips in the real pauses between the lines, check, offer to upload. Also saves each whole scene with an `.srt` for the video, in `G:\My Drive\_VIDEO\<course>-<slug>\`. It asks before using any characters | `tools\scene.py` |
+| `recut_scenes.bat` | Cut a dialogue's scene recordings into its clips again, from the takes already on this computer: nothing is recorded, no characters are used. For lessons recorded before the cuts were moved into the real pauses (clips that lost their first sound, or ended on a snippet of the next line). Then upload | `tools\scene.py --recut` |
 | `pitch.bat` | Check the pitch of a Japanese lesson's clips: draws each clip's pitch curve beside the same line read by AivisSpeech (open it first), marks the lines to listen to, and opens the report | `tools\pitch.py` |
 | `my_single.bat` | Build an offline copy for yourself, of any course, without uploading it: type a lesson, a strand or a course (`fr/vocabulary/marche`). The copy lands in `G:\My Drive\SINGLES\<LANGUAGE>\` | `tools\offline.py` |
 | `3_offline.bat` | Build single-file offline lessons in `<course>\single\`: English by default, and it offers to upload them so each English page gets its Download button. For grammar chapters, run it before `5_publish.bat`: their copies are published | `tools\offline.py` |
@@ -110,14 +111,20 @@ A lesson is written `course/strand/slug`, for example `fr/listening/home_pantry_
 | `python -E tools\scene.py <lesson>` | Every scene of a dialogue, recorded as scenes and cut into clips. Replaces the clips of those scenes; the old ones go to `_replaced_<date>` beside the raw takes | **yes** |
 | `python -E tools\scene.py <lesson> --only 1 3` | Only scenes 1 and 3 | **yes** |
 | `python -E tools\scene.py <lesson> --list` | Only show the scenes and their sizes | no |
+| `python -E tools\scene.py <lesson> --recut` | Cut the scenes again from the takes already recorded (add `--only 1 3` for some scenes). Each cut goes in the real pause between two lines, found in the sound; a change of speaker with no pause is listed under `LISTEN`. Replaces the clips; the old ones go to `_replaced_<date>` | no |
 
 The usual order for a new lesson: `make`, listen to the clips Whisper marks `<<< check`, `--redo` the bad ones, then `upload`.
+
+The usual order for a new speaking lesson (Emma and Lucas): `record_scenes.bat` and the lesson's name, listen to what Whisper marks and to any clip listed under `LISTEN`, upload when it offers, then `6_transcripts.bat`, `preview.bat` and `5_publish.bat`. The scene recordings and their `.srt` files are then waiting in `G:\My Drive\_VIDEO\<course>-<slug>\` for `make_video.bat`.
 
 Things to know:
 
 - **Picture stories have two sets of clips:** the chunks (`01.mp3` …, played when a chunk is tapped) and one clip per page (`p01.mp3` …, played by Play page). French stories are read by Fr-Sophie with `eleven_v4` (`story_voice` in `assets\data\voices.json`). A story can name another reader with `"voice": {"narrator": "<voice id>"}`.
 - **Upload is what makes sound appear on the site.** Until then the Play buttons are grey (`"aud_ext": "mp3?v=pending"`).
 - **The menu only lists lessons that are pending or have clips missing.** A lesson that already has a `?v=` tag and all its clips on disk does not appear: upload it by name.
+- **A speaking lesson is recorded by scene, not by line.** `record_pending.bat` and `audio.py make` would record each line on its own: the conversation sounds stitched together and no scene audio or `.srt` is made for the video. If a speaking lesson shows up in the pending list, leave it there and run `record_scenes.bat`.
+- **Clips cut from a scene:** each cut is made in the real pause between two lines, found in the sound. `LISTEN` after a scene names clips where no pause was found. Lessons recorded before 30 November 2026 were cut at the moments ElevenLabs gave (clips ending on a sliver of the next line, or missing their first sound): `recut_scenes.bat` cuts them again for free, then `upload`. Details in `README.md`, "Dialogues recorded by scene".
+- **A pause on purpose:** `[pause]` or `[long pause]` at the start of a line's `"say"` (`"say": "[pause] Deux heures quarante."`). Not between every line: only where `LISTEN` says so, or before a punchline.
 - **Two voices in a dialogue:** add `"voice": {"E": "<voice id>"}` to the lesson file, one entry per speaker who should not use the course voice. The course voice is in `assets\data\voices.json`.
 - **A reading text's narration** (one recording, `audio_file`) is uploaded with the same `upload` command. It stamps `"audio_ver"` in the lesson file, so a re-recorded `audio.mp3` keeps its name and is still fetched fresh. No cache purging, no `audio2.mp3`.
 - **Japanese** uses the Jap-Soku voice with `eleven_v4`; male speakers get Jap-yuyu (`"voice": {"A": "r4qMc0xxpfgMQciUmPHW"}` in the lesson file). Whisper does not compare Japanese automatically: read its "heard" column.

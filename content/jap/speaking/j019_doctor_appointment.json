@@ -1,0 +1,418 @@
+{
+  "code": "J19",
+  "video": "https://youtube.com/shorts/HbBKbJIqO0o",
+  "scene": 19,
+  "title": "Making a Doctor's Appointment",
+  "subtitle": "でんわのまえに・でんわで・よやく・でんわのあと",
+  "level": "a2",
+  "topic": "Health",
+  "type": "dialogue",
+  "register": "casual at home, polite (desu/masu) and respectful forms on the phone",
+  "review": "Script, kana, kanji (say), translations, notes and questions written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese lines yet. The receptionist is read by Jap-yuyu (the pharmacist's voice of j018), a man's voice. Riku's family name, Mori, was invented for this lesson. The receptionist asks for 'hokenshō ka mainanbā kādo' because Japan is moving from the insurance card to the My Number card: check what clinics say now. No video line yet.",
+  "intro": "Five days after the pharmacy, Riku is still coughing, and this time he has to phone the clinic himself: four short scenes. Listen for yoyaku o onegai shitai n desu ga, for the receptionist's polite questions, and for how a day and a time are offered with … wa ikaga desu ka and confirmed with … desu ne.",
+  "aud_dir": "jap/speaking/doctor_appointment/",
+  "aud_ext": "mp3?v=2611300459",
+  "speakers": {
+    "E": "Emi",
+    "R": "Riku",
+    "U": "Uketsuke"
+  },
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "R": "v91rKRL5eccBa78cK3jT",
+    "U": "r4qMc0xxpfgMQciUmPHW"
+  },
+  "support": ["en"],
+  "related": ["jap/expressions/health"],
+  "sections": [
+    {
+      "title": "Denwa no mae ni",
+      "lines": [
+        {
+          "who": "E",
+          "romaji": "Mada seki ga deru ne. Mō itsuka da yo.",
+          "kana": "まだせきがでるね。もういつかだよ。",
+          "say": "まだ咳が出るね。もういつかだよ。",
+          "tr": {
+            "en": "You're still coughing. It's been five days already."
+          },
+          "note": "Mada: still. Seki ga deru: to cough. Itsuka: five days."
+        },
+        {
+          "who": "R",
+          "romaji": "Sono uchi naoru yo.",
+          "kana": "そのうちなおるよ。",
+          "say": "そのうち治るよ。",
+          "tr": {
+            "en": "It'll get better soon enough."
+          },
+          "note": "Sono uchi: before long. Naoru: to get better."
+        },
+        {
+          "who": "E",
+          "romaji": "Yakkyoku de \"itsuka made\" tte iwareta desho. Byōin ni denwa shite.",
+          "kana": "やっきょくで「いつかまで」っていわれたでしょ。びょういんにでんわして。",
+          "say": "薬局で「いつかまで」って言われたでしょ。病院に電話して。",
+          "tr": {
+            "en": "The pharmacy told us \"five days at most\", remember? Call the doctor."
+          },
+          "note": "Iwareta: was told. Desho: right? Denwa shite: call (a casual request). Byōin: a hospital or a doctor's office."
+        },
+        {
+          "who": "R",
+          "romaji": "Emi ga kawari ni denwa shite kurenai?",
+          "kana": "エミがかわりにでんわしてくれない？",
+          "say": "エミが代わりに電話してくれない？",
+          "tr": {
+            "en": "Won't you call for me, Emi?"
+          },
+          "note": "Kawari ni: in my place. … te kurenai?: won't you do it for me?"
+        },
+        {
+          "who": "E",
+          "romaji": "Byōki na no wa watashi ja nai yo.",
+          "kana": "びょうきなのはわたしじゃないよ。",
+          "say": "病気なのは私じゃないよ。",
+          "tr": {
+            "en": "I'm not the one who's sick."
+          },
+          "note": "Byōki na no wa…: the one who is sick is… Ja nai: is not."
+        },
+        {
+          "who": "R",
+          "romaji": "Iroiro kikaretara dō shiyō.",
+          "kana": "いろいろきかれたらどうしよう。",
+          "say": "いろいろ聞かれたらどうしよう。",
+          "tr": {
+            "en": "What if they ask me all sorts of things?"
+          },
+          "note": "Kikareru: to be asked. … tara dō shiyō: what shall I do if…?"
+        },
+        {
+          "who": "E",
+          "romaji": "Kikareru yo. Sore o kaiwa tte iu no.",
+          "kana": "きかれるよ。それをかいわっていうの。",
+          "say": "聞かれるよ。それを会話って言うの。",
+          "tr": {
+            "en": "They will. That's called a conversation."
+          },
+          "note": "Kaiwa: a conversation. … tte iu: is called…"
+        }
+      ]
+    },
+    {
+      "title": "Denwa de",
+      "lines": [
+        {
+          "who": "U",
+          "romaji": "Hai, Tanaka Kurinikku desu.",
+          "kana": "はい、たなかクリニックです。",
+          "say": "はい、田中クリニックです。",
+          "tr": {
+            "en": "Hello, Tanaka Clinic."
+          },
+          "note": "On the phone, a business says hai and its name. Kurinikku: a clinic."
+        },
+        {
+          "who": "R",
+          "romaji": "Sumimasen, yoyaku o onegai shitai n desu ga.",
+          "kana": "すみません、よやくをおねがいしたいんですが。",
+          "say": "すみません、予約をお願いしたいんですが。",
+          "tr": {
+            "en": "Excuse me, I'd like to make an appointment."
+          },
+          "note": "Yoyaku: an appointment, a booking. … o onegai shitai n desu ga: I'd like to ask for…; the ga at the end leaves the request soft."
+        },
+        {
+          "who": "U",
+          "romaji": "Hai. Dō nasaimashita ka?",
+          "kana": "はい。どうなさいましたか？",
+          "tr": {
+            "en": "Certainly. What seems to be the problem?"
+          },
+          "note": "Dō nasaimashita ka: the respectful form of dō shimashita ka, what happened? Doctors and receptionists ask it."
+        },
+        {
+          "who": "R",
+          "romaji": "Itsuka mae kara seki ga dete, nodo mo itai n desu.",
+          "kana": "いつかまえからせきがでて、のどもいたいんです。",
+          "say": "いつか前から咳が出て、喉も痛いんです。",
+          "tr": {
+            "en": "I've had a cough for five days, and my throat hurts too."
+          },
+          "note": "Itsuka mae kara: since five days ago. … n desu explains your situation."
+        },
+        {
+          "who": "U",
+          "romaji": "Netsu wa arimasu ka?",
+          "kana": "ねつはありますか？",
+          "say": "熱はありますか？",
+          "tr": {
+            "en": "Do you have a fever?"
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Sukoshi. Tsuma wa \"nai\" to itte imasu ga.",
+          "kana": "すこし。つまは「ない」といっていますが。",
+          "say": "少し。妻は「ない」と言っていますが。",
+          "tr": {
+            "en": "A little. Although my wife says I don't."
+          },
+          "note": "Sukoshi: a little. Tsuma: my wife. … to itte imasu: says that… Ga at the end: but…"
+        },
+        {
+          "who": "U",
+          "romaji": "Kochira wa hajimete desu ka?",
+          "kana": "こちらははじめてですか？",
+          "say": "こちらは初めてですか？",
+          "tr": {
+            "en": "Is this your first time here?"
+          },
+          "note": "Kochira: here, this place (polite). Hajimete: the first time."
+        },
+        {
+          "who": "R",
+          "romaji": "Hai, hajimete desu.",
+          "kana": "はい、はじめてです。",
+          "say": "はい、初めてです。",
+          "tr": {
+            "en": "Yes, it's my first time."
+          }
+        },
+        {
+          "who": "U",
+          "romaji": "Onamae o onegai shimasu.",
+          "kana": "おなまえをおねがいします。",
+          "say": "お名前をお願いします。",
+          "tr": {
+            "en": "Your name, please."
+          },
+          "note": "Onamae: your name, with the polite o-. Your own name is namae, without it."
+        },
+        {
+          "who": "R",
+          "romaji": "Mori Riku desu.",
+          "kana": "もりリクです。",
+          "tr": {
+            "en": "Riku Mori."
+          },
+          "note": "The family name comes first: Mori Riku."
+        }
+      ]
+    },
+    {
+      "title": "Yoyaku",
+      "lines": [
+        {
+          "who": "U",
+          "romaji": "Ashita no asa, hachi-ji jūgo-fun wa ikaga desu ka?",
+          "kana": "あしたのあさ、はちじじゅうごふんはいかがですか？",
+          "say": "あしたの朝、はちじじゅうごふんはいかがですか？",
+          "tr": {
+            "en": "How about tomorrow morning at eight fifteen?"
+          },
+          "note": "… wa ikaga desu ka: how about…? (polite). Ji: o'clock. Fun: minutes."
+        },
+        {
+          "who": "R",
+          "romaji": "Chotto hayai desu ne. Gogo wa aite imasu ka?",
+          "kana": "ちょっとはやいですね。ごごはあいていますか？",
+          "say": "ちょっと早いですね。午後はあいていますか？",
+          "tr": {
+            "en": "That's a bit early. Is the afternoon free?"
+          },
+          "note": "Hayai: early. Gogo: afternoon; gozen: morning. Aite iru: to be free, open."
+        },
+        {
+          "who": "U",
+          "romaji": "Mokuyōbi no yo-ji han wa ikaga desu ka?",
+          "kana": "もくようびのよじはんはいかがですか？",
+          "say": "木曜日のよじはんはいかがですか？",
+          "tr": {
+            "en": "How about Thursday at four thirty?"
+          },
+          "note": "Mokuyōbi: Thursday. Yo-ji: four o'clock (not yon-ji). Han: half past."
+        },
+        {
+          "who": "R",
+          "romaji": "Mokuyōbi no yo-ji han desu ne. Daijōbu desu.",
+          "kana": "もくようびのよじはんですね。だいじょうぶです。",
+          "say": "木曜日のよじはんですね。大丈夫です。",
+          "tr": {
+            "en": "Thursday at four thirty. That's fine."
+          },
+          "note": "… desu ne: he repeats the day and the time to check. Daijōbu desu: that's fine."
+        },
+        {
+          "who": "U",
+          "romaji": "Odenwa bangō o onegai shimasu.",
+          "kana": "おでんわばんごうをおねがいします。",
+          "say": "お電話番号をお願いします。",
+          "tr": {
+            "en": "Your phone number, please."
+          },
+          "note": "Denwa bangō: a phone number."
+        },
+        {
+          "who": "R",
+          "romaji": "Zero kyū zero, ichi ni san yon, go roku nana hachi desu.",
+          "kana": "ゼロきゅうゼロ、いちにさんよん、ごろくななはちです。",
+          "say": "ゼロ、きゅう、ゼロ、いち、に、さん、よん、ご、ろく、なな、はち、です。",
+          "tr": {
+            "en": "It's 090-1234-5678."
+          },
+          "note": "Say a phone number one number at a time, with a pause at each hyphen. In numbers 4 is yon and 7 is nana."
+        },
+        {
+          "who": "U",
+          "romaji": "Kashikomarimashita. Hokenshō ka mainanbā kādo o omochi kudasai.",
+          "kana": "かしこまりました。ほけんしょうかマイナンバーカードをおもちください。",
+          "say": "かしこまりました。保険証かマイナンバーカードをお持ちください。",
+          "tr": {
+            "en": "Certainly. Please bring your insurance card or your My Number card."
+          },
+          "note": "Kashikomarimashita: certainly (very polite). Hokenshō: a health insurance card. Ka: or. Omochi kudasai: please bring (respectful)."
+        },
+        {
+          "who": "R",
+          "romaji": "Wakarimashita. Yoroshiku onegai shimasu.",
+          "kana": "わかりました。よろしくおねがいします。",
+          "say": "わかりました。よろしくお願いします。",
+          "tr": {
+            "en": "I understand. Thank you."
+          },
+          "note": "Yoroshiku onegai shimasu closes a request: thank you in advance."
+        },
+        {
+          "who": "U",
+          "romaji": "Odaiji ni.",
+          "kana": "おだいじに。",
+          "say": "お大事に。",
+          "tr": {
+            "en": "Take care."
+          },
+          "note": "Odaiji ni: said to someone who is ill."
+        }
+      ]
+    },
+    {
+      "title": "Denwa no ato",
+      "lines": [
+        {
+          "who": "E",
+          "romaji": "Dō datta?",
+          "kana": "どうだった？",
+          "tr": {
+            "en": "How did it go?"
+          },
+          "note": "Dō datta?: how was it?"
+        },
+        {
+          "who": "R",
+          "romaji": "Mokuyōbi no yo-ji han ni yoyaku shita.",
+          "kana": "もくようびのよじはんによやくした。",
+          "say": "木曜日のよじはんに予約した。",
+          "tr": {
+            "en": "I made an appointment for Thursday at four thirty."
+          },
+          "note": "Yoyaku suru: to make an appointment. Ni marks the time."
+        },
+        {
+          "who": "E",
+          "romaji": "Hora, kantan datta desho.",
+          "kana": "ほら、かんたんだったでしょ。",
+          "say": "ほら、簡単だったでしょ。",
+          "tr": {
+            "en": "See? It was easy, wasn't it?"
+          },
+          "note": "Hora: see? Kantan: easy."
+        },
+        {
+          "who": "R",
+          "romaji": "Tte iu ka, mō yoku natte kita ki ga suru.",
+          "kana": "っていうか、もうよくなってきたきがする。",
+          "say": "っていうか、もう良くなってきた気がする。",
+          "tr": {
+            "en": "Actually, I feel like I'm already getting better."
+          },
+          "note": "Tte iu ka: or rather, actually (casual). Yoku natte kuru: to start getting better. Ki ga suru: I have a feeling that…"
+        },
+        {
+          "who": "E",
+          "romaji": "Yokatta. Ja, kyanseru no denwa shite.",
+          "kana": "よかった。じゃ、キャンセルのでんわして。",
+          "say": "よかった。じゃ、キャンセルの電話して。",
+          "tr": {
+            "en": "Good. Then call and cancel."
+          },
+          "note": "Yokatta: good, I'm glad. Kyanseru: cancelling."
+        },
+        {
+          "who": "R",
+          "romaji": "A. Netsu ga mata dete kita kamo.",
+          "kana": "あ。ねつがまたでてきたかも。",
+          "say": "あ。熱がまた出てきたかも。",
+          "tr": {
+            "en": "Oh. I think the fever may be coming back."
+          },
+          "note": "Mata: again. Dete kuru: to come out, to start. Kamo: maybe. He would rather be ill than phone again."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Asking for an appointment: yoyaku o onegai shitai n desu ga (I'd like to make an appointment).",
+    "The receptionist's polite questions: Dō nasaimashita ka? Netsu wa arimasu ka? Kochira wa hajimete desu ka? Onamae o onegai shimasu.",
+    "Saying what is wrong: itsuka mae kara seki ga dete, nodo mo itai n desu. … mae kara: since … ago.",
+    "Offering a time: … wa ikaga desu ka (how about…?). Accepting: daijōbu desu. Too early: chotto hayai desu ne. Gogo wa aite imasu ka? (is the afternoon free?)",
+    "Times: hachi-ji jūgo-fun (8:15), yo-ji han (4:30). Four o'clock is yo-ji, never yon-ji.",
+    "Confirm by repeating with desu ne: Mokuyōbi no yo-ji han desu ne.",
+    "Hokenshō: a health insurance card. Mainanbā kādo: the My Number card, which now serves as one. Bring it to every visit.",
+    "Odaiji ni: take care, said to someone who is ill. Yoroshiku onegai shimasu closes a request."
+  ],
+  "questions": [
+    {
+      "q": "How does Riku ask for an appointment?",
+      "options": [
+        "Yoyaku o onegai shitai n desu ga.",
+        "Yoyaku wa irimasen.",
+        "Byōin ga hoshii n desu ga."
+      ],
+      "answer": 0,
+      "why": "Yoyaku: an appointment. … o onegai shitai n desu ga: I'd like to ask for…"
+    },
+    {
+      "q": "Dō nasaimashita ka? What does the receptionist want to know?",
+      "options": ["His name", "What is wrong with him", "His phone number"],
+      "answer": 1,
+      "why": "Dō nasaimashita ka: what seems to be the problem?"
+    },
+    {
+      "q": "How long has Riku had a cough?",
+      "options": ["Kesa kara", "Mokuyōbi kara", "Itsuka mae kara"],
+      "answer": 2,
+      "why": "Itsuka mae kara: since five days ago."
+    },
+    {
+      "q": "When is the appointment?",
+      "options": [
+        "Ashita no asa, hachi-ji jūgo-fun",
+        "Mokuyōbi no yo-ji han",
+        "Mokuyōbi no hachi-ji han"
+      ],
+      "answer": 1,
+      "why": "Ashita no asa was chotto hayai for him. Yo-ji han: four thirty."
+    },
+    {
+      "q": "Why does Riku say the fever may be coming back?",
+      "options": [
+        "He is very ill.",
+        "He doesn't want to phone again to cancel.",
+        "The receptionist told him to stay in bed."
+      ],
+      "answer": 1,
+      "why": "He would rather be ill than make another phone call."
+    }
+  ]
+}

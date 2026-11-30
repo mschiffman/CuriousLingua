@@ -4,11 +4,16 @@
     python -E tools/scene.py <lesson>                 every scene of the lesson
     python -E tools/scene.py <lesson> --only 1 3      only scenes 1 and 3
     python -E tools/scene.py <lesson> --list          only show the scenes and their sizes
+    python -E tools/scene.py <lesson> --recut         cut the takes already recorded again: no new recording, no characters
 
 A scene is one section of a dialogue lesson. ElevenLabs gets the whole scene in one request (text to dialogue), so the
 two voices play it together, and it sends back the time at which every line starts and ends. The scene is then
   1. leveled as a whole, once, to the course loudness (so a whisper stays quieter than a shout),
-  2. cut at those times into the lesson's clips, 01.mp3, 02.mp3 ... (the clips it replaces are moved aside, not deleted),
+  2. cut into the lesson's clips, 01.mp3, 02.mp3 ... (the clips it replaces are moved aside, not deleted). The times
+     ElevenLabs sends are rough: one moment per change of speaker, in steps of 0.08 s, often a little inside the next
+     line. So each cut is moved into the real pause nearest to that moment, found in the sound itself: a clip ends
+     just after its line and the next begins just before its own. A change of speaker with no pause to be found is
+     cut at the reported moment and listed, to listen to,
   3. checked with Whisper,
 and the whole scene is also saved, with a subtitle file timed to the line, for the video of the scene.
 
@@ -18,9 +23,11 @@ Each speaker needs a voice in the lesson file: "voice": { "E": "<voice id>", "L"
 The model is the lesson's "voice_model", else the course model in assets/data/voices.json; if ElevenLabs refuses that
 model for dialogue, the request is sent again with its own default (a refused request is not billed).
 Afterwards: listen on the page (preview.bat), then `python -E tools\\audio.py upload <lesson>`."""
+import array
 import base64
 import datetime
 import json
+import math
 import os
 import re
 import shutil
@@ -37,6 +44,8 @@ API = "https://api.elevenlabs.io/v1/text-to-dialogue/with-timestamps?output_form
 REELS = r"G:\My Drive\_VIDEO"   # the scene recordings for videos go in a folder here (else beside the raw takes)
 LEAD, TAIL = 0.05, 0.15      # seconds kept before and after a line when it is cut out
 MAX_CHARS = 2000             # ElevenLabs: at most this many characters in one dialogue request
+PAUSE_DB, PAUSE_MIN = 35, 0.08   # a pause: at least this long, this many dB under the loudest part of the scene
+CLOSE, REACH = 0.25, 0.9     # a pause this near the reported moment is trusted (the longest wins); none: look this far
 
 
 def scenes(L):
@@ -99,13 +108,52 @@ def line_times(got, count):
     return times, ""
 
 
+def pauses(path):
+    """[(start, end)] of every pause in a recording, in seconds"""
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    a, w = array.array("h", pcm[:len(pcm) // 2 * 2]), 160   # 10 ms windows
+    db = [20 * math.log10(max(1.0, math.sqrt(sum(x * x for x in a[i:i + w]) / w)) / 32768) for i in range(0, len(a) - w + 1, w)]
+    if not db:
+        return []
+    quiet, out, first = max(db) - PAUSE_DB, [], None
+    for i, x in enumerate(db + [0.0]):
+        if x < quiet and first is None:
+            first = i
+        elif x >= quiet and first is not None:
+            if (i - first) * 0.01 >= PAUSE_MIN:
+                out.append((first * 0.01, i * 0.01))
+            first = None
+    return out
+
+
+def breaks(times, gaps):
+    """The real pause between each line and the next: [(pause start, pause end) or None], one per change of speaker.
+    A pause must lie after the middle of the line before and before the middle of the line after, and not before the
+    pause already taken."""
+    out, used = [], 0.0
+    for i in range(len(times) - 1):
+        lo, hi = sorted((times[i][1], times[i + 1][0]))
+        after = max(used, (times[i][0] + times[i][1]) / 2)
+        before = (times[i + 1][0] + times[i + 1][1]) / 2
+        near = [(max(0.0, lo - g[1], g[0] - hi), g) for g in gaps if g[0] >= after and g[1] <= before]
+        close = [g for d, g in near if d <= CLOSE]
+        if close:
+            pick = max(close, key=lambda g: g[1] - g[0])
+        else:
+            far = [(d, g) for d, g in near if d <= REACH]
+            pick = min(far)[1] if far else None
+        out.append(pick)
+        used = pick[1] if pick else max(used, hi)
+    return out
+
+
 def stamp(t):
     ms = int(round(t * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def record(L, k, title, lines, model, aside):
-    """One scene: ask ElevenLabs, level, cut. Returns the clip numbers it made."""
+def record(L, k, title, lines, model, aside, recut=False):
+    """One scene: ask ElevenLabs (or, to cut again, read the take that is there), level, cut. Returns the clip numbers it made."""
     v = audio.VOICES[L["course"]]
     media, raw = audio.paths(L)
     os.makedirs(media, exist_ok=True)
@@ -114,14 +162,24 @@ def record(L, k, title, lines, model, aside):
     inputs = [{"text": voiced(l), "voice_id": per.get(l.get("who"))} for l in lines]
     rawf = os.path.join(raw, f"scene_{k:02d}.mp3")
 
-    got, used = dialogue(inputs, model)
-    if os.path.exists(rawf):   # the scene's last take goes aside with the clips cut from it
-        os.makedirs(aside, exist_ok=True)
-        for f in (rawf, rawf[:-4] + ".json"):
-            if os.path.exists(f):
-                shutil.move(f, os.path.join(aside, os.path.basename(f)))
-    open(rawf, "wb").write(base64.b64decode(got.pop("audio_base64")))
-    json.dump({"lines": [l["n"] for l in lines], "inputs": inputs, "model": used, **got}, open(rawf[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False)
+    if recut:   # the take and its times are on disk: nothing is asked of ElevenLabs
+        if not (os.path.exists(rawf) and os.path.exists(rawf[:-4] + ".json")):
+            print(f"   scene {k}: no take to cut again ({rawf}). Left alone.")
+            return []
+        got = json.load(open(rawf[:-4] + ".json", encoding="utf-8"))
+        if [x.get("text") for x in got.get("inputs", [])] != [x["text"] for x in inputs]:
+            print(f"   scene {k}: its lines have changed since this take was recorded. Left alone: record it again.")
+            return []
+        used = got.get("model")
+    else:
+        got, used = dialogue(inputs, model)
+        if os.path.exists(rawf):   # the scene's last take goes aside with the clips cut from it
+            os.makedirs(aside, exist_ok=True)
+            for f in (rawf, rawf[:-4] + ".json"):
+                if os.path.exists(f):
+                    shutil.move(f, os.path.join(aside, os.path.basename(f)))
+        open(rawf, "wb").write(base64.b64decode(got.pop("audio_base64")))
+        json.dump({"lines": [l["n"] for l in lines], "inputs": inputs, "model": used, **got}, open(rawf[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False)
     times, why = line_times(got, len(lines))
     if not times:
         sys.exit(f"scene {k}: {why}. The recording is kept ({rawf}) but was not cut: the old clips are untouched.")
@@ -140,12 +198,27 @@ def record(L, k, title, lines, model, aside):
         gain += v["lufs"] - loud
     out = ["-b:a", "320k"] if stereo else ["-ac", "1", "-b:a", "192k"]
 
-    # 2. cut: each line with a little air, never into its neighbours
-    cuts = []
+    # 2. cut: each line with a little air, never into its neighbours. Between two lines the cut goes in the real
+    #    pause: this clip ends just after the pause begins, the next starts just before it ends
+    gaps = breaks(times, pauses(rawf))
+    cuts, starts, unsure = [], [], []
     for i, (a, b) in enumerate(times):
-        lo = 0.0 if i == 0 else (times[i - 1][1] + a) / 2
-        hi = end if i == len(times) - 1 else (b + times[i + 1][0]) / 2
-        cuts.append((max(lo, a - LEAD), min(hi, b + TAIL, end)))
+        g0, g1 = (gaps[i - 1] if i else None), (gaps[i] if i < len(times) - 1 else None)
+        if i == 0:
+            lo = max(0.0, a - LEAD)
+        elif g0:
+            lo = g0[1] - min(LEAD, (g0[1] - g0[0]) / 2)
+        else:
+            lo = max((times[i - 1][1] + a) / 2, a - LEAD)
+        if i == len(times) - 1:
+            hi = min(b + TAIL, end)
+        elif g1:
+            hi = g1[0] + min(TAIL, (g1[1] - g1[0]) / 2)
+        else:
+            hi = min((b + times[i + 1][0]) / 2, b + TAIL, end)
+            unsure.append(lines[i]["n"])
+        cuts.append((lo, max(hi, lo + 0.05)))
+        starts.append(a if i == 0 else g0[1] if g0 else a)   # when the line is first heard: where its subtitle begins
     made = []
     for l, (a, b) in zip(lines, cuts):
         n, clip = l["n"], lib.clip_file(L, l["n"])
@@ -180,13 +253,16 @@ def record(L, k, title, lines, model, aside):
     name = os.path.join(home, f"{L['slug']}{k}")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", rawf, "-af", f"{whole},{finish}", *out, name + ".mp3"], check=True)
     with open(name + ".srt", "w", encoding="utf-8", newline="\r\n") as f:
-        for i, (l, (a, b)) in enumerate(zip(lines, times), 1):
-            f.write(f"{i}\n{stamp(a)} --> {stamp(min(b, end))}\n{shown(l, french)}\n\n")
+        for i, l in enumerate(lines):   # a subtitle stays until the next line is heard
+            last = i == len(lines) - 1
+            f.write(f"{i + 1}\n{stamp(starts[i])} --> {stamp(min(times[i][1], end) if last else starts[i + 1])}\n{shown(l, french)}\n\n")
     print(f"   scene {k} ({title}): {len(made)} clips, {loud:.1f} LUFS, model {used}\n   for the video: {name}.mp3 and .srt")
+    if unsure:
+        print(f"   LISTEN: no pause found after clip(s) {', '.join(f'{n:02d}' for n in unsure)}: cut at the moment ElevenLabs gave, which may clip a word or let the next line in")
     return made
 
 
-def run(L, only):
+def run(L, only, recut=False):
     todo = [(k, t, ls) for k, t, ls in scenes(L) if not only or k in only]
     if not todo:
         sys.exit("no such scene")
@@ -204,7 +280,7 @@ def run(L, only):
     made = []
     for k, t, ls in todo:
         print(f"\n=== {L['id']}  scene {k}: {t} ===")
-        made += record(L, k, t, ls, model, aside)
+        made += record(L, k, t, ls, model, aside, recut)
     if os.path.isdir(aside):
         print(f"\nThe clips these replace are in {aside}")
     try:
@@ -221,6 +297,8 @@ def show(L):
 
 def main():
     a = sys.argv[1:]
+    recut = "--recut" in a
+    a = [x for x in a if x != "--recut"]
     asked = not a
     if asked:
         a = [input("Lesson (for example fr/speaking/f009_agree): ").strip()]
@@ -232,11 +310,12 @@ def main():
         return
     only = [int(x) for x in a[a.index("--only") + 1:] if x.isdigit()] if "--only" in a else []
     if asked:
-        only = [int(x) for x in re.findall(r"\d+", input("Scenes to record (Enter = all, or numbers such as 1 3): "))]
+        only = [int(x) for x in re.findall(r"\d+", input(f"Scenes to {'cut again' if recut else 'record'} (Enter = all, or numbers such as 1 3): "))]
         size = sum(len(voiced(l)) for k, _, ls in scenes(L) if not only or k in only for l in ls)
-        if input(f"Record about {size:,} characters? The clips of these scenes will be replaced (the old ones are kept aside). (y/n) ").strip().lower() != "y":
+        ask = "Cut these scenes again from the takes already recorded? Nothing is recorded and no characters are used." if recut else f"Record about {size:,} characters?"
+        if input(f"{ask} The clips of these scenes will be replaced (the old ones are kept aside). (y/n) ").strip().lower() != "y":
             return
-    run(L, only)
+    run(L, only, recut)
     print(f"\nListen on the page (preview.bat). Then upload: python -E tools\\audio.py upload {L['id']}")
     if asked and input("Upload now? (y/n) ").strip().lower() == "y":
         audio.upload(audio.get(L["id"]))

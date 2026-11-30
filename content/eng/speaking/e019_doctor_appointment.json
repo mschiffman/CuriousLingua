@@ -1,0 +1,260 @@
+{
+  "code": "E19",
+  "video": "https://youtube.com/shorts/aJdzv-Ceq5E",
+  "scene": 19,
+  "title": "Making a Doctor's Appointment",
+  "subtitle": "Calling the doctor's office to make an appointment",
+  "level": "a2",
+  "topic": "Health",
+  "type": "dialogue",
+  "review": "Script, notes and questions written by Claude: check the notes and the questions. No Burmese yet. The receptionist (R) is read by the pharmacist's voice of e018. Lucas's family name, Morel, was invented for this lesson. No video line yet.",
+  "intro": "Five days after the pharmacy, Lucas is still coughing, and this time he has to call the doctor's office himself: four short scenes. Listen for how he asks for an appointment, the questions the receptionist asks, and how they agree on a day and a time.",
+  "aud_dir": "eng/speaking/doctor_appointment/",
+  "aud_ext": "mp3?v=2611300458",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "R": "Receptionist"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI",
+    "R": "TOWjK573x9w4MlmKG5BW"
+  },
+  "related": ["eng/expressions/health"],
+  "sections": [
+    {
+      "title": "Before the Call",
+      "lines": [
+        {
+          "who": "E",
+          "text": "You're still coughing. It's been five days.",
+          "note": "Still: it has not stopped. It's been five days = five days have passed."
+        },
+        {
+          "who": "L",
+          "text": "It'll go away.",
+          "note": "It'll = it will. Go away: stop, disappear."
+        },
+        {
+          "who": "E",
+          "text": "The pharmacist said five days, max. Call the doctor.",
+          "note": "Max = maximum: not more than."
+        },
+        {
+          "who": "L",
+          "text": "Can't you call for me?",
+          "note": "Can't you…?: you ask for a favor and hope the answer is yes."
+        },
+        {
+          "who": "E",
+          "text": "I'm not the one who's sick.",
+          "note": "The one who…: the person who…"
+        },
+        {
+          "who": "L",
+          "text": "What if they ask me questions?",
+          "note": "What if…?: you are worried that something may happen."
+        },
+        {
+          "who": "E",
+          "text": "They will. It's called a conversation.",
+          "note": "They will = they will ask you questions. It's called…: that is its name."
+        }
+      ]
+    },
+    {
+      "title": "On the Phone",
+      "lines": [
+        {
+          "who": "R",
+          "text": "Doctor Miller's office, how can I help you?",
+          "note": "On the phone, an office says its name first. How can I help you?: what do you need?"
+        },
+        {
+          "who": "L",
+          "text": "Hi, I'd like to make an appointment, please.",
+          "note": "Make an appointment: fix a day and a time to see someone. I'd like to… is polite."
+        },
+        {
+          "who": "R",
+          "text": "Sure. What's the reason for your visit?",
+          "note": "The reason for your visit: why you want to see the doctor."
+        },
+        {
+          "who": "L",
+          "text": "I've had a cough for five days, and my throat hurts.",
+          "note": "I've had… for five days: it started five days ago and I still have it."
+        },
+        {
+          "who": "R",
+          "text": "Do you have a fever?"
+        },
+        {
+          "who": "L",
+          "text": "A little. Well, my wife says no.",
+          "note": "Well…: he changes what he just said."
+        },
+        {
+          "who": "R",
+          "text": "Are you a new patient?",
+          "note": "A patient: a person who sees a doctor. A new patient has never been to this doctor."
+        },
+        {
+          "who": "L",
+          "text": "Yes, this is my first time."
+        },
+        {
+          "who": "R",
+          "text": "Can I get your name, please?",
+          "note": "Can I get…?: a polite way to ask for information."
+        },
+        {
+          "who": "L",
+          "text": "Lucas Morel. M, O, R, E, L.",
+          "note": "Spell your name letter by letter. People often ask: How do you spell that?"
+        }
+      ]
+    },
+    {
+      "title": "The Appointment",
+      "lines": [
+        {
+          "who": "R",
+          "text": "I have an opening tomorrow morning at eight fifteen.",
+          "note": "An opening: a free time. Eight fifteen: 8:15."
+        },
+        {
+          "who": "L",
+          "text": "That's a little early. Do you have anything in the afternoon?",
+          "note": "Do you have anything…?: is there a free time…?"
+        },
+        {
+          "who": "R",
+          "text": "How about Thursday at four thirty?",
+          "note": "How about…?: a suggestion."
+        },
+        {
+          "who": "L",
+          "text": "Thursday at four thirty works for me.",
+          "note": "It works for me = it is a good time for me. Say the day and the time again to check."
+        },
+        {
+          "who": "R",
+          "text": "And a phone number where we can reach you?",
+          "note": "Reach you: call you and find you."
+        },
+        {
+          "who": "L",
+          "text": "Sure. It's nine one nine, five five five, zero one four two.",
+          "note": "Say a phone number one number at a time. 0 is zero or oh."
+        },
+        {
+          "who": "R",
+          "text": "Got it. Please bring your insurance card and a photo ID.",
+          "note": "Got it = I wrote it down. Insurance card: the card that shows who pays for your health care. A photo ID: a card with your name and your photo."
+        },
+        {
+          "who": "L",
+          "text": "Okay. Thank you so much."
+        },
+        {
+          "who": "R",
+          "text": "You're welcome. See you Thursday.",
+          "note": "See you Thursday: goodbye until Thursday."
+        }
+      ]
+    },
+    {
+      "title": "After the Call",
+      "lines": [
+        {
+          "who": "E",
+          "text": "So?",
+          "note": "So?: tell me what happened."
+        },
+        {
+          "who": "L",
+          "text": "I have an appointment Thursday at four thirty."
+        },
+        {
+          "who": "E",
+          "text": "See? That wasn't so hard.",
+          "note": "See?: I told you. Not so hard: easy enough."
+        },
+        {
+          "who": "L",
+          "text": "Actually, I already feel better.",
+          "note": "Actually: in fact (a surprise). Feel better: be less sick."
+        },
+        {
+          "who": "E",
+          "text": "Great. Then call back and cancel.",
+          "note": "Call back: phone again. Cancel: say you are not coming."
+        },
+        {
+          "who": "L",
+          "text": "Oh. I think the fever's coming back.",
+          "note": "Come back: return. He does not want to make another phone call."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Asking for an appointment: I'd like to make an appointment, please.",
+    "The receptionist's questions: What's the reason for your visit? Do you have a fever? Are you a new patient? Can I get your name, please?",
+    "Saying what is wrong: I've had a cough for five days. My throat hurts. I have a fever.",
+    "Agreeing on a time: I have an opening tomorrow at… / That's a little early. / Do you have anything in the afternoon? / How about Thursday at four thirty? / That works for me.",
+    "Times: eight fifteen (8:15), four thirty (4:30). Phone numbers: one number at a time.",
+    "What to bring: your insurance card and a photo ID.",
+    "Make an appointment, have an appointment, cancel an appointment. Call back: phone again."
+  ],
+  "questions": [
+    {
+      "q": "Lucas wants to see the doctor. What does he say on the phone?",
+      "options": [
+        "I'd like to make an appointment, please.",
+        "I'd like to make a doctor, please.",
+        "Give me Thursday."
+      ],
+      "answer": 0,
+      "why": "I'd like to make an appointment, please: the polite way to ask."
+    },
+    {
+      "q": "\"What's the reason for your visit?\" What does the receptionist want to know?",
+      "options": [
+        "His name",
+        "His phone number",
+        "Why he wants to see the doctor"
+      ],
+      "answer": 2,
+      "why": "The reason for your visit: why you are coming."
+    },
+    {
+      "q": "How long has Lucas had a cough?",
+      "options": ["Since this morning", "For five days", "Since Thursday"],
+      "answer": 1,
+      "why": "I've had a cough for five days."
+    },
+    {
+      "q": "When is the appointment?",
+      "options": [
+        "Tomorrow morning at eight fifteen",
+        "Thursday at four thirty",
+        "Thursday at eight fifteen"
+      ],
+      "answer": 1,
+      "why": "Tomorrow morning was too early. Thursday at four thirty works for him."
+    },
+    {
+      "q": "Why does Lucas say the fever is coming back?",
+      "options": [
+        "He is very sick.",
+        "He does not want to call back and cancel.",
+        "The receptionist told him to stay in bed."
+      ],
+      "answer": 1,
+      "why": "He is afraid of the phone, so he would rather be sick."
+    }
+  ]
+}
