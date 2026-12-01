@@ -189,7 +189,7 @@ Then `5_publish.bat` (for a grammar chapter, `7_grammar.bat` first). The page sh
 
 ### Make or change a grammar chapter
 
-A grammar chapter (`content\eng\grammar\g001_present_simple.json`; `README.md`, "Grammar chapters") has its own page tool. In this order:
+A grammar chapter (`content\eng\grammar\g001_present_simple.json`; `README.md`, "Grammar chapters") has its own page tool. The French chapters (`content\fr\grammar\c001_passe_compose_avoir.json`, codes C1, C2 …) go through the same steps; step 4 is skipped for them, since their offline copies are not published. In this order:
 
 1. Edit the lesson file (or copy one to start a new chapter). Pictures, if any, go in the chapter's picture folder as `1.jpg` … one per scene.
 2. `7_grammar.bat`: writes the page, and adds any new lines to the lesson's list of clips.

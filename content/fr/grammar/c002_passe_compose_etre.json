@@ -1,0 +1,601 @@
+{
+  "code": "C2",
+  "video": "https://youtube.com/shorts/7zevc8jxwwA",
+  "title": "Le passé composé avec être",
+  "subtitle": "Je suis allé: the verbs that take être, and their agreement",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 2,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas came home at four in the morning, went to the wrong place to meet Emma's mother, and lost the neighbours' cat. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c002_passe_compose_etre/",
+  "aud_ext": "mp3?v=2612011053",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c001_passe_compose_avoir"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Je suis allé: the verbs that take être, and their agreement"
+    },
+    "scenes": [
+      {
+        "title": "La soirée",
+        "image_note": "Bedroom, grey early-morning light. Lucas tiptoeing in, still in his coat, shoes in his hand. Emma sitting up in bed with the lamp on, pointing at the alarm clock: 4:00.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[es sorti]] hier soir ?",
+            "tr": {
+              "en": "Did you go out last night?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Je [[suis allé]] au cinéma avec Paul.",
+            "tr": {
+              "en": "Yes. I went to the cinema with Paul."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et tu [[es rentré]] à quelle heure ?",
+            "tr": {
+              "en": "And what time did you come home?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[suis rentré]] tôt.",
+            "tr": {
+              "en": "I came home early."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[es rentré]] à quatre heures du matin.",
+            "tr": {
+              "en": "You came home at four in the morning."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Tôt le matin.",
+            "tr": {
+              "en": "Yes. Early in the morning."
+            }
+          }
+        ]
+      },
+      {
+        "title": "La gare",
+        "image_note": "Split picture. Left: an older woman alone on a station platform with a suitcase. Right: Lucas in an airport arrivals hall holding a sign that says MAMAN, looking at his watch.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ma mère [[est arrivée]] à la gare à midi.",
+            "tr": {
+              "en": "My mother arrived at the station at noon."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi aussi, je [[suis arrivé]] à midi.",
+            "tr": {
+              "en": "I arrived at noon too."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Toi, tu [[es allé]] à l'aéroport.",
+            "tr": {
+              "en": "You went to the airport."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[suis arrivé]] à l'heure. Au mauvais endroit.",
+            "tr": {
+              "en": "I arrived on time. At the wrong place."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle [[est restée]] une heure sur le quai.",
+            "tr": {
+              "en": "She stayed on the platform for an hour."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et après ?",
+            "tr": {
+              "en": "And then?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle [[est venue]] en taxi. C'est toi qui paies.",
+            "tr": {
+              "en": "She came by taxi. You're paying."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le réveil",
+        "image_note": "Bedroom. Emma dressed and ready, standing by the bed with a coffee. Lucas flat under the duvet, one arm out, hand on a ringing alarm clock showing 6:00.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[t'es levé]] à quelle heure ?",
+            "tr": {
+              "en": "What time did you get up?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[me suis levé]] à six heures.",
+            "tr": {
+              "en": "I got up at six."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non. Moi, je [[me suis levée]] à six heures. Toi, tu [[t'es réveillé]] à six heures.",
+            "tr": {
+              "en": "No. I got up at six. You woke up at six."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est pareil.",
+            "tr": {
+              "en": "Same thing."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ensuite, tu [[t'es rendormi]].",
+            "tr": {
+              "en": "Then you went back to sleep."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[ne me suis pas rendormi]]. Je [[me suis reposé]] les yeux fermés.",
+            "tr": {
+              "en": "I didn't go back to sleep. I rested with my eyes closed."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le chat",
+        "image_note": "A neighbour's front door standing open. Lucas in the doorway holding a set of keys and a tin of cat food. A cat's tail disappearing round the corner of the stairs.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Les voisins [[sont partis]] en vacances ce matin.",
+            "tr": {
+              "en": "The neighbours left on holiday this morning."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ils [[sont passés]] hier pour me donner leurs clés.",
+            "tr": {
+              "en": "They came by yesterday to give me their keys."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Pour le chat ?",
+            "tr": {
+              "en": "For the cat?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Je [[suis monté]] chez eux à midi.",
+            "tr": {
+              "en": "Yes. I went up to their place at noon."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et le chat ?",
+            "tr": {
+              "en": "And the cat?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il [[est sorti]] quand je [[suis entré]]. Il [[n'est pas revenu]].",
+            "tr": {
+              "en": "He went out when I went in. He hasn't come back."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Je suis allé au cinéma. Which helping verb is this?"
+        },
+        "a": {
+          "en": "[[être]], not avoir: je suis allé. A small group of verbs takes être."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: je suis arrivé (Lucas), elle est arrivée (the mother). Why the extra e?"
+        },
+        "a": {
+          "en": "With être, the participle [[agrees]] with the subject: +e for a woman, +s for more than one."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Je me suis levé. Which verbs are these?"
+        },
+        "a": {
+          "en": "Verbs with [[se]] (se lever, se réveiller): they always take être."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: aller, partir, monter, sortir, entrer, revenir. What do these verbs have in common?"
+        },
+        "a": {
+          "en": "They are verbs of [[coming and going]]: a change of place."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "About fifteen verbs make the passé composé with [[être]], not avoir: je [[suis]] allé, tu [[es]] parti, elle [[est]] arrivée.",
+          "They are verbs of coming and going, or a change of state: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, retourner, passer, naître, mourir, and those built on them (rentrer, revenir, devenir).",
+          "With être, the participle agrees with the subject, like an adjective: il est parti, elle est parti[[e]], ils sont parti[[s]], elles sont parti[[es]]. You usually hear no difference; you must write it.",
+          "Every verb with se (se lever, se coucher, se promener) also takes être: je [[me suis]] levé, elle [[s'est]] couchée.",
+          "Negative: ne and pas go around être, and around the pronoun too: je [[ne suis pas]] sorti, je [[ne me suis pas]] levé.",
+          "Monter, descendre, sortir, rentrer, passer and retourner take [[avoir]] when they have a direct object: je suis sorti, but j'[[ai]] sorti la poubelle.",
+          "On takes être like il, and the participle can agree with the people it means: on est allé[[s]] au cinéma."
+        ]
+      },
+      "tables": [
+        {
+          "title": "être + participe passé",
+          "rows": [
+            ["je [[suis]] allé(e)", "nous [[sommes]] allé(e)s"],
+            ["tu [[es]] allé(e)", "vous [[êtes]] allé(e)(s)"],
+            [
+              "il [[est]] allé · elle [[est]] allée",
+              "ils [[sont]] allés · elles [[sont]] allées"
+            ],
+            ["négation", "je [[ne suis pas]] allé(e)"]
+          ]
+        },
+        {
+          "title": "Les verbes avec être",
+          "rows": [
+            ["aller → [[allé]]", "venir → [[venu]]"],
+            ["arriver → [[arrivé]]", "partir → [[parti]]"],
+            ["entrer → [[entré]]", "sortir → [[sorti]]"],
+            ["monter → [[monté]]", "descendre → [[descendu]]"],
+            ["rester → [[resté]]", "tomber → [[tombé]]"],
+            ["naître → [[né]]", "mourir → [[mort]]"]
+          ]
+        },
+        {
+          "title": "Verbes avec se",
+          "rows": [
+            ["je [[me suis]] levé(e)", "nous [[nous sommes]] levé(e)s"],
+            ["tu [[t'es]] levé(e)", "vous [[vous êtes]] levé(e)(s)"],
+            [
+              "il [[s'est]] levé · elle [[s'est]] levée",
+              "ils [[se sont]] levés"
+            ],
+            ["négation", "je [[ne me suis pas]] levé(e)"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "J'ai allé au cinéma.",
+        "right": "Je [[suis]] allé au cinéma.",
+        "note": {
+          "en": "aller takes être. English 'I have gone' does not help here."
+        }
+      },
+      {
+        "wrong": "Elle est arrivé à midi.",
+        "right": "Elle est arrivé[[e]] à midi.",
+        "note": {
+          "en": "With être, the participle agrees with the subject: +e for elle."
+        }
+      },
+      {
+        "wrong": "Je m'ai levé à six heures.",
+        "right": "Je [[me suis]] levé à six heures.",
+        "note": {
+          "en": "Verbs with se always take être."
+        }
+      },
+      {
+        "wrong": "Je suis pas allé au travail.",
+        "right": "Je [[ne suis pas]] allé au travail.",
+        "note": {
+          "en": "In writing, keep ne: ne and pas go around être. (In speech you will hear 'je suis pas allé'.)"
+        }
+      },
+      {
+        "wrong": "Je me ne suis pas levé.",
+        "right": "Je [[ne me]] suis pas levé.",
+        "note": {
+          "en": "ne comes first, then the pronoun: ne me suis pas."
+        }
+      },
+      {
+        "wrong": "Elle a resté à la maison.",
+        "right": "Elle [[est restée]] à la maison.",
+        "note": {
+          "en": "rester takes être, although nothing moves."
+        }
+      },
+      {
+        "wrong": "Je suis sorti la poubelle.",
+        "right": "J'[[ai]] sorti la poubelle.",
+        "note": {
+          "en": "With a direct object (la poubelle), sortir takes avoir."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "avoir or être?"
+        },
+        "labels": ["avoir", "être"],
+        "items": [
+          {
+            "s": "aller",
+            "answer": 1
+          },
+          {
+            "s": "manger",
+            "answer": 0
+          },
+          {
+            "s": "arriver",
+            "answer": 1
+          },
+          {
+            "s": "voir",
+            "answer": 0
+          },
+          {
+            "s": "rester",
+            "answer": 1
+          },
+          {
+            "s": "se lever",
+            "answer": 1
+          },
+          {
+            "s": "prendre",
+            "answer": 0
+          },
+          {
+            "s": "partir",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je ___ allé au cinéma.",
+            "options": ["ai", "suis", "est"],
+            "answer": 1
+          },
+          {
+            "s": "Ma mère est ___ à midi.",
+            "options": ["arrivé", "arrivée", "arrivés"],
+            "answer": 1
+          },
+          {
+            "s": "Les voisins sont ___ ce matin.",
+            "options": ["parti", "partie", "partis"],
+            "answer": 2
+          },
+          {
+            "s": "Tu ___ levé à quelle heure ?",
+            "options": ["t'es", "t'as", "es"],
+            "answer": 0
+          },
+          {
+            "s": "Lucas ___ le film.",
+            "options": ["est vu", "a vu", "s'est vu"],
+            "answer": 1
+          },
+          {
+            "s": "Il ___ revenu.",
+            "options": ["n'a pas", "ne pas est", "n'est pas"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type être + the participle. The subject is in brackets when you need it."
+        },
+        "items": [
+          {
+            "s": "Lucas ___ (rentrer) à quatre heures.",
+            "answers": ["est rentré"]
+          },
+          {
+            "s": "Emma ___ (sortir) hier soir.",
+            "answers": ["est sortie"]
+          },
+          {
+            "s": "Les voisins ___ (partir) en vacances.",
+            "answers": ["sont partis"]
+          },
+          {
+            "s": "Je ___ (se lever) à six heures. [Lucas]",
+            "answers": ["me suis levé"]
+          },
+          {
+            "s": "Elle ___ (venir) en taxi.",
+            "answers": ["est venue"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "J'ai allé à l'aéroport.",
+            "answers": [
+              "Je suis allé à l'aéroport.",
+              "Je suis allée à l'aéroport."
+            ]
+          },
+          {
+            "s": "Elle a resté une heure sur le quai.",
+            "answers": ["Elle est restée une heure sur le quai."]
+          },
+          {
+            "s": "Il s'a réveillé à six heures.",
+            "answers": ["Il s'est réveillé à six heures."]
+          },
+          {
+            "s": "Elles sont arrivé hier.",
+            "answers": ["Elles sont arrivées hier."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je [[suis allé]] au cinéma.",
+      "Elle [[est arrivée]] à midi.",
+      "Je [[me suis levé]] à six heures.",
+      "Il [[n'est pas revenu]]."
+    ],
+    "quiz": [
+      {
+        "s": "Hier soir, je ___ au cinéma.",
+        "options": ["ai allé", "suis allé", "suis aller"],
+        "answer": 1
+      },
+      {
+        "s": "Ma mère ___ à la gare à midi.",
+        "options": ["est arrivée", "a arrivé", "est arrivé"],
+        "answer": 0
+      },
+      {
+        "s": "Les voisins ___ en vacances.",
+        "options": ["ont parti", "sont parti", "sont partis"],
+        "answer": 2
+      },
+      {
+        "s": "Tu ___ à quelle heure ?",
+        "options": ["t'es levé", "t'as levé", "es levé"],
+        "answer": 0
+      },
+      {
+        "s": "Il ___ quand je suis entré.",
+        "options": ["a sorti", "est sorti", "est sortie"],
+        "answer": 1
+      },
+      {
+        "s": "Je ___ rendormi.",
+        "options": ["ne me suis pas", "me ne suis pas", "ne suis me pas"],
+        "answer": 0
+      },
+      {
+        "s": "Which verb takes avoir?",
+        "options": ["rester", "tomber", "dormir"],
+        "answer": 2
+      },
+      {
+        "s": "Emma et sa mère sont ___ en taxi.",
+        "options": ["venu", "venus", "venues"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Tu es sorti hier soir ?",
+    "Oui. Je suis allé au cinéma avec Paul.",
+    "Et tu es rentré à quelle heure ?",
+    "Je suis rentré tôt.",
+    "Tu es rentré à quatre heures du matin.",
+    "Oui. Tôt le matin.",
+    "Ma mère est arrivée à la gare à midi.",
+    "Moi aussi, je suis arrivé à midi.",
+    "Toi, tu es allé à l'aéroport.",
+    "Je suis arrivé à l'heure. Au mauvais endroit.",
+    "Elle est restée une heure sur le quai.",
+    "Et après ?",
+    "Elle est venue en taxi. C'est toi qui paies.",
+    "Tu t'es levé à quelle heure ?",
+    "Je me suis levé à six heures.",
+    "Non. Moi, je me suis levée à six heures. Toi, tu t'es réveillé à six heures.",
+    "C'est pareil.",
+    "Ensuite, tu t'es rendormi.",
+    "Je ne me suis pas rendormi. Je me suis reposé les yeux fermés.",
+    "Les voisins sont partis en vacances ce matin.",
+    "Ils sont passés hier pour me donner leurs clés.",
+    "Pour le chat ?",
+    "Oui. Je suis monté chez eux à midi.",
+    "Et le chat ?",
+    "Il est sorti quand je suis entré. Il n'est pas revenu.",
+    "Je suis allé au cinéma.",
+    "Elle est arrivée à midi.",
+    "Je me suis levé à six heures.",
+    "Il n'est pas revenu."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

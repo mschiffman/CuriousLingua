@@ -144,7 +144,7 @@ function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className
 let curA=null,curDone=null;
 function stopSound(){if(curA){curA.pause();curA=null}try{speechSynthesis.cancel()}catch(e){}if(curDone){const d=curDone;curDone=null;d()}}
 function voice(text,who,fin){const ms=900+text.length*75;
-  try{if(!("speechSynthesis" in window))throw 0;const x=new SpeechSynthesisUtterance(text);x.lang="en-US";x.rate=.88;x.pitch=who=="Lucas"?.8:who=="Emma"?1.25:1;
+  try{if(!("speechSynthesis" in window))throw 0;const x=new SpeechSynthesisUtterance(text);x.lang=L.speech||"en-US";x.rate=.88;x.pitch=who=="Lucas"?.8:who=="Emma"?1.25:1;
     const t0=Date.now(),soft=()=>{const e=Date.now()-t0;e<ms*.4?setTimeout(fin,ms-e):fin()};x.onend=soft;x.onerror=soft;speechSynthesis.speak(x);setTimeout(fin,ms*2+1500)}catch(e){setTimeout(fin,ms)}}
 const RECORDED=()=>!!window.GAME_CLIPS||!/pending/.test(CLIPS.ext);
 function say(key,text,who){return new Promise(res=>{stopSound();let done=false;const fin=()=>{if(!done){done=true;if(curDone===fin)curDone=null;res()}};curDone=fin;
@@ -236,7 +236,8 @@ function render(){stopSound();document.body.dataset.l=LANG;const app=document.ge
 let HASDL=false;
 if(CLIPS.single&&location.protocol!="file:"&&!document.body.hasAttribute("data-offline"))
   fetch(CLIPS.single,{method:"HEAD"}).then(r=>{if(r.ok){HASDL=true;document.querySelectorAll("a.dl").forEach(a=>a.hidden=false)}}).catch(()=>{});
-const sel=document.getElementById("lang");L.langs.forEach(c=>{const o=el("option",null,LANGNAME[c]||c);o.value=c;sel.append(o)});sel.value=LANG;
+const sel=document.getElementById("lang");L.langs.forEach(c=>{const o=el("option",null,LANGNAME[c]||c);o.value=c;sel.append(o)});sel.value=LANG;sel.hidden=L.langs.length<2;   // one explanation language: no menu
+
 sel.onchange=()=>{LANG=sel.value;try{localStorage.setItem("cl_lang",LANG)}catch(e){}render()};
 render();
 </script>

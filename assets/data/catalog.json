@@ -1695,6 +1695,21 @@
   "quiz": false
  },
  {
+  "id": "fr/grammar/c001_passe_compose_avoir",
+  "url": "fr/grammar/c001_passe_compose_avoir.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Le passé composé avec avoir",
+  "clips": 28,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/grammar/present",
   "url": "fr/grammar/present.html",
   "course": "fr",
@@ -1705,6 +1720,21 @@
   "type": "grammar",
   "title": "Le présent",
   "clips": 0,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/grammar/c002_passe_compose_etre",
+  "url": "fr/grammar/c002_passe_compose_etre.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Le passé composé avec être",
+  "clips": 29,
   "images": 0,
   "audio": "wired",
   "quiz": false
@@ -1725,6 +1755,21 @@
   "quiz": false
  },
  {
+  "id": "fr/grammar/c003_imparfait",
+  "url": "fr/grammar/c003_imparfait.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "L'imparfait",
+  "clips": 28,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/grammar/passe_compose",
   "url": "fr/grammar/passe_compose.html",
   "course": "fr",
@@ -1735,6 +1780,21 @@
   "type": "grammar",
   "title": "Le passé composé",
   "clips": 0,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/grammar/c004_passe_compose_ou_imparfait",
+  "url": "fr/grammar/c004_passe_compose_ou_imparfait.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Passé composé ou imparfait ?",
+  "clips": 28,
   "images": 0,
   "audio": "wired",
   "quiz": false

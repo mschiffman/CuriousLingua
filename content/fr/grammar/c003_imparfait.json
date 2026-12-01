@@ -1,0 +1,591 @@
+{
+  "code": "C3",
+  "video": "https://youtube.com/shorts/KTQ5koEqjz8",
+  "title": "L'imparfait",
+  "subtitle": "J'étais, j'avais, je faisais: how things were, and what you used to do",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 3,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas used to run ten kilometres, eat vegetables and take the metro alone at eight. He remembers all of it very well. Emma remembers it differently. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c003_imparfait/",
+  "aud_ext": "mp3?v=2612011053",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/imparfait"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "J'étais, j'avais, je faisais: how things were, and what you used to do"
+    },
+    "scenes": [
+      {
+        "title": "L'enfance",
+        "image_note": "An old school photo held in two hands: a small boy with a huge schoolbag at a metro entrance, crying. Behind the photo, adult Lucas looking proud.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Quand j'[[étais]] petite, j'[[habitais]] à la campagne.",
+            "tr": {
+              "en": "When I was little, I lived in the country."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi, j'[[habitais]] en ville. Je [[prenais]] le métro tout seul.",
+            "tr": {
+              "en": "I lived in the city. I took the metro all by myself."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "À quel âge ?",
+            "tr": {
+              "en": "At what age?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "À huit ans. J'[[étais]] très indépendant.",
+            "tr": {
+              "en": "At eight. I was very independent."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ta mère dit que tu [[pleurais]] tous les matins.",
+            "tr": {
+              "en": "Your mother says you cried every morning."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[pleurais]] de façon indépendante.",
+            "tr": {
+              "en": "I cried independently."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le sport",
+        "image_note": "Living room. Lucas deep in the sofa with a bowl of crisps. On the wall behind him, a framed photo of a much thinner Lucas crossing a finish line.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Avant, tu [[faisais]] du sport tous les jours.",
+            "tr": {
+              "en": "You used to exercise every day."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[courais]] dix kilomètres le dimanche.",
+            "tr": {
+              "en": "I used to run ten kilometres on Sundays."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et tu [[mangeais]] des légumes.",
+            "tr": {
+              "en": "And you used to eat vegetables."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[étais]] jeune. Je ne [[savais]] pas.",
+            "tr": {
+              "en": "I was young. I didn't know."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu ne [[savais]] pas quoi ?",
+            "tr": {
+              "en": "You didn't know what?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Que le canapé [[existait]].",
+            "tr": {
+              "en": "That the sofa existed."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les vacances",
+        "image_note": "A holiday snapshot: Emma and Lucas in raincoats on a grey Breton beach in heavy rain, in front of a restaurant with a FERMÉ sign. Lucas is beaming.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu te souviens de nos vacances en Bretagne ?",
+            "tr": {
+              "en": "Do you remember our holiday in Brittany?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Il [[faisait]] beau, la mer [[était]] calme.",
+            "tr": {
+              "en": "Yes. The weather was lovely, the sea was calm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il [[pleuvait]] tous les jours.",
+            "tr": {
+              "en": "It rained every day."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il y [[avait]] un bon restaurant.",
+            "tr": {
+              "en": "There was a good restaurant."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il [[était]] fermé.",
+            "tr": {
+              "en": "It was closed."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Dans mes souvenirs, c'[[était]] parfait.",
+            "tr": {
+              "en": "In my memory, it was perfect."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les pâtes",
+        "image_note": "A tiny student kitchen, years ago: young Emma serving plain pasta from a pot, young Lucas smiling far too hard at his plate.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Quand nous [[étions]] étudiants, nous n'[[avions]] pas d'argent.",
+            "tr": {
+              "en": "When we were students, we had no money."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Nous [[mangions]] des pâtes tous les soirs.",
+            "tr": {
+              "en": "We ate pasta every evening."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[disais]] que tu [[adorais]] ça.",
+            "tr": {
+              "en": "You used to say you loved it."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[voulais]] te plaire.",
+            "tr": {
+              "en": "I wanted you to like me."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et maintenant ?",
+            "tr": {
+              "en": "And now?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Maintenant, tu peux le savoir : je [[détestais]] ça.",
+            "tr": {
+              "en": "Now you can know: I hated it."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Quand j'étais petite, j'habitais à la campagne. One day, or a whole period of life?"
+        },
+        "a": {
+          "en": "A [[period]]: how things were then. No beginning, no end."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: tu faisais du sport tous les jours. Once, or again and again?"
+        },
+        "a": {
+          "en": "[[Again and again]]: a habit in the past. English: 'you used to'."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Il faisait beau, la mer était calme. Is anything happening?"
+        },
+        "a": {
+          "en": "No. It is a [[description]]: the weather, the scene, how things looked."
+        }
+      },
+      {
+        "q": {
+          "en": "j'habitais, tu pleurais, il pleuvait, nous étions, ils avaient. Which endings do you see?"
+        },
+        "a": {
+          "en": "[[-ais, -ais, -ait, -ions, -iez, -aient]]. The same for every verb."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "The imparfait says how things were, or what used to happen: Quand j'[[étais]] petit, j'[[habitais]] à Lyon.",
+          "To make it: take the nous form of the present, drop -ons, add [[-ais, -ais, -ait, -ions, -iez, -aient]]. nous parlons → je parl[[ais]]; nous faisons → je fais[[ais]]; nous prenons → je pren[[ais]].",
+          "Only être has its own stem: j'[[étais]], tu étais, il était, nous étions, vous étiez, ils étaient.",
+          "Use it for habits in the past, often with avant, tous les jours, souvent, d'habitude, le dimanche: Je [[courais]] le dimanche.",
+          "Use it for descriptions in the past: weather, age, feelings, places, people. Il [[faisait]] beau. J'[[avais]] huit ans. C'[[était]] parfait.",
+          "English has three ways to say it: je mangeais = I used to eat, I was eating, I ate (every day). Do not look for a word for 'used to'.",
+          "-ais, -ait and -aient all sound the same. Spelling: verbs in -ger keep the e before a (je mang[[e]]ais), verbs in -cer take ç (je commen[[ç]]ais)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "L'imparfait",
+          "rows": [
+            ["je parl[[ais]]", "nous parl[[ions]]"],
+            ["tu parl[[ais]]", "vous parl[[iez]]"],
+            ["il / elle / on parl[[ait]]", "ils / elles parl[[aient]]"],
+            ["négation", "je ne parl[[ais]] pas"]
+          ]
+        },
+        {
+          "title": "être et avoir",
+          "rows": [
+            ["j'[[étais]]", "j'[[avais]]"],
+            ["tu [[étais]]", "tu [[avais]]"],
+            ["il [[était]]", "il [[avait]]"],
+            ["nous [[étions]]", "nous [[avions]]"],
+            ["vous [[étiez]]", "vous [[aviez]]"],
+            ["ils [[étaient]]", "ils [[avaient]]"]
+          ]
+        },
+        {
+          "title": "Du présent à l'imparfait",
+          "rows": [
+            [
+              "nous [[fais]]ons → je [[fais]]ais",
+              "nous [[pren]]ons → je [[pren]]ais"
+            ],
+            [
+              "nous [[finiss]]ons → je [[finiss]]ais",
+              "nous [[buv]]ons → je [[buv]]ais"
+            ],
+            [
+              "nous [[mange]]ons → je [[mange]]ais",
+              "nous [[voul]]ons → je [[voul]]ais"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Quand j'ai été petit, j'habitais à Lyon.",
+        "right": "Quand j'[[étais]] petit, j'habitais à Lyon.",
+        "note": {
+          "en": "A period of life is a description: imparfait."
+        }
+      },
+      {
+        "wrong": "Avant, j'ai fait du sport tous les jours.",
+        "right": "Avant, je [[faisais]] du sport tous les jours.",
+        "note": {
+          "en": "A habit in the past (avant, tous les jours): imparfait."
+        }
+      },
+      {
+        "wrong": "Je mangais des légumes.",
+        "right": "Je mang[[e]]ais des légumes.",
+        "note": {
+          "en": "Verbs in -ger keep the e before a: mangeais, nageais, voyageais."
+        }
+      },
+      {
+        "wrong": "Je prendais le métro.",
+        "right": "Je [[prenais]] le métro.",
+        "note": {
+          "en": "The stem comes from nous prenons: pren-."
+        }
+      },
+      {
+        "wrong": "Nous étudions le français l'année dernière.",
+        "right": "Nous étud[[iions]] le français l'année dernière.",
+        "note": {
+          "en": "étudier: the stem ends in i, so nous and vous have two: étudiions, étudiiez."
+        }
+      },
+      {
+        "wrong": "Il était beau hier.",
+        "right": "Il [[faisait]] beau hier.",
+        "note": {
+          "en": "The weather uses faire: il fait beau → il faisait beau."
+        }
+      },
+      {
+        "wrong": "J'usais de courir le dimanche.",
+        "right": "Je [[courais]] le dimanche.",
+        "note": {
+          "en": "There is no word for 'used to'. The imparfait says it alone."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Now or before?"
+        },
+        "labels": ["présent", "imparfait"],
+        "items": [
+          {
+            "s": "nous parlons",
+            "answer": 0
+          },
+          {
+            "s": "nous parlions",
+            "answer": 1
+          },
+          {
+            "s": "vous avez",
+            "answer": 0
+          },
+          {
+            "s": "vous aviez",
+            "answer": 1
+          },
+          {
+            "s": "il fait",
+            "answer": 0
+          },
+          {
+            "s": "il faisait",
+            "answer": 1
+          },
+          {
+            "s": "je suis",
+            "answer": 0
+          },
+          {
+            "s": "j'étais",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Quand j'___ petit, j'habitais en ville.",
+            "options": ["étais", "ai été", "suis"],
+            "answer": 0
+          },
+          {
+            "s": "Avant, tu ___ du sport.",
+            "options": ["faisais", "faisait", "fais"],
+            "answer": 0
+          },
+          {
+            "s": "Pendant nos vacances, il ___ tous les jours.",
+            "options": ["pleuvait", "pleuvais", "pleuvaient"],
+            "answer": 0
+          },
+          {
+            "s": "Nous ___ des pâtes tous les soirs.",
+            "options": ["mangeons", "mangions", "mangiez"],
+            "answer": 1
+          },
+          {
+            "s": "Ils n'___ pas d'argent.",
+            "options": ["avait", "avaient", "avions"],
+            "answer": 1
+          },
+          {
+            "s": "Je ___ le métro tout seul.",
+            "options": ["prendais", "prenais", "prennais"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the imparfait"
+        },
+        "items": [
+          {
+            "s": "Quand j'___ (être) petite, j'habitais à la campagne.",
+            "answers": ["étais"]
+          },
+          {
+            "s": "Avant, Lucas ___ (courir) le dimanche.",
+            "answers": ["courait"]
+          },
+          {
+            "s": "Il ___ (faire) beau.",
+            "answers": ["faisait"]
+          },
+          {
+            "s": "Nous ___ (avoir) un petit appartement.",
+            "answers": ["avions"]
+          },
+          {
+            "s": "Tu ___ (manger) des légumes.",
+            "answers": ["mangeais"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je mangais des pâtes.",
+            "answers": ["Je mangeais des pâtes."]
+          },
+          {
+            "s": "Quand j'ai été étudiant, je n'avais pas d'argent.",
+            "answers": ["Quand j'étais étudiant, je n'avais pas d'argent."]
+          },
+          {
+            "s": "Ils était très jeunes.",
+            "answers": ["Ils étaient très jeunes."]
+          },
+          {
+            "s": "Il était beau en Bretagne.",
+            "answers": ["Il faisait beau en Bretagne."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Quand j'[[étais]] petit, j'[[habitais]] en ville.",
+      "Avant, je [[faisais]] du sport tous les jours.",
+      "Il [[faisait]] beau.",
+      "Nous [[mangions]] des pâtes tous les soirs."
+    ],
+    "quiz": [
+      {
+        "s": "Quand j'___ petite, j'habitais à la campagne.",
+        "options": ["ai été", "étais", "suis"],
+        "answer": 1
+      },
+      {
+        "s": "Avant, tu ___ du sport tous les jours.",
+        "options": ["faisais", "as fait", "fais"],
+        "answer": 0
+      },
+      {
+        "s": "Pendant nos vacances, il ___ tous les jours.",
+        "options": ["pleuvaient", "pleuvais", "pleuvait"],
+        "answer": 2
+      },
+      {
+        "s": "nous prenons → je ___",
+        "options": ["prendais", "prenais", "prennais"],
+        "answer": 1
+      },
+      {
+        "s": "Nous ___ étudiants.",
+        "options": ["étions", "étiez", "étaient"],
+        "answer": 0
+      },
+      {
+        "s": "Je ___ des légumes.",
+        "options": ["mangais", "mangeais", "mangait"],
+        "answer": 1
+      },
+      {
+        "s": "'I used to run' is:",
+        "options": ["j'ai couru", "je courais", "j'usais de courir"],
+        "answer": 1
+      },
+      {
+        "s": "Ils n'___ pas d'argent.",
+        "options": ["avaient", "avait", "avions"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Quand j'étais petite, j'habitais à la campagne.",
+    "Moi, j'habitais en ville. Je prenais le métro tout seul.",
+    "À quel âge ?",
+    "À huit ans. J'étais très indépendant.",
+    "Ta mère dit que tu pleurais tous les matins.",
+    "Je pleurais de façon indépendante.",
+    "Avant, tu faisais du sport tous les jours.",
+    "Je courais dix kilomètres le dimanche.",
+    "Et tu mangeais des légumes.",
+    "J'étais jeune. Je ne savais pas.",
+    "Tu ne savais pas quoi ?",
+    "Que le canapé existait.",
+    "Tu te souviens de nos vacances en Bretagne ?",
+    "Oui. Il faisait beau, la mer était calme.",
+    "Il pleuvait tous les jours.",
+    "Il y avait un bon restaurant.",
+    "Il était fermé.",
+    "Dans mes souvenirs, c'était parfait.",
+    "Quand nous étions étudiants, nous n'avions pas d'argent.",
+    "Nous mangions des pâtes tous les soirs.",
+    "Tu disais que tu adorais ça.",
+    "Je voulais te plaire.",
+    "Et maintenant ?",
+    "Maintenant, tu peux le savoir : je détestais ça.",
+    "Quand j'étais petit, j'habitais en ville.",
+    "Avant, je faisais du sport tous les jours.",
+    "Il faisait beau.",
+    "Nous mangions des pâtes tous les soirs."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

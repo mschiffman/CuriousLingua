@@ -1,0 +1,593 @@
+{
+  "code": "C4",
+  "video": "https://youtube.com/shorts/kHwAcRCChRU",
+  "title": "Passé composé ou imparfait ?",
+  "subtitle": "What happened, and what was going on: choosing between the two past tenses",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 4,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas was working when Emma called. The television was working too. Four short scenes that mix the two past tenses, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c004_passe_compose_ou_imparfait/",
+  "aud_ext": "mp3?v=2612011054",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c003_imparfait",
+    "fr/grammar/c002_passe_compose_etre"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "What happened, and what was going on: choosing between the two past tenses"
+    },
+    "scenes": [
+      {
+        "title": "Le téléphone",
+        "image_note": "Living room. Lucas on the sofa in front of a football match, arms in the air, phone squeezed between ear and shoulder, a closed laptop beside him.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Qu'est-ce que tu [[faisais]] quand j'[[ai appelé]] ?",
+            "tr": {
+              "en": "What were you doing when I called?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[travaillais]].",
+            "tr": {
+              "en": "I was working."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "J'[[ai entendu]] la télé.",
+            "tr": {
+              "en": "I heard the TV."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[travaillais]] devant la télé.",
+            "tr": {
+              "en": "I was working in front of the TV."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et tu [[as crié]] « but ! ».",
+            "tr": {
+              "en": "And you shouted \"goal!\"."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Mon équipe [[a marqué]]. Moi, je [[travaillais]].",
+            "tr": {
+              "en": "My team scored. I was working."
+            }
+          }
+        ]
+      },
+      {
+        "title": "La rencontre",
+        "image_note": "A café on a sunny day, years ago. Young Emma in a blue dress at the door, smiling at a waiter. Young Lucas at a table directly behind the waiter, waving.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu te souviens du jour où on [[s'est rencontrés]] ?",
+            "tr": {
+              "en": "Do you remember the day we met?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Bien sûr. Il [[pleuvait]]. Tu [[portais]] un manteau rouge.",
+            "tr": {
+              "en": "Of course. It was raining. You were wearing a red coat."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il [[faisait]] beau et je [[portais]] une robe bleue.",
+            "tr": {
+              "en": "It was sunny and I was wearing a blue dress."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Tu [[es entrée]] dans le café et tu [[as souri]].",
+            "tr": {
+              "en": "You walked into the café and you smiled."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "J'[[ai souri]] au serveur.",
+            "tr": {
+              "en": "I smiled at the waiter."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Et moi, j'[[étais]] juste derrière le serveur.",
+            "tr": {
+              "en": "Yes. And I was right behind the waiter."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le poulet",
+        "image_note": "Dining table. A dark, shiny roast chicken on a dish. Emma's mother with a fork halfway to her mouth, frozen. Lucas in an apron, waiting proudly.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Avant, tu [[cuisinais]] tous les dimanches.",
+            "tr": {
+              "en": "You used to cook every Sunday."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Et un dimanche, j'[[ai préparé]] un poulet au chocolat.",
+            "tr": {
+              "en": "Yes. And one Sunday, I made a chicken with chocolate."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ce jour-là, ma mère [[était]] à table.",
+            "tr": {
+              "en": "That day, my mother was at the table."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Elle [[a goûté]]. Elle [[n'a rien dit]].",
+            "tr": {
+              "en": "She tasted it. She said nothing."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle [[a quitté]] la table.",
+            "tr": {
+              "en": "She left the table."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et depuis ce jour-là, c'est toi qui cuisines. Ça [[a marché]].",
+            "tr": {
+              "en": "And since that day, you do the cooking. It worked."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le bruit",
+        "image_note": "Kitchen at night, lit only by the open fridge. Lucas in pyjamas, mouth full, a cake in his hands. Emma in the doorway in a dressing gown, a frying pan raised.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Cette nuit, je [[dormais]] quand j'[[ai entendu]] un bruit.",
+            "tr": {
+              "en": "Last night, I was sleeping when I heard a noise."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi aussi, j'[[ai entendu]] un bruit.",
+            "tr": {
+              "en": "I heard a noise too."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "J'[[avais]] peur. Je [[suis descendue]] : la lumière de la cuisine [[était]] allumée.",
+            "tr": {
+              "en": "I was scared. I went downstairs: the kitchen light was on."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et alors ?",
+            "tr": {
+              "en": "And?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[étais]] devant le frigo. Tu [[mangeais]] le gâteau.",
+            "tr": {
+              "en": "You were in front of the fridge. You were eating the cake."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[avais]] faim. Et puis j'[[ai eu]] peur : tu [[avais]] une poêle à la main.",
+            "tr": {
+              "en": "I was hungry. And then I got scared: you had a frying pan in your hand."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Qu'est-ce que tu faisais quand j'ai appelé ? Which action was already going on? Which one cut into it?"
+        },
+        "a": {
+          "en": "Going on: [[faisais]] (imparfait). Cutting in: [[ai appelé]] (passé composé)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Il faisait beau. Je portais une robe bleue. Tu es entrée. Tu as souri. Which verbs paint the picture, and which tell the story?"
+        },
+        "a": {
+          "en": "The picture: [[faisait, portais]] (imparfait). The story: [[es entrée, as souri]] (passé composé)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: tu cuisinais tous les dimanches / un dimanche, j'ai préparé un poulet. What is the difference?"
+        },
+        "a": {
+          "en": "Every Sunday: a [[habit]], imparfait. One Sunday: [[one time]], passé composé."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: J'avais faim. J'ai eu peur. Both are feelings. Why two tenses?"
+        },
+        "a": {
+          "en": "avais faim: a [[state]] that was there. ai eu peur: it [[started suddenly]], at that moment."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Both tenses talk about the past. The [[passé composé]] says what happened. The [[imparfait]] says what was going on, or how things were.",
+          "An action in progress, and the event that cuts into it: Je [[dormais]] quand j'[[ai entendu]] un bruit. English: 'was sleeping' + 'heard'.",
+          "In a story, the imparfait paints the scene (weather, clothes, feelings, place); the passé composé moves the story on: Il [[faisait]] beau. Tu [[es entrée]]. Tu [[as souri]].",
+          "A habit takes the imparfait; one time takes the passé composé: Tu [[cuisinais]] tous les dimanches. Un dimanche, j'[[ai préparé]] un poulet.",
+          "Words that point to the imparfait: avant, d'habitude, tous les jours, souvent, quand j'étais petit. Words that point to the passé composé: hier, un jour, soudain, tout à coup, une fois, à huit heures.",
+          "A length of time that is finished takes the passé composé, even when it is long: J'[[ai habité]] dix ans à Lyon. Elle [[est restée]] une heure sur le quai.",
+          "With avoir, savoir, vouloir and pouvoir, the passé composé means a sudden change: j'[[avais]] peur (I was scared), j'[[ai eu]] peur (I got scared); je [[savais]] (I knew), j'[[ai su]] (I found out)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Deux temps, deux rôles",
+          "rows": [
+            ["[[passé composé]]", "[[imparfait]]"],
+            ["what happened", "what was going on"],
+            ["one time", "a habit"],
+            ["the story moves on", "the scene, the description"],
+            ["hier, un jour, soudain", "avant, d'habitude, tous les jours"]
+          ]
+        },
+        {
+          "title": "En cours + événement",
+          "rows": [
+            ["Je [[dormais]]", "quand j'[[ai entendu]] un bruit."],
+            ["Tu [[travaillais]]", "quand j'[[ai appelé]]."],
+            ["Il [[pleuvait]]", "quand je [[suis sorti]]."]
+          ]
+        },
+        {
+          "title": "État ou changement",
+          "rows": [
+            [
+              "j'[[avais]] peur · I was scared",
+              "j'[[ai eu]] peur · I got scared"
+            ],
+            ["je [[savais]] · I knew", "j'[[ai su]] · I found out"],
+            ["je [[pouvais]] · I was able to", "j'[[ai pu]] · I managed to"],
+            [
+              "je [[voulais]] partir · I wanted to leave",
+              "j'[[ai voulu]] partir · I tried to leave"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Il a plu quand je suis sorti.",
+        "right": "Il [[pleuvait]] quand je suis sorti.",
+        "note": {
+          "en": "The rain was already going on: imparfait. (With 'il a plu', the rain would start at the moment you went out.)"
+        }
+      },
+      {
+        "wrong": "Hier, j'allais au marché et j'achetais du fromage.",
+        "right": "Hier, je [[suis allé]] au marché et j'[[ai acheté]] du fromage.",
+        "note": {
+          "en": "What you did yesterday, one time: passé composé."
+        }
+      },
+      {
+        "wrong": "Quand j'ai eu dix ans, j'ai habité à Lyon.",
+        "right": "Quand j'[[avais]] dix ans, j'[[habitais]] à Lyon.",
+        "note": {
+          "en": "Age and where you lived are background: imparfait."
+        }
+      },
+      {
+        "wrong": "J'étais né en 1990.",
+        "right": "Je [[suis né]] en 1990.",
+        "note": {
+          "en": "English 'I was born' is an event in French: passé composé."
+        }
+      },
+      {
+        "wrong": "Soudain, le téléphone sonnait.",
+        "right": "Soudain, le téléphone [[a sonné]].",
+        "note": {
+          "en": "soudain announces an event: passé composé."
+        }
+      },
+      {
+        "wrong": "J'habitais dix ans à Lyon.",
+        "right": "J'[[ai habité]] dix ans à Lyon.",
+        "note": {
+          "en": "A finished length of time (dix ans, une heure, toute la journée): passé composé."
+        }
+      },
+      {
+        "wrong": "J'ai été fatigué, alors je me suis couché.",
+        "right": "J'[[étais]] fatigué, alors je me suis couché.",
+        "note": {
+          "en": "How you felt is the background to what you did: imparfait."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Which tense do these words point to?"
+        },
+        "labels": ["passé composé", "imparfait"],
+        "items": [
+          {
+            "s": "soudain",
+            "answer": 0
+          },
+          {
+            "s": "tous les jours",
+            "answer": 1
+          },
+          {
+            "s": "hier à huit heures",
+            "answer": 0
+          },
+          {
+            "s": "d'habitude",
+            "answer": 1
+          },
+          {
+            "s": "une fois",
+            "answer": 0
+          },
+          {
+            "s": "quand j'étais petit",
+            "answer": 1
+          },
+          {
+            "s": "tout à coup",
+            "answer": 0
+          },
+          {
+            "s": "avant",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je ___ quand j'ai entendu un bruit.",
+            "options": ["dormais", "ai dormi", "dors"],
+            "answer": 0
+          },
+          {
+            "s": "Hier, Emma ___ à midi.",
+            "options": ["appelait", "a appelé", "appelle"],
+            "answer": 1
+          },
+          {
+            "s": "Il ___ beau et les gens étaient dans la rue.",
+            "options": ["a fait", "faisait", "fait"],
+            "answer": 1
+          },
+          {
+            "s": "Avant, Lucas ___ tous les dimanches.",
+            "options": ["a cuisiné", "cuisinait", "cuisine"],
+            "answer": 1
+          },
+          {
+            "s": "Soudain, j'___ peur.",
+            "options": ["avais", "ai eu", "ai"],
+            "answer": 1
+          },
+          {
+            "s": "Elle ___ une heure sur le quai.",
+            "options": ["restait", "est restée", "reste"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the right past tense"
+        },
+        "items": [
+          {
+            "s": "Je travaillais quand tu ___ (appeler).",
+            "answers": ["as appelé"]
+          },
+          {
+            "s": "Il ___ (pleuvoir) quand je suis sorti.",
+            "answers": ["pleuvait"]
+          },
+          {
+            "s": "Un dimanche, Lucas ___ (préparer) un poulet au chocolat.",
+            "answers": ["a préparé"]
+          },
+          {
+            "s": "Quand j'___ (avoir) dix ans, j'habitais à Lyon.",
+            "answers": ["avais"]
+          },
+          {
+            "s": "Tu es entrée dans le café et tu ___ (sourire).",
+            "answers": ["as souri"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "J'étais né en 1990.",
+            "answers": ["Je suis né en 1990.", "Je suis née en 1990."]
+          },
+          {
+            "s": "Soudain, le téléphone sonnait.",
+            "answers": ["Soudain, le téléphone a sonné."]
+          },
+          {
+            "s": "Quand j'ai été petit, j'ai habité à Lyon.",
+            "answers": ["Quand j'étais petit, j'habitais à Lyon."]
+          },
+          {
+            "s": "Hier, je regardais un film et après je me couchais.",
+            "answers": [
+              "Hier, j'ai regardé un film et après je me suis couché.",
+              "Hier, j'ai regardé un film et après je me suis couchée."
+            ]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je [[dormais]] quand j'[[ai entendu]] un bruit.",
+      "Il [[faisait]] beau. Tu [[es entrée]] et tu [[as souri]].",
+      "Avant, je [[cuisinais]] tous les dimanches.",
+      "J'[[avais]] faim. Et puis j'[[ai eu]] peur."
+    ],
+    "quiz": [
+      {
+        "s": "Qu'est-ce que tu ___ quand j'ai appelé ?",
+        "options": ["as fait", "faisais", "fais"],
+        "answer": 1
+      },
+      {
+        "s": "Je travaillais quand le téléphone ___.",
+        "options": ["sonnait", "a sonné", "sonne"],
+        "answer": 1
+      },
+      {
+        "s": "Ce jour-là, il ___ beau et tu portais une robe bleue.",
+        "options": ["faisait", "a fait", "fait"],
+        "answer": 0
+      },
+      {
+        "s": "Avant, tu ___ tous les dimanches.",
+        "options": ["as cuisiné", "cuisinais", "cuisines"],
+        "answer": 1
+      },
+      {
+        "s": "Un dimanche, j'___ un poulet au chocolat.",
+        "options": ["préparais", "ai préparé", "prépare"],
+        "answer": 1
+      },
+      {
+        "s": "Je ___ en 1990.",
+        "options": ["étais né", "suis né", "naissais"],
+        "answer": 1
+      },
+      {
+        "s": "'I got scared' is:",
+        "options": ["j'avais peur", "j'ai eu peur", "j'étais peur"],
+        "answer": 1
+      },
+      {
+        "s": "J'___ dix ans à Lyon. Maintenant j'habite à Paris.",
+        "options": ["habitais", "ai habité", "habite"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Qu'est-ce que tu faisais quand j'ai appelé ?",
+    "Je travaillais.",
+    "J'ai entendu la télé.",
+    "Je travaillais devant la télé.",
+    "Et tu as crié « but ! ».",
+    "Mon équipe a marqué. Moi, je travaillais.",
+    "Tu te souviens du jour où on s'est rencontrés ?",
+    "Bien sûr. Il pleuvait. Tu portais un manteau rouge.",
+    "Il faisait beau et je portais une robe bleue.",
+    "Tu es entrée dans le café et tu as souri.",
+    "J'ai souri au serveur.",
+    "Oui. Et moi, j'étais juste derrière le serveur.",
+    "Avant, tu cuisinais tous les dimanches.",
+    "Oui. Et un dimanche, j'ai préparé un poulet au chocolat.",
+    "Ce jour-là, ma mère était à table.",
+    "Elle a goûté. Elle n'a rien dit.",
+    "Elle a quitté la table.",
+    "Et depuis ce jour-là, c'est toi qui cuisines. Ça a marché.",
+    "Cette nuit, je dormais quand j'ai entendu un bruit.",
+    "Moi aussi, j'ai entendu un bruit.",
+    "J'avais peur. Je suis descendue : la lumière de la cuisine était allumée.",
+    "Et alors ?",
+    "Tu étais devant le frigo. Tu mangeais le gâteau.",
+    "J'avais faim. Et puis j'ai eu peur : tu avais une poêle à la main.",
+    "Je dormais quand j'ai entendu un bruit.",
+    "Il faisait beau. Tu es entrée et tu as souri.",
+    "Avant, je cuisinais tous les dimanches.",
+    "J'avais faim. Et puis j'ai eu peur."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

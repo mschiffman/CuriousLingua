@@ -7,7 +7,8 @@ no ElevenLabs characters. What grammar_video.bat runs.
 
 Started with no chapter named, it shows every chapter with "video made" or "no video yet" (a chapter has a video
 once its lesson file has a "video" line) and asks. Enter takes the chapters with no video yet, so a new batch does
-not write the folders of the old ones again; numbers such as 12 14 take those chapters; all takes every one.
+not write the folders of the old ones again; numbers such as 12 14 take those chapters (a number alone takes every
+chapter with that number, c1 only the French one); all takes every one.
 
 It writes, in G:\\My Drive\\_VIDEO\\<course>-<slug>\\ (the folder record_scenes.bat uses for a speaking lesson):
 
@@ -103,14 +104,15 @@ def choose(chapters):
         print(f"  {str(L.get('code') or ''):<5}{L['id']:<46}{'video made' if L.get('video') else 'no video yet'}")
     hint = ", ".join(str(L.get("code") or L["slug"]) for L in fresh) or "none"
     try:
-        said = input(f"\nWhich chapters? Enter = those with no video yet ({hint}), or numbers such as 12 14, or all: ").strip().lower()
+        said = input(f"\nWhich chapters? Enter = those with no video yet ({hint}), or numbers such as 12 14 (c1 c2 for the French ones), or all: ").strip().lower()
     except EOFError:
         said = ""
     if said == "all":
         return chapters
-    wanted = {int(x) for x in re.findall(r"\d+", said)}
+    wanted = [(letter, int(n)) for letter, n in re.findall(r"([a-z]?)\s*0*(\d+)", said)]   # "12" is G12 and C12; "c1" is the French chapter alone
     if wanted:
-        return [L for L in chapters if number(L) in wanted]
+        letter_of = lambda L: str(L.get("code") or "").strip()[:1].lower()
+        return [L for L in chapters if any(n == number(L) and letter in ("", letter_of(L)) for letter, n in wanted)]
     return fresh
 
 

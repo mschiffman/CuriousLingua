@@ -26,6 +26,7 @@ import lib
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT, C = lib.ROOT, lib.cfg()
 SPEAKER = {"Emma": "E", "Lucas": "L"}   # the speaker keys of the lesson's "voice" line
+SPEECH = {"fr": "fr-FR", "en": "en-US"}   # the device voice a page reads with until its clips are recorded, by the course's "lang"
 FONTS = [("Noto Sans Myanmar", "noto-sans-myanmar-myanmar", "U+1000-109F,U+A9E0-A9FF,U+AA60-AA7F"),
          ("Noto Sans Devanagari", "noto-sans-devanagari-devanagari", "U+0900-097F,U+A8E0-A8FF,U+1CD0-1CFF,U+200C-200D,U+20B9,U+25CC")]
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2"}
@@ -105,7 +106,8 @@ def one(path):
 
     code = str(doc.get("code") or "").strip()
     videos = [doc["video"]] if isinstance(doc.get("video"), str) else list(doc.get("video") or ())   # "video": the chapter's video on YouTube, shown as a link
-    L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos)
+    L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos,
+             speech=SPEECH.get(C["courses"][course]["lang"], "en-US"))
     base = C["media_base"].rstrip("/") + "/" + doc["aud_dir"].strip("/") + "/"
     page = (open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
             .replace("__TITLE__", f"{doc['title']} | {C['site_name']}")

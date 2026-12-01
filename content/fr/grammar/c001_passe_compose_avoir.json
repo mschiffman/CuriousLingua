@@ -1,0 +1,575 @@
+{
+  "code": "C1",
+  "video": "https://youtube.com/shorts/zo1HHXYHJq4",
+  "title": "Le passé composé avec avoir",
+  "subtitle": "J'ai mangé: saying what happened, with avoir",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 1,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas did the shopping, watched a film and answered a message. Emma has questions about all three. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c001_passe_compose_avoir/",
+  "aud_ext": "mp3?v=2612011053",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/passe_compose"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "J'ai mangé: saying what happened, with avoir"
+    },
+    "scenes": [
+      {
+        "title": "Les courses",
+        "image_note": "Kitchen. Lucas unpacking a shopping bag onto the table: bread, a large cheese, a bottle of wine. Emma looking into the empty bag.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[as fait]] les courses ?",
+            "tr": {
+              "en": "Did you do the shopping?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. J'[[ai acheté]] du pain, du fromage et du vin.",
+            "tr": {
+              "en": "Yes. I bought bread, cheese and wine."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et les légumes ?",
+            "tr": {
+              "en": "And the vegetables?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai oublié]] les légumes.",
+            "tr": {
+              "en": "I forgot the vegetables."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as oublié]], ou tu [[as choisi]] d'oublier ?",
+            "tr": {
+              "en": "You forgot, or you chose to forget?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai choisi]] le fromage.",
+            "tr": {
+              "en": "I chose the cheese."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le film",
+        "image_note": "Living room at night, a film on the TV. Lucas asleep on the sofa with his mouth open, a bowl of popcorn on his chest. Emma watching him, not the film.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[as vu]] le film hier soir ?",
+            "tr": {
+              "en": "Did you see the film last night?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui, j'[[ai adoré]].",
+            "tr": {
+              "en": "Yes, I loved it."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as dormi]] pendant une heure.",
+            "tr": {
+              "en": "You slept for an hour."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai fermé]] les yeux pour mieux écouter.",
+            "tr": {
+              "en": "I closed my eyes to listen better."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as ronflé]].",
+            "tr": {
+              "en": "You snored."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai participé]].",
+            "tr": {
+              "en": "I joined in."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les clés",
+        "image_note": "Hallway by the front door. Emma searching her handbag. Lucas with his hand in his coat pocket and a guilty face, a car key ring just showing.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[as vu]] mes clés ?",
+            "tr": {
+              "en": "Have you seen my keys?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non, je [[n'ai pas vu]] tes clés.",
+            "tr": {
+              "en": "No, I haven't seen your keys."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as pris]] la voiture ce matin.",
+            "tr": {
+              "en": "You took the car this morning."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui, mais je [[n'ai pas touché]] à tes clés.",
+            "tr": {
+              "en": "Yes, but I didn't touch your keys."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Alors, comment tu [[as ouvert]] la voiture ?",
+            "tr": {
+              "en": "So how did you open the car?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai trouvé]] tes clés.",
+            "tr": {
+              "en": "I've found your keys."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le message",
+        "image_note": "Train station platform, empty. An older woman sitting alone on a bench with a suitcase, checking her watch. Inset: a phone screen showing a one-word reply.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[as lu]] mon message ?",
+            "tr": {
+              "en": "Did you read my message?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Quel message ?",
+            "tr": {
+              "en": "What message?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "J'[[ai écrit]] : « N'oublie pas ma mère à la gare. »",
+            "tr": {
+              "en": "I wrote: \"Don't forget my mother at the station.\""
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[n'ai pas eu]] de message.",
+            "tr": {
+              "en": "I didn't get a message."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as répondu]] « D'accord ».",
+            "tr": {
+              "en": "You answered \"OK\"."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[ai dit]] « d'accord ». Je [[n'ai pas dit]] « j'[[ai compris]] ».",
+            "tr": {
+              "en": "I said \"OK\". I didn't say \"I understood\"."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: J'ai acheté du pain. How many words make the verb?"
+        },
+        "a": {
+          "en": "[[Two]]: ai + acheté. The present of avoir, then the past participle."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: acheter → acheté, choisir → choisi. Scene 4: répondre → répondu. What is the pattern?"
+        },
+        "a": {
+          "en": "-er → [[-é]], -ir → [[-i]], -re → [[-u]]."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Je n'ai pas vu tes clés. Where do ne and pas go?"
+        },
+        "a": {
+          "en": "Around [[ai]], not around the whole verb: je [[n']]ai [[pas]] vu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: J'ai adoré. Is that 'I loved it' or 'I have loved it'?"
+        },
+        "a": {
+          "en": "[[Both]]. French uses the same form for 'I did' and 'I have done'."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "The passé composé says what happened: a finished action in the past. J'[[ai acheté]] du pain.",
+          "Most verbs make it with the present of [[avoir]] + the past participle: j'[[ai]] mangé, tu [[as]] mangé, il [[a]] mangé, nous [[avons]] mangé, vous [[avez]] mangé, ils [[ont]] mangé.",
+          "Regular past participles: -er → [[-é]] (parler → parlé), -ir → [[-i]] (choisir → choisi), -re → [[-u]] (répondre → répondu).",
+          "Many common verbs are irregular and must be learned: avoir → [[eu]], être → [[été]], faire → [[fait]], prendre → [[pris]], voir → [[vu]], dire → [[dit]].",
+          "One form does two jobs in English: j'[[ai mangé]] is both 'I ate' and 'I have eaten'.",
+          "Negative: ne and pas go around avoir. Je [[n'ai pas]] mangé. In speech, people often drop ne: J'[[ai pas]] mangé.",
+          "With avoir, the past participle does not change for the subject: il a mangé, elle a mangé, ils ont mangé."
+        ]
+      },
+      "tables": [
+        {
+          "title": "avoir + participe passé",
+          "rows": [
+            ["j'[[ai]] mangé", "nous [[avons]] mangé"],
+            ["tu [[as]] mangé", "vous [[avez]] mangé"],
+            ["il / elle / on [[a]] mangé", "ils / elles [[ont]] mangé"],
+            ["négation", "je [[n'ai pas]] mangé"],
+            ["question", "Tu [[as]] mangé ? · Est-ce que tu [[as]] mangé ?"]
+          ]
+        },
+        {
+          "title": "Participes réguliers",
+          "rows": [
+            ["parler → parl[[é]]", "acheter → achet[[é]]"],
+            ["choisir → chois[[i]]", "dormir → dorm[[i]]"],
+            ["répondre → répond[[u]]", "attendre → attend[[u]]"]
+          ]
+        },
+        {
+          "title": "Participes irréguliers",
+          "rows": [
+            ["avoir → [[eu]]", "être → [[été]]"],
+            ["faire → [[fait]]", "dire → [[dit]]"],
+            ["prendre → [[pris]]", "comprendre → [[compris]]"],
+            ["voir → [[vu]]", "lire → [[lu]]"],
+            ["écrire → [[écrit]]", "ouvrir → [[ouvert]]"],
+            ["boire → [[bu]]", "mettre → [[mis]]"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Hier, je mangé au restaurant.",
+        "right": "Hier, j'[[ai]] mangé au restaurant.",
+        "note": {
+          "en": "The passé composé needs two words: avoir + the participle."
+        }
+      },
+      {
+        "wrong": "J'ai mangé pas.",
+        "right": "Je [[n'ai pas]] mangé.",
+        "note": {
+          "en": "ne and pas go around avoir, before the participle."
+        }
+      },
+      {
+        "wrong": "J'ai prendu le bus.",
+        "right": "J'ai [[pris]] le bus.",
+        "note": {
+          "en": "prendre is irregular: pris. The same for comprendre → compris, apprendre → appris."
+        }
+      },
+      {
+        "wrong": "Il a ouvri la porte.",
+        "right": "Il a [[ouvert]] la porte.",
+        "note": {
+          "en": "ouvrir → ouvert. Also offrir → offert, découvrir → découvert."
+        }
+      },
+      {
+        "wrong": "J'ai mangé déjà.",
+        "right": "J'ai [[déjà]] mangé.",
+        "note": {
+          "en": "Short adverbs (déjà, bien, mal, beaucoup, trop) go between avoir and the participle."
+        }
+      },
+      {
+        "wrong": "Tu as fini ? Oui, j'ai.",
+        "right": "Tu as fini ? Oui, j'ai [[fini]].",
+        "note": {
+          "en": "English stops at 'Yes, I have'. French cannot: say the participle too, or just 'Oui'."
+        }
+      },
+      {
+        "wrong": "Elle a mangée une pomme.",
+        "right": "Elle a [[mangé]] une pomme.",
+        "note": {
+          "en": "With avoir, the participle does not agree with the subject."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Regular or irregular participle?"
+        },
+        "labels": ["régulier", "irrégulier"],
+        "items": [
+          {
+            "s": "parlé",
+            "answer": 0
+          },
+          {
+            "s": "pris",
+            "answer": 1
+          },
+          {
+            "s": "choisi",
+            "answer": 0
+          },
+          {
+            "s": "vu",
+            "answer": 1
+          },
+          {
+            "s": "répondu",
+            "answer": 0
+          },
+          {
+            "s": "fait",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "J'___ acheté du pain.",
+            "options": ["ai", "as", "a"],
+            "answer": 0
+          },
+          {
+            "s": "Tu ___ vu le film ?",
+            "options": ["a", "as", "ai"],
+            "answer": 1
+          },
+          {
+            "s": "Nous ___ fait les courses.",
+            "options": ["avez", "ont", "avons"],
+            "answer": 2
+          },
+          {
+            "s": "Elle a ___ un message.",
+            "options": ["écrit", "écrire", "écrivé"],
+            "answer": 0
+          },
+          {
+            "s": "Je ___ vu tes clés.",
+            "options": ["n'ai pas", "ai ne pas", "ne pas ai"],
+            "answer": 0
+          },
+          {
+            "s": "Ils ont ___ le bus.",
+            "options": ["prendu", "pris", "prend"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type avoir + the participle"
+        },
+        "items": [
+          {
+            "s": "Hier, j'___ (acheter) du fromage.",
+            "answers": ["ai acheté"]
+          },
+          {
+            "s": "Tu ___ (dormir) pendant le film.",
+            "answers": ["as dormi"]
+          },
+          {
+            "s": "Elle ___ (répondre) « D'accord ».",
+            "answers": ["a répondu"]
+          },
+          {
+            "s": "Nous ___ (faire) les courses.",
+            "answers": ["avons fait"]
+          },
+          {
+            "s": "Ils ___ (voir) le film.",
+            "answers": ["ont vu"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "J'ai mangé pas.",
+            "answers": ["Je n'ai pas mangé."]
+          },
+          {
+            "s": "Il a prendu la voiture.",
+            "answers": ["Il a pris la voiture."]
+          },
+          {
+            "s": "Tu as choisé le fromage.",
+            "answers": ["Tu as choisi le fromage."]
+          },
+          {
+            "s": "Nous avons vu déjà le film.",
+            "answers": ["Nous avons déjà vu le film."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "J'[[ai acheté]] du pain.",
+      "Tu [[as vu]] le film ?",
+      "Je [[n'ai pas pris]] tes clés.",
+      "Nous [[avons fait]] les courses."
+    ],
+    "quiz": [
+      {
+        "s": "Hier, j'___ du pain et du fromage.",
+        "options": ["ai acheté", "acheté", "achète"],
+        "answer": 0
+      },
+      {
+        "s": "Tu ___ le film hier soir ?",
+        "options": ["a vu", "as vu", "as voir"],
+        "answer": 1
+      },
+      {
+        "s": "Lucas ___ les légumes.",
+        "options": ["a oublié", "as oublié", "ont oublié"],
+        "answer": 0
+      },
+      {
+        "s": "Je ___ tes clés.",
+        "options": ["n'ai pas vu", "ai pas ne vu", "n'ai vu pas"],
+        "answer": 0
+      },
+      {
+        "s": "prendre → j'ai ___",
+        "options": ["prendu", "pris", "prené"],
+        "answer": 1
+      },
+      {
+        "s": "Nous ___ les courses ce matin.",
+        "options": ["avons fait", "avons faire", "avons fais"],
+        "answer": 0
+      },
+      {
+        "s": "Elle a ___ « D'accord ».",
+        "options": ["répondre", "répondé", "répondu"],
+        "answer": 2
+      },
+      {
+        "s": "J'ai ___ mangé.",
+        "options": ["déjà", "hier soir à huit heures", "au restaurant"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Tu as fait les courses ?",
+    "Oui. J'ai acheté du pain, du fromage et du vin.",
+    "Et les légumes ?",
+    "J'ai oublié les légumes.",
+    "Tu as oublié, ou tu as choisi d'oublier ?",
+    "J'ai choisi le fromage.",
+    "Tu as vu le film hier soir ?",
+    "Oui, j'ai adoré.",
+    "Tu as dormi pendant une heure.",
+    "J'ai fermé les yeux pour mieux écouter.",
+    "Tu as ronflé.",
+    "J'ai participé.",
+    "Tu as vu mes clés ?",
+    "Non, je n'ai pas vu tes clés.",
+    "Tu as pris la voiture ce matin.",
+    "Oui, mais je n'ai pas touché à tes clés.",
+    "Alors, comment tu as ouvert la voiture ?",
+    "J'ai trouvé tes clés.",
+    "Tu as lu mon message ?",
+    "Quel message ?",
+    "J'ai écrit : « N'oublie pas ma mère à la gare. »",
+    "Je n'ai pas eu de message.",
+    "Tu as répondu « D'accord ».",
+    "J'ai dit « d'accord ». Je n'ai pas dit « j'ai compris ».",
+    "J'ai acheté du pain.",
+    "Tu as vu le film ?",
+    "Je n'ai pas pris tes clés.",
+    "Nous avons fait les courses."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
