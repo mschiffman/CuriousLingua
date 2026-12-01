@@ -1,0 +1,292 @@
+{
+  "code": "E21",
+  "video": "https://youtube.com/shorts/1oCAUccO9PY",
+  "scene": 21,
+  "title": "At the Restaurant",
+  "subtitle": "Ordering food: the table, the order, dessert and the check",
+  "level": "a2",
+  "topic": "Shops and food",
+  "type": "dialogue",
+  "review": "Script, notes and questions written by Claude: check the notes and the questions. No Burmese yet. The server (S) is read by the pharmacist's voice of e018. No related page and no video line yet.",
+  "intro": "Emma and Lucas go out for their anniversary: four short scenes. Listen for how to ask for a table, how to order with I'll have, the server's questions (Are you ready to order? How would you like that cooked?), and how to ask for the check.",
+  "aud_dir": "eng/speaking/restaurant/",
+  "aud_ext": "mp3?v=2611301247",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "S": "Server"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI",
+    "S": "TOWjK573x9w4MlmKG5BW"
+  },
+  "sections": [
+    {
+      "title": "Arriving",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Hi, welcome. Do you have a reservation?",
+          "note": "A reservation: you called before to keep a table."
+        },
+        {
+          "who": "L",
+          "text": "Yes, a table for two, under Morel.",
+          "note": "A table for two: a table for two people. Under Morel: the name I gave is Morel."
+        },
+        {
+          "who": "S",
+          "text": "Great. Right this way. Here are your menus.",
+          "note": "Right this way: please follow me. A menu: the list of food and prices."
+        },
+        {
+          "who": "E",
+          "text": "Thank you."
+        },
+        {
+          "who": "L",
+          "text": "Did you see the prices?"
+        },
+        {
+          "who": "E",
+          "text": "It's our anniversary, Lucas.",
+          "note": "An anniversary: the day you got married, every year."
+        },
+        {
+          "who": "L",
+          "text": "We could have celebrated at home.",
+          "note": "We could have…: it was possible, but we did not do it. Celebrate: do something special for a happy day."
+        },
+        {
+          "who": "E",
+          "text": "At home, you're the one who cooks.",
+          "note": "The one who…: the person who…"
+        },
+        {
+          "who": "L",
+          "text": "You're right. This place is great."
+        }
+      ]
+    },
+    {
+      "title": "Ordering",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Are you ready to order?",
+          "note": "Order: say what food you want."
+        },
+        {
+          "who": "E",
+          "text": "Yes. I'll have the house salad, and then the grilled salmon.",
+          "note": "I'll have…: the usual way to order. Grilled: cooked over a fire."
+        },
+        {
+          "who": "S",
+          "text": "Great choice. And for you, sir?"
+        },
+        {
+          "who": "L",
+          "text": "I'll have the steak, please."
+        },
+        {
+          "who": "S",
+          "text": "How would you like that cooked?",
+          "note": "For meat: rare (red inside), medium (pink), well done (cooked through)."
+        },
+        {
+          "who": "L",
+          "text": "Medium, please."
+        },
+        {
+          "who": "S",
+          "text": "It comes with two sides: fries, mashed potatoes, rice, green beans, or a baked potato.",
+          "note": "A side: a small dish that comes with the main dish. It comes with…: the price includes…"
+        },
+        {
+          "who": "L",
+          "text": "Fries, please."
+        },
+        {
+          "who": "S",
+          "text": "And your second side?"
+        },
+        {
+          "who": "L",
+          "text": "More fries."
+        },
+        {
+          "who": "S",
+          "text": "And to drink?",
+          "note": "And to drink? = what would you like to drink?"
+        },
+        {
+          "who": "E",
+          "text": "Just water for both of us, please.",
+          "note": "Just water: only water. In the United States, water is free."
+        }
+      ]
+    },
+    {
+      "title": "Dessert",
+      "lines": [
+        {
+          "who": "S",
+          "text": "How is everything?",
+          "note": "How is everything?: is the food good? Servers ask this during the meal."
+        },
+        {
+          "who": "E",
+          "text": "Delicious, thank you.",
+          "note": "Delicious: very good to eat."
+        },
+        {
+          "who": "L",
+          "text": "Excuse me, could we get some more bread?",
+          "note": "Could we get…?: a polite way to ask for something."
+        },
+        {
+          "who": "S",
+          "text": "Of course. Can I get you any dessert?",
+          "note": "Dessert: sweet food at the end of a meal."
+        },
+        {
+          "who": "E",
+          "text": "What do you have?"
+        },
+        {
+          "who": "S",
+          "text": "Apple pie, chocolate cake, or cheesecake."
+        },
+        {
+          "who": "E",
+          "text": "The cheesecake, please."
+        },
+        {
+          "who": "L",
+          "text": "Nothing for me, thanks."
+        },
+        {
+          "who": "S",
+          "text": "Two forks?",
+          "note": "A fork: you eat with a knife and a fork. Two forks = to share."
+        },
+        {
+          "who": "E",
+          "text": "Just one."
+        }
+      ]
+    },
+    {
+      "title": "The Check",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Could we have the check, please?",
+          "note": "The check: the paper that says how much to pay. In Britain: the bill."
+        },
+        {
+          "who": "S",
+          "text": "Sure. Together or separate?",
+          "note": "Together: one check for both. Separate: one check each."
+        },
+        {
+          "who": "L",
+          "text": "Together, please."
+        },
+        {
+          "who": "S",
+          "text": "Here you go. Take your time.",
+          "note": "Take your time: there is no hurry."
+        },
+        {
+          "who": "E",
+          "text": "Thank you so much."
+        },
+        {
+          "who": "L",
+          "text": "Eighty-six dollars."
+        },
+        {
+          "who": "E",
+          "text": "Plus twenty percent.",
+          "note": "Plus: and also, added to the price."
+        },
+        {
+          "who": "L",
+          "text": "Twenty percent? Did the server eat with us?",
+          "note": "He thinks twenty percent more is a lot: the price of a third person."
+        },
+        {
+          "who": "E",
+          "text": "No, darling. That's the tip.",
+          "note": "A tip: extra money for the server. In the United States, people leave 15 to 20 percent. Darling: a loving name for your husband or wife."
+        },
+        {
+          "who": "L",
+          "text": "I should have ordered fewer fries.",
+          "note": "I should have…: it was a mistake that I did not. Fewer: not so many."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Getting a table: A table for two, please. / We have a reservation under…",
+    "Ordering: I'll have the steak, please. / Could we get some more bread?",
+    "The server's questions: Are you ready to order? How would you like that cooked? And to drink? Can I get you any dessert? How is everything?",
+    "Meat: rare, medium, well done.",
+    "A side: a small dish that comes with the main dish (fries, rice, a baked potato).",
+    "The check: Could we have the check, please? Together or separate?",
+    "The tip: in the United States the tip is not in the price. People add 15 to 20 percent.",
+    "Water is free in American restaurants. Just water, please."
+  ],
+  "questions": [
+    {
+      "q": "How does Lucas order his food?",
+      "options": [
+        "I'll have the steak, please.",
+        "I am the steak, please.",
+        "Give steak."
+      ],
+      "answer": 0,
+      "why": "I'll have…: the usual, polite way to order."
+    },
+    {
+      "q": "\"How would you like that cooked?\" What can you answer?",
+      "options": ["Two, please.", "Medium, please.", "Together, please."],
+      "answer": 1,
+      "why": "Rare, medium or well done."
+    },
+    {
+      "q": "What is a side?",
+      "options": [
+        "A drink",
+        "A small dish that comes with the main dish",
+        "The check"
+      ],
+      "answer": 1,
+      "why": "Fries, rice or a baked potato are sides."
+    },
+    {
+      "q": "You have finished eating and want to pay. What do you say?",
+      "options": [
+        "Could we have the menu, please?",
+        "Could we have the check, please?",
+        "Could we have a table, please?"
+      ],
+      "answer": 1,
+      "why": "The check says how much to pay."
+    },
+    {
+      "q": "What is a tip?",
+      "options": [
+        "Extra money for the server",
+        "A kind of dessert",
+        "A table for two"
+      ],
+      "answer": 0,
+      "why": "In the United States people leave 15 to 20 percent."
+    }
+  ]
+}

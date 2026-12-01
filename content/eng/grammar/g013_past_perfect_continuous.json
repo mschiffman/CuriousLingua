@@ -1,0 +1,790 @@
+{
+  "code": "G13",
+  "video": "https://youtube.com/shorts/_8s0xkf6qoA",
+  "title": "Past Perfect Continuous",
+  "subtitle": "I had been doing: how long, before a time in the past",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 13,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "intro": "It had been raining all night, Lucas had been waiting at the wrong bus stop for an hour, and the dinner had been burning for most of it. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g013_past_perfect_continuous/",
+  "aud_ext": "mp3?v=2612010729",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g012_past_perfect",
+    "eng/grammar/g008_present_perfect_continuous"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "I had been doing − အတိတ်က အချိန်တစ်ခုမတိုင်ခင် ဘယ်လောက်ကြာကြာ",
+      "en": "I had been doing: how long, before a time in the past",
+      "es": "I had been doing: cuánto tiempo, antes de un momento del pasado",
+      "hi": "I had been doing: बीते समय के किसी पल से पहले, कितनी देर",
+      "vi": "I had been doing: bao lâu, trước một thời điểm trong quá khứ"
+    },
+    "scenes": [
+      {
+        "title": "The Rain",
+        "image_note": "Early morning garden after rain, puddles on the path. Lucas in pajamas and wet shoes, searching the grass with a flashlight; Emma at the door in a robe, holding up a set of keys.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Yesterday morning the ground was wet.",
+            "tr": {
+              "my": "မနေ့မနက်က မြေကြီး စိုနေတယ်။",
+              "es": "Ayer en la mañana el suelo estaba mojado.",
+              "hi": "कल सुबह ज़मीन गीली थी।",
+              "vi": "Sáng hôm qua mặt đất ướt."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[had been raining]] all night.",
+            "tr": {
+              "my": "တစ်ညလုံး မိုးရွာနေခဲ့တာ။",
+              "es": "Había estado lloviendo toda la noche.",
+              "hi": "सारी रात बारिश होती रही थी।",
+              "vi": "Trời đã mưa suốt đêm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And your shoes were wet too.",
+            "tr": {
+              "my": "ရှင့်ဖိနပ်လည်း စိုနေတယ်။",
+              "es": "Y tus zapatos también estaban mojados.",
+              "hi": "और तुम्हारे जूते भी गीले थे।",
+              "vi": "Giày anh cũng ướt nữa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had been walking]] in the garden.",
+            "tr": {
+              "my": "ခြံထဲမှာ လမ်းလျှောက်နေခဲ့တာ။",
+              "es": "Había estado caminando en el jardín.",
+              "hi": "मैं बाग़ में टहल रहा था।",
+              "vi": "Anh đã đi bộ trong vườn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "At six in the morning?",
+            "tr": {
+              "my": "မနက်ခြောက်နာရီမှာလား။",
+              "es": "¿A las seis de la mañana?",
+              "hi": "सुबह छह बजे?",
+              "vi": "Lúc sáu giờ sáng à?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had been looking]] for my keys since five.",
+            "tr": {
+              "my": "ငါးနာရီကတည်းက သော့ရှာနေခဲ့တာ။",
+              "es": "Había estado buscando mis llaves desde las cinco.",
+              "hi": "मैं पाँच बजे से अपनी चाबियाँ ढूँढ़ रहा था।",
+              "vi": "Anh đã tìm chìa khóa từ năm giờ."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Bus",
+        "image_note": "Evening street with two bus stops facing each other. Lucas standing alone at one, looking at his watch; across the road a bus loading passengers at the other stop; an older man on a bench watching Lucas with interest.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You looked tired when you got home.",
+            "tr": {
+              "my": "အိမ်ပြန်ရောက်တော့ ရှင် ပင်ပန်းနေပုံပဲ။",
+              "es": "Te veías cansado cuando llegaste a casa.",
+              "hi": "घर आए तो तुम थके हुए लग रहे थे।",
+              "vi": "Lúc về nhà trông anh mệt lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had been waiting]] for the bus for an hour.",
+            "tr": {
+              "my": "ဘတ်စ်ကားကို တစ်နာရီလုံး စောင့်နေခဲ့တာ။",
+              "es": "Había estado esperando el autobús una hora.",
+              "hi": "मैं एक घंटे से बस का इंतज़ार कर रहा था।",
+              "vi": "Anh đã chờ xe buýt cả tiếng đồng hồ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "An hour? Why?",
+            "tr": {
+              "my": "တစ်နာရီတောင်လား။ ဘာလို့လဲ။",
+              "es": "¿Una hora? ¿Por qué?",
+              "hi": "एक घंटा? क्यों?",
+              "vi": "Một tiếng? Sao vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had been standing]] at the wrong stop.",
+            "tr": {
+              "my": "မှတ်တိုင်မှားမှာ ရပ်နေခဲ့တာ။",
+              "es": "Había estado parado en la parada equivocada.",
+              "hi": "मैं ग़लत स्टॉप पर खड़ा था।",
+              "vi": "Anh đã đứng nhầm trạm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "For an hour?",
+            "tr": {
+              "my": "တစ်နာရီလုံးလား။",
+              "es": "¿Durante una hora?",
+              "hi": "पूरे एक घंटे?",
+              "vi": "Suốt một tiếng à?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "A man told me. He [[had been watching]] me for forty minutes.",
+            "tr": {
+              "my": "လူတစ်ယောက်က ပြောပြတယ်။ သူက ကျွန်တော့်ကို မိနစ်လေးဆယ်လောက် ကြည့်နေခဲ့တာ။",
+              "es": "Un señor me avisó. Me había estado observando cuarenta minutos.",
+              "hi": "एक आदमी ने बताया। वह चालीस मिनट से मुझे देख रहा था।",
+              "vi": "Một ông nói cho anh biết. Ông ấy đã nhìn anh suốt bốn mươi phút."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Kitchen",
+        "image_note": "Kitchen full of smoke, a black pan on the stove. Emma with a phone still at her ear, waving a dish towel at the smoke; Lucas in the doorway holding his nose.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "When I came in, the kitchen was full of smoke.",
+            "tr": {
+              "my": "ကျွန်တော် ဝင်လာတော့ မီးဖိုချောင်က မီးခိုးတွေ ပြည့်နေတယ်။",
+              "es": "Cuando entré, la cocina estaba llena de humo.",
+              "hi": "जब मैं अंदर आया, रसोई धुएँ से भरी थी।",
+              "vi": "Lúc anh vào, bếp đầy khói."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I [[had been cooking]].",
+            "tr": {
+              "my": "ကျွန်မ ဟင်းချက်နေခဲ့တာ။",
+              "es": "Había estado cocinando.",
+              "hi": "मैं खाना बना रही थी।",
+              "vi": "Em đã nấu ăn."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "How long [[had]] you [[been cooking]]?",
+            "tr": {
+              "my": "ဘယ်လောက်ကြာကြာ ချက်နေခဲ့တာလဲ။",
+              "es": "¿Cuánto tiempo habías estado cocinando?",
+              "hi": "तुम कब से खाना बना रही थीं?",
+              "vi": "Em đã nấu bao lâu rồi?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Not long. I [[had been talking]] to my sister for an hour.",
+            "tr": {
+              "my": "မကြာပါဘူး။ ညီမနဲ့ တစ်နာရီလောက် စကားပြောနေခဲ့တာ။",
+              "es": "No mucho. Había estado hablando con mi hermana una hora.",
+              "hi": "ज़्यादा देर नहीं। मैं एक घंटे से अपनी बहन से बात कर रही थी।",
+              "vi": "Không lâu. Em đã nói chuyện với chị gái cả tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And the dinner?",
+            "tr": {
+              "my": "ညစာကရော။",
+              "es": "¿Y la cena?",
+              "hi": "और खाना?",
+              "vi": "Còn bữa tối?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The dinner [[had been burning]] for most of that hour.",
+            "tr": {
+              "my": "ညစာကတော့ အဲဒီတစ်နာရီရဲ့ အများစုမှာ တူးနေခဲ့တာ။",
+              "es": "La cena se había estado quemando casi toda esa hora.",
+              "hi": "खाना उस घंटे के ज़्यादातर समय जलता रहा था।",
+              "vi": "Bữa tối thì đã cháy gần hết cả tiếng đó."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Game",
+        "image_note": "Living room table with a chessboard; Emma's side has many captured pieces lined up, Lucas's side almost none. Emma relaxed with a cup of tea; Lucas with his head in his hands, staring at the board.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "We [[had been playing]] chess for two hours when you stopped.",
+            "tr": {
+              "my": "ရှင် ရပ်လိုက်တဲ့အချိန်မှာ ကျွန်မတို့ စစ်တုရင် နှစ်နာရီ ကစားနေခဲ့ပြီ။",
+              "es": "Habíamos estado jugando ajedrez dos horas cuando paraste.",
+              "hi": "जब तुमने खेलना बंद किया, हम दो घंटे से शतरंज खेल रहे थे।",
+              "vi": "Lúc anh dừng lại, mình đã chơi cờ được hai tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I was tired.",
+            "tr": {
+              "my": "ကျွန်တော် ပင်ပန်းနေလို့။",
+              "es": "Estaba cansado.",
+              "hi": "मैं थक गया था।",
+              "vi": "Anh mệt."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[had been losing]] for two hours.",
+            "tr": {
+              "my": "ရှင် နှစ်နာရီလုံး ရှုံးနေခဲ့တာ။",
+              "es": "Habías estado perdiendo dos horas.",
+              "hi": "तुम दो घंटे से हार रहे थे।",
+              "vi": "Anh đã thua suốt hai tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had been thinking]] about my next move.",
+            "tr": {
+              "my": "နောက်တစ်ကွက်ကို စဉ်းစားနေခဲ့တာ။",
+              "es": "Había estado pensando en mi siguiente jugada.",
+              "hi": "मैं अपनी अगली चाल सोच रहा था।",
+              "vi": "Anh đã nghĩ về nước đi tiếp theo."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "For forty minutes?",
+            "tr": {
+              "my": "မိနစ်လေးဆယ်တောင်လား။",
+              "es": "¿Durante cuarenta minutos?",
+              "hi": "चालीस मिनट तक?",
+              "vi": "Suốt bốn mươi phút?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It was a very good move. I just [[hadn't found]] it yet.",
+            "tr": {
+              "my": "အရမ်းကောင်းတဲ့ အကွက်ပါ။ ရှာမတွေ့သေးတာပဲ ရှိတယ်။",
+              "es": "Era una jugada muy buena. Solo que todavía no la había encontrado.",
+              "hi": "वह बहुत अच्छी चाल थी। बस अभी तक मुझे मिली नहीं थी।",
+              "vi": "Đó là một nước rất hay. Chỉ là anh chưa tìm ra thôi."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − The ground was wet. It had been raining. Emma ကြည့်တဲ့အချိန်မှာ မိုးရွာနေသလား။",
+          "en": "Scene 1: The ground was wet. It had been raining. Was it raining when Emma looked?",
+          "es": "Escena 1: The ground was wet. It had been raining. ¿Estaba lloviendo cuando Emma miró?",
+          "hi": "दृश्य 1: The ground was wet. It had been raining. जब एमा ने देखा, क्या बारिश हो रही थी?",
+          "vi": "Cảnh 1: The ground was wet. It had been raining. Lúc Emma nhìn, trời có đang mưa không?"
+        },
+        "a": {
+          "my": "မရွာတော့ပါ။ မိုးက [[တိတ်သွားပြီ]]၊ ဒါပေမဲ့ ရလဒ်ကို မြင်ရသည်။ အဲဒီမတိုင်ခင် ရွာနေခဲ့သည်။",
+          "en": "No. The rain [[had stopped]], but she could see the result. It had been raining before that.",
+          "es": "No. La lluvia [[ya había parado]], pero se veía el resultado. Había estado lloviendo antes.",
+          "hi": "नहीं। बारिश [[रुक चुकी थी]], पर उसका असर दिख रहा था। उससे पहले बारिश होती रही थी।",
+          "vi": "Không. Mưa [[đã tạnh]], nhưng vẫn thấy kết quả. Trước đó trời đã mưa."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − I had been waiting. ဘယ်လို ဖွဲ့သလဲ။",
+          "en": "Scene 2: I had been waiting. How is it made?",
+          "es": "Escena 2: I had been waiting. ¿Cómo se forma?",
+          "hi": "दृश्य 2: I had been waiting. यह कैसे बनता है?",
+          "vi": "Cảnh 2: I had been waiting. Được tạo thế nào?"
+        },
+        "a": {
+          "my": "[[had been]] + ကြိယာ[[-ing]] − had been waiting။ လူတိုင်းအတွက် အတူတူ။",
+          "en": "[[had been]] + the verb with [[-ing]]: had been waiting. The same for every person.",
+          "es": "[[had been]] + verbo con [[-ing]]: had been waiting. Igual para todas las personas.",
+          "hi": "[[had been]] + क्रिया[[-ing]]: had been waiting. सबके लिए एक जैसा।",
+          "vi": "[[had been]] + động từ[[-ing]]: had been waiting. Giống nhau cho mọi ngôi."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − for an hour က ဘာကို ပြသလဲ။",
+          "en": "Scene 2: for an hour. What does this form tell us?",
+          "es": "Escena 2: for an hour. ¿Qué nos dice esta forma?",
+          "hi": "दृश्य 2: for an hour. यह रूप क्या बताता है?",
+          "vi": "Cảnh 2: for an hour. Dạng này cho biết điều gì?"
+        },
+        "a": {
+          "my": "အတိတ်က အချိန်တစ်ခုမတိုင်ခင် [[ဘယ်လောက်ကြာကြာ]] ဖြစ်နေခဲ့သည်ကို ပြသည် − တစ်နာရီ စောင့်ပြီးမှ အိမ်ပြန်ရောက်သည်။",
+          "en": "[[How long]] something went on before a moment in the past: he waited for an hour, and then he got home.",
+          "es": "[[Cuánto tiempo]] duró algo antes de un momento del pasado: esperó una hora y luego llegó a casa.",
+          "hi": "बीते समय के किसी पल से पहले कोई काम [[कितनी देर]] चलता रहा: उसने एक घंटा इंतज़ार किया, फिर घर पहुँचा।",
+          "vi": "Một việc kéo dài [[bao lâu]] trước một thời điểm trong quá khứ: anh ấy chờ một tiếng rồi mới về nhà."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − had been losing နှင့် hadn't found ဘာကွာသလဲ။",
+          "en": "Scene 4: You had been losing. I hadn't found it. What is the difference?",
+          "es": "Escena 4: You had been losing. I hadn't found it. ¿Cuál es la diferencia?",
+          "hi": "दृश्य 4: You had been losing. I hadn't found it. फ़र्क़ क्या है?",
+          "vi": "Cảnh 4: You had been losing. I hadn't found it. Khác nhau thế nào?"
+        },
+        "a": {
+          "my": "[[had been losing]] − ဆက်ဖြစ်နေတဲ့ လုပ်ရပ်။ [[hadn't found]] − ရလဒ် (တွေ့ပြီလား၊ မတွေ့သေးလား)။",
+          "en": "[[had been losing]]: an activity that went on. [[hadn't found]]: a result (found, or not found).",
+          "es": "[[had been losing]]: una actividad que continuaba. [[hadn't found]]: un resultado (encontrado o no).",
+          "hi": "[[had been losing]]: चलता रहा काम। [[hadn't found]]: नतीजा (मिला या नहीं)।",
+          "vi": "[[had been losing]]: một hoạt động kéo dài. [[hadn't found]]: một kết quả (tìm ra hay chưa)."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "[[had been]] + ကြိယာ-ing − I [[had been waiting]]။ လူတိုင်းအတွက် ပုံစံတူသည်။ အတိုကောက် I[['d been]] waiting။",
+          "အတိတ်က အချိန်တစ်ခုမတိုင်ခင် အချိန်အတော်ကြာ ဖြစ်နေခဲ့သောအရာ − I [[had been waiting]] for an hour when the bus came။",
+          "အတိတ်က အခြေအနေတစ်ခုကို ရှင်းပြသည် − The ground was wet. It [[had been raining]]။",
+          "for နှင့် since တို့နှင့် သုံးသည် − She [[had been talking]] for an hour။ မေးခွန်း − How long [[had]] you [[been]] cooking?",
+          "နှိုင်းယှဉ်ပါ − I [[have been waiting]] (အခုထိ)။ I [[had been waiting]] (အတိတ်က အဲဒီအချိန်ထိ)။ မြန်မာလို 'နေခဲ့တာ' နှင့် ဆင်တူသည်။",
+          "know, like, want, have (ပိုင်ဆိုင်) တို့ကို -ing မသုံးပါ − We [[had known]] each other for years။"
+        ],
+        "en": [
+          "[[had been]] + the verb with -ing: I [[had been waiting]]. It is the same for every person. Short form: I[['d been]] waiting.",
+          "Something went on for some time before another time in the past: I [[had been waiting]] for an hour when the bus came.",
+          "It explains a situation in the past: The ground was wet. It [[had been raining]].",
+          "It goes with for and since: She [[had been talking]] for an hour. Question: How long [[had]] you [[been]] cooking?",
+          "Compare: I [[have been waiting]] (until now). I [[had been waiting]] (until then, in the past).",
+          "Verbs like know, like, want and have (own) do not take -ing: We [[had known]] each other for years."
+        ],
+        "es": [
+          "[[had been]] + verbo con -ing: I [[had been waiting]]. Es igual para todas las personas. Forma corta: I[['d been]] waiting.",
+          "Algo duró un tiempo antes de otro momento del pasado: I [[had been waiting]] for an hour when the bus came. 'Había estado esperando' ≈ had been waiting.",
+          "Explica una situación del pasado: The ground was wet. It [[had been raining]].",
+          "Va con for y since: She [[had been talking]] for an hour. Pregunta: How long [[had]] you [[been]] cooking?",
+          "Compara: I [[have been waiting]] (hasta ahora). I [[had been waiting]] (hasta entonces, en el pasado).",
+          "Verbos como know, like, want y have (tener) no llevan -ing: We [[had known]] each other for years."
+        ],
+        "hi": [
+          "[[had been]] + क्रिया-ing: I [[had been waiting]]. सबके लिए एक ही रूप। छोटा रूप: I[['d been]] waiting.",
+          "बीते समय के किसी पल से पहले कोई काम कुछ देर चलता रहा: I [[had been waiting]] for an hour when the bus came.",
+          "यह बीते समय की किसी हालत की वजह बताता है: The ground was wet. It [[had been raining]].",
+          "for और since के साथ आता है: She [[had been talking]] for an hour. सवाल: How long [[had]] you [[been]] cooking?",
+          "तुलना करें: I [[have been waiting]] (अब तक)। I [[had been waiting]] (तब तक)। हिंदी का 'एक घंटे से ... कर रहा था' = had been ...ing, was ...ing नहीं।",
+          "know, like, want और have (पास होना) के साथ -ing नहीं लगता: We [[had known]] each other for years."
+        ],
+        "vi": [
+          "[[had been]] + động từ-ing: I [[had been waiting]]. Giống nhau cho mọi ngôi. Dạng rút gọn: I[['d been]] waiting.",
+          "Một việc kéo dài một thời gian trước một thời điểm khác trong quá khứ: I [[had been waiting]] for an hour when the bus came.",
+          "Nó giải thích một tình huống trong quá khứ: The ground was wet. It [[had been raining]].",
+          "Đi với for và since: She [[had been talking]] for an hour. Câu hỏi: How long [[had]] you [[been]] cooking?",
+          "So sánh: I [[have been waiting]] (đến bây giờ). I [[had been waiting]] (đến lúc đó). Tiếng Việt không đổi động từ; tiếng Anh phải đổi have thành had.",
+          "Các động từ như know, like, want và have (sở hữu) không dùng -ing: We [[had known]] each other for years."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Form",
+          "rows": [
+            [
+              "I / you / he / she / we / they",
+              "[[had been]] waiting · [['d been]] waiting"
+            ],
+            ["negative", "I [[hadn't been]] sleeping."],
+            ["question", "[[Had]] you [[been]] waiting long?"]
+          ]
+        },
+        {
+          "title": "Until now · until then",
+          "rows": [
+            ["I [[have been]] waiting for an hour.", "until now"],
+            ["I [[had been]] waiting for an hour.", "until then, in the past"]
+          ]
+        },
+        {
+          "title": "was doing · had been doing",
+          "rows": [
+            ["It [[was raining]] when I left.", "at that moment"],
+            [
+              "It [[had been raining]]. The ground was wet.",
+              "before that moment"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I had been wait for an hour.",
+        "right": "I had been [[waiting]] for an hour.",
+        "note": {
+          "my": "had been နောက်မှာ -ing။",
+          "en": "After had been, use -ing.",
+          "es": "Después de had been, -ing.",
+          "hi": "had been के बाद -ing.",
+          "vi": "Sau had been dùng -ing."
+        }
+      },
+      {
+        "wrong": "I had waiting for an hour.",
+        "right": "I had [[been]] waiting for an hour.",
+        "note": {
+          "my": "been ကို မမေ့ပါနှင့်။",
+          "en": "Do not forget been.",
+          "es": "No olvides been.",
+          "hi": "been मत भूलिए।",
+          "vi": "Đừng quên been."
+        }
+      },
+      {
+        "wrong": "It has been raining, so the ground was wet.",
+        "right": "It [[had been raining]], so the ground was wet.",
+        "note": {
+          "my": "ဇာတ်လမ်းက အတိတ်မှာ ဖြစ်၍ had been။",
+          "en": "The story is in the past: had been.",
+          "es": "La historia está en pasado: had been.",
+          "hi": "कहानी बीते समय की है: had been.",
+          "vi": "Câu chuyện ở quá khứ: had been."
+        }
+      },
+      {
+        "wrong": "We had been knowing each other for years.",
+        "right": "We [[had known]] each other for years.",
+        "note": {
+          "my": "know ကို -ing မသုံးပါ။",
+          "en": "know does not take -ing.",
+          "es": "know no lleva -ing.",
+          "hi": "know के साथ -ing नहीं लगता।",
+          "vi": "know không dùng -ing."
+        }
+      },
+      {
+        "wrong": "How long you had been cooking?",
+        "right": "How long [[had you]] been cooking?",
+        "note": {
+          "my": "မေးခွန်းတွင် had ကို subject ရှေ့မှာ ထားသည်။",
+          "en": "In a question, had goes before the subject.",
+          "es": "En la pregunta, had va antes del sujeto.",
+          "hi": "सवाल में had कर्ता से पहले आता है।",
+          "vi": "Trong câu hỏi, had đứng trước chủ ngữ."
+        }
+      },
+      {
+        "langs": ["hi"],
+        "wrong": "I was waiting for one hour when the bus came.",
+        "right": "I [[had been waiting]] for an hour when the bus came.",
+        "note": {
+          "hi": "'एक घंटे से इंतज़ार कर रहा था' = had been waiting. for या since के साथ was waiting नहीं आता।"
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "I had been waiting since an hour.",
+        "right": "I had been waiting [[for]] an hour.",
+        "note": {
+          "es": "'Desde hace una hora' = for an hour. since va con el punto de inicio: since five."
+        }
+      },
+      {
+        "langs": ["my", "vi"],
+        "wrong": "I wait for an hour when the bus came.",
+        "right": "I [[had been waiting]] for an hour when the bus came.",
+        "note": {
+          "my": "for an hour ပါရုံနှင့် မရပါ။ ကြိယာကို had been waiting ပြောင်းရသည်။",
+          "vi": "Có for an hour vẫn phải đổi động từ: had been waiting."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "အဲဒီအချိန်မှာလား၊ အဲဒီမတိုင်ခင်လား",
+          "en": "At that moment, or before it?",
+          "es": "¿En ese momento, o antes?",
+          "hi": "उसी पल, या उससे पहले?",
+          "vi": "Đúng lúc đó, hay trước đó?"
+        },
+        "labels": ["at that moment", "before it"],
+        "items": [
+          {
+            "s": "It was raining when I left.",
+            "answer": 0
+          },
+          {
+            "s": "It had been raining. The ground was wet.",
+            "answer": 1
+          },
+          {
+            "s": "She was cooking when I came in.",
+            "answer": 0
+          },
+          {
+            "s": "She had been cooking. The kitchen was full of smoke.",
+            "answer": 1
+          },
+          {
+            "s": "He had been running. He was out of breath.",
+            "answer": 1
+          },
+          {
+            "s": "He was running when he fell.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "The ground was wet. It ___ raining.",
+            "options": ["has been", "had been", "is"],
+            "answer": 1
+          },
+          {
+            "s": "I had been ___ for an hour when the bus came.",
+            "options": ["wait", "waited", "waiting"],
+            "answer": 2
+          },
+          {
+            "s": "How long ___ you been cooking?",
+            "options": ["had", "did", "were"],
+            "answer": 0
+          },
+          {
+            "s": "We ___ each other for years.",
+            "options": ["had been knowing", "had known", "were knowing"],
+            "answer": 1
+          },
+          {
+            "s": "She was tired because she ___ all day.",
+            "options": ["had been working", "has been working", "works"],
+            "answer": 0
+          },
+          {
+            "s": "He had been standing there ___ forty minutes.",
+            "options": ["since", "for", "ago"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "had been + ကြိယာ-ing ကို ရိုက်ပါ",
+          "en": "Type had been + the verb with -ing",
+          "es": "Escribe had been + el verbo con -ing",
+          "hi": "had been + क्रिया-ing लिखें",
+          "vi": "Gõ had been + động từ-ing"
+        },
+        "items": [
+          {
+            "s": "I ___ (wait) for an hour when the bus came.",
+            "answers": ["had been waiting", "'d been waiting"]
+          },
+          {
+            "s": "It ___ (rain) all night.",
+            "answers": ["had been raining", "'d been raining"]
+          },
+          {
+            "s": "They ___ (play) chess for two hours.",
+            "answers": ["had been playing", "'d been playing"]
+          },
+          {
+            "s": "She ___ (talk) on the phone for an hour.",
+            "answers": ["had been talking", "'d been talking"]
+          },
+          {
+            "s": "I ___ (not / sleep) well.",
+            "answers": ["hadn't been sleeping", "had not been sleeping"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I had been wait for an hour.",
+            "answers": [
+              "I had been waiting for an hour.",
+              "I'd been waiting for an hour."
+            ]
+          },
+          {
+            "s": "It has been raining, so the ground was wet.",
+            "answers": ["It had been raining, so the ground was wet."]
+          },
+          {
+            "s": "We had been knowing each other for years.",
+            "answers": [
+              "We had known each other for years.",
+              "We'd known each other for years."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I'd been waiting",
+            "options": ["I've been waiting", "I'd been waiting"],
+            "answer": 1
+          },
+          {
+            "say": "it's been raining",
+            "options": ["it's been raining", "it'd been raining"],
+            "answer": 0
+          },
+          {
+            "say": "she'd been cooking",
+            "options": ["she's been cooking", "she'd been cooking"],
+            "answer": 1
+          },
+          {
+            "say": "we've been playing",
+            "options": ["we've been playing", "we'd been playing"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "It [[had been raining]] all night.",
+      "I [[had been waiting]] for an hour.",
+      "How long [[had]] you [[been cooking]]?",
+      "We [[had been playing]] for two hours."
+    ],
+    "quiz": [
+      {
+        "s": "The ground was wet. It ___ all night.",
+        "options": ["had been raining", "has been raining", "rains"],
+        "answer": 0
+      },
+      {
+        "s": "I ___ for an hour when the bus finally came.",
+        "options": ["have been waiting", "had been waiting", "wait"],
+        "answer": 1
+      },
+      {
+        "s": "How long had you been ___ when I arrived?",
+        "options": ["cook", "cooked", "cooking"],
+        "answer": 2
+      },
+      {
+        "s": "She was out of breath. She ___.",
+        "options": ["had been running", "has been running", "runs"],
+        "answer": 0
+      },
+      {
+        "s": "We had ___ each other for ten years before we got married.",
+        "options": ["been knowing", "known", "know"],
+        "answer": 1
+      },
+      {
+        "s": "He had been standing at the wrong stop ___ an hour.",
+        "options": ["since", "for", "ago"],
+        "answer": 1
+      },
+      {
+        "s": "I ___ been sleeping well, so I was very tired.",
+        "options": ["hadn't", "haven't", "wasn't"],
+        "answer": 0
+      },
+      {
+        "s": "They ___ chess for two hours when Lucas stopped.",
+        "options": ["had been playing", "have been playing", "play"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Yesterday morning the ground was wet.",
+    "It had been raining all night.",
+    "And your shoes were wet too.",
+    "I had been walking in the garden.",
+    "At six in the morning?",
+    "I had been looking for my keys since five.",
+    "You looked tired when you got home.",
+    "I had been waiting for the bus for an hour.",
+    "An hour? Why?",
+    "I had been standing at the wrong stop.",
+    "For an hour?",
+    "A man told me. He had been watching me for forty minutes.",
+    "When I came in, the kitchen was full of smoke.",
+    "I had been cooking.",
+    "How long had you been cooking?",
+    "Not long. I had been talking to my sister for an hour.",
+    "And the dinner?",
+    "The dinner had been burning for most of that hour.",
+    "We had been playing chess for two hours when you stopped.",
+    "I was tired.",
+    "You had been losing for two hours.",
+    "I had been thinking about my next move.",
+    "For forty minutes?",
+    "It was a very good move. I just hadn't found it yet.",
+    "I'd been waiting",
+    "it's been raining",
+    "she'd been cooking",
+    "we've been playing",
+    "It had been raining all night.",
+    "I had been waiting for an hour.",
+    "How long had you been cooking?",
+    "We had been playing for two hours."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

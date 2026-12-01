@@ -208,3 +208,79 @@ Living room at night, a clock showing eleven. Lucas in pajamas on the sofa with 
 **4. The Apartment** (4.jpg)
 
 Hallway. Water running out from under a bathroom door; Emma with a mop and bucket; Lucas holding a rubber duck, looking thoughtful.
+
+## G12: Past Perfect
+Folder: img\grammar\eng\g012_past_perfect\
+
+**1. The Party** (1.jpg)
+
+An empty living room after a party: balloons on the floor, empty glasses, a clock showing eleven. Lucas standing in the doorway in a party hat, holding a gift, looking around.
+
+**2. The Cake** (2.jpg)
+
+Kitchen. An empty cake plate with only crumbs on the table; Emma pointing at it; Lucas with a fork in his hand and a little frosting on his chin.
+
+**3. The Airport** (3.jpg)
+
+Airport window. A plane taking off in the distance; Emma with two suitcases, looking at Lucas; Lucas holding up his passport with a weak smile.
+
+**4. The Movie** (4.jpg)
+
+Sofa in front of a TV. Emma holding the remote and a bowl of popcorn; Lucas fast asleep beside her with his mouth open, the movie's opening title still on the screen.
+
+## G13: Past Perfect Continuous
+Folder: img\grammar\eng\g013_past_perfect_continuous\
+
+**1. The Rain** (1.jpg)
+
+Early morning garden after rain, puddles on the path. Lucas in pajamas and wet shoes, searching the grass with a flashlight; Emma at the door in a robe, holding up a set of keys.
+
+**2. The Bus** (2.jpg)
+
+Evening street with two bus stops facing each other. Lucas standing alone at one, looking at his watch; across the road a bus loading passengers at the other stop; an older man on a bench watching Lucas with interest.
+
+**3. The Kitchen** (3.jpg)
+
+Kitchen full of smoke, a black pan on the stove. Emma with a phone still at her ear, waving a dish towel at the smoke; Lucas in the doorway holding his nose.
+
+**4. The Game** (4.jpg)
+
+Living room table with a chessboard; Emma's side has many captured pieces lined up, Lucas's side almost none. Emma relaxed with a cup of tea; Lucas with his head in his hands, staring at the board.
+
+## G14: have and have got
+Folder: img\grammar\eng\g014_have_and_have_got\
+
+**1. The Car** (1.jpg)
+
+Driveway. Next door a shiny new car; in front, Emma and Lucas's old car with a bucket on the back seat catching drips from a hole in the roof. Emma pointing at the hole; Lucas patting the car proudly.
+
+**2. The Headache** (2.jpg)
+
+Living room. Emma on the sofa holding her head; Lucas proudly offering a very old, crumpled packet of pills from the bottom of his bag; Emma reading the packet with one eyebrow raised.
+
+**3. Breakfast** (3.jpg)
+
+Kitchen table in the morning. A cake with three pieces missing; Lucas with a coffee cup and crumbs on his plate, looking tired and innocent; Emma standing with her arms crossed.
+
+**4. The Bike** (4.jpg)
+
+Living room with an old photo album open. One photo shows a small boy on a red bike, another a small girl on roller skates chasing a frightened dog; Emma and Lucas looking at the album together.
+
+## G15: used to
+Folder: img\grammar\eng\g015_used_to\
+
+**1. The Photo** (1.jpg)
+
+Living room. Emma holding an old photo of a young Lucas with long hair, a guitar and big boots; Lucas today, with much less hair, looking at it proudly.
+
+**2. The Gym** (2.jpg)
+
+Living room. Lucas lying deep in a very large, soft sofa with snacks; a dusty gym bag in the corner; Emma standing beside him holding his old gym card.
+
+**3. The Street** (3.jpg)
+
+Street corner. A modern gym with people on treadmills in the window; above the door, the faded outline of an old bakery sign. Emma pointing at it; Lucas looking sadly through the glass.
+
+**4. The Coffee** (4.jpg)
+
+Kitchen at night. A large shiny coffee machine on the counter and six empty cups in a row; Lucas wide awake with big eyes, holding a seventh cup; Emma in pajamas, yawning.

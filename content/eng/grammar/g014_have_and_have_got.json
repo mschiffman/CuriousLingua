@@ -1,0 +1,785 @@
+{
+  "code": "G14",
+  "video": "https://youtube.com/shorts/UTd01_j8BzU",
+  "title": "have and have got",
+  "subtitle": "have and have got: what you own, and what you do",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 14,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "intro": "The neighbors have got a new car, Emma and Lucas have a bucket, and Lucas had cake for breakfast because he was having a difficult morning. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g014_have_and_have_got/",
+  "aud_ext": "mp3?v=2612010729",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "have နှင့် have got − ပိုင်ဆိုင်တာနှင့် လုပ်တာ",
+      "en": "have and have got: what you own, and what you do",
+      "es": "have y have got: lo que tienes y lo que haces",
+      "hi": "have और have got: जो आपके पास है, और जो आप करते हैं",
+      "vi": "have và have got: thứ mình có, và việc mình làm"
+    },
+    "scenes": [
+      {
+        "title": "The Car",
+        "image_note": "Driveway. Next door a shiny new car; in front, Emma and Lucas's old car with a bucket on the back seat catching drips from a hole in the roof. Emma pointing at the hole; Lucas patting the car proudly.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Our neighbors [[have got]] a new car.",
+            "tr": {
+              "my": "ကျွန်မတို့ အိမ်နီးချင်းတွေမှာ ကားအသစ် ရှိတယ်။",
+              "es": "Nuestros vecinos tienen un carro nuevo.",
+              "hi": "हमारे पड़ोसियों के पास नई कार है।",
+              "vi": "Hàng xóm nhà mình có xe hơi mới."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We [[have]] a car too.",
+            "tr": {
+              "my": "ကျွန်တော်တို့မှာလည်း ကားရှိတာပဲ။",
+              "es": "Nosotros también tenemos carro.",
+              "hi": "हमारे पास भी कार है।",
+              "vi": "Mình cũng có xe mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ours [[has got]] a hole in the roof.",
+            "tr": {
+              "my": "ကျွန်မတို့ကားက ခေါင်မိုးမှာ အပေါက်ရှိတယ်။",
+              "es": "El nuestro tiene un agujero en el techo.",
+              "hi": "हमारी कार की छत में छेद है।",
+              "vi": "Xe mình có cái lỗ trên nóc."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[has]] character.",
+            "tr": {
+              "my": "အဲဒါက သူ့ရဲ့ ထူးခြားချက်ပေါ့။",
+              "es": "Tiene personalidad.",
+              "hi": "उसका अपना अंदाज़ है।",
+              "vi": "Nó có cá tính."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Have]] we [[got]] the money to fix it?",
+            "tr": {
+              "my": "ပြင်ဖို့ ပိုက်ဆံ ရှိလား။",
+              "es": "¿Tenemos dinero para arreglarlo?",
+              "hi": "क्या हमारे पास उसे ठीक कराने के पैसे हैं?",
+              "vi": "Mình có tiền sửa nó không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We [[haven't got]] the money. We [[have]] a bucket.",
+            "tr": {
+              "my": "ပိုက်ဆံတော့ မရှိဘူး။ ရေပုံးတော့ ရှိတယ်။",
+              "es": "No tenemos dinero. Tenemos una cubeta.",
+              "hi": "पैसे नहीं हैं। हमारे पास बाल्टी है।",
+              "vi": "Tiền thì không có. Mình có cái xô."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Headache",
+        "image_note": "Living room. Emma on the sofa holding her head; Lucas proudly offering a very old, crumpled packet of pills from the bottom of his bag; Emma reading the packet with one eyebrow raised.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I [[have]] a headache.",
+            "tr": {
+              "my": "ကျွန်မ ခေါင်းကိုက်နေတယ်။",
+              "es": "Tengo dolor de cabeza.",
+              "hi": "मेरे सिर में दर्द है।",
+              "vi": "Em bị đau đầu."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Do]] you [[have]] any aspirin?",
+            "tr": {
+              "my": "အက်စပရင် ရှိလား။",
+              "es": "¿Tienes aspirinas?",
+              "hi": "क्या तुम्हारे पास एस्पिरिन है?",
+              "vi": "Em có aspirin không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No, I [[don't have]] any.",
+            "tr": {
+              "my": "မရှိဘူး။",
+              "es": "No, no tengo.",
+              "hi": "नहीं, मेरे पास नहीं है।",
+              "vi": "Không, em không có."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[have got]] some in my bag.",
+            "tr": {
+              "my": "ကျွန်တော့်အိတ်ထဲမှာ ရှိတယ်။",
+              "es": "Yo tengo unas en mi mochila.",
+              "hi": "मेरे बैग में कुछ हैं।",
+              "vi": "Anh có mấy viên trong túi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas, these [[have]] a date on them. 2015.",
+            "tr": {
+              "my": "Lucas၊ ဒီမှာ ရက်စွဲ ပါတယ်။ ၂၀၁၅ တဲ့။",
+              "es": "Lucas, estas tienen fecha. 2015.",
+              "hi": "लुकास, इन पर तारीख़ लिखी है। 2015.",
+              "vi": "Lucas, mấy viên này có ghi ngày. 2015."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "They [[have]] experience.",
+            "tr": {
+              "my": "အတွေ့အကြုံ ရှိတာပေါ့။",
+              "es": "Tienen experiencia.",
+              "hi": "इनके पास तजुर्बा है।",
+              "vi": "Chúng có kinh nghiệm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Breakfast",
+        "image_note": "Kitchen table in the morning. A cake with three pieces missing; Lucas with a coffee cup and crumbs on his plate, looking tired and innocent; Emma standing with her arms crossed.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "What do you usually [[have]] for breakfast?",
+            "tr": {
+              "my": "မနက်စာ ပုံမှန် ဘာစားလဲ။",
+              "es": "¿Qué desayunas normalmente?",
+              "hi": "तुम आम तौर पर नाश्ते में क्या लेते हो?",
+              "vi": "Bữa sáng anh thường ăn gì?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[have]] coffee and toast.",
+            "tr": {
+              "my": "ကော်ဖီနဲ့ ပေါင်မုန့်မီးကင်။",
+              "es": "Tomo café y pan tostado.",
+              "hi": "मैं कॉफ़ी और टोस्ट लेता हूँ।",
+              "vi": "Anh uống cà phê và ăn bánh mì nướng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "This morning you [[had]] cake.",
+            "tr": {
+              "my": "ဒီမနက်တော့ ကိတ်မုန့် စားတယ်နော်။",
+              "es": "Hoy en la mañana comiste pastel.",
+              "hi": "आज सुबह तुमने केक खाया।",
+              "vi": "Sáng nay anh ăn bánh kem."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[was having]] a difficult morning.",
+            "tr": {
+              "my": "ဒီမနက်က ကျွန်တော့်အတွက် ခက်ခဲတဲ့ မနက်ပါ။",
+              "es": "Estaba teniendo una mañana difícil.",
+              "hi": "मेरी सुबह मुश्किल चल रही थी।",
+              "vi": "Sáng nay anh gặp khó khăn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[had]] three pieces.",
+            "tr": {
+              "my": "သုံးစိတ်တောင် စားတာလေ။",
+              "es": "Te comiste tres rebanadas.",
+              "hi": "तुमने तीन टुकड़े खाए।",
+              "vi": "Anh ăn ba miếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[was having]] a very difficult morning.",
+            "tr": {
+              "my": "အရမ်းခက်ခဲတဲ့ မနက်မို့ပါ။",
+              "es": "Estaba teniendo una mañana muy difícil.",
+              "hi": "मेरी सुबह बहुत मुश्किल चल रही थी।",
+              "vi": "Sáng nay anh gặp rất nhiều khó khăn."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Bike",
+        "image_note": "Living room with an old photo album open. One photo shows a small boy on a red bike, another a small girl on roller skates chasing a frightened dog; Emma and Lucas looking at the album together.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Did]] you [[have]] a bike when you were a child?",
+            "tr": {
+              "my": "ငယ်ငယ်တုန်းက စက်ဘီး ရှိခဲ့လား။",
+              "es": "¿Tenías bici cuando eras niño?",
+              "hi": "क्या बचपन में तुम्हारे पास साइकिल थी?",
+              "vi": "Hồi nhỏ anh có xe đạp không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, I [[had]] a red one.",
+            "tr": {
+              "my": "ရှိတယ်။ အနီရောင်တစ်စီး။",
+              "es": "Sí, tenía una roja.",
+              "hi": "हाँ, मेरे पास एक लाल साइकिल थी।",
+              "vi": "Có, anh có một chiếc màu đỏ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I [[didn't have]] a bike. I [[had]] roller skates.",
+            "tr": {
+              "my": "ကျွန်မမှာ စက်ဘီး မရှိခဲ့ဘူး။ ဘီးတပ်ဖိနပ်ပဲ ရှိခဲ့တယ်။",
+              "es": "Yo no tenía bici. Tenía patines.",
+              "hi": "मेरे पास साइकिल नहीं थी। मेरे पास रोलर स्केट्स थे।",
+              "vi": "Em không có xe đạp. Em có giày trượt patin."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Did]] you [[have]] many accidents?",
+            "tr": {
+              "my": "မတော်တဆ ဖြစ်တာ များလား။",
+              "es": "¿Tuviste muchos accidentes?",
+              "hi": "क्या तुम्हारे साथ बहुत हादसे हुए?",
+              "vi": "Em có bị tai nạn nhiều không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No. But the neighbors' dog [[had]] a few.",
+            "tr": {
+              "my": "မဖြစ်ပါဘူး။ ဒါပေမဲ့ အိမ်နီးချင်းရဲ့ ခွေးကတော့ နည်းနည်း ဖြစ်တယ်။",
+              "es": "No. Pero el perro de los vecinos tuvo algunos.",
+              "hi": "नहीं। पर पड़ोसियों के कुत्ते के साथ कुछ हुए।",
+              "vi": "Không. Nhưng con chó nhà hàng xóm thì bị vài lần."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − have got a new car နှင့် have a car အဓိပ္ပာယ် ကွာသလား။",
+          "en": "Scene 1: have got a new car, have a car. Is the meaning different?",
+          "es": "Escena 1: have got a new car, have a car. ¿Cambia el significado?",
+          "hi": "दृश्य 1: have got a new car, have a car. क्या मतलब अलग है?",
+          "vi": "Cảnh 1: have got a new car, have a car. Nghĩa có khác không?"
+        },
+        "a": {
+          "my": "[[မကွာပါ]]။ ပိုင်ဆိုင်တာအတွက် have နှင့် have got အတူတူပါပဲ။ have got က စကားပြောမှာ ပိုသုံးသည်။",
+          "en": "[[No]]. For things you own, have and have got mean the same. have got is more informal.",
+          "es": "[[No]]. Para lo que posees, have y have got significan lo mismo. have got es más informal.",
+          "hi": "[[नहीं]]। जो चीज़ आपके पास है, उसके लिए have और have got का मतलब एक ही है। have got बोलचाल में ज़्यादा आता है।",
+          "vi": "[[Không]]. Với thứ mình sở hữu, have và have got nghĩa như nhau. have got thân mật hơn."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − Do you have ...? I don't have ... မေးခွန်းနှင့် အငြင်းကို ဘယ်လို ဖွဲ့သလဲ။",
+          "en": "Scene 2: Do you have ...? I don't have ... How are questions and negatives made?",
+          "es": "Escena 2: Do you have ...? I don't have ... ¿Cómo se hacen las preguntas y los negativos?",
+          "hi": "दृश्य 2: Do you have ...? I don't have ... सवाल और नकारात्मक कैसे बनते हैं?",
+          "vi": "Cảnh 2: Do you have ...? I don't have ... Câu hỏi và phủ định tạo thế nào?"
+        },
+        "a": {
+          "my": "have နှင့်ဆိုလျှင် [[do / does]] သုံးသည် − Do you have ...? have got နှင့်ဆိုလျှင် − [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "en": "With have, use [[do / does]]: Do you have ...? With have got: [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "es": "Con have, usa [[do / does]]: Do you have ...? Con have got: [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "hi": "have के साथ [[do / does]]: Do you have ...? have got के साथ: [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "vi": "Với have dùng [[do / does]]: Do you have ...? Với have got: [[Have]] you [[got]] ...? I [[haven't got]] ..."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − have breakfast, was having a difficult morning. have got breakfast လို့ ပြောလို့ရသလား။",
+          "en": "Scene 3: have for breakfast, was having a difficult morning. Can we say have got breakfast?",
+          "es": "Escena 3: have for breakfast, was having a difficult morning. ¿Se puede decir have got breakfast?",
+          "hi": "दृश्य 3: have for breakfast, was having a difficult morning. क्या have got breakfast कह सकते हैं?",
+          "vi": "Cảnh 3: have for breakfast, was having a difficult morning. Có nói have got breakfast được không?"
+        },
+        "a": {
+          "my": "[[မရပါ]]။ လုပ်ရပ်များ (have breakfast, have a shower, have a good time) အတွက် have ကိုသာ သုံးသည်။ ဒီနေရာမှာ -ing လည်း ရသည်။",
+          "en": "[[No]]. For actions (have breakfast, have a shower, have a good time), use have only. Here -ing is possible too.",
+          "es": "[[No]]. Para acciones (have breakfast, have a shower, have a good time) solo have. Aquí también se puede usar -ing.",
+          "hi": "[[नहीं]]। कामों के लिए (have breakfast, have a shower, have a good time) सिर्फ़ have. यहाँ -ing भी लग सकता है।",
+          "vi": "[[Không]]. Với hành động (have breakfast, have a shower, have a good time) chỉ dùng have. Ở đây dùng -ing cũng được."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − Did you have a bike? I had ... ဘာလို့ had got မဟုတ်တာလဲ။",
+          "en": "Scene 4: Did you have a bike? I had a red one. Why not had got?",
+          "es": "Escena 4: Did you have a bike? I had a red one. ¿Por qué no had got?",
+          "hi": "दृश्य 4: Did you have a bike? I had a red one. had got क्यों नहीं?",
+          "vi": "Cảnh 4: Did you have a bike? I had a red one. Sao không phải had got?"
+        },
+        "a": {
+          "my": "အတိတ်အတွက် [[had]]၊ [[Did]] ... [[have]]?၊ [[didn't have]] ကို သုံးသည်။ had got မသုံးပါ။",
+          "en": "In the past, use [[had]], [[Did]] ... [[have]]? and [[didn't have]]. Not had got.",
+          "es": "En pasado usa [[had]], [[Did]] ... [[have]]? y [[didn't have]]. No had got.",
+          "hi": "बीते समय में [[had]], [[Did]] ... [[have]]? और [[didn't have]]. had got नहीं।",
+          "vi": "Ở quá khứ dùng [[had]], [[Did]] ... [[have]]? và [[didn't have]]. Không dùng had got."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "ပိုင်ဆိုင်မှု၊ မိသားစု၊ ရောဂါတို့အတွက် have = have got − I [[have]] a car = I [[have got]] a car။ She [[has]] a headache = She [[has got]] a headache။ မြန်မာလို 'ရှိတယ်'။",
+          "အတိုကောက်ကို got နှင့်သာ သုံးသည် − I[['ve got]] a car, she[['s got]] a headache။",
+          "မေးခွန်းနှင့် အငြင်း − [[Do]] you [[have]] ...? I [[don't have]] ... / [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "he, she, it − [[has]] / [[has got]]။ [[Does]] she [[have]] ...? She [[doesn't have]] ...",
+          "အတိတ် − [[had]]၊ [[Did]] you [[have]] ...?၊ I [[didn't have]] ... (had got မသုံးပါ)။",
+          "လုပ်ရပ်များအတွက် have ကိုသာ သုံးသည် − [[have]] breakfast, a shower, a party, a good time။ ဒီနေရာမှာ -ing ရသည် − I[['m having]] lunch။ ပိုင်ဆိုင်မှုအတွက် -ing မရပါ − I [[have]] a car။"
+        ],
+        "en": [
+          "For things you own, family and illness, have = have got: I [[have]] a car = I [[have got]] a car. She [[has]] a headache = She [[has got]] a headache.",
+          "Short forms go with got: I[['ve got]] a car, she[['s got]] a headache.",
+          "Questions and negatives: [[Do]] you [[have]] ...? I [[don't have]] ... / [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "he, she, it: [[has]] / [[has got]]. [[Does]] she [[have]] ...? She [[doesn't have]] ...",
+          "Past: [[had]], [[Did]] you [[have]] ...?, I [[didn't have]] ... (not had got).",
+          "Actions take have only: [[have]] breakfast, a shower, a party, a good time. Here -ing is possible: I[['m having]] lunch. For things you own, no -ing: I [[have]] a car."
+        ],
+        "es": [
+          "Para lo que posees, la familia y las enfermedades, have = have got: I [[have]] a car = I [[have got]] a car. She [[has]] a headache = She [[has got]] a headache. Es 'tener'.",
+          "Las formas cortas van con got: I[['ve got]] a car, she[['s got]] a headache.",
+          "Preguntas y negativos: [[Do]] you [[have]] ...? I [[don't have]] ... / [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "he, she, it: [[has]] / [[has got]]. [[Does]] she [[have]] ...? She [[doesn't have]] ...",
+          "Pasado: [[had]], [[Did]] you [[have]] ...?, I [[didn't have]] ... (no had got).",
+          "Las acciones llevan solo have: [[have]] breakfast (desayunar), a shower (bañarse), a party, a good time. Aquí sí se puede -ing: I[['m having]] lunch. Para poseer, sin -ing: I [[have]] a car."
+        ],
+        "hi": [
+          "जो चीज़ें आपके पास हैं, परिवार और बीमारी के लिए have = have got: I [[have]] a car = I [[have got]] a car. She [[has]] a headache = She [[has got]] a headache. हिंदी का 'मेरे पास ... है'।",
+          "छोटे रूप got के साथ आते हैं: I[['ve got]] a car, she[['s got]] a headache.",
+          "सवाल और नकारात्मक: [[Do]] you [[have]] ...? I [[don't have]] ... / [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "he, she, it: [[has]] / [[has got]]. [[Does]] she [[have]] ...? She [[doesn't have]] ...",
+          "बीता समय: [[had]], [[Did]] you [[have]] ...?, I [[didn't have]] ... (had got नहीं)।",
+          "कामों के लिए सिर्फ़ have: [[have]] breakfast, a shower, a party, a good time. यहाँ -ing लग सकता है: I[['m having]] lunch. पास होने के लिए -ing नहीं: I [[have]] a car."
+        ],
+        "vi": [
+          "Với thứ mình sở hữu, gia đình và bệnh, have = have got: I [[have]] a car = I [[have got]] a car. She [[has]] a headache = She [[has got]] a headache. Tiếng Việt là 'có', 'bị'.",
+          "Dạng rút gọn đi với got: I[['ve got]] a car, she[['s got]] a headache.",
+          "Câu hỏi và phủ định: [[Do]] you [[have]] ...? I [[don't have]] ... / [[Have]] you [[got]] ...? I [[haven't got]] ...",
+          "he, she, it: [[has]] / [[has got]]. [[Does]] she [[have]] ...? She [[doesn't have]] ...",
+          "Quá khứ: [[had]], [[Did]] you [[have]] ...?, I [[didn't have]] ... (không dùng had got).",
+          "Hành động chỉ dùng have: [[have]] breakfast, a shower, a party, a good time. Ở đây dùng -ing được: I[['m having]] lunch. Với sở hữu thì không dùng -ing: I [[have]] a car."
+        ]
+      },
+      "tables": [
+        {
+          "title": "have",
+          "rows": [
+            ["I / you / we / they", "[[have]] a car"],
+            ["he / she / it", "[[has]] a car"],
+            ["question", "[[Do]] you [[have]] a car?"],
+            ["negative", "I [[don't have]] a car."]
+          ]
+        },
+        {
+          "title": "have got",
+          "rows": [
+            ["I / you / we / they", "[[have got]] a car · [['ve got]]"],
+            ["he / she / it", "[[has got]] a car · [['s got]]"],
+            ["question", "[[Have]] you [[got]] a car?"],
+            ["negative", "I [[haven't got]] a car."]
+          ]
+        },
+        {
+          "title": "have only: actions",
+          "rows": [
+            ["have breakfast · lunch · dinner", "have a shower · a bath"],
+            ["have a party · a good time", "have a look · a rest"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Have you a car?",
+        "right": "[[Do]] you [[have]] a car?",
+        "note": {
+          "my": "မေးခွန်း − Do you have ...? သို့မဟုတ် Have you got ...?",
+          "en": "Question: Do you have ...? or Have you got ...?",
+          "es": "Pregunta: Do you have ...? o Have you got ...?",
+          "hi": "सवाल: Do you have ...? या Have you got ...?",
+          "vi": "Câu hỏi: Do you have ...? hoặc Have you got ...?"
+        }
+      },
+      {
+        "wrong": "She have a headache.",
+        "right": "She [[has]] a headache.",
+        "note": {
+          "my": "he / she / it − has။",
+          "en": "he / she / it: has.",
+          "es": "he / she / it: has.",
+          "hi": "he / she / it: has.",
+          "vi": "he / she / it: has."
+        }
+      },
+      {
+        "wrong": "She doesn't has a car.",
+        "right": "She doesn't [[have]] a car.",
+        "note": {
+          "my": "doesn't နောက်မှာ have။",
+          "en": "After doesn't, use have.",
+          "es": "Después de doesn't, have.",
+          "hi": "doesn't के बाद have.",
+          "vi": "Sau doesn't dùng have."
+        }
+      },
+      {
+        "wrong": "I'm having a car.",
+        "right": "I [[have]] a car.",
+        "note": {
+          "my": "ပိုင်ဆိုင်မှုအတွက် -ing မသုံးပါ။",
+          "en": "For things you own, no -ing.",
+          "es": "Para poseer, sin -ing.",
+          "hi": "पास होने के लिए -ing नहीं।",
+          "vi": "Với sở hữu không dùng -ing."
+        }
+      },
+      {
+        "wrong": "I had got a bike when I was a child.",
+        "right": "I [[had]] a bike when I was a child.",
+        "note": {
+          "my": "အတိတ်အတွက် had။",
+          "en": "In the past, use had.",
+          "es": "En pasado, had.",
+          "hi": "बीते समय में had.",
+          "vi": "Ở quá khứ dùng had."
+        }
+      },
+      {
+        "wrong": "I've got breakfast at seven every day.",
+        "right": "I [[have]] breakfast at seven every day.",
+        "note": {
+          "my": "လုပ်ရပ်အတွက် have ကိုသာ သုံးသည်။",
+          "en": "For an action, use have only.",
+          "es": "Para una acción, solo have.",
+          "hi": "काम के लिए सिर्फ़ have.",
+          "vi": "Với hành động chỉ dùng have."
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "I have 30 years.",
+        "right": "I [[am]] 30.",
+        "note": {
+          "es": "'Tengo 30 años' = I am 30. La edad va con be, no con have."
+        }
+      },
+      {
+        "langs": ["hi"],
+        "wrong": "I am having two brothers.",
+        "right": "I [[have]] two brothers.",
+        "note": {
+          "hi": "'मेरे दो भाई हैं' = I have two brothers. यहाँ -ing नहीं लगता।"
+        }
+      },
+      {
+        "langs": ["my", "vi"],
+        "wrong": "There has a hole in the roof.",
+        "right": "There [[is]] a hole in the roof.",
+        "note": {
+          "my": "'ရှိတယ်' သည် have လည်း ဖြစ်နိုင်၊ there is လည်း ဖြစ်နိုင်သည်။ တစ်နေရာရာမှာ ရှိတာကို there is ဖြင့် ပြောပါ။",
+          "vi": "'Có' vừa là have vừa là there is. Nói cái gì tồn tại ở đâu thì dùng there is."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "ပိုင်ဆိုင်တာလား၊ လုပ်ရပ်လား",
+          "en": "Something you own, or something you do?",
+          "es": "¿Algo que tienes, o algo que haces?",
+          "hi": "पास की चीज़, या किया जाने वाला काम?",
+          "vi": "Thứ mình có, hay việc mình làm?"
+        },
+        "labels": ["own", "do"],
+        "items": [
+          {
+            "s": "I have a car.",
+            "answer": 0
+          },
+          {
+            "s": "I have breakfast at seven.",
+            "answer": 1
+          },
+          {
+            "s": "She has a headache.",
+            "answer": 0
+          },
+          {
+            "s": "We're having a party.",
+            "answer": 1
+          },
+          {
+            "s": "They have two children.",
+            "answer": 0
+          },
+          {
+            "s": "He's having a shower.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "___ you have any aspirin?",
+            "options": ["Do", "Have", "Are"],
+            "answer": 0
+          },
+          {
+            "s": "She ___ got a new car.",
+            "options": ["have", "has", "is"],
+            "answer": 1
+          },
+          {
+            "s": "I ___ have any money.",
+            "options": ["don't", "haven't", "am not"],
+            "answer": 0
+          },
+          {
+            "s": "What do you usually ___ for breakfast?",
+            "options": ["have", "have got", "having"],
+            "answer": 0
+          },
+          {
+            "s": "___ you have a bike when you were a child?",
+            "options": ["Did", "Had", "Have"],
+            "answer": 0
+          },
+          {
+            "s": "We ___ got a bucket.",
+            "options": ["'ve", "'s", "'re"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "have ၏ ပုံစံမှန်ကို ရိုက်ပါ",
+          "en": "Type the right form of have",
+          "es": "Escribe la forma correcta de have",
+          "hi": "have का सही रूप लिखें",
+          "vi": "Gõ dạng đúng của have"
+        },
+        "items": [
+          {
+            "s": "She ___ (have) a headache.",
+            "answers": ["has", "has got", "'s got"]
+          },
+          {
+            "s": "I ___ (not / have) any aspirin.",
+            "answers": [
+              "don't have",
+              "do not have",
+              "haven't got",
+              "have not got"
+            ]
+          },
+          {
+            "s": "We ___ (have) dinner at eight every day.",
+            "answers": ["have"]
+          },
+          {
+            "s": "I ___ (have) a red bike when I was a child.",
+            "answers": ["had"]
+          },
+          {
+            "s": "He ___ (not / have) a car in 2015.",
+            "answers": ["didn't have", "did not have"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "She have got a new car.",
+            "answers": ["She has got a new car.", "She's got a new car."]
+          },
+          {
+            "s": "I'm having a headache.",
+            "answers": [
+              "I have a headache.",
+              "I have got a headache.",
+              "I've got a headache."
+            ]
+          },
+          {
+            "s": "Did you had a bike?",
+            "answers": ["Did you have a bike?"]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I've got a car",
+            "options": ["I've got a car", "I got a car"],
+            "answer": 0
+          },
+          {
+            "say": "she got a letter",
+            "options": ["she's got a letter", "she got a letter"],
+            "answer": 1
+          },
+          {
+            "say": "I had a bike",
+            "options": ["I have a bike", "I had a bike"],
+            "answer": 1
+          },
+          {
+            "say": "he has a car",
+            "options": ["he has a car", "he had a car"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "We [[have got]] a bucket.",
+      "[[Do]] you [[have]] any aspirin?",
+      "I [[have]] coffee and toast for breakfast.",
+      "[[Did]] you [[have]] a bike?"
+    ],
+    "quiz": [
+      {
+        "s": "Our neighbors ___ got a new car.",
+        "options": ["has", "have", "are"],
+        "answer": 1
+      },
+      {
+        "s": "___ you have any aspirin?",
+        "options": ["Have", "Do", "Are"],
+        "answer": 1
+      },
+      {
+        "s": "She ___ have a car.",
+        "options": ["doesn't", "hasn't", "isn't"],
+        "answer": 0
+      },
+      {
+        "s": "I usually ___ breakfast at seven.",
+        "options": ["have", "have got", "am having"],
+        "answer": 0
+      },
+      {
+        "s": "I can't talk now. I ___ lunch.",
+        "options": ["'m having", "have got", "has"],
+        "answer": 0
+      },
+      {
+        "s": "When I was a child, I ___ a red bike.",
+        "options": ["had got", "had", "have"],
+        "answer": 1
+      },
+      {
+        "s": "___ you have a bike when you were ten?",
+        "options": ["Do", "Did", "Had"],
+        "answer": 1
+      },
+      {
+        "s": "He ___ a headache.",
+        "options": ["'s got", "'ve got", "'m having"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Our neighbors have got a new car.",
+    "We have a car too.",
+    "Ours has got a hole in the roof.",
+    "It has character.",
+    "Have we got the money to fix it?",
+    "We haven't got the money. We have a bucket.",
+    "I have a headache.",
+    "Do you have any aspirin?",
+    "No, I don't have any.",
+    "I have got some in my bag.",
+    "Lucas, these have a date on them. 2015.",
+    "They have experience.",
+    "What do you usually have for breakfast?",
+    "I have coffee and toast.",
+    "This morning you had cake.",
+    "I was having a difficult morning.",
+    "You had three pieces.",
+    "I was having a very difficult morning.",
+    "Did you have a bike when you were a child?",
+    "Yes, I had a red one.",
+    "I didn't have a bike. I had roller skates.",
+    "Did you have many accidents?",
+    "No. But the neighbors' dog had a few.",
+    "I've got a car",
+    "she got a letter",
+    "I had a bike",
+    "he has a car",
+    "We have got a bucket.",
+    "Do you have any aspirin?",
+    "I have coffee and toast for breakfast.",
+    "Did you have a bike?"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

@@ -15,7 +15,8 @@ two voices play it together, and it sends back the time at which every line star
      just after its line and the next begins just before its own. A change of speaker with no pause to be found is
      cut at the reported moment and listed, to listen to,
   3. checked with Whisper,
-and the whole scene is also saved, with a subtitle file timed to the line, for the video of the scene.
+and the whole scene is also saved, with a subtitle file timed to the line, for the video of the scene. The lesson's
+plain script (<slug>.md beside the lesson file), when there is one, is copied there too: make_video shows its wording.
 
 A stage direction goes in a line's "say": the page shows "text", the voices get "say".
     { "who": "E", "text": "Elle se repose.", "say": "[shocked] Elle se repose ?", "tr": { "en": "It's resting." } }
@@ -250,6 +251,9 @@ def record(L, k, title, lines, model, aside, recut=False):
     # 3. the whole scene, leveled the same way, and its subtitles, for the video
     home = os.path.join(REELS, f"{L['course']}-{L['slug']}") if os.path.isdir(REELS) else os.path.join(raw, "video")
     os.makedirs(home, exist_ok=True)
+    script = os.path.join(lib.ROOT, "content", *L["id"].split("/")) + ".md"
+    if os.path.exists(script):   # the plain script goes along: make_video looks for the .md beside the audio
+        shutil.copyfile(script, os.path.join(home, L["slug"] + ".md"))
     name = os.path.join(home, f"{L['slug']}{k}")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", rawf, "-af", f"{whole},{finish}", *out, name + ".mp3"], check=True)
     with open(name + ".srt", "w", encoding="utf-8", newline="\r\n") as f:

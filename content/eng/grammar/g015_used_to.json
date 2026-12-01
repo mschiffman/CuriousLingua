@@ -1,0 +1,788 @@
+{
+  "code": "G15",
+  "video": "https://youtube.com/shorts/iTlyE-g_uYM",
+  "title": "used to",
+  "subtitle": "used to: what was true before, and is not true now",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 15,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "intro": "Lucas used to have long hair, a guitar and a gym habit. Now he has a sofa and six cups of coffee a day. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g015_used_to/",
+  "aud_ext": "mp3?v=2612010730",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": ["eng/grammar/g004_past_simple"],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "used to − အရင်က မှန်ခဲ့ပြီး အခု မမှန်တော့သောအရာ",
+      "en": "used to: what was true before, and is not true now",
+      "es": "used to: lo que antes era verdad y ahora no",
+      "hi": "used to: जो पहले था, और अब नहीं है",
+      "vi": "used to: điều trước đây đúng, bây giờ không còn"
+    },
+    "scenes": [
+      {
+        "title": "The Photo",
+        "image_note": "Living room. Emma holding an old photo of a young Lucas with long hair, a guitar and big boots; Lucas today, with much less hair, looking at it proudly.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Look at this photo. You [[used to have]] long hair.",
+            "tr": {
+              "my": "ဒီဓာတ်ပုံ ကြည့်ပါဦး။ ရှင် အရင်က ဆံပင်ရှည်ခဲ့တာ။",
+              "es": "Mira esta foto. Antes tenías el pelo largo.",
+              "hi": "यह फ़ोटो देखो। पहले तुम्हारे बाल लंबे हुआ करते थे।",
+              "vi": "Nhìn tấm hình này nè. Hồi xưa anh để tóc dài."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to have]] hair.",
+            "tr": {
+              "my": "အရင်က ဆံပင်ရှိခဲ့တာပေါ့။",
+              "es": "Antes tenía pelo.",
+              "hi": "पहले मेरे बाल हुआ करते थे।",
+              "vi": "Hồi xưa anh có tóc."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[used to play]] the guitar, too.",
+            "tr": {
+              "my": "ဂစ်တာလည်း တီးခဲ့တာပဲ။",
+              "es": "También tocabas la guitarra.",
+              "hi": "तुम गिटार भी बजाया करते थे।",
+              "vi": "Hồi đó anh còn chơi ghi-ta nữa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to be]] very cool.",
+            "tr": {
+              "my": "အရင်က ကျွန်တော် အရမ်းမိုက်ခဲ့တာ။",
+              "es": "Yo antes era muy cool.",
+              "hi": "मैं बहुत कूल हुआ करता था।",
+              "vi": "Hồi xưa anh ngầu lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Did]] you [[use to wear]] those boots?",
+            "tr": {
+              "my": "အဲဒီဘွတ်ဖိနပ်တွေ စီးခဲ့တာလား။",
+              "es": "¿Usabas esas botas?",
+              "hi": "क्या तुम वे बूट पहना करते थे?",
+              "vi": "Hồi đó anh hay mang đôi bốt đó hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Every day. Nobody stopped me then.",
+            "tr": {
+              "my": "နေ့တိုင်းပဲ။ အဲဒီတုန်းက ဘယ်သူမှ မတားဘူး။",
+              "es": "Todos los días. Entonces nadie me detenía.",
+              "hi": "रोज़। तब मुझे कोई रोकता नहीं था।",
+              "vi": "Ngày nào cũng mang. Hồi đó không ai cản anh."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Gym",
+        "image_note": "Living room. Lucas lying deep in a very large, soft sofa with snacks; a dusty gym bag in the corner; Emma standing beside him holding his old gym card.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You [[used to go]] to the gym.",
+            "tr": {
+              "my": "ရှင် အရင်က အားကစားရုံ သွားခဲ့တာ။",
+              "es": "Antes ibas al gimnasio.",
+              "hi": "तुम पहले जिम जाया करते थे।",
+              "vi": "Hồi trước anh hay đi tập gym."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to go]] three times a week.",
+            "tr": {
+              "my": "တစ်ပတ် သုံးခါ သွားခဲ့တာ။",
+              "es": "Iba tres veces a la semana.",
+              "hi": "मैं हफ़्ते में तीन बार जाया करता था।",
+              "vi": "Anh từng đi ba lần một tuần."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Now you go three times a year.",
+            "tr": {
+              "my": "အခုတော့ တစ်နှစ် သုံးခါပဲ သွားတယ်။",
+              "es": "Ahora vas tres veces al año.",
+              "hi": "अब तुम साल में तीन बार जाते हो।",
+              "vi": "Giờ anh đi ba lần một năm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to have]] more time.",
+            "tr": {
+              "my": "အရင်က အချိန်ပိုရှိခဲ့တာ။",
+              "es": "Antes tenía más tiempo.",
+              "hi": "पहले मेरे पास ज़्यादा समय हुआ करता था।",
+              "vi": "Hồi đó anh có nhiều thời gian hơn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[used to have]] a smaller sofa.",
+            "tr": {
+              "my": "အရင်က ဆိုဖာက ပိုသေးခဲ့တာ။",
+              "es": "Antes tenías un sofá más chico.",
+              "hi": "पहले तुम्हारा सोफ़ा छोटा हुआ करता था।",
+              "vi": "Hồi đó ghế sofa của anh nhỏ hơn."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "The sofa [[didn't use to be]] this comfortable.",
+            "tr": {
+              "my": "ဆိုဖာက အရင်က ဒီလောက် သက်တောင့်သက်သာ မရှိခဲ့ဘူး။",
+              "es": "El sofá antes no era tan cómodo.",
+              "hi": "सोफ़ा पहले इतना आरामदेह नहीं हुआ करता था।",
+              "vi": "Hồi đó ghế sofa đâu có êm như vầy."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Street",
+        "image_note": "Street corner. A modern gym with people on treadmills in the window; above the door, the faded outline of an old bakery sign. Emma pointing at it; Lucas looking sadly through the glass.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "This street [[used to be]] very quiet.",
+            "tr": {
+              "my": "ဒီလမ်းက အရင်က အရမ်းတိတ်ဆိတ်ခဲ့တာ။",
+              "es": "Esta calle antes era muy tranquila.",
+              "hi": "यह गली पहले बहुत शांत हुआ करती थी।",
+              "vi": "Con đường này hồi xưa yên tĩnh lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "There [[used to be]] a bakery on the corner.",
+            "tr": {
+              "my": "လမ်းထောင့်မှာ မုန့်ဆိုင် ရှိခဲ့တာ။",
+              "es": "Antes había una panadería en la esquina.",
+              "hi": "कोने पर पहले एक बेकरी हुआ करती थी।",
+              "vi": "Hồi đó ở góc đường có tiệm bánh."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "We [[used to buy]] bread there every morning.",
+            "tr": {
+              "my": "မနက်တိုင်း အဲဒီမှာ ပေါင်မုန့် ဝယ်ခဲ့တာ။",
+              "es": "Comprábamos pan ahí todas las mañanas.",
+              "hi": "हम हर सुबह वहाँ से ब्रेड ख़रीदा करते थे।",
+              "vi": "Sáng nào mình cũng mua bánh mì ở đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Now it is a gym.",
+            "tr": {
+              "my": "အခုတော့ အားကစားရုံ ဖြစ်သွားပြီ။",
+              "es": "Ahora es un gimnasio.",
+              "hi": "अब वहाँ जिम है।",
+              "vi": "Giờ nó thành phòng gym."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[used to love]] that bakery.",
+            "tr": {
+              "my": "ရှင် အဲဒီမုန့်ဆိုင်ကို အရမ်းကြိုက်ခဲ့တာ။",
+              "es": "A ti te encantaba esa panadería.",
+              "hi": "तुम्हें वह बेकरी बहुत पसंद हुआ करती थी।",
+              "vi": "Hồi đó anh mê tiệm bánh đó lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I still love it. I just don't go into the building anymore.",
+            "tr": {
+              "my": "အခုလည်း ကြိုက်တုန်းပါ။ အဲဒီအဆောက်အအုံထဲတော့ မဝင်တော့ဘူး။",
+              "es": "Todavía me encanta. Solo que ya no entro al edificio.",
+              "hi": "अब भी पसंद है। बस अब उस इमारत में नहीं जाता।",
+              "vi": "Giờ anh vẫn mê. Chỉ là anh không vào tòa nhà đó nữa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Coffee",
+        "image_note": "Kitchen at night. A large shiny coffee machine on the counter and six empty cups in a row; Lucas wide awake with big eyes, holding a seventh cup; Emma in pajamas, yawning.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You [[didn't use to drink]] coffee.",
+            "tr": {
+              "my": "ရှင် အရင်က ကော်ဖီ မသောက်ခဲ့ဘူး။",
+              "es": "Tú antes no tomabas café.",
+              "hi": "तुम पहले कॉफ़ी नहीं पिया करते थे।",
+              "vi": "Hồi trước anh đâu có uống cà phê."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to hate]] it.",
+            "tr": {
+              "my": "အရင်က မုန်းခဲ့တာ။",
+              "es": "Antes lo odiaba.",
+              "hi": "मुझे उससे नफ़रत हुआ करती थी।",
+              "vi": "Hồi đó anh ghét nó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Now you drink six cups a day.",
+            "tr": {
+              "my": "အခုတော့ တစ်နေ့ ခြောက်ခွက် သောက်တယ်။",
+              "es": "Ahora tomas seis tazas al día.",
+              "hi": "अब तुम दिन में छह कप पीते हो।",
+              "vi": "Giờ anh uống sáu ly một ngày."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[used to sleep]] at night, too.",
+            "tr": {
+              "my": "အရင်က ညဘက် အိပ်လည်း အိပ်ခဲ့တာ။",
+              "es": "Antes también dormía de noche.",
+              "hi": "पहले मैं रात को सोया भी करता था।",
+              "vi": "Hồi đó ban đêm anh cũng ngủ được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "What changed?",
+            "tr": {
+              "my": "ဘာပြောင်းသွားတာလဲ။",
+              "es": "¿Qué cambió?",
+              "hi": "क्या बदल गया?",
+              "vi": "Cái gì đã thay đổi?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "You [[used to make]] tea. Then you bought the coffee machine.",
+            "tr": {
+              "my": "ရှင် အရင်က လက်ဖက်ရည် ဖျော်ခဲ့တာ။ ပြီးတော့ ကော်ဖီစက် ဝယ်လိုက်တာလေ။",
+              "es": "Tú antes hacías té. Luego compraste la cafetera.",
+              "hi": "तुम पहले चाय बनाया करती थीं। फिर तुमने कॉफ़ी मशीन ख़रीद ली।",
+              "vi": "Hồi đó em pha trà. Rồi em mua cái máy pha cà phê."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − You used to have long hair. Lucas မှာ အခု ဆံပင်ရှည် ရှိသလား။",
+          "en": "Scene 1: You used to have long hair. Does Lucas have long hair now?",
+          "es": "Escena 1: You used to have long hair. ¿Lucas tiene el pelo largo ahora?",
+          "hi": "दृश्य 1: You used to have long hair. क्या लुकास के बाल अब लंबे हैं?",
+          "vi": "Cảnh 1: You used to have long hair. Bây giờ Lucas có tóc dài không?"
+        },
+        "a": {
+          "my": "[[မရှိတော့ပါ]]။ used to = အတိတ်က မှန်ခဲ့သော်လည်း အခု မမှန်တော့ပါ။",
+          "en": "[[No]]. used to = it was true in the past, but it is not true now.",
+          "es": "[[No]]. used to = era verdad en el pasado, pero ahora no.",
+          "hi": "[[नहीं]]। used to = पहले ऐसा था, पर अब नहीं है।",
+          "vi": "[[Không]]. used to = trước đây đúng, nhưng bây giờ không còn đúng."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − I used to go three times a week. တစ်ခါတည်းလား၊ အကြိမ်များစွာလား။",
+          "en": "Scene 2: I used to go three times a week. One time, or many times?",
+          "es": "Escena 2: I used to go three times a week. ¿Una vez, o muchas veces?",
+          "hi": "दृश्य 2: I used to go three times a week. एक बार, या कई बार?",
+          "vi": "Cảnh 2: I used to go three times a week. Một lần, hay nhiều lần?"
+        },
+        "a": {
+          "my": "[[အကြိမ်များစွာ]] − အတိတ်က အလေ့အထ။ တစ်ခါတည်းအတွက် Past Simple − I went to the gym yesterday။",
+          "en": "[[Many times]]: a habit in the past. For one time, use the past simple: I went to the gym yesterday.",
+          "es": "[[Muchas veces]]: un hábito del pasado. Para una sola vez, past simple: I went to the gym yesterday.",
+          "hi": "[[कई बार]]: बीते समय की आदत। एक बार के लिए past simple: I went to the gym yesterday.",
+          "vi": "[[Nhiều lần]]: một thói quen trong quá khứ. Với một lần thì dùng quá khứ đơn: I went to the gym yesterday."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ နှင့် ၄ − Did you use to ...? You didn't use to ... d ဘယ်ရောက်သွားသလဲ။",
+          "en": "Scenes 1 and 4: Did you use to ...? You didn't use to ... What happened to the d?",
+          "es": "Escenas 1 y 4: Did you use to ...? You didn't use to ... ¿Qué pasó con la d?",
+          "hi": "दृश्य 1 और 4: Did you use to ...? You didn't use to ... d कहाँ गया?",
+          "vi": "Cảnh 1 và 4: Did you use to ...? You didn't use to ... Chữ d đâu rồi?"
+        },
+        "a": {
+          "my": "did နှင့် didn't နောက်မှာ [[use to]] (d မပါ)။ did you go လိုပါပဲ၊ did you went မဟုတ်ပါ။",
+          "en": "After did and didn't, it is [[use to]], with no d. It is like did you go, not did you went.",
+          "es": "Después de did y didn't es [[use to]], sin d. Como did you go, no did you went.",
+          "hi": "did और didn't के बाद [[use to]], d के बिना। जैसे did you go, did you went नहीं।",
+          "vi": "Sau did và didn't là [[use to]], không có d. Giống did you go, không phải did you went."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − Now you go three times a year. အခုအကြောင်းကို used to ဖြင့် ပြောလို့ရသလား။",
+          "en": "Scene 2: Now you go three times a year. Can used to talk about now?",
+          "es": "Escena 2: Now you go three times a year. ¿Se puede usar used to para hablar del presente?",
+          "hi": "दृश्य 2: Now you go three times a year. क्या used to अभी की बात के लिए आ सकता है?",
+          "vi": "Cảnh 2: Now you go three times a year. Có dùng used to để nói về hiện tại được không?"
+        },
+        "a": {
+          "my": "[[မရပါ]]။ used to သည် အတိတ်အတွက်သာ။ အခုအတွက် Present Simple ကို သုံးပါ − I usually go on Sundays။",
+          "en": "[[No]]. used to is only for the past. For now, use the present simple: I usually go on Sundays.",
+          "es": "[[No]]. used to es solo para el pasado. Para el presente, present simple: I usually go on Sundays.",
+          "hi": "[[नहीं]]। used to सिर्फ़ बीते समय के लिए है। अभी के लिए present simple: I usually go on Sundays.",
+          "vi": "[[Không]]. used to chỉ dùng cho quá khứ. Với hiện tại dùng hiện tại đơn: I usually go on Sundays."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "used to + ကြိယာ − အတိတ်က ပုံမှန်လုပ်ခဲ့ပြီး အခု မလုပ်တော့သောအရာ − I [[used to go]] to the gym။ မြန်မာလို 'အရင်က ... ခဲ့တာ' နှင့် ဆင်တူသည်။",
+          "အခု မမှန်တော့သော အတိတ်က အခြေအနေအတွက်လည်း သုံးသည် − This street [[used to be]] quiet. I [[used to have]] long hair။",
+          "လူတိုင်းအတွက် ပုံစံတူသည် − I / she / they [[used to]] play။",
+          "မေးခွန်း − [[Did]] you [[use to]] ...? အငြင်း − I [[didn't use to]] ... (did နောက်မှာ d မပါ)။",
+          "ပစ္စုပ္ပန်ပုံစံ မရှိပါ။ အခုအတွက် Present Simple ကို သုံးပါ − I [[usually go]] on Sundays။",
+          "တစ်ကြိမ်တည်း ဖြစ်ခဲ့တာ၊ ဘယ်လောက်ကြာကြာ၊ ဘယ်နှစ်ကြိမ် ဆိုလျှင် Past Simple − I [[lived]] there for two years. I [[went]] twice။"
+        ],
+        "en": [
+          "used to + verb: something happened regularly in the past, but not now: I [[used to go]] to the gym.",
+          "It is also for a situation in the past that is not true now: This street [[used to be]] quiet. I [[used to have]] long hair.",
+          "It is the same for every person: I / she / they [[used to]] play.",
+          "Question: [[Did]] you [[use to]] ...? Negative: I [[didn't use to]] ... (no d after did).",
+          "There is no present form. For now, use the present simple: I [[usually go]] on Sundays.",
+          "For one finished event, or with how long and how many times, use the past simple: I [[lived]] there for two years. I [[went]] twice."
+        ],
+        "es": [
+          "used to + verbo: algo pasaba con regularidad en el pasado, pero ya no: I [[used to go]] to the gym. Es como 'iba' o 'solía ir'.",
+          "También para una situación del pasado que ya no es verdad: This street [[used to be]] quiet. I [[used to have]] long hair.",
+          "Es igual para todas las personas: I / she / they [[used to]] play.",
+          "Pregunta: [[Did]] you [[use to]] ...? Negativo: I [[didn't use to]] ... (sin d después de did).",
+          "No hay forma de presente. Para ahora, present simple: I [[usually go]] on Sundays ('suelo ir').",
+          "Para un hecho terminado, o con cuánto tiempo y cuántas veces, past simple: I [[lived]] there for two years. I [[went]] twice."
+        ],
+        "hi": [
+          "used to + क्रिया: बीते समय में कोई बात बार-बार होती थी, पर अब नहीं: I [[used to go]] to the gym. हिंदी का 'जाया करता था'।",
+          "बीते समय की ऐसी हालत के लिए भी, जो अब नहीं है: This street [[used to be]] quiet. I [[used to have]] long hair.",
+          "सबके लिए एक ही रूप: I / she / they [[used to]] play.",
+          "सवाल: [[Did]] you [[use to]] ...? नकारात्मक: I [[didn't use to]] ... (did के बाद d नहीं)।",
+          "इसका वर्तमान रूप नहीं होता। अभी के लिए present simple: I [[usually go]] on Sundays.",
+          "एक बार हुई बात के लिए, या कितनी देर और कितनी बार के साथ, past simple: I [[lived]] there for two years. I [[went]] twice."
+        ],
+        "vi": [
+          "used to + động từ: việc từng xảy ra đều đặn trong quá khứ, nhưng bây giờ thì không: I [[used to go]] to the gym. Giống 'hồi trước hay ...', 'đã từng ...'.",
+          "Cũng dùng cho một tình trạng trong quá khứ nay không còn đúng: This street [[used to be]] quiet. I [[used to have]] long hair.",
+          "Giống nhau cho mọi ngôi: I / she / they [[used to]] play.",
+          "Câu hỏi: [[Did]] you [[use to]] ...? Phủ định: I [[didn't use to]] ... (sau did không có d).",
+          "Không có dạng hiện tại. Với hiện tại dùng hiện tại đơn: I [[usually go]] on Sundays.",
+          "Với một việc đã xong, hoặc khi nói bao lâu và mấy lần, dùng quá khứ đơn: I [[lived]] there for two years. I [[went]] twice."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Form",
+          "rows": [
+            ["positive", "I [[used to]] play."],
+            ["negative", "I [[didn't use to]] play."],
+            ["question", "[[Did]] you [[use to]] play?"]
+          ]
+        },
+        {
+          "title": "Then · now",
+          "rows": [
+            ["I [[used to have]] long hair.", "Now I have short hair."],
+            ["He [[used to hate]] coffee.", "Now he drinks six cups a day."],
+            ["There [[used to be]] a bakery.", "Now there is a gym."]
+          ]
+        },
+        {
+          "title": "used to · past simple",
+          "rows": [
+            ["a past habit or situation", "I [[used to go]] every week."],
+            [
+              "one time · how long · how many times",
+              "I [[went]] yesterday. I [[lived]] there for two years."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I use to go to the gym.",
+        "right": "I [[used to]] go to the gym.",
+        "note": {
+          "my": "အပေါင်းဝါကျတွင် used to (d ပါသည်)။",
+          "en": "In a positive sentence: used to, with d.",
+          "es": "En afirmativo: used to, con d.",
+          "hi": "सकारात्मक वाक्य में: used to, d के साथ।",
+          "vi": "Trong câu khẳng định: used to, có d."
+        }
+      },
+      {
+        "wrong": "Did you used to wear boots?",
+        "right": "Did you [[use to]] wear boots?",
+        "note": {
+          "my": "did နောက်မှာ use to။",
+          "en": "After did: use to.",
+          "es": "Después de did: use to.",
+          "hi": "did के बाद: use to.",
+          "vi": "Sau did: use to."
+        }
+      },
+      {
+        "wrong": "I didn't used to drink coffee.",
+        "right": "I didn't [[use to]] drink coffee.",
+        "note": {
+          "my": "didn't နောက်မှာ use to။",
+          "en": "After didn't: use to.",
+          "es": "Después de didn't: use to.",
+          "hi": "didn't के बाद: use to.",
+          "vi": "Sau didn't: use to."
+        }
+      },
+      {
+        "wrong": "I used to going to the gym.",
+        "right": "I used to [[go]] to the gym.",
+        "note": {
+          "my": "used to + ကြိယာ (-ing မပါ)။",
+          "en": "used to + verb, with no -ing.",
+          "es": "used to + verbo, sin -ing.",
+          "hi": "used to + क्रिया, -ing के बिना।",
+          "vi": "used to + động từ, không có -ing."
+        }
+      },
+      {
+        "wrong": "I am used to go to the gym.",
+        "right": "I [[used to go]] to the gym.",
+        "note": {
+          "my": "am မထည့်ပါနှင့်။",
+          "en": "No am.",
+          "es": "Sin am.",
+          "hi": "am नहीं।",
+          "vi": "Không có am."
+        }
+      },
+      {
+        "wrong": "I used to live there for two years.",
+        "right": "I [[lived]] there for two years.",
+        "note": {
+          "my": "ဘယ်လောက်ကြာကြာ ပါလျှင် Past Simple။",
+          "en": "With how long, use the past simple.",
+          "es": "Con cuánto tiempo, past simple.",
+          "hi": "कितनी देर के साथ past simple.",
+          "vi": "Khi nói bao lâu, dùng quá khứ đơn."
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "I use to go on Sundays.",
+        "right": "I [[usually go]] on Sundays.",
+        "note": {
+          "es": "'Suelo ir' (presente) = I usually go. used to es solo pasado."
+        }
+      },
+      {
+        "langs": ["hi"],
+        "wrong": "I was going to school by bus when I was a child.",
+        "right": "I [[used to go]] to school by bus when I was a child.",
+        "note": {
+          "hi": "आदत वाला 'जाता था' = used to go. was going नहीं।"
+        }
+      },
+      {
+        "langs": ["my", "vi"],
+        "wrong": "Before, I play the guitar.",
+        "right": "I [[used to play]] the guitar.",
+        "note": {
+          "my": "'အရင်က' ပါရုံနှင့် မရပါ။ used to + ကြိယာ ကို သုံးပါ။",
+          "vi": "Có 'trước đây' vẫn chưa đủ. Dùng used to + động từ."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "အခု မှန်သလား၊ မမှန်တော့ဘူးလား",
+          "en": "True now, or not anymore?",
+          "es": "¿Es verdad ahora, o ya no?",
+          "hi": "अब भी सच, या अब नहीं?",
+          "vi": "Bây giờ còn đúng, hay hết rồi?"
+        },
+        "labels": ["true now", "not anymore"],
+        "items": [
+          {
+            "s": "I used to have long hair.",
+            "answer": 1
+          },
+          {
+            "s": "I usually go on Sundays.",
+            "answer": 0
+          },
+          {
+            "s": "There used to be a bakery.",
+            "answer": 1
+          },
+          {
+            "s": "He drinks six cups a day.",
+            "answer": 0
+          },
+          {
+            "s": "We used to buy bread there.",
+            "answer": 1
+          },
+          {
+            "s": "He loves coffee.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "I ___ to go to the gym three times a week.",
+            "options": ["use", "used", "using"],
+            "answer": 1
+          },
+          {
+            "s": "Did you ___ to wear boots?",
+            "options": ["use", "used", "uses"],
+            "answer": 0
+          },
+          {
+            "s": "She didn't ___ to drink coffee.",
+            "options": ["used", "use", "using"],
+            "answer": 1
+          },
+          {
+            "s": "There used to ___ a bakery on the corner.",
+            "options": ["be", "being", "was"],
+            "answer": 0
+          },
+          {
+            "s": "Now I ___ go on Sundays.",
+            "options": ["used to", "usually", "use to"],
+            "answer": 1
+          },
+          {
+            "s": "I ___ there for two years.",
+            "options": ["used to live", "lived", "use to live"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "used to / didn't use to + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type used to / didn't use to + the verb",
+          "es": "Escribe used to / didn't use to + el verbo",
+          "hi": "used to / didn't use to + क्रिया लिखें",
+          "vi": "Gõ used to / didn't use to + động từ"
+        },
+        "items": [
+          {
+            "s": "I ___ (have) long hair. Now it is short.",
+            "answers": ["used to have"]
+          },
+          {
+            "s": "She ___ (not / drink) coffee. Now she loves it.",
+            "answers": ["didn't use to drink", "did not use to drink"]
+          },
+          {
+            "s": "There ___ (be) a bakery on the corner.",
+            "answers": ["used to be"]
+          },
+          {
+            "s": "We ___ (buy) bread there every morning.",
+            "answers": ["used to buy"]
+          },
+          {
+            "s": "He ___ (not / like) vegetables.",
+            "answers": ["didn't use to like", "did not use to like"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I use to play the guitar.",
+            "answers": ["I used to play the guitar."]
+          },
+          {
+            "s": "Did you used to live here?",
+            "answers": ["Did you use to live here?"]
+          },
+          {
+            "s": "She used to going to the gym.",
+            "answers": ["She used to go to the gym."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I usually play",
+            "options": ["I used to play", "I usually play"],
+            "answer": 1
+          },
+          {
+            "say": "I used to go",
+            "options": ["I used to go", "I usually go"],
+            "answer": 0
+          },
+          {
+            "say": "she used to like it",
+            "options": ["she used to like it", "she likes it"],
+            "answer": 0
+          },
+          {
+            "say": "there used to be",
+            "options": ["there used to be", "there's going to be"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "I [[used to have]] long hair.",
+      "There [[used to be]] a bakery on the corner.",
+      "[[Did]] you [[use to]] wear those boots?",
+      "I [[didn't use to]] drink coffee."
+    ],
+    "quiz": [
+      {
+        "s": "I ___ have long hair, but now it's short.",
+        "options": ["used to", "use to", "usually"],
+        "answer": 0
+      },
+      {
+        "s": "Did you ___ play the guitar?",
+        "options": ["used to", "use to", "using to"],
+        "answer": 1
+      },
+      {
+        "s": "He ___ drink coffee. Now he drinks six cups a day.",
+        "options": ["didn't use to", "didn't used", "not used to"],
+        "answer": 0
+      },
+      {
+        "s": "There used to ___ a bakery here.",
+        "options": ["be", "is", "being"],
+        "answer": 0
+      },
+      {
+        "s": "Now Lucas ___ to the gym three times a year.",
+        "options": ["used to go", "goes", "use to go"],
+        "answer": 1
+      },
+      {
+        "s": "We ___ in that apartment for two years.",
+        "options": ["used to live", "lived", "use to live"],
+        "answer": 1
+      },
+      {
+        "s": "I used to ___ coffee.",
+        "options": ["hated", "hate", "hating"],
+        "answer": 1
+      },
+      {
+        "s": "When I was a child, I ___ a lot of candy.",
+        "options": ["used to eat", "use to eat", "am used to eat"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Look at this photo. You used to have long hair.",
+    "I used to have hair.",
+    "You used to play the guitar, too.",
+    "I used to be very cool.",
+    "Did you use to wear those boots?",
+    "Every day. Nobody stopped me then.",
+    "You used to go to the gym.",
+    "I used to go three times a week.",
+    "Now you go three times a year.",
+    "I used to have more time.",
+    "You used to have a smaller sofa.",
+    "The sofa didn't use to be this comfortable.",
+    "This street used to be very quiet.",
+    "There used to be a bakery on the corner.",
+    "We used to buy bread there every morning.",
+    "Now it is a gym.",
+    "You used to love that bakery.",
+    "I still love it. I just don't go into the building anymore.",
+    "You didn't use to drink coffee.",
+    "I used to hate it.",
+    "Now you drink six cups a day.",
+    "I used to sleep at night, too.",
+    "What changed?",
+    "You used to make tea. Then you bought the coffee machine.",
+    "I usually play",
+    "I used to go",
+    "she used to like it",
+    "there used to be",
+    "I used to have long hair.",
+    "There used to be a bakery on the corner.",
+    "I didn't use to drink coffee."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

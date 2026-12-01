@@ -1,0 +1,399 @@
+{
+  "code": "F21",
+  "video": "https://youtube.com/shorts/SBsMpzJbZys",
+  "scene": 21,
+  "title": "Au restaurant",
+  "subtitle": "Ordering food: the table, the order, dessert and the bill",
+  "level": "a2",
+  "topic": "Shops and food",
+  "type": "dialogue",
+  "register": "casual (tu) between Emma and Lucas, polite (vous) with the waitress",
+  "review": "Script, notes, translations and questions written by Claude. Check the English lines, the notes and the questions. The waitress (S) is read by the pharmacist's voice of f018. No related page and no video line yet.",
+  "intro": "Emma and Lucas go out for their anniversary: four short scenes. Listen for how to ask for a table, how to order with je vais prendre and pour moi, the waitress's questions (Vous avez choisi ? Quelle cuisson ? Et comme boisson ?), and how to ask for the bill.",
+  "aud_dir": "fr/speaking/restaurant/",
+  "aud_ext": "mp3?v=2611301245",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "S": "Serveuse"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA",
+    "S": "kpdfx4lSypfQFBq4eDa2"
+  },
+  "support": ["en"],
+  "sections": [
+    {
+      "title": "L'arrivée",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Bonsoir. Vous avez réservé ?",
+          "tr": {
+            "en": "Good evening. Do you have a reservation?"
+          },
+          "note": "Réserver: to book. Bonsoir replaces bonjour in the evening."
+        },
+        {
+          "who": "L",
+          "text": "Oui, une table pour deux, au nom de Morel.",
+          "tr": {
+            "en": "Yes, a table for two, under the name Morel."
+          },
+          "note": "Une table pour deux: a table for two. Au nom de…: under the name…"
+        },
+        {
+          "who": "S",
+          "text": "Très bien. Suivez-moi. Voici la carte.",
+          "tr": {
+            "en": "Very good. Follow me. Here is the menu."
+          },
+          "note": "La carte: the menu, the list of dishes. Le menu is a set meal at a fixed price. Suivez-moi: follow me."
+        },
+        {
+          "who": "E",
+          "text": "Merci.",
+          "tr": {
+            "en": "Thank you."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Tu as vu les prix ?",
+          "tr": {
+            "en": "Have you seen the prices?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "C'est notre anniversaire, Lucas.",
+          "tr": {
+            "en": "It's our anniversary, Lucas."
+          },
+          "note": "Un anniversaire: a birthday, or a wedding anniversary."
+        },
+        {
+          "who": "L",
+          "text": "On pouvait le fêter à la maison.",
+          "tr": {
+            "en": "We could have celebrated it at home."
+          },
+          "note": "Fêter: to celebrate. On pouvait…: we could have… (the imparfait of pouvoir)."
+        },
+        {
+          "who": "E",
+          "text": "À la maison, c'est toi qui cuisines.",
+          "tr": {
+            "en": "At home, you're the one who cooks."
+          },
+          "note": "C'est toi qui…: you're the one who… Cuisiner: to cook."
+        },
+        {
+          "who": "L",
+          "text": "Tu as raison. Ici, c'est très bien.",
+          "tr": {
+            "en": "You're right. It's very nice here."
+          },
+          "note": "Avoir raison: to be right."
+        }
+      ]
+    },
+    {
+      "title": "La commande",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Vous avez choisi ?",
+          "tr": {
+            "en": "Are you ready to order?"
+          },
+          "note": "Word for word: have you chosen? Choisir: to choose."
+        },
+        {
+          "who": "E",
+          "text": "Oui. Pour moi, la salade de chèvre chaud, et ensuite le poisson du jour.",
+          "tr": {
+            "en": "Yes. For me, the warm goat cheese salad, and then the fish of the day."
+          },
+          "note": "Pour moi…: for me… Ensuite: then. Le poisson du jour: the fish of the day."
+        },
+        {
+          "who": "S",
+          "text": "Très bien. Et pour monsieur ?",
+          "tr": {
+            "en": "Very good. And for you, sir?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Je vais prendre le steak-frites.",
+          "tr": {
+            "en": "I'll have the steak and fries."
+          },
+          "note": "Je vais prendre…: I'll have… The most useful way to order."
+        },
+        {
+          "who": "S",
+          "text": "Quelle cuisson ?",
+          "tr": {
+            "en": "How would you like it cooked?"
+          },
+          "note": "La cuisson: how much the meat is cooked. Saignant: rare. À point: medium. Bien cuit: well done."
+        },
+        {
+          "who": "L",
+          "text": "Bien cuit, s'il vous plaît.",
+          "tr": {
+            "en": "Well done, please."
+          }
+        },
+        {
+          "who": "S",
+          "text": "Bien cuit. Vous êtes sûr ?",
+          "tr": {
+            "en": "Well done. Are you sure?"
+          },
+          "note": "Être sûr: to be sure. In France, well done is the unusual choice."
+        },
+        {
+          "who": "L",
+          "text": "Oui. Pourquoi ?",
+          "tr": {
+            "en": "Yes. Why?"
+          }
+        },
+        {
+          "who": "S",
+          "text": "Pour rien, monsieur. Et comme boisson ?",
+          "tr": {
+            "en": "No reason, sir. And to drink?"
+          },
+          "note": "Pour rien: no reason. Et comme boisson ?: and to drink?"
+        },
+        {
+          "who": "E",
+          "text": "Une carafe d'eau et deux verres de vin rouge, s'il vous plaît.",
+          "tr": {
+            "en": "A jug of water and two glasses of red wine, please."
+          },
+          "note": "Une carafe d'eau: a jug of tap water; it is free. Un verre de…: a glass of…"
+        }
+      ]
+    },
+    {
+      "title": "Le dessert",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Tout se passe bien ?",
+          "tr": {
+            "en": "Is everything all right?"
+          },
+          "note": "Tout se passe bien ?: is everything going well?"
+        },
+        {
+          "who": "E",
+          "text": "Très bien, merci. C'est délicieux.",
+          "tr": {
+            "en": "Very good, thank you. It's delicious."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Excusez-moi, je pourrais avoir encore du pain ?",
+          "tr": {
+            "en": "Excuse me, could I have some more bread?"
+          },
+          "note": "Je pourrais avoir… ?: could I have…? Encore du pain: more bread. Bread is free too."
+        },
+        {
+          "who": "S",
+          "text": "Bien sûr. Vous désirez un dessert ?",
+          "tr": {
+            "en": "Of course. Would you like a dessert?"
+          },
+          "note": "Vous désirez… ?: would you like…? (formal)"
+        },
+        {
+          "who": "E",
+          "text": "Qu'est-ce que vous avez ?",
+          "tr": {
+            "en": "What do you have?"
+          }
+        },
+        {
+          "who": "S",
+          "text": "Tarte aux pommes, mousse au chocolat ou crème brûlée.",
+          "tr": {
+            "en": "Apple tart, chocolate mousse or crème brûlée."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Une crème brûlée, s'il vous plaît.",
+          "tr": {
+            "en": "A crème brûlée, please."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Rien pour moi, merci.",
+          "tr": {
+            "en": "Nothing for me, thank you."
+          },
+          "note": "Rien pour moi: nothing for me."
+        },
+        {
+          "who": "S",
+          "text": "Je vous apporte deux cuillères ?",
+          "tr": {
+            "en": "Shall I bring you two spoons?"
+          },
+          "note": "Apporter: to bring. Une cuillère: a spoon."
+        },
+        {
+          "who": "E",
+          "text": "Une seule.",
+          "tr": {
+            "en": "Just one."
+          },
+          "note": "Une seule: only one."
+        }
+      ]
+    },
+    {
+      "title": "L'addition",
+      "lines": [
+        {
+          "who": "L",
+          "text": "L'addition, s'il vous plaît.",
+          "tr": {
+            "en": "The bill, please."
+          },
+          "note": "L'addition: the bill, in a restaurant or a café."
+        },
+        {
+          "who": "S",
+          "text": "Tout de suite. Vous payez ensemble ou séparément ?",
+          "tr": {
+            "en": "Right away. Are you paying together or separately?"
+          },
+          "note": "Ensemble: together. Séparément: separately. Tout de suite: right away."
+        },
+        {
+          "who": "L",
+          "text": "Ensemble. Par carte, s'il vous plaît.",
+          "tr": {
+            "en": "Together. By card, please."
+          },
+          "note": "Par carte: by card. En espèces: in cash."
+        },
+        {
+          "who": "S",
+          "text": "Ça fait quatre-vingt-six euros. Le service est compris.",
+          "tr": {
+            "en": "That's eighty-six euros. Service is included."
+          },
+          "note": "Ça fait…: that comes to… Le service est compris: the tip is already in the price."
+        },
+        {
+          "who": "E",
+          "text": "Merci beaucoup. Bonne soirée.",
+          "tr": {
+            "en": "Thank you very much. Have a good evening."
+          }
+        },
+        {
+          "who": "S",
+          "text": "Bonne soirée, messieurs-dames.",
+          "tr": {
+            "en": "Good evening to you both."
+          },
+          "note": "Messieurs-dames: how staff greet a man and a woman together."
+        },
+        {
+          "who": "L",
+          "text": "Quatre-vingt-six euros.",
+          "tr": {
+            "en": "Eighty-six euros."
+          }
+        },
+        {
+          "who": "E",
+          "text": "C'était bon, non ?",
+          "tr": {
+            "en": "It was good, wasn't it?"
+          },
+          "note": "C'était: it was. …, non ?: wasn't it?"
+        },
+        {
+          "who": "L",
+          "text": "Le pain était excellent.",
+          "tr": {
+            "en": "The bread was excellent."
+          },
+          "note": "The bread was the free part."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Getting a table: Une table pour deux, s'il vous plaît. / J'ai réservé au nom de…",
+    "Ordering: Je vais prendre… (I'll have…), Pour moi, … (for me, …), …s'il vous plaît.",
+    "The waiter's questions: Vous avez choisi ? Quelle cuisson ? Et comme boisson ? Vous désirez un dessert ?",
+    "Meat: saignant (rare), à point (medium), bien cuit (well done).",
+    "La carte is the menu. Le menu is a set meal at a fixed price.",
+    "Free in France: une carafe d'eau (tap water) and the bread. Ask: Je pourrais avoir encore du pain ?",
+    "The bill: L'addition, s'il vous plaît. Ensemble ou séparément ? Par carte / en espèces.",
+    "Le service est compris: the tip is included. Leaving a little extra is kind, not required."
+  ],
+  "questions": [
+    {
+      "q": "Comment Lucas commande-t-il son plat ?",
+      "options": [
+        "Je vais prendre le steak-frites.",
+        "Je suis le steak-frites.",
+        "Donnez le steak."
+      ],
+      "answer": 0,
+      "why": "Je vais prendre…: I'll have… The usual way to order."
+    },
+    {
+      "q": "« Quelle cuisson ? » Que veut savoir la serveuse ?",
+      "options": [
+        "What he wants to drink",
+        "How he wants the meat cooked",
+        "Whether he booked"
+      ],
+      "answer": 1,
+      "why": "La cuisson: saignant, à point or bien cuit."
+    },
+    {
+      "q": "Qu'est-ce qui est gratuit dans un restaurant en France ?",
+      "options": ["Le vin rouge", "Le dessert", "La carafe d'eau et le pain"],
+      "answer": 2,
+      "why": "Tap water in a carafe and bread come free with a meal."
+    },
+    {
+      "q": "Comment demander la note au restaurant ?",
+      "options": [
+        "La carte, s'il vous plaît.",
+        "L'addition, s'il vous plaît.",
+        "Le menu, s'il vous plaît."
+      ],
+      "answer": 1,
+      "why": "L'addition: the bill. La carte: the menu."
+    },
+    {
+      "q": "« Le service est compris. » Qu'est-ce que ça veut dire ?",
+      "options": [
+        "The tip is included in the price.",
+        "You must add 20 percent.",
+        "The restaurant is closing."
+      ],
+      "answer": 0,
+      "why": "Compris: included."
+    }
+  ]
+}

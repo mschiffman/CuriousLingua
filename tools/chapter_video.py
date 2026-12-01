@@ -1,8 +1,13 @@
 """The files make_video needs for a grammar chapter's reel, made from the clips already recorded: no new takes,
 no ElevenLabs characters. What grammar_video.bat runs.
 
-    python -E tools/chapter_video.py                                   every chapter whose scene clips are recorded
-    python -E tools/chapter_video.py eng/grammar/g001_present_simple   one chapter
+    python -E tools/chapter_video.py                                   lists the chapters and asks which ones
+    python -E tools/chapter_video.py eng/grammar/g001_present_simple   one chapter (or several)
+    python -E tools/chapter_video.py --all                             every chapter whose scene clips are recorded
+
+Started with no chapter named, it shows every chapter with "video made" or "no video yet" (a chapter has a video
+once its lesson file has a "video" line) and asks. Enter takes the chapters with no video yet, so a new batch does
+not write the folders of the old ones again; numbers such as 12 14 take those chapters; all takes every one.
 
 It writes, in G:\\My Drive\\_VIDEO\\<course>-<slug>\\ (the folder record_scenes.bat uses for a speaking lesson):
 
@@ -16,6 +21,7 @@ Then make_video.bat: tick the parts, "Stitch for ...". The name (g001_...) puts 
 Run it again after a new take of a line: the scene is joined again from the clips.
 """
 import os
+import re
 import subprocess
 import sys
 
@@ -83,14 +89,42 @@ def one(L, home_root):
     return True
 
 
+def number(L):
+    """12 for the chapter with "code": "G12"; None when it has no number."""
+    digits = re.sub(r"\D", "", str(L.get("code") or ""))
+    return int(digits) if digits else None
+
+
+def choose(chapters):
+    """Asked when no chapter is named: Enter = those with no video yet, numbers = those chapters, all = every one."""
+    fresh = [L for L in chapters if not L.get("video")]
+    print("Grammar chapters:")
+    for L in chapters:
+        print(f"  {str(L.get('code') or ''):<5}{L['id']:<46}{'video made' if L.get('video') else 'no video yet'}")
+    hint = ", ".join(str(L.get("code") or L["slug"]) for L in fresh) or "none"
+    try:
+        said = input(f"\nWhich chapters? Enter = those with no video yet ({hint}), or numbers such as 12 14, or all: ").strip().lower()
+    except EOFError:
+        said = ""
+    if said == "all":
+        return chapters
+    wanted = {int(x) for x in re.findall(r"\d+", said)}
+    if wanted:
+        return [L for L in chapters if number(L) in wanted]
+    return fresh
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     root = REELS
     if "--to" in args:   # another folder than _VIDEO
         root = args[args.index("--to") + 1]
         del args[args.index("--to"):args.index("--to") + 2]
-    picks = [a.replace("\\", "/").removesuffix(".json") for a in args]
+    everything = "--all" in args
+    picks = [a.replace("\\", "/").removesuffix(".json") for a in args if a != "--all"]
     if not os.path.isdir(root):
         sys.exit(f"{root} is not there: the video folder is expected at {REELS} (or give one with --to)")
-    n = sum(one(L, root) for L in lib.lessons() if L.get("chapter") and (not picks or L["id"] in picks))
+    chapters = [L for L in lib.lessons() if L.get("chapter")]
+    chosen = [L for L in chapters if L["id"] in picks] if picks else chapters if everything else choose(chapters)
+    n = sum(one(L, root) for L in chosen)
     print(f"{n} chapter(s). Next: put the tall pictures in each folder, then make_video.bat, tick the parts, Stitch.")
