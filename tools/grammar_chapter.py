@@ -25,8 +25,8 @@ import lib
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT, C = lib.ROOT, lib.cfg()
-SPEAKER = {"Emma": "E", "Lucas": "L"}   # the speaker keys of the lesson's "voice" line
-SPEECH = {"fr": "fr-FR", "en": "en-US"}   # the device voice a page reads with until its clips are recorded, by the course's "lang"
+SPEAKER = {"Emma": "E", "Lucas": "L", "Emi": "E", "Riku": "L"}   # the speaker keys of the lesson's "voice" line (Emi and Riku: Emma and Lucas in Japanese)
+SPEECH = {"fr": "fr-FR", "en": "en-US", "ja": "ja-JP"}   # the device voice a page reads with until its clips are recorded, by the course's "lang"
 FONTS = [("Noto Sans Myanmar", "noto-sans-myanmar-myanmar", "U+1000-109F,U+A9E0-A9FF,U+AA60-AA7F"),
          ("Noto Sans Devanagari", "noto-sans-devanagari-devanagari", "U+0900-097F,U+A8E0-A8FF,U+1CD0-1CFF,U+200C-200D,U+20B9,U+25CC")]
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2"}
@@ -42,6 +42,14 @@ def slug(s):
 
 def plain(s):
     return s.replace("[[", "").replace("]]", "")
+
+
+def said(l):
+    """What the voice reads for a scene or Speak line. A Japanese line is shown in romaji ("text") and read from its
+    Japanese script: "say" (with kanji, which the voice pitches better) or else "kana". A Speak line may be plain text."""
+    if isinstance(l, str):
+        return plain(l)
+    return l.get("say") or l.get("kana") or plain(l["text"])
 
 
 def fonts(langs):
@@ -63,13 +71,13 @@ def wanted(ch):
     rows = []
     for si, s in enumerate(ch["scenes"], 1):
         for li, l in enumerate(s["lines"], 1):
-            rows.append((f"s{si}_{li:02d}", SPEAKER.get(l["who"], "E"), plain(l["text"])))
+            rows.append((f"s{si}_{li:02d}", SPEAKER.get(l["who"], "E"), said(l)))
     for w in ch.get("sounds", {}).get("items", []):
         rows.append(("w_" + slug(w["word"]), "E", w["word"]))
     for p in ch.get("practice", []):
         if p["type"] == "hear":
             rows += [("w_" + slug(it["say"]), "E", it["say"]) for it in p["items"]]
-    rows += [(f"p_{i:02d}", "E", plain(s)) for i, s in enumerate(ch.get("speak", []), 1)]
+    rows += [(f"p_{i:02d}", "E", said(s)) for i, s in enumerate(ch.get("speak", []), 1)]
     return rows
 
 

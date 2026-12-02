@@ -87,7 +87,10 @@
       "range": "A1 to B2",
       "tagline": "Spoken Japanese by ear: no writing to learn. English and Burmese support.",
       "levels": ["a1", "a2", "b1", "b2"],
-      "strands": ["speaking", "listening", "expressions", "sounds"],
+      "strands": ["speaking", "listening", "expressions", "grammar", "sounds"],
+      "strand_text": {
+        "grammar": "Sentence patterns, by ear: one pattern at a time."
+      },
       "can": {
         "a1": "Greet, introduce yourself, ask for things, count, shop.",
         "a2": "Daily conversation, plans, permission; polite and plain speech.",

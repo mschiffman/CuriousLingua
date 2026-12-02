@@ -1,0 +1,661 @@
+{
+  "code": "P3",
+  "video": "https://youtube.com/shorts/3fAyk_0jSeI",
+  "title": "arimasu and imasu",
+  "subtitle": "There is, I have, and where things are",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 3,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "The fridge has beer and no food. The garden has a cat that is not theirs. Four short scenes with the two verbs for 'there is': arimasu for things, imasu for people and animals. Then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p003_arimasu_imasu/",
+  "aud_ext": "mp3?v=2612020630",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "There is, I have, and where things are"
+    },
+    "scenes": [
+      {
+        "title": "Reizōko",
+        "title_en": "The fridge",
+        "image_note": "Kitchen. The fridge door wide open: shelves empty except for a neat row of beer cans and one empty egg box. Emi looking in; Riku looking at the ceiling.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Reizōko [[ni]] nani [[ga arimasu]] ka.",
+            "kana": "れいぞうこになにがありますか。",
+            "say": "冷蔵庫に何がありますか。",
+            "tr": {
+              "en": "What is there in the fridge?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Bīru [[ga arimasu]].",
+            "kana": "ビールがあります。",
+            "tr": {
+              "en": "There is beer."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Tabemono wa [[arimasu]] ka.",
+            "kana": "たべものはありますか。",
+            "say": "食べ物はありますか。",
+            "tr": {
+              "en": "Is there any food?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tabemono wa [[arimasen]].",
+            "kana": "たべものはありません。",
+            "say": "食べ物はありません。",
+            "tr": {
+              "en": "There is no food."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Tamago mo [[arimasen]] ka.",
+            "kana": "たまごもありませんか。",
+            "say": "卵もありませんか。",
+            "tr": {
+              "en": "No eggs either?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tamago wa [[arimashita]]. Kesa made.",
+            "kana": "たまごはありました。けさまで。",
+            "say": "卵はありました。今朝まで。",
+            "tr": {
+              "en": "There were eggs. Until this morning."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Neko",
+        "title_en": "The cat",
+        "image_note": "Garden seen from the window. A cat sitting high in a tree, looking down. Riku already at the door with a saucer of milk. Emi watching him, not the cat.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Niwa [[ni]] neko [[ga imasu]] yo.",
+            "kana": "にわにねこがいますよ。",
+            "say": "庭に猫がいますよ。",
+            "tr": {
+              "en": "There's a cat in the garden, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Doko [[ni imasu]] ka.",
+            "kana": "どこにいますか。",
+            "tr": {
+              "en": "Where is it?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ki [[no ue ni imasu]].",
+            "kana": "きのうえにいます。",
+            "say": "木の上にいます。",
+            "tr": {
+              "en": "It's up in the tree."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Uchi no neko desu ka.",
+            "kana": "うちのねこですか。",
+            "say": "うちの猫ですか。",
+            "tr": {
+              "en": "Is it our cat?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Uchi ni neko wa [[imasen]].",
+            "kana": "うちにねこはいません。",
+            "say": "うちに猫はいません。",
+            "tr": {
+              "en": "We don't have a cat."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, ima kara [[imasu]].",
+            "kana": "じゃ、いまからいます。",
+            "say": "じゃ、今からいます。",
+            "tr": {
+              "en": "Then from now on, we do."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Kagi",
+        "title_en": "The keys",
+        "image_note": "Hallway. Emi with her handbag emptied onto the hall table. Riku with one hand in his trouser pocket and the face of a man who has just found something.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Watashi no kagi wa doko [[ni arimasu]] ka.",
+            "kana": "わたしのかぎはどこにありますか。",
+            "say": "私の鍵はどこにありますか。",
+            "tr": {
+              "en": "Where are my keys?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tēburu [[no ue ni arimasu]].",
+            "kana": "テーブルのうえにあります。",
+            "say": "テーブルの上にあります。",
+            "tr": {
+              "en": "They're on the table."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Arimasen]] yo.",
+            "kana": "ありませんよ。",
+            "tr": {
+              "en": "No, they're not."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, kaban [[no naka ni arimasu]].",
+            "kana": "じゃ、かばんのなかにあります。",
+            "say": "じゃ、かばんの中にあります。",
+            "tr": {
+              "en": "Then they're in your bag."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kaban no naka ni mo [[arimasen]].",
+            "kana": "かばんのなかにもありません。",
+            "say": "かばんの中にもありません。",
+            "tr": {
+              "en": "They're not in my bag either."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "A. Boku no poketto [[no naka ni arimasu]].",
+            "kana": "あ。ぼくのポケットのなかにあります。",
+            "say": "あ。僕のポケットの中にあります。",
+            "tr": {
+              "en": "Ah. They're in my pocket."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Jikan",
+        "title_en": "Time",
+        "image_note": "Living room. Emi holding her phone with a photo of her mother on the screen. Riku suddenly very interested in a calendar on the wall.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ashita, jikan [[ga arimasu]] ka.",
+            "kana": "あした、じかんがありますか。",
+            "say": "明日、時間がありますか。",
+            "tr": {
+              "en": "Do you have time tomorrow?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai, [[arimasu]]. Nan desu ka.",
+            "kana": "はい、あります。なんですか。",
+            "say": "はい、あります。何ですか。",
+            "tr": {
+              "en": "Yes, I do. What is it?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ashita, haha ga uchi [[ni imasu]].",
+            "kana": "あした、ははがうちにいます。",
+            "say": "明日、母がうちにいます。",
+            "tr": {
+              "en": "Tomorrow, my mother will be at our place."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sumimasen. Ashita wa jikan [[ga arimasen]].",
+            "kana": "すみません。あしたはじかんがありません。",
+            "say": "すみません。明日は時間がありません。",
+            "tr": {
+              "en": "Sorry. Tomorrow I don't have time."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Jikan wa [[arimasu]] yo ne.",
+            "kana": "じかんはありますよね。",
+            "say": "時間はありますよね。",
+            "tr": {
+              "en": "You do have time, don't you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Jikan wa [[arimasu]]. Yūki [[ga arimasen]].",
+            "kana": "じかんはあります。ゆうきがありません。",
+            "say": "時間はあります。勇気がありません。",
+            "tr": {
+              "en": "I have time. I don't have the courage."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Bīru ga arimasu. Scene 2: Neko ga imasu. Beer and a cat take different verbs. Why?"
+        },
+        "a": {
+          "en": "[[arimasu]] is for things. [[imasu]] is for people and animals: whatever is alive and moves."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: Reizōko ni. Scene 2: Niwa ni. What does ni say here?"
+        },
+        "a": {
+          "en": "[[Where]] something is: in the fridge, in the garden."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: tēburu no ue, kaban no naka. Which word comes first, the table or 'on'?"
+        },
+        "a": {
+          "en": "The [[thing]] first, then no, then the position: tēburu no ue = the table's top = on the table."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Jikan ga arimasu. 'There is time', or 'I have time'?"
+        },
+        "a": {
+          "en": "[[Both]]. Japanese says 'time exists' where English says 'I have time'."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "[[arimasu]] = there is, for things: Bīru ga [[arimasu]]. [[imasu]] = there is, for people and animals: Neko ga [[imasu]].",
+          "The place takes [[ni]] and usually comes first: Reizōko [[ni]] bīru ga arimasu. In the fridge, there is beer.",
+          "The thing that exists takes [[ga]]: neko [[ga]] imasu. When you ask about one thing, or say there isn't any, it often takes wa: Tabemono [[wa]] arimasen.",
+          "The same two verbs say 'have': Jikan ga [[arimasu]] (I have time). Neko ga [[imasu]] (I have a cat).",
+          "To say where something is: thing + wa + place + ni + arimasu / imasu. Kagi wa poketto no naka [[ni arimasu]].",
+          "Position words follow the thing, joined by no: tēburu [[no ue]] (on), kaban [[no naka]] (in), isu [[no shita]] (under), eki [[no mae]] (in front of).",
+          "The endings are the ones you know: arimasu, arima[[sen]], arima[[shita]], arima[[sen deshita]]; imasu, ima[[sen]], ima[[shita]].",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Things or living beings",
+          "rows": [
+            ["[[arimasu]] · things", "[[imasu]] · people, animals"],
+            ["Bīru ga [[arimasu]].", "Neko ga [[imasu]]."],
+            ["Jikan ga [[arimasen]].", "Neko wa [[imasen]]."],
+            ["Tamago ga [[arimashita]].", "Haha ga [[imashita]]."]
+          ]
+        },
+        {
+          "title": "Where it is",
+          "rows": [
+            [
+              "place [[ni]] thing [[ga]] arimasu",
+              "Reizōko ni bīru ga arimasu."
+            ],
+            [
+              "thing [[wa]] place [[ni]] arimasu",
+              "Kagi wa poketto no naka ni arimasu."
+            ],
+            ["thing wa [[doko ni]] arimasu ka", "Kagi wa doko ni arimasu ka."]
+          ]
+        },
+        {
+          "title": "Position words",
+          "rows": [
+            ["[[ue]] · on, above", "tēburu no [[ue]]"],
+            ["[[naka]] · in, inside", "kaban no [[naka]]"],
+            ["[[shita]] · under", "isu no [[shita]]"],
+            ["[[mae]] · in front", "eki no [[mae]]"],
+            ["[[ushiro]] · behind", "doa no [[ushiro]]"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Neko ga arimasu.",
+        "right": "Neko ga [[imasu]].",
+        "note": {
+          "en": "A cat is alive: imasu."
+        }
+      },
+      {
+        "wrong": "Bīru ga imasu.",
+        "right": "Bīru ga [[arimasu]].",
+        "note": {
+          "en": "Beer is a thing: arimasu."
+        }
+      },
+      {
+        "wrong": "Tēburu no ue de arimasu.",
+        "right": "Tēburu no ue [[ni]] arimasu.",
+        "note": {
+          "en": "Where something is: ni. de is for where an action happens."
+        }
+      },
+      {
+        "wrong": "Ue no tēburu ni arimasu.",
+        "right": "[[Tēburu no ue]] ni arimasu.",
+        "note": {
+          "en": "The thing first, then the position: tēburu no ue."
+        }
+      },
+      {
+        "wrong": "Jikan o arimasu.",
+        "right": "Jikan [[ga]] arimasu.",
+        "note": {
+          "en": "With arimasu and imasu, what exists takes ga, not o."
+        }
+      },
+      {
+        "wrong": "Watashi wa neko desu.",
+        "right": "Neko ga [[imasu]].",
+        "note": {
+          "en": "'I have a cat' is 'a cat exists'. Watashi wa neko desu means 'I am a cat'."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "arimasu or imasu?"
+        },
+        "labels": ["arimasu", "imasu"],
+        "items": [
+          {
+            "s": "bīru",
+            "answer": 0
+          },
+          {
+            "s": "neko",
+            "answer": 1
+          },
+          {
+            "s": "kagi",
+            "answer": 0
+          },
+          {
+            "s": "haha",
+            "answer": 1
+          },
+          {
+            "s": "jikan",
+            "answer": 0
+          },
+          {
+            "s": "sensei",
+            "answer": 1
+          },
+          {
+            "s": "tamago",
+            "answer": 0
+          },
+          {
+            "s": "inu (dog)",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Reizōko ni bīru ga ___.",
+            "options": ["arimasu", "imasu", "desu"],
+            "answer": 0
+          },
+          {
+            "s": "Niwa ni neko ga ___.",
+            "options": ["arimasu", "imasu", "desu"],
+            "answer": 1
+          },
+          {
+            "s": "Kagi wa doko ___ arimasu ka.",
+            "options": ["de", "o", "ni"],
+            "answer": 2
+          },
+          {
+            "s": "Tēburu ___ ue ni arimasu.",
+            "options": ["no", "wa", "ga"],
+            "answer": 0
+          },
+          {
+            "s": "Ashita wa jikan ga ___.  (don't have)",
+            "options": ["imasen", "arimasen", "ja nai desu"],
+            "answer": 1
+          },
+          {
+            "s": "Uchi ni neko wa ___.  (don't have)",
+            "options": ["imasen", "arimasen", "ja nai desu"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type arimasu or imasu with the right ending"
+        },
+        "items": [
+          {
+            "s": "Reizōko ni tamago ga ___.  (there are)",
+            "answers": ["arimasu"]
+          },
+          {
+            "s": "Niwa ni neko ga ___.  (there is)",
+            "answers": ["imasu"]
+          },
+          {
+            "s": "Tabemono wa ___.  (there isn't)",
+            "answers": ["arimasen"]
+          },
+          {
+            "s": "Kesa, tamago ga ___.  (there were)",
+            "answers": ["arimashita"]
+          },
+          {
+            "s": "Uchi ni neko wa ___.  (there isn't)",
+            "answers": ["imasen"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Neko ga arimasu.",
+            "answers": ["Neko ga imasu."]
+          },
+          {
+            "s": "Kagi wa kaban no naka de arimasu.",
+            "answers": ["Kagi wa kaban no naka ni arimasu."]
+          },
+          {
+            "s": "Jikan o arimasu.",
+            "answers": ["Jikan ga arimasu."]
+          },
+          {
+            "s": "Kagi wa ue no tēburu ni arimasu.",
+            "answers": ["Kagi wa tēburu no ue ni arimasu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Reizōko ni bīru [[ga arimasu]].",
+        "kana": "れいぞうこにビールがあります。",
+        "say": "冷蔵庫にビールがあります。",
+        "tr": {
+          "en": "There is beer in the fridge."
+        }
+      },
+      {
+        "text": "Niwa ni neko [[ga imasu]].",
+        "kana": "にわにねこがいます。",
+        "say": "庭に猫がいます。",
+        "tr": {
+          "en": "There is a cat in the garden."
+        }
+      },
+      {
+        "text": "Kagi wa doko [[ni arimasu]] ka.",
+        "kana": "かぎはどこにありますか。",
+        "say": "鍵はどこにありますか。",
+        "tr": {
+          "en": "Where are the keys?"
+        }
+      },
+      {
+        "text": "Jikan [[ga arimasen]].",
+        "kana": "じかんがありません。",
+        "say": "時間がありません。",
+        "tr": {
+          "en": "I don't have time."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "Reizōko ni bīru ga ___.",
+        "options": ["imasu", "arimasu", "desu"],
+        "answer": 1
+      },
+      {
+        "s": "Niwa ni neko ga ___.",
+        "options": ["imasu", "arimasu", "desu"],
+        "answer": 0
+      },
+      {
+        "s": "'on the table'",
+        "options": ["ue no tēburu", "tēburu no ue", "tēburu ue no"],
+        "answer": 1
+      },
+      {
+        "s": "Kagi wa doko ___ arimasu ka.",
+        "options": ["ni", "de", "o"],
+        "answer": 0
+      },
+      {
+        "s": "'I don't have time.'",
+        "options": [
+          "Jikan ga imasen.",
+          "Jikan ga arimasen.",
+          "Jikan ja nai desu."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "'We don't have a cat.' Uchi ni neko wa ___.",
+        "options": ["arimasen", "imasen", "ja nai desu"],
+        "answer": 1
+      },
+      {
+        "s": "'There were eggs.' Tamago ga ___.",
+        "options": ["arimasu", "arimasen", "arimashita"],
+        "answer": 2
+      },
+      {
+        "s": "Which one takes imasu?",
+        "options": ["kagi", "haha", "jikan"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "冷蔵庫に何がありますか。",
+    "ビールがあります。",
+    "食べ物はありますか。",
+    "食べ物はありません。",
+    "卵もありませんか。",
+    "卵はありました。今朝まで。",
+    "庭に猫がいますよ。",
+    "どこにいますか。",
+    "木の上にいます。",
+    "うちの猫ですか。",
+    "うちに猫はいません。",
+    "じゃ、今からいます。",
+    "私の鍵はどこにありますか。",
+    "テーブルの上にあります。",
+    "ありませんよ。",
+    "じゃ、かばんの中にあります。",
+    "かばんの中にもありません。",
+    "あ。僕のポケットの中にあります。",
+    "明日、時間がありますか。",
+    "はい、あります。何ですか。",
+    "明日、母がうちにいます。",
+    "すみません。明日は時間がありません。",
+    "時間はありますよね。",
+    "時間はあります。勇気がありません。",
+    "冷蔵庫にビールがあります。",
+    "庭に猫がいます。",
+    "鍵はどこにありますか。",
+    "時間がありません。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

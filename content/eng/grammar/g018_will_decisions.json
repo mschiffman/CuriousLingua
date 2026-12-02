@@ -1,0 +1,802 @@
+{
+  "code": "G18",
+  "video": "https://youtube.com/shorts/wOceF760P20",
+  "title": "will: decisions, offers, promises",
+  "subtitle": "I'll ...: deciding now, offering, promising. And Shall I ...?",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 18,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "intro": "Lucas will have the fish. No, the steak. No, the soup. He will also carry the lightest bag and promise never to forget a birthday he cannot name. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g018_will_decisions/",
+  "aud_ext": "mp3?v=2612020456",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/will",
+    "eng/grammar/g016_present_for_future",
+    "eng/grammar/g017_going_to"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "I'll ... − အခုမှ ဆုံးဖြတ်ခြင်း၊ ကမ်းလှမ်းခြင်း၊ ကတိပေးခြင်း။ Shall I ...?",
+      "en": "I'll ...: deciding now, offering, promising. And Shall I ...?",
+      "es": "I'll ...: decidir en el momento, ofrecerse, prometer. Y Shall I ...?",
+      "hi": "I'll ...: अभी तय करना, पेशकश करना, वादा करना। और Shall I ...?",
+      "vi": "I'll ...: quyết định ngay lúc nói, đề nghị giúp, hứa. Và Shall I ...?"
+    },
+    "scenes": [
+      {
+        "title": "The Restaurant",
+        "image_note": "Restaurant table for two. Emma closing her menu, calm; Lucas staring at the prices in his menu with wide eyes; a waiter standing by with a notepad.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[I'll have]] the steak, please.",
+            "tr": {
+              "my": "ကျွန်မ စတိတ် ယူမယ်။",
+              "es": "Yo voy a querer el filete, por favor.",
+              "hi": "मैं स्टेक लूँगी, प्लीज़।",
+              "vi": "Cho em món bít tết."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I think [[I'll have]] the fish.",
+            "tr": {
+              "my": "ကျွန်တော် ငါး ယူမယ် ထင်တယ်။",
+              "es": "Creo que voy a pedir el pescado.",
+              "hi": "मुझे लगता है मैं मछली लूँगा।",
+              "vi": "Chắc anh ăn cá."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You don't like fish.",
+            "tr": {
+              "my": "ရှင် ငါး မကြိုက်ဘူးလေ။",
+              "es": "A ti no te gusta el pescado.",
+              "hi": "तुम्हें मछली पसंद नहीं है।",
+              "vi": "Anh đâu có thích cá."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "You're right. [[I'll have]] the steak, too.",
+            "tr": {
+              "my": "ဟုတ်သားပဲ။ ကျွန်တော်လည်း စတိတ် ယူမယ်။",
+              "es": "Tienes razón. Yo también pido el filete.",
+              "hi": "सही कहा। मैं भी स्टेक लूँगा।",
+              "vi": "Em nói đúng. Anh cũng ăn bít tết."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The steak is forty dollars.",
+            "tr": {
+              "my": "စတိတ်က ဒေါ်လာ လေးဆယ်နော်။",
+              "es": "El filete cuesta cuarenta dólares.",
+              "hi": "स्टेक चालीस डॉलर का है।",
+              "vi": "Bít tết bốn mươi đô đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll have]] the soup. And [[I'll help]] you with your steak.",
+            "tr": {
+              "my": "ကျွန်တော် စွပ်ပြုတ် ယူမယ်။ မင်းရဲ့ စတိတ်ကိုလည်း ကူစားပေးမယ်။",
+              "es": "Yo pido la sopa. Y te ayudo con tu filete.",
+              "hi": "मैं सूप लूँगा। और तुम्हारे स्टेक में तुम्हारी मदद करूँगा।",
+              "vi": "Anh ăn súp. Rồi anh ăn phụ em món bít tết."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Bags",
+        "image_note": "Front steps of the house. Emma carrying four heavy shopping bags; Lucas beside her holding one small paper bag with a baguette sticking out, reaching gallantly for the door handle.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "These bags are heavy.",
+            "tr": {
+              "my": "ဒီအိတ်တွေ လေးလိုက်တာ။",
+              "es": "Estas bolsas pesan mucho.",
+              "hi": "ये थैले भारी हैं।",
+              "vi": "Mấy cái túi này nặng quá."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll help]] you. [[I'll take]] that one.",
+            "tr": {
+              "my": "ကူပေးမယ်။ အဲဒီတစ်လုံး ကျွန်တော် ယူမယ်။",
+              "es": "Te ayudo. Yo llevo esa.",
+              "hi": "मैं मदद करता हूँ। वह वाला मैं ले लूँगा।",
+              "vi": "Để anh giúp. Anh xách cái đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "That's the small one. It has bread in it.",
+            "tr": {
+              "my": "အဲဒါက အသေးလေးလေ။ အထဲမှာ ပေါင်မုန့်ပဲ ပါတာ။",
+              "es": "Esa es la chiquita. Trae pan.",
+              "hi": "वह तो छोटा वाला है। उसमें ब्रेड है।",
+              "vi": "Đó là cái nhỏ. Trong đó có bánh mì thôi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll be]] very careful with it.",
+            "tr": {
+              "my": "အရမ်း ဂရုစိုက်ပြီး ကိုင်ပါ့မယ်။",
+              "es": "La voy a cuidar mucho.",
+              "hi": "मैं इसे बहुत सँभालकर रखूँगा।",
+              "vi": "Anh sẽ xách thật cẩn thận."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Shall I]] carry the other four?",
+            "tr": {
+              "my": "ကျန်တဲ့ လေးလုံးကို ကျွန်မ သယ်ရမလား။",
+              "es": "¿Cargo yo las otras cuatro?",
+              "hi": "बाक़ी चार मैं उठाऊँ?",
+              "vi": "Vậy em xách bốn cái còn lại nha?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Thanks. [[I'll open]] the door for you.",
+            "tr": {
+              "my": "ကျေးဇူးပဲ။ တံခါး ဖွင့်ပေးမယ်။",
+              "es": "Gracias. Yo te abro la puerta.",
+              "hi": "थैंक्स। मैं तुम्हारे लिए दरवाज़ा खोल दूँगा।",
+              "vi": "Cảm ơn em. Anh mở cửa cho em."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Promise",
+        "image_note": "Living room. Emma holding up a calendar with yesterday's date circled in red and a small cake drawn on it; Lucas with one hand on his heart, the other hand hiding his phone behind his back.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You forgot my birthday.",
+            "tr": {
+              "my": "ရှင် ကျွန်မမွေးနေ့ကို မေ့သွားတယ်။",
+              "es": "Se te olvidó mi cumpleaños.",
+              "hi": "तुम मेरा जन्मदिन भूल गए।",
+              "vi": "Anh quên sinh nhật em."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'm sorry. I [[won't forget]] again. I promise.",
+            "tr": {
+              "my": "တောင်းပန်ပါတယ်။ နောက်ထပ် မမေ့တော့ပါဘူး။ ကတိပေးတယ်။",
+              "es": "Perdón. No se me va a olvidar otra vez. Te lo prometo.",
+              "hi": "सॉरी। मैं दोबारा नहीं भूलूँगा। वादा करता हूँ।",
+              "vi": "Anh xin lỗi. Anh sẽ không quên nữa. Anh hứa."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You said that last year.",
+            "tr": {
+              "my": "မနှစ်ကလည်း အဲဒီလို ပြောခဲ့တာပဲ။",
+              "es": "Eso dijiste el año pasado.",
+              "hi": "यह तुमने पिछले साल कहा था।",
+              "vi": "Năm ngoái anh cũng nói vậy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "This time [[I'll write]] it down.",
+            "tr": {
+              "my": "ဒီတစ်ခါတော့ ရေးမှတ်ထားမယ်။",
+              "es": "Esta vez lo voy a anotar.",
+              "hi": "इस बार मैं लिख लूँगा।",
+              "vi": "Lần này anh sẽ ghi lại."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good. When is it?",
+            "tr": {
+              "my": "ကောင်းပြီ။ ဘယ်နေ့လဲ။",
+              "es": "Bien. ¿Cuándo es?",
+              "hi": "अच्छा। कब है?",
+              "vi": "Tốt. Ngày nào?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll ask]] your mother.",
+            "tr": {
+              "my": "မင်းအမေကို မေးလိုက်မယ်။",
+              "es": "Le voy a preguntar a tu mamá.",
+              "hi": "मैं तुम्हारी माँ से पूछ लूँगा।",
+              "vi": "Để anh hỏi mẹ em."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Car",
+        "image_note": "Driveway. The car with its hood open; Lucas leaning over the engine with his chin in his hand, looking very serious and understanding nothing; Emma beside him with her phone ready.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "The car [[won't start]].",
+            "tr": {
+              "my": "ကားက စက်မနိုးဘူး။",
+              "es": "El carro no quiere arrancar.",
+              "hi": "गाड़ी स्टार्ट ही नहीं हो रही।",
+              "vi": "Xe không chịu nổ máy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll look]] at it.",
+            "tr": {
+              "my": "ကျွန်တော် ကြည့်လိုက်မယ်။",
+              "es": "Yo lo reviso.",
+              "hi": "मैं देखता हूँ।",
+              "vi": "Để anh coi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You don't know anything about cars.",
+            "tr": {
+              "my": "ရှင် ကားအကြောင်း ဘာမှ မသိဘူးလေ။",
+              "es": "Tú no sabes nada de carros.",
+              "hi": "तुम्हें गाड़ियों के बारे में कुछ नहीं पता।",
+              "vi": "Anh có biết gì về xe đâu."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[I'll open]] the hood and look serious.",
+            "tr": {
+              "my": "စက်ဖုံးဖွင့်ပြီး ခပ်တည်တည် ကြည့်နေမယ်။",
+              "es": "Abro el cofre y pongo cara seria.",
+              "hi": "मैं बोनट खोलूँगा और गंभीर चेहरा बनाऊँगा।",
+              "vi": "Anh sẽ mở nắp ca-pô rồi làm mặt nghiêm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Shall I]] call the mechanic?",
+            "tr": {
+              "my": "ဝပ်ရှော့ဆရာကို ဖုန်းဆက်လိုက်ရမလား။",
+              "es": "¿Le llamo al mecánico?",
+              "hi": "मैं मैकेनिक को फ़ोन करूँ?",
+              "vi": "Em gọi thợ máy nha?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, please. [[I'll look]] serious until he gets here.",
+            "tr": {
+              "my": "ဆက်လိုက်ပါ။ သူရောက်တဲ့အထိ ခပ်တည်တည် ကြည့်နေမယ်။",
+              "es": "Sí, por favor. Yo sigo con cara seria hasta que llegue.",
+              "hi": "हाँ, प्लीज़। उसके आने तक मैं गंभीर चेहरा बनाए रखूँगा।",
+              "vi": "Ừ, gọi đi. Anh sẽ làm mặt nghiêm tới khi ổng tới."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − I'll have the steak, too. Lucas ဘယ်အချိန်မှာ ဆုံးဖြတ်တာလဲ။",
+          "en": "Scene 1: I'll have the steak, too. When did Lucas decide?",
+          "es": "Escena 1: I'll have the steak, too. ¿Cuándo lo decidió Lucas?",
+          "hi": "दृश्य 1: I'll have the steak, too. लुकास ने कब तय किया?",
+          "vi": "Cảnh 1: I'll have the steak, too. Lucas quyết định lúc nào?"
+        },
+        "a": {
+          "my": "[[အခုပဲ]]၊ စားပွဲမှာ။ I'll = စကားပြောနေစဉ် ဆုံးဖြတ်လိုက်ခြင်း။ (သုံးခါတောင် ဆုံးဖြတ်တယ်။)",
+          "en": "[[Just now]], at the table. I'll = you decide while you are speaking. (He does it three times.)",
+          "es": "[[Ahora mismo]], en la mesa. I'll = lo decides mientras hablas. (Lo hace tres veces.)",
+          "hi": "[[अभी-अभी]], मेज़ पर। I'll = बोलते-बोलते फ़ैसला करना। (वह तीन बार करता है।)",
+          "vi": "[[Ngay lúc đó]], tại bàn. I'll = quyết định ngay khi đang nói. (Anh ấy làm vậy ba lần.)"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − I'll help you. Lucas က အစီအစဉ်တစ်ခုအကြောင်း ပြောနေတာလား။",
+          "en": "Scene 2: I'll help you. Is Lucas talking about a plan?",
+          "es": "Escena 2: I'll help you. ¿Lucas habla de un plan?",
+          "hi": "दृश्य 2: I'll help you. क्या लुकास किसी योजना की बात कर रहा है?",
+          "vi": "Cảnh 2: I'll help you. Lucas đang nói về một kế hoạch à?"
+        },
+        "a": {
+          "my": "မဟုတ်ပါ။ [[ကူညီဖို့ ကမ်းလှမ်းနေတာ]]ပါ။ ကမ်းလှမ်းသောအခါ I'll ကို သုံးသည် (I help you မဟုတ်)။",
+          "en": "No. He is [[offering]] to do something. For an offer, use I'll (not I help you).",
+          "es": "No. Se está [[ofreciendo]] a hacer algo. Para ofrecerse: I'll (no I help you).",
+          "hi": "नहीं। वह कुछ करने की [[पेशकश]] कर रहा है। पेशकश के लिए I'll (I help you नहीं)।",
+          "vi": "Không. Anh ấy đang [[đề nghị giúp]]. Khi đề nghị làm gì đó, dùng I'll (không nói I help you)."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − I won't forget again. Lucas ဘာလုပ်နေတာလဲ။",
+          "en": "Scene 3: I won't forget again. What is Lucas doing?",
+          "es": "Escena 3: I won't forget again. ¿Qué está haciendo Lucas?",
+          "hi": "दृश्य 3: I won't forget again. लुकास क्या कर रहा है?",
+          "vi": "Cảnh 3: I won't forget again. Lucas đang làm gì?"
+        },
+        "a": {
+          "my": "[[ကတိပေးနေတာ]]။ ကတိပေးသောအခါ will / won't (= will not) ကို သုံးသည်။",
+          "en": "He is [[promising]]. For a promise, use will / won't (= will not).",
+          "es": "Está [[prometiendo]]. Para prometer: will / won't (= will not).",
+          "hi": "वह [[वादा]] कर रहा है। वादे के लिए will / won't (= will not)।",
+          "vi": "Anh ấy đang [[hứa]]. Khi hứa, dùng will / won't (= will not)."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − The car won't start. Shall I call the mechanic? won't နှင့် Shall I က ဘာအဓိပ္ပာယ်လဲ။",
+          "en": "Scene 4: The car won't start. Shall I call the mechanic? What do won't and Shall I mean here?",
+          "es": "Escena 4: The car won't start. Shall I call the mechanic? ¿Qué significan aquí won't y Shall I?",
+          "hi": "दृश्य 4: The car won't start. Shall I call the mechanic? यहाँ won't और Shall I का क्या मतलब है?",
+          "vi": "Cảnh 4: The car won't start. Shall I call the mechanic? Ở đây won't và Shall I nghĩa là gì?"
+        },
+        "a": {
+          "my": "won't = [[လုပ်ဖို့ ငြင်းနေသည်]] (ကားက မနိုးချင်)။ Shall I ...? = [[ကျွန်တော်/ကျွန်မ လုပ်ပေးရမလား]]။",
+          "en": "won't = it [[refuses]] to do it. Shall I ...? = [[do you want me to]] ...?",
+          "es": "won't = [[se niega]] a hacerlo ('no quiere'). Shall I ...? = [[¿quieres que yo]] ...?",
+          "hi": "won't = करने से [[इनकार]] (गाड़ी मान ही नहीं रही)। Shall I ...? = [[क्या मैं करूँ]]?",
+          "vi": "won't = [[không chịu]] làm. Shall I ...? = [[bạn có muốn tôi]] ... không?"
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "I'll (= I will) + ကြိယာ − စကားပြောနေစဉ် ဆုံးဖြတ်လိုက်သောအရာ − [[I'll have]] the soup။ လူတိုင်းအတွက် ပုံစံတူသည် − he'll, we'll, they'll။",
+          "I think I'll ... / I don't think I'll ... ဟု မကြာခဏ သုံးသည် − I think [[I'll have]] the fish။",
+          "ကမ်းလှမ်းခြင်း − [[I'll help]] you။ သဘောတူခြင်း − OK, [[I'll do]] it tonight။ ကတိပေးခြင်း − [[I'll be]] there at six. I [[won't be]] late။",
+          "won't (= will not) သည် 'လုပ်ဖို့ ငြင်းသည်' ဟုလည်း အဓိပ္ပာယ်ရသည် − He [[won't eat]] his vegetables. The car [[won't start]]။",
+          "[[Will you]] ...? = ကျေးဇူးပြု၍ လုပ်ပေးပါ။ [[Shall I]] ...? / [[Shall we]] ...? = လုပ်ရမလား၊ ဘာလုပ်ကြမလဲ။ shall ကို I နှင့် we တွင်သာ သုံးသည်။",
+          "ကြိုတင်ဆုံးဖြတ်ပြီး (သို့) စီစဉ်ပြီးသားအရာအတွက် will မသုံးပါ − [[I'm meeting]] my sister tomorrow (I'll meet မဟုတ်)။"
+        ],
+        "en": [
+          "I'll (= I will) + verb: you decide at the moment of speaking: [[I'll have]] the soup. It is the same for every person: he'll, we'll, they'll.",
+          "We often say I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
+          "Offering: [[I'll help]] you. Agreeing: OK, [[I'll do]] it tonight. Promising: [[I'll be]] there at six. I [[won't be]] late.",
+          "won't (= will not) also means somebody or something refuses: He [[won't eat]] his vegetables. The car [[won't start]].",
+          "[[Will you]] ...? = please do it. [[Shall I]] ...? / [[Shall we]] ...? = do you want me to? what do you suggest? Use shall only with I and we.",
+          "Do not use will for what was decided or arranged before: [[I'm meeting]] my sister tomorrow (not I'll meet)."
+        ],
+        "es": [
+          "I'll (= I will) + verbo: lo decides en el momento de hablar: [[I'll have]] the soup. Es igual para todas las personas: he'll, we'll, they'll.",
+          "Se dice mucho I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
+          "Ofrecerse: [[I'll help]] you ('te ayudo'). Aceptar: OK, [[I'll do]] it tonight. Prometer: [[I'll be]] there at six. I [[won't be]] late.",
+          "won't (= will not) también significa que alguien o algo se niega: He [[won't eat]] his vegetables. The car [[won't start]] ('no quiere arrancar').",
+          "[[Will you]] ...? = por favor, hazlo. [[Shall I]] ...? / [[Shall we]] ...? = ¿quieres que ...? ¿qué sugieres? ('¿Abro la ventana?'). shall solo con I y we.",
+          "No uses will para lo que ya estaba decidido o acordado: [[I'm meeting]] my sister tomorrow (no I'll meet)."
+        ],
+        "hi": [
+          "I'll (= I will) + क्रिया: आप बोलते समय ही तय करते हैं: [[I'll have]] the soup. सबके लिए एक ही रूप: he'll, we'll, they'll.",
+          "अक्सर I think I'll ... / I don't think I'll ... कहते हैं: I think [[I'll have]] the fish.",
+          "पेशकश: [[I'll help]] you. हामी भरना: OK, [[I'll do]] it tonight. वादा: [[I'll be]] there at six. I [[won't be]] late.",
+          "won't (= will not) का मतलब 'करने से इनकार' भी है: He [[won't eat]] his vegetables. The car [[won't start]].",
+          "[[Will you]] ...? = कृपया यह कर दीजिए। [[Shall I]] ...? / [[Shall we]] ...? = क्या मैं करूँ? क्या करें? shall सिर्फ़ I और we के साथ।",
+          "जो पहले से तय या इंतज़ाम हो चुका है, उसके लिए will नहीं: [[I'm meeting]] my sister tomorrow (I'll meet नहीं)।"
+        ],
+        "vi": [
+          "I'll (= I will) + động từ: bạn quyết định ngay lúc nói: [[I'll have]] the soup. Giống nhau cho mọi ngôi: he'll, we'll, they'll.",
+          "Thường nói I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
+          "Đề nghị giúp: [[I'll help]] you ('để tôi giúp'). Đồng ý: OK, [[I'll do]] it tonight. Hứa: [[I'll be]] there at six. I [[won't be]] late.",
+          "won't (= will not) còn có nghĩa là không chịu làm: He [[won't eat]] his vegetables. The car [[won't start]].",
+          "[[Will you]] ...? = làm ơn làm việc đó. [[Shall I]] ...? / [[Shall we]] ...? = tôi làm ... nhé? mình làm gì đây? shall chỉ dùng với I và we.",
+          "Không dùng will cho việc đã quyết định hoặc sắp xếp từ trước: [[I'm meeting]] my sister tomorrow (không nói I'll meet)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Form",
+          "rows": [
+            ["positive", "[[I'll]] call you. (I will)"],
+            ["negative", "I [[won't]] tell anyone. (will not)"],
+            ["question", "[[Will]] you help me?"],
+            ["with I / we", "[[Shall I]] open the window? · [[Shall we]] go?"]
+          ]
+        },
+        {
+          "title": "What I'll does",
+          "rows": [
+            ["deciding now", "It's cold. [[I'll close]] the window."],
+            ["offering", "You look tired. [[I'll cook]] tonight."],
+            ["agreeing", "OK, [[I'll do]] it tomorrow."],
+            ["promising", "I [[won't be]] late. I promise."],
+            ["refusing (won't)", "The cat [[won't come]] down from the tree."]
+          ]
+        },
+        {
+          "title": "Decided now · decided before",
+          "rows": [
+            [
+              "OK, [[I'll meet]] you at the market at ten.",
+              "[[I'm meeting]] my sister at ten tomorrow."
+            ],
+            [
+              "I think [[I'll stay]] home tonight.",
+              "[[I'm going to stay]] home tonight. I'm tired."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "The doorbell! I open the door.",
+        "right": "The doorbell! [[I'll]] open the door.",
+        "note": {
+          "my": "အခုမှ ဆုံးဖြတ်သည် − I'll။",
+          "en": "You decide now: I'll.",
+          "es": "Lo decides ahora: I'll.",
+          "hi": "अभी तय किया: I'll.",
+          "vi": "Vừa quyết định: I'll."
+        }
+      },
+      {
+        "wrong": "Those boxes look heavy. I carry one.",
+        "right": "Those boxes look heavy. [[I'll]] carry one.",
+        "note": {
+          "my": "ကမ်းလှမ်းခြင်း − I'll။",
+          "en": "An offer: I'll.",
+          "es": "Un ofrecimiento: I'll.",
+          "hi": "पेशकश: I'll.",
+          "vi": "Lời đề nghị giúp: I'll."
+        }
+      },
+      {
+        "wrong": "I will to call you tonight.",
+        "right": "I will [[call]] you tonight.",
+        "note": {
+          "my": "will + ကြိယာ (to မပါ)။",
+          "en": "will + verb, with no to.",
+          "es": "will + verbo, sin to.",
+          "hi": "will + क्रिया, to के बिना।",
+          "vi": "will + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "I willn't tell anyone.",
+        "right": "I [[won't]] tell anyone.",
+        "note": {
+          "my": "will not = won't။",
+          "en": "will not = won't.",
+          "es": "will not = won't.",
+          "hi": "will not = won't.",
+          "vi": "will not = won't."
+        }
+      },
+      {
+        "wrong": "I'll fly to Bangkok on Friday. I have the ticket.",
+        "right": "[[I'm flying]] to Bangkok on Friday. I have the ticket.",
+        "note": {
+          "my": "စီစဉ်ပြီးသားအရာအတွက် will မသုံးပါ။",
+          "en": "It is already arranged, so not will.",
+          "es": "Ya está acordado: sin will.",
+          "hi": "पहले से तय है, इसलिए will नहीं।",
+          "vi": "Việc đã sắp xếp nên không dùng will."
+        }
+      },
+      {
+        "wrong": "Shall you open the window, please?",
+        "right": "[[Will you]] open the window, please?",
+        "note": {
+          "my": "shall ကို I နှင့် we တွင်သာ သုံးသည်။",
+          "en": "shall is only for I and we.",
+          "es": "shall solo con I y we.",
+          "hi": "shall सिर्फ़ I और we के साथ।",
+          "vi": "shall chỉ dùng với I và we."
+        }
+      },
+      {
+        "wrong": "I think I have the fish.",
+        "right": "I think [[I'll]] have the fish.",
+        "note": {
+          "my": "အခု ရွေးလိုက်ခြင်း − I think I'll ...",
+          "en": "Choosing now: I think I'll ...",
+          "es": "Eliges ahora: I think I'll ...",
+          "hi": "अभी चुन रहे हैं: I think I'll ...",
+          "vi": "Đang chọn ngay lúc này: I think I'll ..."
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "I call you tomorrow.",
+        "right": "[[I'll]] call you tomorrow.",
+        "note": {
+          "es": "'Te llamo mañana' = I'll call you tomorrow. En inglés la promesa lleva will."
+        }
+      },
+      {
+        "langs": ["my", "hi", "vi"],
+        "wrong": "Don't worry. I pay you back on Friday.",
+        "right": "Don't worry. [[I'll]] pay you back on Friday.",
+        "note": {
+          "my": "ကတိပေးသောအခါ will လိုသည်။ 'ပေးမယ်' = I'll pay။",
+          "hi": "वादे में will चाहिए। 'लौटा दूँगा' = I'll pay you back.",
+          "vi": "Lời hứa cần will. 'Tôi sẽ trả' = I'll pay you back."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "အခုမှ ဆုံးဖြတ်တာလား၊ ဆုံးဖြတ်ပြီးသားလား",
+          "en": "Deciding now, or already decided?",
+          "es": "¿Lo decide ahora, o ya estaba decidido?",
+          "hi": "अभी तय कर रहे हैं, या पहले से तय?",
+          "vi": "Vừa quyết định, hay đã quyết từ trước?"
+        },
+        "labels": ["deciding now", "already decided"],
+        "items": [
+          {
+            "s": "Oh, the phone! I'll answer it.",
+            "answer": 0
+          },
+          {
+            "s": "I'm meeting my sister at ten tomorrow.",
+            "answer": 1
+          },
+          {
+            "s": "I think I'll have the soup.",
+            "answer": 0
+          },
+          {
+            "s": "We're going to paint the kitchen on Sunday.",
+            "answer": 1
+          },
+          {
+            "s": "You look tired. I'll make some coffee.",
+            "answer": 0
+          },
+          {
+            "s": "I'm going to the dentist on Friday.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "'The phone is ringing.' 'OK, ___ it.'",
+            "options": ["I answer", "I'll answer", "I'm answer"],
+            "answer": 1
+          },
+          {
+            "s": "You look tired. ___ dinner tonight.",
+            "options": ["I'll cook", "I cook", "I cooking"],
+            "answer": 0
+          },
+          {
+            "s": "I asked the cat nicely, but it ___ come down.",
+            "options": ["won't", "willn't", "don't will"],
+            "answer": 0
+          },
+          {
+            "s": "___ I open the window?",
+            "options": ["Will", "Shall", "Do"],
+            "answer": 1
+          },
+          {
+            "s": "I can't come on Sunday. ___ lunch with my parents.",
+            "options": ["I'll have", "I'm having", "I have"],
+            "answer": 1
+          },
+          {
+            "s": "Don't worry. I'll ___ you at the station.",
+            "options": ["to meet", "meeting", "meet"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "I'll / I won't + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type I'll / I won't + the verb",
+          "es": "Escribe I'll / I won't + el verbo",
+          "hi": "I'll / I won't + क्रिया लिखें",
+          "vi": "Gõ I'll / I won't + động từ"
+        },
+        "items": [
+          {
+            "s": "It's cold in here. ___ (close) the window.",
+            "answers": ["I'll close", "I will close"]
+          },
+          {
+            "s": "Thanks for the book. ___ (give) it back next week.",
+            "answers": ["I'll give", "I will give"]
+          },
+          {
+            "s": "It's a secret. ___ (not / tell) anyone.",
+            "answers": ["I won't tell", "I will not tell"]
+          },
+          {
+            "s": "I'm tired. I think ___ (go) to bed early.",
+            "answers": ["I'll go", "I will go"]
+          },
+          {
+            "s": "Don't wait for me. ___ (not / be) home before nine.",
+            "answers": ["I won't be", "I will not be"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I will to help you.",
+            "answers": ["I will help you.", "I'll help you."]
+          },
+          {
+            "s": "The car don't start.",
+            "answers": ["The car won't start.", "The car will not start."]
+          },
+          {
+            "s": "Shall I to call the mechanic?",
+            "answers": ["Shall I call the mechanic?"]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I'll help you",
+            "options": ["I help you", "I'll help you"],
+            "answer": 1
+          },
+          {
+            "say": "we'll go",
+            "options": ["we'll go", "we go"],
+            "answer": 0
+          },
+          {
+            "say": "I won't go",
+            "options": ["I want to go", "I won't go"],
+            "answer": 1
+          },
+          {
+            "say": "I'll call her",
+            "options": ["I'll call her", "I call her"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "I think [[I'll have]] the fish.",
+      "[[I'll help]] you with those bags.",
+      "I [[won't forget]] again. I promise.",
+      "[[Shall I]] call the mechanic?"
+    ],
+    "quiz": [
+      {
+        "s": "'Tea or coffee?' '___ tea, please.'",
+        "options": ["I have", "I'll have", "I'm having"],
+        "answer": 1
+      },
+      {
+        "s": "Oh, the rice is burning! ___ the stove off.",
+        "options": ["I'll turn", "I turn", "I'm turn"],
+        "answer": 0
+      },
+      {
+        "s": "Thanks for the umbrella. I ___ it back tomorrow.",
+        "options": ["bring", "'ll bring", "bringing"],
+        "answer": 1
+      },
+      {
+        "s": "I ___ tell anyone. I promise.",
+        "options": ["won't", "don't will", "not will"],
+        "answer": 0
+      },
+      {
+        "s": "The car ___ start. Can you look at it?",
+        "options": ["willn't", "won't", "doesn't will"],
+        "answer": 1
+      },
+      {
+        "s": "I've lost my keys. What ___ I do?",
+        "options": ["will you", "shall", "am"],
+        "answer": 1
+      },
+      {
+        "s": "___ you please close the door?",
+        "options": ["Shall", "Will", "Are"],
+        "answer": 1
+      },
+      {
+        "s": "I can't come tonight. ___ dinner with my parents. They invited us last week.",
+        "options": ["I'm having", "I'll having", "I having"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "I'll have the steak, please.",
+    "I think I'll have the fish.",
+    "You don't like fish.",
+    "You're right. I'll have the steak, too.",
+    "The steak is forty dollars.",
+    "I'll have the soup. And I'll help you with your steak.",
+    "These bags are heavy.",
+    "I'll help you. I'll take that one.",
+    "That's the small one. It has bread in it.",
+    "I'll be very careful with it.",
+    "Shall I carry the other four?",
+    "Thanks. I'll open the door for you.",
+    "You forgot my birthday.",
+    "I'm sorry. I won't forget again. I promise.",
+    "You said that last year.",
+    "This time I'll write it down.",
+    "Good. When is it?",
+    "I'll ask your mother.",
+    "The car won't start.",
+    "I'll look at it.",
+    "You don't know anything about cars.",
+    "I'll open the hood and look serious.",
+    "Shall I call the mechanic?",
+    "Yes, please. I'll look serious until he gets here.",
+    "I'll help you",
+    "we'll go",
+    "I won't go",
+    "I'll call her",
+    "I think I'll have the fish.",
+    "I'll help you with those bags.",
+    "I won't forget again. I promise."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

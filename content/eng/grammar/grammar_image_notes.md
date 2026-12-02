@@ -284,3 +284,98 @@ Street corner. A modern gym with people on treadmills in the window; above the d
 **4. The Coffee** (4.jpg)
 
 Kitchen at night. A large shiny coffee machine on the counter and six empty cups in a row; Lucas wide awake with big eyes, holding a seventh cup; Emma in pajamas, yawning.
+
+## G16: Present tenses for the future
+Folder: img\grammar\eng\g016_present_for_future\
+
+**1. Saturday** (1.jpg)
+
+Living room. Lucas stretched out on the sofa with a blanket and a pillow, eyes half closed; Emma standing over him holding a wall calendar with Saturday and Sunday both filled in.
+
+**2. The Train** (2.jpg)
+
+Hallway by the front door. Emma with her coat on and a suitcase, pointing at the wall clock (9:10); Lucas in socks, calmly drinking coffee and looking at a train timetable on his phone.
+
+**3. The Dentist** (3.jpg)
+
+Kitchen. Emma holding a dentist's appointment card up in front of Lucas's face; Lucas looking at the ceiling, one hand on his cheek, clearly inventing something.
+
+**4. The Film** (4.jpg)
+
+Split picture. Left: Emma outside a cinema at night with two tickets, phone at her ear. Right: Lucas at home on the sofa in slippers, TV on, phone at his ear, a bowl of popcorn on his lap.
+
+## G17: going to
+Folder: img\grammar\eng\g017_going_to\
+
+**1. The Shelf** (1.jpg)
+
+Living room. A wall shelf hanging at a steep angle, books sliding toward one end; Emma pointing at it; Lucas on the sofa with a cup of tea, a dusty toolbox unopened beside him.
+
+**2. The Clouds** (2.jpg)
+
+Front door, open. Outside, a huge black cloud over the street. Emma holding out an umbrella; Lucas in a T-shirt and sunglasses, showing her a smiling sun on his phone's weather app.
+
+**3. The Diet** (3.jpg)
+
+Kitchen table. Emma with a bowl of salad; Lucas with a large chocolate cake and a fork, one arm around the plate to protect it.
+
+**4. The Call** (4.jpg)
+
+Living room, late afternoon. Lucas waking up on the sofa with messy hair, his phone on his chest showing three missed calls from 'Mom'; Emma standing with her arms crossed.
+
+## G18: will: decisions, offers, promises
+Folder: img\grammar\eng\g018_will_decisions\
+
+**1. The Restaurant** (1.jpg)
+
+Restaurant table for two. Emma closing her menu, calm; Lucas staring at the prices in his menu with wide eyes; a waiter standing by with a notepad.
+
+**2. The Bags** (2.jpg)
+
+Front steps of the house. Emma carrying four heavy shopping bags; Lucas beside her holding one small paper bag with a baguette sticking out, reaching gallantly for the door handle.
+
+**3. The Promise** (3.jpg)
+
+Living room. Emma holding up a calendar with yesterday's date circled in red and a small cake drawn on it; Lucas with one hand on his heart, the other hand hiding his phone behind his back.
+
+**4. The Car** (4.jpg)
+
+Driveway. The car with its hood open; Lucas leaning over the engine with his chin in his hand, looking very serious and understanding nothing; Emma beside him with her phone ready.
+
+## G19: will: what you think will happen
+Folder: img\grammar\eng\g019_will_predictions\
+
+**1. The Driving Test** (1.jpg)
+
+Kitchen table, evening. Emma studying a driving handbook, nervous; Lucas relaxed with a cup of tea; on the wall behind him, three framed 'FAILED' test papers.
+
+**2. The Present** (2.jpg)
+
+Living room. Lucas proudly holding a gift-wrapped book with a ribbon; Emma with one hand over her eyes; on the table, a framed photo of Emma's mother in an apron.
+
+**3. The Party** (3.jpg)
+
+Kitchen. Emma writing a guest list; Lucas arranging a large cake on a plate; a thought bubble above them shows their friend Ben walking out of a door with a plate of cake under his arm.
+
+**4. Next Year** (4.jpg)
+
+Living room at night. Emma and Lucas side by side on the sofa; above Lucas, a dream bubble showing the same sofa standing on a tropical beach under a palm tree, with Lucas on it.
+
+## G20: will or going to?
+Folder: img\grammar\eng\g020_will_or_going_to\
+
+**1. The Party** (1.jpg)
+
+Kitchen. Emma at the table writing a shopping list; Lucas on the phone, proudly holding a cookbook open at a cake recipe; behind him, a photo on the fridge of one of his earlier cakes, burnt black.
+
+**2. The Messages** (2.jpg)
+
+Living room. Lucas on the sofa looking at his phone; the screen shows two missed calls, 'Mom' and 'Boss'; Emma passing behind the sofa with a laundry basket.
+
+**3. The Ladder** (3.jpg)
+
+Living room. Lucas at the top of an old, bending wooden ladder changing a light bulb, one foot half off the step; Emma below with both hands out; the sofa right behind the ladder.
+
+**4. Late** (4.jpg)
+
+Hallway by the front door. Emma with her coat on, pointing at her watch; Lucas patting all his pockets; the car keys clearly visible on top of his head, pushed up like sunglasses.

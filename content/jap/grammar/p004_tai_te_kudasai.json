@@ -1,0 +1,662 @@
+{
+  "code": "P4",
+  "video": "",
+  "title": "-tai desu and -te kudasai",
+  "subtitle": "Saying what you want to do, and asking someone to do something",
+  "level": "a2",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 4,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku wants to go to Okinawa and do nothing there. Emi wants him to come here, carry this and cut that. Four short scenes with two endings you will use every day. Then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p004_tai_te_kudasai/",
+  "aud_ext": "mp3?v=2612020631",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Saying what you want to do, and asking someone to do something"
+    },
+    "scenes": [
+      {
+        "title": "Yasumi",
+        "title_en": "The holiday",
+        "image_note": "Sofa. Emi with a travel brochure of Okinawa open on her lap. Riku lying flat beside her, eyes closed, perfectly happy.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Yasumi ni doko ni iki[[tai desu]] ka.",
+            "kana": "やすみにどこにいきたいですか。",
+            "say": "休みにどこに行きたいですか。",
+            "tr": {
+              "en": "Where do you want to go for the holiday?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Okinawa ni iki[[tai desu]].",
+            "kana": "おきなわにいきたいです。",
+            "say": "沖縄に行きたいです。",
+            "tr": {
+              "en": "I want to go to Okinawa."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Okinawa de nani o shi[[tai desu]] ka.",
+            "kana": "おきなわでなにをしたいですか。",
+            "say": "沖縄で何をしたいですか。",
+            "tr": {
+              "en": "What do you want to do in Okinawa?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Nani mo shi[[takunai desu]].",
+            "kana": "なにもしたくないです。",
+            "say": "何もしたくないです。",
+            "tr": {
+              "en": "I don't want to do anything."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Sore wa uchi de dekimasu yo.",
+            "kana": "それはうちでできますよ。",
+            "tr": {
+              "en": "You can do that at home, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Okinawa de, nani mo shi[[takunai desu]].",
+            "kana": "おきなわで、なにもしたくないです。",
+            "say": "沖縄で、何もしたくないです。",
+            "tr": {
+              "en": "I want to do nothing in Okinawa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sushi",
+        "title_en": "Sushi",
+        "image_note": "Kitchen, evening. Emi leaning on the counter with her arms crossed. Riku holding a sushi restaurant flyer in one hand and his thin wallet open in the other.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Konban, nani o tabe[[tai desu]] ka.",
+            "kana": "こんばん、なにをたべたいですか。",
+            "say": "今晩、何を食べたいですか。",
+            "tr": {
+              "en": "What do you want to eat tonight?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sushi ga tabe[[tai desu]].",
+            "kana": "すしがたべたいです。",
+            "say": "寿司が食べたいです。",
+            "tr": {
+              "en": "I want to eat sushi."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Watashi wa tsukuri[[takunai desu]].",
+            "kana": "わたしはつくりたくないです。",
+            "say": "私は作りたくないです。",
+            "tr": {
+              "en": "I don't want to make it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, resutoran ni iki[[tai desu]].",
+            "kana": "じゃ、レストランにいきたいです。",
+            "say": "じゃ、レストランに行きたいです。",
+            "tr": {
+              "en": "Then I want to go to a restaurant."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ii desu ne. Dare ga haraimasu ka.",
+            "kana": "いいですね。だれがはらいますか。",
+            "say": "いいですね。誰が払いますか。",
+            "tr": {
+              "en": "Lovely. Who is paying?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Yappari, uchi de tamago ga tabe[[tai desu]].",
+            "kana": "やっぱり、うちでたまごがたべたいです。",
+            "say": "やっぱり、うちで卵が食べたいです。",
+            "tr": {
+              "en": "On second thought, I want to eat eggs at home."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Hako",
+        "title_en": "The box",
+        "image_note": "Hallway. Emi standing beside an enormous cardboard box. Riku visible through the living-room door, deep in the sofa, one finger raised: wait.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Riku, chotto ki[[te kudasai]].",
+            "kana": "リク、ちょっときてください。",
+            "say": "リク、ちょっと来てください。",
+            "tr": {
+              "en": "Riku, come here a moment, please."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Chotto mat[[te kudasai]]. Ima, isogashii desu.",
+            "kana": "ちょっとまってください。いま、いそがしいです。",
+            "say": "ちょっと待ってください。今、忙しいです。",
+            "tr": {
+              "en": "Wait a moment, please. I'm busy right now."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kono hako o mot[[te kudasai]].",
+            "kana": "このはこをもってください。",
+            "say": "この箱を持ってください。",
+            "tr": {
+              "en": "Please carry this box."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Omoi desu ka.",
+            "kana": "おもいですか。",
+            "say": "重いですか。",
+            "tr": {
+              "en": "Is it heavy?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ki[[te]], mi[[te kudasai]].",
+            "kana": "きて、みてください。",
+            "say": "来て、見てください。",
+            "tr": {
+              "en": "Come and see."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ashita made mat[[te kudasai]].",
+            "kana": "あしたまでまってください。",
+            "say": "明日まで待ってください。",
+            "tr": {
+              "en": "Please wait until tomorrow."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Tamanegi",
+        "title_en": "The onion",
+        "image_note": "Kitchen. Riku at the chopping board with half an onion, tears streaming down his face. Emi taking the knife from him. Behind her back, Riku already reaching for the sofa.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Tamanegi o kit[[te kudasai]].",
+            "kana": "たまねぎをきってください。",
+            "say": "玉ねぎを切ってください。",
+            "tr": {
+              "en": "Please cut the onion."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. … Emi, tetsudat[[te kudasai]].",
+            "kana": "はい。…エミ、てつだってください。",
+            "say": "はい。…エミ、手伝ってください。",
+            "tr": {
+              "en": "OK. … Emi, please help me."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Dō shimashita ka.",
+            "kana": "どうしましたか。",
+            "tr": {
+              "en": "What happened?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Namida ga tomarimasen.",
+            "kana": "なみだがとまりません。",
+            "say": "涙が止まりません。",
+            "tr": {
+              "en": "The tears won't stop."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, yasun[[de kudasai]]. Watashi ga kirimasu.",
+            "kana": "じゃ、やすんでください。わたしがきります。",
+            "say": "じゃ、休んでください。私が切ります。",
+            "tr": {
+              "en": "Then rest. I'll cut it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Arigatō. Ashita mo tamanegi o kiri[[tai desu]].",
+            "kana": "ありがとう。あしたもたまねぎをきりたいです。",
+            "say": "ありがとう。明日も玉ねぎを切りたいです。",
+            "tr": {
+              "en": "Thank you. I want to cut onions tomorrow too."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: ikimasu → ikitai desu. What replaced -masu?"
+        },
+        "a": {
+          "en": "[[-tai]]: take off -masu, add -tai desu. iki-masu → iki-tai desu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: shitai desu / shitakunai desu. How do you say 'don't want to'?"
+        },
+        "a": {
+          "en": "[[-takunai desu]]: the i of -tai becomes -kunai."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: kite kudasai, matte kudasai, motte kudasai. What do they share?"
+        },
+        "a": {
+          "en": "A verb ending in [[-te]] (or -de), then kudasai: please do it."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: kite kudasai. Scene 4: kitte kudasai. One t or two. Does it matter?"
+        },
+        "a": {
+          "en": "Yes. [[kite]] = come. [[kitte]] = cut. The small pause of the double t changes the word."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "To say what you want to do: take off -masu and add [[-tai desu]]. tabe-masu → tabe[[tai desu]] (I want to eat); iki-masu → iki[[tai desu]] (I want to go).",
+          "Don't want to: [[-takunai desu]]. Ikitakunai desu. Nani mo shitakunai desu: I don't want to do anything.",
+          "With -tai, the thing you want may take [[ga]] or o: Sushi [[ga]] tabetai desu. Both are heard every day.",
+          "-tai is for yourself, and for asking a friend. Do not use it to ask someone you should be polite to what they want: offer instead. Kōhī wa ikaga desu ka: How about some coffee?",
+          "To ask someone to do something: the [[-te]] form + [[kudasai]]. Mat[[te kudasai]]: please wait. Mi[[te kudasai]]: please look.",
+          "The -te form changes with the verb, and is best learned by ear, verb by verb. This chapter gives you nine. The full pattern comes in a later chapter.",
+          "Without kudasai, the -te form alone is a casual request to a friend: Chotto matte. Wait a sec.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "-masu → -tai",
+          "rows": [
+            ["tabe[[masu]]", "tabe[[tai desu]] · want to eat"],
+            ["iki[[masu]]", "iki[[tai desu]] · want to go"],
+            ["shi[[masu]]", "shi[[tai desu]] · want to do"],
+            ["mi[[masu]]", "mi[[tai desu]] · want to see"],
+            ["don't want to", "tabe[[takunai desu]]"]
+          ]
+        },
+        {
+          "title": "-masu → -te kudasai",
+          "rows": [
+            ["mimasu · see", "mi[[te]] kudasai"],
+            ["tabemasu · eat", "tabe[[te]] kudasai"],
+            ["kimasu · come", "ki[[te]] kudasai"],
+            ["machimasu · wait", "mat[[te]] kudasai"],
+            ["mochimasu · hold, carry", "mot[[te]] kudasai"],
+            ["kirimasu · cut", "kit[[te]] kudasai"],
+            ["tetsudaimasu · help", "tetsudat[[te]] kudasai"],
+            ["yasumimasu · rest", "yasun[[de]] kudasai"],
+            ["ikimasu · go", "it[[te]] kudasai"]
+          ]
+        },
+        {
+          "title": "One t or two",
+          "rows": [
+            ["ki[[t]]e kudasai", "please come"],
+            ["ki[[tt]]e kudasai", "please cut"],
+            ["i[[t]]e kudasai", "please stay (be here)"],
+            ["i[[tt]]e kudasai", "please go · please say"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Sushi o tabemasutai desu.",
+        "right": "Sushi o tabe[[tai]] desu.",
+        "note": {
+          "en": "Take -masu off first: tabe + tai."
+        }
+      },
+      {
+        "wrong": "Ikitai ja nai desu.",
+        "right": "Iki[[takunai]] desu.",
+        "note": {
+          "en": "-tai behaves like an adjective in -i: -takunai, not 'tai ja nai'."
+        }
+      },
+      {
+        "wrong": "Machimasu kudasai.",
+        "right": "[[Matte]] kudasai.",
+        "note": {
+          "en": "kudasai follows the -te form, never -masu."
+        }
+      },
+      {
+        "wrong": "Tamanegi o kite kudasai.",
+        "right": "Tamanegi o ki[[tt]]e kudasai.",
+        "note": {
+          "en": "kite = come, kitte = cut. Hold the t."
+        }
+      },
+      {
+        "wrong": "Sensei, kōhī o nomitai desu ka.",
+        "right": "Sensei, kōhī wa [[ikaga desu ka]].",
+        "note": {
+          "en": "Asking a teacher or a customer what they 'want' is too direct. Offer instead."
+        }
+      },
+      {
+        "wrong": "Mizu o kudasai shimasu.",
+        "right": "Mizu o [[kudasai]].",
+        "note": {
+          "en": "For a thing, o kudasai alone is enough: Mizu o kudasai. Water, please."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Want to, or please do?"
+        },
+        "labels": ["I want to", "please do"],
+        "items": [
+          {
+            "s": "Tabetai desu.",
+            "answer": 0
+          },
+          {
+            "s": "Tabete kudasai.",
+            "answer": 1
+          },
+          {
+            "s": "Matte kudasai.",
+            "answer": 1
+          },
+          {
+            "s": "Ikitai desu.",
+            "answer": 0
+          },
+          {
+            "s": "Mite kudasai.",
+            "answer": 1
+          },
+          {
+            "s": "Yasumitai desu.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Okinawa ni iki___ desu.",
+            "options": ["tai", "te", "masu"],
+            "answer": 0
+          },
+          {
+            "s": "Chotto ___ kudasai.  (wait)",
+            "options": ["machimasu", "matte", "machitai"],
+            "answer": 1
+          },
+          {
+            "s": "Nani mo shi___ desu.  (don't want to)",
+            "options": ["tai", "takunai", "masen"],
+            "answer": 1
+          },
+          {
+            "s": "Kono hako o ___ kudasai.  (carry)",
+            "options": ["motte", "mochi", "mochimasu"],
+            "answer": 0
+          },
+          {
+            "s": "Tamanegi o ___ kudasai.  (cut)",
+            "options": ["kite", "kitte", "kiri"],
+            "answer": 1
+          },
+          {
+            "s": "Sushi ga tabe___.",
+            "options": ["te kudasai", "tai desu", "masu desu"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the form asked for"
+        },
+        "items": [
+          {
+            "s": "ikimasu → I want to go: ___ desu",
+            "answers": ["ikitai"]
+          },
+          {
+            "s": "tabemasu → I don't want to eat: ___ desu",
+            "answers": ["tabetakunai"]
+          },
+          {
+            "s": "machimasu → please wait: ___ kudasai",
+            "answers": ["matte"]
+          },
+          {
+            "s": "mimasu → please look: ___ kudasai",
+            "answers": ["mite"]
+          },
+          {
+            "s": "yasumimasu → please rest: ___ kudasai",
+            "answers": ["yasunde"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Sushi o tabemasutai desu.",
+            "answers": ["Sushi o tabetai desu.", "Sushi ga tabetai desu."]
+          },
+          {
+            "s": "Machimasu kudasai.",
+            "answers": ["Matte kudasai."]
+          },
+          {
+            "s": "Ikitai ja nai desu.",
+            "answers": ["Ikitakunai desu."]
+          },
+          {
+            "s": "Tamanegi o kite kudasai.",
+            "answers": ["Tamanegi o kitte kudasai."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Okinawa ni iki[[tai desu]].",
+        "kana": "おきなわにいきたいです。",
+        "say": "沖縄に行きたいです。",
+        "tr": {
+          "en": "I want to go to Okinawa."
+        }
+      },
+      {
+        "text": "Nani mo shi[[takunai desu]].",
+        "kana": "なにもしたくないです。",
+        "say": "何もしたくないです。",
+        "tr": {
+          "en": "I don't want to do anything."
+        }
+      },
+      {
+        "text": "Chotto mat[[te kudasai]].",
+        "kana": "ちょっとまってください。",
+        "say": "ちょっと待ってください。",
+        "tr": {
+          "en": "Please wait a moment."
+        }
+      },
+      {
+        "text": "Tetsudat[[te kudasai]].",
+        "kana": "てつだってください。",
+        "say": "手伝ってください。",
+        "tr": {
+          "en": "Please help me."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'I want to go to Okinawa.' Okinawa ni ___.",
+        "options": ["ikimasu", "ikitai desu", "itte kudasai"],
+        "answer": 1
+      },
+      {
+        "s": "'Please wait.'",
+        "options": ["Machitai desu.", "Machimasu kudasai.", "Matte kudasai."],
+        "answer": 2
+      },
+      {
+        "s": "'I don't want to eat.'",
+        "options": [
+          "Tabetakunai desu.",
+          "Tabetai ja nai desu.",
+          "Tabemasen tai."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "tabemasu → tabe___ desu (want to)",
+        "options": ["te", "tai", "masu"],
+        "answer": 1
+      },
+      {
+        "s": "'Please cut the onion.' Tamanegi o ___ kudasai.",
+        "options": ["kite", "kitte", "kirimasu"],
+        "answer": 1
+      },
+      {
+        "s": "'Please come.'",
+        "options": ["Kite kudasai.", "Kitte kudasai.", "Kimasu kudasai."],
+        "answer": 0
+      },
+      {
+        "s": "'Please rest.'",
+        "options": [
+          "Yasunte kudasai.",
+          "Yasunde kudasai.",
+          "Yasumite kudasai."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "To a customer, you say:",
+        "options": [
+          "Kōhī o nomitai desu ka.",
+          "Kōhī wa ikaga desu ka.",
+          "Kōhī o nonde."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "休みにどこに行きたいですか。",
+    "沖縄に行きたいです。",
+    "沖縄で何をしたいですか。",
+    "何もしたくないです。",
+    "それはうちでできますよ。",
+    "沖縄で、何もしたくないです。",
+    "今晩、何を食べたいですか。",
+    "寿司が食べたいです。",
+    "私は作りたくないです。",
+    "じゃ、レストランに行きたいです。",
+    "いいですね。誰が払いますか。",
+    "やっぱり、うちで卵が食べたいです。",
+    "リク、ちょっと来てください。",
+    "ちょっと待ってください。今、忙しいです。",
+    "この箱を持ってください。",
+    "重いですか。",
+    "来て、見てください。",
+    "明日まで待ってください。",
+    "玉ねぎを切ってください。",
+    "はい。…エミ、手伝ってください。",
+    "どうしましたか。",
+    "涙が止まりません。",
+    "じゃ、休んでください。私が切ります。",
+    "ありがとう。明日も玉ねぎを切りたいです。",
+    "沖縄に行きたいです。",
+    "何もしたくないです。",
+    "ちょっと待ってください。",
+    "手伝ってください。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

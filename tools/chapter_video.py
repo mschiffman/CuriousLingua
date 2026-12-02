@@ -52,8 +52,8 @@ def one(L, home_root):
     for s in ch["scenes"]:
         lines = []
         for l in s["lines"]:
-            text = grammar_chapter.plain(l["text"])
-            n = number.get((grammar_chapter.SPEAKER.get(l["who"], "E"), text))
+            text = grammar_chapter.plain(l["text"])   # the caption and the script: the line as the page shows it (romaji for Japanese)
+            n = number.get((grammar_chapter.SPEAKER.get(l["who"], "E"), grammar_chapter.said(l)))   # the clip: what the voice read
             f = lib.clip_file(L, n) if n else None
             if not f or not os.path.exists(f):
                 missing.append(text)

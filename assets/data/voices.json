@@ -1,5 +1,5 @@
 {
- "_": "One voice per course; a lesson may override it with \"voice\": {\"<speaker>\": \"<ElevenLabs voice id>\"} (or {\"narrator\": id} for a story). story_voice / story_model: the voice of a course's picture stories. French and Japanese are never re-encoded after leveling.",
+ "_": "One voice per course; a lesson may override it with \"voice\": {\"<speaker>\": \"<ElevenLabs voice id>\"} (or {\"narrator\": id} for a story). story_voice / story_model: the voice of a course's picture stories. French and Japanese are never re-encoded after leveling. cast: the voices to choose from when writing a new lesson of that course (female and male are Emi and Riku; second_female and second_male are for a third or fourth speaker, as needed). No tool reads cast: copy the id into the lesson's \"voice\" line.",
  "fr": {
   "name": "Fr-Pierre",
   "voice": "raorKQeRhtnNgyXX4Iqm",
@@ -23,7 +23,13 @@
   "voice": "ilBjLtdEW3SkjRXakAkO",
   "model": "eleven_v4",
   "lufs": -16,
-  "whisper": "ja"
+  "whisper": "ja",
+  "cast": {
+   "female": "ilBjLtdEW3SkjRXakAkO",
+   "male": "v91rKRL5eccBa78cK3jT",
+   "second_female": "ZfMh9ZODnCTSyECq3FgM",
+   "second_male": "r4qMc0xxpfgMQciUmPHW"
+  }
  },
  "kor": {
   "name": "Ko-Jisoo",

@@ -1,0 +1,660 @@
+{
+  "code": "P2",
+  "video": "https://youtube.com/shorts/uaw00MxBYrI",
+  "title": "-masu, -masen, -mashita",
+  "subtitle": "Doing things, not doing them, and having done them, with o, ni and de",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 2,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku gets up at six. More exactly, he opens his eyes at six. Four short scenes with the polite verb endings and the three small words that hold a sentence together: o, ni and de. Then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p002_masu/",
+  "aud_ext": "mp3?v=2612020630",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Doing things, not doing them, and having done them, with o, ni and de"
+    },
+    "scenes": [
+      {
+        "title": "Asa",
+        "title_en": "The morning",
+        "image_note": "Bedroom. An alarm clock showing 6:00. Riku flat in bed with exactly one eye open. Emi already up, arms crossed.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Mainichi nan-ji [[ni]] oki[[masu]] ka.",
+            "kana": "まいにちなんじにおきますか。",
+            "say": "毎日なんじに起きますか。",
+            "tr": {
+              "en": "What time do you get up every day?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Roku-ji [[ni]] oki[[masu]].",
+            "kana": "ろくじにおきます。",
+            "say": "ろくじに起きます。",
+            "tr": {
+              "en": "I get up at six."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Roku-ji [[ni]] oki[[masu]] ka. Hontō desu ka.",
+            "kana": "ろくじにおきますか。ほんとうですか。",
+            "say": "ろくじに起きますか。本当ですか。",
+            "tr": {
+              "en": "You get up at six? Really?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Roku-ji [[ni]] me [[o]] ake[[masu]].",
+            "kana": "ろくじにめをあけます。",
+            "say": "ろくじに目をあけます。",
+            "tr": {
+              "en": "At six I open my eyes."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Sorekara?",
+            "kana": "それから？",
+            "tr": {
+              "en": "And then?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hachi-ji [[ni]] oki[[masu]].",
+            "kana": "はちじにおきます。",
+            "say": "はちじに起きます。",
+            "tr": {
+              "en": "I get up at eight."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Asagohan",
+        "title_en": "Breakfast",
+        "image_note": "Kitchen. Riku at the counter with a coffee in one hand and a large sweet bun in the other, mid-bite. Emi pointing at the bun.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Asagohan [[o]] tabe[[masu]] ka.",
+            "kana": "あさごはんをたべますか。",
+            "say": "朝ご飯を食べますか。",
+            "tr": {
+              "en": "Do you eat breakfast?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Iie, tabe[[masen]]. Kōhī [[o]] nomi[[masu]].",
+            "kana": "いいえ、たべません。コーヒーをのみます。",
+            "say": "いいえ、食べません。コーヒーを飲みます。",
+            "tr": {
+              "en": "No, I don't. I drink coffee."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kōhī dake desu ka.",
+            "kana": "コーヒーだけですか。",
+            "tr": {
+              "en": "Only coffee?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Asa wa tabe[[masen]].",
+            "kana": "はい。あさはたべません。",
+            "say": "はい。朝は食べません。",
+            "tr": {
+              "en": "Yes. In the morning I don't eat."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Sono pan wa nan desu ka.",
+            "kana": "そのパンはなんですか。",
+            "say": "そのパンは何ですか。",
+            "tr": {
+              "en": "What is that bread?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kore wa asagohan ja nai desu. Oyatsu desu.",
+            "kana": "これはあさごはんじゃないです。おやつです。",
+            "say": "これは朝ご飯じゃないです。おやつです。",
+            "tr": {
+              "en": "This isn't breakfast. It's a snack."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Jimu",
+        "title_en": "The gym",
+        "image_note": "A gym café. Riku in spotless sports clothes at a small table with a coffee and a pastry. Through the glass behind him, people sweating on treadmills.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kinō, jimu [[ni]] iki[[mashita]] ka.",
+            "kana": "きのう、ジムにいきましたか。",
+            "say": "昨日、ジムに行きましたか。",
+            "tr": {
+              "en": "Did you go to the gym yesterday?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai, iki[[mashita]].",
+            "kana": "はい、いきました。",
+            "say": "はい、行きました。",
+            "tr": {
+              "en": "Yes, I went."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Jimu [[de]] nani [[o]] shi[[mashita]] ka.",
+            "kana": "ジムでなにをしましたか。",
+            "say": "ジムで何をしましたか。",
+            "tr": {
+              "en": "What did you do at the gym?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kafe [[de]] kōhī [[o]] nomi[[mashita]].",
+            "kana": "カフェでコーヒーをのみました。",
+            "say": "カフェでコーヒーを飲みました。",
+            "tr": {
+              "en": "I drank coffee at the café."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Undō wa shi[[masen deshita]] ka.",
+            "kana": "うんどうはしませんでしたか。",
+            "say": "運動はしませんでしたか。",
+            "tr": {
+              "en": "You didn't exercise?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Jimu no kafe desu. Kaidan [[o]] nobori[[mashita]].",
+            "kana": "ジムのカフェです。かいだんをのぼりました。",
+            "say": "ジムのカフェです。階段をのぼりました。",
+            "tr": {
+              "en": "It's the gym's café. I climbed the stairs."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Ashita",
+        "title_en": "Tomorrow",
+        "image_note": "Living room. Riku on the sofa holding the TV remote and a film box. Emi in the doorway holding up the car keys and a shopping bag.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ashita, nani [[o]] shi[[masu]] ka.",
+            "kana": "あした、なにをしますか。",
+            "say": "明日、何をしますか。",
+            "tr": {
+              "en": "What will you do tomorrow?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Uchi [[de]] eiga [[o]] mi[[masu]].",
+            "kana": "うちでえいがをみます。",
+            "say": "うちで映画を見ます。",
+            "tr": {
+              "en": "I'll watch a film at home."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Watashi wa haha to depāto [[ni]] iki[[masu]].",
+            "kana": "わたしはははとデパートにいきます。",
+            "say": "私は母とデパートに行きます。",
+            "tr": {
+              "en": "I'm going to the department store with my mother."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sō desu ka. Boku wa iki[[masen]].",
+            "kana": "そうですか。ぼくはいきません。",
+            "say": "そうですか。僕は行きません。",
+            "tr": {
+              "en": "I see. I'm not going."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Riku mo iki[[masu]] yo. Kuruma [[de]] iki[[masu]].",
+            "kana": "リクもいきますよ。くるまでいきます。",
+            "say": "リクも行きますよ。車で行きます。",
+            "tr": {
+              "en": "You're going too. We're going by car."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Wakari[[mashita]]. Eiga wa mi[[masen]].",
+            "kana": "わかりました。えいがはみません。",
+            "say": "わかりました。映画は見ません。",
+            "tr": {
+              "en": "Understood. I will not be watching the film."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 2: Kōhī o nomimasu. Where is the verb, and where is the thing he drinks?"
+        },
+        "a": {
+          "en": "The thing comes first, with [[o]]; the verb comes [[last]]: kōhī o nomimasu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: tabemasu / tabemasen. What changes?"
+        },
+        "a": {
+          "en": "Only the ending: [[-masu]] does, [[-masen]] does not."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: ikimashita, nomimashita, shimashita. What does -mashita say?"
+        },
+        "a": {
+          "en": "The [[past]]: went, drank, did."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Ashita, nani o shimasu ka. Tomorrow, but the verb is -masu. Why?"
+        },
+        "a": {
+          "en": "There is no future form. [[-masu]] covers 'I do' and 'I will do'; ashita tells you when."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "A polite verb ends in [[-masu]], and it comes last: Kōhī o nomi[[masu]]. It is the same for I, you, she, we, they.",
+          "Four endings do everything: [[-masu]] (do / will do), [[-masen]] (don't / won't), [[-mashita]] (did), [[-masen deshita]] (didn't).",
+          "There is no future tense. Ashita iki[[masu]]: I will go tomorrow. The time word does the work.",
+          "[[o]] marks the thing the action is done to: kōhī [[o]] nomimasu, eiga [[o]] mimasu.",
+          "[[ni]] marks a destination and a clock time: jimu [[ni]] ikimasu, roku-ji [[ni]] okimasu. No ni after kyō, ashita, kinō, mainichi.",
+          "[[de]] marks where the action happens, and the means: kafe [[de]] nomimasu (at the café), kuruma [[de]] ikimasu (by car).",
+          "Ask with [[ka]], as with desu: Tabemasu [[ka]]. Answer with the verb, not only yes or no: Hai, tabemasu. Iie, tabemasen.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Four endings",
+          "rows": [
+            ["tabe[[masu]]", "eat · will eat"],
+            ["tabe[[masen]]", "don't eat · won't eat"],
+            ["tabe[[mashita]]", "ate"],
+            ["tabe[[masen deshita]]", "didn't eat"]
+          ]
+        },
+        {
+          "title": "Three particles",
+          "rows": [
+            ["[[o]] · the thing", "kōhī [[o]] nomimasu"],
+            [
+              "[[ni]] · to a place, at a time",
+              "jimu [[ni]] ikimasu · roku-ji [[ni]] okimasu"
+            ],
+            [
+              "[[de]] · where it happens, by what means",
+              "kafe [[de]] nomimasu · kuruma [[de]] ikimasu"
+            ]
+          ]
+        },
+        {
+          "title": "Verbs in this chapter",
+          "rows": [
+            ["oki[[masu]] · get up", "ake[[masu]] · open"],
+            ["tabe[[masu]] · eat", "nomi[[masu]] · drink"],
+            ["iki[[masu]] · go", "mi[[masu]] · watch, see"],
+            ["shi[[masu]] · do", "nobori[[masu]] · climb"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Watashi wa nomimasu kōhī o.",
+        "right": "Watashi wa kōhī o [[nomimasu]].",
+        "note": {
+          "en": "The verb comes last. The thing, with o, comes before it."
+        }
+      },
+      {
+        "wrong": "Jimu de ikimasu.",
+        "right": "Jimu [[ni]] ikimasu.",
+        "note": {
+          "en": "Going to a place: ni. de is for where something happens."
+        }
+      },
+      {
+        "wrong": "Kafe ni kōhī o nomimasu.",
+        "right": "Kafe [[de]] kōhī o nomimasu.",
+        "note": {
+          "en": "Where the action happens: de."
+        }
+      },
+      {
+        "wrong": "Kinō jimu ni ikimasu.",
+        "right": "Kinō jimu ni iki[[mashita]].",
+        "note": {
+          "en": "Yesterday is past: -mashita."
+        }
+      },
+      {
+        "wrong": "Ashita ni ikimasu.",
+        "right": "[[Ashita]] ikimasu.",
+        "note": {
+          "en": "No ni after ashita, kyō, kinō or mainichi. ni is for clock times and days of the week."
+        }
+      },
+      {
+        "wrong": "Kinō tabemashita nai.",
+        "right": "Kinō tabe[[masen deshita]].",
+        "note": {
+          "en": "Didn't: -masen deshita."
+        }
+      },
+      {
+        "wrong": "Hai, desu.",
+        "right": "Hai, [[tabemasu]].",
+        "note": {
+          "en": "Answer a verb question with the verb. 'Hai, desu' is not Japanese."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Which particle?"
+        },
+        "labels": ["o", "ni", "de"],
+        "items": [
+          {
+            "s": "Kōhī ___ nomimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Jimu ___ ikimasu.",
+            "answer": 1
+          },
+          {
+            "s": "Kafe ___ nomimasu.",
+            "answer": 2
+          },
+          {
+            "s": "Roku-ji ___ okimasu.",
+            "answer": 1
+          },
+          {
+            "s": "Eiga ___ mimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Kuruma ___ ikimasu.",
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Mainichi kōhī o ___.",
+            "options": ["nomimasu", "nomimashita", "nomimasen deshita"],
+            "answer": 0
+          },
+          {
+            "s": "Kinō jimu ni ___.",
+            "options": ["ikimasu", "ikimashita", "ikimasen"],
+            "answer": 1
+          },
+          {
+            "s": "Ashita eiga o ___.",
+            "options": ["mimashita", "mimasu", "mimasen deshita"],
+            "answer": 1
+          },
+          {
+            "s": "Asa wa ___. Kōhī dake desu.",
+            "options": ["tabemasu", "tabemashita", "tabemasen"],
+            "answer": 2
+          },
+          {
+            "s": "Uchi ___ eiga o mimasu.",
+            "options": ["de", "ni", "o"],
+            "answer": 0
+          },
+          {
+            "s": "Hachi-ji ___ okimasu.",
+            "options": ["o", "de", "ni"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb with the right ending"
+        },
+        "items": [
+          {
+            "s": "Kinō, kafe de kōhī o ___.  (nomimasu: drank)",
+            "answers": ["nomimashita"]
+          },
+          {
+            "s": "Asagohan o ___.  (tabemasu: don't eat)",
+            "answers": ["tabemasen"]
+          },
+          {
+            "s": "Ashita, depāto ni ___.  (ikimasu: will go)",
+            "answers": ["ikimasu"]
+          },
+          {
+            "s": "Kinō, undō o ___.  (shimasu: didn't do)",
+            "answers": ["shimasen deshita"]
+          },
+          {
+            "s": "Mainichi roku-ji ni ___.  (okimasu: get up)",
+            "answers": ["okimasu"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Watashi wa nomimasu kōhī o.",
+            "answers": ["Watashi wa kōhī o nomimasu."]
+          },
+          {
+            "s": "Jimu de ikimasu.",
+            "answers": ["Jimu ni ikimasu."]
+          },
+          {
+            "s": "Kinō eiga o mimasu.",
+            "answers": ["Kinō eiga o mimashita."]
+          },
+          {
+            "s": "Ashita ni ikimasu.",
+            "answers": ["Ashita ikimasu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Roku-ji [[ni]] oki[[masu]].",
+        "kana": "ろくじにおきます。",
+        "say": "ろくじに起きます。",
+        "tr": {
+          "en": "I get up at six."
+        }
+      },
+      {
+        "text": "Kōhī [[o]] nomi[[masu]].",
+        "kana": "コーヒーをのみます。",
+        "say": "コーヒーを飲みます。",
+        "tr": {
+          "en": "I drink coffee."
+        }
+      },
+      {
+        "text": "Kinō, jimu [[ni]] iki[[mashita]].",
+        "kana": "きのう、ジムにいきました。",
+        "say": "昨日、ジムに行きました。",
+        "tr": {
+          "en": "I went to the gym yesterday."
+        }
+      },
+      {
+        "text": "Asa wa tabe[[masen]].",
+        "kana": "あさはたべません。",
+        "say": "朝は食べません。",
+        "tr": {
+          "en": "In the morning I don't eat."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'I drink coffee.'",
+        "options": [
+          "Kōhī o nomimasu.",
+          "Nomimasu kōhī o.",
+          "Kōhī ni nomimasu."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "Kinō, jimu ni ___.",
+        "options": ["ikimasu", "ikimashita", "ikimasen"],
+        "answer": 1
+      },
+      {
+        "s": "'I don't eat breakfast.' Asagohan o ___.",
+        "options": ["tabemasu", "tabemasen", "tabemashita"],
+        "answer": 1
+      },
+      {
+        "s": "Kafe ___ kōhī o nomimashita.",
+        "options": ["ni", "o", "de"],
+        "answer": 2
+      },
+      {
+        "s": "Roku-ji ___ okimasu.",
+        "options": ["ni", "de", "o"],
+        "answer": 0
+      },
+      {
+        "s": "'I didn't exercise.' Undō o ___.",
+        "options": ["shimasen", "shimashita", "shimasen deshita"],
+        "answer": 2
+      },
+      {
+        "s": "Ashita, eiga o ___.",
+        "options": ["mimasu", "mimashita", "mimasen deshita"],
+        "answer": 0
+      },
+      {
+        "s": "Kuruma ___ ikimasu. (by car)",
+        "options": ["o", "de", "ni"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "毎日なんじに起きますか。",
+    "ろくじに起きます。",
+    "ろくじに起きますか。本当ですか。",
+    "ろくじに目をあけます。",
+    "それから？",
+    "はちじに起きます。",
+    "朝ご飯を食べますか。",
+    "いいえ、食べません。コーヒーを飲みます。",
+    "コーヒーだけですか。",
+    "はい。朝は食べません。",
+    "そのパンは何ですか。",
+    "これは朝ご飯じゃないです。おやつです。",
+    "昨日、ジムに行きましたか。",
+    "はい、行きました。",
+    "ジムで何をしましたか。",
+    "カフェでコーヒーを飲みました。",
+    "運動はしませんでしたか。",
+    "ジムのカフェです。階段をのぼりました。",
+    "明日、何をしますか。",
+    "うちで映画を見ます。",
+    "私は母とデパートに行きます。",
+    "そうですか。僕は行きません。",
+    "リクも行きますよ。車で行きます。",
+    "わかりました。映画は見ません。",
+    "ろくじに起きます。",
+    "コーヒーを飲みます。",
+    "昨日、ジムに行きました。",
+    "朝は食べません。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

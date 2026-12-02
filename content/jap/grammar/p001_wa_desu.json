@@ -1,0 +1,637 @@
+{
+  "code": "P1",
+  "video": "https://youtube.com/shorts/v-QeBJfsFJc",
+  "title": "A wa B desu",
+  "subtitle": "Saying what something is, asking with ka, and saying it isn't",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 1,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku has cooked something black and calls it curry. Four short scenes with the most useful pattern in Japanese: A wa B desu. Then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p001_wa_desu/",
+  "aud_ext": "mp3?v=2612020630",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Saying what something is, asking with ka, and saying it isn't"
+    },
+    "scenes": [
+      {
+        "title": "Karē",
+        "title_en": "The curry",
+        "image_note": "Kitchen table. A bowl of something completely black and shiny. Emi leaning over it with a spoon, suspicious. Riku in an apron, proud.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kore wa [[nan desu ka]].",
+            "kana": "これはなんですか。",
+            "say": "これは何ですか。",
+            "tr": {
+              "en": "What is this?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Karē [[desu]].",
+            "kana": "カレーです。",
+            "tr": {
+              "en": "It's curry."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Karē [[desu ka]]. Kuroi [[desu]] yo.",
+            "kana": "カレーですか。くろいですよ。",
+            "say": "カレーですか。黒いですよ。",
+            "tr": {
+              "en": "Curry? It's black, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tokubetsu na karē [[desu]].",
+            "kana": "とくべつなカレーです。",
+            "say": "特別なカレーです。",
+            "tr": {
+              "en": "It's a special curry."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kore wa karē [[ja nai desu]].",
+            "kana": "これはカレーじゃないです。",
+            "tr": {
+              "en": "This is not curry."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, sūpu [[desu]].",
+            "kana": "じゃ、スープです。",
+            "tr": {
+              "en": "Then it's soup."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Kēki",
+        "title_en": "The cake",
+        "image_note": "Living room. Half a cake on a plate on the low table. Emi pointing at the empty half. Riku pointing at his own stomach.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Sore wa watashi [[no]] kēki [[desu]].",
+            "kana": "それはわたしのケーキです。",
+            "say": "それは私のケーキです。",
+            "tr": {
+              "en": "That is my cake."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kore [[desu ka]].",
+            "kana": "これですか。",
+            "tr": {
+              "en": "This one?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Hai, sore [[desu]].",
+            "kana": "はい、それです。",
+            "tr": {
+              "en": "Yes, that one."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Emi no kēki [[ja nai desu]]. Futari no kēki [[desu]].",
+            "kana": "エミのケーキじゃないです。ふたりのケーキです。",
+            "say": "エミのケーキじゃないです。二人のケーキです。",
+            "tr": {
+              "en": "It isn't Emi's cake. It's our cake, for the two of us."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Futari no kēki [[desu ka]]. Hanbun [[wa]] doko [[desu ka]].",
+            "kana": "ふたりのケーキですか。はんぶんはどこですか。",
+            "say": "二人のケーキですか。半分はどこですか。",
+            "tr": {
+              "en": "Our cake? Where is half of it?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Koko [[desu]].",
+            "kana": "ここです。",
+            "tr": {
+              "en": "Here."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Ano hito",
+        "title_en": "That person",
+        "image_note": "A park. In the distance a very flexible man in a yoga pose on a mat. Emi and Riku on a bench watching him; Riku rubbing his lower back.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ano hito [[wa]] dare [[desu ka]].",
+            "kana": "あのひとはだれですか。",
+            "say": "あの人は誰ですか。",
+            "tr": {
+              "en": "Who is that person?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tanaka-san [[desu]]. Sensei [[desu]].",
+            "kana": "たなかさんです。せんせいです。",
+            "say": "田中さんです。先生です。",
+            "tr": {
+              "en": "That's Mr Tanaka. He's a teacher."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Nan no sensei [[desu ka]].",
+            "kana": "なんのせんせいですか。",
+            "say": "何の先生ですか。",
+            "tr": {
+              "en": "A teacher of what?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Yoga no sensei [[desu]].",
+            "kana": "ヨガのせんせいです。",
+            "say": "ヨガの先生です。",
+            "tr": {
+              "en": "A yoga teacher."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Riku [[wa]] Tanaka-san no seito [[desu ka]].",
+            "kana": "リクはたなかさんのせいとですか。",
+            "say": "リクは田中さんの生徒ですか。",
+            "tr": {
+              "en": "Are you Mr Tanaka's student?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Ikkai dake no seito [[desu]].",
+            "kana": "はい。いっかいだけのせいとです。",
+            "say": "はい。一回だけの生徒です。",
+            "tr": {
+              "en": "Yes. A student of exactly one class."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Getsuyōbi",
+        "title_en": "Monday",
+        "image_note": "Bedroom, morning. Emi dressed for work holding up a wall calendar. Riku still in bed, pulling the duvet back over his head.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ima nan-ji [[desu ka]].",
+            "kana": "いまなんじですか。",
+            "say": "今なんじですか。",
+            "tr": {
+              "en": "What time is it now?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Shichi-ji [[desu]].",
+            "kana": "しちじです。",
+            "tr": {
+              "en": "It's seven o'clock."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kyō [[wa]] getsuyōbi [[desu]] yo.",
+            "kana": "きょうはげつようびですよ。",
+            "say": "今日は月曜日ですよ。",
+            "tr": {
+              "en": "Today is Monday, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Getsuyōbi [[desu ka]]. Nichiyōbi [[ja nai desu ka]].",
+            "kana": "げつようびですか。にちようびじゃないですか。",
+            "say": "月曜日ですか。日曜日じゃないですか。",
+            "tr": {
+              "en": "Monday? Isn't it Sunday?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Nichiyōbi wa kinō [[deshita]].",
+            "kana": "にちようびはきのうでした。",
+            "say": "日曜日は昨日でした。",
+            "tr": {
+              "en": "Sunday was yesterday."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, kyō [[wa]] yasumi [[desu]].",
+            "kana": "じゃ、きょうはやすみです。",
+            "say": "じゃ、今日は休みです。",
+            "tr": {
+              "en": "Then today is a day off."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Karē desu. Where is the word for 'is'?"
+        },
+        "a": {
+          "en": "At the [[end]]: desu. In Japanese the verb always comes last."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: Karē desu. / Karē desu ka. What does ka do?"
+        },
+        "a": {
+          "en": "It makes a [[question]]. Nothing else moves: just add ka."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: Kore wa karē ja nai desu. Which words say 'not'?"
+        },
+        "a": {
+          "en": "[[ja nai]], before desu: ja nai desu = is not."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Riku says Sensei desu, with no word for 'he'. Why?"
+        },
+        "a": {
+          "en": "Japanese [[leaves out]] what is already clear. Wa names the topic once; after that you do not repeat it."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "A [[wa]] B [[desu]] = A is B. Kore [[wa]] karē [[desu]]: this is curry. The verb, desu, comes last.",
+          "[[wa]] marks the topic: what you are talking about. 'As for this, it's curry.' When the topic is clear, leave it out: Karē desu.",
+          "Add [[ka]] to ask: Karē desu [[ka]]. The word order does not change, and question words stay in place: Kore wa [[nan]] desu ka.",
+          "Not: [[ja nai desu]]. Kore wa karē [[ja nai desu]]. You will also hear ja arimasen, which is more formal.",
+          "Past: [[deshita]]. Nichiyōbi wa kinō [[deshita]]: Sunday was yesterday.",
+          "[[no]] joins two nouns, the owner or kind first: watashi [[no]] kēki (my cake), yoga [[no]] sensei (a yoga teacher).",
+          "desu does not change: I am, you are, she is, they are: all desu. The u is almost silent: say 'dess'.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "The pattern",
+          "rows": [
+            ["A [[wa]] B [[desu]].", "A is B."],
+            ["A [[wa]] B [[desu ka]].", "Is A B?"],
+            ["A [[wa]] B [[ja nai desu]].", "A is not B."],
+            ["A [[wa]] B [[deshita]].", "A was B."]
+          ]
+        },
+        {
+          "title": "This, that, where",
+          "rows": [
+            ["[[kore]] · this (near me)", "[[koko]] · here"],
+            ["[[sore]] · that (near you)", "[[soko]] · there"],
+            ["[[are]] · that (over there)", "[[asoko]] · over there"],
+            ["[[dore]] · which one?", "[[doko]] · where?"]
+          ]
+        },
+        {
+          "title": "Question words",
+          "rows": [
+            ["[[nan]] / nani", "what"],
+            ["[[dare]]", "who"],
+            ["[[doko]]", "where"],
+            ["[[nan-ji]]", "what time"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Desu karē.",
+        "right": "Karē [[desu]].",
+        "note": {
+          "en": "desu comes last. Always."
+        }
+      },
+      {
+        "wrong": "Kore wa karē desu ja nai.",
+        "right": "Kore wa karē [[ja nai desu]].",
+        "note": {
+          "en": "ja nai goes before desu."
+        }
+      },
+      {
+        "wrong": "Watashi wa Emi-san desu.",
+        "right": "Watashi wa [[Emi]] desu.",
+        "note": {
+          "en": "-san is for other people. Never add it to your own name."
+        }
+      },
+      {
+        "wrong": "Anata wa sensei desu ka.",
+        "right": "[[Tanaka-san]] wa sensei desu ka.",
+        "note": {
+          "en": "anata (you) sounds blunt. Use the person's name with -san, even when speaking to them."
+        }
+      },
+      {
+        "wrong": "Kore wa nan desu?",
+        "right": "Kore wa nan desu [[ka]].",
+        "note": {
+          "en": "A polite question needs ka. The voice alone is not enough here."
+        }
+      },
+      {
+        "wrong": "Kēki watashi no desu.",
+        "right": "[[Watashi no kēki]] desu.",
+        "note": {
+          "en": "With no, the owner comes first: watashi no kēki."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Statement, question, or 'not'?"
+        },
+        "labels": ["is", "is it?", "is not"],
+        "items": [
+          {
+            "s": "Karē desu.",
+            "answer": 0
+          },
+          {
+            "s": "Karē desu ka.",
+            "answer": 1
+          },
+          {
+            "s": "Karē ja nai desu.",
+            "answer": 2
+          },
+          {
+            "s": "Sensei desu ka.",
+            "answer": 1
+          },
+          {
+            "s": "Yasumi ja nai desu.",
+            "answer": 2
+          },
+          {
+            "s": "Getsuyōbi desu.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Kore ___ karē desu.",
+            "options": ["wa", "ka", "no"],
+            "answer": 0
+          },
+          {
+            "s": "Sore wa watashi ___ kēki desu.",
+            "options": ["wa", "no", "ka"],
+            "answer": 1
+          },
+          {
+            "s": "Ano hito wa dare desu ___.",
+            "options": ["wa", "no", "ka"],
+            "answer": 2
+          },
+          {
+            "s": "Kore wa karē ___.",
+            "options": ["ja nai desu", "desu ja nai", "nai ja desu"],
+            "answer": 0
+          },
+          {
+            "s": "Nichiyōbi wa kinō ___.",
+            "options": ["desu ka", "deshita", "ja nai"],
+            "answer": 1
+          },
+          {
+            "s": "Ima ___ desu ka.",
+            "options": ["dare", "doko", "nan-ji"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Kore ___ nan desu ka.",
+            "answers": ["wa"]
+          },
+          {
+            "s": "Yoga ___ sensei desu.",
+            "answers": ["no"]
+          },
+          {
+            "s": "Karē desu ___.  (Is it curry?)",
+            "answers": ["ka"]
+          },
+          {
+            "s": "Kyō wa getsuyōbi ___.  (Today is Monday.)",
+            "answers": ["desu"]
+          },
+          {
+            "s": "Hanbun wa ___ desu ka.  (Where is half?)",
+            "answers": ["doko"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Desu karē.",
+            "answers": ["Karē desu."]
+          },
+          {
+            "s": "Kore wa karē desu ja nai.",
+            "answers": ["Kore wa karē ja nai desu."]
+          },
+          {
+            "s": "Sensei yoga no desu.",
+            "answers": ["Yoga no sensei desu."]
+          },
+          {
+            "s": "Watashi wa Emi-san desu.",
+            "answers": ["Watashi wa Emi desu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Kore wa [[nan desu ka]].",
+        "kana": "これはなんですか。",
+        "say": "これは何ですか。",
+        "tr": {
+          "en": "What is this?"
+        }
+      },
+      {
+        "text": "Karē [[desu]].",
+        "kana": "カレーです。",
+        "tr": {
+          "en": "It's curry."
+        }
+      },
+      {
+        "text": "Kore wa karē [[ja nai desu]].",
+        "kana": "これはカレーじゃないです。",
+        "tr": {
+          "en": "This is not curry."
+        }
+      },
+      {
+        "text": "Kyō [[wa]] getsuyōbi [[desu]].",
+        "kana": "きょうはげつようびです。",
+        "say": "今日は月曜日です。",
+        "tr": {
+          "en": "Today is Monday."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "Kore ___ karē desu.",
+        "options": ["wa", "no", "ka"],
+        "answer": 0
+      },
+      {
+        "s": "'Is it curry?'",
+        "options": ["Karē desu.", "Karē desu ka.", "Ka karē desu."],
+        "answer": 1
+      },
+      {
+        "s": "'This is not curry.'",
+        "options": [
+          "Kore wa karē ja nai desu.",
+          "Kore wa karē desu ja nai.",
+          "Kore wa ja nai karē desu."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'my cake'",
+        "options": ["kēki no watashi", "watashi no kēki", "watashi wa kēki"],
+        "answer": 1
+      },
+      {
+        "s": "Ano hito wa ___ desu ka. (who)",
+        "options": ["doko", "nan", "dare"],
+        "answer": 2
+      },
+      {
+        "s": "'Sunday was yesterday.' Nichiyōbi wa kinō ___.",
+        "options": ["desu", "deshita", "desu ka"],
+        "answer": 1
+      },
+      {
+        "s": "Where does desu go?",
+        "options": ["first", "after wa", "last"],
+        "answer": 2
+      },
+      {
+        "s": "Your name is Emi. You say:",
+        "options": ["Emi-san desu.", "Emi desu.", "Anata wa Emi desu."],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "これは何ですか。",
+    "カレーです。",
+    "カレーですか。黒いですよ。",
+    "特別なカレーです。",
+    "これはカレーじゃないです。",
+    "じゃ、スープです。",
+    "それは私のケーキです。",
+    "これですか。",
+    "はい、それです。",
+    "エミのケーキじゃないです。二人のケーキです。",
+    "二人のケーキですか。半分はどこですか。",
+    "ここです。",
+    "あの人は誰ですか。",
+    "田中さんです。先生です。",
+    "何の先生ですか。",
+    "ヨガの先生です。",
+    "リクは田中さんの生徒ですか。",
+    "はい。一回だけの生徒です。",
+    "今なんじですか。",
+    "しちじです。",
+    "今日は月曜日ですよ。",
+    "月曜日ですか。日曜日じゃないですか。",
+    "日曜日は昨日でした。",
+    "じゃ、今日は休みです。",
+    "カレーです。",
+    "今日は月曜日です。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E"
+  ]
+}

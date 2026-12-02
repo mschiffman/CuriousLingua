@@ -49,6 +49,7 @@ button:disabled{opacity:.55;cursor:default}
 .ln.Emma .who{color:var(--emma)} .ln.Lucas .who{color:var(--lucas)}
 .ln.Emma{border-left:3px solid var(--emma)} .ln.Lucas{border-left:3px solid var(--lucas)}
 .ln .tr{display:block;color:var(--mut);font-size:14px}
+.ln .kana,.spk .kana{display:block;color:var(--mut);font-size:15px}
 .t{white-space:nowrap;background:var(--hl);border-radius:4px;padding:0 3px;font-weight:650}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 label.chk{font-size:14px;color:var(--mut);display:flex;align-items:center;gap:6px}
@@ -139,7 +140,10 @@ const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[
 const mark=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<span class="t">$1</span>');
 const plain=s=>s.replace(/\[\[|\]\]/g,"");
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
-const norm=s=>s.toLowerCase().replace(/[‘’]/g,"'").replace(/[.?!,]/g,"").replace(/\s+/g," ").trim();
+const MACRON={"ā":"a","ī":"i","ū":"u","ē":"e","ō":"o"};   // typed romaji: "toukyou" is not asked for, but "tokyo" for "tōkyō" is accepted
+const norm=s=>{s=s.toLowerCase().replace(/[‘’]/g,"'").replace(/[.?!,]/g,"").replace(/\s+/g," ").trim();return L.speech=="ja-JP"?s.replace(/[āīūēō]/g,c=>MACRON[c]).replace(/-/g,""):s};
+const ROLE={Emi:"Emma",Riku:"Lucas"};   // the Japanese names take the colours and the device-voice pitch of Emma and Lucas
+const heard=l=>typeof l=="string"?plain(l):l.say||l.kana||plain(l.text);   // what the voice reads: a Japanese line is read from its script, not its romaji
 const lc=()=>LANG!="en"?' class="my"':"";
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
 
@@ -147,7 +151,7 @@ function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className
 let curA=null,curDone=null;
 function stopSound(){if(curA){curA.pause();curA=null}try{speechSynthesis.cancel()}catch(e){}if(curDone){const d=curDone;curDone=null;d()}}
 function voice(text,who,fin){const ms=900+text.length*75;
-  try{if(!("speechSynthesis" in window))throw 0;const x=new SpeechSynthesisUtterance(text);x.lang=L.speech||"en-US";x.rate=.88;x.pitch=who=="Lucas"?.8:who=="Emma"?1.25:1;
+  try{if(!("speechSynthesis" in window))throw 0;const x=new SpeechSynthesisUtterance(text);x.lang=L.speech||"en-US";x.rate=.88;who=ROLE[who]||who;x.pitch=who=="Lucas"?.8:who=="Emma"?1.25:1;
     const t0=Date.now(),soft=()=>{const e=Date.now()-t0;e<ms*.4?setTimeout(fin,ms-e):fin()};x.onend=soft;x.onerror=soft;speechSynthesis.speak(x);setTimeout(fin,ms*2+1500)}catch(e){setTimeout(fin,ms)}}
 const RECORDED=()=>!!window.GAME_CLIPS||!/pending/.test(CLIPS.ext);
 function say(key,text,who){return new Promise(res=>{stopSound();let done=false;const fin=()=>{if(!done){done=true;if(curDone===fin)curDone=null;res()}};curDone=fin;
@@ -165,28 +169,29 @@ function scenes(root){const sec=el("section");sec.innerHTML=`<h2><span class="n"
   const bPlay=el("button","pri"),bAll=el("button",null,`<span${lc()}>${u("all")}</span>`);
   const hasTr=L.scenes.some(s=>s.lines.some(l=>l.tr&&l.tr[LANG]));
   const chk=el("label","chk",`<input type="checkbox"><span${lc()}>${u("tr")}</span>`);
+  const hasKana=L.scenes.some(s=>s.lines.some(l=>l.kana)),chkK=el("label","chk",`<input type="checkbox"><span lang="ja">かな</span>`);   // Japanese: the line in kana under the romaji, off until asked for
   let si=0,cur=-1,tok=0,playing=false;
   function setBtn(){bPlay.innerHTML=`<span${lc()}>${playing?"❚❚ "+u("pause"):"▶ "+u("play")}</span>`}
   function load(i){tok++;stopSound();playing=false;si=i;cur=-1;const s=L.scenes[i];
     [...tabs.children].forEach((b,j)=>b.classList.toggle("on",j==i));
     const im=IMG["s"+(i+1)];
     stage.innerHTML=im?`<img alt="" src="${im}">`:`<div class="ph"><b>${esc(s.title)}</b><span${lc()}>${u("image")}</span></div>`;
-    lines.innerHTML="";s.lines.forEach((l,j)=>{const d=el("div","ln "+l.who,`<span class="who">${l.who}</span>${mark(l.text)}`+
+    lines.innerHTML="";s.lines.forEach((l,j)=>{const d=el("div","ln "+(ROLE[l.who]||l.who),`<span class="who">${l.who}</span>${mark(l.text)}`+(l.kana?`<span class="kana" lang="ja" hidden>${esc(l.kana)}</span>`:"")+
       (l.tr&&l.tr[LANG]?`<span class="tr my" hidden>${esc(l.tr[LANG])}</span>`:""));
-      d.onclick=()=>{tok++;playing=false;setBtn();hi(j);say(`s${i+1}_${String(j+1).padStart(2,"0")}`,plain(l.text),l.who)};lines.append(d)});
+      d.onclick=()=>{tok++;playing=false;setBtn();hi(j);say(`s${i+1}_${String(j+1).padStart(2,"0")}`,heard(l),l.who)};lines.append(d)});
     showTr();setBtn()}
   function hi(j){cur=j;[...lines.children].forEach((d,k)=>{if(k<=j)d.classList.add("show");d.classList.toggle("cur",k==j)});
     lines.children[j].scrollIntoView({block:"nearest",behavior:"smooth"})}
-  function showTr(){const on=chk.querySelector("input").checked;lines.querySelectorAll(".tr").forEach(x=>x.hidden=!on)}
+  function showTr(){const on=chk.querySelector("input").checked;lines.querySelectorAll(".tr").forEach(x=>x.hidden=!on);const k=chkK.querySelector("input").checked;lines.querySelectorAll(".kana").forEach(x=>x.hidden=!k)}
   async function play(){const s=L.scenes[si],my=++tok;playing=true;setBtn();
     for(let j=cur+1>=s.lines.length?0:cur+1;j<s.lines.length;j++){if(j==0)[...lines.children].forEach(d=>d.classList.remove("show","cur"));
-      hi(j);await say(`s${si+1}_${String(j+1).padStart(2,"0")}`,plain(s.lines[j].text),s.lines[j].who);if(tok!=my)return;await wait(350);if(tok!=my)return}
+      hi(j);await say(`s${si+1}_${String(j+1).padStart(2,"0")}`,heard(s.lines[j]),s.lines[j].who);if(tok!=my)return;await wait(350);if(tok!=my)return}
     playing=false;setBtn()}
   L.scenes.forEach((s,i)=>{const b=el("button",null,`${i+1}. ${esc(s.title)}`);b.onclick=()=>load(i);tabs.append(b)});
   bPlay.onclick=()=>{if(playing){tok++;stopSound();playing=false;setBtn()}else play()};
   bAll.onclick=()=>{[...lines.children].forEach(d=>d.classList.add("show"))};
-  chk.querySelector("input").onchange=showTr;
-  row.append(bPlay,bAll);if(hasTr)row.append(chk);
+  chk.querySelector("input").onchange=showTr;chkK.querySelector("input").onchange=showTr;
+  row.append(bPlay,bAll);if(hasTr)row.append(chk);if(hasKana)row.append(chkK);
   sec.append(tabs,stage,lines,row,el("p","hint"+(LANG!="en"?" my":""),u("tap")+(RECORDED()?"":" "+u("noaudio"))));
   root.append(sec);load(0)}
 
@@ -222,7 +227,8 @@ function practice(root){const sec=el("section",null,`<h2><span class="n">5</span
   L.practice.forEach(p=>{sec.append(el("h3",LANG!="en"?"my":"",mark(p.prompt?t(p.prompt):u(p.type))));const box=el("div");
     if(p.type=="choose"||p.type=="hear")pick(box,p.items);else if(p.type=="sort")pick(box,p.items,p.labels);else typed(box,p.items,p.type=="fix");sec.append(box)});root.append(sec)}
 function speak(root){const sec=el("section",null,`<h2><span class="n">6</span><span${lc()}>${u("speak")}</span></h2><p class="hint${LANG!="en"?" my":""}">${u("speakhint")}</p>`);
-  L.speak.forEach((s,i)=>{const d=el("div","spk",`<button aria-label="play">▶</button><span>${mark(s)}</span>`);d.querySelector("button").onclick=()=>say("p_"+String(i+1).padStart(2,"0"),plain(s));sec.append(d)});root.append(sec)}
+  L.speak.forEach((s,i)=>{const o=typeof s=="string"?{text:s}:s;   // a Japanese line: {text: romaji, kana, say, tr}
+    const d=el("div","spk",`<button aria-label="play">▶</button><span>${mark(o.text)}${o.kana?`<span class="kana" lang="ja">${esc(o.kana)}</span>`:""}${o.tr?`<span class="kana">${esc(t(o.tr))}</span>`:""}</span>`);d.querySelector("button").onclick=()=>say("p_"+String(i+1).padStart(2,"0"),heard(s));sec.append(d)});root.append(sec)}
 function quiz(root){const sec=el("section",null,`<h2><span class="n">7</span><span${lc()}>${u("quiz")}</span></h2>`);const box=el("div"),sc=el("p","score");let good=0,done=0;
   const show=()=>sc.innerHTML=`<span${lc()}>${u("score")}</span>: ${good} / ${L.quiz.length}`+(done==L.quiz.length?(good==L.quiz.length?" 🎉":""):"");
   const again=el("button",null,`<span${lc()}>${u("again")}</span>`);again.onclick=()=>{good=done=0;box.innerHTML="";pick(box,L.quiz,null,g=>{done++;if(g)good++;show()});show()};
