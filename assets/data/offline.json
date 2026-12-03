@@ -116,8 +116,8 @@
   "v": "2c593380ed"
  },
  "eng/fundamentals/dates_date": {
-  "bytes": 1425671,
-  "v": "4e8fdb6edc"
+  "bytes": 1426466,
+  "v": "7465d4901f"
  },
  "eng/fundamentals/dates_days": {
   "bytes": 1421475,
@@ -128,12 +128,12 @@
   "v": "adf8c29a03"
  },
  "eng/fundamentals/numbers_0_20": {
-  "bytes": 1231073,
-  "v": "b801defaf8"
+  "bytes": 1231876,
+  "v": "73cad3e761"
  },
  "eng/fundamentals/numbers_100_1000": {
-  "bytes": 1376929,
-  "v": "cfd708bb52"
+  "bytes": 1377724,
+  "v": "cefa84d9e7"
  },
  "eng/fundamentals/numbers_21_100": {
   "bytes": 1420097,
@@ -282,6 +282,18 @@
  "eng/listening/on_the_table": {
   "bytes": 1999647,
   "v": "e64b384be0"
+ },
+ "eng/pronunciation/endings_ed": {
+  "bytes": 1487446,
+  "v": "f0798673af"
+ },
+ "eng/pronunciation/endings_s": {
+  "bytes": 1496195,
+  "v": "4378411fe3"
+ },
+ "eng/pronunciation/final_sounds": {
+  "bytes": 1382198,
+  "v": "0a2e00e406"
  },
  "eng/pronunciation/first_sounds": {
   "bytes": 1244861,
