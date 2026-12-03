@@ -1,0 +1,182 @@
+{
+  "code": "L11",
+  "video": "https://youtube.com/shorts/Kccdzfp1Z-s",
+  "title": "The Shopping List",
+  "subtitle": "Lucas is at the supermarket. The list is at home.",
+  "level": "a2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "review": "Script, notes and questions written by Claude for CEFR A2: check them. Listening for numbers and quantities. Short sentences, present, past simple and going to. No Burmese.",
+  "intro": "Lucas phones from the supermarket: the shopping list is still on the fridge. Emma tells him what to buy. Listen for the numbers. Four short scenes, about 1 minute 30.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/shopping_list/",
+  "aud_ext": "mp3?v=2612031336",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Call",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Emma, I'm at the supermarket. What do we need?"
+        },
+        {
+          "who": "E",
+          "text": "Didn't you take the list?"
+        },
+        {
+          "who": "L",
+          "text": "The list is on the fridge. I can see it in my head."
+        },
+        {
+          "who": "E",
+          "text": "Then read it to me.",
+          "note": "Emma is joking: he can't read a list he doesn't have."
+        },
+        {
+          "who": "L",
+          "text": "Very funny. What do we need?"
+        },
+        {
+          "who": "E",
+          "text": "Six eggs, two bottles of milk and a kilo of rice."
+        }
+      ]
+    },
+    {
+      "title": "How Many?",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Six eggs. They only have boxes of twelve."
+        },
+        {
+          "who": "E",
+          "text": "Then buy twelve. And we need tomatoes. Four or five."
+        },
+        {
+          "who": "L",
+          "text": "Forty-five tomatoes?"
+        },
+        {
+          "who": "E",
+          "text": "Four or five, Lucas. Not forty-five."
+        },
+        {
+          "who": "L",
+          "text": "Good. I only have one bag."
+        },
+        {
+          "who": "E",
+          "text": "And some bread. One loaf, the brown one.",
+          "note": "a loaf = one whole bread."
+        }
+      ]
+    },
+    {
+      "title": "Something Extra",
+      "lines": [
+        {
+          "who": "E",
+          "text": "What's that noise?"
+        },
+        {
+          "who": "L",
+          "text": "Nothing. I'm putting something in the basket."
+        },
+        {
+          "who": "E",
+          "text": "What are you putting in the basket?"
+        },
+        {
+          "who": "L",
+          "text": "Chocolate. It's cheaper today. Three bars for two dollars."
+        },
+        {
+          "who": "E",
+          "text": "Chocolate isn't on the list."
+        },
+        {
+          "who": "L",
+          "text": "You can't see the list. It's on the fridge."
+        }
+      ]
+    },
+    {
+      "title": "At Home",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Let's see. Eggs, milk, tomatoes, bread, chocolate. Where's the rice?"
+        },
+        {
+          "who": "L",
+          "text": "The rice?"
+        },
+        {
+          "who": "E",
+          "text": "A kilo of rice. It was the third thing I said."
+        },
+        {
+          "who": "L",
+          "text": "I remembered the chocolate."
+        },
+        {
+          "who": "E",
+          "text": "The chocolate wasn't on the list."
+        },
+        {
+          "who": "L",
+          "text": "That's why I had to remember it."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Listen to the difference: four or five (two numbers) and forty-five (one number, 45).",
+    "a kilo of rice, a bottle of milk, a box of eggs, a loaf of bread, a bar of chocolate: English counts food by its container or shape."
+  ],
+  "questions": [
+    {
+      "q": "Where is the shopping list?",
+      "options": ["In Lucas's pocket", "On the fridge", "In the car"],
+      "answer": 1,
+      "why": "“The list is on the fridge. I can see it in my head.”"
+    },
+    {
+      "q": "How many eggs does Lucas buy?",
+      "options": ["Six", "Ten", "Twelve"],
+      "answer": 2,
+      "why": "“They only have boxes of twelve.” “Then buy twelve.”"
+    },
+    {
+      "q": "How many tomatoes does Emma want?",
+      "options": ["Four or five", "Fourteen", "Forty-five"],
+      "answer": 0,
+      "why": "“Four or five, Lucas. Not forty-five.”"
+    },
+    {
+      "q": "How much are three bars of chocolate?",
+      "options": ["Two dollars", "Three dollars", "Five dollars"],
+      "answer": 0,
+      "why": "“Three bars for two dollars.”"
+    },
+    {
+      "q": "What does Lucas forget to buy?",
+      "options": ["The bread", "The milk", "The rice"],
+      "answer": 2,
+      "why": "“Where's the rice?”"
+    }
+  ]
+}

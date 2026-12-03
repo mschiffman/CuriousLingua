@@ -1,0 +1,190 @@
+{
+  "code": "L12",
+  "video": "https://youtube.com/shorts/4yLwpXjYSa4",
+  "title": "Where Are My Keys?",
+  "subtitle": "Lucas is late, and his keys are not where he put them.",
+  "level": "a2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "review": "Script, notes and questions written by Claude for CEFR A2: check them. Listening for places in the home. Short sentences, present, past simple and going to. No Burmese.",
+  "intro": "Lucas can't find his keys. Emma helps him look: next to the door, under the sofa, in the kitchen. Listen for the places. Four short scenes, about 1 minute 30.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/keys/",
+  "aud_ext": "mp3?v=2612031339",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "Late",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Emma, where are my keys?"
+        },
+        {
+          "who": "E",
+          "text": "Where did you put them last night?"
+        },
+        {
+          "who": "L",
+          "text": "On the table next to the door. I always put them there."
+        },
+        {
+          "who": "E",
+          "text": "They aren't there. I looked this morning."
+        },
+        {
+          "who": "L",
+          "text": "Then somebody moved them."
+        },
+        {
+          "who": "E",
+          "text": "There are two of us, Lucas. And it wasn't me."
+        }
+      ]
+    },
+    {
+      "title": "In the Living Room",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Look under the sofa."
+        },
+        {
+          "who": "L",
+          "text": "Under the sofa there's a sock, a pen and a very old biscuit."
+        },
+        {
+          "who": "E",
+          "text": "Any keys?",
+          "note": "Any keys? = Are there any keys?"
+        },
+        {
+          "who": "L",
+          "text": "No keys. But the remote control is here."
+        },
+        {
+          "who": "E",
+          "text": "Good. We lost that in March."
+        },
+        {
+          "who": "L",
+          "text": "I think the biscuit is from March too."
+        }
+      ]
+    },
+    {
+      "title": "In the Kitchen",
+      "lines": [
+        {
+          "who": "E",
+          "text": "What did you do when you came home?"
+        },
+        {
+          "who": "L",
+          "text": "I opened the door, I took off my shoes, and I went to the kitchen."
+        },
+        {
+          "who": "E",
+          "text": "And in the kitchen?"
+        },
+        {
+          "who": "L",
+          "text": "I was hungry. I opened the fridge and took the cheese."
+        },
+        {
+          "who": "E",
+          "text": "Then look in the fridge."
+        },
+        {
+          "who": "L",
+          "text": "Nobody puts keys in the fridge, Emma."
+        }
+      ]
+    },
+    {
+      "title": "Found",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Well?",
+          "note": "Well? = So? Tell me."
+        },
+        {
+          "who": "L",
+          "text": "They're in the fridge. On the top shelf, between the milk and the butter."
+        },
+        {
+          "who": "E",
+          "text": "Nobody puts keys in the fridge, Lucas."
+        },
+        {
+          "who": "L",
+          "text": "They're very cold."
+        },
+        {
+          "who": "E",
+          "text": "And where is the cheese?"
+        },
+        {
+          "who": "L",
+          "text": "On the table next to the door."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Place words in this lesson: on, under, in, next to, between.",
+    "took off my shoes: take off is the opposite of put on."
+  ],
+  "questions": [
+    {
+      "q": "Where does Lucas always put his keys?",
+      "options": [
+        "On the table next to the door",
+        "In his jacket",
+        "On the sofa"
+      ],
+      "answer": 0,
+      "why": "“On the table next to the door. I always put them there.”"
+    },
+    {
+      "q": "What is under the sofa?",
+      "options": ["The keys", "A sock, a pen and a biscuit", "The cheese"],
+      "answer": 1,
+      "why": "“Under the sofa there's a sock, a pen and a very old biscuit.”"
+    },
+    {
+      "q": "When did they lose the remote control?",
+      "options": ["Last night", "In March", "This morning"],
+      "answer": 1,
+      "why": "“We lost that in March.”"
+    },
+    {
+      "q": "What did Lucas take from the fridge last night?",
+      "options": ["The milk", "The butter", "The cheese"],
+      "answer": 2,
+      "why": "“I opened the fridge and took the cheese.”"
+    },
+    {
+      "q": "Where are the keys?",
+      "options": [
+        "Between the milk and the butter",
+        "Under the sofa",
+        "Next to the door"
+      ],
+      "answer": 0,
+      "why": "“On the top shelf, between the milk and the butter.”"
+    }
+  ]
+}

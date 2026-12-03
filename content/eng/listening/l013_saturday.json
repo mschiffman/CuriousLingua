@@ -1,0 +1,187 @@
+{
+  "code": "L13",
+  "video": "https://youtube.com/shorts/Aa0jKL_d7w4",
+  "title": "Lunch on Saturday",
+  "subtitle": "Emma's mother is coming. Lucas hears about it for the second time.",
+  "level": "a2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "review": "Script, notes and questions written by Claude for CEFR A2: check them. Listening for days and times. Short sentences, present, past simple and going to. No Burmese.",
+  "intro": "Emma's mother is coming for lunch on Saturday, and there is a lot to do before she arrives. Listen for the days and the times. Four short scenes, about 1 minute 30.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/saturday/",
+  "aud_ext": "mp3?v=2612031340",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Plan",
+      "lines": [
+        {
+          "who": "E",
+          "text": "What are we doing on Saturday?"
+        },
+        {
+          "who": "L",
+          "text": "Nothing. Saturday is my day for nothing."
+        },
+        {
+          "who": "E",
+          "text": "My mother is coming for lunch."
+        },
+        {
+          "who": "L",
+          "text": "This Saturday? What time?"
+        },
+        {
+          "who": "E",
+          "text": "At half past twelve. I told you on Monday."
+        },
+        {
+          "who": "L",
+          "text": "On Monday I wasn't listening."
+        }
+      ]
+    },
+    {
+      "title": "The Morning",
+      "lines": [
+        {
+          "who": "E",
+          "text": "On Saturday morning we're going to clean the house."
+        },
+        {
+          "who": "L",
+          "text": "What time does the morning start?"
+        },
+        {
+          "who": "E",
+          "text": "At eight o'clock."
+        },
+        {
+          "who": "L",
+          "text": "Eight? On a Saturday? Let's say nine.",
+          "note": "Let's say nine = I suggest nine."
+        },
+        {
+          "who": "E",
+          "text": "Half past eight. And you're doing the bathroom."
+        },
+        {
+          "who": "L",
+          "text": "Can I do the bathroom on Sunday?"
+        }
+      ]
+    },
+    {
+      "title": "The Food",
+      "lines": [
+        {
+          "who": "L",
+          "text": "What are we cooking?"
+        },
+        {
+          "who": "E",
+          "text": "You're cooking. Chicken with rice. She loves your chicken."
+        },
+        {
+          "who": "L",
+          "text": "Last time she said it was dry."
+        },
+        {
+          "who": "E",
+          "text": "So cook it for forty minutes, not fifty."
+        },
+        {
+          "who": "L",
+          "text": "And who's buying the chicken?"
+        },
+        {
+          "who": "E",
+          "text": "You are. The market closes at six on Friday."
+        }
+      ]
+    },
+    {
+      "title": "Saturday",
+      "lines": [
+        {
+          "who": "E",
+          "text": "It's twenty past twelve, and she's here. Is the chicken ready?"
+        },
+        {
+          "who": "L",
+          "text": "The chicken is perfect. Forty minutes."
+        },
+        {
+          "who": "E",
+          "text": "And the bathroom?"
+        },
+        {
+          "who": "L",
+          "text": "Clean. I started at half past eight."
+        },
+        {
+          "who": "E",
+          "text": "Lucas, I'm surprised. Well done.",
+          "note": "Well done = You did a good job."
+        },
+        {
+          "who": "L",
+          "text": "Thank you. Don't open the bedroom door."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "half past twelve = 12:30. half past eight = 8:30. twenty past twelve = 12:20.",
+    "on Saturday, on Monday, on Friday: on with days. at eight o'clock, at six: at with times.",
+    "we're going to clean, you're doing the bathroom, my mother is coming: three ways to talk about a plan."
+  ],
+  "questions": [
+    {
+      "q": "Who is coming for lunch on Saturday?",
+      "options": ["Lucas's mother", "Emma's mother", "Emma's sister"],
+      "answer": 1,
+      "why": "“My mother is coming for lunch.”"
+    },
+    {
+      "q": "What time is she coming?",
+      "options": [
+        "At half past twelve",
+        "At twelve o'clock",
+        "At half past one"
+      ],
+      "answer": 0,
+      "why": "“At half past twelve. I told you on Monday.”"
+    },
+    {
+      "q": "What time do they start cleaning?",
+      "options": ["At eight o'clock", "At half past eight", "At nine o'clock"],
+      "answer": 1,
+      "why": "“Half past eight. And you're doing the bathroom.”"
+    },
+    {
+      "q": "How long does Lucas cook the chicken?",
+      "options": ["Forty minutes", "Fifty minutes", "Twenty minutes"],
+      "answer": 0,
+      "why": "“So cook it for forty minutes, not fifty.”"
+    },
+    {
+      "q": "When does the market close on Friday?",
+      "options": ["At five", "At eight", "At six"],
+      "answer": 2,
+      "why": "“The market closes at six on Friday.”"
+    }
+  ]
+}
