@@ -2565,6 +2565,21 @@
   "quiz": false
  },
  {
+  "id": "eng/reading/asteroid",
+  "url": "eng/reading/asteroid.html",
+  "course": "eng",
+  "strand": "reading",
+  "level": "b2",
+  "level_provisional": false,
+  "topic": "Science and nature",
+  "type": "text",
+  "title": "The Asteroid That Changed the Earth",
+  "clips": 38,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/reading/boy_wolf",
   "url": "eng/reading/boy_wolf.html",
   "course": "eng",
@@ -3070,6 +3085,21 @@
   "type": "dialogue",
   "title": "Clean Up, Please",
   "clips": 21,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
+  "id": "eng/listening/l001_asteroid",
+  "url": "eng/listening/l001_asteroid.html",
+  "course": "eng",
+  "strand": "listening",
+  "level": "b2",
+  "level_provisional": false,
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "title": "The Asteroid: Emma Has Read the Article",
+  "clips": 32,
   "images": 0,
   "audio": "wired",
   "quiz": true

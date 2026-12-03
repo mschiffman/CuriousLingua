@@ -1,0 +1,76 @@
+{
+ "title": "The asteroid: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "asteroid",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "The",
+     "answer": "atmosphere",
+     "after": "at the party was warm and friendly."
+    },
+    {
+     "before": "Rubbing your hands together makes",
+     "answer": "friction",
+     "after": ", and that warms them."
+    },
+    {
+     "before": "From the top of the volcano you can look down into the",
+     "answer": "crater",
+     "after": "."
+    },
+    {
+     "before": "After the storm, the streets were full of",
+     "answer": "debris",
+     "after": ": broken glass, branches and roof tiles."
+    },
+    {
+     "before": "The chimney had not been cleaned for years and was black with",
+     "answer": "soot",
+     "after": "."
+    },
+    {
+     "before": "Whales and bats are",
+     "answer": "mammals",
+     "after": ", not fish or birds."
+    },
+    {
+     "before": "A drop of water",
+     "answer": "vaporises",
+     "after": "the moment it touches the hot pan."
+    },
+    {
+     "before": "The ball came",
+     "answer": "hurtling",
+     "after": "towards the window."
+    },
+    {
+     "before": "The new stadium is",
+     "answer": "colossal",
+     "after": ": it holds a hundred thousand people."
+    },
+    {
+     "before": "The desert is a",
+     "answer": "hostile",
+     "after": "place for most plants."
+    },
+    {
+     "before": "The flood was",
+     "answer": "devastating",
+     "after": "for the village: half the houses were lost."
+    },
+    {
+     "before": "Without help, the panda is in danger of",
+     "answer": "extinction",
+     "after": "."
+    }
+   ]
+  }
+ ]
+}

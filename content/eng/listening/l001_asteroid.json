@@ -1,0 +1,241 @@
+{
+ "code": "L1",
+ "title": "The Asteroid: Emma Has Read the Article",
+ "subtitle": "Emma explains the end of the dinosaurs. Lucas has opinions.",
+ "level": "b2",
+ "topic": "Listen and answer",
+ "type": "dialogue",
+ "related": [
+  "eng/reading/asteroid"
+ ],
+ "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/asteroid (asteroid, hurtling, vaporised, crater, tsunamis, soot, impact winter, herbivores, carnivores, died out, hostile, mammals). No Burmese. Not recorded yet: record_scenes.bat, four scenes. No video line yet.",
+ "intro": "Emma has read about the asteroid that ended the age of the dinosaurs, and tells Lucas, who has not read it and has a comment on everything. Four short scenes, about two and a half minutes. It goes with the reading text “The Asteroid That Changed the Earth” and brings its words back in conversation.",
+ "start_hidden": true,
+ "steps": [
+  "Listen a first time without reading the dialogue, and try to answer the questions.",
+  "Then listen a second time with the text in front of you."
+ ],
+ "aud_dir": "eng/listening/asteroid/",
+ "aud_ext": "mp3?v=2612030528",
+ "speakers": {
+  "E": "Emma",
+  "L": "Lucas"
+ },
+ "voice": {
+  "E": "MOAe6Ugu3k7GT4qGvdi6",
+  "L": "ZBsd5OXB9HVuWJ69YkCI"
+ },
+ "sections": [
+  {
+   "title": "The Article",
+   "lines": [
+    {
+     "who": "E",
+     "text": "Lucas, did you know that an asteroid the size of a mountain hit the Earth 66 million years ago?"
+    },
+    {
+     "who": "L",
+     "text": "Everybody knows that. It wiped out the dinosaurs.",
+     "note": "wipe out = destroy completely. The article says it too: wipe out millions of years of evolution."
+    },
+    {
+     "who": "E",
+     "text": "It was hurtling through space at 72,000 kilometres an hour."
+    },
+    {
+     "who": "L",
+     "text": "And nobody saw it coming?"
+    },
+    {
+     "who": "E",
+     "text": "Who? The dinosaurs?"
+    },
+    {
+     "who": "L",
+     "text": "Fair point. They weren't great at astronomy.",
+     "note": "Fair point = you are right, I had not thought of that."
+    },
+    {
+     "who": "E",
+     "text": "It struck what is now the Yucatán Peninsula, in Mexico."
+    },
+    {
+     "who": "L",
+     "text": "Of all the places to land. Lovely beaches.",
+     "note": "Of all the places = there were so many other places, and it chose this one."
+    }
+   ]
+  },
+  {
+   "title": "The Impact",
+   "lines": [
+    {
+     "who": "E",
+     "text": "At the moment of the collision, the asteroid vaporised. It turned into gas."
+    },
+    {
+     "who": "L",
+     "text": "The whole mountain? Just like that?"
+    },
+    {
+     "who": "E",
+     "text": "Just like that. It left a crater about 200 kilometres wide."
+    },
+    {
+     "who": "L",
+     "text": "I can't even picture that."
+    },
+    {
+     "who": "E",
+     "text": "And the sea rose into giant tsunamis that crossed the oceans."
+    },
+    {
+     "who": "L",
+     "text": "So that was the end of the dinosaurs."
+    },
+    {
+     "who": "E",
+     "text": "Of some of them. But the impact wasn't the worst part."
+    },
+    {
+     "who": "L",
+     "text": "There's a worse part than a vaporised mountain?"
+    }
+   ]
+  },
+  {
+   "title": "The Impact Winter",
+   "lines": [
+    {
+     "who": "E",
+     "text": "Dust and soot filled the sky and blocked out the sunlight for years. Scientists call it the impact winter."
+    },
+    {
+     "who": "L",
+     "text": "Years without sun. Like February, but longer."
+    },
+    {
+     "who": "E",
+     "text": "Without light, the plants died. Without plants, the herbivores disappeared."
+    },
+    {
+     "who": "L",
+     "text": "And without herbivores, the carnivores had nothing to eat."
+    },
+    {
+     "who": "E",
+     "text": "Exactly. About three-quarters of all species died out.",
+     "note": "die out = disappear completely. Past: died out."
+    },
+    {
+     "who": "L",
+     "text": "I miss one lunch and I become hostile. Imagine years."
+    },
+    {
+     "who": "E",
+     "text": "You'd have been the first to go.",
+     "note": "You'd have been = you would have been: about a past that did not happen."
+    },
+    {
+     "who": "L",
+     "text": "I'd have gone with dignity. Eventually."
+    }
+   ]
+  },
+  {
+   "title": "The Survivors",
+   "lines": [
+    {
+     "who": "E",
+     "text": "But some animals survived. Small mammals, insects, and a few little dinosaurs with feathers."
+    },
+    {
+     "who": "L",
+     "text": "Dinosaurs survived? Where are they now?"
+    },
+    {
+     "who": "E",
+     "text": "On our balcony. We call them birds."
+    },
+    {
+     "who": "L",
+     "text": "The pigeon is a dinosaur?"
+    },
+    {
+     "who": "E",
+     "text": "A very small one. And the mammals took over the empty world. Without that asteroid, we wouldn't be here.",
+     "note": "take over = take the place and the power of the ones who were there before."
+    },
+    {
+     "who": "L",
+     "text": "So I should thank it."
+    },
+    {
+     "who": "E",
+     "text": "You could say that."
+    },
+    {
+     "who": "L",
+     "text": "Thank you, asteroid. And I'm sorry about the pigeon. I've been rude to it for years."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "72,000 is said “seventy-two thousand”; 66 million years ago, “sixty-six million years ago”.",
+  "three-quarters = 75%: three parts out of four.",
+  "Yucatán is said “yoo-kuh-TAN” in English."
+ ],
+ "questions": [
+  {
+   "q": "How fast was the asteroid travelling?",
+   "options": [
+    "7,200 kilometres an hour",
+    "72,000 kilometres an hour",
+    "720,000 kilometres an hour"
+   ],
+   "answer": 1,
+   "why": "“It was hurtling through space at 72,000 kilometres an hour.”"
+  },
+  {
+   "q": "What happened to the asteroid when it hit the Earth?",
+   "options": [
+    "It broke into pieces",
+    "It sank into the sea",
+    "It turned into gas"
+   ],
+   "answer": 2,
+   "why": "“At the moment of the collision, the asteroid vaporised. It turned into gas.”"
+  },
+  {
+   "q": "What does Emma say was worse than the impact?",
+   "options": [
+    "The years without sunlight",
+    "The tsunamis",
+    "The crater"
+   ],
+   "answer": 0,
+   "why": "“Dust and soot filled the sky and blocked out the sunlight for years. Scientists call it the impact winter.”"
+  },
+  {
+   "q": "Why did the carnivores die?",
+   "options": [
+    "They drowned",
+    "There were no herbivores left to eat",
+    "It was too hot"
+   ],
+   "answer": 1,
+   "why": "“And without herbivores, the carnivores had nothing to eat.”"
+  },
+  {
+   "q": "Which dinosaur lives on Emma and Lucas's balcony?",
+   "options": [
+    "A lizard",
+    "None",
+    "A pigeon"
+   ],
+   "answer": 2,
+   "why": "“On our balcony. We call them birds.” “The pigeon is a dinosaur?”"
+  }
+ ]
+}

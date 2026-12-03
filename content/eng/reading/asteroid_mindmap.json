@@ -1,0 +1,8 @@
+{
+ "title": "The asteroid: mind map",
+ "subtitle": "The text as a tree that opens branch by branch",
+ "label": "Mind map",
+ "type": "page",
+ "supplement_of": "asteroid",
+ "review": "A hand-made page (eng\\reading\\asteroid_mindmap.html) in the form of the French conversation mind maps (tree-conv43.html): the same D3 tree, with the outline from the user's Gemini notebook, reworded in a few places to say what the text says. New: a detail with no branches under it plays sentences of the reading text by clip number (eng/reading/asteroid/NN.mp3), so nothing is recorded for this page; if the text's sentences are reordered, the numbers in the page must be changed. D3 comes from cdnjs, as in the model."
+}

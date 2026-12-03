@@ -32,6 +32,7 @@ Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files
 | `record_scenes.bat` | **For a speaking lesson.** Record a dialogue scene by scene (one ElevenLabs dialogue request per section), level each scene, cut it into the lesson's clips in the real pauses between the lines, check, offer to upload. Also saves each whole scene with an `.srt` for the video, in `G:\My Drive\_VIDEO\<course>-<slug>\`, and copies the lesson's script (`<slug>.md`) there for `make_video`. It asks before using any characters | `tools\scene.py` |
 | `recut_scenes.bat` | Cut a dialogue's scene recordings into its clips again, from the takes already on this computer: nothing is recorded, no characters are used. For lessons recorded before the cuts were moved into the real pauses (clips that lost their first sound, or ended on a snippet of the next line). Then upload | `tools\scene.py --recut` |
 | `pitch.bat` | Check the pitch of a Japanese lesson's clips: draws each clip's pitch curve beside the same line read by AivisSpeech (open it first), marks the lines to listen to, and opens the report | `tools\pitch.py` |
+| `kor_check.bat` | Check a Korean lesson's clips by ear: reads each line with Supertonic, a Korean-made voice on this computer, puts it beside the lesson's clip, and opens the report. Or type a Korean sentence to hear it | `tools\kor_check.py` |
 | `my_single.bat` | Build an offline copy for yourself, of any course, without uploading it: type a lesson, a strand or a course (`fr/vocabulary/marche`). The copy lands in `G:\My Drive\SINGLES\<LANGUAGE>\` | `tools\offline.py` |
 | `3_offline.bat` | Build single-file offline lessons in `<course>\single\`: English by default, and it offers to upload them so each English page gets its Download button. For grammar chapters, run it before `5_publish.bat`: their copies are published | `tools\offline.py` |
 | `4_check.bat` | Write and open the status report | `tools\check.py` |
@@ -143,6 +144,21 @@ Same as `pitch.bat`. For every line it draws the pitch of the lesson's clip and 
 - The reference voice is 阿井田 茂 (Calm) when installed, else the first voice; `--ref "name/style"` picks another.
 - Needs `pip install praat-parselmouth matplotlib`.
 
+### Check Korean pronunciation
+
+```
+python -E tools\kor_check.py kor/speaking/k016_first_meeting
+python -E tools\kor_check.py kor/speaking/k016_first_meeting --only 4 12
+python -E tools\kor_check.py kor/speaking/k016_first_meeting --voice M1
+python -E tools\kor_check.py --say "만나서 반가워요"
+```
+
+Same as `kor_check.bat`. For every line it puts the lesson's clip beside the same Hangul read by Supertonic, a voice made in Korea by Supertone that runs on this computer; "Both" plays one after the other. It is a check by ear: where the two differ (a linked or tensed consonant, a number, a name), look the word up. It does not say which of the two is right, and Korean has no pitch accent, so no curves are drawn. Supertonic's reading is brought to the loudness of the Korean clips (`lufs` in `assets\data\voices.json`), so the two play at the same volume. It works for dialogues, card pages and the word lists of the sounds strand. The report is `_reports\kor_check\<course>-<slug>\index.html`. It uses no ElevenLabs characters and changes no lesson file.
+
+- The reference voice is `F1`; `--voice` picks another (`M1` to `M5`, `F1` to `F5`).
+- Needs `pip install supertonic`; `kor_check.bat` installs it on the first run. Needs ffmpeg for the leveling; without it the reading keeps Supertonic's own, lower volume. The first run also downloads the voice model, about 400 MB, into the user folder (`.cache\supertonic3`), not into this one.
+- Supertonic is free, but its maker stopped updating it in September 2026, and its voices come under a licence (OpenRAIL-M) with conditions on use. It is here as a reference to listen to, not as a voice for the lessons.
+
 ### Word lists and hotspot pictures
 
 ```
@@ -232,7 +248,7 @@ Page shells are in `tools\build.py`, behaviour in `assets\js\site.js`, colours a
 
 ## What the tools need
 
-- **Python**, with `boto3` and `truststore` for uploads. `praat-parselmouth` and `matplotlib` for the pitch check.
+- **Python**, with `boto3` and `truststore` for uploads. `praat-parselmouth` and `matplotlib` for the pitch check. `supertonic` for the Korean check.
 - **ffmpeg** and **whisper** on the PATH, for leveling and checking clips.
 - **Node**, only for `tools\rebuild_css.bat`.
 - **User environment variables:** `ELEVENLABS_API_KEY`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_ACCOUNT_ID`.

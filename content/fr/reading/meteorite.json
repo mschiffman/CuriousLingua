@@ -6,11 +6,14 @@
  "type": "text",
  "register": "neutral-standard, vivid (tu)",
  "legacy": "fr/reading/meteorite.html",
- "review": "Sentence timings come from Whisper word timestamps on the recording. Tap each sentence once and adjust \"t\" where a start or end is off. Glossary clips 01-15 are the old page's; 16 (métal) and 17 (ptérosaure) are new ElevenLabs takes (Fr-Adrien, eleven_v4).",
+ "review": "Narration re-recorded 2026-12-03 in voice KKoLMp5NIRsM4N2KnhO9 (eleven_v4) after the speed was corrected to 72 000 km/h; sentence timings come from that take's character times. Tap each sentence once and adjust \"t\" where a start or end is off. The glossary clips were not re-recorded and are in the older voices. Glossary clips 01-15 are the old page's; 16 (métal) and 17 (ptérosaure) are new ElevenLabs takes (Fr-Adrien, eleven_v4).",
  "img": "img/Fr-read/meteorite.jpg",
  "img_alt": "An asteroid trailing fire and smoke strikes the ground, cracking the rock layers and pushing a wave of sea outward; a small inset shows the crater later filled with water",
  "audio_file": "lessons/read/meteorite/audio.mp3",
- "audio_ver": "2611201214",
+ "audio_ver": "2612030538",
+ "voice": {
+  "narrator": "KKoLMp5NIRsM4N2KnhO9"
+ },
  "support": [
   "en"
  ],
@@ -22,16 +25,16 @@
      "en": "How can a rock from space end millions of years of evolution in just a few minutes — and yet open the door to a whole new era of life?"
     },
     "t": [
-     2.5,
-     14.02
+     5.9,
+     14.57
     ]
    }
   ],
   [
    {
-    "text": "Imagine une boule de roche et de métal grande comme une montagne, filant à 258 000 km/h à travers l’espace vide.",
+    "text": "Imagine une boule de roche et de métal grande comme une montagne, filant à 72 000 km/h à travers l’espace vide.",
     "tr": {
-     "en": "Imagine a ball of rock and metal as large as a mountain, hurtling through empty space at 258,000 km/h."
+     "en": "Imagine a ball of rock and metal as large as a mountain, hurtling through empty space at 72,000 km/h."
     },
     "gloss": {
      "métal": [
@@ -40,8 +43,8 @@
      ]
     },
     "t": [
-     14.58,
-     24.22
+     15.26,
+     22.33
     ]
    },
    {
@@ -50,8 +53,8 @@
      "en": "It doesn’t slow down."
     },
     "t": [
-     24.3,
-     25.82
+     22.5,
+     23.69
     ]
    },
    {
@@ -60,8 +63,8 @@
      "en": "It doesn’t change course."
     },
     "t": [
-     25.82,
-     27.22
+     23.77,
+     25.18
     ]
    },
    {
@@ -70,8 +73,8 @@
      "en": "And for millions of years, it and the Earth have been heading toward each other without knowing it."
     },
     "t": [
-     27.22,
-     33.7
+     25.3,
+     30.17
     ]
    },
    {
@@ -80,8 +83,8 @@
      "en": "This is not science fiction."
     },
     "t": [
-     34.02,
-     35.86
+     30.5,
+     31.92
     ]
    },
    {
@@ -90,8 +93,8 @@
      "en": "This is exactly what happened 66 million years ago."
     },
     "t": [
-     35.88,
-     40.56
+     32.06,
+     35.61
     ]
    }
   ],
@@ -102,8 +105,8 @@
      "en": "It all begins well before the impact."
     },
     "t": [
-     40.56,
-     42.97
+     36.09,
+     37.93
     ]
    },
    {
@@ -122,8 +125,8 @@
      ]
     },
     "t": [
-     42.98,
-     50.22
+     38.1,
+     44.01
     ]
    },
    {
@@ -132,8 +135,8 @@
      "en": "Within seconds, friction with the air heats it to extreme temperatures."
     },
     "t": [
-     50.22,
-     55.78
+     44.22,
+     48.64
     ]
    },
    {
@@ -149,8 +152,8 @@
      ]
     },
     "t": [
-     55.78,
-     59.52
+     48.78,
+     51.53
     ]
    },
    {
@@ -159,8 +162,8 @@
      "en": "When it finally touches the surface, in what is today the Yucatán Peninsula in Mexico, the shock is instant and total."
     },
     "t": [
-     59.74,
-     68.88
+     51.87,
+     59.13
     ]
    }
   ],
@@ -178,8 +181,8 @@
      ]
     },
     "t": [
-     69.32,
-     73.3
+     59.3,
+     62.65
     ]
    },
    {
@@ -188,8 +191,8 @@
      "en": "Literally."
     },
     "t": [
-     73.44,
-     74.45
+     62.86,
+     63.77
     ]
    },
    {
@@ -209,8 +212,8 @@
      ]
     },
     "t": [
-     74.52,
-     88.88
+     64.02,
+     75.05
     ]
    },
    {
@@ -225,8 +228,8 @@
      ]
     },
     "t": [
-     89.14,
-     94.4
+     75.22,
+     79.2
     ]
    },
    {
@@ -235,8 +238,8 @@
      "en": "The sea, brutally displaced, generates giant tsunamis that cross the oceans in all directions."
     },
     "t": [
-     94.52,
-     102.62
+     79.34,
+     85.77
     ]
    }
   ],
@@ -247,8 +250,8 @@
      "en": "And it doesn’t stop there."
     },
     "t": [
-     103.06,
-     104.44
+     85.94,
+     87.13
     ]
    },
    {
@@ -263,8 +266,8 @@
      ]
     },
     "t": [
-     104.44,
-     111.46
+     87.34,
+     92.81
     ]
    },
    {
@@ -279,8 +282,8 @@
      ]
     },
     "t": [
-     111.46,
-     119.9
+     93.02,
+     99.21
     ]
    },
    {
@@ -289,8 +292,8 @@
      "en": "Dust and debris rise into the upper atmosphere and stay there for years, blocking sunlight."
     },
     "t": [
-     120.18,
-     127.99
+     99.42,
+     105.41
     ]
    },
    {
@@ -299,8 +302,8 @@
      "en": "The Earth becomes cold, dark and hostile."
     },
     "t": [
-     128.04,
-     131.64
+     105.41,
+     108.57
     ]
    }
   ],
@@ -317,8 +320,8 @@
      ]
     },
     "t": [
-     132.16,
-     134.88
+     108.73,
+     110.97
     ]
    },
    {
@@ -327,8 +330,8 @@
      "en": "Without light, plants die."
     },
     "t": [
-     134.88,
-     137.31
+     111.26,
+     113.37
     ]
    },
    {
@@ -343,8 +346,8 @@
      ]
     },
     "t": [
-     137.31,
-     140.12
+     113.54,
+     115.85
     ]
    },
    {
@@ -353,8 +356,8 @@
      "en": "Without herbivores, carnivores follow."
     },
     "t": [
-     140.12,
-     143.86
+     116.02,
+     118.4
     ]
    },
    {
@@ -375,8 +378,8 @@
      ]
     },
     "t": [
-     143.9,
-     159.1
+     118.54,
+     130.01
     ]
    }
   ],
@@ -387,8 +390,8 @@
      "en": "But the Earth carries on."
     },
     "t": [
-     159.22,
-     161.52
+     130.26,
+     132.32
     ]
    },
    {
@@ -397,8 +400,8 @@
      "en": "A few thousand years after the impact, the dust settles, temperatures rise again, and life begins to show itself once more."
     },
     "t": [
-     161.72,
-     171.17
+     132.38,
+     140.01
     ]
    },
    {
@@ -414,8 +417,8 @@
      ]
     },
     "t": [
-     171.24,
-     178.98
+     140.3,
+     146.65
     ]
    },
    {
@@ -424,8 +427,8 @@
      "en": "Where there had been a gaping crater, water and vegetation slowly return."
     },
     "t": [
-     179.4,
-     184.98
+     147.02,
+     151.37
     ]
    },
    {
@@ -441,8 +444,8 @@
      ]
     },
     "t": [
-     185.46,
-     199.7
+     151.82,
+     162.57
     ]
    }
   ],
@@ -453,8 +456,8 @@
      "en": "And what if something so devastating had never happened?"
     },
     "t": [
-     200.14,
-     204.1
+     163.18,
+     166.41
     ]
    },
    {
@@ -463,8 +466,8 @@
      "en": "The dinosaurs would probably still be here."
     },
     "t": [
-     204.3,
-     207.16
+     166.73,
+     168.81
     ]
    },
    {
@@ -473,8 +476,8 @@
      "en": "And the small mammals that barely resembled them might have gone on hiding in the undergrowth."
     },
     "t": [
-     207.16,
-     214.26
+     169.06,
+     174.09
     ]
    },
    {
@@ -483,8 +486,8 @@
      "en": "We would not be here to think about it."
     },
     "t": [
-     214.4,
-     216.98
+     174.34,
+     176.01
     ]
    }
   ],
@@ -501,8 +504,8 @@
      ]
     },
     "t": [
-     216.98,
-     228.36
+     176.59,
+     186.08
     ]
    },
    {
@@ -511,8 +514,8 @@
      "en": "And all of that, just so that you could be here today reading these lines."
     },
     "t": [
-     228.76,
-     234.18
+     186.22,
+     190.65
     ]
    }
   ]

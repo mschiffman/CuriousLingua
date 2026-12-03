@@ -214,7 +214,18 @@
             break;
           }
         }
-        return parts.filter((p) => p.t);
+        parts = parts.filter((p) => p.t);
+        /* whatever touches a glossed word goes on its line with it: "asteroid," "asteroids" "Earth’s" "l’astéroïde" "« mot »",
+           so a comma always stays with the word before it. Latin letters only: Japanese has no spaces and must still wrap anywhere */
+        const before = /(?:[«“‘(\[¿¡][\u00a0\u202f]?)?[A-Za-zÀ-ÖØ-öø-ÿŒœ’']*$/;
+        const after = /^(?:[A-Za-zÀ-ÖØ-öø-ÿŒœ]|[’'](?=[A-Za-zÀ-ÖØ-öø-ÿŒœ]))*(?:[\u00a0\u202f]?(?:[,.;:!?…»”)\]]|[’'](?![A-Za-zÀ-ÖØ-öø-ÿŒœ])))*/;
+        parts.forEach((p, k) => {
+          if (!p.g) return;
+          const prev = parts[k - 1], next = parts[k + 1];
+          if (prev && !prev.g) { const m = prev.t.match(before)[0]; if (m) { p.pre = m; prev.t = prev.t.slice(0, -m.length); } }
+          if (next && !next.g) { const m = next.t.match(after)[0]; if (m) { p.post = m; next.t = next.t.slice(m.length); } }
+        });
+        return parts.filter((p) => p.t || p.g);
       };
       /* which glossary clip goes with a word in the text: by its base form, else by the word minus an ending */
       const plain = (w) => w.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");

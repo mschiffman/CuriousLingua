@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The asteroid: mind map | English</title>
+    <link rel="icon" type="image/png" href="../../assets/img/favicon.png" />
+    <style>
+      html, body { margin: 0; padding: 0; background-color: rgb(243, 244, 246); overflow: hidden; }
+      .node { cursor: pointer; }
+      .node text { font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .node.saying rect { stroke: #fde047; stroke-width: 4px; stroke-opacity: 1; }
+      .link { fill: none; stroke: rgb(55, 68, 105); stroke-width: 1px; }
+      .bar { position: fixed; top: 10px; left: 10px; right: 10px; z-index: 1000; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .bar a, .bar button { font: 600 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: #1e2330; background: #fff; border: 1px solid #e4dccf; border-radius: 12px;
+        padding: 8px 12px; text-decoration: none; cursor: pointer; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
+      .hint { position: fixed; left: 10px; right: 10px; bottom: 10px; z-index: 1000; margin: 0; font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: #475467;
+        background: rgb(255 255 255 / 0.92); border-radius: 12px; padding: 8px 12px; }
+    </style>
+  </head>
+
+  <body>
+    <div class="bar">
+      <a href="asteroid.html">&larr; The text</a>
+      <button id="open">Expand all</button>
+      <button id="shut">Collapse all</button>
+      <button id="zoom">Reset zoom</button>
+    </div>
+    <p class="hint" id="hint">Tap a branch to open it. Tap a detail to hear its sentence from the text. Drag to move, pinch to zoom.</p>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/4.2.2/d3.min.js"></script>
+    <script>
+      // The tree is the one of the French conversation mind maps (LANGUAGES\fr\everyday\conversations\conv43\tree-conv43.html).
+      // New here: a detail (a node with no children) plays sentences of the reading text, by clip number.
+      var MEDIA = "https://languages.rmlives.com/eng/reading/asteroid/";   // the clips of eng/reading/asteroid: nothing is recorded for this page
+      var treeData = {
+        "name": "The Asteroid",
+        "children": [
+          {
+            "name": "The Impact Event",
+            "style": {
+              "stroke": "#007850",
+              "fill": "#007850"
+            },
+            "children": [
+              {
+                "name": "Asteroid size: a mountain of rock and metal",
+                "clips": [
+                  2
+                ],
+                "say": [
+                  "Imagine a ball of rock and metal as big as a mountain, hurtling through empty space at 72,000 kilometres an hour."
+                ]
+              },
+              {
+                "name": "Speed: 72,000 kilometres an hour",
+                "clips": [
+                  2
+                ],
+                "say": [
+                  "Imagine a ball of rock and metal as big as a mountain, hurtling through empty space at 72,000 kilometres an hour."
+                ]
+              },
+              {
+                "name": "When: 66 million years ago",
+                "clips": [
+                  7
+                ],
+                "say": [
+                  "It is exactly what happened 66 million years ago."
+                ]
+              },
+              {
+                "name": "Where: the Yucatán Peninsula in Mexico",
+                "clips": [
+                  12
+                ],
+                "say": [
+                  "When it finally strikes the surface, in what is now the Yucatán Peninsula in Mexico, the shock is instant and total."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Immediate Effects",
+            "style": {
+              "stroke": "#e07b39",
+              "fill": "#e07b39"
+            },
+            "children": [
+              {
+                "name": "Vaporisation: the asteroid turns to gas",
+                "clips": [
+                  13
+                ],
+                "say": [
+                  "At the moment of the collision, the asteroid vaporises."
+                ]
+              },
+              {
+                "name": "Energy: melted sea floor, hurled debris, shockwaves",
+                "clips": [
+                  15
+                ],
+                "say": [
+                  "The explosion releases a colossal amount of energy: it melts the sea floor, hurls debris high above the atmosphere and sends shockwaves racing outwards for thousands of kilometres."
+                ]
+              },
+              {
+                "name": "The crater",
+                "children": [
+                  {
+                    "name": "Depth: a hole 30 kilometres deep",
+                    "clips": [
+                      16
+                    ],
+                    "say": [
+                      "It blasts a hole about 30 kilometres deep and leaves a crater some 200 kilometres wide."
+                    ]
+                  },
+                  {
+                    "name": "Width: 200 kilometres",
+                    "clips": [
+                      16
+                    ],
+                    "say": [
+                      "It blasts a hole about 30 kilometres deep and leaves a crater some 200 kilometres wide."
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tsunamis: crossed the oceans in every direction",
+                "clips": [
+                  17
+                ],
+                "say": [
+                  "The sea, thrown violently aside, rises into giant tsunamis that cross the oceans in every direction."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Changes in the Sky",
+            "style": {
+              "stroke": "#9e2a00",
+              "fill": "#9e2a00"
+            },
+            "children": [
+              {
+                "name": "Iridium: rare metal dust settled all over the planet",
+                "clips": [
+                  19
+                ],
+                "say": [
+                  "Dust from the asteroid, rich in a rare metal called iridium, settles all over the planet."
+                ]
+              },
+              {
+                "name": "Sulphuric acid: heat turned the crater's sulphur into vast clouds",
+                "clips": [
+                  20
+                ],
+                "say": [
+                  "The rock beneath the crater is full of sulphur, and the heat turns it into vast clouds of sulphuric acid."
+                ]
+              },
+              {
+                "name": "Impact winter: dust and soot blocked the sunlight for years",
+                "clips": [
+                  21,
+                  23
+                ],
+                "say": [
+                  "Dust and soot rise into the upper atmosphere and stay there for years, blocking out the sunlight.",
+                  "Scientists call this the impact winter."
+                ]
+              },
+              {
+                "name": "Conditions: a cold, dark and hostile Earth",
+                "clips": [
+                  22
+                ],
+                "say": [
+                  "The Earth becomes cold, dark and hostile."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Extinction and Survival",
+            "style": {
+              "stroke": "#0070a8",
+              "fill": "#0070a8"
+            },
+            "children": [
+              {
+                "name": "The food chain breaks",
+                "children": [
+                  {
+                    "name": "Plants die without light",
+                    "clips": [
+                      24
+                    ],
+                    "say": [
+                      "Without light, plants die."
+                    ]
+                  },
+                  {
+                    "name": "Herbivores disappear without plants",
+                    "clips": [
+                      25
+                    ],
+                    "say": [
+                      "Without plants, the herbivores disappear."
+                    ]
+                  },
+                  {
+                    "name": "Carnivores follow without herbivores",
+                    "clips": [
+                      26
+                    ],
+                    "say": [
+                      "Without herbivores, the carnivores follow."
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Species lost: three-quarters of all animals and plants",
+                "clips": [
+                  27
+                ],
+                "say": [
+                  "In the end, about three-quarters of all animal and plant species on the planet die out, including the great dinosaurs and the pterosaurs, which had ruled the Earth for more than 150 million years."
+                ]
+              },
+              {
+                "name": "Victims: the great dinosaurs and the pterosaurs, after 150 million years",
+                "clips": [
+                  27
+                ],
+                "say": [
+                  "In the end, about three-quarters of all animal and plant species on the planet die out, including the great dinosaurs and the pterosaurs, which had ruled the Earth for more than 150 million years."
+                ]
+              },
+              {
+                "name": "Survivors",
+                "children": [
+                  {
+                    "name": "Small mammals",
+                    "clips": [
+                      30
+                    ],
+                    "say": [
+                      "The survivors take over the empty world: small mammals, insects, tough plants, and a few small feathered dinosaurs that we now call birds."
+                    ]
+                  },
+                  {
+                    "name": "Insects",
+                    "clips": [
+                      30
+                    ],
+                    "say": [
+                      "The survivors take over the empty world: small mammals, insects, tough plants, and a few small feathered dinosaurs that we now call birds."
+                    ]
+                  },
+                  {
+                    "name": "Tough plants",
+                    "clips": [
+                      30
+                    ],
+                    "say": [
+                      "The survivors take over the empty world: small mammals, insects, tough plants, and a few small feathered dinosaurs that we now call birds."
+                    ]
+                  },
+                  {
+                    "name": "Birds: small feathered dinosaurs",
+                    "clips": [
+                      30
+                    ],
+                    "say": [
+                      "The survivors take over the empty world: small mammals, insects, tough plants, and a few small feathered dinosaurs that we now call birds."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rebirth and Legacy",
+            "style": {
+              "stroke": "#7b02b5",
+              "fill": "#7b02b5"
+            },
+            "children": [
+              {
+                "name": "Recovery: dust settled, temperatures rose, vegetation returned",
+                "clips": [
+                  29,
+                  31
+                ],
+                "say": [
+                  "Slowly the dust settles, the temperatures rise again, and life begins to return.",
+                  "Where there was once a gaping crater, water and vegetation gradually come back."
+                ]
+              },
+              {
+                "name": "Evidence today: a ring of cenotes in the Yucatán",
+                "clips": [
+                  32
+                ],
+                "say": [
+                  "The crater itself now lies buried, but its edge is still marked by a ring of cenotes, the natural pools of the Yucatán, which bear witness to the violence of that day."
+                ]
+              },
+              {
+                "name": "Outcome: the rise of the mammals, and of us",
+                "clips": [
+                  36,
+                  38
+                ],
+                "say": [
+                  "And we would not be here to wonder about it.",
+                  "And without it, you would not be here today, reading these lines."
+                ]
+              },
+              {
+                "name": "Time: no more than a few million years",
+                "clips": [
+                  37
+                ],
+                "say": [
+                  "This whole cycle of destruction and rebirth, from impact to extinction and from darkness to new life, took no more than a few million years."
+                ]
+              }
+            ]
+          }
+        ]
+      };
+
+      var playing = null, turn = 0;
+      function hush() {
+        turn++;
+        if (playing) { playing.pause(); playing = null; }
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        d3.selectAll("g.node").classed("saying", false);
+      }
+      function voice(text, done) {   // until the text is recorded: the device's own voice
+        if (!window.speechSynthesis) return done();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-GB"; u.rate = 0.92; u.onend = u.onerror = done;
+        speechSynthesis.speak(u);
+      }
+      function speak(d) {
+        hush();
+        var mine = turn, clips = d.data.clips || [], say = d.data.say || [], k = 0;
+        if (!clips.length) return;
+        var g = d3.selectAll("g.node").filter(function (x) { return x === d; }).classed("saying", true);
+        document.getElementById("hint").textContent = say.join(" ");
+        (function next() {
+          if (mine !== turn) return;
+          if (k >= clips.length) return g.classed("saying", false);
+          var text = say[k], a = new Audio(MEDIA + ("0" + clips[k]).slice(-2) + ".mp3"), fell = false;
+          k++; playing = a;
+          function fall() { if (fell || mine !== turn) return; fell = true; voice(text, next); }
+          a.onended = next; a.onerror = fall;
+          var p = a.play(); if (p && p.catch) p.catch(fall);
+        })();
+      }
+
+      var colors = {
+        node: {
+          rootFill: "#1d03e1ff",
+          defaultFill: "rgb(39, 43, 77)",
+          strokeHasChildren: "rgb(3, 192, 220)",
+          strokeLeaf: "rgba(222, 38, 173, 1)",
+        },
+        text: {
+          root: "rgba(255, 255, 255, 1)",
+          hasChildren: "#ffffff",
+          leaf: "rgba(255, 255, 255, 1)",
+        },
+        link: "#ccc",
+      };
+
+      var START = { x: 16, y: 70 };
+      var margin = { top: START.y, right: 90, bottom: 30, left: START.x },
+        width = 960 - margin.left - margin.right,
+        height = 500 - margin.top - margin.bottom;
+
+      document.addEventListener("DOMContentLoaded", function () {
+        var svgSelection = d3
+          .select("body")
+          .append("svg")
+          .attr("width", "100vw")
+          .attr("height", "100vh");
+
+        var svg = svgSelection
+          .append("g")
+          .attr(
+            "transform",
+            "translate(" + margin.left + "," + margin.top + ")",
+          );
+
+        var zoom = d3.zoom().on("zoom", function () {
+          svg.attr("transform", d3.event.transform);
+        });
+
+        svgSelection
+          .call(zoom)
+          .call(
+            zoom.transform,
+            d3.zoomIdentity.translate(margin.left, margin.top),
+          );
+
+        var i = 0,
+          duration = 750,
+          root;
+        var treemap = d3.tree().nodeSize([44, 180]);
+        root = d3.hierarchy(treeData, function (d) {
+          return d.children;
+        });
+        root.x0 = height / 2;
+        root.y0 = 0;
+        root.children.forEach(collapse);
+
+        update(root);
+
+        function collapse(d) {
+          if (d.children) {
+            d._children = d.children;
+            d._children.forEach(collapse);
+            d.children = null;
+          }
+        }
+
+        function update(source) {
+          var treeData = treemap(root);
+          var nodes = treeData.descendants(),
+            links = treeData.descendants().slice(1);
+          nodes.forEach(function (d) {
+            d.x = d.x + height / 2;
+          });
+          var node = svg.selectAll("g.node").data(nodes, function (d) {
+            return d.id || (d.id = ++i);
+          });
+          var nodeEnter = node
+            .enter()
+            .append("g")
+            .attr("class", "node")
+            .attr("transform", function (d) {
+              return "translate(" + source.y0 + "," + source.x0 + ")";
+            })
+            .on("click", click);
+          nodeEnter
+            .attr("class", "node")
+            .attr("r", 1e-6)
+            .style("fill", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.fill) return p.data.style.fill;
+                p = p.parent;
+              }
+              return d.parent ? colors.node.defaultFill : colors.node.rootFill;
+            });
+
+          nodeEnter
+            .append("text")
+            .style("fill", function (d) {
+              if (d.parent) {
+                return d.children || d._children
+                  ? colors.text.hasChildren
+                  : colors.text.leaf;
+              }
+              return colors.text.root;
+            })
+            .attr("dy", ".35em")
+            .attr("text-anchor", function (d) {
+              return "middle";
+            })
+            .text(function (d) {
+              return d.data.name;
+            });
+
+          nodeEnter.each(function (d) {
+            var bbox = this.querySelector("text").getBBox();
+            d.width = bbox.width + 20;
+            d.height = bbox.height + 10;
+          });
+
+          var maxDepthWidth = [];
+          nodes.forEach(function (d) {
+            if (!maxDepthWidth[d.depth] || d.width > maxDepthWidth[d.depth]) {
+              maxDepthWidth[d.depth] = d.width;
+            }
+          });
+          var depthY = [0];
+          for (var j = 1; j <= maxDepthWidth.length; j++) {
+            depthY[j] = depthY[j - 1] + (maxDepthWidth[j - 1] || 0) + 80;
+          }
+          nodes.forEach(function (d) {
+            d.y = depthY[d.depth];
+          });
+
+          nodeEnter
+            .insert("rect", "text")
+            .attr("rx", 6)
+            .attr("ry", 6)
+            .attr("stroke-width", function (d) {
+              return d.parent ? 1 : 0;
+            })
+            .attr("stroke", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.stroke)
+                  return p.data.style.stroke;
+                p = p.parent;
+              }
+              return d.children || d._children
+                ? colors.node.strokeHasChildren
+                : colors.node.strokeLeaf;
+            })
+            .attr("stroke-dasharray", "0")
+            .attr("stroke-opacity", function (d) {
+              return d.children || d._children ? "1" : "0.6";
+            })
+            .attr("x", 0)
+            .attr("y", function (d) {
+              return -(d.height / 2);
+            })
+            .attr("width", function (d) {
+              return d.width;
+            })
+            .attr("height", function (d) {
+              return d.height;
+            });
+
+          nodeEnter.selectAll("text").attr("x", function (d) {
+            return d.width / 2;
+          });
+
+          nodeEnter
+            .filter(function (d) {
+              return d.children || d._children;
+            })
+            .append("text")
+            .attr("class", "plus-sign")
+            .attr("x", function (d) {
+              return d.width;
+            })
+            .attr("y", 0)
+            .attr("dy", ".35em")
+            .style("fill", "black")
+            .attr("text-anchor", "middle")
+            .text("+");
+
+          var nodeUpdate = nodeEnter.merge(node);
+
+          nodeUpdate.select(".plus-sign").style("display", function (d) {
+            return d._children ? "inline" : "none";
+          });
+
+          nodeUpdate
+            .transition()
+            .duration(duration)
+            .attr("transform", function (d) {
+              return "translate(" + d.y + "," + d.x + ")";
+            });
+          var nodeExit = node
+            .exit()
+            .transition()
+            .duration(duration)
+            .attr("transform", function (d) {
+              return "translate(" + source.y + "," + source.x + ")";
+            })
+            .remove();
+          nodeExit.select("rect").style("opacity", 1e-6);
+          nodeExit.select("rect").attr("stroke-opacity", 1e-6);
+          nodeExit.selectAll("text").style("fill-opacity", 1e-6);
+          var link = svg.selectAll("path.link").data(links, function (d) {
+            return d.id;
+          });
+          var linkEnter = link
+            .enter()
+            .insert("path", "g")
+            .attr("class", "link")
+            .style("stroke", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.stroke)
+                  return p.data.style.stroke;
+                p = p.parent;
+              }
+              return colors.link;
+            })
+            .attr("d", function (d) {
+              var o = { x: source.x0, y: source.y0 };
+              return diagonal(o, o);
+            });
+          var linkUpdate = linkEnter.merge(link);
+          linkUpdate
+            .transition()
+            .duration(duration)
+            .attr("d", function (d) {
+              return diagonal(d, d.parent);
+            });
+          var linkExit = link
+            .exit()
+            .transition()
+            .duration(duration)
+            .attr("d", function (d) {
+              var o = { x: source.x, y: source.y };
+              return diagonal(o, o);
+            })
+            .remove();
+          nodes.forEach(function (d) {
+            d.x0 = d.x;
+            d.y0 = d.y;
+          });
+          function diagonal(s, d) {
+            var path = `M ${s.y} ${s.x}
+                    C ${(s.y + d.y) / 2} ${s.x},
+                      ${(s.y + d.y) / 2} ${d.x},
+                      ${d.y} ${d.x}`;
+            return path;
+          }
+          function click(d) {
+            if (!d.children && !d._children) return speak(d);   // a detail: say its sentence from the reading text
+            if (d.children) {
+              d._children = d.children;
+              d.children = null;
+            } else {
+              d.children = d._children;
+              d._children = null;
+              if (d.depth === 0 && d.children) {
+                d.children.forEach(collapse);
+              }
+            }
+            update(d);
+          }
+        }
+
+        function expand(d) {
+          if (d._children) {
+            d.children = d._children;
+            d._children = null;
+          }
+          if (d.children) {
+            d.children.forEach(expand);
+          }
+        }
+        document.getElementById("open").onclick = function () { expand(root); update(root); };
+        document.getElementById("shut").onclick = function () { hush(); root.children.forEach(collapse); update(root); };
+        document.getElementById("zoom").onclick = function () {
+          svgSelection.transition().duration(750).call(zoom.transform, d3.zoomIdentity.translate(START.x, START.y));
+        };
+      });
+    </script>
+  </body>
+</html>

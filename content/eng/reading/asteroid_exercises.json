@@ -1,0 +1,178 @@
+{
+ "title": "The asteroid: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "asteroid",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "The asteroid struck the Earth 66 million years ago.",
+     "answer": true
+    },
+    {
+     "q": "The asteroid came down in Australia.",
+     "answer": false
+    },
+    {
+     "q": "The crater it left is about 20 kilometres wide.",
+     "answer": false
+    },
+    {
+     "q": "The sea rose into giant tsunamis.",
+     "answer": true
+    },
+    {
+     "q": "About three-quarters of all animal and plant species died out.",
+     "answer": true
+    },
+    {
+     "q": "No mammals survived the impact.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "How big was the asteroid?",
+     "options": [
+      "As big as a house",
+      "As big as a city square",
+      "As big as a mountain"
+     ],
+     "answer": 2,
+     "why": "“Imagine a ball of rock and metal as big as a mountain, hurtling through empty space at 72,000 kilometres an hour.”"
+    },
+    {
+     "q": "What heats the asteroid when it enters the atmosphere?",
+     "options": [
+      "The light of the Sun",
+      "Friction with the air",
+      "Volcanoes"
+     ],
+     "answer": 1,
+     "why": "“Within seconds, friction with the air heats it to extreme temperatures.”"
+    },
+    {
+     "q": "What happens to the asteroid at the moment of the collision?",
+     "options": [
+      "It vaporises",
+      "It bounces back into space",
+      "It breaks in two"
+     ],
+     "answer": 0,
+     "why": "“At the moment of the collision, the asteroid vaporises.”"
+    },
+    {
+     "q": "What is the impact winter?",
+     "options": [
+      "A very snowy winter in Mexico",
+      "A time when the Earth is cold, dark and hostile",
+      "The season when dinosaurs slept"
+     ],
+     "answer": 1,
+     "why": "“The Earth becomes cold, dark and hostile. Scientists call this the impact winter.”"
+    },
+    {
+     "q": "Which dinosaurs are still alive today?",
+     "options": [
+      "Birds",
+      "Crocodiles",
+      "None"
+     ],
+     "answer": 0,
+     "why": "“… a few small feathered dinosaurs that we now call birds.”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "It does not change",
+     "answer": "course",
+     "after": "."
+    },
+    {
+     "before": "Trails of fire and",
+     "answer": "smoke",
+     "after": "tear across the sky."
+    },
+    {
+     "before": "The sea, thrown violently aside, rises into giant",
+     "answer": "tsunamis",
+     "after": "."
+    },
+    {
+     "before": "Dust and soot stay there for years, blocking out the",
+     "answer": "sunlight",
+     "after": "."
+    },
+    {
+     "before": "Without light,",
+     "answer": "plants",
+     "after": "die."
+    },
+    {
+     "before": "The small mammals that lived in their",
+     "answer": "shadow",
+     "after": "might still be hiding in the undergrowth."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "Sixty-six million years ago, an asteroid as big as a mountain struck the Earth in what is now Mexico. The impact caused giant tsunamis and then a long impact winter, and about three-quarters of all species died out, including the great dinosaurs. Afterwards life returned, and the small mammals and the birds took over the empty world."
+    },
+    {
+     "q": "What happened in the first minutes after the collision?",
+     "model": "The asteroid vaporised and released a colossal amount of energy. It melted the sea floor, threw debris above the atmosphere, sent out shockwaves, blasted a hole about 30 kilometres deep and raised giant tsunamis."
+    },
+    {
+     "q": "Why did the carnivores disappear, although nothing hit them?",
+     "model": "Dust and soot blocked out the sunlight, so the plants died. Without plants the herbivores disappeared, and without herbivores the carnivores had nothing to eat."
+    },
+    {
+     "q": "How can we still see today that the impact happened?",
+     "model": "The crater lies buried, but its edge is marked by a ring of cenotes in the Yucatán. Dust rich in iridium, a metal that is rare on Earth, also settled all over the planet."
+    },
+    {
+     "q": "If you could watch one moment of this story from a safe place, which would you choose, and why?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the events in the order of the text.",
+   "items": [
+    "The asteroid enters the atmosphere",
+    "The asteroid vaporises as it strikes the Earth",
+    "The Earth becomes cold and dark",
+    "The great dinosaurs die out",
+    "The small mammals take over the empty world"
+   ],
+   "start": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ]
+  }
+ ]
+}

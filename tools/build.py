@@ -286,7 +286,7 @@ TEXT = '''<section x-data="text" class="mt-6">
 <div class="mt-6 grid items-start gap-8 md:grid-cols-5">
 <div class="space-y-6 md:col-span-3">
 <template x-for="(p, pi) in paras" :key="pi"><div>
-<p class="text-xl leading-loose sm:text-2xl sm:leading-loose" lang="__LANG__"><template x-for="s in p" :key="s.n"><span class="cursor-pointer rounded-lg px-0.5 py-1 transition hover:bg-accent/10" :class="playing === s.n && 'bg-accent/20'" @click="say(s.n)"><template x-for="(part, k) in s.parts" :key="k"><span><template x-if="part.g"><button class="gloss" :class="word && word.t === part.t && 'text-accent'" @click.stop="pick(part)" x-text="part.t"></button></template><template x-if="!part.g"><span x-text="part.t"></span></template></span></template><span> </span></span></template></p>
+<p class="text-xl leading-loose sm:text-2xl sm:leading-loose" lang="__LANG__"><template x-for="s in p" :key="s.n"><span class="cursor-pointer rounded-lg px-0.5 py-1 transition hover:bg-accent/10" :class="playing === s.n && 'bg-accent/20'" @click="say(s.n)"><template x-for="(part, k) in s.parts" :key="k"><span><template x-if="part.g"><span class="whitespace-nowrap"><span x-text="part.pre"></span><button class="gloss" :class="word && word.t === part.t && 'text-accent'" @click.stop="pick(part)" x-text="part.t"></button><span x-text="part.post"></span></span></template><template x-if="!part.g"><span x-text="part.t"></span></template></span></template><span> </span></span></template></p>
 <p x-show="trLang" x-cloak :lang="trLang" class="mt-2 border-l-4 border-accent/30 pl-3 text-muted" x-text="line(p)"></p>
 </div></template>
 <p x-show="pending" x-cloak class="text-sm text-muted">The audio for this lesson is not recorded yet.</p>
