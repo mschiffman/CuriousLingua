@@ -1,0 +1,132 @@
+{
+ "title": "On the Farm",
+ "subtitle": "Listen and tap: ten animals",
+ "level": "pre-a1",
+ "topic": "Listen and tap",
+ "type": "hotspots",
+ "review": "Written by Claude, 3 Dec 2026. Check the Burmese meanings.",
+ "intro": "Explore: tap a thing in the picture to hear its name and a sentence. Quiz: listen to the word, then tap it. Use it: a sentence has a word missing, tap the thing that fills it.",
+ "glossary_dir": "eng/listening/on_the_farm/",
+ "audio_ver": "2612031123",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "slides": [
+  {
+   "img": "img/vocab/farm.jpg",
+   "alt": "A green farm with ten animals: a cat on a fence, a cow, a horse, a dog, a sheep, a goat, a pig, a chicken, a rabbit, and a duck by the water.",
+   "spots": [
+    {
+     "x": 19.5,
+     "y": 22.1,
+     "w": 8.9,
+     "h": 17.9,
+     "fr": "cat",
+     "en": "ကြောင်",
+     "sentence": "The cat is on the fence.",
+     "audio": "cat.mp3",
+     "sentence_audio": "cat_s.mp3"
+    },
+    {
+     "x": 47.1,
+     "y": 25.0,
+     "w": 28.1,
+     "h": 20.3,
+     "fr": "cow",
+     "en": "နွား",
+     "sentence": "The cow is black and white.",
+     "audio": "cow.mp3",
+     "sentence_audio": "cow_s.mp3"
+    },
+    {
+     "x": 86.3,
+     "y": 22.8,
+     "w": 24.2,
+     "h": 37.4,
+     "fr": "horse",
+     "en": "မြင်း",
+     "sentence": "The horse is big and brown.",
+     "audio": "horse.mp3",
+     "sentence_audio": "horse_s.mp3"
+    },
+    {
+     "x": 8.1,
+     "y": 48.1,
+     "w": 16.3,
+     "h": 30.8,
+     "fr": "dog",
+     "en": "ခွေး",
+     "sentence": "The dog says woof.",
+     "audio": "dog.mp3",
+     "sentence_audio": "dog_s.mp3"
+    },
+    {
+     "x": 29.9,
+     "y": 48.3,
+     "w": 20.2,
+     "h": 26.0,
+     "fr": "sheep",
+     "en": "သိုး",
+     "sentence": "The sheep says baa.",
+     "audio": "sheep.mp3",
+     "sentence_audio": "sheep_s.mp3"
+    },
+    {
+     "x": 59.8,
+     "y": 48.5,
+     "w": 23.0,
+     "h": 21.8,
+     "fr": "goat",
+     "en": "ဆိတ်",
+     "sentence": "The goat is brown and white.",
+     "audio": "goat.mp3",
+     "sentence_audio": "goat_s.mp3"
+    },
+    {
+     "x": 87.4,
+     "y": 52.6,
+     "w": 21.5,
+     "h": 20.8,
+     "fr": "pig",
+     "en": "ဝက်",
+     "sentence": "The pig is pink.",
+     "audio": "pig.mp3",
+     "sentence_audio": "pig_s.mp3"
+    },
+    {
+     "x": 15.4,
+     "y": 78.0,
+     "w": 15.4,
+     "h": 29.1,
+     "fr": "chicken",
+     "en": "ကြက်",
+     "sentence": "The chicken says cluck.",
+     "audio": "chicken.mp3",
+     "sentence_audio": "chicken_s.mp3"
+    },
+    {
+     "x": 40.0,
+     "y": 74.6,
+     "w": 16.3,
+     "h": 26.6,
+     "fr": "rabbit",
+     "en": "ယုန်",
+     "sentence": "The rabbit has long ears.",
+     "audio": "rabbit.mp3",
+     "sentence_audio": "rabbit_s.mp3"
+    },
+    {
+     "x": 68.4,
+     "y": 72.2,
+     "w": 15.4,
+     "h": 25.6,
+     "fr": "duck",
+     "en": "ဘဲ",
+     "sentence": "The duck is in the water.",
+     "audio": "duck.mp3",
+     "sentence_audio": "duck_s.mp3"
+    }
+   ]
+  }
+ ]
+}

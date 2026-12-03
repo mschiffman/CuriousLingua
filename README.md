@@ -11,7 +11,7 @@ content\<course>\<strand>\<slug>.json   ->   <course>\<strand>\<slug>.html
 content\fr\expressions\greetings.json   ->   fr\expressions\greetings.html
 ```
 
-Courses: `fr`, `eng`, `jap`, `kor`. Strands, level names and course texts are in `site.json`. A course may give a strand its own line of description with `"strand_text": { "sounds": "..." }`.
+Courses: `fr`, `eng`, `jap`, `kor`. Strands, level names and course texts are in `site.json`. A course may give a strand its own line of description with `"strand_text": { "sounds": "..." }`, and say at which levels a strand belongs with `"strand_levels": { "fundamentals": ["pre-a1", "a1", "a2"] }`: on a level page, a strand with no lesson at that level shows its heading and "not written yet" as a reminder, except at a level outside its list, where it is left out (English: no Speaking or Expressions at Pre-A1, no Fundamentals from B1). A strand not named belongs at every level, and a strand that has a lesson at a level is always shown.
 
 ## The .bat files
 

@@ -1,0 +1,110 @@
+{
+ "title": "On the Table",
+ "subtitle": "Listen and tap: eight things",
+ "level": "pre-a1",
+ "topic": "Listen and tap",
+ "type": "hotspots",
+ "review": "Written by Claude, 3 Dec 2026. Check the Burmese meanings.",
+ "intro": "Explore: tap a thing in the picture to hear its name and a sentence. Quiz: listen to the word, then tap it. Use it: a sentence has a word missing, tap the thing that fills it.",
+ "glossary_dir": "eng/listening/on_the_table/",
+ "audio_ver": "2612031123",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "slides": [
+  {
+   "img": "img/vocab/table.jpg",
+   "alt": "A wooden table. On it: a red book, a blue pen, a yellow cup and a pink eraser. Under it: a green bag, a purple umbrella, a red ball and a brown box.",
+   "spots": [
+    {
+     "x": 25.4,
+     "y": 23.7,
+     "w": 25.4,
+     "h": 22.9,
+     "fr": "book",
+     "en": "စာအုပ်",
+     "sentence": "The red book is on the table.",
+     "audio": "book.mp3",
+     "sentence_audio": "book_s.mp3"
+    },
+    {
+     "x": 45.7,
+     "y": 25.9,
+     "w": 14.8,
+     "h": 13.7,
+     "fr": "pen",
+     "en": "ဘောပင်",
+     "sentence": "The blue pen is on the table.",
+     "audio": "pen.mp3",
+     "sentence_audio": "pen_s.mp3"
+    },
+    {
+     "x": 64.4,
+     "y": 22.0,
+     "w": 13.5,
+     "h": 18.6,
+     "fr": "cup",
+     "en": "ခွက်",
+     "sentence": "The yellow cup is on the table.",
+     "audio": "cup.mp3",
+     "sentence_audio": "cup_s.mp3"
+    },
+    {
+     "x": 79.7,
+     "y": 25.7,
+     "w": 10.5,
+     "h": 10.4,
+     "fr": "eraser",
+     "en": "ခဲဖျက်",
+     "sentence": "The pink eraser is on the table.",
+     "audio": "eraser.mp3",
+     "sentence_audio": "eraser_s.mp3"
+    },
+    {
+     "x": 19.3,
+     "y": 68.0,
+     "w": 24.2,
+     "h": 40.7,
+     "fr": "bag",
+     "en": "အိတ်",
+     "sentence": "The green bag is under the table.",
+     "audio": "bag.mp3",
+     "sentence_audio": "bag_s.mp3"
+    },
+    {
+     "x": 38.1,
+     "y": 63.3,
+     "w": 11.4,
+     "h": 56.0,
+     "fr": "umbrella",
+     "en": "ထီး",
+     "sentence": "The umbrella is purple.",
+     "audio": "umbrella.mp3",
+     "sentence_audio": "umbrella_s.mp3"
+    },
+    {
+     "x": 52.1,
+     "y": 75.7,
+     "w": 15.9,
+     "h": 24.8,
+     "fr": "ball",
+     "en": "ဘောလုံး",
+     "sentence": "The red ball is under the table.",
+     "audio": "ball.mp3",
+     "sentence_audio": "ball_s.mp3"
+    },
+    {
+     "x": 78.0,
+     "y": 70.8,
+     "w": 31.6,
+     "h": 39.6,
+     "fr": "box",
+     "en": "သေတ္တာ",
+     "sentence": "The brown box is under the table.",
+     "audio": "box.mp3",
+     "sentence_audio": "box_s.mp3"
+    }
+   ]
+  }
+ ]
+}

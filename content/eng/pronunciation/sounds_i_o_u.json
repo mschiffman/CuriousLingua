@@ -1,0 +1,135 @@
+{
+ "title": "Short Words: i, o and u",
+ "subtitle": "pig, big · dog, box · sun, bus",
+ "level": "pre-a1",
+ "topic": "Sounds in words",
+ "order": 2,
+ "type": "words",
+ "review": "Written by Claude for CEFR Pre-A1: single short words that the Pre-A1 readers and picture words already use, heard and repeated, with no rules to learn. Check the Burmese meanings (they are mine) and the IPA (British).",
+ "intro": "Listen to each word and say it. Then play the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "eng/pronunciation/sounds_i_o_u/",
+ "audio_ver": "2612031151",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "listen_pick": "fr",
+ "groups": [
+  {
+   "title": "i, as in pig",
+   "sub": "A short sound. Smile a little.",
+   "notes": [
+    "Listen: pig, big. Only the first sound changes."
+   ],
+   "words": [
+    {
+     "fr": "pig",
+     "ipa": "/pɪɡ/",
+     "en": "ဝက်",
+     "audio": "pig.mp3"
+    },
+    {
+     "fr": "big",
+     "ipa": "/bɪɡ/",
+     "en": "ကြီးသော",
+     "audio": "big.mp3"
+    },
+    {
+     "fr": "six",
+     "ipa": "/sɪks/",
+     "en": "ခြောက်",
+     "audio": "six.mp3"
+    },
+    {
+     "fr": "sit",
+     "ipa": "/sɪt/",
+     "en": "ထိုင်သည်",
+     "audio": "sit.mp3"
+    },
+    {
+     "fr": "fish",
+     "ipa": "/fɪʃ/",
+     "en": "ငါး",
+     "audio": "fish.mp3"
+    }
+   ]
+  },
+  {
+   "title": "o, as in dog",
+   "sub": "Make your mouth round.",
+   "notes": [
+    "Listen: box, fox. They end with the same sound."
+   ],
+   "words": [
+    {
+     "fr": "dog",
+     "ipa": "/dɒɡ/",
+     "en": "ခွေး",
+     "audio": "dog.mp3"
+    },
+    {
+     "fr": "box",
+     "ipa": "/bɒks/",
+     "en": "သေတ္တာ",
+     "audio": "box.mp3"
+    },
+    {
+     "fr": "fox",
+     "ipa": "/fɒks/",
+     "en": "မြေခွေး",
+     "audio": "fox.mp3"
+    },
+    {
+     "fr": "hot",
+     "ipa": "/hɒt/",
+     "en": "ပူသော",
+     "audio": "hot.mp3"
+    },
+    {
+     "fr": "sock",
+     "ipa": "/sɒk/",
+     "en": "ခြေအိတ်",
+     "audio": "sock.mp3"
+    }
+   ]
+  },
+  {
+   "title": "u, as in sun",
+   "sub": "A short sound, with your mouth relaxed.",
+   "notes": [
+    "Listen: sun, bus, cup."
+   ],
+   "words": [
+    {
+     "fr": "sun",
+     "ipa": "/sʌn/",
+     "en": "နေ",
+     "audio": "sun.mp3"
+    },
+    {
+     "fr": "bus",
+     "ipa": "/bʌs/",
+     "en": "ဘတ်စ်ကား",
+     "audio": "bus.mp3"
+    },
+    {
+     "fr": "cup",
+     "ipa": "/kʌp/",
+     "en": "ခွက်",
+     "audio": "cup.mp3"
+    },
+    {
+     "fr": "duck",
+     "ipa": "/dʌk/",
+     "en": "ဘဲ",
+     "audio": "duck.mp3"
+    },
+    {
+     "fr": "mum",
+     "ipa": "/mʌm/",
+     "en": "အမေ",
+     "audio": "mum.mp3"
+    }
+   ]
+  }
+ ]
+}

@@ -1036,6 +1036,8 @@ def level_page(k, code, items):
 <div class="mt-4 flex flex-wrap gap-2">{"".join(f'<a class="btn py-1.5{" btn-on" if x == code else ""}" href="{x}.html">{lv(x)}</a>' for x in c["levels"])}</div>'''
     for s in c["strands"]:
         ls = [L for L in items if L["strand"] == s and L.get("level") == code]
+        if not ls and code not in c.get("strand_levels", {}).get(s, c["levels"]):
+            continue   # an empty category outside its levels ("strand_levels" in site.json): no heading, no reminder. One with a lesson always shows
         body += f'<section class="mt-10"><h2 class="text-2xl font-semibold" data-reveal>{e(C["strands"][s][0])}</h2>'
         body += grid([tile(L, rel, False) for L in ls]) if ls else soon(f"{C['strands'][s][0]} lessons for {lv(code)} are not written yet.")
         body += "</section>"
