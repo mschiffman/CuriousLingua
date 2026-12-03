@@ -82,8 +82,13 @@ def hero_canvas(which):
 INFO = [("videos", "Videos"), ("about", "About"), ("contact", "Contact"), ("privacy", "Privacy")]   # the links at the foot of every page
 
 
-def frame(rel, title, body, course=None, tail="", cls="site", head="", foot=True):
+PAGES = []   # every page frame() has made, for sitemap.xml
+
+
+def frame(rel, title, body, course=None, tail="", cls="site", head="", foot=True, desc="", image=None, kind="website"):
+    """`desc`, `image` and `kind` are for search engines and link previews: see lib.meta()."""
     r = up(rel)
+    PAGES.append(rel)
     nav = "".join(
         f'<a href="{r}{k}/index.html" data-course="{k}" class="rounded-lg px-2.5 py-1.5 font-bold hover:bg-accent/10 hover:text-accent'
         f'{" bg-accent/10 text-accent" if k == course else ""}">{e(c["name"])}</a>' for k, c in C["courses"].items())
@@ -125,7 +130,7 @@ def frame(rel, title, body, course=None, tail="", cls="site", head="", foot=True
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google" content="notranslate">
 <title>{e(title)}</title>
-<link rel="icon" type="image/png" href="{r}assets/img/favicon.png">
+{lib.meta(rel, title, desc, image, kind)}<link rel="icon" type="image/png" href="{r}assets/img/favicon.png">
 <link rel="stylesheet" href="{r}assets/css/site.css">
 {MOTION_HEAD}{head}</head>
 <body class="{cls}"{f' data-course="{course}"' if course else ""}>
@@ -847,6 +852,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     related = L.get("_rel", ())   # the lessons this one names in "related", and the ones that name it
     course = C["courses"][L["course"]]
     title = L.get("title", L["slug"])
+    seo = {"desc": lib.lesson_brief(L, parent), "image": lib.lesson_picture(L), "kind": "article"}   # for search engines and link previews
     pager = '<div class="mt-12 flex flex-wrap items-center gap-3" data-nav>'
     pager += f'<a class="btn" href="{r}{prev["url"]}">&larr; {e(prev.get("title", ""))}</a>' if prev else ""
     pager += f'<a class="btn ml-auto" href="{r}{nxt["url"]}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""
@@ -925,7 +931,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
         body = (READER.replace("__END__", end).replace("__PLAY__", ICON_PLAY).replace("__IMG__", ICON_IMG).replace("__TITLE__", e(title))
                 .replace("__LEVEL__", lv(L.get("level"))).replace("__BACK__", f'{r}{L["course"]}/{L["strand"]}/index.html'))
         tail = f'{data_script(L, r)}\n<script src="{r}assets/js/site.js"></script>\n<script defer src="{r}assets/js/alpine.min.js"></script>'
-        return frame(rel, f"{title} | {course['name']}", body, L["course"], tail, cls="site flex h-dvh flex-col overflow-hidden", foot=False)
+        return frame(rel, lib.lesson_title(L, parent), body, L["course"], tail, cls="site flex h-dvh flex-col overflow-hidden", foot=False, **seo)
 
     shell = {"dialogue": LINES, "shadow": SHADOW, "practice": PRACTICE, "text": TEXT.replace("__ALT__", e(L.get("img_alt", "Picture goes here")))}.get(L.get("type"))
     shell = {"words": WORDS, "hotspots": HOTSPOTS, "timeline": TIMELINE, "family": FAMILY}.get(L.get("type"), shell)
@@ -990,7 +996,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
 {pager}
 </main>'''
     tail = f'{data_script(L, r)}\n<script src="{r}assets/js/site.js"></script>\n<script defer src="{r}assets/js/alpine.min.js"></script>'
-    return frame(rel, f"{title} | {course['name']}", body, L["course"], tail, head=PICTURE_CSS if L.get("type") in ("words", "hotspots") else FAMILY_CSS if L.get("type") == "family" else "")
+    return frame(rel, lib.lesson_title(L, parent), body, L["course"], tail, head=PICTURE_CSS if L.get("type") in ("words", "hotspots") else FAMILY_CSS if L.get("type") == "family" else "", **seo)
 
 
 # ------------------------------------------------------------------ index pages
@@ -1024,7 +1030,8 @@ def course_home(k, items):
 <p class="mt-1 text-muted" data-reveal>Not sure of your level? Pick the one whose lessons look just slightly too hard.</p>{grid([levels])}</section>
 <section id="skills" class="wrap scroll-mt-28 pb-4"><h2 class="text-3xl font-semibold" data-reveal>Or pick a skill</h2>{grid([strands])}</section>
 </main>'''
-    write(rel, frame(rel, f"{c['name']} | {C['site_name']}", body, k, f'<script src="../assets/js/site.js"></script>'))
+    write(rel, frame(rel, f"Learn {c['name']} Free: Lessons with Audio | {lib.brand()}", body, k, f'<script src="../assets/js/site.js"></script>',
+                     desc=f"{c['tagline']} Free {c['name']} lessons with audio, {c['range']}: {', '.join(C['strands'][s][0].lower() for s in c['strands'])}. No account."))
 
 
 def level_page(k, code, items):
@@ -1041,7 +1048,8 @@ def level_page(k, code, items):
         body += f'<section class="mt-10"><h2 class="text-2xl font-semibold" data-reveal>{e(C["strands"][s][0])}</h2>'
         body += grid([tile(L, rel, False) for L in ls]) if ls else soon(f"{C['strands'][s][0]} lessons for {lv(code)} are not written yet.")
         body += "</section>"
-    write(rel, frame(rel, f"{lv(code)} | {c['name']}", body + "</main>", k, '<script src="../../assets/js/site.js"></script>'))
+    write(rel, frame(rel, f"{c['name']} {lv(code)} ({C['levels'][code]}): Free Lessons | {lib.brand()}", body + "</main>", k, '<script src="../../assets/js/site.js"></script>',
+                     desc=f"Free {c['name']} lessons at level {lv(code)} ({C['levels'][code].lower()}), with audio. {c['can'][code]}"))
 
 
 # The search box of a strand page. It hides the tiles that do not match what is typed (every word must be found in the
@@ -1115,7 +1123,8 @@ def strand_page(k, s, items):
         body += f'<section class="mt-10" data-find-group><h2 class="text-2xl font-semibold" data-reveal>{e(t)}</h2>{grid([tile(L, rel, find=find) for L in group])}</section>'
     if not ls:
         body += soon("These lessons are not written yet.")
-    write(rel, frame(rel, f"{C['strands'][s][0]} | {c['name']}", body + "</main>", k, '<script src="../../assets/js/site.js"></script>' + (FIND_JS if find else "")))
+    write(rel, frame(rel, f"{c['name']} {C['strands'][s][0]}: Free Lessons | {lib.brand()}", body + "</main>", k, '<script src="../../assets/js/site.js"></script>' + (FIND_JS if find else ""),
+                     desc=f"{c['name']} {C['strands'][s][0].lower()}: {strand_text(k, s)} Free lessons with audio, {c['range']}."))
 
 
 # Home page: words for the moving band under the hero, and the four steps of a lesson
@@ -1184,7 +1193,9 @@ def home(all_lessons):
 <div class="space-langs">{pills}</div>
 </div></section>
 </main>'''
-    write("index.html", frame("index.html", C["site_name"], body, cls="site home"))
+    names = [c["name"] for c in courses.values()]
+    write("index.html", frame("index.html", f"{lib.brand()}: Free {', '.join(names[:-1])} and {names[-1]} Lessons", body, cls="site home",
+                              desc=f"Learn a language by ear, by eye and out loud. Free {', '.join(names[:-1])} and {names[-1]} lessons with real audio: read, listen, speak, and check what stuck. No account."))
 
 
 # ------------------------------------------------------------------ About, Contact, Privacy Policy
@@ -1268,7 +1279,7 @@ def info_pages():
         more = ('<div class="mt-10 flex flex-wrap gap-3"><a class="btn btn-primary" href="index.html#courses">Choose a language</a>'
                 '<a class="btn" href="contact.html">Contact us</a></div>') if slug == "about" else ""
         body = f'<main>\n{info_head(kicker, title, lead)}\n<div class="wrap py-8 sm:py-12"><article class="page-text">\n{text}\n</article>{more}</div>\n</main>'
-        write(f"{slug}.html", frame(f"{slug}.html", f"{title} | {C['site_name']}", body))
+        write(f"{slug}.html", frame(f"{slug}.html", title if lib.brand() in title else f"{title} | {lib.brand()}", body, desc=lead))
     key = C.get("contact", {}).get("access_key", "").strip()
     if not key:
         print('  contact.html: the form cannot send yet. Put the Web3Forms access key in site.json ("contact": {"access_key": "..."}).')
@@ -1292,7 +1303,7 @@ def info_pages():
 <p><a href="index.html">Back to the lessons</a></p></div>
 </div></div>
 </main>"""
-    write("contact.html", frame("contact.html", f"Contact | {C['site_name']}", body, tail=CONTACT_JS))
+    write("contact.html", frame("contact.html", f"Contact | {lib.brand()}", body, tail=CONTACT_JS, desc="A question, a mistake you spotted in a lesson, an idea for a story? Write to us."))
 
 
 def videos_page(all_lessons):
@@ -1321,7 +1332,7 @@ def videos_page(all_lessons):
             "The code at the end of a video's title is its lesson: F13 is curiouslingua.com/f13.")
     body = (f'<main>\n{info_head("Videos", "Every video, with its lesson", lead)}\n<div class="wrap pb-4">'
             + ("".join(sections) if sections else soon("No videos yet.")) + "</div>\n</main>")
-    write("videos.html", frame("videos.html", f"Videos | {C['site_name']}", body))
+    write("videos.html", frame("videos.html", f"Lesson Videos | {lib.brand()}", body, desc="Every lesson video, by language, each with its lesson on the site. The code at the end of a video's title is its lesson."))
     return n
 
 
@@ -1339,16 +1350,17 @@ def offline_index(all_lessons, have):
         else:
             body += soon("No offline files built yet. Run 3_offline.bat.")
         body += "</section>"
-    write(rel, frame(rel, f"Offline lessons | {C['site_name']}", body + "</main>"))
+    write(rel, frame(rel, f"Offline lessons | {lib.brand()}", body + "</main>"))
 
 
 def forward(rel, target, title):
     """A page that only sends the visitor on to `target` (an address relative to the page)."""
     t = e(target)
+    full = e(lib.address(os.path.normpath(os.path.join(os.path.dirname(rel), target)).replace("\\", "/")) or target)   # the page it stands for, as search engines know it
     write(rel, f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<link rel="canonical" href="{t}"><meta http-equiv="refresh" content="0; url={t}">
+<link rel="canonical" href="{full}"><meta http-equiv="refresh" content="0; url={t}">
 <script>location.replace({js(target)} + location.hash)</script></head>
 <body><p><a href="{t}">{e(title)}</a></p></body></html>
 ''')
@@ -1383,6 +1395,21 @@ def forward_pages(all_lessons):
             forward(oid + ".html", L["slug"] + ".html", title)
             n += 1
     return n
+
+
+def sitemap(all_lessons):
+    """sitemap.xml: the address of every page the build made, and of every hand-made lesson page (a grammar chapter, a
+    mind map), for search engines. robots.txt names it, and keeps the one-file download copies out of search results
+    (each is a second copy of a page that is already listed). Nothing is written without "site_url" in site.json."""
+    if not lib.address("index.html"):
+        print('  no sitemap.xml: site.json has no "site_url"')
+        return 0
+    rels = list(PAGES) + [L["url"] for L in all_lessons if L.get("type") in lib.HAND and os.path.exists(os.path.join(ROOT, L["url"]))]
+    urls = sorted({lib.address(rel) for rel in rels}, key=lambda u: (u.count("/"), u))
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/single/\n\nSitemap: {lib.address('sitemap.xml')}\n")
+    return len(urls)
 
 
 def offline_copies():
@@ -1468,8 +1495,9 @@ def main():
         os.remove(old)
         print("  removed offline/index.html")
     fwd = forward_pages(all_lessons + extras)
+    listed = sitemap(all_lessons + extras)
     write("assets/data/catalog.json", json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
-    print(f"built {len(catalog)} lesson pages and {len(extras)} supplement pages, {len(have)} with an offline copy, {fwd} forwarding pages, {videos} videos listed on videos.html")
+    print(f"built {len(catalog)} lesson pages and {len(extras)} supplement pages, {len(have)} with an offline copy, {fwd} forwarding pages, {videos} videos listed on videos.html, {listed} addresses in sitemap.xml")
 
 
 if __name__ == "__main__":

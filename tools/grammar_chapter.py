@@ -18,7 +18,7 @@ Run it again after editing a chapter, and after an audio upload (the page carrie
 Pictures are optional: img/grammar/<course>/<slug>/1.jpg ... one per scene, written into the page so the offline copy has them.
 Standard library only.
 """
-import base64, json, os, re, sys
+import base64, html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
@@ -117,8 +117,12 @@ def one(path):
     L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos,
              speech=SPEECH.get(C["courses"][course]["lang"], "en-US"))
     base = C["media_base"].rstrip("/") + "/" + doc["aud_dir"].strip("/") + "/"
+    seen = dict(doc, course=course, strand=strand, slug=name)   # the lesson as lib's title and description helpers expect it
+    title = lib.lesson_title(seen)
+    picture = next((f"img/{strand}/{course}/{name}/1{ext}" for ext in (".jpg", ".webp", ".png") if os.path.exists(os.path.join(ROOT, "img", strand, course, name, "1" + ext))), None)
     page = (open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
-            .replace("__TITLE__", f"{doc['title']} | {C['site_name']}")
+            .replace("__TITLE__", html.escape(title))
+            .replace("__META__", lib.meta(f"{course}/{strand}/{name}.html", title, lib.lesson_brief(seen), picture, "article"))   # for search engines and link previews
             .replace("__FONTS__", fonts(ch["langs"]))
             .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
             .replace("/*__KEYS__*/{}", json.dumps(keys))

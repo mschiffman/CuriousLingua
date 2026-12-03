@@ -174,6 +174,18 @@ Three pages about the site itself, linked from the footer of every page: `about.
 - The **Contact** form is delivered by [Web3Forms](https://web3forms.com), a form-forwarding service (a site with no server cannot send email itself). Its access key goes in `site.json`: `"contact": { "access_key": "..." }`. The key stands for the mailbox, so no email address is written in the page. While the key is empty the build says so and the form tells visitors it is not switched on yet. Spam: a hidden box only robots tick, and a form sent within 3 seconds of opening the page is thanked but never sent.
 - When the site starts doing something new with visitors' information (analytics, a newsletter, comments, ads), update `privacy.md` and its date.
 
+## Search engines and link previews
+
+Every generated page tells search engines and messaging apps what it is. Nothing to write per lesson: the build takes it from the lesson file. Three lines in `site.json` switch it on: `"site_url": "https://curiouslingua.com/"` (without it none of this is written), `"brand": "CuriousLingua"` (the name in page titles and previews; the page header keeps `site_name`), and `"share_image": "assets/img/share.png"` (the picture a shared link shows when the page has none of its own; 1200 x 630).
+
+- **Page title**, written the way people search: `The Shopping List · A2 English Listening | CuriousLingua` (title, level, course, strand).
+- **Description**: the lesson's `subtitle` and `intro`, cut to one or two lines. So write those two for a stranger who has never seen the site.
+- **Link preview** (Facebook, Viber, WhatsApp): the same title and description, with the lesson's own first picture (a reading text's `img`, a hotspot picture, a reader's first page) or else `share_image`. Facebook keeps the preview it saw first: after changing a page, paste its address into Facebook's Sharing Debugger and press "Scrape Again".
+- **One true address** per page (`rel="canonical"`), without `.html`, as Cloudflare serves it. The short addresses (`/f13`) point to their lesson and stay out of search results.
+- **`sitemap.xml`** lists every page the build made plus the hand-made lesson pages; **`robots.txt`** names it and keeps the one-file download copies (`*/single/`) out of search results. Both are rewritten by every build. Give `https://curiouslingua.com/sitemap.xml` to Google Search Console once.
+
+The code is in one place, `tools/lib.py` (`meta`, `lesson_title`, `lesson_brief`); `build.py` and `grammar_chapter.py` both call it. A grammar chapter page gets its new head lines the next time `7_grammar.bat` runs. Not done: the lesson text itself is still drawn by JavaScript, so a search engine reads it only if it runs the page.
+
 ## Publishing
 
 This folder is a git repository; its remote is the public GitHub repository `mschiffman/CuriousLingua` (branch `main`). `5_publish.bat` rebuilds, commits and pushes. The site is online at https://curiouslingua.mschiffm.workers.dev/ : the Cloudflare Worker `curiouslingua` rebuilds it from `main` after every push (`wrangler.jsonc` serves this folder as a static site; `.assetsignore` lists what stays off the live site). `media\`, the offline copies and the working folders are in `.gitignore`.

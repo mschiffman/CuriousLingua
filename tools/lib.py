@@ -1,6 +1,6 @@
 """Shared helpers for the site tools: reading site.json and the lesson files, and working out
 which audio clips and images each lesson needs. Standard library only."""
-import json, os, re
+import html, json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVEL_ORDER = ["pre-a1", "a1", "a2", "b1", "b2", "c1"]
@@ -174,3 +174,98 @@ def media_dir(L):
 def clip_file(L, n):
     d = media_dir(L)
     return os.path.join(d, f"{n:02d}.mp3") if d else None
+
+
+# ------------------------------------------------------------------ what search engines and shared links see
+# One place for it: build.py (every generated page) and grammar_chapter.py (the chapter pages) both ask here.
+_CFG = None
+
+
+def _c():
+    global _CFG
+    if _CFG is None:
+        _CFG = cfg()
+    return _CFG
+
+
+def brand():
+    """The site's name in page titles and link previews: "brand" in site.json, else "site_name" (the name in the page header)."""
+    return _c().get("brand") or _c()["site_name"]
+
+
+def address(rel):
+    """The public address of a page, as visitors and search engines see it: "site_url" in site.json plus the page's
+    path without ".html" or "index.html" (Cloudflare serves eng/reading/amber.html at .../eng/reading/amber).
+    None when site.json has no "site_url": then no page gets an address, a preview or a place in the sitemap."""
+    base = _c().get("site_url")
+    if not base:
+        return None
+    rel = rel.replace("\\", "/")
+    if rel == "index.html" or rel.endswith("/index.html"):
+        rel = rel[:-len("index.html")]
+    elif rel.endswith(".html"):
+        rel = rel[:-5]
+    return base.rstrip("/") + "/" + urllib.parse.quote(rel)
+
+
+def brief(text, limit=158):
+    """A text as one plain line of at most `limit` characters, cut at a word: the description under a search result."""
+    text = re.sub(r"<[^>]+>", "", text or "")
+    text = " ".join(re.sub(r"\*\*|__|`", "", text).split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1]
+    return cut[:cut.rfind(" ")].rstrip(" ,;:.") + "…"
+
+
+def level_code(code):
+    return code.upper().replace("PRE-A1", "Pre-A1") if code else ""
+
+
+def lesson_title(L, parent=None):
+    """A lesson's page title, written the way people search: "The Shopping List · A2 English Listening | <brand>"."""
+    C = _c()
+    what = " ".join(x for x in (level_code(L.get("level") or (parent or {}).get("level")), C["courses"][L["course"]]["name"], C["strands"][L["strand"]][0]) if x)
+    return f'{L.get("title", L["slug"])} · {what} | {brand()}'
+
+
+def lesson_brief(L, parent=None):
+    """A lesson's description: its subtitle and introduction, else a plain line saying what kind of lesson it is."""
+    C = _c()
+    text = " ".join(x.strip() + ("" if x.strip()[-1] in ".!?…" else ".") for x in (L.get("subtitle"), L.get("intro")) if x and x.strip())
+    course, strand = C["courses"][L["course"]]["name"], C["strands"][L["strand"]][0].lower()
+    level = level_code(L.get("level") or (parent or {}).get("level"))
+    plain = f'A free {course} {strand} lesson{" at level " + level if level else ""}, with audio.'
+    if parent:
+        plain = f'Practice for “{parent.get("title", "")}”: a free {course} {strand} lesson{" at level " + level if level else ""}.'
+    return brief(f"{text} {plain}" if len(text) < 90 else text)
+
+
+def lesson_picture(L):
+    """The picture a shared link to this lesson shows: the lesson's own first picture when it has one on the site."""
+    for rel in images(L):
+        if os.path.exists(os.path.join(ROOT, *rel.split("/"))):
+            return rel
+    return None
+
+
+def meta(rel, title, desc="", image=None, kind="website"):
+    """The lines of a page's <head> for search engines and for link previews (Facebook, Viber, WhatsApp, X): the
+    description, the page's one true address, and the Open Graph card. `image` is a site-relative picture; without one
+    the card shows "share_image" from site.json. Returns "" when site.json has no "site_url"."""
+    url = address(rel)
+    if not url:
+        return ""
+    e = lambda x: html.escape(x, quote=True)
+    desc = brief(desc)
+    image = image or _c().get("share_image")
+    out = [f'<meta name="description" content="{e(desc)}">'] if desc else []
+    out += [f'<link rel="canonical" href="{e(url)}">', f'<meta property="og:type" content="{kind}">', f'<meta property="og:site_name" content="{e(brand())}">',
+            f'<meta property="og:title" content="{e(title.rsplit(" | ", 1)[0])}">', f'<meta property="og:url" content="{e(url)}">']
+    if desc:
+        out.append(f'<meta property="og:description" content="{e(desc)}">')
+    if image and os.path.exists(os.path.join(ROOT, *image.split("/"))):
+        out += [f'<meta property="og:image" content="{e(_c()["site_url"].rstrip("/") + "/" + urllib.parse.quote(image))}">', '<meta name="twitter:card" content="summary_large_image">']
+    else:
+        out.append('<meta name="twitter:card" content="summary">')
+    return "\n".join(out) + "\n"
