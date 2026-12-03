@@ -1,0 +1,76 @@
+{
+ "title": "The Vikings: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "vikings",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "She is a",
+     "answer": "skilled",
+     "after": "cook: everything she makes is delicious."
+    },
+    {
+     "before": "The water is",
+     "answer": "shallow",
+     "after": "here: it only comes up to my knees."
+    },
+    {
+     "before": "The",
+     "answer": "merchants",
+     "after": "in the market sell cloth, spices and tea."
+    },
+    {
+     "before": "Rice and beans are the main",
+     "answer": "crops",
+     "after": "in this region."
+    },
+    {
+     "before": "They",
+     "answer": "settled",
+     "after": "their argument and shook hands."
+    },
+    {
+     "before": "We had a map and a",
+     "answer": "compass",
+     "after": ", so we did not get lost."
+    },
+    {
+     "before": "For centuries, the two countries",
+     "answer": "traded",
+     "after": "silk for silver."
+    },
+    {
+     "before": "Look",
+     "answer": "ahead",
+     "after": "when you are driving, not at your phone."
+    },
+    {
+     "before": "It takes",
+     "answer": "courage",
+     "after": "to speak in front of a hundred people."
+    },
+    {
+     "before": "The child opened the box out of",
+     "answer": "curiosity",
+     "after": "."
+    },
+    {
+     "before": "His",
+     "answer": "knowledge",
+     "after": "of plants is amazing: he knows the name of every flower."
+    },
+    {
+     "before": "The roof is made of",
+     "answer": "overlapping",
+     "after": "tiles, so the rain cannot get in."
+    }
+   ]
+  }
+ ]
+}

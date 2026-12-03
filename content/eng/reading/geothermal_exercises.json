@@ -1,0 +1,178 @@
+{
+ "title": "Geothermal energy: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "geothermal",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "The centre of the Earth is as hot as the surface of the Sun.",
+     "answer": true
+    },
+    {
+     "q": "All of the Earth’s heat is left over from the birth of the planet.",
+     "answer": false
+    },
+    {
+     "q": "The Romans led hot water into their public baths.",
+     "answer": true
+    },
+    {
+     "q": "A geothermal heat pump only works near a volcano.",
+     "answer": false
+    },
+    {
+     "q": "A few metres down, the temperature of the ground hardly changes.",
+     "answer": true
+    },
+    {
+     "q": "Geothermal energy only works when the sun is shining.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "Where does the rest of the Earth’s heat come from?",
+     "options": [
+      "From the Sun",
+      "From radioactive elements breaking down in the rock",
+      "From volcanoes"
+     ],
+     "answer": 1,
+     "why": "“The rest is produced all the time by radioactive elements that slowly break down deep inside the rock.”"
+    },
+    {
+     "q": "What did ancient peoples do at hot springs?",
+     "options": [
+      "They washed, cooked and healed their aches and pains",
+      "They made electricity",
+      "They drilled deep wells"
+     ],
+     "answer": 0,
+     "why": "“Wherever hot water came out of the ground, in hot springs, ancient peoples gathered to wash, to cook and to heal their aches and pains.”"
+    },
+    {
+     "q": "How is electricity generated from the Earth’s heat?",
+     "options": [
+      "Hot water is poured over rocks",
+      "The wind turns the turbines",
+      "Steam from deep wells turns turbines"
+     ],
+     "answer": 2,
+     "why": "“In places where hot rock lies close to the surface, engineers drill deep wells and bring up steam, which turns turbines and generates electricity.”"
+    },
+    {
+     "q": "How many homes in Iceland are heated from under the ground?",
+     "options": [
+      "About nine out of ten",
+      "About one out of ten",
+      "About half"
+     ],
+     "answer": 0,
+     "why": "“In Iceland, a land of volcanoes, hot water from under the ground heats about nine homes out of ten.”"
+    },
+    {
+     "q": "What does a heat pump do in summer?",
+     "options": [
+      "It takes heat from the ground into the house",
+      "It takes heat out of the house and gives it back to the ground",
+      "It stops working"
+     ],
+     "answer": 1,
+     "why": "“In summer, it does the opposite: it takes heat out of the house and gives it back to the ground.”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "At its centre the Earth is as hot as the surface of the",
+     "answer": "Sun",
+     "after": "."
+    },
+    {
+     "before": "The Romans led the hot water through",
+     "answer": "pipes",
+     "after": "into their public baths."
+    },
+    {
+     "before": "The first power station of this kind was built in",
+     "answer": "Italy",
+     "after": "."
+    },
+    {
+     "before": "But you do not need a",
+     "answer": "volcano",
+     "after": "."
+    },
+    {
+     "before": "A loop of pipe is buried in the",
+     "answer": "garden",
+     "after": "."
+    },
+    {
+     "before": "It works whether or not the sun shines or the",
+     "answer": "wind",
+     "after": "blows."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "The inside of the Earth is very hot, and this geothermal energy will never run out. People have used hot springs for ten thousand years, and today steam from deep wells generates electricity and hot water heats homes. A geothermal heat pump uses the steady temperature of the ground to warm a house in winter and cool it in summer."
+    },
+    {
+     "q": "Where does the Earth’s heat come from?",
+     "model": "Part of it is left over from the birth of the planet. The rest is produced all the time by radioactive elements that slowly break down deep inside the rock."
+    },
+    {
+     "q": "How does a geothermal heat pump work in winter and in summer?",
+     "model": "A liquid circulates through a loop of pipe buried in the ground. In winter it takes heat from the ground into the house; in summer it takes heat out of the house and gives it back to the ground."
+    },
+    {
+     "q": "What are the advantages and the problems of geothermal energy?",
+     "model": "It is clean and silent, and it works day and night in every season. But drilling is expensive, and the best places are often far from the cities that need the power."
+    },
+    {
+     "q": "How is your home kept warm or cool? Could the ground help?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the ideas in the order of the text.",
+   "items": [
+    "Where the heat comes from",
+    "Hot springs and Roman baths",
+    "Electricity from steam",
+    "The heat pump",
+    "Advantages and problems"
+   ],
+   "start": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ]
+  }
+ ]
+}

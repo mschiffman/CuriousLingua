@@ -1,0 +1,228 @@
+{
+  "code": "L6",
+  "video": "https://youtube.com/shorts/DUOwcj2fTk4",
+  "title": "The Vikings: Emma Has Read the Article",
+  "subtitle": "Emma explains how the Vikings crossed the ocean. Lucas gets lost with a map.",
+  "level": "b1",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/vikings"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/vikings (skilled, craftsmen, overlapping, shallow, merchants, raided, crops, compass, seabirds, traded, courage, curiosity). No Burmese.",
+  "intro": "Emma has read about the Vikings and their ships. Lucas knows only the helmets with horns, which turn out to be wrong too. Four short scenes, about 2 minutes. It goes with the reading text “The Vikings: Explorers of the Seas” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/vikings/",
+  "aud_ext": "mp3?v=2612030715",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Ships",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, what do you know about the Vikings?"
+        },
+        {
+          "who": "L",
+          "text": "Big beards. Helmets with horns."
+        },
+        {
+          "who": "E",
+          "text": "They didn't have horns on their helmets."
+        },
+        {
+          "who": "L",
+          "text": "No horns? My whole childhood was a lie."
+        },
+        {
+          "who": "E",
+          "text": "They were skilled craftsmen. They built ships from overlapping planks of oak, with one large square sail."
+        },
+        {
+          "who": "L",
+          "text": "Fast?"
+        },
+        {
+          "who": "E",
+          "text": "Fast enough to cross an ocean, and light enough to sail up a shallow river."
+        },
+        {
+          "who": "L",
+          "text": "A ship that does both. My car can't even do hills."
+        }
+      ]
+    },
+    {
+      "title": "At Home",
+      "lines": [
+        {
+          "who": "E",
+          "text": "And most of them weren't fighters. They were farmers, merchants and poets."
+        },
+        {
+          "who": "L",
+          "text": "Poets? With axes?"
+        },
+        {
+          "who": "E",
+          "text": "Some of them raided towns, it's true. But at home they grew crops and kept animals."
+        },
+        {
+          "who": "L",
+          "text": "And who managed the farm when they were at sea?"
+        },
+        {
+          "who": "E",
+          "text": "The women."
+        },
+        {
+          "who": "L",
+          "text": "So the men went sailing and the women did all the work."
+        },
+        {
+          "who": "E",
+          "text": "Does that remind you of anyone?",
+          "note": "Does that remind you of anyone? = do you know someone like that?"
+        },
+        {
+          "who": "L",
+          "text": "I go fishing twice a year, Emma."
+        }
+      ]
+    },
+    {
+      "title": "No Compass",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Here's the amazing part. They had no compass."
+        },
+        {
+          "who": "L",
+          "text": "Then how did they find their way?"
+        },
+        {
+          "who": "E",
+          "text": "By the sun and the stars, the wind, and the seabirds."
+        },
+        {
+          "who": "L",
+          "text": "The birds told them where to go?"
+        },
+        {
+          "who": "E",
+          "text": "Birds fly towards land. The sailors watched them."
+        },
+        {
+          "who": "L",
+          "text": "I had a phone, a map and a compass last Sunday, and we still got lost."
+        },
+        {
+          "who": "E",
+          "text": "You were holding the map upside down.",
+          "note": "upside down = with the top at the bottom."
+        },
+        {
+          "who": "L",
+          "text": "The Vikings didn't even have a map. Nobody could tell them it was upside down."
+        }
+      ]
+    },
+    {
+      "title": "To America",
+      "lines": [
+        {
+          "who": "E",
+          "text": "They reached Iceland, then Greenland, and they traded all the way to Baghdad.",
+          "note": "all the way to = as far as, and it is a long way."
+        },
+        {
+          "who": "L",
+          "text": "By ship? To Baghdad?"
+        },
+        {
+          "who": "E",
+          "text": "Along the great rivers. And around the year 1000, they landed in North America."
+        },
+        {
+          "who": "L",
+          "text": "Before Columbus?"
+        },
+        {
+          "who": "E",
+          "text": "Almost five hundred years before."
+        },
+        {
+          "who": "L",
+          "text": "And nobody told Columbus?"
+        },
+        {
+          "who": "E",
+          "text": "It took courage and curiosity to sail into the unknown like that."
+        },
+        {
+          "who": "L",
+          "text": "I have the curiosity. It's the courage I leave at home. With the map."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The helmets with horns come from pictures and operas of the nineteenth century, not from the Vikings.",
+    "Viking is said “VY-king”; fjord, “fyord”."
+  ],
+  "questions": [
+    {
+      "q": "What were Viking ships built from?",
+      "options": ["Pine and iron", "Overlapping planks of oak", "Animal skins"],
+      "answer": 1,
+      "why": "“They built ships from overlapping planks of oak, with one large square sail.”"
+    },
+    {
+      "q": "Who managed the farm when the men were at sea?",
+      "options": ["The women", "The children", "The poets"],
+      "answer": 0,
+      "why": "“And who managed the farm when they were at sea?” “The women.”"
+    },
+    {
+      "q": "How did the Vikings find their way?",
+      "options": [
+        "With a compass",
+        "With a map",
+        "By the sun, the stars, the wind and the seabirds"
+      ],
+      "answer": 2,
+      "why": "“By the sun and the stars, the wind, and the seabirds.”"
+    },
+    {
+      "q": "How far did they trade?",
+      "options": [
+        "All the way to Baghdad",
+        "All the way to Beijing",
+        "All the way to Cairo"
+      ],
+      "answer": 0,
+      "why": "“they traded all the way to Baghdad.”"
+    },
+    {
+      "q": "When did they land in North America?",
+      "options": [
+        "Around the year 1500",
+        "Around the year 1000",
+        "Around the year 500"
+      ],
+      "answer": 1,
+      "why": "“around the year 1000, they landed in North America.”"
+    }
+  ]
+}

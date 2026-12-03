@@ -236,8 +236,44 @@
   "v": "39c5fa0cc8"
  },
  "eng/listening/l001_asteroid": {
-  "bytes": 2266134,
-  "v": "6827a97c21"
+  "bytes": 2267450,
+  "v": "8196b1eaf0"
+ },
+ "eng/listening/l002_amber": {
+  "bytes": 2014090,
+  "v": "7c3e9b00a1"
+ },
+ "eng/listening/l003_beavers": {
+  "bytes": 2086825,
+  "v": "c52dc2bd16"
+ },
+ "eng/listening/l004_brain": {
+  "bytes": 1980322,
+  "v": "4ad889bc1e"
+ },
+ "eng/listening/l005_crispr": {
+  "bytes": 2230320,
+  "v": "17d3c3775f"
+ },
+ "eng/listening/l006_vikings": {
+  "bytes": 2045929,
+  "v": "2f0fac75d1"
+ },
+ "eng/listening/l007_asia": {
+  "bytes": 2448045,
+  "v": "dcbd897308"
+ },
+ "eng/listening/l008_fossils": {
+  "bytes": 2117114,
+  "v": "4c4b9c125f"
+ },
+ "eng/listening/l009_geothermal": {
+  "bytes": 2244559,
+  "v": "086d1af3e2"
+ },
+ "eng/listening/l010_penguin": {
+  "bytes": 2434610,
+  "v": "10278e155f"
  },
  "eng/pronunciation/shadow_busy_morning": {
   "bytes": 1902556,
@@ -503,6 +539,18 @@
   "bytes": 395233,
   "v": "0a80ee2260"
  },
+ "eng/reading/amber": {
+  "bytes": 2103369,
+  "v": "5583ad0f8d"
+ },
+ "eng/reading/amber_cloze": {
+  "bytes": 393672,
+  "v": "f7f513b1ce"
+ },
+ "eng/reading/amber_exercises": {
+  "bytes": 396524,
+  "v": "ec3eeb1f2a"
+ },
  "eng/reading/ant_grasshopper": {
   "bytes": 3943677,
   "v": "513c0f2c3a"
@@ -514,6 +562,18 @@
  "eng/reading/ant_grasshopper_exercises": {
   "bytes": 395039,
   "v": "937d359928"
+ },
+ "eng/reading/asia": {
+  "bytes": 2924288,
+  "v": "939f72b590"
+ },
+ "eng/reading/asia_cloze": {
+  "bytes": 393779,
+  "v": "270c0e3fb5"
+ },
+ "eng/reading/asia_exercises": {
+  "bytes": 396642,
+  "v": "0ea39ec7f0"
  },
  "eng/reading/asteroid": {
   "bytes": 3871208,
@@ -527,6 +587,18 @@
   "bytes": 395575,
   "v": "f2119a63ab"
  },
+ "eng/reading/beavers": {
+  "bytes": 2315805,
+  "v": "a5abb45d87"
+ },
+ "eng/reading/beavers_cloze": {
+  "bytes": 393730,
+  "v": "3523a4dab6"
+ },
+ "eng/reading/beavers_exercises": {
+  "bytes": 396240,
+  "v": "72137ae47b"
+ },
  "eng/reading/boy_wolf": {
   "bytes": 3993066,
   "v": "aeac03983b"
@@ -538,6 +610,18 @@
  "eng/reading/boy_wolf_exercises": {
   "bytes": 395070,
   "v": "d1688bf226"
+ },
+ "eng/reading/brain_languages": {
+  "bytes": 2173529,
+  "v": "5fa95e421a"
+ },
+ "eng/reading/brain_languages_cloze": {
+  "bytes": 393855,
+  "v": "7486d57d20"
+ },
+ "eng/reading/brain_languages_exercises": {
+  "bytes": 396597,
+  "v": "12b2dff8e6"
  },
  "eng/reading/bundle_sticks": {
   "bytes": 2781166,
@@ -563,6 +647,42 @@
   "bytes": 395007,
   "v": "0e39b5dc82"
  },
+ "eng/reading/crispr": {
+  "bytes": 2457225,
+  "v": "2f123d6d10"
+ },
+ "eng/reading/crispr_cloze": {
+  "bytes": 393798,
+  "v": "dde97784a4"
+ },
+ "eng/reading/crispr_exercises": {
+  "bytes": 396588,
+  "v": "c4a676558b"
+ },
+ "eng/reading/emperor_penguin": {
+  "bytes": 3056525,
+  "v": "3b72716ae3"
+ },
+ "eng/reading/emperor_penguin_cloze": {
+  "bytes": 393785,
+  "v": "a11acfc990"
+ },
+ "eng/reading/emperor_penguin_exercises": {
+  "bytes": 396674,
+  "v": "0e92c575b9"
+ },
+ "eng/reading/fossils": {
+  "bytes": 2910534,
+  "v": "17bb75ee44"
+ },
+ "eng/reading/fossils_cloze": {
+  "bytes": 393691,
+  "v": "3b27f1a81d"
+ },
+ "eng/reading/fossils_exercises": {
+  "bytes": 396338,
+  "v": "3d449ef885"
+ },
  "eng/reading/fox_grapes": {
   "bytes": 3641417,
   "v": "5d82b18f31"
@@ -574,6 +694,18 @@
  "eng/reading/fox_grapes_exercises": {
   "bytes": 394960,
   "v": "242db2a16c"
+ },
+ "eng/reading/geothermal": {
+  "bytes": 2686217,
+  "v": "cc12b4f536"
+ },
+ "eng/reading/geothermal_cloze": {
+  "bytes": 393847,
+  "v": "b1e4c1bf13"
+ },
+ "eng/reading/geothermal_exercises": {
+  "bytes": 396913,
+  "v": "328df835a6"
  },
  "eng/reading/goose_golden_eggs": {
   "bytes": 3650545,
@@ -850,6 +982,18 @@
  "eng/reading/time_exercises": {
   "bytes": 394274,
   "v": "a7cb609792"
+ },
+ "eng/reading/vikings": {
+  "bytes": 2849486,
+  "v": "174ad166b9"
+ },
+ "eng/reading/vikings_cloze": {
+  "bytes": 393833,
+  "v": "8337c56c99"
+ },
+ "eng/reading/vikings_exercises": {
+  "bytes": 396351,
+  "v": "8dc087a819"
  },
  "eng/speaking/e003_thank": {
   "bytes": 1549849,

@@ -1,0 +1,76 @@
+{
+ "title": "The brain and languages: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "brain_languages",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "The pilot",
+     "answer": "controls",
+     "after": "the plane from the cockpit."
+    },
+    {
+     "before": "The two islands are",
+     "answer": "connected",
+     "after": "by a bridge."
+    },
+    {
+     "before": "My shirt is",
+     "answer": "wrinkled",
+     "after": ": I need to iron it."
+    },
+    {
+     "before": "Close your eyes and",
+     "answer": "imagine",
+     "after": "a quiet beach."
+    },
+    {
+     "before": "He lost his",
+     "answer": "balance",
+     "after": "and fell off the bicycle."
+    },
+    {
+     "before": "The flight was",
+     "answer": "smooth",
+     "after": ": we did not feel a thing."
+    },
+    {
+     "before": "He never shows his",
+     "answer": "emotions",
+     "after": ": you cannot tell if he is happy or sad."
+    },
+    {
+     "before": "The builder",
+     "answer": "estimated",
+     "after": "that the work would take three weeks."
+    },
+    {
+     "before": "We",
+     "answer": "store",
+     "after": "the rice in a dry place."
+    },
+    {
+     "before": "Turn the music off, please: I am",
+     "answer": "concentrating",
+     "after": "on my homework."
+    },
+    {
+     "before": "I am thinking of",
+     "answer": "switching",
+     "after": "to a cheaper phone company."
+    },
+    {
+     "before": "Japan has an",
+     "answer": "ageing",
+     "after": "population: more than a quarter of the people are over 65."
+    }
+   ]
+  }
+ ]
+}

@@ -113,7 +113,7 @@ def one(path):
                 break
 
     code = str(doc.get("code") or "").strip()
-    videos = [doc["video"]] if isinstance(doc.get("video"), str) else list(doc.get("video") or ())   # "video": the chapter's video on YouTube, shown as a link
+    videos = [v for v in ([doc["video"]] if isinstance(doc.get("video"), str) else list(doc.get("video") or ())) if v]   # "video": the chapter's video on YouTube, shown as a link. "" is a placeholder: no link
     L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos,
              speech=SPEECH.get(C["courses"][course]["lang"], "en-US"))
     base = C["media_base"].rstrip("/") + "/" + doc["aud_dir"].strip("/") + "/"

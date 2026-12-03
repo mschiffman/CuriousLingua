@@ -1,0 +1,223 @@
+{
+  "code": "L4",
+  "video": "https://youtube.com/shorts/vjX4QgKjOKc",
+  "title": "The Brain: Emma Has Read the Article",
+  "subtitle": "Emma explains what a language does to the brain. Lucas cannot find his keys.",
+  "level": "b1",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/brain_languages"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/brain_languages (brain, neurons, controls, cortex, cerebellum, balance, emotions, store, hippocampus, concentrating). No Burmese.",
+  "intro": "Emma has read what happens in the brain when we learn a language. Lucas would mostly like to know which part remembers where he put his keys. Four short scenes, about 2 minutes. It goes with the reading text “The Brain and Languages” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/brain_languages/",
+  "aud_ext": "mp3?v=2612030708",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Team",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, how much do you think your brain weighs?"
+        },
+        {
+          "who": "L",
+          "text": "Mine? At least five kilos."
+        },
+        {
+          "who": "E",
+          "text": "About 1.4 kilograms. Less than a bag of oranges."
+        },
+        {
+          "who": "L",
+          "text": "That's disappointing."
+        },
+        {
+          "who": "E",
+          "text": "But it contains 86 billion neurons, and it controls everything you do."
+        },
+        {
+          "who": "L",
+          "text": "Even when I'm asleep?"
+        },
+        {
+          "who": "E",
+          "text": "Even then. It controls your breathing all night."
+        },
+        {
+          "who": "L",
+          "text": "So I'm working while I sleep. I knew it."
+        }
+      ]
+    },
+    {
+      "title": "The Parts",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Each part has its own job. The cortex is where you think and plan."
+        },
+        {
+          "who": "L",
+          "text": "Mine is very busy."
+        },
+        {
+          "who": "E",
+          "text": "The cerebellum, at the back, looks after your balance."
+        },
+        {
+          "who": "L",
+          "text": "And the part that remembers where I put my keys?"
+        },
+        {
+          "who": "E",
+          "text": "That's deep inside. It deals with memories and emotions."
+        },
+        {
+          "who": "L",
+          "text": "Mine is on holiday."
+        },
+        {
+          "who": "E",
+          "text": "Your brain can store about 2.5 million gigabytes."
+        },
+        {
+          "who": "L",
+          "text": "And not one of them knows where my keys are."
+        }
+      ]
+    },
+    {
+      "title": "A New Language",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Here's the best part. When you learn a new language, parts of your brain actually grow.",
+          "note": "Here's the best part = now I am going to tell you the most interesting thing."
+        },
+        {
+          "who": "L",
+          "text": "Grow? Like a muscle?"
+        },
+        {
+          "who": "E",
+          "text": "Like a muscle. Scientists looked at people's brains before and after months of language study."
+        },
+        {
+          "who": "L",
+          "text": "And they were bigger?"
+        },
+        {
+          "who": "E",
+          "text": "Some parts were, especially the hippocampus, which is important for memory."
+        },
+        {
+          "who": "L",
+          "text": "So if I learn Japanese, I'll find my keys."
+        },
+        {
+          "who": "E",
+          "text": "I can't promise that."
+        },
+        {
+          "who": "L",
+          "text": "Then what is Japanese for?"
+        }
+      ]
+    },
+    {
+      "title": "Staying Young",
+      "lines": [
+        {
+          "who": "E",
+          "text": "People who use two languages every day are also better at concentrating."
+        },
+        {
+          "who": "L",
+          "text": "I can concentrate. I watched three football matches yesterday."
+        },
+        {
+          "who": "E",
+          "text": "And their brains seem to age more slowly."
+        },
+        {
+          "who": "L",
+          "text": "A language keeps your brain young?"
+        },
+        {
+          "who": "E",
+          "text": "By several years, it seems."
+        },
+        {
+          "who": "L",
+          "text": "Right. I'm starting Japanese tonight."
+        },
+        {
+          "who": "E",
+          "text": "Wonderful. What made you decide?",
+          "note": "What made you decide? = why did you decide?"
+        },
+        {
+          "who": "L",
+          "text": "You said young. I stopped listening after that."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "1.4 is said “one point four”; 2.5 million, “two point five million”.",
+    "hippocampus is said “hip-uh-KAM-pus”; cerebellum, “seh-ruh-BEL-um”."
+  ],
+  "questions": [
+    {
+      "q": "How much does the brain weigh?",
+      "options": ["About 5 kilograms", "About 1.4 kilograms", "About 86 grams"],
+      "answer": 1,
+      "why": "“About 1.4 kilograms.”"
+    },
+    {
+      "q": "Which part looks after your balance?",
+      "options": ["The cerebellum", "The cortex", "The hippocampus"],
+      "answer": 0,
+      "why": "“The cerebellum, at the back, looks after your balance.”"
+    },
+    {
+      "q": "What happens when you learn a new language?",
+      "options": [
+        "Your brain becomes lighter",
+        "You forget your first language",
+        "Parts of your brain grow"
+      ],
+      "answer": 2,
+      "why": "“When you learn a new language, parts of your brain actually grow.”"
+    },
+    {
+      "q": "What is the hippocampus important for?",
+      "options": ["Balance", "Memory", "Breathing"],
+      "answer": 1,
+      "why": "“especially the hippocampus, which is important for memory.”"
+    },
+    {
+      "q": "Why does Lucas decide to learn Japanese?",
+      "options": [
+        "To find his keys",
+        "To travel to Japan",
+        "To keep his brain young"
+      ],
+      "answer": 2,
+      "why": "“You said young.”"
+    }
+  ]
+}

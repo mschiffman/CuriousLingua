@@ -961,7 +961,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
 <div class="mt-3"><span class="chip">{e(x.get("label", "Practice"))}</span></div></a>''' for x in supplements]) + "</section>"
     back = f'<a class="btn mt-4 py-1.5" data-nav href="{r}{parent["url"]}">&larr; {e(parent.get("title", ""))}</a>' if parent else ""
     goes = ""   # at the top, so that a visitor sent here by a video sees at once what else goes with the lesson
-    videos = [L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())   # "video": the lesson's video on YouTube. A link, never the video itself
+    videos = [v for v in ([L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())) if v]   # "video": the lesson's video on YouTube. A link, never the video itself. "" is a placeholder: no button
     rows = [("Goes with this lesson", "".join(f'<a class="btn py-1.5" href="{r}{x["url"]}">{e(related_label(x))}</a>' for x in related)),
             ("This lesson in other languages", "".join(f'<a class="btn py-1.5" href="{r}{x["url"]}">{e(C["courses"][x["course"]]["name"])}: {e(x.get("title", x["slug"]))}</a>' for x in L.get("_langs", ()))),
             ("The video of this lesson", "".join(f'<a class="btn py-1.5" href="{e(v)}" target="_blank" rel="noopener">&#9654; Watch on YouTube</a>' for v in videos))]
@@ -1297,7 +1297,7 @@ def videos_page(all_lessons):
     """videos.html: every lesson that has a "video", by course, each with its YouTube link and its lesson.
     The site shows no video itself: this page and the button on each lesson page are how the two are tied together."""
     def addresses(L):
-        return [L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())
+        return [v for v in ([L["video"]] if isinstance(L.get("video"), str) else list(L.get("video") or ())) if v]   # "" is a placeholder: not listed
     sections, n = [], 0
     for k, c in C["courses"].items():
         ls = sorted((L for L in all_lessons if L["course"] == k and addresses(L)), key=lambda L: (code_of(L) or ("~", 0))[1])

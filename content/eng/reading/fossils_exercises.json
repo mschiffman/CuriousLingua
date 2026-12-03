@@ -1,0 +1,178 @@
+{
+ "title": "Fossils: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "fossils",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "Only a tiny fraction of all animals have left a trace.",
+     "answer": true
+    },
+    {
+     "q": "To become a fossil, a body must lie in the open air for a long time.",
+     "answer": false
+    },
+    {
+     "q": "Usually only the hard parts of the animal remain.",
+     "answer": true
+    },
+    {
+     "q": "A mould is a hollow that has been filled with minerals.",
+     "answer": false
+    },
+    {
+     "q": "A footprint in dried mud is a trace fossil.",
+     "answer": true
+    },
+    {
+     "q": "Fossils always stay at the bottom of the sea.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "Why does it matter that no scavenger comes?",
+     "options": [
+      "The body is not pulled apart",
+      "The water stays clean",
+      "The mud stays soft"
+     ],
+     "answer": 0,
+     "why": "“No scavenger comes to pull it apart.”"
+    },
+    {
+     "q": "Which parts of the animal usually remain?",
+     "options": [
+      "The flesh",
+      "The bones, the teeth and the shells",
+      "The skin"
+     ],
+     "answer": 1,
+     "why": "“The flesh rots away, and only the hard parts remain: the bones, the teeth, the shells.”"
+    },
+    {
+     "q": "What takes the place of the bone?",
+     "options": [
+      "Sand",
+      "Water",
+      "Minerals"
+     ],
+     "answer": 2,
+     "why": "“It dissolves the bone a little at a time and leaves minerals in its place.”"
+    },
+    {
+     "q": "What do trace fossils show?",
+     "options": [
+      "What the animal was doing",
+      "The colour of the animal",
+      "The age of the rock"
+     ],
+     "answer": 0,
+     "why": "“They show you what it was doing: how fast it walked, where it slept, how it looked after its young.”"
+    },
+    {
+     "q": "What brings a fossil close to the surface?",
+     "options": [
+      "Earthquakes",
+      "Wind, rain and ice, which wear away the rock",
+      "Rivers of mud"
+     ],
+     "answer": 1,
+     "why": "“Wind, rain and ice slowly wear away the rock, until one day the fossil lies just below the surface.”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "Nothing is left of it but",
+     "answer": "stone",
+     "after": "."
+    },
+    {
+     "before": "A delta is where the river meets the",
+     "answer": "sea",
+     "after": "."
+    },
+    {
+     "before": "Only the hard parts remain: the bones, the",
+     "answer": "teeth",
+     "after": ", the shells."
+    },
+    {
+     "before": "You can still count its",
+     "answer": "rings",
+     "after": "."
+    },
+    {
+     "before": "The spiral ammonites that people find on",
+     "answer": "beaches",
+     "after": "are often casts."
+    },
+    {
+     "before": "The floor of an ancient sea can end up at the top of a",
+     "answer": "mountain",
+     "after": "."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "A fossil is rare, because the animal must be buried quickly in mud or sand before it is pulled apart or rots away. Water then slowly dissolves the bone and leaves minerals in its place, so that the bone turns to stone. Much later, the rock is worn away and, with luck, someone finds the fossil."
+    },
+    {
+     "q": "Why are fossils so rare?",
+     "model": "Because the animal has to die in the right place, at the right moment, and be buried quickly. Otherwise a scavenger pulls it apart or it rots away. Only a tiny fraction of all animals have left a trace."
+    },
+    {
+     "q": "What is the difference between a mould and a cast?",
+     "model": "A mould is the hollow that the body leaves in the rock, in exactly its own shape. A cast is made when minerals fill that hollow: it is a copy of the animal in stone."
+    },
+    {
+     "q": "What can a trace fossil tell us that a bone cannot?",
+     "model": "What the animal was doing: how fast it walked, where it slept, how it looked after its young."
+    },
+    {
+     "q": "Have you ever found a stone or a shell that made you curious? What did you imagine about it?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the events in the order of the story.",
+   "items": [
+    "An animal dies and is buried in mud",
+    "The flesh rots away",
+    "Minerals take the place of the bone",
+    "The rock is worn away",
+    "Someone finds the fossil"
+   ],
+   "start": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ]
+  }
+ ]
+}

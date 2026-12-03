@@ -1,0 +1,230 @@
+{
+  "code": "L9",
+  "video": "https://youtube.com/shorts/Jk_ifP1FwGE",
+  "title": "Geothermal Energy: Emma Has Read the Article",
+  "subtitle": "Emma explains the heat under their feet. Lucas offers to dig.",
+  "level": "b2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/geothermal"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/geothermal (geothermal, ancient, springs, magnificent, drill, turbines, generates, loop, circulates, silent). No Burmese.",
+  "intro": "The heating bill has arrived, and Emma has been reading about the heat inside the Earth. Lucas is ready to move to Iceland, or at least to buy a spade. Four short scenes, about 2 minutes. It goes with the reading text “Geothermal Energy: Heat from the Earth” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/geothermal/",
+  "aud_ext": "mp3?v=2612030736",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Bill",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, have you seen the heating bill?"
+        },
+        {
+          "who": "L",
+          "text": "I try not to look at it. It frightens me."
+        },
+        {
+          "who": "E",
+          "text": "I've been reading about geothermal energy. Heat from inside the Earth."
+        },
+        {
+          "who": "L",
+          "text": "The Earth is hot? It doesn't feel hot. My feet are freezing."
+        },
+        {
+          "who": "E",
+          "text": "Only the surface is cold. At its centre, the Earth is as hot as the surface of the Sun."
+        },
+        {
+          "who": "L",
+          "text": "And nobody is using it?"
+        },
+        {
+          "who": "E",
+          "text": "People have used it for ten thousand years. Ancient peoples gathered at hot springs to wash and to cook."
+        },
+        {
+          "who": "L",
+          "text": "A free bath and a free dinner. Ancient peoples knew how to live."
+        }
+      ]
+    },
+    {
+      "title": "Steam",
+      "lines": [
+        {
+          "who": "E",
+          "text": "The Romans led the hot water through pipes into their magnificent baths."
+        },
+        {
+          "who": "L",
+          "text": "And today?"
+        },
+        {
+          "who": "E",
+          "text": "Today engineers drill deep wells and bring up steam. The steam turns turbines and generates electricity."
+        },
+        {
+          "who": "L",
+          "text": "So it's a kettle. A very deep kettle."
+        },
+        {
+          "who": "E",
+          "text": "In Iceland, hot water from the ground heats about nine homes out of ten."
+        },
+        {
+          "who": "L",
+          "text": "Then let's move to Iceland."
+        },
+        {
+          "who": "E",
+          "text": "Iceland has volcanoes, Lucas."
+        },
+        {
+          "who": "L",
+          "text": "Our flat has your mother every Sunday. I'll take the volcanoes.",
+          "note": "I'll take the volcanoes = of the two, I choose the volcanoes."
+        }
+      ]
+    },
+    {
+      "title": "The Heat Pump",
+      "lines": [
+        {
+          "who": "E",
+          "text": "But you don't need a volcano. There's something called a geothermal heat pump."
+        },
+        {
+          "who": "L",
+          "text": "How does it work?"
+        },
+        {
+          "who": "E",
+          "text": "A few metres down, the temperature of the ground hardly changes. It's warmer than the air in winter and cooler in summer."
+        },
+        {
+          "who": "L",
+          "text": "Like the cellar."
+        },
+        {
+          "who": "E",
+          "text": "Exactly. So you bury a loop of pipe in the garden, and a liquid circulates through it."
+        },
+        {
+          "who": "L",
+          "text": "And the liquid brings the heat into the house?"
+        },
+        {
+          "who": "E",
+          "text": "In winter. In summer it does the opposite, and carries the heat out of the house and back into the ground."
+        },
+        {
+          "who": "L",
+          "text": "A machine that works in both directions. Unlike me."
+        }
+      ]
+    },
+    {
+      "title": "Digging",
+      "lines": [
+        {
+          "who": "E",
+          "text": "It's clean, it's silent, and nothing is burned."
+        },
+        {
+          "who": "L",
+          "text": "And the problem? There's always a problem."
+        },
+        {
+          "who": "E",
+          "text": "Drilling is expensive."
+        },
+        {
+          "who": "L",
+          "text": "How expensive?"
+        },
+        {
+          "who": "E",
+          "text": "Someone has to dig up the whole garden."
+        },
+        {
+          "who": "L",
+          "text": "I'll do it. I have a spade."
+        },
+        {
+          "who": "E",
+          "text": "You've had that spade for six years. It's still in its wrapping."
+        },
+        {
+          "who": "L",
+          "text": "I was waiting for a good reason."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "geothermal is said “jee-oh-THER-mul”.",
+    "nine homes out of ten = 90%."
+  ],
+  "questions": [
+    {
+      "q": "How hot is the centre of the Earth?",
+      "options": [
+        "As hot as boiling water",
+        "As hot as the surface of the Sun",
+        "As hot as a volcano"
+      ],
+      "answer": 1,
+      "why": "“At its centre, the Earth is as hot as the surface of the Sun.”"
+    },
+    {
+      "q": "What did ancient peoples do at hot springs?",
+      "options": [
+        "They washed and cooked",
+        "They made electricity",
+        "They built baths of stone"
+      ],
+      "answer": 0,
+      "why": "“Ancient peoples gathered at hot springs to wash and to cook.”"
+    },
+    {
+      "q": "How is electricity made from the Earth's heat?",
+      "options": [
+        "The sun heats the water",
+        "The wind turns the turbines",
+        "Steam turns turbines"
+      ],
+      "answer": 2,
+      "why": "“The steam turns turbines and generates electricity.”"
+    },
+    {
+      "q": "What circulates through the loop of pipe?",
+      "options": ["A liquid", "Steam", "Air"],
+      "answer": 0,
+      "why": "“So you bury a loop of pipe in the garden, and a liquid circulates through it.”"
+    },
+    {
+      "q": "What is the problem with it?",
+      "options": [
+        "It is noisy",
+        "Drilling is expensive",
+        "It only works in summer"
+      ],
+      "answer": 1,
+      "why": "“Drilling is expensive.”"
+    }
+  ]
+}

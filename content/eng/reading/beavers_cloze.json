@@ -1,0 +1,76 @@
+{
+ "title": "Beavers: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "beavers",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "My sister is one of the",
+     "answer": "engineers",
+     "after": "who designed the new bridge."
+    },
+    {
+     "before": "Rats and mice are",
+     "answer": "rodents",
+     "after": "."
+    },
+    {
+     "before": "Dogs love to",
+     "answer": "gnaw",
+     "after": "on a bone."
+    },
+    {
+     "before": "The children cut their names into the",
+     "answer": "trunk",
+     "after": "of the old tree."
+    },
+    {
+     "before": "Wood, brick and stone are building",
+     "answer": "materials",
+     "after": "."
+    },
+    {
+     "before": "The",
+     "answer": "dam",
+     "after": "across the river makes electricity for the whole city."
+    },
+    {
+     "before": "We crossed the little",
+     "answer": "stream",
+     "after": "without getting our feet wet."
+    },
+    {
+     "before": "There are ducks on the",
+     "answer": "pond",
+     "after": "in the park."
+    },
+    {
+     "before": "After a week of rain, there were",
+     "answer": "floods",
+     "after": "in the village."
+    },
+    {
+     "before": "Pull out the plug, and the water",
+     "answer": "drains",
+     "after": "out of the bath."
+    },
+    {
+     "before": "Tomatoes grow best in rich",
+     "answer": "soil",
+     "after": "."
+    },
+    {
+     "before": "The fire is",
+     "answer": "destroying",
+     "after": "the forest."
+    }
+   ]
+  }
+ ]
+}

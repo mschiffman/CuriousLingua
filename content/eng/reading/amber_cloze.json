@@ -1,0 +1,76 @@
+{
+ "title": "Amber: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "amber",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "Ice is water in its",
+     "answer": "solid",
+     "after": "form."
+    },
+    {
+     "before": "The goat has eaten the",
+     "answer": "bark",
+     "after": "off the young tree."
+    },
+    {
+     "before": "My fingers are",
+     "answer": "sticky",
+     "after": ": I have been eating honey."
+    },
+    {
+     "before": "Wet cement",
+     "answer": "hardens",
+     "after": "in a few hours."
+    },
+    {
+     "before": "The museum has",
+     "answer": "prehistoric",
+     "after": "tools made of stone."
+    },
+    {
+     "before": "The cat was",
+     "answer": "trapped",
+     "after": "in the garage all night."
+    },
+    {
+     "before": "The blue whale is the largest",
+     "answer": "creature",
+     "after": "in the sea."
+    },
+    {
+     "before": "I always",
+     "answer": "polish",
+     "after": "my shoes before an interview."
+    },
+    {
+     "before": "She keeps her rings and other",
+     "answer": "jewellery",
+     "after": "in a small box."
+    },
+    {
+     "before": "Don't",
+     "answer": "rub",
+     "after": "your eyes: your hands are dirty."
+    },
+    {
+     "before": "Snow is",
+     "answer": "rare",
+     "after": "in this part of the country."
+    },
+    {
+     "before": "A cat's eyes",
+     "answer": "glow",
+     "after": "in the dark."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asia: mind map | English</title>
+    <link rel="icon" type="image/png" href="../../assets/img/favicon.png" />
+    <style>
+      html, body { margin: 0; padding: 0; background-color: rgb(243, 244, 246); overflow: hidden; }
+      .node { cursor: pointer; }
+      .node text { font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .node.saying rect { stroke: #fde047; stroke-width: 4px; stroke-opacity: 1; }
+      .link { fill: none; stroke: rgb(55, 68, 105); stroke-width: 1px; }
+      .bar { position: fixed; top: 10px; left: 10px; right: 10px; z-index: 1000; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .bar a, .bar button { font: 600 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: #1e2330; background: #fff; border: 1px solid #e4dccf; border-radius: 12px;
+        padding: 8px 12px; text-decoration: none; cursor: pointer; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
+      .hint { position: fixed; left: 10px; right: 10px; bottom: 10px; z-index: 1000; margin: 0; font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: #475467;
+        background: rgb(255 255 255 / 0.92); border-radius: 12px; padding: 8px 12px; }
+    </style>
+  </head>
+
+  <body>
+    <div class="bar">
+      <a href="asia.html">&larr; The text</a>
+      <button id="open">Expand all</button>
+      <button id="shut">Collapse all</button>
+      <button id="zoom">Reset zoom</button>
+    </div>
+    <p class="hint" id="hint">Tap a branch to open it. Tap a detail to hear its sentence from the text. Drag to move, pinch to zoom.</p>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/4.2.2/d3.min.js"></script>
+    <script>
+      // The tree is the one of the French conversation mind maps (LANGUAGES\fr\everyday\conversations\conv43\tree-conv43.html).
+      // New here: a detail (a node with no children) plays sentences of the reading text, by clip number.
+      var MEDIA = "https://languages.rmlives.com/eng/reading/asia/";   // the clips of eng/reading/asia: nothing is recorded for this page
+      var treeData = {
+        "name": "Asia",
+        "children": [
+          {
+            "name": "Size",
+            "style": {
+              "stroke": "#007850",
+              "fill": "#007850"
+            },
+            "children": [
+              {
+                "name": "Almost a third of the land",
+                "clips": [
+                  3
+                ],
+                "say": [
+                  "It covers almost a third of the planet’s land, and more than half of all the people on Earth live there."
+                ]
+              },
+              {
+                "name": "More than half of all people",
+                "clips": [
+                  3
+                ],
+                "say": [
+                  "It covers almost a third of the planet’s land, and more than half of all the people on Earth live there."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "North, West, Middle",
+            "style": {
+              "stroke": "#e07b39",
+              "fill": "#e07b39"
+            },
+            "children": [
+              {
+                "name": "Siberia: forest and bitter cold",
+                "clips": [
+                  5
+                ],
+                "say": [
+                  "In the north lies Siberia: forest as far as the eye can see, and bitter cold for most of the year."
+                ]
+              },
+              {
+                "name": "Arabia: deserts and a merciless sun",
+                "clips": [
+                  6
+                ],
+                "say": [
+                  "In the south-west are the deserts of Arabia, where the sun is merciless."
+                ]
+              },
+              {
+                "name": "Mongolia: empty steppes",
+                "clips": [
+                  7
+                ],
+                "say": [
+                  "And between them stretch the steppes of Mongolia, grasslands so empty that you can travel for hours without meeting anyone."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "The Centre",
+            "style": {
+              "stroke": "#9e2a00",
+              "fill": "#9e2a00"
+            },
+            "children": [
+              {
+                "name": "The Himalayas and the Tibetan Plateau",
+                "clips": [
+                  9
+                ],
+                "say": [
+                  "Here rise the Himalayas and, behind them, the Tibetan Plateau, which people call the roof of the world."
+                ]
+              },
+              {
+                "name": "India drifted north and crashed into Asia",
+                "clips": [
+                  11
+                ],
+                "say": [
+                  "About fifty million years ago, India, which was then an island, drifted north and crashed into the rest of Asia, and the land between them was pushed up, like a carpet pushed against a wall."
+                ]
+              },
+              {
+                "name": "Everest still grows",
+                "clips": [
+                  12
+                ],
+                "say": [
+                  "It is still happening: Mount Everest grows by a few millimetres every year."
+                ]
+              },
+              {
+                "name": "The great rivers start here",
+                "clips": [
+                  13
+                ],
+                "say": [
+                  "From these mountains flow the great rivers of Asia: the Ganges, the Mekong, the Yangtze and the Irrawaddy."
+                ]
+              },
+              {
+                "name": "Fertile mud, rice, cities",
+                "clips": [
+                  14
+                ],
+                "say": [
+                  "They carry water and fertile mud down to the plains, where rice has been grown for thousands of years."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "The Islands",
+            "style": {
+              "stroke": "#0070a8",
+              "fill": "#0070a8"
+            },
+            "children": [
+              {
+                "name": "From Japan to Indonesia",
+                "clips": [
+                  16
+                ],
+                "say": [
+                  "To the east and south-east, the continent breaks up into thousands of islands, from Japan to Indonesia."
+                ]
+              },
+              {
+                "name": "Volcanoes, earthquakes, monsoon",
+                "clips": [
+                  18
+                ],
+                "say": [
+                  "There are volcanoes and earthquakes, and every year the monsoon brings months of heavy rain."
+                ]
+              },
+              {
+                "name": "Rich soil, rain, fish: crowded",
+                "clips": [
+                  20
+                ],
+                "say": [
+                  "They do the opposite: volcanic soil is rich, the rain feeds the rice, and the sea is full of fish, so these islands are some of the most crowded places on the planet."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Records",
+            "style": {
+              "stroke": "#7b02b5",
+              "fill": "#7b02b5"
+            },
+            "children": [
+              {
+                "name": "Deepest lake: Baikal",
+                "clips": [
+                  22
+                ],
+                "say": [
+                  "Lake Baikal, in Siberia, is the deepest lake in the world."
+                ]
+              },
+              {
+                "name": "Lowest dry land: the Dead Sea shore",
+                "clips": [
+                  23
+                ],
+                "say": [
+                  "The shore of the Dead Sea is the lowest dry land on Earth, more than four hundred metres below the level of the sea."
+                ]
+              },
+              {
+                "name": "Highest point: Everest",
+                "clips": [
+                  24
+                ],
+                "say": [
+                  "And the highest point on the planet, the top of Everest, is here too."
+                ]
+              },
+              {
+                "name": "A whole world",
+                "clips": [
+                  25
+                ],
+                "say": [
+                  "It is freezing in one place, scorching in another and soaking wet in a third: Asia is less a continent than a whole world."
+                ]
+              }
+            ]
+          }
+        ]
+      };
+
+      var playing = null, turn = 0;
+      function hush() {
+        turn++;
+        if (playing) { playing.pause(); playing = null; }
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        d3.selectAll("g.node").classed("saying", false);
+      }
+      function voice(text, done) {   // until the text is recorded: the device's own voice
+        if (!window.speechSynthesis) return done();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-GB"; u.rate = 0.92; u.onend = u.onerror = done;
+        speechSynthesis.speak(u);
+      }
+      function speak(d) {
+        hush();
+        var mine = turn, clips = d.data.clips || [], say = d.data.say || [], k = 0;
+        if (!clips.length) return;
+        var g = d3.selectAll("g.node").filter(function (x) { return x === d; }).classed("saying", true);
+        document.getElementById("hint").textContent = say.join(" ");
+        (function next() {
+          if (mine !== turn) return;
+          if (k >= clips.length) return g.classed("saying", false);
+          var text = say[k], a = new Audio(MEDIA + ("0" + clips[k]).slice(-2) + ".mp3"), fell = false;
+          k++; playing = a;
+          function fall() { if (fell || mine !== turn) return; fell = true; voice(text, next); }
+          a.onended = next; a.onerror = fall;
+          var p = a.play(); if (p && p.catch) p.catch(fall);
+        })();
+      }
+
+      var colors = {
+        node: {
+          rootFill: "#1d03e1ff",
+          defaultFill: "rgb(39, 43, 77)",
+          strokeHasChildren: "rgb(3, 192, 220)",
+          strokeLeaf: "rgba(222, 38, 173, 1)",
+        },
+        text: {
+          root: "rgba(255, 255, 255, 1)",
+          hasChildren: "#ffffff",
+          leaf: "rgba(255, 255, 255, 1)",
+        },
+        link: "#ccc",
+      };
+
+      var START = { x: 16, y: 70 };
+      var margin = { top: START.y, right: 90, bottom: 30, left: START.x },
+        width = 960 - margin.left - margin.right,
+        height = 500 - margin.top - margin.bottom;
+
+      document.addEventListener("DOMContentLoaded", function () {
+        var svgSelection = d3
+          .select("body")
+          .append("svg")
+          .attr("width", "100vw")
+          .attr("height", "100vh");
+
+        var svg = svgSelection
+          .append("g")
+          .attr(
+            "transform",
+            "translate(" + margin.left + "," + margin.top + ")",
+          );
+
+        var zoom = d3.zoom().on("zoom", function () {
+          svg.attr("transform", d3.event.transform);
+        });
+
+        svgSelection
+          .call(zoom)
+          .call(
+            zoom.transform,
+            d3.zoomIdentity.translate(margin.left, margin.top),
+          );
+
+        var i = 0,
+          duration = 750,
+          root;
+        var treemap = d3.tree().nodeSize([44, 180]);
+        root = d3.hierarchy(treeData, function (d) {
+          return d.children;
+        });
+        root.x0 = height / 2;
+        root.y0 = 0;
+        root.children.forEach(collapse);
+
+        update(root);
+
+        function collapse(d) {
+          if (d.children) {
+            d._children = d.children;
+            d._children.forEach(collapse);
+            d.children = null;
+          }
+        }
+
+        function update(source) {
+          var treeData = treemap(root);
+          var nodes = treeData.descendants(),
+            links = treeData.descendants().slice(1);
+          nodes.forEach(function (d) {
+            d.x = d.x + height / 2;
+          });
+          var node = svg.selectAll("g.node").data(nodes, function (d) {
+            return d.id || (d.id = ++i);
+          });
+          var nodeEnter = node
+            .enter()
+            .append("g")
+            .attr("class", "node")
+            .attr("transform", function (d) {
+              return "translate(" + source.y0 + "," + source.x0 + ")";
+            })
+            .on("click", click);
+          nodeEnter
+            .attr("class", "node")
+            .attr("r", 1e-6)
+            .style("fill", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.fill) return p.data.style.fill;
+                p = p.parent;
+              }
+              return d.parent ? colors.node.defaultFill : colors.node.rootFill;
+            });
+
+          nodeEnter
+            .append("text")
+            .style("fill", function (d) {
+              if (d.parent) {
+                return d.children || d._children
+                  ? colors.text.hasChildren
+                  : colors.text.leaf;
+              }
+              return colors.text.root;
+            })
+            .attr("dy", ".35em")
+            .attr("text-anchor", function (d) {
+              return "middle";
+            })
+            .text(function (d) {
+              return d.data.name;
+            });
+
+          nodeEnter.each(function (d) {
+            var bbox = this.querySelector("text").getBBox();
+            d.width = bbox.width + 20;
+            d.height = bbox.height + 10;
+          });
+
+          var maxDepthWidth = [];
+          nodes.forEach(function (d) {
+            if (!maxDepthWidth[d.depth] || d.width > maxDepthWidth[d.depth]) {
+              maxDepthWidth[d.depth] = d.width;
+            }
+          });
+          var depthY = [0];
+          for (var j = 1; j <= maxDepthWidth.length; j++) {
+            depthY[j] = depthY[j - 1] + (maxDepthWidth[j - 1] || 0) + 80;
+          }
+          nodes.forEach(function (d) {
+            d.y = depthY[d.depth];
+          });
+
+          nodeEnter
+            .insert("rect", "text")
+            .attr("rx", 6)
+            .attr("ry", 6)
+            .attr("stroke-width", function (d) {
+              return d.parent ? 1 : 0;
+            })
+            .attr("stroke", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.stroke)
+                  return p.data.style.stroke;
+                p = p.parent;
+              }
+              return d.children || d._children
+                ? colors.node.strokeHasChildren
+                : colors.node.strokeLeaf;
+            })
+            .attr("stroke-dasharray", "0")
+            .attr("stroke-opacity", function (d) {
+              return d.children || d._children ? "1" : "0.6";
+            })
+            .attr("x", 0)
+            .attr("y", function (d) {
+              return -(d.height / 2);
+            })
+            .attr("width", function (d) {
+              return d.width;
+            })
+            .attr("height", function (d) {
+              return d.height;
+            });
+
+          nodeEnter.selectAll("text").attr("x", function (d) {
+            return d.width / 2;
+          });
+
+          nodeEnter
+            .filter(function (d) {
+              return d.children || d._children;
+            })
+            .append("text")
+            .attr("class", "plus-sign")
+            .attr("x", function (d) {
+              return d.width;
+            })
+            .attr("y", 0)
+            .attr("dy", ".35em")
+            .style("fill", "black")
+            .attr("text-anchor", "middle")
+            .text("+");
+
+          var nodeUpdate = nodeEnter.merge(node);
+
+          nodeUpdate.select(".plus-sign").style("display", function (d) {
+            return d._children ? "inline" : "none";
+          });
+
+          nodeUpdate
+            .transition()
+            .duration(duration)
+            .attr("transform", function (d) {
+              return "translate(" + d.y + "," + d.x + ")";
+            });
+          var nodeExit = node
+            .exit()
+            .transition()
+            .duration(duration)
+            .attr("transform", function (d) {
+              return "translate(" + source.y + "," + source.x + ")";
+            })
+            .remove();
+          nodeExit.select("rect").style("opacity", 1e-6);
+          nodeExit.select("rect").attr("stroke-opacity", 1e-6);
+          nodeExit.selectAll("text").style("fill-opacity", 1e-6);
+          var link = svg.selectAll("path.link").data(links, function (d) {
+            return d.id;
+          });
+          var linkEnter = link
+            .enter()
+            .insert("path", "g")
+            .attr("class", "link")
+            .style("stroke", function (d) {
+              var p = d;
+              while (p) {
+                if (p.data.style && p.data.style.stroke)
+                  return p.data.style.stroke;
+                p = p.parent;
+              }
+              return colors.link;
+            })
+            .attr("d", function (d) {
+              var o = { x: source.x0, y: source.y0 };
+              return diagonal(o, o);
+            });
+          var linkUpdate = linkEnter.merge(link);
+          linkUpdate
+            .transition()
+            .duration(duration)
+            .attr("d", function (d) {
+              return diagonal(d, d.parent);
+            });
+          var linkExit = link
+            .exit()
+            .transition()
+            .duration(duration)
+            .attr("d", function (d) {
+              var o = { x: source.x, y: source.y };
+              return diagonal(o, o);
+            })
+            .remove();
+          nodes.forEach(function (d) {
+            d.x0 = d.x;
+            d.y0 = d.y;
+          });
+          function diagonal(s, d) {
+            var path = `M ${s.y} ${s.x}
+                    C ${(s.y + d.y) / 2} ${s.x},
+                      ${(s.y + d.y) / 2} ${d.x},
+                      ${d.y} ${d.x}`;
+            return path;
+          }
+          function click(d) {
+            if (!d.children && !d._children) return speak(d);   // a detail: say its sentence from the reading text
+            if (d.children) {
+              d._children = d.children;
+              d.children = null;
+            } else {
+              d.children = d._children;
+              d._children = null;
+              if (d.depth === 0 && d.children) {
+                d.children.forEach(collapse);
+              }
+            }
+            update(d);
+          }
+        }
+
+        function expand(d) {
+          if (d._children) {
+            d.children = d._children;
+            d._children = null;
+          }
+          if (d.children) {
+            d.children.forEach(expand);
+          }
+        }
+        document.getElementById("open").onclick = function () { expand(root); update(root); };
+        document.getElementById("shut").onclick = function () { hush(); root.children.forEach(collapse); update(root); };
+        document.getElementById("zoom").onclick = function () {
+          svgSelection.transition().duration(750).call(zoom.transform, d3.zoomIdentity.translate(START.x, START.y));
+        };
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+{
+ "title": "Asia: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "asia",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "A",
+     "answer": "bitter",
+     "after": "wind was blowing, and nobody stayed outside for long."
+    },
+    {
+     "before": "It is",
+     "answer": "astonishing",
+     "after": "how quickly small children learn a language."
+    },
+    {
+     "before": "Two buses were in a",
+     "answer": "collision",
+     "after": "on the main road this morning."
+    },
+    {
+     "before": "The empty boat",
+     "answer": "drifted",
+     "after": "slowly down the river."
+    },
+    {
+     "before": "The car",
+     "answer": "crashed",
+     "after": "into a tree, but nobody was hurt."
+    },
+    {
+     "before": "The land near the river is",
+     "answer": "fertile",
+     "after": ": anything will grow there."
+    },
+    {
+     "before": "The children were",
+     "answer": "restless",
+     "after": "after two hours in the car."
+    },
+    {
+     "before": "Buildings in Japan are designed to stay standing in",
+     "answer": "earthquakes",
+     "after": "."
+    },
+    {
+     "before": "The bus was so",
+     "answer": "crowded",
+     "after": "that I could not get on."
+    },
+    {
+     "before": "Close the window, please: it is",
+     "answer": "freezing",
+     "after": "in here."
+    },
+    {
+     "before": "It was a",
+     "answer": "scorching",
+     "after": "day, so we stayed in the shade."
+    },
+    {
+     "before": "The",
+     "answer": "merciless",
+     "after": "sun burned the fields brown."
+    }
+   ]
+  }
+ ]
+}

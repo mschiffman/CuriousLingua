@@ -1,0 +1,224 @@
+{
+  "code": "L2",
+  "video": "https://youtube.com/shorts/LMew53jys9M",
+  "title": "Amber: Emma's New Necklace",
+  "subtitle": "Emma explains where amber comes from. Lucas asks what it cost.",
+  "level": "b1",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/amber"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/amber (amber, bark, sticky, resin, hardens, fossilises, trapped, time capsule, prehistoric, rub, rare, glows). No Burmese.",
+  "intro": "Emma has a new amber necklace and has read where amber comes from. Lucas is more interested in the price, and in the spider. Four short scenes, about 2 minutes. It goes with the reading text “Amber: Golden Treasure from the Trees” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/amber/",
+  "aud_ext": "mp3?v=2612030702",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Necklace",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Look at this necklace, Lucas. It's amber."
+        },
+        {
+          "who": "L",
+          "text": "Very nice. Is it glass?"
+        },
+        {
+          "who": "E",
+          "text": "No. It comes from a tree."
+        },
+        {
+          "who": "L",
+          "text": "A tree made your necklace?"
+        },
+        {
+          "who": "E",
+          "text": "In a way. When the bark of a pine tree is damaged, the tree produces a sticky liquid called resin.",
+          "note": "In a way = that is partly true."
+        },
+        {
+          "who": "L",
+          "text": "Like the stuff on my hands after I carried the Christmas tree."
+        },
+        {
+          "who": "E",
+          "text": "Exactly. The resin closes the cut, and then it hardens."
+        },
+        {
+          "who": "L",
+          "text": "Mine didn't harden. It stayed sticky for three days."
+        }
+      ]
+    },
+    {
+      "title": "Millions of Years",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Yours needed more time. Amber takes millions of years."
+        },
+        {
+          "who": "L",
+          "text": "Millions? For one necklace?"
+        },
+        {
+          "who": "E",
+          "text": "The hard resin is buried under the ground, and it slowly fossilises, like a dinosaur bone."
+        },
+        {
+          "who": "L",
+          "text": "So you're wearing a fossil."
+        },
+        {
+          "who": "E",
+          "text": "A very pretty fossil."
+        },
+        {
+          "who": "L",
+          "text": "And how much did this fossil cost?"
+        },
+        {
+          "who": "E",
+          "text": "Less than you think."
+        },
+        {
+          "who": "L",
+          "text": "That's what you said about the sofa."
+        }
+      ]
+    },
+    {
+      "title": "The Spider",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Look closely. There's something inside."
+        },
+        {
+          "who": "L",
+          "text": "Is that a spider?"
+        },
+        {
+          "who": "E",
+          "text": "Yes. It walked across the resin while it was still sticky, and it was trapped."
+        },
+        {
+          "who": "L",
+          "text": "Poor thing. When?",
+          "note": "Poor thing = I feel sorry for it."
+        },
+        {
+          "who": "E",
+          "text": "Millions of years ago. Amber is a time capsule from the prehistoric world."
+        },
+        {
+          "who": "L",
+          "text": "So you paid for a necklace with a dead spider in it."
+        },
+        {
+          "who": "E",
+          "text": "A perfect spider. You can see every leg."
+        },
+        {
+          "who": "L",
+          "text": "There's a perfect spider in the bathroom. You can have it for free.",
+          "note": "for free = without paying."
+        }
+      ]
+    },
+    {
+      "title": "Electricity",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Amber has another strange power. If you rub it with a cloth, it pulls dust towards it."
+        },
+        {
+          "who": "L",
+          "text": "Then it can help with the cleaning."
+        },
+        {
+          "who": "E",
+          "text": "The Greek word for amber was elektron. That's where the word electricity comes from."
+        },
+        {
+          "who": "L",
+          "text": "So without amber, we'd have no word for the electricity bill."
+        },
+        {
+          "who": "E",
+          "text": "We'd still have the bill."
+        },
+        {
+          "who": "L",
+          "text": "Is there any amber that pays it?"
+        },
+        {
+          "who": "E",
+          "text": "No. But there is a rare kind that glows blue in the sunlight."
+        },
+        {
+          "who": "L",
+          "text": "Don't tell me the price."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "fossilise is said “FOSS-uh-lize”.",
+    "elektron: the Greek word. In English, electricity is said “ih-lek-TRISS-uh-tee”."
+  ],
+  "questions": [
+    {
+      "q": "What is Emma's necklace made of?",
+      "options": ["Glass", "Amber", "Plastic"],
+      "answer": 1,
+      "why": "“Look at this necklace, Lucas. It's amber.”"
+    },
+    {
+      "q": "What does the resin do for the tree?",
+      "options": [
+        "It closes the cut",
+        "It feeds the tree",
+        "It makes the tree grow"
+      ],
+      "answer": 0,
+      "why": "“The resin closes the cut, and then it hardens.”"
+    },
+    {
+      "q": "How long does amber take to form?",
+      "options": ["Three days", "A hundred years", "Millions of years"],
+      "answer": 2,
+      "why": "“Amber takes millions of years.”"
+    },
+    {
+      "q": "What is inside the necklace?",
+      "options": ["A fly", "A spider", "A leaf"],
+      "answer": 1,
+      "why": "“Is that a spider?” “It walked across the resin while it was still sticky, and it was trapped.”"
+    },
+    {
+      "q": "What does amber do when you rub it with a cloth?",
+      "options": [
+        "It glows blue",
+        "It pulls dust towards it",
+        "It becomes sticky"
+      ],
+      "answer": 1,
+      "why": "“If you rub it with a cloth, it pulls dust towards it.”"
+    }
+  ]
+}

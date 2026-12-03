@@ -1,0 +1,224 @@
+{
+  "code": "L3",
+  "video": "https://youtube.com/shorts/HBmvE-zE51c",
+  "title": "Beavers: Emma Has Read the Article",
+  "subtitle": "Emma explains how beavers build. Lucas admires their front door.",
+  "level": "b1",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/beavers"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/beavers (beaver, gnaw, trunk, materials, dam, stream, pond, lodge, wetland, floods, drains, soil, destroying). No Burmese.",
+  "intro": "Emma has read about beavers, the engineers of the river. Lucas, who once took a weekend to cut one branch, is impressed, and gets ideas for the garden. Four short scenes, about 2 minutes. It goes with the reading text “Beavers: The Engineers of the River” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/beavers/",
+  "aud_ext": "mp3?v=2612030705",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Engineers",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, which animal changes the land more than almost any other?"
+        },
+        {
+          "who": "L",
+          "text": "Humans. Mostly with car parks."
+        },
+        {
+          "who": "E",
+          "text": "Apart from humans. The beaver.",
+          "note": "Apart from = not counting."
+        },
+        {
+          "who": "L",
+          "text": "The one with the big teeth?"
+        },
+        {
+          "who": "E",
+          "text": "Four orange front teeth that never stop growing."
+        },
+        {
+          "who": "L",
+          "text": "Orange? Has nobody told them about toothpaste?"
+        },
+        {
+          "who": "E",
+          "text": "They're orange because they're strong. A beaver can gnaw through a small tree in a few minutes."
+        },
+        {
+          "who": "L",
+          "text": "It took me a whole weekend to cut one branch."
+        }
+      ]
+    },
+    {
+      "title": "The Dam",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Then it uses the trunk and the branches as building materials."
+        },
+        {
+          "who": "L",
+          "text": "To build what?"
+        },
+        {
+          "who": "E",
+          "text": "A dam across a stream. The water rises behind it and makes a pond."
+        },
+        {
+          "who": "L",
+          "text": "And why does a beaver want a pond?"
+        },
+        {
+          "who": "E",
+          "text": "For its home. It's called a lodge, and the door is under the water."
+        },
+        {
+          "who": "L",
+          "text": "Under the water? How do the guests get in?"
+        },
+        {
+          "who": "E",
+          "text": "They don't. That's the idea. A fox can't follow them."
+        },
+        {
+          "who": "L",
+          "text": "A house with no visitors. These animals are geniuses."
+        }
+      ]
+    },
+    {
+      "title": "The Wetland",
+      "lines": [
+        {
+          "who": "E",
+          "text": "But the pond isn't only for the beavers. Fish, frogs and birds arrive too."
+        },
+        {
+          "who": "L",
+          "text": "So they do have visitors."
+        },
+        {
+          "who": "E",
+          "text": "Outside, not inside. The valley becomes a wetland full of life."
+        },
+        {
+          "who": "L",
+          "text": "All that from one dam."
+        },
+        {
+          "who": "E",
+          "text": "And when heavy rain falls, the pond holds the water back. There are fewer floods."
+        },
+        {
+          "who": "L",
+          "text": "We could use a beaver in the bathroom.",
+          "note": "We could use a beaver = a beaver would be useful to us."
+        },
+        {
+          "who": "E",
+          "text": "That was not a flood. That was you, forgetting the tap."
+        },
+        {
+          "who": "L",
+          "text": "A beaver would have noticed."
+        }
+      ]
+    },
+    {
+      "title": "After the Beavers",
+      "lines": [
+        {
+          "who": "E",
+          "text": "One day the beavers leave to find new trees."
+        },
+        {
+          "who": "L",
+          "text": "And everything falls apart?",
+          "note": "fall apart = break into pieces; stop working."
+        },
+        {
+          "who": "E",
+          "text": "The pond drains, but it leaves rich soil behind. Grass grows, then flowers, then trees."
+        },
+        {
+          "who": "L",
+          "text": "So even when they've gone, their work goes on helping."
+        },
+        {
+          "who": "E",
+          "text": "For years. They change nature without destroying it."
+        },
+        {
+          "who": "L",
+          "text": "Unlike me in the garden."
+        },
+        {
+          "who": "E",
+          "text": "You cut down my roses, Lucas."
+        },
+        {
+          "who": "L",
+          "text": "I was building a dam."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "gnaw: the g is silent. Say “naw”.",
+    "lodge is also a word for a small house in the country; here it is the beaver's home."
+  ],
+  "questions": [
+    {
+      "q": "What colour are a beaver's front teeth?",
+      "options": ["White", "Orange", "Brown"],
+      "answer": 1,
+      "why": "“Four orange front teeth that never stop growing.”"
+    },
+    {
+      "q": "Where is the door of the lodge?",
+      "options": ["Under the water", "On the roof", "Behind the dam"],
+      "answer": 0,
+      "why": "“It's called a lodge, and the door is under the water.”"
+    },
+    {
+      "q": "Who arrives at the pond?",
+      "options": [
+        "Foxes and wolves",
+        "Only other beavers",
+        "Fish, frogs and birds"
+      ],
+      "answer": 2,
+      "why": "“Fish, frogs and birds arrive too.”"
+    },
+    {
+      "q": "What does the pond do when heavy rain falls?",
+      "options": [
+        "It breaks the dam",
+        "It holds the water back",
+        "It dries up"
+      ],
+      "answer": 1,
+      "why": "“And when heavy rain falls, the pond holds the water back.”"
+    },
+    {
+      "q": "What does the pond leave behind when it drains?",
+      "options": ["Rich soil", "Sand", "Nothing"],
+      "answer": 0,
+      "why": "“The pond drains, but it leaves rich soil behind.”"
+    }
+  ]
+}

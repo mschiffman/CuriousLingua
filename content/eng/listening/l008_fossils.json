@@ -1,0 +1,228 @@
+{
+  "code": "L8",
+  "video": "https://youtube.com/shorts/LIZv_HQgWrU",
+  "title": "Fossils: Emma Found a Stone",
+  "subtitle": "Emma explains how an animal turns into rock. Lucas wonders what his footprints will say.",
+  "level": "b2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/fossils"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/fossils (fossil, hollow, minerals, cast, fraction, scavenger, rots, remain, seeps, dissolves, footprint, burrow, trace fossil, vanished). No Burmese.",
+  "intro": "Emma has come back from the beach with a fossil and has read how fossils are made. Lucas sees a stone. Four short scenes, about 2 minutes. It goes with the reading text “The Secret Locked in Stone” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/fossils/",
+  "aud_ext": "mp3?v=2612030723",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Stone",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, look at this stone I found on the beach."
+        },
+        {
+          "who": "L",
+          "text": "It's a stone."
+        },
+        {
+          "who": "E",
+          "text": "It's a fossil. An ammonite. It lived in the sea millions of years ago."
+        },
+        {
+          "who": "L",
+          "text": "And now it lives on our shelf?"
+        },
+        {
+          "who": "E",
+          "text": "It's a copy of the animal, in stone. The body disappeared and left a hollow, and minerals filled it."
+        },
+        {
+          "who": "L",
+          "text": "So it's not even the real one."
+        },
+        {
+          "who": "E",
+          "text": "It's a perfect cast. Look at the spiral."
+        },
+        {
+          "who": "L",
+          "text": "A stone copy of a snail. How much did the beach charge you?"
+        }
+      ]
+    },
+    {
+      "title": "Luck",
+      "lines": [
+        {
+          "who": "E",
+          "text": "It was free. And it's a small miracle. Only a tiny fraction of animals ever become fossils."
+        },
+        {
+          "who": "L",
+          "text": "Why so few?"
+        },
+        {
+          "who": "E",
+          "text": "The animal has to die in the right place and be buried quickly, in mud or sand."
+        },
+        {
+          "who": "L",
+          "text": "And if it isn't?"
+        },
+        {
+          "who": "E",
+          "text": "A scavenger pulls it apart, or it simply rots away."
+        },
+        {
+          "who": "L",
+          "text": "So to become a fossil, you need to fall into mud and stay there."
+        },
+        {
+          "who": "E",
+          "text": "More or less.",
+          "note": "More or less = that is nearly right."
+        },
+        {
+          "who": "L",
+          "text": "I did that at your sister's wedding. Nobody put me in a museum."
+        }
+      ]
+    },
+    {
+      "title": "Turning to Stone",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Then only the hard parts remain. Bones, teeth, shells."
+        },
+        {
+          "who": "L",
+          "text": "And they turn to stone? Just like that?",
+          "note": "Just like that? = so quickly and easily?"
+        },
+        {
+          "who": "E",
+          "text": "Slowly. Water seeps through the rock and dissolves the bone, drop by drop, and leaves minerals in its place."
+        },
+        {
+          "who": "L",
+          "text": "So the bone is replaced, piece by piece."
+        },
+        {
+          "who": "E",
+          "text": "Without losing its shape. A whole tree can turn to stone. You can still count the rings."
+        },
+        {
+          "who": "L",
+          "text": "How long does it take?"
+        },
+        {
+          "who": "E",
+          "text": "Millions of years."
+        },
+        {
+          "who": "L",
+          "text": "Then I won't wait up.",
+          "note": "wait up = stay awake until something happens."
+        }
+      ]
+    },
+    {
+      "title": "Footprints",
+      "lines": [
+        {
+          "who": "E",
+          "text": "And some fossils aren't bodies at all. A footprint, a burrow, a nest."
+        },
+        {
+          "who": "L",
+          "text": "A footprint is a fossil?"
+        },
+        {
+          "who": "E",
+          "text": "A trace fossil. It doesn't show you the animal. It shows you what it was doing."
+        },
+        {
+          "who": "L",
+          "text": "So in a million years, someone could find my footprints."
+        },
+        {
+          "who": "E",
+          "text": "Between the sofa and the fridge."
+        },
+        {
+          "who": "L",
+          "text": "And what would that tell them?"
+        },
+        {
+          "who": "E",
+          "text": "Everything, Lucas. Everything."
+        },
+        {
+          "who": "L",
+          "text": "A vanished world. Beautifully preserved."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "ammonite is said “AM-uh-nite”.",
+    "fossil is said “FOSS-ul”: the second syllable is very short."
+  ],
+  "questions": [
+    {
+      "q": "Where did Emma find the stone?",
+      "options": ["In the garden", "On the beach", "In a shop"],
+      "answer": 1,
+      "why": "“look at this stone I found on the beach.”"
+    },
+    {
+      "q": "What is a cast?",
+      "options": [
+        "A copy of the animal, in stone",
+        "The real body of the animal",
+        "A footprint"
+      ],
+      "answer": 0,
+      "why": "“It's a copy of the animal, in stone.”"
+    },
+    {
+      "q": "What has to happen for an animal to become a fossil?",
+      "options": [
+        "It has to be very large",
+        "It has to live in the sea",
+        "It has to be buried quickly"
+      ],
+      "answer": 2,
+      "why": "“The animal has to die in the right place and be buried quickly, in mud or sand.”"
+    },
+    {
+      "q": "What does the water leave in place of the bone?",
+      "options": ["Sand", "Minerals", "Mud"],
+      "answer": 1,
+      "why": "“and leaves minerals in its place.”"
+    },
+    {
+      "q": "What does a trace fossil show?",
+      "options": [
+        "What the animal was doing",
+        "What the animal looked like",
+        "How old the rock is"
+      ],
+      "answer": 0,
+      "why": "“It shows you what it was doing.”"
+    }
+  ]
+}

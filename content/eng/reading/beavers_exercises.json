@@ -1,0 +1,178 @@
+{
+ "title": "Beavers: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "beavers",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "Beavers are rodents.",
+     "answer": true
+    },
+    {
+     "q": "A beaver’s front teeth are white.",
+     "answer": false
+    },
+    {
+     "q": "The door of a beaver’s lodge is under the water.",
+     "answer": true
+    },
+    {
+     "q": "Beaver dams cause more floods further down the river.",
+     "answer": false
+    },
+    {
+     "q": "The water becomes cleaner as it passes through the dam.",
+     "answer": true
+    },
+    {
+     "q": "When the beavers leave, nothing grows where the pond was.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "What can a beaver do with its front teeth?",
+     "options": [
+      "Catch fish",
+      "Gnaw through a small tree",
+      "Dig a tunnel"
+     ],
+     "answer": 1,
+     "why": "“With them, a beaver can gnaw through a small tree in a few minutes.”"
+    },
+    {
+     "q": "What is a beaver’s home called?",
+     "options": [
+      "A lodge",
+      "A nest",
+      "A dam"
+     ],
+     "answer": 0,
+     "why": "“In the middle of the pond, the family builds its home, called a lodge.”"
+    },
+    {
+     "q": "Why is the door under the water?",
+     "options": [
+      "To keep the home cool",
+      "To catch fish more easily",
+      "So that a fox or a wolf cannot follow"
+     ],
+     "answer": 2,
+     "why": "“The door is under the water, so the beavers can swim in, but a fox or a wolf cannot follow.”"
+    },
+    {
+     "q": "What does the pond do when heavy rain falls?",
+     "options": [
+      "It breaks the dam",
+      "It holds the water back",
+      "It dries up"
+     ],
+     "answer": 1,
+     "why": "“When heavy rain falls, the pond holds the water back, so there are fewer floods further down the river.”"
+    },
+    {
+     "q": "What is left behind when the pond drains?",
+     "options": [
+      "Rich, dark soil",
+      "Sand",
+      "Stones"
+     ],
+     "answer": 0,
+     "why": "“The old dam slowly breaks, the pond drains, and rich, dark soil is left behind.”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "A beaver’s most important tools are its",
+     "answer": "teeth",
+     "after": "."
+    },
+    {
+     "before": "The four front teeth are",
+     "answer": "orange",
+     "after": ", very strong, and never stop growing."
+    },
+    {
+     "before": "With branches, stones and",
+     "answer": "mud",
+     "after": ", beavers build a dam."
+    },
+    {
+     "before": "The beavers can swim in, but a",
+     "answer": "fox",
+     "after": "or a wolf cannot follow."
+    },
+    {
+     "before": "When heavy",
+     "answer": "rain",
+     "after": "falls, the pond holds the water back."
+    },
+    {
+     "before": "One day, the beavers move on to find new",
+     "answer": "trees",
+     "after": "."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "Beavers are large rodents that cut down trees with their teeth and build dams across streams. The dam makes a pond, where they build their lodge, and the pond becomes a wetland full of life that also holds back floods and cleans the water. When the beavers leave, the pond drains and leaves rich soil where grass, flowers and trees grow."
+    },
+    {
+     "q": "How do beavers make a pond?",
+     "model": "They build a dam across a stream with branches, stones and mud. The water cannot pass, so it rises behind the dam and forms a pond."
+    },
+    {
+     "q": "How does a beaver dam help in heavy rain and in a dry summer?",
+     "model": "In heavy rain the pond holds the water back, so there are fewer floods further down the river. In a dry summer it keeps water in the land."
+    },
+    {
+     "q": "What happens after the beavers leave?",
+     "model": "The old dam slowly breaks and the pond drains. Rich, dark soil is left behind, and grass, flowers and then young trees grow there."
+    },
+    {
+     "q": "Which animal near your home changes the land around it? How?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the ideas in the order of the text.",
+   "items": [
+    "What kind of animal a beaver is",
+    "The teeth",
+    "The dam, the pond and the lodge",
+    "A wetland full of life",
+    "After the beavers leave"
+   ],
+   "start": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ]
+  }
+ ]
+}

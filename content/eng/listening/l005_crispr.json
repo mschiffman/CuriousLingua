@@ -1,0 +1,216 @@
+{
+  "code": "L5",
+  "video": "https://youtube.com/shorts/Ue-HIrzTnhk",
+  "title": "CRISPR: Emma Has Read the Article",
+  "subtitle": "Emma explains the scissors that correct DNA. Lucas would like to be taller.",
+  "level": "b1",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/crispr"],
+  "review": "Script, notes and questions written by Claude: check them. It reuses the words of eng/reading/crispr (giant, cell, DNA, illness, researchers, borrowed, bacteria, viruses, protein, recognises, scissors, programmed, guide, repairs, treated, frightening). No Burmese.",
+  "intro": "Emma has read about CRISPR, the tool that can correct a mistake in our DNA. Lucas calls it a spell-checker for people, and has a personal request. Four short scenes, about 2 minutes. It goes with the reading text “CRISPR: The Scissors That Rewrite Life” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/crispr/",
+  "aud_ext": "mp3?v=2612030711",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "sections": [
+    {
+      "title": "The Book",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, did you know there's a giant book inside you?"
+        },
+        {
+          "who": "L",
+          "text": "Inside me? I haven't even finished the one on my bedside table."
+        },
+        {
+          "who": "E",
+          "text": "It's your DNA. Three billion letters, in almost every cell of your body."
+        },
+        {
+          "who": "L",
+          "text": "Three billion. Who wrote it?"
+        },
+        {
+          "who": "E",
+          "text": "Your parents, mostly."
+        },
+        {
+          "who": "L",
+          "text": "That explains the mistakes.",
+          "note": "That explains… = now I understand why."
+        },
+        {
+          "who": "E",
+          "text": "Actually, one wrong letter can cause a serious illness."
+        },
+        {
+          "who": "L",
+          "text": "One letter? I make more mistakes than that in a text message."
+        }
+      ]
+    },
+    {
+      "title": "The Trick",
+      "lines": [
+        {
+          "who": "E",
+          "text": "For a long time, scientists could read the book but not correct it."
+        },
+        {
+          "who": "L",
+          "text": "Like my boss with my reports."
+        },
+        {
+          "who": "E",
+          "text": "Then, in 2012, two researchers borrowed a trick from bacteria."
+        },
+        {
+          "who": "L",
+          "text": "From bacteria? The things in yoghurt?"
+        },
+        {
+          "who": "E",
+          "text": "Bacteria have been fighting viruses for millions of years. They keep a small piece of the virus, like a photo of a criminal."
+        },
+        {
+          "who": "L",
+          "text": "A wanted poster."
+        },
+        {
+          "who": "E",
+          "text": "Exactly. If the virus comes back, a protein called Cas9 recognises it and cuts it in two."
+        },
+        {
+          "who": "L",
+          "text": "Tiny scissors. I like these bacteria."
+        }
+      ]
+    },
+    {
+      "title": "The Scissors",
+      "lines": [
+        {
+          "who": "E",
+          "text": "And the researchers understood that the scissors could be programmed."
+        },
+        {
+          "who": "L",
+          "text": "Programmed how?"
+        },
+        {
+          "who": "E",
+          "text": "You give them a guide, a short line of letters, and they cut exactly where you want."
+        },
+        {
+          "who": "L",
+          "text": "And then?"
+        },
+        {
+          "who": "E",
+          "text": "The cell repairs the cut, and sometimes the right letter goes in the place of the wrong one."
+        },
+        {
+          "who": "L",
+          "text": "So it's a spell-checker. For people."
+        },
+        {
+          "who": "E",
+          "text": "Patients with a serious illness of the blood have already been treated. And the two researchers won the Nobel Prize in 2020."
+        },
+        {
+          "who": "L",
+          "text": "For a spell-checker. Mine never won anything."
+        }
+      ]
+    },
+    {
+      "title": "The Question",
+      "lines": [
+        {
+          "who": "E",
+          "text": "But there's a difficult question. If we can correct an illness, we can change other things too."
+        },
+        {
+          "who": "L",
+          "text": "Such as?",
+          "note": "Such as? = for example?"
+        },
+        {
+          "who": "E",
+          "text": "The colour of a child's eyes. How tall the child will be."
+        },
+        {
+          "who": "L",
+          "text": "Could they make me taller?"
+        },
+        {
+          "who": "E",
+          "text": "It doesn't work like that on adults, Lucas. And many people find the idea frightening."
+        },
+        {
+          "who": "L",
+          "text": "Taller is frightening?"
+        },
+        {
+          "who": "E",
+          "text": "Choosing a child like a pizza is frightening."
+        },
+        {
+          "who": "L",
+          "text": "Fair enough. I'll stay this size. But I'm keeping the spell-checker.",
+          "note": "Fair enough = I accept that."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "CRISPR is said “crisper”. DNA is said letter by letter: “dee-en-ay”.",
+    "three billion = 3,000,000,000."
+  ],
+  "questions": [
+    {
+      "q": "How many letters are there in the book of your DNA?",
+      "options": ["Three million", "Three billion", "Three thousand"],
+      "answer": 1,
+      "why": "“Three billion letters, in almost every cell of your body.”"
+    },
+    {
+      "q": "Where did the two researchers get their trick?",
+      "options": ["From bacteria", "From viruses", "From a book"],
+      "answer": 0,
+      "why": "“two researchers borrowed a trick from bacteria.”"
+    },
+    {
+      "q": "What does Cas9 do to the virus?",
+      "options": ["It takes a photo of it", "It hides it", "It cuts it in two"],
+      "answer": 2,
+      "why": "“a protein called Cas9 recognises it and cuts it in two.”"
+    },
+    {
+      "q": "What tells the scissors where to cut?",
+      "options": ["A guide", "The patient", "The doctor's hand"],
+      "answer": 0,
+      "why": "“You give them a guide, a short line of letters, and they cut exactly where you want.”"
+    },
+    {
+      "q": "When did the two researchers win the Nobel Prize?",
+      "options": ["In 2012", "In 2020", "In 2002"],
+      "answer": 1,
+      "why": "“the two researchers won the Nobel Prize in 2020.”"
+    }
+  ]
+}
