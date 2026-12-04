@@ -1,0 +1,314 @@
+{
+ "title": "Cooking in the Kitchen",
+ "subtitle": "Tap the pictures, find the words, then use them",
+ "level": "a2",
+ "topic": "Picture words",
+ "type": "hotspots",
+ "review": "Written by Claude. No Burmese meanings: the pictures give the meaning. American words, as in In the Kitchen (faucet, zucchini). The boxes were placed by measuring the pictures: tap each thing once in Explore to confirm. Garlic and onion are in the picture but too small to tap on a phone, so they are not asked.",
+ "intro": "Two pictures: the kitchen, then the tools. Explore: tap a thing to see its name and a sentence. Quiz: a word is asked, tap where it is. Use it: a sentence has a word missing, tap the thing that fills it.",
+ "glossary_dir": "eng/vocab/kitchen2/",
+ "audio_ver": "2612040639",
+ "related": [
+  "eng/vocabulary/kitchen_hotspots"
+ ],
+ "keywords": [
+  "kitchen",
+  "cooking",
+  "tools",
+  "utensils"
+ ],
+ "slides": [
+  {
+   "img": "img/vocab/kitchen2.jpg",
+   "alt": "A kitchen in a French country house: cream cabinets, a stove with a pot of pasta boiling over and a frying pan, a zucchini, garlic, an onion and a knife on a cutting board, an apron on a hook, bread in a basket, plates and glasses on a shelf, an open dishwasher, a sink under a window, a fridge, and a bowl of lemons on the island.",
+   "spots": [
+    {
+     "x": 2.7,
+     "y": 53.6,
+     "w": 4.7,
+     "h": 30.3,
+     "fr": "apron",
+     "sentence": "Put on the apron before you cook.",
+     "audio": "apron.mp3",
+     "sentence_audio": "apron_s.mp3"
+    },
+    {
+     "x": 14.5,
+     "y": 48.4,
+     "w": 6.1,
+     "h": 3.2,
+     "fr": "zucchini",
+     "sentence": "Cut the zucchini into small chunks.",
+     "audio": "zucchini.mp3",
+     "sentence_audio": "zucchini_s.mp3"
+    },
+    {
+     "x": 18.3,
+     "y": 50.9,
+     "w": 6.9,
+     "h": 2.2,
+     "fr": "knife",
+     "sentence": "Be careful, the knife is sharp.",
+     "audio": "knife.mp3",
+     "sentence_audio": "knife_s.mp3"
+    },
+    {
+     "x": 24.5,
+     "y": 43.8,
+     "w": 6.1,
+     "h": 7.5,
+     "fr": "pot",
+     "sentence": "The pot is boiling over!",
+     "audio": "pot.mp3",
+     "sentence_audio": "pot_s.mp3"
+    },
+    {
+     "x": 34.5,
+     "y": 35.0,
+     "w": 3.7,
+     "h": 7.3,
+     "fr": "salt and pepper",
+     "sentence": "Add a little salt and pepper.",
+     "audio": "salt_and_pepper.mp3",
+     "sentence_audio": "salt_and_pepper_s.mp3"
+    },
+    {
+     "x": 42.3,
+     "y": 36.9,
+     "w": 7.8,
+     "h": 6.1,
+     "fr": "bread",
+     "sentence": "Slice the bread for dinner.",
+     "audio": "bread.mp3",
+     "sentence_audio": "bread_s.mp3"
+    },
+    {
+     "x": 51.7,
+     "y": 17.7,
+     "w": 5.0,
+     "h": 10.8,
+     "fr": "plates",
+     "sentence": "Put the clean plates on the shelf.",
+     "audio": "plates.mp3",
+     "sentence_audio": "plates_s.mp3"
+    },
+    {
+     "x": 57.8,
+     "y": 16.6,
+     "w": 6.4,
+     "h": 5.5,
+     "fr": "glasses",
+     "sentence": "We need two glasses for the water.",
+     "audio": "glasses.mp3",
+     "sentence_audio": "glasses_s.mp3"
+    },
+    {
+     "x": 54.5,
+     "y": 49.1,
+     "w": 13.9,
+     "h": 19.9,
+     "fr": "dishwasher",
+     "sentence": "Please unload the dishwasher.",
+     "audio": "dishwasher.mp3",
+     "sentence_audio": "dishwasher_s.mp3"
+    },
+    {
+     "x": 71.7,
+     "y": 36.1,
+     "w": 6.2,
+     "h": 7.4,
+     "fr": "faucet",
+     "sentence": "Turn off the faucet.",
+     "audio": "faucet.mp3",
+     "sentence_audio": "faucet_s.mp3"
+    },
+    {
+     "x": 73.2,
+     "y": 60.9,
+     "w": 5.2,
+     "h": 5.5,
+     "fr": "lemons",
+     "sentence": "Squeeze two lemons into the bowl.",
+     "audio": "lemons.mp3",
+     "sentence_audio": "lemons_s.mp3"
+    },
+    {
+     "x": 19.8,
+     "y": 56.9,
+     "w": 12.0,
+     "h": 3.4,
+     "fr": "drawer",
+     "sentence": "The spoons are in the top drawer.",
+     "audio": "drawer.mp3",
+     "sentence_audio": "drawer_s.mp3"
+    }
+   ]
+  },
+  {
+   "img": "img/vocab/kitchen2_tools.jpg",
+   "alt": "Sixteen kitchen tools: a colander, a grater, a kitchen towel, a knife block, a peeler, a whisk, a ladle, a wooden spoon, a cutting board, a saucepan, a frying pan, a kettle, an oven mitt, a mixing bowl, a measuring cup and a corkscrew.",
+   "spots": [
+    {
+     "x": 14.0,
+     "y": 13.5,
+     "w": 19.9,
+     "h": 15.5,
+     "fr": "colander",
+     "sentence": "Drain the pasta in the colander.",
+     "audio": "colander.mp3",
+     "sentence_audio": "colander_s.mp3"
+    },
+    {
+     "x": 38.7,
+     "y": 13.4,
+     "w": 12.1,
+     "h": 19.4,
+     "fr": "grater",
+     "sentence": "Grate the cheese with the grater.",
+     "audio": "grater.mp3",
+     "sentence_audio": "grater_s.mp3"
+    },
+    {
+     "x": 62.5,
+     "y": 13.4,
+     "w": 11.8,
+     "h": 20.5,
+     "fr": "kitchen towel",
+     "sentence": "Dry the plates with the kitchen towel.",
+     "audio": "kitchen_towel.mp3",
+     "sentence_audio": "kitchen_towel_s.mp3"
+    },
+    {
+     "x": 87.2,
+     "y": 13.4,
+     "w": 16.6,
+     "h": 19.4,
+     "fr": "knife block",
+     "sentence": "Put the knives back in the knife block.",
+     "audio": "knife_block.mp3",
+     "sentence_audio": "knife_block_s.mp3"
+    },
+    {
+     "x": 14.1,
+     "y": 37.9,
+     "w": 15.3,
+     "h": 13.9,
+     "fr": "peeler",
+     "sentence": "Peel the carrots with the peeler.",
+     "audio": "peeler.mp3",
+     "sentence_audio": "peeler_s.mp3"
+    },
+    {
+     "x": 38.7,
+     "y": 37.8,
+     "w": 17.6,
+     "h": 16.7,
+     "fr": "whisk",
+     "sentence": "Beat the eggs with the whisk.",
+     "audio": "whisk.mp3",
+     "sentence_audio": "whisk_s.mp3"
+    },
+    {
+     "x": 62.7,
+     "y": 37.8,
+     "w": 15.8,
+     "h": 18.3,
+     "fr": "ladle",
+     "sentence": "Serve the soup with the ladle.",
+     "audio": "ladle.mp3",
+     "sentence_audio": "ladle_s.mp3"
+    },
+    {
+     "x": 87.2,
+     "y": 37.9,
+     "w": 18.0,
+     "h": 16.1,
+     "fr": "wooden spoon",
+     "sentence": "Stir the sauce with the wooden spoon.",
+     "audio": "wooden_spoon.mp3",
+     "sentence_audio": "wooden_spoon_s.mp3"
+    },
+    {
+     "x": 13.9,
+     "y": 62.6,
+     "w": 21.8,
+     "h": 15.5,
+     "fr": "cutting board",
+     "sentence": "Chop the onion on the cutting board.",
+     "audio": "cutting_board.mp3",
+     "sentence_audio": "cutting_board_s.mp3"
+    },
+    {
+     "x": 40.1,
+     "y": 62.5,
+     "w": 22.0,
+     "h": 17.0,
+     "fr": "saucepan",
+     "sentence": "Heat the milk in the saucepan.",
+     "audio": "saucepan.mp3",
+     "sentence_audio": "saucepan_s.mp3"
+    },
+    {
+     "x": 63.5,
+     "y": 62.5,
+     "w": 23.3,
+     "h": 15.8,
+     "fr": "frying pan",
+     "sentence": "Fry the eggs in the frying pan.",
+     "audio": "frying_pan.mp3",
+     "sentence_audio": "frying_pan_s.mp3"
+    },
+    {
+     "x": 87.1,
+     "y": 62.6,
+     "w": 16.0,
+     "h": 18.5,
+     "fr": "kettle",
+     "sentence": "Boil some water in the kettle.",
+     "audio": "kettle.mp3",
+     "sentence_audio": "kettle_s.mp3"
+    },
+    {
+     "x": 13.5,
+     "y": 87.8,
+     "w": 17.9,
+     "h": 17.3,
+     "fr": "oven mitt",
+     "sentence": "It's hot! Use the oven mitt.",
+     "audio": "oven_mitt.mp3",
+     "sentence_audio": "oven_mitt_s.mp3"
+    },
+    {
+     "x": 38.4,
+     "y": 87.5,
+     "w": 19.1,
+     "h": 14.9,
+     "fr": "mixing bowl",
+     "sentence": "Mix the flour and eggs in the mixing bowl.",
+     "audio": "mixing_bowl.mp3",
+     "sentence_audio": "mixing_bowl_s.mp3"
+    },
+    {
+     "x": 62.9,
+     "y": 87.5,
+     "w": 16.0,
+     "h": 16.0,
+     "fr": "measuring cup",
+     "sentence": "Pour the milk into the measuring cup.",
+     "audio": "measuring_cup.mp3",
+     "sentence_audio": "measuring_cup_s.mp3"
+    },
+    {
+     "x": 87.8,
+     "y": 87.6,
+     "w": 10.6,
+     "h": 18.7,
+     "fr": "corkscrew",
+     "sentence": "Open the bottle with the corkscrew.",
+     "audio": "corkscrew.mp3",
+     "sentence_audio": "corkscrew_s.mp3"
+    }
+   ]
+  }
+ ]
+}

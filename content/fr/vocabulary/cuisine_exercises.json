@@ -1,0 +1,279 @@
+{
+ "title": "Dans la cuisine : exercices",
+ "subtitle": "Five exercises on the kitchen words, with un or une",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "cuisine_hotspots",
+ "review": "Written by Claude. Check the French and the answers before using it with learners. Exercise 5 follows the conversation On cuisine ensemble (F23).",
+ "intro": "The words come from the two pictures and from the conversation On cuisine ensemble.",
+ "blocks": [
+  {
+   "kind": "choice",
+   "title": "1. Un ou une ?",
+   "intro": "Choose the article. The endings help: -oire, -ette and -elle are usually feminine; -ier is usually masculine, and so are tools and machines in -eur.",
+   "items": [
+    {
+     "q": "… passoire",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 1,
+     "why": "Une passoire. Words in -oire are usually feminine: une bouilloire, une passoire."
+    },
+    {
+     "q": "… torchon",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 0,
+     "why": "Un torchon. Like un tire-bouchon and un citron. Careful: words in -ion and -son are usually feminine (une maison, une cuisson)."
+    },
+    {
+     "q": "… saladier",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 0,
+     "why": "Un saladier. Words in -ier are usually masculine: un saladier, un tablier, un évier."
+    },
+    {
+     "q": "… courgette",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 1,
+     "why": "Une courgette. Words in -ette are feminine: une courgette, une assiette."
+    },
+    {
+     "q": "… éplucheur",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 0,
+     "why": "Un éplucheur. Tools in -eur are masculine: un éplucheur, un réfrigérateur, un verre doseur."
+    },
+    {
+     "q": "… poubelle",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 1,
+     "why": "Une poubelle. Words in -elle are feminine: une poubelle, la vaisselle."
+    },
+    {
+     "q": "… fouet",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 0,
+     "why": "Un fouet. No rule here: learn the word with its article."
+    },
+    {
+     "q": "… louche",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 1,
+     "why": "Une louche. No rule here: learn the word with its article."
+    },
+    {
+     "q": "… lave-vaisselle",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 0,
+     "why": "Un lave-vaisselle. Words made of a verb and a noun are masculine: un lave-vaisselle, un tire-bouchon."
+    },
+    {
+     "q": "… poêle (pour faire cuire les œufs)",
+     "options": [
+      "un",
+      "une"
+     ],
+     "answer": 1,
+     "why": "Une poêle is a frying pan. Un poêle is a stove that heats a room."
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. De quoi avez-vous besoin ?",
+   "items": [
+    {
+     "q": "Vous voulez égoutter les pâtes.",
+     "options": [
+      "une passoire",
+      "une louche",
+      "un fouet"
+     ],
+     "answer": 0,
+     "why": "Égoutter: to drain. You drain pasta in a colander."
+    },
+    {
+     "q": "La casserole est très chaude et vous devez la déplacer.",
+     "options": [
+      "un torchon",
+      "un gant de cuisine",
+      "un tablier"
+     ],
+     "answer": 1,
+     "why": "Un gant de cuisine: an oven mitt."
+    },
+    {
+     "q": "Vous voulez du fromage en tout petits morceaux sur vos pâtes.",
+     "options": [
+      "un éplucheur",
+      "un tire-bouchon",
+      "une râpe"
+     ],
+     "answer": 2,
+     "why": "On râpe le fromage avec une râpe."
+    },
+    {
+     "q": "Vous voulez enlever la peau d'une carotte.",
+     "options": [
+      "un éplucheur",
+      "une louche",
+      "un verre doseur"
+     ],
+     "answer": 0,
+     "why": "Éplucher: to peel."
+    },
+    {
+     "q": "Vous voulez servir la soupe.",
+     "options": [
+      "une cuillère en bois",
+      "un fouet",
+      "une louche"
+     ],
+     "answer": 2,
+     "why": "Une louche: a deep spoon with a long handle."
+    },
+    {
+     "q": "Vous ne voulez pas salir vos vêtements.",
+     "options": [
+      "un gant de cuisine",
+      "un tablier",
+      "un torchon"
+     ],
+     "answer": 1,
+     "why": "Un tablier: an apron."
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Que faut-il faire ?",
+   "intro": "Words to use: baisse · égoutte · émince · épluche · essuie · râpe · remue · vide",
+   "items": [
+    {
+     "before": "S'il te plaît, ",
+     "answer": "épluche",
+     "after": " la banane. Je ne mange pas la peau."
+    },
+    {
+     "before": "Maintenant, ",
+     "answer": "émince",
+     "after": " les carottes en fines rondelles avec ce couteau."
+    },
+    {
+     "before": "Les nouilles sont encore dans l'eau : ",
+     "answer": "égoutte",
+     "after": "-les."
+    },
+    {
+     "before": "Moi, je lave la vaisselle. Toi, ",
+     "answer": "essuie",
+     "after": "-la."
+    },
+    {
+     "before": "S'il te plaît, ",
+     "answer": "râpe",
+     "after": " un peu de fromage sur mes pâtes."
+    },
+    {
+     "before": "Vite, ",
+     "answer": "remue",
+     "after": " la soupe avec une cuillère, sinon elle va brûler."
+    },
+    {
+     "before": "La vaisselle est propre. Allez, ",
+     "answer": "vide",
+     "after": " le lave-vaisselle."
+    },
+    {
+     "before": "Ça brûle ! Vite, ",
+     "answer": "baisse",
+     "after": " le feu."
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "4. Complétez les phrases",
+   "intro": "Words to use: chaud · débordent · dés · épais · feu · sale",
+   "items": [
+    {
+     "before": "Aïe ! Je me suis brûlé : le plat est très ",
+     "answer": "chaud",
+     "after": "."
+    },
+    {
+     "before": "Ce morceau de pain est trop ",
+     "answer": "épais",
+     "after": ". Il n'entre pas dans le grille-pain."
+    },
+    {
+     "before": "Coupe la viande en petits ",
+     "answer": "dés",
+     "after": "."
+    },
+    {
+     "before": "Enlève la casserole du ",
+     "answer": "feu",
+     "after": ", sinon ça va brûler."
+    },
+    {
+     "before": "Attention, les pâtes ",
+     "answer": "débordent",
+     "after": " ! L'eau coule sur la cuisinière."
+    },
+    {
+     "before": "Ce verre est ",
+     "answer": "sale",
+     "after": ". Lave-le avant de boire."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Remettez dans l'ordre",
+   "intro": "Put the steps in the order of the conversation On cuisine ensemble.",
+   "items": [
+    "Lucas met le tablier",
+    "Lucas épluche l'ail",
+    "Lucas coupe la courgette",
+    "Les pâtes débordent",
+    "Lucas égoutte les pâtes",
+    "Lucas lave deux assiettes"
+   ],
+   "start": [
+    3,
+    0,
+    5,
+    1,
+    4,
+    2
+   ]
+  }
+ ]
+}

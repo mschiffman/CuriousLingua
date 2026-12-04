@@ -147,12 +147,31 @@ def lufs(path, chain):
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1])
 
 
+def last_letter_start(path):
+    """When the last letter of a take begins, by the times ElevenLabs sent with it (the .json beside the take). None when there are none."""
+    try:
+        t = json.load(open(path[:-4] + ".json", encoding="utf-8"))
+        if t.get("source") != "elevenlabs":
+            return None
+        k = max(i for i, c in enumerate(t["characters"]) if c.isalnum())
+        return float(t["character_start_times_seconds"][k])
+    except (OSError, ValueError, KeyError, IndexError, TypeError):
+        return None
+
+
 def speech_end(path):
     """Where the speech of a take ends, in seconds, or None when there is no tail worth cutting.
     ElevenLabs often adds a second of silence after a short line, sometimes with a breath in it, and Play all then
     stalls between clips. A last burst of sound is not speech when it is very faint (27 dB under the loudest part),
-    or comes after a pause of 0.3 s and is still clearly quieter (12 dB under). The start is never touched: the
-    times of the shadowing chunks count from it."""
+    or comes after a pause of 0.3 s and is still clearly quieter (12 dB under).
+    After a single word the breath can be loud and come almost at once, and both tests miss it. So when the take has
+    ElevenLabs' times, every burst that begins after the last letter has begun is looked at: it is the tail, however
+    loud, when it follows a silence of more than 0.08 s, has no voice in it (see voiced), is not the short late release of
+    a final t, k or p, and no voice comes after it.
+    After 0.3 s of silence it is the tail even with a voice in it, unless it is a whole loud syllable (0.16 s) or speech
+    follows: ElevenLabs sometimes ends a word, waits, and adds a short voiced click ("grater", 0.84 s after the word).
+    The times themselves are too coarse to cut by: on a word they can end before its last consonant does.
+    The start is never touched: the times of the shadowing chunks count from it."""
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
     a, w = array.array("h", pcm[:len(pcm) // 2 * 2]), 320   # 20 ms windows
     db = [20 * math.log10(max(1.0, math.sqrt(sum(x * x for x in a[i:i + w]) / w)) / 32768) for i in range(0, len(a) - w + 1, w)]
@@ -165,6 +184,31 @@ def speech_end(path):
                 runs[-1][1] = i + 1
             else:
                 runs.append([i, i + 1])
+
+    def voiced(r):   # a voice has most of its strength low down (a vowel: 30 to 70 % under 400 Hz); a breath, a hiss or a t has almost none
+        y = low = tot = 0.0
+        for x in a[r[0] * w:r[1] * w]:
+            y += 0.145 * (x - y)   # a one-pole low-pass at about 400 Hz
+            low += y * y
+            tot += x * x
+        return low > 0.2 * tot
+
+    cut, t0 = None, last_letter_start(path)   # cut: the window where the tail begins, when one was found
+    if t0 is not None:
+        keep = max([i for i, r in enumerate(runs) if r[0] * 0.02 <= t0 + 0.04] or [0])
+        for j in range(keep + 1, len(runs)):
+            gap, length, top = runs[j][0] - runs[keep][1], runs[j][1] - runs[j][0], max(db[runs[j][0]:runs[j][1]])
+            if length <= 2 and top < peak - 27:   # a speck: neither speech nor the start of the tail
+                continue
+            later = any(m[1] - m[0] >= 5 and voiced(m) and max(db[m[0]:m[1]]) > peak - 12 for m in runs[j + 1:])
+            if gap >= 15 and not later and not (length >= 8 and top > peak - 12 and voiced(runs[j])):
+                break   # 0.3 s of silence after the last letter began: nothing short or quiet that follows is the word
+            if gap <= 4 or voiced(runs[j]) or (gap < 10 and length <= 8 and top > peak - 27) or later:
+                keep = j
+            else:
+                break
+        if keep + 1 < len(runs):
+            cut, runs = runs[keep + 1][0], runs[:keep + 1]
     while len(runs) > 1:
         top, gap = max(db[runs[-1][0]:runs[-1][1]]), (runs[-1][0] - runs[-2][1]) * 0.02
         if top < peak - 27 or (gap >= 0.3 and top < peak - 12):
@@ -172,6 +216,8 @@ def speech_end(path):
         else:
             break
     end = runs[-1][1] * 0.02 + 0.15
+    if cut is not None:   # stop before the tail begins, even when it begins within those 0.15 s
+        return max(runs[-1][1] * 0.02 + 0.06, min(end, cut * 0.02 - 0.01))
     return end if len(db) * 0.02 - end > 0.2 else None
 
 

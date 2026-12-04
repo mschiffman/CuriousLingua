@@ -915,6 +915,36 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f023_cooking_together",
+  "url": "fr/speaking/f023_cooking_together.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Shops and food",
+  "type": "dialogue",
+  "title": "On cuisine ensemble",
+  "clips": 43,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
+  "id": "fr/vocabulary/cuisine_hotspots",
+  "url": "fr/vocabulary/cuisine_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "House",
+  "type": "hotspots",
+  "title": "Dans la cuisine",
+  "clips": 0,
+  "images": 2,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/vocabulary/famille",
   "url": "fr/vocabulary/famille.html",
   "course": "fr",
@@ -3718,6 +3748,36 @@
   "images": 0,
   "audio": "wired",
   "quiz": true
+ },
+ {
+  "id": "eng/speaking/e023_cooking_together",
+  "url": "eng/speaking/e023_cooking_together.html",
+  "course": "eng",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Shops and food",
+  "type": "dialogue",
+  "title": "Cooking Together",
+  "clips": 43,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
+  "id": "eng/vocabulary/kitchen2_hotspots",
+  "url": "eng/vocabulary/kitchen2_hotspots.html",
+  "course": "eng",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Picture words",
+  "type": "hotspots",
+  "title": "Cooking in the Kitchen",
+  "clips": 0,
+  "images": 2,
+  "audio": "wired",
+  "quiz": false
  },
  {
   "id": "eng/vocabulary/kitchen_hotspots",
