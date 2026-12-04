@@ -930,6 +930,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f024_house_chores",
+  "url": "fr/speaking/f024_house_chores.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "At home",
+  "type": "dialogue",
+  "title": "Le ménage du samedi",
+  "clips": 42,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/cuisine_hotspots",
   "url": "fr/vocabulary/cuisine_hotspots.html",
   "course": "fr",
@@ -1001,6 +1016,21 @@
   "title": "Au marché",
   "clips": 0,
   "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/vocabulary/menage_hotspots",
+  "url": "fr/vocabulary/menage_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "House",
+  "type": "hotspots",
+  "title": "Le ménage",
+  "clips": 0,
+  "images": 2,
   "audio": "wired",
   "quiz": false
  },
@@ -1420,6 +1450,21 @@
   "type": "cards",
   "title": "Idioms",
   "clips": 23,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/expressions/illnesses",
+  "url": "fr/expressions/illnesses.html",
+  "course": "fr",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": true,
+  "topic": "Conversational",
+  "type": "cards",
+  "title": "Common Illnesses",
+  "clips": 20,
   "images": 0,
   "audio": "wired",
   "quiz": false
@@ -3765,6 +3810,36 @@
   "quiz": true
  },
  {
+  "id": "eng/speaking/e024_house_chores",
+  "url": "eng/speaking/e024_house_chores.html",
+  "course": "eng",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "At home",
+  "type": "dialogue",
+  "title": "Saturday Chores",
+  "clips": 42,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
+  "id": "eng/vocabulary/chores_hotspots",
+  "url": "eng/vocabulary/chores_hotspots.html",
+  "course": "eng",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Picture words",
+  "type": "hotspots",
+  "title": "Chores Around the House",
+  "clips": 0,
+  "images": 2,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/vocabulary/kitchen2_hotspots",
   "url": "eng/vocabulary/kitchen2_hotspots.html",
   "course": "eng",
@@ -4255,6 +4330,21 @@
   "type": "cards",
   "title": "I Can't Believe It",
   "clips": 26,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/expressions/illnesses",
+  "url": "eng/expressions/illnesses.html",
+  "course": "eng",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": true,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Common Illnesses",
+  "clips": 20,
   "images": 0,
   "audio": "wired",
   "quiz": false
@@ -5370,6 +5460,21 @@
   "quiz": false
  },
  {
+  "id": "jap/expressions/illnesses",
+  "url": "jap/expressions/illnesses.html",
+  "course": "jap",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Common Illnesses",
+  "clips": 20,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "jap/grammar/p001_wa_desu",
   "url": "jap/grammar/p001_wa_desu.html",
   "course": "jap",
@@ -5755,6 +5860,21 @@
   "type": "cards",
   "title": "Health",
   "clips": 18,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "kor/expressions/illnesses",
+  "url": "kor/expressions/illnesses.html",
+  "course": "kor",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Common Illnesses",
+  "clips": 20,
   "images": 0,
   "audio": "wired",
   "quiz": false

@@ -840,14 +840,7 @@ def status(show=True):
 
 def menu():
     while True:
-        print("\n=== Audio ===")
-        try:
-            left, limit = balance()
-            print(f"ElevenLabs: {left:,} characters left of {limit:,}")
-        except SystemExit as err:
-            print(err)
-        except Exception as err:
-            print(f"ElevenLabs balance: could not read it ({err})")
+        print("\n=== Audio ===")   # no balance lookup here: `audio.py balance` shows the characters left when wanted
         rows = status()
         if not rows:
             input("Nothing to do. Press Enter to close.")
@@ -862,7 +855,7 @@ def menu():
         try:
             if act == "1" and miss:
                 make(L, [miss[0]], [])
-            elif act == "2" and miss and input(f"Use about {chars:,} characters? (y/n) ").lower() == "y":
+            elif act == "2" and miss:   # starts at once: the line above the choices already said how many characters
                 make(L, [], [])
             elif act == "3":
                 nums = [int(x) for x in re.findall(r"\d+", input("Clip numbers: "))]

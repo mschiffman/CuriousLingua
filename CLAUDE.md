@@ -12,11 +12,12 @@ A free language-learning site, curiouslingua.com, with five courses (French, Eng
 2. **Marissa runs the tools.** A cloud session can read and write files in this folder but cannot run the `.bat` files, the build or git here. Make the change, say which `.bat` to run, and stop.
 3. **After writing a file into this folder, read it back and compare.** A write has reported success while delivering an older copy.
 4. **Nothing is published without her say.** `5_publish.bat` is hers to run.
-5. **Ask before anything that costs money**: ElevenLabs characters, paid image generation. Say how much first. The audio tools already ask.
+5. **Ask before anything that costs money**: ElevenLabs characters, paid image generation. Say how much first. `record_pending.bat` and `record_scenes.bat` ask before recording; the `2_audio.bat` menu starts as soon as Marissa chooses, at her request.
 6. **Never delete a lesson file.** Rename or remove it with `{"retired": true}`, as `README.md` describes; the build clears it away.
 7. **Every lesson has two forms**: the web page, and the offline single file built by `3_offline.bat`. Plan for both. A speaking lesson also has a printable transcript, made by `6_transcripts.bat`.
 8. **File names use underscores, never dashes.**
 9. **One fact, one place.** Do not copy voice IDs, paths or settings into a second file. Point to the file that owns them.
+10. **English is British on the card, American in the note.** Where the American expression differs (my nose is plugged, I threw up, the stomach flu, a trash can), it goes in the note, in every explanation language. A lesson already written in American English keeps it, with the British form in the note: the Emma and Lucas speaking lessons set in America (the check, the DMV, the trash) and the kitchen and chores word lessons.
 
 ## Where things are
 

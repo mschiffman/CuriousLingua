@@ -59,6 +59,10 @@
   "bytes": 1769179,
   "v": "d7b0c96052"
  },
+ "eng/expressions/illnesses": {
+  "bytes": 1858118,
+  "v": "b813441528"
+ },
  "eng/expressions/invitations": {
   "bytes": 2095488,
   "v": "0d08026719"
@@ -1110,6 +1114,30 @@
  "eng/speaking/e022_buy_ticket": {
   "bytes": 1412078,
   "v": "03f4915176"
+ },
+ "eng/speaking/e023_cooking_together": {
+  "bytes": 1901263,
+  "v": "8c1333b3af"
+ },
+ "eng/speaking/e024_house_chores": {
+  "bytes": 1866519,
+  "v": "8e87cef0b8"
+ },
+ "eng/vocabulary/chores_exercises": {
+  "bytes": 397928,
+  "v": "167f9afd82"
+ },
+ "eng/vocabulary/chores_hotspots": {
+  "bytes": 5382053,
+  "v": "6edd60f8a3"
+ },
+ "eng/vocabulary/kitchen2_exercises": {
+  "bytes": 396474,
+  "v": "c32d791762"
+ },
+ "eng/vocabulary/kitchen2_hotspots": {
+  "bytes": 5663918,
+  "v": "e7daae01e9"
  },
  "eng/vocabulary/kitchen_hotspots": {
   "bytes": 1956880,
