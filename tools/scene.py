@@ -17,6 +17,7 @@ two voices play it together, and it sends back the time at which every line star
   3. checked with Whisper,
 and the whole scene is also saved, with a subtitle file timed to the line, for the video of the scene. The lesson's
 plain script (<slug>.md beside the lesson file), when there is one, is copied there too: make_video shows its wording.
+An empty folder <slug> is made there as well, for the pictures of the video: 1.png, 2.png ... one per scene.
 
 A stage direction goes in a line's "say": the page shows "text", the voices get "say".
     { "who": "E", "text": "Elle se repose.", "say": "[shocked] Elle se repose ?", "tr": { "en": "It's resting." } }
@@ -250,7 +251,7 @@ def record(L, k, title, lines, model, aside, recut=False):
 
     # 3. the whole scene, leveled the same way, and its subtitles, for the video
     home = os.path.join(REELS, f"{L['course']}-{L['slug']}") if os.path.isdir(REELS) else os.path.join(raw, "video")
-    os.makedirs(home, exist_ok=True)
+    os.makedirs(os.path.join(home, L["slug"]), exist_ok=True)   # and, inside it, the empty folder for the pictures: 1.png, 2.png ... one per scene (as tools/chapter_video.py makes)
     script = os.path.join(lib.ROOT, "content", *L["id"].split("/")) + ".md"
     if os.path.exists(script):   # the plain script goes along: make_video looks for the .md beside the audio
         shutil.copyfile(script, os.path.join(home, L["slug"] + ".md"))

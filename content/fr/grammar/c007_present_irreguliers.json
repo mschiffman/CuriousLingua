@@ -1,0 +1,614 @@
+{
+  "code": "C7",
+  "video": "https://youtube.com/shorts/IIfZ3eek_v4",
+  "title": "Le présent : être, avoir, aller, faire",
+  "subtitle": "Je suis, j'ai, je vais, je fais: the four verbs you can't do without, plus pouvoir, vouloir and devoir",
+  "level": "a1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 7,
+  "review": "Written by Claude. Check the French, the English explanations and the answers. No video line yet.",
+  "intro": "Lucas isn't tired, he's just sleepy. He can do the dishes, but he doesn't want to. And when Emma's parents come for three days, he is going fishing. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c007_present_irreguliers/",
+  "aud_ext": "mp3?v=2612050758",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c005_present_er",
+    "fr/grammar/c006_present_ir_re",
+    "fr/grammar/present"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Je suis, j'ai, je vais, je fais: the four verbs you can't do without, plus pouvoir, vouloir and devoir"
+    },
+    "scenes": [
+      {
+        "title": "Fatigué",
+        "image_note": "Living room, a clock showing eight in the evening. Lucas already in pyjamas with a pillow under his arm, heading for the stairs; Emma on the sofa with a book, looking at the clock.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[es]] fatigué ?",
+            "tr": {
+              "en": "Are you tired?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non, je [[suis]] en pleine forme. J'[[ai]] juste sommeil.",
+            "tr": {
+              "en": "No, I'm in great shape. I'm just sleepy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[as]] sommeil, mais tu [[es]] pas fatigué.",
+            "tr": {
+              "en": "You're sleepy, but you're not tired."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Exactement. On [[est]] d'accord.",
+            "tr": {
+              "en": "Exactly. We agree."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On [[est]] pas d'accord. Il [[est]] huit heures du soir.",
+            "tr": {
+              "en": "We don't agree. It's eight in the evening."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors j'[[ai]] raison. C'[[est]] l'heure de dormir.",
+            "tr": {
+              "en": "Then I'm right. It's time to sleep."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le week-end",
+        "image_note": "By a calm lake. Lucas and his friend Marc asleep in two folding chairs, fishing rods propped up beside them; in the water, a fish jumping energetically.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Qu'est-ce qu'on [[fait]] ce week-end ?",
+            "tr": {
+              "en": "What are we doing this weekend?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[vais]] à la pêche avec Marc.",
+            "tr": {
+              "en": "I'm going fishing with Marc."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Vous [[allez]] à la pêche tous les week-ends.",
+            "tr": {
+              "en": "You two go fishing every weekend."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On [[fait]] du sport.",
+            "tr": {
+              "en": "We're doing sport."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Vous [[faites]] du sport, assis sur une chaise ?",
+            "tr": {
+              "en": "You're doing sport, sitting on a chair?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Les poissons [[font]] du sport. Nous, on [[est]] le public.",
+            "tr": {
+              "en": "The fish do the sport. We're the audience."
+            }
+          }
+        ]
+      },
+      {
+        "title": "La vaisselle",
+        "image_note": "Kitchen. A tall, leaning tower of dirty plates in the sink; Emma holding out a sponge; Lucas looking out of the window at their car in the drive, thinking.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[peux]] faire la vaisselle ?",
+            "tr": {
+              "en": "Can you do the dishes?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[peux]]. Mais je [[veux]] pas.",
+            "tr": {
+              "en": "I can. But I don't want to."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[dois]]. C'est ton tour.",
+            "tr": {
+              "en": "You have to. It's your turn."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On [[peut]] acheter un lave-vaisselle.",
+            "tr": {
+              "en": "We can buy a dishwasher."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On [[doit]] d'abord payer la voiture.",
+            "tr": {
+              "en": "We have to pay for the car first."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors on [[peut]] vendre la voiture. Je [[veux]] bien marcher.",
+            "tr": {
+              "en": "Then we can sell the car. I don't mind walking."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les parents",
+        "image_note": "Hallway. Emma on the phone, smiling, holding up three fingers; behind her, Lucas already in his fishing hat, quietly taking his fishing rod from the cupboard.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Mes parents [[sont]] là dimanche.",
+            "tr": {
+              "en": "My parents are here on Sunday."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ils [[ont]] encore des questions sur mon travail ?",
+            "tr": {
+              "en": "Do they have more questions about my job?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ils [[vont]] bien, merci de demander.",
+            "tr": {
+              "en": "They're well, thank you for asking."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Qu'est-ce qu'ils [[font]] dimanche, exactement ?",
+            "tr": {
+              "en": "What are they doing on Sunday, exactly?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ils [[disent]] qu'ils restent trois jours.",
+            "tr": {
+              "en": "They say they're staying for three days."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Trois jours. Alors dimanche, je [[vais]] à la pêche. Lundi et mardi aussi.",
+            "tr": {
+              "en": "Three days. Then on Sunday I'm going fishing. Monday and Tuesday too."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Tu es fatigué. J'ai sommeil. English says 'I am tired' and 'I am sleepy'. What does French do?"
+        },
+        "a": {
+          "en": "Tired is [[être]]; sleepy is [[avoir]]: j'ai sommeil, 'I have sleepiness'. The same for j'ai faim, j'ai froid, j'ai raison."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: On fait, vous faites, les poissons font. Where is the usual -ez of vous?"
+        },
+        "a": {
+          "en": "[[Not there]]. Vous faites, like vous êtes and vous dites. These three are the only vous forms without -ez."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Tu peux faire la vaisselle. Je veux bien marcher. What form is the second verb?"
+        },
+        "a": {
+          "en": "The [[infinitive]]: pouvoir, vouloir and devoir are followed by a verb that does not change, with no word between."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Ils sont, ils ont, ils vont, ils font. What do the four have in common?"
+        },
+        "a": {
+          "en": "They all end in [[-ont]]. And listen: ils sont has an s sound, ils‿ont has a z sound. That one sound separates 'they are' from 'they have'."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "être (to be): je [[suis]], tu [[es]], il / elle / on [[est]], nous [[sommes]], vous [[êtes]], ils / elles [[sont]].",
+          "avoir (to have): j'[[ai]], tu [[as]], il / elle / on [[a]], nous [[avons]], vous [[avez]], ils / elles [[ont]]. French uses avoir where English uses be: j'[[ai]] faim, j'[[ai]] froid, j'[[ai]] sommeil, j'[[ai]] raison, j'[[ai]] trente ans.",
+          "aller (to go): je [[vais]], tu [[vas]], il [[va]], nous [[allons]], vous [[allez]], ils [[vont]]. Also for how people are: Ça va ? Ils vont bien.",
+          "faire (to do, to make): je [[fais]], tu [[fais]], il [[fait]], nous [[faisons]], vous [[faites]], ils [[font]]. Nous faisons is said 'fe-zon'.",
+          "Worth learning as two little sets: vous [[êtes]], vous [[faites]], vous [[dites]] (no -ez); ils [[sont]], ils [[ont]], ils [[vont]], ils [[font]] (all in -ont).",
+          "pouvoir (can): je [[peux]], tu peux, il peut, nous [[pouvons]], vous pouvez, ils [[peuvent]]. vouloir (to want): je [[veux]], tu veux, il veut, nous [[voulons]], vous voulez, ils [[veulent]]. devoir (must, to have to): je [[dois]], tu dois, il doit, nous [[devons]], vous devez, ils [[doivent]].",
+          "After pouvoir, vouloir and devoir, the next verb is an infinitive: je peux [[venir]], tu dois [[partir]]. Je veux bien = I'm happy to, I don't mind.",
+          "The scenes are everyday speech: [[on]] instead of nous, and no [[ne]] (Je dors pas). In writing and in formal situations, keep ne: Je [[ne]] dors [[pas]]."
+        ]
+      },
+      "tables": [
+        {
+          "title": "être · avoir",
+          "rows": [
+            ["je [[suis]]", "j'[[ai]]"],
+            ["tu [[es]]", "tu [[as]]"],
+            ["il / elle / on [[est]]", "il / elle / on [[a]]"],
+            ["nous [[sommes]]", "nous [[avons]]"],
+            ["vous [[êtes]]", "vous [[avez]]"],
+            ["ils / elles [[sont]]", "ils / elles [[ont]]"]
+          ]
+        },
+        {
+          "title": "aller · faire",
+          "rows": [
+            ["je [[vais]]", "je [[fais]]"],
+            ["tu [[vas]]", "tu [[fais]]"],
+            ["il / elle / on [[va]]", "il / elle / on [[fait]]"],
+            ["nous [[allons]]", "nous [[faisons]]"],
+            ["vous [[allez]]", "vous [[faites]]"],
+            ["ils / elles [[vont]]", "ils / elles [[font]]"]
+          ]
+        },
+        {
+          "title": "avoir, where English says 'be'",
+          "rows": [
+            ["j'[[ai]] faim · j'[[ai]] soif", "I'm hungry · I'm thirsty"],
+            ["j'[[ai]] froid · j'[[ai]] chaud", "I'm cold · I'm hot"],
+            ["j'[[ai]] sommeil · j'[[ai]] peur", "I'm sleepy · I'm afraid"],
+            ["j'[[ai]] raison · j'[[ai]] tort", "I'm right · I'm wrong"],
+            ["j'[[ai]] trente ans", "I'm thirty"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je suis faim.",
+        "right": "[[J'ai]] faim.",
+        "note": {
+          "en": "Hungry, thirsty, cold, sleepy: avoir, not être."
+        }
+      },
+      {
+        "wrong": "Je suis trente ans.",
+        "right": "[[J'ai]] trente ans.",
+        "note": {
+          "en": "Age takes avoir: you 'have' your years."
+        }
+      },
+      {
+        "wrong": "Vous faisez du sport ?",
+        "right": "Vous [[faites]] du sport ?",
+        "note": {
+          "en": "Vous faites: no -ez."
+        }
+      },
+      {
+        "wrong": "Vous disez quoi ?",
+        "right": "Vous [[dites]] quoi ?",
+        "note": {
+          "en": "Vous dites: no -ez."
+        }
+      },
+      {
+        "wrong": "Ils allent à la gare.",
+        "right": "Ils [[vont]] à la gare.",
+        "note": {
+          "en": "Aller: ils vont."
+        }
+      },
+      {
+        "wrong": "Ils sont deux enfants.",
+        "right": "Ils [[ont]] deux enfants.",
+        "note": {
+          "en": "They have = ils ont (z sound). Ils sont = they are."
+        }
+      },
+      {
+        "wrong": "Je veux de partir.",
+        "right": "Je veux [[partir]].",
+        "note": {
+          "en": "No word between vouloir and the infinitive."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "être or avoir?"
+        },
+        "labels": ["être", "avoir"],
+        "items": [
+          {
+            "s": "Je ___ fatigué.",
+            "answer": 0
+          },
+          {
+            "s": "J'___ faim.",
+            "answer": 1
+          },
+          {
+            "s": "Elle ___ trente ans.",
+            "answer": 1
+          },
+          {
+            "s": "Nous ___ en retard.",
+            "answer": 0
+          },
+          {
+            "s": "Tu ___ raison.",
+            "answer": 1
+          },
+          {
+            "s": "Ils ___ français.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Vous ___ français ?",
+            "options": ["êtes", "étez", "sont"],
+            "answer": 0
+          },
+          {
+            "s": "Qu'est-ce que vous ___ ce week-end ?",
+            "options": ["faisez", "faites", "font"],
+            "answer": 1
+          },
+          {
+            "s": "Ils ___ à la pêche.",
+            "options": ["allent", "va", "vont"],
+            "answer": 2
+          },
+          {
+            "s": "Je ___, mais je ne veux pas.",
+            "options": ["peut", "peux", "pouvons"],
+            "answer": 1
+          },
+          {
+            "s": "Nous ___ payer la voiture.",
+            "options": ["doivons", "devons", "doivent"],
+            "answer": 1
+          },
+          {
+            "s": "Qu'est-ce que vous ___ ?",
+            "options": ["dites", "disez", "disent"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the present"
+        },
+        "items": [
+          {
+            "s": "Nous ___ (être) d'accord.",
+            "answers": ["sommes"]
+          },
+          {
+            "s": "Elles ___ (avoir) des questions.",
+            "answers": ["ont"]
+          },
+          {
+            "s": "Tu ___ (aller) où ?",
+            "answers": ["vas"]
+          },
+          {
+            "s": "Ils ___ (faire) du sport.",
+            "answers": ["font"]
+          },
+          {
+            "s": "Elle ___ (vouloir) un café.",
+            "answers": ["veut"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je suis faim.",
+            "answers": ["J'ai faim."]
+          },
+          {
+            "s": "Vous faisez quoi ?",
+            "answers": ["Vous faites quoi ?", "Vous faites quoi?"]
+          },
+          {
+            "s": "Je suis trente ans.",
+            "answers": ["J'ai trente ans."]
+          },
+          {
+            "s": "Ils allent à Paris.",
+            "answers": ["Ils vont à Paris."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "ils sont",
+            "options": ["ils sont", "ils ont"],
+            "answer": 0
+          },
+          {
+            "say": "ils ont",
+            "options": ["ils sont", "ils ont"],
+            "answer": 1
+          },
+          {
+            "say": "ils vont",
+            "options": ["ils font", "ils vont"],
+            "answer": 1
+          },
+          {
+            "say": "ils font",
+            "options": ["ils font", "ils vont"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "J'[[ai]] sommeil, mais je [[suis]] pas fatigué.",
+      "Qu'est-ce qu'on [[fait]] ce week-end ?",
+      "Je [[peux]]. Mais je [[veux]] pas.",
+      "Ils [[vont]] bien, merci."
+    ],
+    "quiz": [
+      {
+        "s": "Je ___ en pleine forme.",
+        "options": ["suis", "ai", "es"],
+        "answer": 0
+      },
+      {
+        "s": "J'___ sommeil.",
+        "options": ["suis", "ai", "as"],
+        "answer": 1
+      },
+      {
+        "s": "Nous ___ du sport.",
+        "options": ["faites", "faisons", "font"],
+        "answer": 1
+      },
+      {
+        "s": "Vous ___ à la pêche ?",
+        "options": ["vont", "allons", "allez"],
+        "answer": 2
+      },
+      {
+        "s": "Mes parents ___ là dimanche.",
+        "options": ["est", "sont", "ont"],
+        "answer": 1
+      },
+      {
+        "s": "Tu ___ faire la vaisselle ?",
+        "options": ["peux", "peut", "peuvent"],
+        "answer": 0
+      },
+      {
+        "s": "Ils ___ rester trois jours.",
+        "options": ["veut", "voulons", "veulent"],
+        "answer": 2
+      },
+      {
+        "s": "Elle ___ vingt ans.",
+        "options": ["est", "a", "as"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Tu es fatigué ?",
+    "Non, je suis en pleine forme. J'ai juste sommeil.",
+    "Tu as sommeil, mais tu es pas fatigué.",
+    "Exactement. On est d'accord.",
+    "On est pas d'accord. Il est huit heures du soir.",
+    "Alors j'ai raison. C'est l'heure de dormir.",
+    "Qu'est-ce qu'on fait ce week-end ?",
+    "Je vais à la pêche avec Marc.",
+    "Vous allez à la pêche tous les week-ends.",
+    "On fait du sport.",
+    "Vous faites du sport, assis sur une chaise ?",
+    "Les poissons font du sport. Nous, on est le public.",
+    "Tu peux faire la vaisselle ?",
+    "Je peux. Mais je veux pas.",
+    "Tu dois. C'est ton tour.",
+    "On peut acheter un lave-vaisselle.",
+    "On doit d'abord payer la voiture.",
+    "Alors on peut vendre la voiture. Je veux bien marcher.",
+    "Mes parents sont là dimanche.",
+    "Ils ont encore des questions sur mon travail ?",
+    "Ils vont bien, merci de demander.",
+    "Qu'est-ce qu'ils font dimanche, exactement ?",
+    "Ils disent qu'ils restent trois jours.",
+    "Trois jours. Alors dimanche, je vais à la pêche. Lundi et mardi aussi.",
+    "ils sont",
+    "ils ont",
+    "ils vont",
+    "ils font",
+    "J'ai sommeil, mais je suis pas fatigué.",
+    "Je peux. Mais je veux pas.",
+    "Ils vont bien, merci."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

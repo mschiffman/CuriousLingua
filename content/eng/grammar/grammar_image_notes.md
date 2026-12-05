@@ -379,3 +379,98 @@ Living room. Lucas at the top of an old, bending wooden ladder changing a light 
 **4. Late** (4.jpg)
 
 Hallway by the front door. Emma with her coat on, pointing at her watch; Lucas patting all his pockets; the car keys clearly visible on top of his head, pushed up like sunglasses.
+
+## G21: will be doing and will have done
+Folder: img\grammar\eng\g021_will_be_doing\
+
+**1. Seven O'Clock** (1.jpg)
+
+Living room, evening. Emma on a yoga mat in front of a laptop showing an online yoga class; Lucas in the kitchen doorway holding a tea towel and exactly four plates.
+
+**2. Next Week** (2.jpg)
+
+Bedroom. An open suitcase on the bed; Emma folding a swimsuit, holding her own passport; Lucas looking under the bed with a torch, his feet sticking out.
+
+**3. Ten Years** (3.jpg)
+
+Kitchen. A calendar on the fridge with one date circled many times in red and the words 'OUR ANNIVERSARY!!!' written beside it; Emma pointing at it; Lucas with a guilty smile.
+
+**4. The Cake** (4.jpg)
+
+Kitchen, a clock on the wall at five o'clock. Lucas in an apron, reading a recipe, a mountain of dirty bowls beside him and no cake; Emma in the doorway with her arms crossed.
+
+## G22: when I do and when I've done; if and when
+Folder: img\grammar\eng\g022_when_i_do\
+
+**1. On the Train** (1.jpg)
+
+Split picture. Left: Emma on a train with her phone, fields going past the window. Right: Lucas at home on the sofa with his phone, a saucepan and an open bag of crisps next to him.
+
+**2. The Remote** (2.jpg)
+
+Living room, evening. Emma on the sofa holding the TV remote high, out of reach; Lucas standing beside her, looking round an empty bookshelf with only a vase and a plant on it.
+
+**3. The Fence** (3.jpg)
+
+Garden. A long wooden fence, half grey and old; two tins of paint and two brushes on the grass; Emma pointing at the fence; Lucas looking hopefully up at a perfectly blue sky.
+
+**4. The Shop** (4.jpg)
+
+Hallway. Lucas at the front door with his coat on and a shopping bag; Emma reading from a list. Through the open door, the corner shop across the street, and their friend Ben sitting at its counter with a newspaper and a cup of coffee.
+
+## G23: can, could and (be) able to
+Folder: img\grammar\eng\g023_can_could_able_to\
+
+**1. Five Languages** (1.jpg)
+
+Living room. Emma holding an old black-and-white photo of a smiling old man in a suit; Lucas on the sofa with a language-learning app open on his phone and a football scarf round his neck; football posters behind him.
+
+**2. Saturday** (2.jpg)
+
+Kitchen. A big birthday cake on the table with 'SATURDAY' written on a calendar behind it; Lucas reading a message on his phone; Emma moving the cake away from him.
+
+**3. The Keys** (3.jpg)
+
+Outside the house at night. Lucas stuck half-way through a very small kitchen window, legs outside, waving; Emma standing below with her own keys in her hand and a shopping bag.
+
+**4. Dinner** (4.jpg)
+
+Kitchen full of grey smoke; the smoke alarm on the ceiling with sound lines; Emma in the doorway covering her nose; Lucas proudly holding up a pot of perfectly fine boiled potatoes, next to a black, burnt chicken in the oven.
+
+## G24: could (do) and could have (done)
+Folder: img\grammar\eng\g024_could_have\
+
+**1. Tonight** (1.jpg)
+
+Living room, evening. Emma holding a cinema leaflet in one hand and a cookbook in the other; Lucas already lying on the sofa under a blanket, eyes half closed, a pillow under his head.
+
+**2. Ten Hours** (2.jpg)
+
+Bedroom, late morning, sun through the curtains. Lucas in bed with the duvet up to his nose; Emma, dressed, holding her phone showing a message 'On my way! Mum', and pulling the curtains open.
+
+**3. The Hotel** (3.jpg)
+
+Hotel room. Lucas sitting on a hotel bed with a small suitcase, talking on the phone with Emma; a thought bubble above him shows Ben's tiny, very angry cat with its fur standing up.
+
+**4. The Fishing Trip** (4.jpg)
+
+Hallway. Lucas just home, wet from rain, in a fishing hat, holding a fishing rod and an empty bucket, smiling widely; Emma looking into the empty bucket.
+
+## G25: must and can't: I'm sure
+Folder: img\grammar\eng\g025_must_and_cant\
+
+**1. The Doorbell** (1.jpg)
+
+Outside a neighbour's front door. Emma pressing the doorbell; Lucas pointing at a car in the drive; in the upstairs window, a curtain slightly moved and two pairs of eyes looking out.
+
+**2. Hungry** (2.jpg)
+
+Kitchen, just after lunch. Lucas opening the fridge and looking inside; on the table behind him, an empty family-size pizza box and two plates with crumbs; Emma staring at him in disbelief.
+
+**3. The Glove** (3.jpg)
+
+Hallway by the coat rack. Lucas holding up one brown glove and looking around on the floor; Emma pointing at the other glove, sitting neatly on the coat rack shelf where it has been all day.
+
+**4. The Neighbours** (4.jpg)
+
+Kitchen, morning. Emma at the table with tired eyes and a big coffee; Lucas cheerful in his pyjamas; through the doorway, the living room TV with a football match on, the volume bars on the screen at maximum.

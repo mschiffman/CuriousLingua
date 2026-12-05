@@ -1,0 +1,788 @@
+{
+  "code": "G25",
+  "video": "https://youtube.com/shorts/ULoSZ8vorTE",
+  "title": "must and can't: I'm sure",
+  "subtitle": "must (I'm sure it's true) and can't (I'm sure it isn't), now and in the past",
+  "level": "b2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 25,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Nobody answers the door, so the neighbours must have gone out, or they must have seen Emma and Lucas coming. Lucas can't be hungry after lunch, so he must be ill, and the noisy neighbours last night must have been him. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g025_must_and_cant/",
+  "aud_ext": "mp3?v=2612050726",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g023_can_could_able_to",
+    "eng/grammar/g024_could_have",
+    "eng/grammar/g006_present_perfect"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "must (မှန်တယ်လို့ သေချာ) နှင့် can't (မမှန်ဘူးလို့ သေချာ) − အခု နှင့် အတိတ်",
+      "en": "must (I'm sure it's true) and can't (I'm sure it isn't), now and in the past",
+      "es": "must (seguro que sí) y can't (seguro que no), ahora y en el pasado",
+      "hi": "must (पक्का सच है) और can't (पक्का सच नहीं), अभी और अतीत में",
+      "vi": "must (chắc chắn là đúng) và can't (chắc chắn là không), hiện tại và quá khứ"
+    },
+    "scenes": [
+      {
+        "title": "The Doorbell",
+        "image_note": "Outside a neighbour's front door. Emma pressing the doorbell; Lucas pointing at a car in the drive; in the upstairs window, a curtain slightly moved and two pairs of eyes looking out.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Nobody's answering. They [[must have gone]] out.",
+            "tr": {
+              "my": "ဘယ်သူမှ မဖြေဘူး။ အပြင် ထွက်သွားပုံရတယ်။",
+              "es": "Nadie contesta. Deben de haber salido.",
+              "hi": "कोई जवाब नहीं दे रहा। वे ज़रूर बाहर गए होंगे।",
+              "vi": "Không ai mở cửa. Chắc họ ra ngoài rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Their car is here. They [[can't have gone]] far.",
+            "tr": {
+              "my": "သူတို့ကား ဒီမှာ ရှိတယ်။ အဝေးကြီး သွားလို့ မဖြစ်နိုင်ဘူး။",
+              "es": "Su carro está aquí. No pueden haber ido lejos.",
+              "hi": "उनकी गाड़ी यहीं है। वे दूर नहीं गए हो सकते।",
+              "vi": "Xe họ còn đây. Không thể đi xa được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Maybe they're in the garden.",
+            "tr": {
+              "my": "ခြံထဲမှာ ရှိမလားပဲ။",
+              "es": "A lo mejor están en el jardín.",
+              "hi": "शायद वे बगीचे में हैं।",
+              "vi": "Có khi họ ở ngoài vườn."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I can hear the TV.",
+            "tr": {
+              "my": "တီဗီသံ ကြားနေရတယ်။",
+              "es": "Se oye la tele.",
+              "hi": "टीवी की आवाज़ आ रही है।",
+              "vi": "Anh nghe tiếng tivi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then they [[must be]] asleep.",
+            "tr": {
+              "my": "ဒါဆို အိပ်နေတာ ဖြစ်မှာပဲ။",
+              "es": "Entonces deben de estar dormidos.",
+              "hi": "तो वे ज़रूर सो रहे होंगे।",
+              "vi": "Vậy chắc họ đang ngủ."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Or they [[must have seen]] us coming.",
+            "tr": {
+              "my": "ဒါမှမဟုတ် ကျွန်တော်တို့ လာတာကို မြင်သွားလို့ ဖြစ်မယ်။",
+              "es": "O nos deben de haber visto venir.",
+              "hi": "या उन्होंने हमें आते हुए देख लिया होगा।",
+              "vi": "Hoặc chắc họ thấy mình tới rồi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Hungry",
+        "image_note": "Kitchen, just after lunch. Lucas opening the fridge and looking inside; on the table behind him, an empty family-size pizza box and two plates with crumbs; Emma staring at him in disbelief.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You've just had lunch. You [[can't be]] hungry already.",
+            "tr": {
+              "my": "အခုပဲ နေ့လယ်စာ စားပြီးပြီလေ။ ဗိုက်ဆာနေလို့ မဖြစ်နိုင်ဘူး။",
+              "es": "Acabas de comer. No puedes tener hambre ya.",
+              "hi": "तुमने अभी खाना खाया है। तुम्हें अभी से भूख नहीं लग सकती।",
+              "vi": "Anh vừa ăn trưa xong. Không thể đói nữa được."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I am. I [[must be]] ill.",
+            "tr": {
+              "my": "ဆာတယ်။ နေမကောင်းလို့ ဖြစ်မယ်။",
+              "es": "Pues sí. Debo de estar enfermo.",
+              "hi": "लग रही है। ज़रूर मैं बीमार हूँ।",
+              "vi": "Đói thật mà. Chắc anh bị bệnh rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You had two sandwiches and a pizza.",
+            "tr": {
+              "my": "ဆင်းဒဝစ် နှစ်ခုနဲ့ ပီဇာ တစ်ချပ် စားခဲ့တယ်လေ။",
+              "es": "Te comiste dos sándwiches y una pizza.",
+              "hi": "तुमने दो सैंडविच और एक पिज़्ज़ा खाया।",
+              "vi": "Anh ăn hai cái bánh mì kẹp với một cái pizza."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "The pizza [[must have been]] very small.",
+            "tr": {
+              "my": "ပီဇာက အရမ်း သေးခဲ့လို့ ဖြစ်မယ်။",
+              "es": "La pizza debe de haber sido muy chiquita.",
+              "hi": "पिज़्ज़ा ज़रूर बहुत छोटा रहा होगा।",
+              "vi": "Chắc cái pizza nhỏ lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "It was a family pizza.",
+            "tr": {
+              "my": "မိသားစု ပီဇာ ကြီးလေ။",
+              "es": "Era una pizza familiar.",
+              "hi": "वह फ़ैमिली साइज़ पिज़्ज़ा था।",
+              "vi": "Pizza cỡ gia đình đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then I [[must be]] a very big family.",
+            "tr": {
+              "my": "ဒါဆို ကျွန်တော်က မိသားစု အကြီးကြီး ဖြစ်နေမှာပေါ့။",
+              "es": "Entonces debo de ser una familia muy grande.",
+              "hi": "तो मैं ज़रूर एक बहुत बड़ा परिवार हूँ।",
+              "vi": "Vậy chắc anh là một gia đình rất đông."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Glove",
+        "image_note": "Hallway by the coat rack. Lucas holding up one brown glove and looking around on the floor; Emma pointing at the other glove, sitting neatly on the coat rack shelf where it has been all day.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "I've lost one of my gloves. I [[must have dropped]] it somewhere.",
+            "tr": {
+              "my": "လက်အိတ် တစ်ဖက် ပျောက်သွားတယ်။ တစ်နေရာရာမှာ ကျသွားတာ ဖြစ်မယ်။",
+              "es": "Perdí uno de mis guantes. Se me debe de haber caído en algún lado.",
+              "hi": "मेरा एक दस्ताना खो गया। ज़रूर कहीं गिर गया होगा।",
+              "vi": "Anh mất một chiếc găng tay. Chắc làm rớt đâu đó rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[can't have dropped]] it. You didn't wear them today.",
+            "tr": {
+              "my": "ကျသွားတာ မဖြစ်နိုင်ဘူး။ ဒီနေ့ ရှင် မဝတ်ခဲ့ဘူးလေ။",
+              "es": "No se te puede haber caído. Hoy no te los pusiste.",
+              "hi": "गिरा नहीं हो सकता। आज तुमने पहने ही नहीं।",
+              "vi": "Không thể làm rớt được. Hôm nay anh đâu có đeo."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then I [[must have left]] it at Ben's house.",
+            "tr": {
+              "my": "ဒါဆို Ben အိမ်မှာ ကျန်ခဲ့တာ ဖြစ်မယ်။",
+              "es": "Entonces lo debo de haber dejado en casa de Ben.",
+              "hi": "तो ज़रूर बेन के घर छोड़ आया होऊँगा।",
+              "vi": "Vậy chắc anh để quên ở nhà Ben."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You haven't been to Ben's house this year.",
+            "tr": {
+              "my": "ဒီနှစ် Ben အိမ် တစ်ခါမှ မရောက်ဖူးဘူးလေ။",
+              "es": "Este año no has ido a casa de Ben.",
+              "hi": "इस साल तुम बेन के घर गए ही नहीं।",
+              "vi": "Năm nay anh có tới nhà Ben lần nào đâu."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then the cat [[must have taken]] it.",
+            "tr": {
+              "my": "ဒါဆို ကြောင် ယူသွားတာ ဖြစ်မယ်။",
+              "es": "Entonces se lo debe de haber llevado el gato.",
+              "hi": "तो ज़रूर बिल्ली ले गई होगी।",
+              "vi": "Vậy chắc con mèo tha đi rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "We don't have a cat.",
+            "tr": {
+              "my": "ကျွန်မတို့မှာ ကြောင် မရှိဘူး။",
+              "es": "No tenemos gato.",
+              "hi": "हमारे पास बिल्ली नहीं है।",
+              "vi": "Nhà mình đâu có nuôi mèo."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Neighbours",
+        "image_note": "Kitchen, morning. Emma at the table with tired eyes and a big coffee; Lucas cheerful in his pyjamas; through the doorway, the living room TV with a football match on, the volume bars on the screen at maximum.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "The neighbours were very noisy last night. They [[must have had]] a party.",
+            "tr": {
+              "my": "ညက အိမ်နီးချင်းတွေ အရမ်း ဆူတယ်။ ပါတီ လုပ်ခဲ့ကြတာ ဖြစ်မယ်။",
+              "es": "Los vecinos hicieron mucho ruido anoche. Deben de haber tenido una fiesta.",
+              "hi": "कल रात पड़ोसी बहुत शोर कर रहे थे। ज़रूर उनकी पार्टी रही होगी।",
+              "vi": "Tối qua hàng xóm ồn quá. Chắc họ mở tiệc."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I didn't hear anything.",
+            "tr": {
+              "my": "ကျွန်တော် ဘာမှ မကြားခဲ့ဘူး။",
+              "es": "Yo no oí nada.",
+              "hi": "मैंने कुछ नहीं सुना।",
+              "vi": "Anh có nghe gì đâu."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[must have been]] asleep.",
+            "tr": {
+              "my": "ရှင် အိပ်ပျော်နေလို့ ဖြစ်မယ်။",
+              "es": "Debes de haber estado dormido.",
+              "hi": "तुम ज़रूर सो रहे होगे।",
+              "vi": "Chắc lúc đó anh ngủ rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No. I was watching football until two.",
+            "tr": {
+              "my": "မဟုတ်ဘူး။ နှစ်နာရီအထိ ဘောလုံးပွဲ ကြည့်နေတာ။",
+              "es": "No. Estuve viendo fútbol hasta las dos.",
+              "hi": "नहीं। मैं दो बजे तक फ़ुटबॉल देख रहा था।",
+              "vi": "Không. Anh coi bóng đá tới hai giờ sáng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then you [[must have been watching]] it very loudly.",
+            "tr": {
+              "my": "ဒါဆို အရမ်း အသံကျယ်ကျယ်နဲ့ ကြည့်နေခဲ့တာ ဖြစ်မယ်။",
+              "es": "Entonces debes de haberlo estado viendo muy fuerte.",
+              "hi": "तो तुम ज़रूर बहुत तेज़ आवाज़ में देख रहे होगे।",
+              "vi": "Vậy chắc anh mở tiếng lớn lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ah. So the noisy neighbours [[must have been]] us.",
+            "tr": {
+              "my": "အော်။ ဒါဆို ဆူညံတဲ့ အိမ်နီးချင်းက ကျွန်တော်တို့ ဖြစ်နေမှာပေါ့။",
+              "es": "Ah. Entonces los vecinos ruidosos debemos de haber sido nosotros.",
+              "hi": "अच्छा। तो शोर करने वाले पड़ोसी ज़रूर हम ही थे।",
+              "vi": "À. Vậy hàng xóm ồn ào chắc là tụi mình."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − They must have gone out. / They can't have gone far. Emma က သိလို့လား၊ ခန့်မှန်းတာလား။",
+          "en": "Scene 1: They must have gone out. / They can't have gone far. Does Emma know, or is she guessing?",
+          "es": "Escena 1: They must have gone out. / They can't have gone far. ¿Emma lo sabe o lo supone?",
+          "hi": "दृश्य 1: They must have gone out. / They can't have gone far. एम्मा जानती है या अंदाज़ा लगा रही है?",
+          "vi": "Cảnh 1: They must have gone out. / They can't have gone far. Emma biết, hay đang đoán?"
+        },
+        "a": {
+          "my": "[[ခန့်မှန်းတာ]]၊ ဒါပေမဲ့ သေချာသလို ခံစားရသည် − ဘယ်သူမှ မဖြေ၍ [[must]]။ ကား ရှိနေ၍ [[can't]]။ အတိတ်အကြောင်း ခန့်မှန်းလျှင် must / can't + have + past participle။",
+          "en": "She is [[guessing]], but she feels sure: nobody answers, so [[must]]. The car is here, so [[can't]]. A guess about the past: must / can't + have + past participle.",
+          "es": "Lo [[supone]], pero está segura: nadie contesta, así que [[must]]. El carro está, así que [[can't]]. Una suposición sobre el pasado: must / can't + have + participio.",
+          "hi": "वह [[अंदाज़ा]] लगा रही है, पर उसे पक्का लगता है: कोई जवाब नहीं, इसलिए [[must]]. गाड़ी यहीं है, इसलिए [[can't]]. अतीत का अंदाज़ा: must / can't + have + past participle.",
+          "vi": "Cô ấy [[đoán]], nhưng thấy chắc chắn: không ai mở cửa nên [[must]]. Xe còn đó nên [[can't]]. Đoán về quá khứ: must / can't + have + quá khứ phân từ."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − You can't be hungry. / I must be ill. အခုအကြောင်းလား၊ အတိတ်အကြောင်းလား။",
+          "en": "Scene 2: You can't be hungry. / I must be ill. Is this about now or the past?",
+          "es": "Escena 2: You can't be hungry. / I must be ill. ¿Es sobre ahora o sobre el pasado?",
+          "hi": "दृश्य 2: You can't be hungry. / I must be ill. यह अभी की बात है या अतीत की?",
+          "vi": "Cảnh 2: You can't be hungry. / I must be ill. Nói về bây giờ hay quá khứ?"
+        },
+        "a": {
+          "my": "[[အခု]] − must / can't + be။ must = မှန်တယ်လို့ သေချာသည်။ can't = [[မမှန်ဘူး]]လို့ သေချာသည်။ mustn't မဟုတ်ပါ။",
+          "en": "[[Now]]: must / can't + be. must = I'm sure it's true. can't = I'm sure it [[isn't]] true. Not mustn't.",
+          "es": "[[Ahora]]: must / can't + be. must = seguro que es verdad. can't = seguro que [[no]] es verdad. No mustn't.",
+          "hi": "[[अभी]]: must / can't + be. must = पक्का सच है। can't = पक्का सच [[नहीं]] है। mustn't नहीं।",
+          "vi": "[[Bây giờ]]: must / can't + be. must = chắc chắn là đúng. can't = chắc chắn là [[không]] đúng. Không dùng mustn't."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − I must have dropped it. have နောက်မှာ ဘာလာလဲ။",
+          "en": "Scene 3: I must have dropped it. What is after have?",
+          "es": "Escena 3: I must have dropped it. ¿Qué va después de have?",
+          "hi": "दृश्य 3: I must have dropped it. have के बाद क्या आता है?",
+          "vi": "Cảnh 3: I must have dropped it. Sau have là gì?"
+        },
+        "a": {
+          "my": "[[past participle]] − dropped, left, taken။ ခန့်မှန်းချက်တိုင်း သေချာသလို ပြောပြီး တစ်ခုမှ မမှန်ပါ။",
+          "en": "The [[past participle]]: dropped, left, taken. Each guess is sure, and each one is wrong.",
+          "es": "El [[participio]]: dropped, left, taken. Cada suposición es segura, y todas están mal.",
+          "hi": "[[past participle]]: dropped, left, taken. हर अंदाज़ा पक्का, और हर अंदाज़ा ग़लत।",
+          "vi": "[[Quá khứ phân từ]]: dropped, left, taken. Lần đoán nào cũng chắc nịch, và lần nào cũng sai."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − You must have been watching it very loudly. been watching ဘာလို့လဲ။",
+          "en": "Scene 4: You must have been watching it very loudly. Why been watching?",
+          "es": "Escena 4: You must have been watching it very loudly. ¿Por qué been watching?",
+          "hi": "दृश्य 4: You must have been watching it very loudly. been watching क्यों?",
+          "vi": "Cảnh 4: You must have been watching it very loudly. Sao lại là been watching?"
+        },
+        "a": {
+          "my": "နာရီပေါင်းများစွာ [[ကြည့်နေဆဲ]] ဖြစ်ခဲ့သည်။ ဖြစ်နေခဲ့သည့်အရာကို ခန့်မှန်းလျှင် must have [[been + -ing]]။",
+          "en": "He was [[in the middle of]] watching for hours. A guess about something that was going on: must have [[been + -ing]].",
+          "es": "Estuvo [[viendo]] durante horas. Una suposición sobre algo que estaba pasando: must have [[been + -ing]].",
+          "hi": "वह घंटों तक [[देख रहा था]]। जो चल रहा था, उसका अंदाज़ा: must have [[been + -ing]].",
+          "vi": "Anh ấy [[đang xem]] suốt mấy tiếng. Đoán về việc đang diễn ra: must have [[been + -ing]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "must = မှန်တယ်လို့ သေချာသည် − You've been travelling all day. You [[must be]] tired.",
+          "can't = မမှန်ဘူးလို့ သေချာသည် − You've just had lunch. You [[can't be]] hungry. (mustn't မဟုတ်)",
+          "အခု − must / can't + be၊ be + -ing သို့မဟုတ် ကြိယာ − She [[must be working]] late. They [[can't know]] many people.",
+          "အတိတ် − must have / can't have + past participle − They [[must have gone]] out. She [[can't have got]] my message.",
+          "အတိတ်တွင် ဖြစ်နေခဲ့သည့်အရာ − must have / can't have + been + -ing − He [[can't have been looking]] where he was going.",
+          "couldn't have = can't have − She [[couldn't have got]] my message. အမေရိကန် အင်္ဂလိပ်စကားတွင် များသောအားဖြင့် must not have ဟု ပြောသည် − She [[must not have gotten]] my message.",
+          "ဒီ must က ခန့်မှန်းချက်၊ အမိန့် မဟုတ်။ မြန်မာလို '... ဖြစ်မယ်' / '... ဖြစ်နိုင်ဘူး' ဟု ခန့်မှန်းသလိုပင်။ 'You must go' (အမိန့်) က must တစ်မျိုးသပ်သပ်။"
+        ],
+        "en": [
+          "must = I'm sure it is true: You've been travelling all day. You [[must be]] tired.",
+          "can't = I'm sure it is not true: You've just had lunch. You [[can't be]] hungry. (not mustn't)",
+          "Now: must / can't + be, be + -ing, or a verb: She [[must be working]] late. They [[can't know]] many people.",
+          "The past: must have / can't have + past participle: They [[must have gone]] out. She [[can't have got]] my message.",
+          "Something going on in the past: must have / can't have + been + -ing: He [[can't have been looking]] where he was going.",
+          "couldn't have = can't have: She [[couldn't have got]] my message. In American English, people usually say must not have: She [[must not have gotten]] my message.",
+          "must here is a guess, not an order. 'You must go' (an order) is a different must."
+        ],
+        "es": [
+          "must = seguro que es verdad: You've been travelling all day. You [[must be]] tired.",
+          "can't = seguro que no es verdad: You've just had lunch. You [[can't be]] hungry. (no mustn't)",
+          "Ahora: must / can't + be, be + -ing o un verbo: She [[must be working]] late. They [[can't know]] many people.",
+          "Pasado: must have / can't have + participio: They [[must have gone]] out. She [[can't have got]] my message.",
+          "Algo que estaba pasando: must have / can't have + been + -ing: He [[can't have been looking]] where he was going.",
+          "couldn't have = can't have: She [[couldn't have got]] my message. En inglés americano se dice normalmente must not have: She [[must not have gotten]] my message.",
+          "Como 'debe de' en español: debe de estar cansado = he must be tired; debe de haber salido = he must have gone out. 'You must go' (una orden) es otro must."
+        ],
+        "hi": [
+          "must = पक्का सच है: You've been travelling all day. You [[must be]] tired.",
+          "can't = पक्का सच नहीं है: You've just had lunch. You [[can't be]] hungry. (mustn't नहीं)",
+          "अभी: must / can't + be, be + -ing या क्रिया: She [[must be working]] late. They [[can't know]] many people.",
+          "अतीत: must have / can't have + past participle: They [[must have gone]] out. She [[can't have got]] my message.",
+          "अतीत में जो चल रहा था: must have / can't have + been + -ing: He [[can't have been looking]] where he was going.",
+          "couldn't have = can't have: She [[couldn't have got]] my message. अमेरिकी अंग्रेज़ी में आम तौर पर must not have कहते हैं: She [[must not have gotten]] my message.",
+          "हिंदी के 'ज़रूर ... होगा' जैसा: वह ज़रूर थका होगा = he must be tired। यह अंदाज़ा है, आदेश नहीं। 'You must go' (आदेश) अलग must है।"
+        ],
+        "vi": [
+          "must = chắc chắn là đúng: You've been travelling all day. You [[must be]] tired.",
+          "can't = chắc chắn là không đúng: You've just had lunch. You [[can't be]] hungry. (không dùng mustn't)",
+          "Hiện tại: must / can't + be, be + -ing hoặc động từ: She [[must be working]] late. They [[can't know]] many people.",
+          "Quá khứ: must have / can't have + quá khứ phân từ: They [[must have gone]] out. She [[can't have got]] my message.",
+          "Việc đang diễn ra trong quá khứ: must have / can't have + been + -ing: He [[can't have been looking]] where he was going.",
+          "couldn't have = can't have: She [[couldn't have got]] my message. Tiếng Anh Mỹ thường nói must not have: She [[must not have gotten]] my message.",
+          "Giống 'chắc là' trong tiếng Việt: chắc là mệt = must be tired; chắc là đi rồi = must have gone. Đây là đoán, không phải ra lệnh. 'You must go' (ra lệnh) là must khác."
+        ]
+      },
+      "tables": [
+        {
+          "title": "must (sure: yes) · can't (sure: no)",
+          "rows": [
+            ["You [[must be]] tired.", "You [[can't be]] hungry."],
+            [
+              "That restaurant [[must be]] good. It's always full.",
+              "That restaurant [[can't be]] good. It's always empty."
+            ],
+            [
+              "She [[must know]] everybody here.",
+              "They [[can't know]] many people."
+            ]
+          ]
+        },
+        {
+          "title": "Now · past",
+          "rows": [
+            ["They [[must be]] at home.", "They [[must have gone]] out."],
+            ["It [[must be]] noisy here.", "It [[must have been]] noisy."],
+            ["She [[can't know]].", "She [[can't have got]] my message."]
+          ]
+        },
+        {
+          "title": "Forms",
+          "rows": [
+            ["now", "must / can't + be · be + -ing · know, have, get ..."],
+            [
+              "past",
+              "must / can't + have + been · been + -ing · gone, got, seen ..."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "You mustn't be hungry. You've just eaten.",
+        "right": "You [[can't]] be hungry. You've just eaten.",
+        "note": {
+          "my": "မမှန်ဘူးလို့ သေချာ − mustn't မဟုတ်၊ can't။",
+          "en": "Sure it isn't true: can't, not mustn't.",
+          "es": "Seguro que no: can't, no mustn't.",
+          "hi": "पक्का नहीं: can't, mustn't नहीं।",
+          "vi": "Chắc chắn không: can't, không phải mustn't."
+        }
+      },
+      {
+        "wrong": "They must gone out.",
+        "right": "They must [[have gone]] out.",
+        "note": {
+          "my": "အတိတ် − must have + past participle။",
+          "en": "The past: must have + past participle.",
+          "es": "Pasado: must have + participio.",
+          "hi": "अतीत: must have + past participle.",
+          "vi": "Quá khứ: must have + quá khứ phân từ."
+        }
+      },
+      {
+        "wrong": "I must have drop it.",
+        "right": "I must have [[dropped]] it.",
+        "note": {
+          "my": "have + past participle (dropped)။",
+          "en": "have + past participle (dropped).",
+          "es": "have + participio (dropped).",
+          "hi": "have + past participle (dropped).",
+          "vi": "have + quá khứ phân từ (dropped)."
+        }
+      },
+      {
+        "wrong": "She must to be tired.",
+        "right": "She must [[be]] tired.",
+        "note": {
+          "my": "must + ကြိယာ၊ to မပါ။",
+          "en": "must + verb, no to.",
+          "es": "must + verbo, sin to.",
+          "hi": "must + क्रिया, to नहीं।",
+          "vi": "must + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "He can't have see the red light.",
+        "right": "He can't have [[seen]] the red light.",
+        "note": {
+          "my": "can't have + past participle (seen)။",
+          "en": "can't have + past participle (seen).",
+          "es": "can't have + participio (seen).",
+          "hi": "can't have + past participle (seen).",
+          "vi": "can't have + quá khứ phân từ (seen)."
+        }
+      },
+      {
+        "wrong": "It must be noisy last night.",
+        "right": "It [[must have been]] noisy last night.",
+        "note": {
+          "my": "မနေ့ညက အတိတ် − must have been။",
+          "en": "Last night is the past: must have been.",
+          "es": "Anoche es pasado: must have been.",
+          "hi": "कल रात अतीत है: must have been.",
+          "vi": "Tối qua là quá khứ: must have been."
+        }
+      },
+      {
+        "wrong": "He can't have looking where he was going.",
+        "right": "He can't have [[been looking]] where he was going.",
+        "note": {
+          "my": "အတိတ်တွင် ဖြစ်နေခဲ့ − have been + -ing။",
+          "en": "Going on in the past: have been + -ing.",
+          "es": "Algo que estaba pasando: have been + -ing.",
+          "hi": "अतीत में चल रहा था: have been + -ing.",
+          "vi": "Đang diễn ra trong quá khứ: have been + -ing."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "မှန်တယ်လို့ သေချာလား၊ မမှန်ဘူးလို့ သေချာလား",
+          "en": "Sure it's true, or sure it isn't?",
+          "es": "¿Seguro que sí, o seguro que no?",
+          "hi": "पक्का सच, या पक्का सच नहीं?",
+          "vi": "Chắc chắn đúng, hay chắc chắn không?"
+        },
+        "labels": ["must", "can't"],
+        "items": [
+          {
+            "s": "That restaurant ___ be good. It's always full.",
+            "answer": 0
+          },
+          {
+            "s": "That restaurant ___ be good. It's always empty.",
+            "answer": 1
+          },
+          {
+            "s": "You got here very quickly. You ___ have driven fast.",
+            "answer": 0
+          },
+          {
+            "s": "This bill ___ be right. It's much too high.",
+            "answer": 1
+          },
+          {
+            "s": "I often see that man here. He ___ live near here.",
+            "answer": 0
+          },
+          {
+            "s": "They stay at five-star hotels. They ___ be short of money.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "You've been travelling all day. You ___ tired.",
+            "options": ["must be", "can't be", "must have been"],
+            "answer": 0
+          },
+          {
+            "s": "It rained every day of their holiday. It ___ very nice for them.",
+            "options": ["can't be", "can't have been", "must have been"],
+            "answer": 1
+          },
+          {
+            "s": "I'm sure Kate gave me her address. I ___ it somewhere.",
+            "options": ["must have", "can't have", "must had"],
+            "answer": 0
+          },
+          {
+            "s": "The ground is wet this morning. It ___ in the night.",
+            "options": ["must rain", "must have rained", "can't have rained"],
+            "answer": 1
+          },
+          {
+            "s": "Karen hasn't left the office yet. She ___ late tonight.",
+            "options": ["must working", "must be working", "can't be working"],
+            "answer": 1
+          },
+          {
+            "s": "Sarah hasn't called me. She ___ my message.",
+            "options": ["must have got", "can't have got", "can't get"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "must / can't + ကြိယာ ပုံစံမှန် ကို ရိုက်ပါ",
+          "en": "Type must / can't + the right form of the verb",
+          "es": "Escribe must / can't + la forma correcta del verbo",
+          "hi": "must / can't + क्रिया का सही रूप लिखें",
+          "vi": "Gõ must / can't + dạng đúng của động từ"
+        },
+        "items": [
+          {
+            "s": "We rang the bell, but nobody answered. They ___ (go) out.",
+            "answers": ["must have gone"]
+          },
+          {
+            "s": "You've lived here a long time. You ___ (know) everybody.",
+            "answers": ["must know"]
+          },
+          {
+            "s": "I didn't hear my phone. I ___ (be) asleep.",
+            "answers": ["must have been"]
+          },
+          {
+            "s": "The jacket is very good quality. It ___ (be) very expensive.",
+            "answers": ["must have been", "must be"]
+          },
+          {
+            "s": "Rachel did the opposite of what I asked. She ___ (understand) what I said.",
+            "answers": ["can't have understood", "couldn't have understood"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "You mustn't be hungry. You've just eaten.",
+            "answers": [
+              "You can't be hungry. You've just eaten.",
+              "You can't be hungry. You have just eaten."
+            ]
+          },
+          {
+            "s": "They must gone out.",
+            "answers": ["They must have gone out."]
+          },
+          {
+            "s": "It must be noisy last night.",
+            "answers": ["It must have been noisy last night."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "they must have gone",
+            "options": ["they must have gone", "they must go"],
+            "answer": 0
+          },
+          {
+            "say": "she can't be",
+            "options": ["she can be", "she can't be"],
+            "answer": 1
+          },
+          {
+            "say": "you must be tired",
+            "options": ["you must be tired", "you must've been tired"],
+            "answer": 0
+          },
+          {
+            "say": "he can't have seen it",
+            "options": ["he can't see it", "he can't have seen it"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Nobody's answering. They [[must have gone]] out.",
+      "You've just had lunch. You [[can't be]] hungry already.",
+      "I [[must have dropped]] it somewhere.",
+      "You [[must have been]] asleep."
+    ],
+    "quiz": [
+      {
+        "s": "You've been working all day. You ___ tired.",
+        "options": ["must be", "can't be", "mustn't be"],
+        "answer": 0
+      },
+      {
+        "s": "You've just eaten. You ___ hungry.",
+        "options": ["must be", "can't be", "mustn't be"],
+        "answer": 1
+      },
+      {
+        "s": "Nobody answered the door. They ___ out.",
+        "options": ["must go", "must have gone", "can't have gone"],
+        "answer": 1
+      },
+      {
+        "s": "She hasn't replied. She ___ my email.",
+        "options": ["can't have got", "must have got", "can't get"],
+        "answer": 0
+      },
+      {
+        "s": "I lost my umbrella. I ___ it on the bus.",
+        "options": ["must leave", "must have left", "can't have left"],
+        "answer": 1
+      },
+      {
+        "s": "The light was red, but the car didn't stop. The driver ___ it.",
+        "options": ["can't have seen", "must have seen", "must see"],
+        "answer": 0
+      },
+      {
+        "s": "Karen is still at the office. She ___ late.",
+        "options": ["must working", "must be working", "can't be working"],
+        "answer": 1
+      },
+      {
+        "s": "I didn't hear the phone. I ___ asleep.",
+        "options": ["must be", "must have been", "can't have been"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Nobody's answering. They must have gone out.",
+    "Their car is here. They can't have gone far.",
+    "Maybe they're in the garden.",
+    "I can hear the TV.",
+    "Then they must be asleep.",
+    "Or they must have seen us coming.",
+    "You've just had lunch. You can't be hungry already.",
+    "I am. I must be ill.",
+    "You had two sandwiches and a pizza.",
+    "The pizza must have been very small.",
+    "It was a family pizza.",
+    "Then I must be a very big family.",
+    "I've lost one of my gloves. I must have dropped it somewhere.",
+    "You can't have dropped it. You didn't wear them today.",
+    "Then I must have left it at Ben's house.",
+    "You haven't been to Ben's house this year.",
+    "Then the cat must have taken it.",
+    "We don't have a cat.",
+    "The neighbours were very noisy last night. They must have had a party.",
+    "I didn't hear anything.",
+    "You must have been asleep.",
+    "No. I was watching football until two.",
+    "Then you must have been watching it very loudly.",
+    "Ah. So the noisy neighbours must have been us.",
+    "they must have gone",
+    "she can't be",
+    "you must be tired",
+    "he can't have seen it",
+    "I must have dropped it somewhere."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

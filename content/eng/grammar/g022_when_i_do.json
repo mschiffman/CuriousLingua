@@ -1,0 +1,803 @@
+{
+  "code": "G22",
+  "video": "https://youtube.com/shorts/SU6Z2PZIC_0",
+  "title": "when I do and when I've done; if and when",
+  "subtitle": "when I do, when I've done: no will after when, if, until; and if or when",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 22,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Emma will call when she arrives, and Lucas will start cooking as soon as she calls, not before. He'll read a book until she has gone to bed, when he has found one. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g022_when_i_do/",
+  "aud_ext": "mp3?v=2612050724",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g018_will_decisions",
+    "eng/grammar/g016_present_for_future",
+    "eng/grammar/g006_present_perfect"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "when I do, when I've done − when, if, until နောက်တွင် will မသုံး၊ if နှင့် when ကွာခြားချက်",
+      "en": "when I do, when I've done: no will after when, if, until; and if or when",
+      "es": "when I do, when I've done: sin will después de when, if, until; e if o when",
+      "hi": "when I do, when I've done: when, if, until के बाद will नहीं; और if या when",
+      "vi": "when I do, when I've done: không dùng will sau when, if, until; và if hay when"
+    },
+    "scenes": [
+      {
+        "title": "On the Train",
+        "image_note": "Split picture. Left: Emma on a train with her phone, fields going past the window. Right: Lucas at home on the sofa with his phone, a saucepan and an open bag of crisps next to him.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I'm on the train. [[I'll call]] you [[when I arrive]].",
+            "tr": {
+              "my": "ကျွန်မ ရထားပေါ်မှာ။ ရောက်ရင် ဖုန်းဆက်မယ်။",
+              "es": "Estoy en el tren. Te llamo cuando llegue.",
+              "hi": "मैं ट्रेन में हूँ। पहुँचकर तुम्हें फ़ोन करूँगी।",
+              "vi": "Em đang trên tàu. Tới nơi em gọi anh."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "What time will you arrive?",
+            "tr": {
+              "my": "ဘယ်အချိန် ရောက်မှာလဲ။",
+              "es": "¿A qué hora vas a llegar?",
+              "hi": "कितने बजे पहुँचोगी?",
+              "vi": "Mấy giờ em tới?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "At six. Can we eat [[when I get]] home?",
+            "tr": {
+              "my": "ခြောက်နာရီ။ အိမ်ရောက်ရင် စားလို့ရမလား။",
+              "es": "A las seis. ¿Podemos comer cuando llegue a casa?",
+              "hi": "छह बजे। घर पहुँचूँ तो खाना खा सकते हैं?",
+              "vi": "Sáu giờ. Em về tới nhà là mình ăn được không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Of course. [[I'll start]] cooking [[as soon as you call]].",
+            "tr": {
+              "my": "ရတာပေါ့။ ဖုန်းဆက်တာနဲ့ ချက်ပြုတ်ဖို့ စမယ်။",
+              "es": "Claro. Empiezo a cocinar en cuanto me llames.",
+              "hi": "ज़रूर। जैसे ही तुम फ़ोन करोगी, मैं खाना बनाना शुरू कर दूँगा।",
+              "vi": "Dĩ nhiên. Em gọi là anh bắt đầu nấu liền."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Why not now?",
+            "tr": {
+              "my": "ဘာလို့ အခု မစတာလဲ။",
+              "es": "¿Por qué no ahora?",
+              "hi": "अभी क्यों नहीं?",
+              "vi": "Sao không nấu bây giờ?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Because [[if I start]] now, [[I'll eat]] it all before you arrive.",
+            "tr": {
+              "my": "အခု စရင် ရှင် မရောက်ခင် ကျွန်တော် အကုန် စားပစ်လိမ့်မယ်။",
+              "es": "Porque si empiezo ahora, me lo como todo antes de que llegues.",
+              "hi": "क्योंकि अगर अभी शुरू करूँगा, तो तुम्हारे आने से पहले सब खा जाऊँगा।",
+              "vi": "Vì nếu bây giờ nấu, em chưa tới là anh ăn hết rồi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Remote",
+        "image_note": "Living room, evening. Emma on the sofa holding the TV remote high, out of reach; Lucas standing beside her, looking round an empty bookshelf with only a vase and a plant on it.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Can I have the remote [[when you've finished]]?",
+            "tr": {
+              "my": "ပြီးရင် ရီမုတ်ကို ပေးပါလား။",
+              "es": "¿Me das el control cuando termines?",
+              "hi": "जब तुम्हारा हो जाए, रिमोट मुझे दोगी?",
+              "vi": "Xem xong em đưa anh cái remote nha?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes, [[when this programme ends]].",
+            "tr": {
+              "my": "ပေးမယ်၊ ဒီအစီအစဉ် ပြီးရင်။",
+              "es": "Sí, cuando termine este programa.",
+              "hi": "हाँ, जब यह प्रोग्राम ख़त्म हो जाए।",
+              "vi": "Ừ, khi chương trình này hết."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "When does it end?",
+            "tr": {
+              "my": "ဘယ်တော့ ပြီးမှာလဲ။",
+              "es": "¿Cuándo termina?",
+              "hi": "यह कब ख़त्म होगा?",
+              "vi": "Khi nào hết?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "At ten. And [[after it's finished]], the news starts.",
+            "tr": {
+              "my": "ဆယ်နာရီ။ ပြီးသွားရင် သတင်း စမယ်။",
+              "es": "A las diez. Y después de que termine, empiezan las noticias.",
+              "hi": "दस बजे। और उसके ख़त्म होने के बाद समाचार शुरू होते हैं।",
+              "vi": "Mười giờ. Hết rồi thì tới thời sự."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "OK. [[I'll read]] a book [[until you've gone]] to bed.",
+            "tr": {
+              "my": "ကောင်းပြီ။ ရှင် အိပ်ရာဝင်သွားတဲ့အထိ စာအုပ် ဖတ်နေမယ်။",
+              "es": "Bueno. Voy a leer un libro hasta que te hayas ido a dormir.",
+              "hi": "ठीक है। जब तक तुम सोने नहीं चली जातीं, मैं किताब पढ़ूँगा।",
+              "vi": "Được. Anh đọc sách cho tới khi em đi ngủ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good idea. Tell me [[when you've found]] one.",
+            "tr": {
+              "my": "အကြံကောင်းပဲ။ စာအုပ် ရှာတွေ့ရင် ပြောပါ။",
+              "es": "Buena idea. Avísame cuando hayas encontrado uno.",
+              "hi": "अच्छा आइडिया। जब कोई किताब मिल जाए, तो बताना।",
+              "vi": "Ý hay đó. Tìm được cuốn nào thì nói em nghe."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Fence",
+        "image_note": "Garden. A long wooden fence, half grey and old; two tins of paint and two brushes on the grass; Emma pointing at the fence; Lucas looking hopefully up at a perfectly blue sky.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[If it rains]] tomorrow, [[we'll stay]] at home.",
+            "tr": {
+              "my": "မနက်ဖြန် မိုးရွာရင် အိမ်မှာပဲ နေမယ်။",
+              "es": "Si llueve mañana, nos quedamos en casa.",
+              "hi": "अगर कल बारिश हुई, तो हम घर पर रहेंगे।",
+              "vi": "Nếu mai trời mưa thì mình ở nhà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And [[if it doesn't rain]]?",
+            "tr": {
+              "my": "မိုးမရွာရင်ရော။",
+              "es": "¿Y si no llueve?",
+              "hi": "और अगर बारिश नहीं हुई?",
+              "vi": "Còn nếu không mưa?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then [[we'll paint]] the fence.",
+            "tr": {
+              "my": "ဒါဆို ခြံစည်းရိုး ဆေးသုတ်မယ်။",
+              "es": "Entonces pintamos la cerca.",
+              "hi": "तो हम बाड़ पेंट करेंगे।",
+              "vi": "Thì mình sơn hàng rào."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[When I wake up]], I'm going to look out of the window.",
+            "tr": {
+              "my": "နိုးလာရင် ပြတင်းပေါက်က ကြည့်မယ်။",
+              "es": "Cuando me despierte, voy a mirar por la ventana.",
+              "hi": "जब मैं उठूँगा, तो खिड़की से बाहर देखूँगा।",
+              "vi": "Khi thức dậy, anh sẽ nhìn ra cửa sổ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And?",
+            "tr": {
+              "my": "ပြီးတော့ရော။",
+              "es": "¿Y?",
+              "hi": "और?",
+              "vi": "Rồi sao?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And [[if I see]] the sun, I'm going to do a rain dance.",
+            "tr": {
+              "my": "နေကို မြင်ရင် မိုးခေါ်တဲ့ အက ကမယ်။",
+              "es": "Y si veo el sol, voy a hacer la danza de la lluvia.",
+              "hi": "और अगर सूरज दिखा, तो मैं बारिश वाला नाच नाचूँगा।",
+              "vi": "Và nếu thấy mặt trời, anh sẽ nhảy điệu cầu mưa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Shop",
+        "image_note": "Hallway. Lucas at the front door with his coat on and a shopping bag; Emma reading from a list. Through the open door, the corner shop across the street, and their friend Ben sitting at its counter with a newspaper and a cup of coffee.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Are you going out later?",
+            "tr": {
+              "my": "နောက်မှ အပြင်ထွက်မှာလား။",
+              "es": "¿Vas a salir más tarde?",
+              "hi": "बाद में बाहर जा रहे हो?",
+              "vi": "Lát nữa anh có ra ngoài không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes. [[When I go]] out, [[I'll buy]] some bread.",
+            "tr": {
+              "my": "ထွက်မယ်။ ထွက်ရင် ပေါင်မုန့် ဝယ်ခဲ့မယ်။",
+              "es": "Sí. Cuando salga, compro pan.",
+              "hi": "हाँ। जब बाहर जाऊँगा, तो ब्रेड ले आऊँगा।",
+              "vi": "Có. Khi ra ngoài anh sẽ mua bánh mì."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And some milk, [[if they have]] any.",
+            "tr": {
+              "my": "နွားနို့လည်း ဝယ်ခဲ့ပါ၊ ရှိရင်ပေါ့။",
+              "es": "Y leche, si tienen.",
+              "hi": "और दूध भी, अगर हो तो।",
+              "vi": "Mua thêm sữa nữa, nếu có."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "OK. Anything else?",
+            "tr": {
+              "my": "ကောင်းပြီ။ တခြား ဘာလိုသေးလဲ။",
+              "es": "Bueno. ¿Algo más?",
+              "hi": "ठीक है। और कुछ?",
+              "vi": "Được. Còn gì nữa không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If you see]] Ben at the shop, say hello.",
+            "tr": {
+              "my": "ဆိုင်မှာ Ben ကို တွေ့ရင် နှုတ်ဆက်လိုက်ပါ။",
+              "es": "Si ves a Ben en la tienda, salúdalo.",
+              "hi": "अगर दुकान पर बेन दिखे, तो हैलो कह देना।",
+              "vi": "Nếu gặp Ben ở tiệm thì chào nó giùm em."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Not if. [[When]]. Ben is always at the shop. He thinks it's a café.",
+            "tr": {
+              "my": "ရင် မဟုတ်ဘူး။ တွေ့မှာ သေချာတယ်။ Ben က ဆိုင်မှာ အမြဲရှိတယ်။ ကော်ဖီဆိုင်လို့ ထင်နေတာ။",
+              "es": "No 'si'. 'Cuando'. Ben siempre está en la tienda. Cree que es un café.",
+              "hi": "अगर नहीं। जब। बेन हमेशा दुकान पर होता है। उसे लगता है वह कैफ़े है।",
+              "vi": "Không phải 'nếu'. Mà là 'khi'. Ben lúc nào cũng ở tiệm. Nó tưởng đó là quán cà phê."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − I'll call you when I arrive. သူ နောက်မှ ရောက်မှာ။ when I will arrive ဘာလို့ မဟုတ်တာလဲ။",
+          "en": "Scene 1: I'll call you when I arrive. She will arrive later. Why not when I will arrive?",
+          "es": "Escena 1: I'll call you when I arrive. Llega más tarde. ¿Por qué no when I will arrive?",
+          "hi": "दृश्य 1: I'll call you when I arrive. वह बाद में पहुँचेगी। when I will arrive क्यों नहीं?",
+          "vi": "Cảnh 1: I'll call you when I arrive. Cô ấy tới sau. Sao không nói when I will arrive?"
+        },
+        "a": {
+          "my": "[[when]] နောက်တွင် အနာဂတ်ကို [[present]] ဖြင့် ပြောသည် − when I arrive။ ကျန်တစ်ပိုင်းမှာ will ရှိနေဆဲ − I'll call you။",
+          "en": "After [[when]], the future is in the [[present]]: when I arrive. The other part keeps will: I'll call you.",
+          "es": "Después de [[when]], el futuro va en [[presente]]: when I arrive. La otra parte lleva will: I'll call you.",
+          "hi": "[[when]] के बाद भविष्य [[present]] में: when I arrive. दूसरे हिस्से में will रहता है: I'll call you.",
+          "vi": "Sau [[when]], tương lai dùng thì [[hiện tại]]: when I arrive. Vế còn lại vẫn có will: I'll call you."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − when you've finished / until you've gone to bed. ဘာက အရင် ဖြစ်လဲ။",
+          "en": "Scene 2: when you've finished / until you've gone to bed. What happens first?",
+          "es": "Escena 2: when you've finished / until you've gone to bed. ¿Qué pasa primero?",
+          "hi": "दृश्य 2: when you've finished / until you've gone to bed. पहले क्या होता है?",
+          "vi": "Cảnh 2: when you've finished / until you've gone to bed. Việc nào xảy ra trước?"
+        },
+        "a": {
+          "my": "သူမ အရင် [[ပြီးမှ]] သူ ရီမုတ် ရမည်။ present perfect (have done) − တစ်ခု ပြီးမှ နောက်တစ်ခု။",
+          "en": "First she [[finishes]], [[then]] he gets the remote. Present perfect (have done) shows that one thing is complete before the other.",
+          "es": "Primero ella [[termina]], [[después]] él recibe el control. El present perfect (have done) dice que una cosa termina antes que la otra.",
+          "hi": "पहले उसका [[ख़त्म]] होगा, [[फिर]] उसे रिमोट मिलेगा। present perfect (have done): एक काम पूरा, फिर दूसरा।",
+          "vi": "Cô ấy xem [[xong]] trước, [[rồi]] anh ấy mới có remote. Present perfect (have done): việc này xong rồi mới tới việc kia."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − If it rains tomorrow, we'll stay at home. မိုးရွာမယ်ဆိုတာ သူတို့ သိသလား။",
+          "en": "Scene 3: If it rains tomorrow, we'll stay at home. Do they know it will rain?",
+          "es": "Escena 3: If it rains tomorrow, we'll stay at home. ¿Saben que va a llover?",
+          "hi": "दृश्य 3: If it rains tomorrow, we'll stay at home. क्या उन्हें पता है कि बारिश होगी?",
+          "vi": "Cảnh 3: If it rains tomorrow, we'll stay at home. Họ có biết mai sẽ mưa không?"
+        },
+        "a": {
+          "my": "[[မသိပါ]]။ ရွာချင်ရွာ၊ မရွာချင်နေ − [[if]]။ if နောက်တွင်လည်း present − if it rains (if it will rain မဟုတ်)။",
+          "en": "[[No]]. Maybe it will, maybe it won't: [[if]]. And after if, the present too: if it rains (not if it will rain).",
+          "es": "[[No]]. Puede que sí, puede que no: [[if]]. Y después de if, también presente: if it rains (no if it will rain).",
+          "hi": "[[नहीं]]। हो भी सकती है, नहीं भी: [[if]]. और if के बाद भी present: if it rains (if it will rain नहीं).",
+          "vi": "[[Không]]. Có thể mưa, có thể không: [[if]]. Sau if cũng dùng hiện tại: if it rains (không phải if it will rain)."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − When I go out, I'll buy some bread. / If you see Ben, say hello. Lucas က if ကို when ဘာကြောင့် ပြောင်းလဲ။",
+          "en": "Scene 4: When I go out, I'll buy some bread. / If you see Ben, say hello. Why does Lucas change if to when?",
+          "es": "Escena 4: When I go out, I'll buy some bread. / If you see Ben, say hello. ¿Por qué Lucas cambia if por when?",
+          "hi": "दृश्य 4: When I go out, I'll buy some bread. / If you see Ben, say hello. लुकास if को when क्यों बनाता है?",
+          "vi": "Cảnh 4: When I go out, I'll buy some bread. / If you see Ben, say hello. Sao Lucas đổi if thành when?"
+        },
+        "a": {
+          "my": "[[when]] = ဖြစ်မှာ သေချာသည်။ [[if]] = ဖြစ်ချင်ဖြစ်မည်။ ဆိုင်မှာ Ben ကို တွေ့တာက 'ဖြစ်ချင်ဖြစ်' မဟုတ်ပါ။ Ben က အဲဒီမှာ နေတာ။",
+          "en": "[[when]] = it is sure to happen. [[if]] = maybe. Seeing Ben at the shop is not maybe. Ben lives there.",
+          "es": "[[when]] = va a pasar seguro. [[if]] = quizás. Ver a Ben en la tienda no es 'quizás'. Ben vive ahí.",
+          "hi": "[[when]] = होना पक्का है। [[if]] = शायद। दुकान पर बेन का मिलना 'शायद' नहीं है। बेन वहीं रहता है।",
+          "vi": "[[when]] = chắc chắn xảy ra. [[if]] = có thể. Gặp Ben ở tiệm đâu phải 'có thể'. Ben sống ở đó luôn."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "when, before, after, as soon as, until, while နောက်တွင် အနာဂတ်ကို present ဖြင့် ပြောသည် − [[I'll call]] you [[when I arrive]] (when I will arrive မဟုတ်)။",
+          "ကျန်တစ်ပိုင်းမှာ will၊ going to သို့မဟုတ် အမိန့်ပေးစကား ရှိနေဆဲ − [[I'll call]] you when I arrive. Wait here until I [[come]] back.",
+          "တစ်ခု ပြီးမှ နောက်တစ်ခု ဖြစ်လျှင် when, after, until, as soon as နောက်တွင် present perfect (have done) − Can I have it [[when you've finished]]?",
+          "နှစ်ခု တစ်ပြိုင်နက် ဖြစ်လျှင် present simple − [[When I phone]] Kate, [[I'll ask]] her about the party.",
+          "အများအားဖြင့် နှစ်မျိုးလုံး ရသည် − I'll come as soon as I [[finish]] = I'll come as soon as I[['ve finished]]။",
+          "if နောက်တွင်လည်း အနာဂတ်ကို present ဖြင့် − [[If it rains]], [[we'll stay]] at home (if it will rain မဟုတ်)။",
+          "မြန်မာလို '−ရင်' က if ရော when ရော ဖြစ်နိုင်သည်။ အင်္ဂလိပ်လို ရွေးရသည် − ဖြစ်ချင်ဖြစ်မည်ဆိုလျှင် [[if]]၊ ဖြစ်မှာ သေချာလျှင် [[when]]။ [[When I go]] out, I'll buy bread. (ထွက်မှာ သေချာ)"
+        ],
+        "en": [
+          "After when, before, after, as soon as, until and while, use the present for the future: [[I'll call]] you [[when I arrive]] (not when I will arrive).",
+          "The other part of the sentence keeps will, going to or an order: [[I'll call]] you when I arrive. Wait here until I [[come]] back.",
+          "Present perfect (have done) after when, after, until and as soon as when one thing is complete before the other: Can I have it [[when you've finished]]? (first you finish, then I take it)",
+          "If the two things happen together, use the present simple: [[When I phone]] Kate, [[I'll ask]] her about the party.",
+          "Often both are fine: I'll come as soon as I [[finish]] = I'll come as soon as I[['ve finished]].",
+          "After if, the present for the future too: [[If it rains]], [[we'll stay]] at home (not if it will rain).",
+          "if = maybe; when = it is sure to happen. I might go out. [[If I go]] out, I'll buy bread. / I'm going out. [[When I go]] out, I'll buy bread."
+        ],
+        "es": [
+          "Después de when, before, after, as soon as, until y while, presente para el futuro: [[I'll call]] you [[when I arrive]] (no when I will arrive).",
+          "La otra parte lleva will, going to o una orden: [[I'll call]] you when I arrive. Wait here until I [[come]] back.",
+          "Present perfect (have done) después de when, after, until y as soon as cuando una cosa termina antes que la otra: Can I have it [[when you've finished]]?",
+          "Si las dos cosas pasan juntas, present simple: [[When I phone]] Kate, [[I'll ask]] her about the party.",
+          "Muchas veces sirven los dos: I'll come as soon as I [[finish]] = I'll come as soon as I[['ve finished]].",
+          "Después de if, también presente para el futuro: [[If it rains]], [[we'll stay]] at home (no if it will rain).",
+          "En español decimos 'cuando llegue' (subjuntivo); en inglés, presente simple: when I arrive. if = quizás; when = seguro: [[When I go]] out, I'll buy bread."
+        ],
+        "hi": [
+          "when, before, after, as soon as, until और while के बाद भविष्य के लिए present: [[I'll call]] you [[when I arrive]] (when I will arrive नहीं)।",
+          "दूसरे हिस्से में will, going to या आदेश रहता है: [[I'll call]] you when I arrive. Wait here until I [[come]] back.",
+          "जब एक काम दूसरे से पहले पूरा हो, तो when, after, until, as soon as के बाद present perfect (have done): Can I have it [[when you've finished]]?",
+          "अगर दोनों काम साथ-साथ हों, तो present simple: [[When I phone]] Kate, [[I'll ask]] her about the party.",
+          "अक्सर दोनों ठीक हैं: I'll come as soon as I [[finish]] = I'll come as soon as I[['ve finished]].",
+          "if के बाद भी भविष्य के लिए present: [[If it rains]], [[we'll stay]] at home (if it will rain नहीं)।",
+          "हिंदी में 'जब मैं पहुँचूँगा' कहते हैं, भविष्य में; अंग्रेज़ी में when I arrive, present में। if = शायद; when = पक्का: [[When I go]] out, I'll buy bread."
+        ],
+        "vi": [
+          "Sau when, before, after, as soon as, until và while, dùng thì hiện tại cho tương lai: [[I'll call]] you [[when I arrive]] (không phải when I will arrive).",
+          "Vế còn lại vẫn có will, going to hoặc câu mệnh lệnh: [[I'll call]] you when I arrive. Wait here until I [[come]] back.",
+          "Dùng present perfect (have done) sau when, after, until, as soon as khi việc này xong trước việc kia: Can I have it [[when you've finished]]?",
+          "Nếu hai việc xảy ra cùng lúc, dùng hiện tại đơn: [[When I phone]] Kate, [[I'll ask]] her about the party.",
+          "Thường cả hai đều đúng: I'll come as soon as I [[finish]] = I'll come as soon as I[['ve finished]].",
+          "Sau if cũng dùng hiện tại cho tương lai: [[If it rains]], [[we'll stay]] at home (không phải if it will rain).",
+          "Tiếng Việt 'khi' và 'nếu' không đổi thì. Tiếng Anh: if = có thể; when = chắc chắn. [[When I go]] out, I'll buy bread."
+        ]
+      },
+      "tables": [
+        {
+          "title": "No will after these words",
+          "rows": [
+            ["when", "I'll call you [[when I arrive]]."],
+            ["before", "Lock the door [[before you go]] out."],
+            ["as soon as", "I'll start cooking [[as soon as you call]]."],
+            ["until", "Wait here [[until I come]] back."],
+            ["while", "What will you do [[while I'm]] away?"]
+          ]
+        },
+        {
+          "title": "Present simple · present perfect (first, then)",
+          "rows": [
+            [
+              "I'll come as soon as I [[finish]].",
+              "I'll come as soon as I[['ve finished]]."
+            ],
+            [
+              "[[When I phone]] Kate, I'll ask her about the party.",
+              "[[When I've phoned]] Kate, we can go out."
+            ],
+            ["Wait until he [[goes]].", "Wait until he[['s gone]]."]
+          ]
+        },
+        {
+          "title": "if (maybe) · when (sure)",
+          "rows": [
+            [
+              "[[If I go]] out, I'll buy some bread.",
+              "[[When I go]] out, I'll buy some bread."
+            ],
+            [
+              "[[If it rains]], we'll stay at home.",
+              "[[When it gets]] dark, we'll go home."
+            ],
+            ["Don't worry [[if I'm]] late.", "Call me [[when you're]] ready."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I'll call you when I will arrive.",
+        "right": "I'll call you when I [[arrive]].",
+        "note": {
+          "my": "when နောက်တွင် will မသုံး၊ present။",
+          "en": "After when: the present, not will.",
+          "es": "Después de when: presente, no will.",
+          "hi": "when के बाद will नहीं, present.",
+          "vi": "Sau when: hiện tại, không dùng will."
+        }
+      },
+      {
+        "wrong": "If it will rain, we'll stay at home.",
+        "right": "If it [[rains]], we'll stay at home.",
+        "note": {
+          "my": "if နောက်တွင် will မသုံး၊ present။",
+          "en": "After if: the present, not will.",
+          "es": "Después de if: presente, no will.",
+          "hi": "if के बाद will नहीं, present.",
+          "vi": "Sau if: hiện tại, không dùng will."
+        }
+      },
+      {
+        "wrong": "Wait here until I will come back.",
+        "right": "Wait here until I [[come]] back.",
+        "note": {
+          "my": "until နောက်တွင် present။",
+          "en": "After until: the present.",
+          "es": "Después de until: presente.",
+          "hi": "until के बाद present.",
+          "vi": "Sau until: hiện tại."
+        }
+      },
+      {
+        "wrong": "I call you when I get home.",
+        "right": "[[I'll call]] you when I get home.",
+        "note": {
+          "my": "ကျန်တစ်ပိုင်းမှာ will လိုသေးသည်။",
+          "en": "The other part of the sentence still needs will.",
+          "es": "La otra parte sí necesita will.",
+          "hi": "दूसरे हिस्से में will चाहिए।",
+          "vi": "Vế còn lại vẫn cần will."
+        }
+      },
+      {
+        "wrong": "When I've phoned Kate, I'll ask her about the party.",
+        "right": "When I [[phone]] Kate, I'll ask her about the party.",
+        "note": {
+          "my": "ဖုန်းပြောနေတုန်း မေးမည် − တစ်ပြိုင်နက် ဖြစ်သဖြင့် present simple။",
+          "en": "You ask during the call: the two things happen together, so present simple.",
+          "es": "Preguntas durante la llamada: pasan juntas, present simple.",
+          "hi": "फ़ोन पर ही पूछोगे: दोनों साथ, इसलिए present simple.",
+          "vi": "Hỏi trong lúc gọi: hai việc cùng lúc, nên dùng hiện tại đơn."
+        }
+      },
+      {
+        "wrong": "Don't worry when I'm late tonight.",
+        "right": "Don't worry [[if]] I'm late tonight.",
+        "note": {
+          "my": "နောက်ကျချင် ကျမည် − if။",
+          "en": "Maybe you'll be late, maybe not: if.",
+          "es": "Quizás llegues tarde, quizás no: if.",
+          "hi": "शायद देर हो, शायद नहीं: if.",
+          "vi": "Có thể trễ, có thể không: if."
+        }
+      },
+      {
+        "wrong": "If I go to bed tonight, I'll lock the door.",
+        "right": "[[When]] I go to bed tonight, I'll lock the door.",
+        "note": {
+          "my": "အိပ်ရာဝင်မှာ သေချာသည် − when။",
+          "en": "You will go to bed for sure: when.",
+          "es": "Seguro que te vas a acostar: when.",
+          "hi": "सोने तो जाओगे ही: when.",
+          "vi": "Chắc chắn sẽ đi ngủ: when."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "if (ဖြစ်ချင်ဖြစ်) လား၊ when (သေချာ) လား",
+          "en": "if (maybe) or when (sure)?",
+          "es": "¿if (quizás) o when (seguro)?",
+          "hi": "if (शायद) या when (पक्का)?",
+          "vi": "if (có thể) hay when (chắc chắn)?"
+        },
+        "labels": ["if", "when"],
+        "items": [
+          {
+            "s": "___ it rains tomorrow, we'll stay at home.",
+            "answer": 0
+          },
+          {
+            "s": "I'm going out later. ___ I go out, I'll buy bread.",
+            "answer": 1
+          },
+          {
+            "s": "Don't worry ___ I'm late tonight.",
+            "answer": 0
+          },
+          {
+            "s": "I'll call you ___ I get back from my trip.",
+            "answer": 1
+          },
+          {
+            "s": "___ you see Ben, say hello.",
+            "answer": 0
+          },
+          {
+            "s": "___ the film finishes, I'm going to bed.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "I'll call you when I ___ at the station.",
+            "options": ["arrive", "will arrive", "arrived"],
+            "answer": 0
+          },
+          {
+            "s": "As soon as we get any news, we ___ you know.",
+            "options": ["let", "'ll let", "let's"],
+            "answer": 1
+          },
+          {
+            "s": "Wait here until the light ___ green.",
+            "options": ["will change", "changes", "changed"],
+            "answer": 1
+          },
+          {
+            "s": "Can I have the newspaper when you ___ with it?",
+            "options": ["'ve finished", "'ll finish", "finished"],
+            "answer": 0
+          },
+          {
+            "s": "You'll feel better after you ___ something to eat.",
+            "options": ["'ll have", "'ve had", "had"],
+            "answer": 1
+          },
+          {
+            "s": "Vicky ___ very sad if she doesn't get a place at university.",
+            "options": ["is", "will be", "be"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "ကြိယာကို ရိုက်ပါ − present (သို့) will",
+          "en": "Type the verb: the present, or will",
+          "es": "Escribe el verbo: presente o will",
+          "hi": "क्रिया लिखें: present या will",
+          "vi": "Gõ động từ: hiện tại hoặc will"
+        },
+        "items": [
+          {
+            "s": "I want to see Sophie before she ___ (go) away next week.",
+            "answers": ["goes"]
+          },
+          {
+            "s": "Call me when you ___ (know) what time you're coming.",
+            "answers": ["know"]
+          },
+          {
+            "s": "If there are any problems, I ___ (let) you know.",
+            "answers": ["will let", "'ll let"]
+          },
+          {
+            "s": "You won't recognise Kate when you ___ (see) her.",
+            "answers": ["see"]
+          },
+          {
+            "s": "I'll wait for you until you ___ (be) ready.",
+            "answers": ["are", "'re"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I'll call you when I will get home.",
+            "answers": [
+              "I'll call you when I get home.",
+              "I will call you when I get home."
+            ]
+          },
+          {
+            "s": "If it will be nice tomorrow, we'll go to the beach.",
+            "answers": [
+              "If it is nice tomorrow, we'll go to the beach.",
+              "If it's nice tomorrow, we'll go to the beach.",
+              "If it is nice tomorrow, we will go to the beach.",
+              "If it's nice tomorrow, we will go to the beach."
+            ]
+          },
+          {
+            "s": "Don't worry when I'm late.",
+            "answers": ["Don't worry if I'm late.", "Don't worry if I am late."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "when I arrive",
+            "options": ["when I arrive", "when I'll arrive"],
+            "answer": 0
+          },
+          {
+            "say": "when you've finished",
+            "options": ["when you finish", "when you've finished"],
+            "answer": 1
+          },
+          {
+            "say": "if it rains",
+            "options": ["if it rains", "if it rained"],
+            "answer": 0
+          },
+          {
+            "say": "until he's gone",
+            "options": ["until he goes", "until he's gone"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[I'll call]] you [[when I arrive]].",
+      "Can I have the remote [[when you've finished]]?",
+      "[[If it rains]] tomorrow, [[we'll stay]] at home.",
+      "[[When I go]] out, [[I'll buy]] some bread."
+    ],
+    "quiz": [
+      {
+        "s": "I'll call you when I ___ home.",
+        "options": ["get", "will get", "got"],
+        "answer": 0
+      },
+      {
+        "s": "If it ___ tomorrow, we'll stay at home.",
+        "options": ["will rain", "rains", "rain"],
+        "answer": 1
+      },
+      {
+        "s": "Don't go out before you ___ your homework.",
+        "options": ["'ve done", "'ll do", "will have done"],
+        "answer": 0
+      },
+      {
+        "s": "___ I see Kate tomorrow, I'll tell her.",
+        "options": ["Until", "If", "While"],
+        "answer": 1
+      },
+      {
+        "s": "I'm going to the shop. ___ I'm there, I'll buy some milk.",
+        "options": ["If", "While", "Until"],
+        "answer": 1
+      },
+      {
+        "s": "We ___ dinner as soon as you arrive.",
+        "options": ["have", "'ll have", "had"],
+        "answer": 1
+      },
+      {
+        "s": "Don't worry ___ I'm late.",
+        "options": ["when", "if", "until"],
+        "answer": 1
+      },
+      {
+        "s": "I'll read a book until you ___ to bed.",
+        "options": ["'ll go", "'ve gone", "will have gone"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "I'm on the train. I'll call you when I arrive.",
+    "What time will you arrive?",
+    "At six. Can we eat when I get home?",
+    "Of course. I'll start cooking as soon as you call.",
+    "Why not now?",
+    "Because if I start now, I'll eat it all before you arrive.",
+    "Can I have the remote when you've finished?",
+    "Yes, when this programme ends.",
+    "When does it end?",
+    "At ten. And after it's finished, the news starts.",
+    "OK. I'll read a book until you've gone to bed.",
+    "Good idea. Tell me when you've found one.",
+    "If it rains tomorrow, we'll stay at home.",
+    "And if it doesn't rain?",
+    "Then we'll paint the fence.",
+    "When I wake up, I'm going to look out of the window.",
+    "And?",
+    "And if I see the sun, I'm going to do a rain dance.",
+    "Are you going out later?",
+    "Yes. When I go out, I'll buy some bread.",
+    "And some milk, if they have any.",
+    "OK. Anything else?",
+    "If you see Ben at the shop, say hello.",
+    "Not if. When. Ben is always at the shop. He thinks it's a café.",
+    "when I arrive",
+    "when you've finished",
+    "if it rains",
+    "until he's gone",
+    "I'll call you when I arrive.",
+    "Can I have the remote when you've finished?",
+    "When I go out, I'll buy some bread."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

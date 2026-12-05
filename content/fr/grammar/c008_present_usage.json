@@ -1,0 +1,583 @@
+{
+  "code": "C8",
+  "video": "https://youtube.com/shorts/b_41AY-iuLI",
+  "title": "Le présent : maintenant, d'habitude, demain, depuis",
+  "subtitle": "One present tense for now, for habits, for tomorrow, and with depuis for 'I have been doing'",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 8,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas is working in front of the television, starts a diet every Monday and stops every Tuesday, and has been learning English for ten years. He can say hello. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c008_present_usage/",
+  "aud_ext": "mp3?v=2612050801",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c005_present_er",
+    "fr/grammar/c007_present_irreguliers",
+    "fr/grammar/present"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "One present tense for now, for habits, for tomorrow, and with depuis for 'I have been doing'"
+    },
+    "scenes": [
+      {
+        "title": "Au téléphone",
+        "image_note": "Split picture. Left: Emma in a shop, on the phone. Right: Lucas on the sofa with his phone, feet on the table, an open laptop pushed aside and a football match about to start on the TV.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Allô ? Qu'est-ce que tu [[fais]] ?",
+            "tr": {
+              "en": "Hello? What are you doing?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[travaille]].",
+            "tr": {
+              "en": "I'm working."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "J'[[entends]] la télé.",
+            "tr": {
+              "en": "I can hear the TV."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[suis en train de]] travailler devant la télé.",
+            "tr": {
+              "en": "I'm in the middle of working in front of the TV."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et le match, il [[commence]] à quelle heure ?",
+            "tr": {
+              "en": "And the match, what time does it start?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Dans cinq minutes. C'est pour ça que je [[travaille]] vite.",
+            "tr": {
+              "en": "In five minutes. That's why I'm working fast."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Tous les lundis",
+        "image_note": "Kitchen. A weekly planner on the wall: Emma's column full of 'piscine', 'course'; Lucas's column with 'RÉGIME' written on every Monday and crossed out on every Tuesday; Lucas eating a croissant.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Le lundi, je [[vais]] à la piscine. Le mercredi, je [[cours]].",
+            "tr": {
+              "en": "On Mondays, I go to the pool. On Wednesdays, I run."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi aussi, j'[[ai]] mes habitudes.",
+            "tr": {
+              "en": "I have my habits too."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ah bon ? Qu'est-ce que tu [[fais]] tous les lundis ?",
+            "tr": {
+              "en": "Really? What do you do every Monday?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Tous les lundis, je [[commence]] un régime.",
+            "tr": {
+              "en": "Every Monday, I start a diet."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et le mardi ?",
+            "tr": {
+              "en": "And on Tuesdays?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Le mardi, j'[[arrête]].",
+            "tr": {
+              "en": "On Tuesdays, I stop."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Demain",
+        "image_note": "Living room, Friday evening. Emma showing Lucas a train time on her phone, '08:00'; Lucas hugging a pillow protectively, a calendar behind him showing Saturday.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Demain, ma sœur [[arrive]] à huit heures.",
+            "tr": {
+              "en": "Tomorrow, my sister arrives at eight."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Du matin ?",
+            "tr": {
+              "en": "In the morning?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Oui. Tu [[viens]] à la gare avec moi ?",
+            "tr": {
+              "en": "Yes. Are you coming to the station with me?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Demain, je [[dors]] jusqu'à dix heures. C'est samedi.",
+            "tr": {
+              "en": "Tomorrow, I'm sleeping until ten. It's Saturday."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Demain, tu [[es]] à la gare à huit heures.",
+            "tr": {
+              "en": "Tomorrow, you're at the station at eight."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "D'accord. Mais dimanche, je [[dors]] jusqu'à midi.",
+            "tr": {
+              "en": "All right. But on Sunday, I'm sleeping until noon."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Depuis dix ans",
+        "image_note": "Living room. Lucas at a desk with a very thick, very dusty English textbook open at page one; a certificate on the wall reading 'Hello'; Emma leaning on the door frame.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[apprends]] l'anglais [[depuis]] combien de temps ?",
+            "tr": {
+              "en": "How long have you been learning English?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[apprends]] l'anglais [[depuis]] dix ans.",
+            "tr": {
+              "en": "I've been learning English for ten years."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Dix ans ! Et tu [[parles]] bien ?",
+            "tr": {
+              "en": "Ten years! And do you speak it well?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[dis]] « hello » [[depuis]] dix ans. Très bien.",
+            "tr": {
+              "en": "I've been saying 'hello' for ten years. Very well."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ça fait dix ans que tu [[dis]] « hello » ?",
+            "tr": {
+              "en": "You've been saying 'hello' for ten years?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Et [[depuis]] hier, je [[dis]] aussi « goodbye ».",
+            "tr": {
+              "en": "Yes. And since yesterday, I've also been saying 'goodbye'."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Je travaille. / Je suis en train de travailler. Both are 'I'm working'. What does the long one add?"
+        },
+        "a": {
+          "en": "It [[insists]]: right now, in the middle of it. Être en train de + infinitive. The plain present is enough most of the time."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Le lundi, je vais à la piscine. Is that this Monday, or every Monday?"
+        },
+        "a": {
+          "en": "[[Every]] Monday. Le lundi = on Mondays. Without le, lundi is this one Monday."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Demain, ma sœur arrive à huit heures. Tomorrow, but the verb is in the present. Why?"
+        },
+        "a": {
+          "en": "With a [[time word]] (demain, ce soir, dimanche), the present can talk about the near future, as in English 'she arrives tomorrow'."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: J'apprends l'anglais depuis dix ans. English says 'I have been learning'. What does French use?"
+        },
+        "a": {
+          "en": "The [[present]]. He started ten years ago and is still learning, so it is still present for French. Depuis + present."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "French has one present tense. Je travaille = I work and I am working. Qu'est-ce que tu fais ? = What are you doing? and What do you do?",
+          "To insist that something is happening right now: être [[en train de]] + infinitive. Je suis [[en train de]] manger. Use it when it matters, not every time.",
+          "Habits: the present, often with [[le lundi]] (on Mondays), [[tous les jours]], [[souvent]], [[d'habitude]]. Le lundi, je vais à la piscine.",
+          "The near future: the present with a time word. [[Demain]], je pars à huit heures. [[Ce soir]], on mange au restaurant.",
+          "[[depuis]] + present for something that began in the past and is still going on: J'[[habite]] ici [[depuis]] dix ans = I have lived here for ten years. Not the passé composé.",
+          "depuis does the work of both 'for' and 'since': [[depuis]] dix ans (for ten years), [[depuis]] 2015, [[depuis]] hier (since yesterday). Questions: Depuis quand ? Depuis combien de temps ?",
+          "Two other ways to say it, with the length of time first: [[Ça fait]] dix ans [[que]] j'habite ici. [[Il y a]] dix ans [[que]] j'habite ici."
+        ]
+      },
+      "tables": [
+        {
+          "title": "One present, four jobs",
+          "rows": [
+            ["now", "Je [[travaille]]. · Je suis [[en train de]] travailler."],
+            ["habit", "[[Le lundi]], je vais à la piscine."],
+            ["near future", "[[Demain]], ma sœur arrive à huit heures."],
+            ["still going on", "J'apprends l'anglais [[depuis]] dix ans."]
+          ]
+        },
+        {
+          "title": "depuis",
+          "rows": [
+            [
+              "[[depuis]] + a length of time",
+              "depuis dix ans · depuis une heure · depuis longtemps"
+            ],
+            [
+              "[[depuis]] + a starting point",
+              "depuis 2015 · depuis hier · depuis lundi"
+            ],
+            ["[[ça fait]] ... [[que]]", "Ça fait une heure que j'attends."],
+            ["question", "Depuis quand ? · Depuis combien de temps ?"]
+          ]
+        },
+        {
+          "title": "lundi · le lundi",
+          "rows": [
+            ["[[Lundi]], je vais chez le dentiste.", "this Monday"],
+            ["[[Le lundi]], je vais à la piscine.", "every Monday"],
+            [
+              "[[Tous les lundis]], je commence un régime.",
+              "every single Monday"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je suis travaille.",
+        "right": "Je [[travaille]].",
+        "note": {
+          "en": "I am working = je travaille. No être."
+        }
+      },
+      {
+        "wrong": "Qu'est-ce que tu es faisant ?",
+        "right": "Qu'est-ce que tu [[fais]] ?",
+        "note": {
+          "en": "French has no 'be + -ing'. The present does it."
+        }
+      },
+      {
+        "wrong": "Je suis en train de mange.",
+        "right": "Je suis en train de [[manger]].",
+        "note": {
+          "en": "En train de + infinitive."
+        }
+      },
+      {
+        "wrong": "J'ai habité ici depuis dix ans.",
+        "right": "J'[[habite]] ici depuis dix ans.",
+        "note": {
+          "en": "Still living here: present + depuis."
+        }
+      },
+      {
+        "wrong": "J'apprends le français pour deux ans.",
+        "right": "J'apprends le français [[depuis]] deux ans.",
+        "note": {
+          "en": "'For' up to now is depuis, not pour."
+        }
+      },
+      {
+        "wrong": "J'habite ici il y a dix ans.",
+        "right": "J'habite ici [[depuis]] dix ans.",
+        "note": {
+          "en": "Il y a dix ans = ten years ago. 'For ten years' up to now is depuis."
+        }
+      },
+      {
+        "wrong": "J'attends depuis que une heure.",
+        "right": "J'attends [[depuis]] une heure.",
+        "note": {
+          "en": "Depuis + time. Depuis que is only used before a verb."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "A habit, or the future?"
+        },
+        "labels": ["habitude", "futur"],
+        "items": [
+          {
+            "s": "Le lundi, je vais à la piscine.",
+            "answer": 0
+          },
+          {
+            "s": "Demain, je pars à huit heures.",
+            "answer": 1
+          },
+          {
+            "s": "Tous les jours, il prend le bus.",
+            "answer": 0
+          },
+          {
+            "s": "Ce soir, on mange au restaurant.",
+            "answer": 1
+          },
+          {
+            "s": "D'habitude, elle dort tard.",
+            "answer": 0
+          },
+          {
+            "s": "Samedi, mes parents arrivent.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "J'habite ici ___ dix ans.",
+            "options": ["depuis", "pour", "il y a"],
+            "answer": 0
+          },
+          {
+            "s": "Je suis en train de ___.",
+            "options": ["mange", "manger", "mangé"],
+            "answer": 1
+          },
+          {
+            "s": "___ lundi, je vais à la piscine. Toutes les semaines.",
+            "options": ["Un", "Le", "Au"],
+            "answer": 1
+          },
+          {
+            "s": "Demain, ma sœur ___ à huit heures.",
+            "options": ["arrive", "est arrivée", "arrivait"],
+            "answer": 0
+          },
+          {
+            "s": "Tu apprends le français depuis ___ ?",
+            "options": ["quel", "comment", "quand"],
+            "answer": 2
+          },
+          {
+            "s": "Ça fait dix ans ___ j'habite ici.",
+            "options": ["depuis", "que", "de"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb"
+        },
+        "items": [
+          {
+            "s": "Elle ___ (travailler) ici depuis 2015.",
+            "answers": ["travaille"]
+          },
+          {
+            "s": "Je suis en train de ___ (faire) la vaisselle.",
+            "answers": ["faire"]
+          },
+          {
+            "s": "Nous ___ (attendre) depuis une heure.",
+            "answers": ["attendons"]
+          },
+          {
+            "s": "Demain, ils ___ (partir) à six heures.",
+            "answers": ["partent"]
+          },
+          {
+            "s": "Le mardi, j'___ (arrêter) mon régime.",
+            "answers": ["arrête"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je suis travaille.",
+            "answers": ["Je travaille."]
+          },
+          {
+            "s": "J'ai habité ici depuis dix ans.",
+            "answers": ["J'habite ici depuis dix ans."]
+          },
+          {
+            "s": "Je suis en train de mange.",
+            "answers": ["Je suis en train de manger."]
+          },
+          {
+            "s": "J'apprends le français pour deux ans.",
+            "answers": ["J'apprends le français depuis deux ans."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je [[suis en train de]] travailler.",
+      "Tous les lundis, je [[commence]] un régime.",
+      "Demain, ma sœur [[arrive]] à huit heures.",
+      "J'[[apprends]] l'anglais [[depuis]] dix ans."
+    ],
+    "quiz": [
+      {
+        "s": "Qu'est-ce que tu ___ ? — Je travaille.",
+        "options": ["es faisant", "fais", "es faire"],
+        "answer": 1
+      },
+      {
+        "s": "Chut ! Je ___ travailler.",
+        "options": ["suis", "suis en train de", "en train"],
+        "answer": 1
+      },
+      {
+        "s": "___, je vais à la piscine. Chaque semaine.",
+        "options": ["Le lundi", "Lundi dernier", "Un lundi"],
+        "answer": 0
+      },
+      {
+        "s": "Demain, je ___ jusqu'à dix heures.",
+        "options": ["ai dormi", "dormais", "dors"],
+        "answer": 2
+      },
+      {
+        "s": "J'apprends l'anglais ___ dix ans.",
+        "options": ["pour", "depuis", "il y a"],
+        "answer": 1
+      },
+      {
+        "s": "Elle habite à Lyon ___ 2015.",
+        "options": ["pendant", "depuis", "en train de"],
+        "answer": 1
+      },
+      {
+        "s": "Ça ___ une heure que j'attends.",
+        "options": ["est", "fait", "a"],
+        "answer": 1
+      },
+      {
+        "s": "I have lived here for two years = J'___ ici depuis deux ans.",
+        "options": ["ai habité", "habite", "habitais"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Allô ? Qu'est-ce que tu fais ?",
+    "Je travaille.",
+    "J'entends la télé.",
+    "Je suis en train de travailler devant la télé.",
+    "Et le match, il commence à quelle heure ?",
+    "Dans cinq minutes. C'est pour ça que je travaille vite.",
+    "Le lundi, je vais à la piscine. Le mercredi, je cours.",
+    "Moi aussi, j'ai mes habitudes.",
+    "Ah bon ? Qu'est-ce que tu fais tous les lundis ?",
+    "Tous les lundis, je commence un régime.",
+    "Et le mardi ?",
+    "Le mardi, j'arrête.",
+    "Demain, ma sœur arrive à huit heures.",
+    "Du matin ?",
+    "Oui. Tu viens à la gare avec moi ?",
+    "Demain, je dors jusqu'à dix heures. C'est samedi.",
+    "Demain, tu es à la gare à huit heures.",
+    "D'accord. Mais dimanche, je dors jusqu'à midi.",
+    "Tu apprends l'anglais depuis combien de temps ?",
+    "J'apprends l'anglais depuis dix ans.",
+    "Dix ans ! Et tu parles bien ?",
+    "Je dis « hello » depuis dix ans. Très bien.",
+    "Ça fait dix ans que tu dis « hello » ?",
+    "Oui. Et depuis hier, je dis aussi « goodbye ».",
+    "Je suis en train de travailler.",
+    "Tous les lundis, je commence un régime.",
+    "J'apprends l'anglais depuis dix ans."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}

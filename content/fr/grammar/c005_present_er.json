@@ -1,0 +1,610 @@
+{
+  "code": "C5",
+  "video": "https://youtube.com/shorts/qK-o9rszQEo",
+  "title": "Le présent : les verbes en -er",
+  "subtitle": "Je parle, nous parlons: the present of -er verbs, and the endings you write but don't say",
+  "level": "a1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 5,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Emma makes the coffee, Lucas studies cats on his phone, and the neighbours sing at midnight. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c005_present_er/",
+  "aud_ext": "mp3?v=2612050757",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/present"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Je parle, nous parlons: the present of -er verbs, and the endings you write but don't say"
+    },
+    "scenes": [
+      {
+        "title": "Le matin",
+        "image_note": "Kitchen, morning. Emma pouring coffee into two cups; Lucas at the table staring at his phone, which shows a cat video; his laptop closed beside him.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Le matin, je [[prépare]] le café et tu [[regardes]] ton téléphone.",
+            "tr": {
+              "en": "In the morning, I make the coffee and you look at your phone."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[travaille]]. Je [[regarde]] mes messages.",
+            "tr": {
+              "en": "I'm working. I'm looking at my messages."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[regardes]] des vidéos de chats.",
+            "tr": {
+              "en": "You're watching cat videos."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[étudie]] les chats. C'est différent.",
+            "tr": {
+              "en": "I'm studying cats. That's different."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et moi, je [[travaille]] aussi, non ?",
+            "tr": {
+              "en": "And me, I work too, don't I?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Tu [[prépares]] très bien le café.",
+            "tr": {
+              "en": "Yes. You make the coffee very well."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les voisins",
+        "image_note": "Bedroom at night, a clock showing midnight. Emma and Lucas sitting up in bed, looking at the wall; musical notes coming through it from the neighbours' side; the window open.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Les voisins [[parlent]] fort ce soir.",
+            "tr": {
+              "en": "The neighbours are talking loudly tonight."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ils [[parlent]] pas, ils [[chantent]].",
+            "tr": {
+              "en": "They're not talking, they're singing."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ils [[chantent]] mal.",
+            "tr": {
+              "en": "They sing badly."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Nous aussi, on [[chante]] mal.",
+            "tr": {
+              "en": "We sing badly too."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Oui, mais nous, on [[chante]] sous la douche. Pas à minuit.",
+            "tr": {
+              "en": "Yes, but we sing in the shower. Not at midnight."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors, on [[ferme]] la fenêtre ou on [[chante]] plus fort ?",
+            "tr": {
+              "en": "So, do we close the window or sing louder?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le restaurant",
+        "image_note": "Street in the evening. Emma and Lucas outside their front door; directly across the street, an Italian restaurant with a lit sign; far away at the end of the street, a tiny Japanese restaurant sign.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ce soir, on [[mange]] au restaurant ?",
+            "tr": {
+              "en": "Shall we eat at a restaurant tonight?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Bonne idée. On [[commence]] par le dessert ?",
+            "tr": {
+              "en": "Good idea. Shall we start with dessert?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non. Tu [[préfères]] italien ou japonais ?",
+            "tr": {
+              "en": "No. Do you prefer Italian or Japanese?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[préfère]] le restaurant italien. Il est en face.",
+            "tr": {
+              "en": "I prefer the Italian restaurant. It's across the street."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[préfères]] la cuisine italienne ?",
+            "tr": {
+              "en": "You prefer Italian food?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[préfère]] les restaurants à côté de la maison.",
+            "tr": {
+              "en": "I prefer restaurants next to the house."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le cadeau",
+        "image_note": "Living room. Emma holding her phone to her ear with one hand and pointing at Lucas with the other; Lucas holding his wallet open and looking into it sadly; a calendar with a birthday circled.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Qu'est-ce que tu [[achètes]] pour l'anniversaire de ma mère ?",
+            "tr": {
+              "en": "What are you buying for my mother's birthday?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On [[achète]] un cadeau ensemble, non ?",
+            "tr": {
+              "en": "We're buying a present together, aren't we?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "D'accord. J'[[appelle]] le magasin et tu [[paies]].",
+            "tr": {
+              "en": "All right. I call the shop and you pay."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Pourquoi je [[paie]] ?",
+            "tr": {
+              "en": "Why do I pay?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Parce que moi, j'[[appelle]].",
+            "tr": {
+              "en": "Because I'm the one calling."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "La prochaine fois, c'est moi qui [[appelle]]. Je [[parle]] très bien au téléphone.",
+            "tr": {
+              "en": "Next time, I'll do the calling. I'm very good on the phone."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: je prépare, tu regardes, je regarde, tu prépares. Say them aloud. Do you hear the -s of tu?"
+        },
+        "a": {
+          "en": "[[No]]. The -e and the -es sound the same. You write the difference; you don't say it."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Ils chantent mal. On chante mal. Say them aloud. Can you hear the -ent?"
+        },
+        "a": {
+          "en": "[[No]]. The -ent of ils is silent: ils chantent sounds exactly like on chante."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: On mange, on commence. With nous, in writing: nous mangeons, nous commençons. Why the extra e, and why ç?"
+        },
+        "a": {
+          "en": "To keep the sound: [[ge]] keeps g soft before o, and [[ç]] keeps c soft before o."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: tu achètes, on achète, with è. But the verb is acheter, and you write nous achetons. When does the e become è?"
+        },
+        "a": {
+          "en": "In the forms with a [[silent ending]]: je, tu, il, ils. With nous and vous the ending is heard, and the verb stays like the infinitive."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Most French verbs end in -er. Take off -er and add: je parl[[e]], tu parl[[es]], il / elle / on parl[[e]], nous parl[[ons]], vous parl[[ez]], ils / elles parl[[ent]]. In conversation, [[on]] replaces nous and takes the il form: on parle = we speak. Nous is for writing and formal situations.",
+          "The sound: -e, -es and -ent are all silent. Je parle, tu parles, il parle, ils parlent sound exactly the same. Only nous parl[[ons]] and vous parl[[ez]] have an ending you can hear.",
+          "One French present does the work of three English ones: je travaille = I work, I am working, I do work. Never je suis travaille.",
+          "Je becomes [[j']] before a vowel or a silent h: j'aime, j'habite, j'étudie. With ils and elles the s is then said like z: ils‿aiment. That z is often the only way to hear the plural.",
+          "Negative: ne ... pas around the verb. Je [[ne parle pas]] anglais. In conversation, people drop ne, as Emma and Lucas do: Je parle [[pas]] anglais. Keep ne in writing and in formal situations.",
+          "Spelling before -ons: verbs in -ger add e (nous man[[ge]]ons, nous voya[[ge]]ons); verbs in -cer take ç (nous commen[[ç]]ons).",
+          "Some verbs change in the four silent-ending forms and not with nous and vous: acheter → j'ach[[è]]te, nous achetons; préférer → je préf[[è]]re, nous préférons; appeler → j'appe[[ll]]e, nous appelons; payer → je pa[[i]]e (or je paye), nous payons."
+        ]
+      },
+      "tables": [
+        {
+          "title": "parler",
+          "rows": [
+            ["je parl[[e]]", "nous parl[[ons]]"],
+            ["tu parl[[es]]", "vous parl[[ez]]"],
+            ["il / elle / on parl[[e]]", "ils / elles parl[[ent]]"],
+            ["négation", "je [[ne parle pas]]"],
+            ["question", "Tu parles ? · Est-ce que tu parles ?"]
+          ]
+        },
+        {
+          "title": "Ending silent · ending heard",
+          "rows": [
+            ["j'ach[[è]]te · ils ach[[è]]tent", "nous achetons · vous achetez"],
+            [
+              "je préf[[è]]re · ils préf[[è]]rent",
+              "nous préférons · vous préférez"
+            ],
+            [
+              "j'appe[[ll]]e · ils appe[[ll]]ent",
+              "nous appelons · vous appelez"
+            ],
+            ["je pa[[i]]e · ils pa[[i]]ent", "nous payons · vous payez"]
+          ]
+        },
+        {
+          "title": "Spelling with nous",
+          "rows": [
+            ["manger", "nous man[[ge]]ons"],
+            ["voyager", "nous voya[[ge]]ons"],
+            ["commencer", "nous commen[[ç]]ons"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je suis parle français.",
+        "right": "Je [[parle]] français.",
+        "note": {
+          "en": "I am speaking = je parle. One word; no être."
+        }
+      },
+      {
+        "wrong": "Tu parle bien.",
+        "right": "Tu [[parles]] bien.",
+        "note": {
+          "en": "Tu takes -es. You can't hear it, but you must write it."
+        }
+      },
+      {
+        "wrong": "Ils parle français.",
+        "right": "Ils [[parlent]] français.",
+        "note": {
+          "en": "Ils and elles take -ent, silent too."
+        }
+      },
+      {
+        "wrong": "Nous mangons à midi.",
+        "right": "Nous [[mangeons]] à midi.",
+        "note": {
+          "en": "Keep the e after g before -ons."
+        }
+      },
+      {
+        "wrong": "Je aime le chocolat.",
+        "right": "[[J']]aime le chocolat.",
+        "note": {
+          "en": "Je becomes j' before a vowel."
+        }
+      },
+      {
+        "wrong": "J'achete du pain.",
+        "right": "J'[[achète]] du pain.",
+        "note": {
+          "en": "Silent ending: the e becomes è. But nous achetons."
+        }
+      },
+      {
+        "wrong": "Je parle ne pas anglais.",
+        "right": "Je [[ne parle pas]] anglais.",
+        "note": {
+          "en": "ne before the verb, pas after it."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Is the ending silent, or can you hear it?"
+        },
+        "labels": ["muette", "sonore"],
+        "items": [
+          {
+            "s": "je parle",
+            "answer": 0
+          },
+          {
+            "s": "nous parlons",
+            "answer": 1
+          },
+          {
+            "s": "ils parlent",
+            "answer": 0
+          },
+          {
+            "s": "vous parlez",
+            "answer": 1
+          },
+          {
+            "s": "tu parles",
+            "answer": 0
+          },
+          {
+            "s": "nous mangeons",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je ___ français.",
+            "options": ["parle", "parles", "parlent"],
+            "answer": 0
+          },
+          {
+            "s": "Tu ___ des vidéos.",
+            "options": ["regarde", "regardes", "regardez"],
+            "answer": 1
+          },
+          {
+            "s": "Nous ___ au restaurant.",
+            "options": ["mangons", "mangeons", "mangez"],
+            "answer": 1
+          },
+          {
+            "s": "Ils ___ mal.",
+            "options": ["chante", "chantons", "chantent"],
+            "answer": 2
+          },
+          {
+            "s": "J'___ un cadeau.",
+            "options": ["achete", "achète", "achètes"],
+            "answer": 1
+          },
+          {
+            "s": "Vous ___ italien ou japonais ?",
+            "options": ["préférez", "préfèrez", "préfères"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the present"
+        },
+        "items": [
+          {
+            "s": "Nous ___ (commencer) à huit heures.",
+            "answers": ["commençons"]
+          },
+          {
+            "s": "Elle ___ (habiter) à Lyon.",
+            "answers": ["habite"]
+          },
+          {
+            "s": "Tu ___ (appeler) ta mère ?",
+            "answers": ["appelles"]
+          },
+          {
+            "s": "Ils ___ (travailler) le samedi.",
+            "answers": ["travaillent"]
+          },
+          {
+            "s": "Vous ___ (payer) par carte ?",
+            "answers": ["payez"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je suis parle français.",
+            "answers": ["Je parle français."]
+          },
+          {
+            "s": "Nous mangons à midi.",
+            "answers": ["Nous mangeons à midi."]
+          },
+          {
+            "s": "Je aime le café.",
+            "answers": ["J'aime le café."]
+          },
+          {
+            "s": "Je parle ne pas anglais.",
+            "answers": ["Je ne parle pas anglais.", "Je parle pas anglais."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "ils aiment",
+            "options": ["il aime", "ils aiment"],
+            "answer": 1
+          },
+          {
+            "say": "elle habite",
+            "options": ["elle habite", "elles habitent"],
+            "answer": 0
+          },
+          {
+            "say": "ils arrivent",
+            "options": ["il arrive", "ils arrivent"],
+            "answer": 1
+          },
+          {
+            "say": "vous parlez",
+            "options": ["nous parlons", "vous parlez"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je [[travaille]]. Je [[regarde]] mes messages.",
+      "Ils [[parlent]] pas, ils [[chantent]].",
+      "Ce soir, on [[mange]] au restaurant ?",
+      "J'[[appelle]] le magasin et tu [[paies]]."
+    ],
+    "quiz": [
+      {
+        "s": "Le matin, je ___ le café.",
+        "options": ["prépare", "prépares", "préparent"],
+        "answer": 0
+      },
+      {
+        "s": "Les voisins ___ fort.",
+        "options": ["parle", "parlons", "parlent"],
+        "answer": 2
+      },
+      {
+        "s": "Nous ___ par le dessert.",
+        "options": ["commencons", "commençons", "commencez"],
+        "answer": 1
+      },
+      {
+        "s": "Tu ___ italien ou japonais ?",
+        "options": ["préfère", "préfères", "préférez"],
+        "answer": 1
+      },
+      {
+        "s": "On ___ la fenêtre ?",
+        "options": ["ferme", "fermons", "ferment"],
+        "answer": 0
+      },
+      {
+        "s": "___ habite à Paris.",
+        "options": ["Je", "J'", "Tu"],
+        "answer": 1
+      },
+      {
+        "s": "Vous ___ le magasin ?",
+        "options": ["appellez", "appelez", "appelles"],
+        "answer": 1
+      },
+      {
+        "s": "I am working = Je ___.",
+        "options": ["suis travaille", "suis travailler", "travaille"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Le matin, je prépare le café et tu regardes ton téléphone.",
+    "Je travaille. Je regarde mes messages.",
+    "Tu regardes des vidéos de chats.",
+    "J'étudie les chats. C'est différent.",
+    "Et moi, je travaille aussi, non ?",
+    "Oui. Tu prépares très bien le café.",
+    "Les voisins parlent fort ce soir.",
+    "Ils parlent pas, ils chantent.",
+    "Ils chantent mal.",
+    "Nous aussi, on chante mal.",
+    "Oui, mais nous, on chante sous la douche. Pas à minuit.",
+    "Alors, on ferme la fenêtre ou on chante plus fort ?",
+    "Ce soir, on mange au restaurant ?",
+    "Bonne idée. On commence par le dessert ?",
+    "Non. Tu préfères italien ou japonais ?",
+    "Je préfère le restaurant italien. Il est en face.",
+    "Tu préfères la cuisine italienne ?",
+    "Je préfère les restaurants à côté de la maison.",
+    "Qu'est-ce que tu achètes pour l'anniversaire de ma mère ?",
+    "On achète un cadeau ensemble, non ?",
+    "D'accord. J'appelle le magasin et tu paies.",
+    "Pourquoi je paie ?",
+    "Parce que moi, j'appelle.",
+    "La prochaine fois, c'est moi qui appelle. Je parle très bien au téléphone.",
+    "ils aiment",
+    "elle habite",
+    "ils arrivent",
+    "vous parlez",
+    "Je travaille. Je regarde mes messages.",
+    "Ils parlent pas, ils chantent.",
+    "J'appelle le magasin et tu paies."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

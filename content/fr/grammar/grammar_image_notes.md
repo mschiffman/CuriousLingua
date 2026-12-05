@@ -75,3 +75,79 @@ Dining table. A dark, shiny roast chicken on a dish. Emma's mother with a fork h
 **4. Le bruit** (4.jpg)
 
 Kitchen at night, lit only by the open fridge. Lucas in pyjamas, mouth full, a cake in his hands. Emma in the doorway in a dressing gown, a frying pan raised.
+
+## C5: Le présent : les verbes en -er
+Folder: img\grammar\fr\c005_present_er\
+
+**1. Le matin** (1.jpg)
+
+Kitchen, morning. Emma pouring coffee into two cups; Lucas at the table staring at his phone, which shows a cat video; his laptop closed beside him.
+
+**2. Les voisins** (2.jpg)
+
+Bedroom at night, a clock showing midnight. Emma and Lucas sitting up in bed, looking at the wall; musical notes coming through it from the neighbours' side; the window open.
+
+**3. Le restaurant** (3.jpg)
+
+Street in the evening. Emma and Lucas outside their front door; directly across the street, an Italian restaurant with a lit sign; far away at the end of the street, a tiny Japanese restaurant sign.
+
+**4. Le cadeau** (4.jpg)
+
+Living room. Emma holding her phone to her ear with one hand and pointing at Lucas with the other; Lucas holding his wallet open and looking into it sadly; a calendar with a birthday circled.
+
+## C6: Le présent : finir, partir, attendre, prendre
+Folder: img\grammar\fr\c006_present_ir_re\
+
+**1. Les légumes** (1.jpg)
+
+Dining table. Lucas's plate with the meat gone and all the green vegetables pushed neatly to one side; a large chocolate dessert waiting next to it; Emma pointing at the vegetables with her fork.
+
+**2. Dimanche matin** (2.jpg)
+
+Bedroom, Sunday morning. Emma dressed, coat on, car keys in hand, standing at the door; Lucas in bed with his eyes closed and one finger raised, like a man deep in thought.
+
+**3. Le téléphone** (3.jpg)
+
+Living room. A phone ringing on the coffee table, its screen showing 'Belle-maman'; Lucas on the sofa watching it calmly with his arms crossed; Emma coming in from the kitchen.
+
+**4. Au café** (4.jpg)
+
+Café terrace. Emma, Lucas and Emma's two parents at a small round table; the parents with a teapot between them; Lucas with a coffee and a whole cake of his own, one arm curled around the plate.
+
+## C7: Le présent : être, avoir, aller, faire
+Folder: img\grammar\fr\c007_present_irreguliers\
+
+**1. Fatigué** (1.jpg)
+
+Living room, a clock showing eight in the evening. Lucas already in pyjamas with a pillow under his arm, heading for the stairs; Emma on the sofa with a book, looking at the clock.
+
+**2. Le week-end** (2.jpg)
+
+By a calm lake. Lucas and his friend Marc asleep in two folding chairs, fishing rods propped up beside them; in the water, a fish jumping energetically.
+
+**3. La vaisselle** (3.jpg)
+
+Kitchen. A tall, leaning tower of dirty plates in the sink; Emma holding out a sponge; Lucas looking out of the window at their car in the drive, thinking.
+
+**4. Les parents** (4.jpg)
+
+Hallway. Emma on the phone, smiling, holding up three fingers; behind her, Lucas already in his fishing hat, quietly taking his fishing rod from the cupboard.
+
+## C8: Le présent : maintenant, d'habitude, demain, depuis
+Folder: img\grammar\fr\c008_present_usage\
+
+**1. Au téléphone** (1.jpg)
+
+Split picture. Left: Emma in a shop, on the phone. Right: Lucas on the sofa with his phone, feet on the table, an open laptop pushed aside and a football match about to start on the TV.
+
+**2. Tous les lundis** (2.jpg)
+
+Kitchen. A weekly planner on the wall: Emma's column full of 'piscine', 'course'; Lucas's column with 'RÉGIME' written on every Monday and crossed out on every Tuesday; Lucas eating a croissant.
+
+**3. Demain** (3.jpg)
+
+Living room, Friday evening. Emma showing Lucas a train time on her phone, '08:00'; Lucas hugging a pillow protectively, a calendar behind him showing Saturday.
+
+**4. Depuis dix ans** (4.jpg)
+
+Living room. Lucas at a desk with a very thick, very dusty English textbook open at page one; a certificate on the wall reading 'Hello'; Emma leaning on the door frame.

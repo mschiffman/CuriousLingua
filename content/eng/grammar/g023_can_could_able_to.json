@@ -1,0 +1,810 @@
+{
+  "code": "G23",
+  "video": "https://youtube.com/shorts/2FWdSczUTmk",
+  "title": "can, could and (be) able to",
+  "subtitle": "can, could and (be) able to: what you can do, could do, and managed to do",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 23,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Emma's grandfather could speak five languages; Lucas can speak one, almost. He couldn't find his keys, but he managed to get in through the kitchen window. Half of him. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g023_can_could_able_to/",
+  "aud_ext": "mp3?v=2612050725",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g004_past_simple",
+    "eng/grammar/g006_present_perfect",
+    "eng/grammar/g019_will_predictions"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "can, could, (be) able to − လုပ်နိုင်တာ၊ လုပ်နိုင်ခဲ့တာ၊ အောင်မြင်အောင် လုပ်နိုင်ခဲ့တာ",
+      "en": "can, could and (be) able to: what you can do, could do, and managed to do",
+      "es": "can, could y (be) able to: lo que puedes, lo que podías y lo que lograste",
+      "hi": "can, could और (be) able to: क्या कर सकते हैं, कर सकते थे, और क्या कर पाए",
+      "vi": "can, could và (be) able to: làm được, đã từng làm được, và đã làm được lần đó"
+    },
+    "scenes": [
+      {
+        "title": "Five Languages",
+        "image_note": "Living room. Emma holding an old black-and-white photo of a smiling old man in a suit; Lucas on the sofa with a language-learning app open on his phone and a football scarf round his neck; football posters behind him.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "My grandfather [[could speak]] five languages.",
+            "tr": {
+              "my": "ကျွန်မ အဘိုးက ဘာသာစကား ငါးမျိုး ပြောနိုင်ခဲ့တယ်။",
+              "es": "Mi abuelo hablaba cinco idiomas.",
+              "hi": "मेरे दादाजी पाँच भाषाएँ बोल सकते थे।",
+              "vi": "Ông em nói được năm thứ tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Five! I [[can speak]] one. Almost.",
+            "tr": {
+              "my": "ငါးမျိုးတောင်။ ကျွန်တော် တစ်မျိုး ပြောနိုင်တယ်။ နီးပါးပေါ့။",
+              "es": "¡Cinco! Yo hablo uno. Casi.",
+              "hi": "पाँच! मैं एक बोल सकता हूँ। लगभग।",
+              "vi": "Năm thứ! Anh nói được một. Gần được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[can learn]] another one.",
+            "tr": {
+              "my": "နောက်တစ်မျိုး သင်လို့ ရပါတယ်။",
+              "es": "Puedes aprender otro.",
+              "hi": "तुम एक और सीख सकते हो।",
+              "vi": "Anh học thêm một thứ tiếng được mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I've tried. I've never [[been able to]] remember the words.",
+            "tr": {
+              "my": "ကြိုးစားဖူးတယ်။ စကားလုံးတွေကို ဘယ်တုန်းကမှ မမှတ်မိနိုင်ခဲ့ဘူး။",
+              "es": "Ya lo intenté. Nunca he podido recordar las palabras.",
+              "hi": "कोशिश की है। मैं कभी शब्द याद नहीं रख पाया।",
+              "vi": "Anh thử rồi. Chưa bao giờ anh nhớ nổi từ vựng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[can remember]] every football score since 1990.",
+            "tr": {
+              "my": "၁၉၉၀ ကတည်းက ဘောလုံးရလဒ် တိုင်းကိုတော့ မှတ်မိနိုင်တယ်။",
+              "es": "Puedes recordar todos los resultados de fútbol desde 1990.",
+              "hi": "तुम्हें 1990 से हर फ़ुटबॉल स्कोर याद रहता है।",
+              "vi": "Anh nhớ được hết tỉ số bóng đá từ năm 1990."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Football scores aren't words. They're important.",
+            "tr": {
+              "my": "ဘောလုံးရလဒ်တွေက စကားလုံး မဟုတ်ဘူး။ အရေးကြီးတဲ့ဟာတွေ။",
+              "es": "Los resultados no son palabras. Son importantes.",
+              "hi": "फ़ुटबॉल स्कोर शब्द नहीं हैं। वे ज़रूरी हैं।",
+              "vi": "Tỉ số bóng đá đâu phải từ vựng. Nó quan trọng mà."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Saturday",
+        "image_note": "Kitchen. A big birthday cake on the table with 'SATURDAY' written on a calendar behind it; Lucas reading a message on his phone; Emma moving the cake away from him.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Ben [[can't come]] to the party on Saturday.",
+            "tr": {
+              "my": "Ben စနေနေ့ ပါတီကို မလာနိုင်ဘူး။",
+              "es": "Ben no puede venir a la fiesta del sábado.",
+              "hi": "बेन शनिवार की पार्टी में नहीं आ सकता।",
+              "vi": "Ben không tới tiệc thứ Bảy được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Why not?",
+            "tr": {
+              "my": "ဘာလို့လဲ။",
+              "es": "¿Por qué no?",
+              "hi": "क्यों नहीं?",
+              "vi": "Sao vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "He's working. But he [[might be able to]] come on Sunday.",
+            "tr": {
+              "my": "အလုပ်ဆင်းရလို့။ ဒါပေမဲ့ တနင်္ဂနွေနေ့ လာနိုင်ကောင်း လာနိုင်မယ်။",
+              "es": "Trabaja. Pero a lo mejor puede venir el domingo.",
+              "hi": "उसकी ड्यूटी है। लेकिन शायद रविवार को आ सके।",
+              "vi": "Nó phải làm. Nhưng Chủ nhật chắc nó tới được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The party is on Saturday.",
+            "tr": {
+              "my": "ပါတီက စနေနေ့လေ။",
+              "es": "La fiesta es el sábado.",
+              "hi": "पार्टी शनिवार को है।",
+              "vi": "Tiệc là thứ Bảy mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I know. He [[can eat]] the cake on Sunday.",
+            "tr": {
+              "my": "သိပါတယ်။ ကိတ်မုန့်ကို တနင်္ဂနွေနေ့ စားလို့ရတာပေါ့။",
+              "es": "Ya sé. Se puede comer el pastel el domingo.",
+              "hi": "पता है। केक वह रविवार को खा सकता है।",
+              "vi": "Anh biết. Chủ nhật nó ăn bánh được mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There won't be any cake on Sunday. You'll be at the party.",
+            "tr": {
+              "my": "တနင်္ဂနွေနေ့ကျ ကိတ်မုန့် ကျန်မှာ မဟုတ်ဘူး။ ရှင် ပါတီမှာ ရှိနေမှာကိုး။",
+              "es": "El domingo no va a quedar pastel. Tú vas a estar en la fiesta.",
+              "hi": "रविवार को केक बचेगा ही नहीं। तुम पार्टी में होगे।",
+              "vi": "Chủ nhật làm gì còn bánh. Anh có mặt ở tiệc mà."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Keys",
+        "image_note": "Outside the house at night. Lucas stuck half-way through a very small kitchen window, legs outside, waving; Emma standing below with her own keys in her hand and a shopping bag.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Did you find your keys?",
+            "tr": {
+              "my": "ရှင့်သော့တွေ တွေ့ပြီလား။",
+              "es": "¿Encontraste tus llaves?",
+              "hi": "तुम्हें अपनी चाबियाँ मिलीं?",
+              "vi": "Anh tìm được chìa khóa chưa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I looked everywhere, but I [[couldn't find]] them.",
+            "tr": {
+              "my": "နေရာတိုင်း ရှာတယ်၊ ဒါပေမဲ့ ရှာမတွေ့ခဲ့ဘူး။",
+              "es": "Busqué por todos lados, pero no las pude encontrar.",
+              "hi": "हर जगह ढूँढा, पर नहीं मिलीं।",
+              "vi": "Anh tìm khắp nơi mà không thấy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "So how did you get into the house?",
+            "tr": {
+              "my": "ဒါဆို အိမ်ထဲ ဘယ်လို ဝင်ခဲ့လဲ။",
+              "es": "¿Y cómo entraste a la casa?",
+              "hi": "तो घर में कैसे घुसे?",
+              "vi": "Vậy sao anh vào nhà được?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[managed to]] open the kitchen window.",
+            "tr": {
+              "my": "မီးဖိုချောင် ပြတင်းပေါက်ကို ဖွင့်နိုင်ခဲ့တယ်။",
+              "es": "Logré abrir la ventana de la cocina.",
+              "hi": "मैंने किसी तरह रसोई की खिड़की खोल ली।",
+              "vi": "Anh mở được cửa sổ nhà bếp."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The kitchen window is very small.",
+            "tr": {
+              "my": "မီးဖိုချောင် ပြတင်းပေါက်က အရမ်း သေးတယ်လေ။",
+              "es": "La ventana de la cocina es muy chiquita.",
+              "hi": "रसोई की खिड़की तो बहुत छोटी है।",
+              "vi": "Cửa sổ nhà bếp nhỏ xíu mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I know. I [[was able to]] get in. Half of me, anyway.",
+            "tr": {
+              "my": "သိတယ်။ ဝင်နိုင်ခဲ့ပါတယ်။ တစ်ဝက်တော့။",
+              "es": "Ya sé. Sí pude entrar. La mitad de mí, por lo menos.",
+              "hi": "पता है। मैं अंदर आ पाया। आधा, कम से कम।",
+              "vi": "Anh biết. Anh vào được. Ít ra là một nửa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Dinner",
+        "image_note": "Kitchen full of grey smoke; the smoke alarm on the ceiling with sound lines; Emma in the doorway covering her nose; Lucas proudly holding up a pot of perfectly fine boiled potatoes, next to a black, burnt chicken in the oven.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "When I came home, I [[could smell]] smoke.",
+            "tr": {
+              "my": "အိမ်ပြန်ရောက်တော့ မီးခိုးနံ့ ရနေတယ်။",
+              "es": "Cuando llegué a casa, olía a humo.",
+              "hi": "घर आई तो धुएँ की गंध आ रही थी।",
+              "vi": "Lúc em về tới nhà, em ngửi thấy mùi khói."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "That was dinner.",
+            "tr": {
+              "my": "အဲဒါ ညစာလေ။",
+              "es": "Era la cena.",
+              "hi": "वह खाना था।",
+              "vi": "Đó là bữa tối."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I [[could hear]] the smoke alarm, too.",
+            "tr": {
+              "my": "မီးခိုးသတိပေးသံလည်း ကြားနေရတယ်။",
+              "es": "También oía la alarma de humo.",
+              "hi": "स्मोक अलार्म की आवाज़ भी आ रही थी।",
+              "vi": "Em còn nghe cả chuông báo khói."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "That's how I know dinner is ready.",
+            "tr": {
+              "my": "အဲဒါကြောင့် ညစာ အဆင်သင့် ဖြစ်ပြီဆိုတာ သိတာ။",
+              "es": "Así sé que la cena está lista.",
+              "hi": "उसी से तो पता चलता है कि खाना तैयार है।",
+              "vi": "Nhờ vậy anh mới biết đồ ăn chín rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I [[couldn't see]] the kitchen!",
+            "tr": {
+              "my": "မီးဖိုချောင်ကို မမြင်ရဘူး။",
+              "es": "¡No veía la cocina!",
+              "hi": "मुझे रसोई दिख ही नहीं रही थी!",
+              "vi": "Em không thấy cái bếp đâu luôn!"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "But I [[was able to]] save the potatoes.",
+            "tr": {
+              "my": "ဒါပေမဲ့ အာလူးတွေကိုတော့ ကယ်နိုင်ခဲ့တယ်။",
+              "es": "Pero pude salvar las papas.",
+              "hi": "लेकिन आलू मैं बचा पाया।",
+              "vi": "Nhưng anh cứu được nồi khoai."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − My grandfather could speak five languages. / I can speak one. ဘယ်ဟာက အခု၊ ဘယ်ဟာက အတိတ်လဲ။",
+          "en": "Scene 1: My grandfather could speak five languages. / I can speak one. Which is now, and which is the past?",
+          "es": "Escena 1: My grandfather could speak five languages. / I can speak one. ¿Cuál es ahora y cuál es pasado?",
+          "hi": "दृश्य 1: My grandfather could speak five languages. / I can speak one. कौन-सा अभी है और कौन-सा अतीत?",
+          "vi": "Cảnh 1: My grandfather could speak five languages. / I can speak one. Câu nào là bây giờ, câu nào là quá khứ?"
+        },
+        "a": {
+          "my": "[[can]] = အခု။ [[could]] = အတိတ် − နှစ်ပေါင်းများစွာ ရှိခဲ့သော စွမ်းရည်။",
+          "en": "[[can]] = now. [[could]] = in the past, an ability he had for years.",
+          "es": "[[can]] = ahora. [[could]] = pasado, una habilidad que tuvo durante años.",
+          "hi": "[[can]] = अभी। [[could]] = अतीत, बरसों तक रही क्षमता।",
+          "vi": "[[can]] = bây giờ. [[could]] = quá khứ, khả năng ông ấy có trong nhiều năm."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ နှင့် ၂ − I've never been able to ... / He might be able to come. can ဘာလို့ မသုံးတာလဲ။",
+          "en": "Scene 1 and 2: I've never been able to ... / He might be able to come. Why not can?",
+          "es": "Escenas 1 y 2: I've never been able to ... / He might be able to come. ¿Por qué no can?",
+          "hi": "दृश्य 1 और 2: I've never been able to ... / He might be able to come. can क्यों नहीं?",
+          "vi": "Cảnh 1 và 2: I've never been able to ... / He might be able to come. Sao không dùng can?"
+        },
+        "a": {
+          "my": "can တွင် [[ပုံစံ နှစ်မျိုးသာ]] ရှိသည် − can နှင့် could။ have, might, will, must, to ... နောက်တွင် [[be able to]] ကို သုံးရသည်။",
+          "en": "can has only [[two forms]]: can and could. After have, might, will, must, to ... you need [[be able to]].",
+          "es": "can tiene solo [[dos formas]]: can y could. Después de have, might, will, must, to ... necesitas [[be able to]].",
+          "hi": "can के सिर्फ़ [[दो रूप]] हैं: can और could. have, might, will, must, to ... के बाद [[be able to]] चाहिए।",
+          "vi": "can chỉ có [[hai dạng]]: can và could. Sau have, might, will, must, to ... phải dùng [[be able to]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − I managed to open the window. / I was able to get in. I could open ဘာလို့ မဟုတ်တာလဲ။",
+          "en": "Scene 3: I managed to open the window. / I was able to get in. Why not I could open?",
+          "es": "Escena 3: I managed to open the window. / I was able to get in. ¿Por qué no I could open?",
+          "hi": "दृश्य 3: I managed to open the window. / I was able to get in. I could open क्यों नहीं?",
+          "vi": "Cảnh 3: I managed to open the window. / I was able to get in. Sao không nói I could open?"
+        },
+        "a": {
+          "my": "[[အဲဒီညက တစ်ကြိမ် အောင်မြင်ခဲ့တာ]]။ တစ်ကြိမ်တည်း အောင်မြင်မှုအတွက် [[was able to]] (သို့) [[managed to]]၊ could မဟုတ်။ [[couldn't find]] ကတော့ ရသည်။",
+          "en": "It is [[one success, that night]]. For one success in one situation: [[was able to]] or [[managed to]], not could. But [[couldn't find]] is fine.",
+          "es": "Es [[un logro, esa noche]]. Para un logro en una situación: [[was able to]] o [[managed to]], no could. Pero [[couldn't find]] está bien.",
+          "hi": "यह [[उस रात की एक कामयाबी]] है। एक मौक़े की कामयाबी के लिए [[was able to]] या [[managed to]], could नहीं। पर [[couldn't find]] ठीक है।",
+          "vi": "Đây là [[một lần làm được, đêm đó]]. Một lần làm được trong một tình huống: [[was able to]] hoặc [[managed to]], không dùng could. Nhưng [[couldn't find]] thì được."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − I could smell smoke. / I could hear the smoke alarm. ဒါလည်း တစ်ကြိမ်တည်းပဲ။ could ဘာလို့ ရတာလဲ။",
+          "en": "Scene 4: I could smell smoke. / I could hear the smoke alarm. This is one situation too. Why could?",
+          "es": "Escena 4: I could smell smoke. / I could hear the smoke alarm. También es una sola vez. ¿Por qué could?",
+          "hi": "दृश्य 4: I could smell smoke. / I could hear the smoke alarm. यह भी एक ही मौक़ा है। could क्यों?",
+          "vi": "Cảnh 4: I could smell smoke. / I could hear the smoke alarm. Đây cũng là một lần thôi. Sao lại dùng could?"
+        },
+        "a": {
+          "my": "[[see, hear, smell, taste, feel, remember, understand]] နှင့်ဆိုလျှင် အတိတ်တွင် could ကို ပုံမှန် သုံးသည်။",
+          "en": "With [[see, hear, smell, taste, feel, remember, understand]], could is normal in the past.",
+          "es": "Con [[see, hear, smell, taste, feel, remember, understand]], could es lo normal en pasado.",
+          "hi": "[[see, hear, smell, taste, feel, remember, understand]] के साथ अतीत में could सामान्य है।",
+          "vi": "Với [[see, hear, smell, taste, feel, remember, understand]], dùng could trong quá khứ là bình thường."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "can = စွမ်းရည် ရှိသည်၊ ဖြစ်နိုင်သည်၊ ခွင့်ပြုသည် − I [[can swim]]. You [[can use]] my pen. အငြင်း − can't (cannot)။",
+          "can တွင် can နှင့် could ပုံစံ နှစ်မျိုးသာ ရှိသည်။ ကျန်ပုံစံများအတွက် (be) able to − I haven't [[been able to]] sleep. He [[might be able to]] come. You'll [[be able to]] drive soon.",
+          "could = အတိတ်က ယေဘုယျ စွမ်းရည် − My grandfather [[could speak]] five languages.",
+          "see, hear, smell, taste, feel, remember, understand နှင့် could − I [[could smell]] smoke.",
+          "အခြေအနေ တစ်ခုတွင် တစ်ကြိမ် အောင်မြင်ခဲ့လျှင် [[was able to]] (သို့) [[managed to]]၊ could မဟုတ် − Everybody [[was able to]] escape.",
+          "couldn't ကိုတော့ အခြေအနေတိုင်းတွင် သုံးနိုင်သည် − I looked everywhere, but I [[couldn't find]] him.",
+          "မြန်မာလို 'နိုင်' တစ်လုံးတည်းက အကုန် ပါသည်။ အင်္ဂလိပ်လို ခွဲရသည် − ယေဘုယျ စွမ်းရည် = could၊ တစ်ကြိမ် အောင်မြင်မှု = was able to / managed to။ can + to မပါ − I can [[swim]]။"
+        ],
+        "en": [
+          "can = you have the ability, it is possible, or it is allowed: I [[can swim]]. You [[can use]] my pen. Negative: can't (cannot).",
+          "can has only two forms, can and could. For other forms use (be) able to: I haven't [[been able to]] sleep. He [[might be able to]] come. You'll [[be able to]] drive soon.",
+          "could = an ability in the past, in general: My grandfather [[could speak]] five languages.",
+          "could with see, hear, smell, taste, feel, remember, understand: I [[could smell]] smoke.",
+          "One success in one situation: [[was able to]] or [[managed to]], not could. Everybody [[was able to]] escape. I [[managed to]] find him.",
+          "couldn't is fine for everything: My grandfather [[couldn't swim]]. I looked everywhere, but I [[couldn't find]] him.",
+          "can + verb with no to: I can [[swim]] (not can to swim). manage + to: I managed [[to open]] it."
+        ],
+        "es": [
+          "can = tienes la habilidad, es posible, o está permitido: I [[can swim]]. You [[can use]] my pen. Negativo: can't (cannot).",
+          "can solo tiene dos formas, can y could. Para las demás, (be) able to: I haven't [[been able to]] sleep. He [[might be able to]] come. You'll [[be able to]] drive soon.",
+          "could = habilidad en el pasado, en general: My grandfather [[could speak]] five languages.",
+          "could con see, hear, smell, taste, feel, remember, understand: I [[could smell]] smoke.",
+          "Un logro en una situación: [[was able to]] o [[managed to]], no could. Everybody [[was able to]] escape. I [[managed to]] find him.",
+          "couldn't sirve para todo: My grandfather [[couldn't swim]]. I looked everywhere, but I [[couldn't find]] him.",
+          "Como en español: 'podía' (en general) = could; 'pudo, logró' (esa vez) = was able to / managed to. Y can sin to: I can [[swim]]."
+        ],
+        "hi": [
+          "can = क्षमता है, संभव है, या अनुमति है: I [[can swim]]. You [[can use]] my pen. नकारात्मक: can't (cannot).",
+          "can के दो ही रूप हैं, can और could. बाकी रूपों के लिए (be) able to: I haven't [[been able to]] sleep. He [[might be able to]] come. You'll [[be able to]] drive soon.",
+          "could = अतीत की आम क्षमता: My grandfather [[could speak]] five languages.",
+          "see, hear, smell, taste, feel, remember, understand के साथ could: I [[could smell]] smoke.",
+          "किसी एक मौक़े पर एक कामयाबी: [[was able to]] या [[managed to]], could नहीं। Everybody [[was able to]] escape. I [[managed to]] find him.",
+          "couldn't हर हाल में ठीक है: My grandfather [[couldn't swim]]. I looked everywhere, but I [[couldn't find]] him.",
+          "हिंदी में 'सकता था' = could (आम तौर पर); 'कर पाया' = was able to / managed to (उस बार)। और can के बाद to नहीं: I can [[swim]]."
+        ],
+        "vi": [
+          "can = có khả năng, có thể xảy ra, hoặc được phép: I [[can swim]]. You [[can use]] my pen. Phủ định: can't (cannot).",
+          "can chỉ có hai dạng, can và could. Các dạng khác dùng (be) able to: I haven't [[been able to]] sleep. He [[might be able to]] come. You'll [[be able to]] drive soon.",
+          "could = khả năng nói chung trong quá khứ: My grandfather [[could speak]] five languages.",
+          "could với see, hear, smell, taste, feel, remember, understand: I [[could smell]] smoke.",
+          "Một lần làm được trong một tình huống: [[was able to]] hoặc [[managed to]], không dùng could. Everybody [[was able to]] escape. I [[managed to]] find him.",
+          "couldn't thì dùng được mọi lúc: My grandfather [[couldn't swim]]. I looked everywhere, but I [[couldn't find]] him.",
+          "Tiếng Việt chỉ nói 'được'. Tiếng Anh phân biệt: khả năng chung = could; một lần làm được = was able to / managed to. Sau can không có to: I can [[swim]]."
+        ]
+      },
+      "tables": [
+        {
+          "title": "can · (be) able to",
+          "rows": [
+            [
+              "I [[can't sleep]].",
+              "I haven't [[been able to]] sleep recently."
+            ],
+            [
+              "Tom [[can come]] tomorrow.",
+              "Tom [[might be able to]] come tomorrow."
+            ],
+            [
+              "Maria [[can speak]] French.",
+              "You must [[be able to]] speak French for this job."
+            ]
+          ]
+        },
+        {
+          "title": "could (in general) · was able to, managed to (that one time)",
+          "rows": [
+            [
+              "Jack [[could beat]] anybody at tennis.",
+              "Yesterday Jack [[managed to beat]] Andy."
+            ],
+            [
+              "He [[could swim]] very well.",
+              "The boat sank, but he [[was able to]] swim to the beach."
+            ],
+            [
+              "We [[could]] do what we wanted.",
+              "The fire spread, but everybody [[was able to]] escape."
+            ]
+          ]
+        },
+        {
+          "title": "couldn't: always fine",
+          "rows": [
+            [
+              "My grandfather [[couldn't swim]].",
+              "I looked everywhere, but I [[couldn't find]] my keys."
+            ],
+            [
+              "I [[couldn't hear]] very well.",
+              "Andy played well, but he [[couldn't beat]] Jack."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I will can come tomorrow.",
+        "right": "I [[will be able to]] come tomorrow.",
+        "note": {
+          "my": "will can မရှိ − will be able to။",
+          "en": "No will can: use will be able to.",
+          "es": "No existe will can: will be able to.",
+          "hi": "will can नहीं होता: will be able to.",
+          "vi": "Không có will can: dùng will be able to."
+        }
+      },
+      {
+        "wrong": "I haven't could sleep.",
+        "right": "I haven't [[been able to]] sleep.",
+        "note": {
+          "my": "have နောက်တွင် been able to။",
+          "en": "After have: been able to.",
+          "es": "Después de have: been able to.",
+          "hi": "have के बाद: been able to.",
+          "vi": "Sau have: been able to."
+        }
+      },
+      {
+        "wrong": "He might can help you.",
+        "right": "He [[might be able to]] help you.",
+        "note": {
+          "my": "might နောက်တွင် be able to။",
+          "en": "After might: be able to.",
+          "es": "Después de might: be able to.",
+          "hi": "might के बाद: be able to.",
+          "vi": "Sau might: be able to."
+        }
+      },
+      {
+        "wrong": "The fire spread quickly, but everybody could escape.",
+        "right": "The fire spread quickly, but everybody [[was able to]] escape.",
+        "note": {
+          "my": "တစ်ကြိမ် အောင်မြင်မှု − was able to (သို့) managed to။",
+          "en": "One success in one situation: was able to or managed to.",
+          "es": "Un logro en una situación: was able to o managed to.",
+          "hi": "एक मौक़े की कामयाबी: was able to या managed to.",
+          "vi": "Một lần làm được: was able to hoặc managed to."
+        }
+      },
+      {
+        "wrong": "Yesterday I could finish the report.",
+        "right": "Yesterday I [[managed to finish]] the report.",
+        "note": {
+          "my": "မနေ့က တစ်ကြိမ် အောင်မြင်မှု − managed to (သို့) was able to။",
+          "en": "One success, yesterday: managed to or was able to.",
+          "es": "Un logro, ayer: managed to o was able to.",
+          "hi": "कल की एक कामयाबी: managed to या was able to.",
+          "vi": "Một lần làm được, hôm qua: managed to hoặc was able to."
+        }
+      },
+      {
+        "wrong": "She can to speak French.",
+        "right": "She can [[speak]] French.",
+        "note": {
+          "my": "can + ကြိယာ၊ to မပါ။",
+          "en": "can + verb, no to.",
+          "es": "can + verbo, sin to.",
+          "hi": "can + क्रिया, to नहीं।",
+          "vi": "can + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "I managed open the window.",
+        "right": "I managed [[to open]] the window.",
+        "note": {
+          "my": "manage + to + ကြိယာ။",
+          "en": "manage + to + verb.",
+          "es": "manage + to + verbo.",
+          "hi": "manage + to + क्रिया।",
+          "vi": "manage + to + động từ."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "ယေဘုယျ စွမ်းရည်လား၊ အဲဒီတစ်ကြိမ် အောင်မြင်တာလား",
+          "en": "In general, or one success that time?",
+          "es": "¿En general, o un logro esa vez?",
+          "hi": "आम तौर पर, या उस बार की कामयाबी?",
+          "vi": "Nói chung, hay một lần làm được?"
+        },
+        "labels": ["could", "was able to"],
+        "items": [
+          {
+            "s": "My grandfather ___ speak five languages.",
+            "answer": 0
+          },
+          {
+            "s": "The fire spread, but everybody ___ escape.",
+            "answer": 1
+          },
+          {
+            "s": "When I was young, I ___ run very fast.",
+            "answer": 0
+          },
+          {
+            "s": "It was hard, but I ___ finish the marathon.",
+            "answer": 1
+          },
+          {
+            "s": "She ___ play the piano very well.",
+            "answer": 0
+          },
+          {
+            "s": "The thief ___ get away before the police came.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Gary has travelled a lot. He ___ speak five languages.",
+            "options": ["can", "is able", "could to"],
+            "answer": 0
+          },
+          {
+            "s": "I haven't ___ sleep very well recently.",
+            "options": ["could", "been able to", "can"],
+            "answer": 1
+          },
+          {
+            "s": "Ask Kate. She might ___ help you.",
+            "options": ["can", "be able to", "could"],
+            "answer": 1
+          },
+          {
+            "s": "I looked everywhere, but I ___ find the book.",
+            "options": ["couldn't", "wasn't able", "can't to"],
+            "answer": 0
+          },
+          {
+            "s": "They didn't want to come, but we ___ persuade them.",
+            "options": ["could", "managed to", "can"],
+            "answer": 1
+          },
+          {
+            "s": "The walls were thin. I ___ hear people talking next door.",
+            "options": ["could", "managed to", "was able"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "can, could, couldn't (သို့) be able to ပုံစံ တစ်ခု ရိုက်ပါ",
+          "en": "Type can, could, couldn't, or a form of be able to",
+          "es": "Escribe can, could, couldn't o una forma de be able to",
+          "hi": "can, could, couldn't या be able to का कोई रूप लिखें",
+          "vi": "Gõ can, could, couldn't hoặc một dạng của be able to"
+        },
+        "items": [
+          {
+            "s": "Nicole ___ drive, but she doesn't have a car.",
+            "answers": ["can"]
+          },
+          {
+            "s": "I used to ___ stand on my head, but I can't do it any more.",
+            "answers": ["be able to"]
+          },
+          {
+            "s": "I can't understand Mark. I've never ___ understand him.",
+            "answers": ["been able to"]
+          },
+          {
+            "s": "I'm afraid I ___ come to your party next week. I'm away.",
+            "answers": ["can't", "cannot", "can not"]
+          },
+          {
+            "s": "A girl fell into the river, but some people ___ pull her out.",
+            "answers": ["were able to", "managed to"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I will can help you tomorrow.",
+            "answers": [
+              "I will be able to help you tomorrow.",
+              "I'll be able to help you tomorrow."
+            ]
+          },
+          {
+            "s": "She can to swim.",
+            "answers": ["She can swim."]
+          },
+          {
+            "s": "I haven't could find a job.",
+            "answers": [
+              "I haven't been able to find a job.",
+              "I have not been able to find a job."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I can come",
+            "options": ["I can come", "I can't come"],
+            "answer": 0
+          },
+          {
+            "say": "I can't come",
+            "options": ["I can come", "I can't come"],
+            "answer": 1
+          },
+          {
+            "say": "she could swim",
+            "options": ["she could swim", "she couldn't swim"],
+            "answer": 0
+          },
+          {
+            "say": "we were able to",
+            "options": ["we were able to", "we weren't able to"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "My grandfather [[could speak]] five languages.",
+      "I've never [[been able to]] remember the words.",
+      "I looked everywhere, but I [[couldn't find]] them.",
+      "I [[managed to]] open the kitchen window."
+    ],
+    "quiz": [
+      {
+        "s": "I ___ swim when I was five.",
+        "options": ["could", "can", "was able"],
+        "answer": 0
+      },
+      {
+        "s": "I'm sorry, I ___ come to your party on Friday.",
+        "options": ["can't", "couldn't to", "not able"],
+        "answer": 0
+      },
+      {
+        "s": "He might ___ come on Sunday.",
+        "options": ["can", "be able to", "could to"],
+        "answer": 1
+      },
+      {
+        "s": "I haven't ___ sleep this week.",
+        "options": ["could", "can", "been able to"],
+        "answer": 2
+      },
+      {
+        "s": "The fire spread quickly, but everybody ___ escape.",
+        "options": ["could", "was able to", "can"],
+        "answer": 1
+      },
+      {
+        "s": "I couldn't find my keys, but I ___ open the window.",
+        "options": ["managed to", "could", "can"],
+        "answer": 0
+      },
+      {
+        "s": "When I walked into the room, I ___ smell gas.",
+        "options": ["could", "managed to", "can"],
+        "answer": 0
+      },
+      {
+        "s": "Applicants must ___ speak two languages.",
+        "options": ["can", "be able to", "could"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "My grandfather could speak five languages.",
+    "Five! I can speak one. Almost.",
+    "You can learn another one.",
+    "I've tried. I've never been able to remember the words.",
+    "You can remember every football score since 1990.",
+    "Football scores aren't words. They're important.",
+    "Ben can't come to the party on Saturday.",
+    "Why not?",
+    "He's working. But he might be able to come on Sunday.",
+    "The party is on Saturday.",
+    "I know. He can eat the cake on Sunday.",
+    "There won't be any cake on Sunday. You'll be at the party.",
+    "Did you find your keys?",
+    "I looked everywhere, but I couldn't find them.",
+    "So how did you get into the house?",
+    "I managed to open the kitchen window.",
+    "The kitchen window is very small.",
+    "I know. I was able to get in. Half of me, anyway.",
+    "When I came home, I could smell smoke.",
+    "That was dinner.",
+    "I could hear the smoke alarm, too.",
+    "That's how I know dinner is ready.",
+    "I couldn't see the kitchen!",
+    "But I was able to save the potatoes.",
+    "I can come",
+    "I can't come",
+    "she could swim",
+    "we were able to",
+    "I've never been able to remember the words.",
+    "I looked everywhere, but I couldn't find them.",
+    "I managed to open the kitchen window."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

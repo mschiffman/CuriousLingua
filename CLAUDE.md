@@ -58,7 +58,7 @@ A speaking lesson is `<letter><number>_<scene>.json`: `f013_disbelief.json`, `e0
 
 ## Emma and Lucas
 
-The speaking conversations are scenes between a couple, Emma and Lucas (Emi and Riku in Japanese): at home, teasing each other over a small everyday mishap, dry, each scene ending on a punchline. Each language gets its own conversation; the humor is rewritten for the culture, not translated. Write the `.md` script first, in the plain form of the scripts beside the lessons (a title, `## ` scene headings, the spoken lines and nothing else), then the lesson file. For their voices, copy the `"voice"` line from an existing speaking lesson of the same course.
+The speaking conversations are scenes between a couple, Emma and Lucas (Emi and Riku in Japanese): at home, teasing each other over a small everyday mishap, dry, each scene ending on a punchline. Each language gets its own conversation; the humor is rewritten for the culture, not translated. In French they talk as people do at home: `on`, not `nous`, and no `ne` (`Je sais pas`); the lesson says, in a note or in its rule, that `ne` is kept in writing and in formal situations. Write the `.md` script first, in the plain form of the scripts beside the lessons (a title, `## ` scene headings, the spoken lines and nothing else), then the lesson file. For their voices, copy the `"voice"` line from an existing speaking lesson of the same course.
 
 ## Checked and unchecked
 

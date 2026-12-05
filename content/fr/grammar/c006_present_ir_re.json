@@ -1,0 +1,607 @@
+{
+  "code": "C6",
+  "video": "https://youtube.com/shorts/b1mhy8f-sso",
+  "title": "Le présent : finir, partir, attendre, prendre",
+  "subtitle": "Je finis, nous finissons; je prends, ils prennent: verbs in -ir, -re and -oir with two or three stems",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 6,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas doesn't finish his vegetables, thinks with his eyes closed, and waits for the phone to stop ringing. It's Emma's mother. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c006_present_ir_re/",
+  "aud_ext": "mp3?v=2612050757",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c005_present_er", "fr/grammar/present"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Je finis, nous finissons; je prends, ils prennent: verbs in -ir, -re and -oir with two or three stems"
+    },
+    "scenes": [
+      {
+        "title": "Les légumes",
+        "image_note": "Dining table. Lucas's plate with the meat gone and all the green vegetables pushed neatly to one side; a large chocolate dessert waiting next to it; Emma pointing at the vegetables with her fork.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu [[finis]] pas tes légumes ?",
+            "tr": {
+              "en": "Aren't you finishing your vegetables?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non. Je [[grossis]].",
+            "tr": {
+              "en": "No. I'm putting on weight."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[grossis]] à cause des légumes ?",
+            "tr": {
+              "en": "You're putting on weight because of the vegetables?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On [[grossit]] tous après quarante ans.",
+            "tr": {
+              "en": "We all put on weight after forty."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Alors pourquoi tu [[choisis]] toujours un dessert ?",
+            "tr": {
+              "en": "Then why do you always choose a dessert?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[choisis]] pas. Les desserts me [[choisissent]].",
+            "tr": {
+              "en": "I don't choose. The desserts choose me."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Dimanche matin",
+        "image_note": "Bedroom, Sunday morning. Emma dressed, coat on, car keys in hand, standing at the door; Lucas in bed with his eyes closed and one finger raised, like a man deep in thought.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas ! Tu [[dors]] encore ? On [[part]] dans dix minutes.",
+            "tr": {
+              "en": "Lucas! Are you still asleep? We're leaving in ten minutes."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[dors]] pas. Je [[réfléchis]].",
+            "tr": {
+              "en": "I'm not asleep. I'm thinking."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[réfléchis]] les yeux fermés ?",
+            "tr": {
+              "en": "You think with your eyes closed?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Les grands penseurs [[réfléchissent]] comme ça.",
+            "tr": {
+              "en": "Yes. Great thinkers think like this."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Bon. Moi, je [[pars]]. Tu [[sors]] du lit ou pas ?",
+            "tr": {
+              "en": "Right. I'm leaving. Are you getting out of bed or not?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[sors]]. Lentement. Je [[réfléchis]] encore un peu.",
+            "tr": {
+              "en": "I'm getting out. Slowly. I'm thinking a little longer."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le téléphone",
+        "image_note": "Living room. A phone ringing on the coffee table, its screen showing 'Belle-maman'; Lucas on the sofa watching it calmly with his arms crossed; Emma coming in from the kitchen.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ton téléphone sonne. Tu [[entends]] pas ?",
+            "tr": {
+              "en": "Your phone's ringing. Can't you hear it?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Si, j'[[entends]].",
+            "tr": {
+              "en": "Yes, I can hear it."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et tu [[réponds]] pas ?",
+            "tr": {
+              "en": "And you're not answering?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[attends]].",
+            "tr": {
+              "en": "I'm waiting."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[attends]] quoi ?",
+            "tr": {
+              "en": "Waiting for what?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "La fin de la sonnerie. C'est ta mère.",
+            "tr": {
+              "en": "For it to stop ringing. It's your mother."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Au café",
+        "image_note": "Café terrace. Emma, Lucas and Emma's two parents at a small round table; the parents with a teapot between them; Lucas with a coffee and a whole cake of his own, one arm curled around the plate.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Mes parents [[prennent]] un thé. Et toi, qu'est-ce que tu [[prends]] ?",
+            "tr": {
+              "en": "My parents are having tea. What about you, what are you having?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[prends]] un café et un gâteau.",
+            "tr": {
+              "en": "I'm having a coffee and a cake."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On [[prend]] un gâteau pour quatre ?",
+            "tr": {
+              "en": "Shall we get one cake for four?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non. Vous [[prenez]] un gâteau pour trois. Moi, je [[prends]] le mien.",
+            "tr": {
+              "en": "No. You get one cake for three. I'm having my own."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ils [[boivent]] pas de café le soir. Toi, tu [[bois]] trop de café.",
+            "tr": {
+              "en": "They don't drink coffee in the evening. You drink too much coffee."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[bois]] du café, ils [[boivent]] du thé, et personne touche à mon gâteau. Tout va bien.",
+            "tr": {
+              "en": "I drink coffee, they drink tea, and nobody touches my cake. All is well."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: je choisis, on grossit, but les desserts me choisissent. What is added in the plural?"
+        },
+        "a": {
+          "en": "[[-iss-]]. Verbs like finir have two stems: fini- in the singular, finiss- in the plural."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: je pars, on part, je sors, je dors. The verbs are partir, sortir, dormir. What is missing?"
+        },
+        "a": {
+          "en": "The [[last consonant]] of the stem: part- becomes par-, dorm- becomes dor-. It comes back in the plural: ils partent, ils dorment. No -iss- here: partir is not like finir."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: j'entends, tu réponds, j'attends. What do you write after the d?"
+        },
+        "a": {
+          "en": "[[-s]] for je and tu, and [[nothing]] for il: il attend, il répond. The d is silent in all three."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: je prends, vous prenez, mes parents prennent. Je bois, ils boivent. How many stems?"
+        },
+        "a": {
+          "en": "[[Three]]: prend- / pren- / prenn-, and boi- / buv- / boiv-. The singular, nous and vous, and ils each have their own."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Verbs like finir: fini- in the singular, finiss- in the plural. Je fin[[is]], tu fin[[is]], il fin[[it]], nous fin[[issons]], vous fin[[issez]], ils fin[[issent]]. Also choisir, réfléchir, réussir, grossir, grandir.",
+          "Verbs like partir lose the last consonant of the stem in the singular: je [[pars]], tu [[pars]], il [[part]], but nous [[partons]], vous [[partez]], ils [[partent]]. Also sortir, dormir (je dors), sentir, servir.",
+          "Verbs in -dre like attendre: j'attend[[s]], tu attend[[s]], il attend (no ending), nous attendons, vous attendez, ils attendent. Also entendre, répondre, vendre, perdre, descendre.",
+          "Some stems get longer in the plural: écrire → j'écris, nous écri[[v]]ons; lire → je lis, nous li[[s]]ons; mettre → je mets, nous me[[tt]]ons.",
+          "Three stems: prendre → je [[prends]], nous [[prenons]], ils [[prennent]]; boire → je [[bois]], nous [[buvons]], ils [[boivent]]; venir → je [[viens]], nous [[venons]], ils [[viennent]].",
+          "The written endings are almost always -s, -s, -t (or -d), -ons, -ez, -ent. The three singular forms sound the same: the final s, t and d are silent.",
+          "Good news for your ear: with these verbs you can hear the plural. Il part / ils par[[t]]ent, il finit / ils fini[[ss]]ent, il prend / ils pre[[nn]]ent. With -er verbs you can't.",
+          "The scenes are everyday speech: [[on]] instead of nous, and no [[ne]] (Je dors pas). In writing and in formal situations, keep ne: Je [[ne]] dors [[pas]]."
+        ]
+      },
+      "tables": [
+        {
+          "title": "finir · partir",
+          "rows": [
+            ["je fin[[is]]", "je [[pars]]"],
+            ["tu fin[[is]]", "tu [[pars]]"],
+            ["il fin[[it]]", "il [[part]]"],
+            ["nous fin[[issons]]", "nous [[partons]]"],
+            ["vous fin[[issez]]", "vous [[partez]]"],
+            ["ils fin[[issent]]", "ils [[partent]]"]
+          ]
+        },
+        {
+          "title": "attendre · prendre · boire",
+          "rows": [
+            ["j'attend[[s]]", "je [[prends]] · je [[bois]]"],
+            ["il attend", "il [[prend]] · il [[boit]]"],
+            ["nous attendons", "nous [[prenons]] · nous [[buvons]]"],
+            ["ils attendent", "ils [[prennent]] · ils [[boivent]]"]
+          ]
+        },
+        {
+          "title": "Like these",
+          "rows": [
+            ["finir", "choisir · réfléchir · réussir · grossir · grandir"],
+            ["partir", "sortir · dormir · sentir · servir"],
+            ["attendre", "entendre · répondre · vendre · perdre · descendre"],
+            ["prendre", "apprendre · comprendre"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Nous finons à six heures.",
+        "right": "Nous [[finissons]] à six heures.",
+        "note": {
+          "en": "Verbs like finir take -iss- in the plural."
+        }
+      },
+      {
+        "wrong": "Vous partissez demain ?",
+        "right": "Vous [[partez]] demain ?",
+        "note": {
+          "en": "Partir is not like finir: no -iss-."
+        }
+      },
+      {
+        "wrong": "Je dormis bien.",
+        "right": "Je [[dors]] bien.",
+        "note": {
+          "en": "Singular: drop the m, add -s."
+        }
+      },
+      {
+        "wrong": "Je sorts ce soir.",
+        "right": "Je [[sors]] ce soir.",
+        "note": {
+          "en": "The t of sortir disappears in the singular: je sors, il sort."
+        }
+      },
+      {
+        "wrong": "Il attendt le bus.",
+        "right": "Il [[attend]] le bus.",
+        "note": {
+          "en": "Verbs in -dre: no t after the d."
+        }
+      },
+      {
+        "wrong": "Ils prendent le métro.",
+        "right": "Ils [[prennent]] le métro.",
+        "note": {
+          "en": "Prendre has three stems: prends, prenons, prennent."
+        }
+      },
+      {
+        "wrong": "Nous boivons du thé.",
+        "right": "Nous [[buvons]] du thé.",
+        "note": {
+          "en": "Boire: je bois, nous buvons, ils boivent."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "One person, or several?"
+        },
+        "labels": ["singulier", "pluriel"],
+        "items": [
+          {
+            "s": "il finit",
+            "answer": 0
+          },
+          {
+            "s": "ils finissent",
+            "answer": 1
+          },
+          {
+            "s": "elle part",
+            "answer": 0
+          },
+          {
+            "s": "elles partent",
+            "answer": 1
+          },
+          {
+            "s": "il prend",
+            "answer": 0
+          },
+          {
+            "s": "ils prennent",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je ___ mes légumes.",
+            "options": ["finis", "finit", "finissons"],
+            "answer": 0
+          },
+          {
+            "s": "Nous ___ dans dix minutes.",
+            "options": ["partez", "partons", "partent"],
+            "answer": 1
+          },
+          {
+            "s": "Tu n'___ pas le téléphone ?",
+            "options": ["entend", "entends", "entendez"],
+            "answer": 1
+          },
+          {
+            "s": "Ils ___ un thé.",
+            "options": ["prend", "prenons", "prennent"],
+            "answer": 2
+          },
+          {
+            "s": "Vous ___ un dessert ?",
+            "options": ["choisez", "choisis", "choisissez"],
+            "answer": 2
+          },
+          {
+            "s": "Elle ___ du café.",
+            "options": ["bois", "boit", "boivent"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the present"
+        },
+        "items": [
+          {
+            "s": "Les enfants ___ (dormir).",
+            "answers": ["dorment"]
+          },
+          {
+            "s": "Nous ___ (boire) de l'eau.",
+            "answers": ["buvons"]
+          },
+          {
+            "s": "Il ___ (attendre) le bus.",
+            "answers": ["attend"]
+          },
+          {
+            "s": "Vous ___ (écrire) un message ?",
+            "answers": ["écrivez"]
+          },
+          {
+            "s": "Elles ___ (réfléchir).",
+            "answers": ["réfléchissent"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je dormis bien.",
+            "answers": ["Je dors bien."]
+          },
+          {
+            "s": "Il attendt le bus.",
+            "answers": ["Il attend le bus."]
+          },
+          {
+            "s": "Nous finons à six heures.",
+            "answers": ["Nous finissons à six heures."]
+          },
+          {
+            "s": "Ils prendent un café.",
+            "answers": ["Ils prennent un café."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "ils partent",
+            "options": ["il part", "ils partent"],
+            "answer": 1
+          },
+          {
+            "say": "elle finit",
+            "options": ["elle finit", "elles finissent"],
+            "answer": 0
+          },
+          {
+            "say": "ils prennent",
+            "options": ["il prend", "ils prennent"],
+            "answer": 1
+          },
+          {
+            "say": "elle dort",
+            "options": ["elle dort", "elles dorment"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je [[dors]] pas. Je [[réfléchis]].",
+      "On [[part]] dans dix minutes.",
+      "Tu [[attends]] quoi ?",
+      "Qu'est-ce que tu [[prends]] ?"
+    ],
+    "quiz": [
+      {
+        "s": "Tu ___ ton assiette ?",
+        "options": ["finis", "finit", "finissez"],
+        "answer": 0
+      },
+      {
+        "s": "Les desserts me ___.",
+        "options": ["choisit", "choisissons", "choisissent"],
+        "answer": 2
+      },
+      {
+        "s": "Je ___ plus tard.",
+        "options": ["sort", "sors", "sortons"],
+        "answer": 1
+      },
+      {
+        "s": "Elle ___ au téléphone.",
+        "options": ["réponds", "répond", "répondent"],
+        "answer": 1
+      },
+      {
+        "s": "Mes parents ___ un thé.",
+        "options": ["prend", "prenez", "prennent"],
+        "answer": 2
+      },
+      {
+        "s": "Nous ___ du café.",
+        "options": ["boivons", "buvons", "boivent"],
+        "answer": 1
+      },
+      {
+        "s": "Vous ___ sans moi ?",
+        "options": ["partez", "partissez", "pars"],
+        "answer": 0
+      },
+      {
+        "s": "Ils ___ un message.",
+        "options": ["écrit", "écrient", "écrivent"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Tu finis pas tes légumes ?",
+    "Non. Je grossis.",
+    "Tu grossis à cause des légumes ?",
+    "On grossit tous après quarante ans.",
+    "Alors pourquoi tu choisis toujours un dessert ?",
+    "Je choisis pas. Les desserts me choisissent.",
+    "Lucas ! Tu dors encore ? On part dans dix minutes.",
+    "Je dors pas. Je réfléchis.",
+    "Tu réfléchis les yeux fermés ?",
+    "Oui. Les grands penseurs réfléchissent comme ça.",
+    "Bon. Moi, je pars. Tu sors du lit ou pas ?",
+    "Je sors. Lentement. Je réfléchis encore un peu.",
+    "Ton téléphone sonne. Tu entends pas ?",
+    "Si, j'entends.",
+    "Et tu réponds pas ?",
+    "J'attends.",
+    "Tu attends quoi ?",
+    "La fin de la sonnerie. C'est ta mère.",
+    "Mes parents prennent un thé. Et toi, qu'est-ce que tu prends ?",
+    "Je prends un café et un gâteau.",
+    "On prend un gâteau pour quatre ?",
+    "Non. Vous prenez un gâteau pour trois. Moi, je prends le mien.",
+    "Ils boivent pas de café le soir. Toi, tu bois trop de café.",
+    "Je bois du café, ils boivent du thé, et personne touche à mon gâteau. Tout va bien.",
+    "ils partent",
+    "elle finit",
+    "ils prennent",
+    "elle dort",
+    "Je dors pas. Je réfléchis.",
+    "On part dans dix minutes.",
+    "Qu'est-ce que tu prends ?"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
