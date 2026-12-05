@@ -93,6 +93,10 @@
   let lang = "my";
   function readLang() {
     lang = LANGS[0] || "my";
+    if (typeof PAGE_LANG !== "undefined" && LANGS.includes(PAGE_LANG)) {   // a page in one language (expression-flash.js)
+      lang = PAGE_LANG;
+      return;
+    }
     try {
       const saved = localStorage.getItem(KEY);
       if (LANGS.includes(saved)) lang = saved;

@@ -118,24 +118,53 @@ def one(path):
              speech=SPEECH.get(C["courses"][course]["lang"], "en-US"))
     base = C["media_base"].rstrip("/") + "/" + doc["aud_dir"].strip("/") + "/"
     seen = dict(doc, course=course, strand=strand, slug=name)   # the lesson as lib's title and description helpers expect it
-    title = lib.lesson_title(seen)
     picture = next((f"img/{strand}/{course}/{name}/1{ext}" for ext in (".jpg", ".webp", ".png") if os.path.exists(os.path.join(ROOT, "img", strand, course, name, "1" + ext))), None)
-    page = (open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
-            .replace("__TITLE__", html.escape(title))
-            .replace("__META__", lib.meta(f"{course}/{strand}/{name}.html", title, lib.lesson_brief(seen), picture, "article"))   # for search engines and link previews
-            .replace("__FONTS__", fonts(ch["langs"]))
-            .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
-            .replace("/*__KEYS__*/{}", json.dumps(keys))
-            .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": name + "_audio/", "base": base, "ext": doc.get("aud_ext", "mp3?v=pending"),
-                                                                                              "single": f"../single/{strand}__{name}.html",   # the Download button: the one-file copy made by 3_offline.bat
-                                                                                              "file": re.sub(r"[^A-Za-z0-9]+", "_", f"{code} {doc['title']}").strip("_") + ".html"}))
-            .replace("/*__IMG__*/{}", json.dumps(img)))
-    out = os.path.join(ROOT, course, strand, name + ".html")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
-    old = open(out, encoding="utf-8").read() if os.path.exists(out) else None
-    if page != old:
-        open(out, "w", encoding="utf-8", newline="\n").write(page)
-    print(f"  {rel:<44} {len(page.encode('utf-8')) / 1024:5.0f} KB  {len(clips)} clips  {len(img)}/{len(ch['scenes'])} pictures" + ("" if page != old else "   (no change)"))
+    # One page per explanation language, so that a search in Vietnamese finds the chapter in Vietnamese: the chapter's own
+    # page in its first language, and <course>/grammar/<lang>/<slug>.html for each of the others (README, "Search engines
+    # and link previews"). They all name one another (hreflang, and the "Explanations in" links); online the language
+    # menu opens the page of the language chosen, offline it redraws the page as before.
+    langs = lib.explain_langs(seen)
+    own = f"{course}/{strand}/{name}.html"
+    pages = {k: own if i == 0 else lib.lang_url(seen, k) for i, k in enumerate(langs)}
+    template = open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
+    made, total = 0, 0
+    for k in langs or [None]:
+        prel = pages.get(k, own)
+        lang = k if k and k != langs[0] else None   # None: the chapter's own page, which opens in the visitor's last choice
+        up = "../" * (prel.count("/") - own.count("/"))   # a page in its language's folder sits one level down
+        top = "../" * prel.count("/")                      # from this page to the top of the site
+        title = lib.chapter_title(seen, lang)
+        meta = lib.meta(prel, title, lib.chapter_brief(seen, lang), picture, "article")   # for search engines and link previews
+        if pages and lib.address(prel):   # every page names all of them, itself included; x-default: the chapter's own page
+            meta += "".join(f'<link rel="alternate" hreflang="{x}" href="{html.escape(lib.address(pages[x]))}">\n' for x in langs)
+            meta += f'<link rel="alternate" hreflang="x-default" href="{html.escape(lib.address(own))}">\n'
+        here = ' aria-current="page"'
+        links = ("<span>Explanations in</span>" + "".join(
+            f'<a href="{top}{pages[x]}" hreflang="{x}"{here if pages[x] == prel else ""}>{html.escape(lib.LANG_NAMES.get(x, x))}</a>'
+            for x in langs)) if pages else ""
+        page = (template
+                .replace('href="../../assets/img/favicon.png"', f'href="{up}../../assets/img/favicon.png"')
+                .replace('<a class="back" href="index.html"', f'<a class="back" href="{up}index.html"')
+                .replace("__TITLE__", html.escape(title))
+                .replace("__META__", meta)
+                .replace("__LANGS__", links)
+                .replace("__FONTS__", fonts(ch["langs"]))
+                .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
+                .replace("/*__KEYS__*/{}", json.dumps(keys))
+                .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": up + name + "_audio/", "base": base, "ext": doc.get("aud_ext", "mp3?v=pending"),
+                                                                                                  "single": f"{up}../single/{strand}__{name}.html",   # the Download button: the one-file copy made by 3_offline.bat
+                                                                                                  "file": re.sub(r"[^A-Za-z0-9]+", "_", f"{code} {doc['title']}").strip("_") + ".html"}))
+                .replace("/*__IMG__*/{}", json.dumps(img))
+                .replace("/*__PAGE__*/null", json.dumps({"lang": lang, "pages": {x: top + pages[x] for x in langs}}) if pages else "null"))
+        out = os.path.join(ROOT, *prel.split("/"))
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        old = open(out, encoding="utf-8").read() if os.path.exists(out) else None
+        if page != old:
+            open(out, "w", encoding="utf-8", newline="\n").write(page)
+            made += 1
+        total += len(page.encode("utf-8"))
+    more = f" + {len(langs) - 1} language pages" if langs else ""
+    print(f"  {rel:<44} {total / 1024 / max(1, len(langs)):5.0f} KB  {len(clips)} clips  {len(img)}/{len(ch['scenes'])} pictures{more}" + ("" if made else "   (no change)"))
     return True
 
 

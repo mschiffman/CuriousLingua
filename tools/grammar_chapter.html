@@ -82,6 +82,9 @@ input.good{border-color:var(--ok);background:var(--okbg)} input.wrong{border-col
 [hidden]{display:none!important}
 .dl{display:inline-flex;gap:6px;align-items:center;margin:0 2px 12px;padding:8px 14px;border-radius:10px;border:1px solid var(--acc);color:var(--acc);background:#fff;text-decoration:none;font-weight:600;font-size:15px}
 footer{text-align:center;color:var(--mut);font-size:13px;padding:8px}
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;color:var(--mut);font-size:13px;padding:0 8px 18px}
+.langs a{color:var(--acc)}.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+.langs:empty,body[data-offline] .langs{display:none}
 </style>
 </head>
 <body>
@@ -90,11 +93,13 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:8px}
 <span class="code" id="code"></span><h1 id="title"></h1><select id="lang" aria-label="Explanation language"></select></header>
 <main id="app"></main>
 <footer id="foot"></footer>
+<nav class="langs" aria-label="This page in other explanation languages">__LANGS__</nav>
 <script>
 const L = /*__DATA__*/null;
 const KEY = /*__KEYS__*/{};      // clip key -> clip number (NN.mp3)
 const CLIPS = /*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"};
 const IMG = /*__IMG__*/{};
+const PAGE = /*__PAGE__*/null;  // {lang, pages}: the chapter has one page per explanation language (tools/grammar_chapter.py). lang: this page's, null on the chapter's own page
 const LANGNAME = {my:"မြန်မာ",en:"English",es:"Español",vi:"Tiếng Việt",hi:"हिन्दी",fr:"Français"};
 const UI = {
  es:{yt:"Ver el video en YouTube",dl:"Descargar para usar sin internet",scenes:"Las escenas",play:"Reproducir",pause:"Pausa",all:"Mostrar todas las líneas",tr:"Mostrar traducción",tap:"Toca una línea para oírla otra vez.",
@@ -128,7 +133,8 @@ const UI = {
   speakhint:"နားထောင်ပြီး စာကြောင်းတိုင်းကို အသံထွက်ပြောပါ။ အဆုံးသံကို မဖြုတ်ပါနှင့်။",listen:"နားထောင်မည်",scene:"ဇာတ်ကွက်",image:"ပုံ ထည့်ရန်နေရာ",
   noaudio:"အသံဖိုင် မထည့်ရသေးပါ။ လောလောဆယ် ဖုန်း၏အသံကို သုံးထားသည်။"}
 };
-let LANG = (()=>{let q=new URLSearchParams(location.search).get("lang"),s=null;
+let LANG = (()=>{if(PAGE&&PAGE.lang&&L.langs.includes(PAGE.lang))return PAGE.lang;   // a page in one language opens in it
+  let q=new URLSearchParams(location.search).get("lang"),s=null;
   try{s=localStorage.getItem("cl_lang")}catch(e){}
   return [q,s,L.langs[0]].find(x=>x&&L.langs.includes(x))})();
 const u=k=>(UI[LANG]||UI.en)[k]||UI.en[k];
@@ -244,7 +250,9 @@ if(CLIPS.single&&location.protocol!="file:"&&!document.body.hasAttribute("data-o
   fetch(CLIPS.single,{method:"HEAD"}).then(r=>{if(r.ok){HASDL=true;document.querySelectorAll("a.dl").forEach(a=>a.hidden=false)}}).catch(()=>{});
 const sel=document.getElementById("lang");L.langs.forEach(c=>{const o=el("option",null,LANGNAME[c]||c);o.value=c;sel.append(o)});sel.value=LANG;sel.hidden=L.langs.length<2;   // one explanation language: no menu
 
-sel.onchange=()=>{LANG=sel.value;try{localStorage.setItem("cl_lang",LANG)}catch(e){}render()};
+sel.onchange=()=>{LANG=sel.value;try{localStorage.setItem("cl_lang",LANG)}catch(e){}
+  if(PAGE&&PAGE.pages&&PAGE.pages[LANG]&&location.protocol!="file:"&&!document.body.hasAttribute("data-offline")){location.href=PAGE.pages[LANG];return}   // online: that language's page; offline: redraw
+  render()};
 render();
 </script>
 </body>

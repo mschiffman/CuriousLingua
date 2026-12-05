@@ -45,6 +45,7 @@ Everything in this folder that is in git is public. Keys stay in the system envi
 | Grammar chapters (`g001_present_simple`: scenes, rule, practice, quiz, five explanation languages) | `README.md`, "Grammar chapters" |
 | Speaking lesson names, numbers, short addresses, old addresses | `README.md`, "Speaking lessons: numbers and short addresses" |
 | Search box, "Goes with this lesson", other languages | `README.md`, "What the numbers do on the pages" |
+| Page titles and descriptions for search engines (`seo_title`), one page per explanation language (expression pages and grammar chapters), sitemap dates | `README.md`, "Search engines and link previews"; the patterns are `EXPLAIN` and `CHAPTER` in `tools\lib.py` |
 | Printable transcripts (PDF) | `README.md`, "Transcripts" |
 | Courses, strands, level names | `site.json` |
 | Voices: which voice, which model, how loud | `assets\data\voices.json`; a dialogue's own speakers are in its `"voice"` line |
@@ -62,7 +63,7 @@ The speaking conversations are scenes between a couple, Emma and Lucas (Emi and 
 
 ## Checked and unchecked
 
-A lesson's `review` line says what nobody has checked yet. The Japanese and Korean lessons have not been checked by a native speaker. `4_check.bat` lists every lesson with a `review` line.
+A lesson's `review` line says what nobody has checked yet. The Japanese and Korean lessons have not been checked by a native speaker. Nor have the Burmese, Hindi and Vietnamese search-title patterns (`EXPLAIN` and `CHAPTER` in `tools\lib.py`) and the lessons' and grammar chapters' names in those languages (`"tr"`). `4_check.bat` lists every lesson with a `review` line.
 
 ## Not done yet
 

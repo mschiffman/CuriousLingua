@@ -847,6 +847,101 @@ def drive_download(link):
     return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else link
 
 
+def cards_url(L, lang):
+    """Where an expression page's copy in explanation language `lang` lives: eng/expressions/es/illnesses.html."""
+    return lib.lang_url(L, lang)
+
+
+def cards_link(X, lang):
+    """A neighbouring lesson as the page in explanation language `lang` links to it: its own page in that language
+    when it has one, else its page."""
+    return cards_url(X, lang) if lang and lang in lib.explain_langs(X)[1:] else X["url"]
+
+
+def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
+    """An expression page (type "cards"). `pages`: { explanation language: page } for a lesson with several
+    explanation languages ({} for one); `lang`: the language of this copy (None: the lesson's own page, whose
+    language the visitor's last choice may change). Each copy opens in its language (PAGE_LANG), has its own title and
+    description in it, and all the copies name one another for search engines (hreflang) and for visitors (the
+    "Explanations in" links). Online, the language menu goes to the copy of the language chosen (LANG_PAGES); in the
+    offline copy, which has one page, it redraws the cards."""
+    rel = pages[lang] if lang else L["url"]
+    r = up(rel)
+    course = C["courses"][L["course"]]
+    langs = lib.explain_langs(L)
+    tr = (L.get("tr") or {}).get(lang) or {} if lang else {}
+    title, sub = L.get("title", L["slug"]), L.get("subtitle", "")
+    if tr.get("title"):   # the lesson's name in this copy's language: under the title on an English page (whose title is
+        if course["lang"] == "en":   # the English being taught), as the title on the others (whose subtitle is the
+            sub = tr["title"]        # language being taught)
+        else:
+            title = tr["title"]
+    aud = L.get("aud_dir") or ""
+    aud = aud if aud.startswith("http") else C["media_base"] + aud
+    n = sum(len(c["cards"]) for c in L["categories"])
+    strand = C["strands"][L["strand"]][0]
+    link = 'style="color:rgba(255,255,255,.7)" class="hover:underline"'
+    mono = "font-family:'Space Mono',monospace"
+    goes = ""   # the lessons this page is paired with ("related")
+    if related:
+        goes = (f'<p class="mt-8 text-xs uppercase tracking-widest" style="color:rgba(255,255,255,.4);{mono}">Goes with</p>'
+                f'<p class="mt-3 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest" style="{mono}" data-nav>'
+                + "".join(f'<a {link} href="{r}{x["url"]}">{e(related_label(x))}</a>' for x in related) + "</p>")
+    names = ""   # the page in each explanation language, as plain links that search engines follow too
+    if pages:
+        here = 'aria-current="page" style="color:white"'
+        names = (f'<p class="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs uppercase tracking-widest" style="{mono}" data-nav>'
+                 f'<span style="color:rgba(255,255,255,.4)">Explanations in</span>'
+                 + "".join(f'<a {here if pages[k] == rel else link} href="{r}{pages[k]}" hreflang="{k}">{e(LANG_NAMES.get(k, k))}</a>' for k in langs)
+                 + "</p>")
+    prev_url, next_url = (cards_link(prev, lang) if prev else ""), (cards_link(nxt, lang) if nxt else "")
+    body = f'''{CARDS_BLOBS}
+<div class="relative z-10 flex flex-wrap items-center gap-2 px-6 pt-5 text-xs uppercase tracking-widest" style="font-family:'Space Mono',monospace;color:rgba(255,255,255,.4)" data-nav>
+<a {link} href="{r}index.html">{e(C["site_name"])}</a><span>/</span>
+<a {link} href="{r}{L["course"]}/index.html">{e(course["name"])}</a><span>/</span>
+<a {link} href="{r}{L["course"]}/{L["strand"]}/index.html">{e(strand)}</a>
+</div>
+<div class="relative z-10 w-full px-6 py-12">
+<div class="mb-14 text-center">
+<div class="mb-3 flex items-center justify-center gap-4"><span class="badge">{e(strand.upper())}</span><span class="badge">{lv(L.get("level")).upper()}</span></div>
+<h1 class="header-glow mb-2 text-5xl font-bold tracking-tight sm:text-7xl" style="font-family:'Playfair Display','Noto Sans Myanmar',serif;font-style:italic;color:white;letter-spacing:-.02em">{e(title)}</h1>
+<p class="mb-4 text-2xl" style="color:var(--cyan);opacity:.85;font-family:'Playfair Display','Noto Sans Myanmar',serif">{e(sub)}</p>
+<div class="header-line mx-auto w-64"></div>
+<p class="mt-4 text-sm uppercase tracking-widest" style="color:rgba(255,255,255,.4);font-family:'Roboto',sans-serif">Expression Flashcards</p>
+<div id="explain" class="mt-6"></div>
+</div>
+<div id="cards"></div>
+<div class="mt-14 text-center"><div class="header-line mx-auto mb-5 w-48"></div>
+<p class="text-xs uppercase tracking-widest" style="color:rgba(255,255,255,.25);font-family:'Space Mono',monospace"><span id="count">{n}</span> expressions &middot; {e(L.get("title", L["slug"]))}</p>
+<p class="mt-6 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest" style="font-family:'Space Mono',monospace" data-nav>
+{f'<a {link} href="{r}{prev_url}">&larr; {e(prev.get("title", ""))}</a>' if prev else ""}
+{f'<a {link} href="{r}{next_url}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""}
+{f'<a {link} data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>' if off_href else ""}</p>{names}{goes}
+</div></div>'''
+    data = f'const AUD_DIR={js(aud)};const AUD_EXT={js(L.get("aud_ext", "mp3?v=pending"))};const categories={js(L["categories"])};'
+    if langs:   # the explanation languages a visitor can choose (expression-flash.js)
+        data += f'const langs={js(langs)};const COURSE={js(L["course"])};const LANG_PAGES={js({k: r + pages[k] for k in langs})};'
+        if lang:
+            data += f'const PAGE_LANG={js(lang)};'
+    if L.get("quiz"):
+        data += f'const quiz={js(L["quiz"])};'
+    if L.get("quizTags"):
+        data += f'const quizTags={js(L["quizTags"])};'
+    tail = f'<script>{data}</script>\n<script src="{r}assets/js/expression-flash.js"></script>\n'
+    if L.get("quiz"):
+        tail += f'<script src="{r}assets/js/expression-quiz.js"></script>\n'
+    tail += f'<script src="{r}assets/js/site.js"></script>\n<script src="{r}assets/js/alpine.min.js"></script>'
+    head = f'<link rel="stylesheet" href="{r}assets/css/cards.css">\n<link rel="stylesheet" href="{r}assets/css/expression-quiz.css">\n'
+    if pages and lib.address(rel):   # each copy names all of them, itself included; x-default: the lesson's own page
+        head += "".join(f'<link rel="alternate" hreflang="{k}" href="{e(lib.address(pages[k]))}">\n' for k in langs)
+        head += f'<link rel="alternate" hreflang="x-default" href="{e(lib.address(L["url"]))}">\n'
+    return frame(rel, lib.cards_title(L, lang), body, L["course"], tail, cls="bg-grid relative min-h-screen", head=head,
+                 desc=lib.cards_brief(L, lang), image=lib.lesson_picture(L), kind="article")
+
+
+LANG_NAMES = lib.LANG_NAMES   # each explanation language in its own words
+
+
 def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     rel, r = L["url"], up(L["url"])
     related = L.get("_rel", ())   # the lessons this one names in "related", and the ones that name it
@@ -872,54 +967,12 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     if off_href:   # data-offline-copy: tools/offline.py takes the button out of the copy itself
         off = f'<a class="btn" data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>'
 
-    if L.get("type") == "cards":   # the expression-page design, kept as it was
-        aud = L.get("aud_dir") or ""
-        aud = aud if aud.startswith("http") else C["media_base"] + aud
-        n = sum(len(c["cards"]) for c in L["categories"])
-        strand = C["strands"][L["strand"]][0]
-        link = 'style="color:rgba(255,255,255,.7)" class="hover:underline"'
-        goes = ""   # the lessons this page is paired with ("related")
-        if related:
-            mono = "font-family:'Space Mono',monospace"
-            goes = (f'<p class="mt-8 text-xs uppercase tracking-widest" style="color:rgba(255,255,255,.4);{mono}">Goes with</p>'
-                    f'<p class="mt-3 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest" style="{mono}" data-nav>'
-                    + "".join(f'<a {link} href="{r}{x["url"]}">{e(related_label(x))}</a>' for x in related) + "</p>")
-        body = f'''{CARDS_BLOBS}
-<div class="relative z-10 flex flex-wrap items-center gap-2 px-6 pt-5 text-xs uppercase tracking-widest" style="font-family:'Space Mono',monospace;color:rgba(255,255,255,.4)" data-nav>
-<a {link} href="{r}index.html">{e(C["site_name"])}</a><span>/</span>
-<a {link} href="{r}{L["course"]}/index.html">{e(course["name"])}</a><span>/</span>
-<a {link} href="{r}{L["course"]}/{L["strand"]}/index.html">{e(strand)}</a>
-</div>
-<div class="relative z-10 w-full px-6 py-12">
-<div class="mb-14 text-center">
-<div class="mb-3 flex items-center justify-center gap-4"><span class="badge">{e(strand.upper())}</span><span class="badge">{lv(L.get("level")).upper()}</span></div>
-<h1 class="header-glow mb-2 text-5xl font-bold tracking-tight sm:text-7xl" style="font-family:'Playfair Display',serif;font-style:italic;color:white;letter-spacing:-.02em">{e(title)}</h1>
-<p class="mb-4 text-2xl" style="color:var(--cyan);opacity:.85;font-family:'Playfair Display','Noto Sans Myanmar',serif">{e(L.get("subtitle", ""))}</p>
-<div class="header-line mx-auto w-64"></div>
-<p class="mt-4 text-sm uppercase tracking-widest" style="color:rgba(255,255,255,.4);font-family:'Roboto',sans-serif">Expression Flashcards</p>
-<div id="explain" class="mt-6"></div>
-</div>
-<div id="cards"></div>
-<div class="mt-14 text-center"><div class="header-line mx-auto mb-5 w-48"></div>
-<p class="text-xs uppercase tracking-widest" style="color:rgba(255,255,255,.25);font-family:'Space Mono',monospace"><span id="count">{n}</span> expressions &middot; {e(title)}</p>
-<p class="mt-6 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest" style="font-family:'Space Mono',monospace" data-nav>
-{f'<a {link} href="{r}{prev["url"]}">&larr; {e(prev.get("title", ""))}</a>' if prev else ""}
-{f'<a {link} href="{r}{nxt["url"]}">{e(nxt.get("title", ""))} &rarr;</a>' if nxt else ""}
-{f'<a {link} data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>' if off_href else ""}</p>{goes}
-</div></div>'''
-        data = f'const AUD_DIR={js(aud)};const AUD_EXT={js(L.get("aud_ext", "mp3?v=pending"))};const categories={js(L["categories"])};'
-        if len(L.get("langs") or []) > 1:   # the explanation languages a visitor can choose (expression-flash.js)
-            data += f'const langs={js(L["langs"])};const COURSE={js(L["course"])};'
-        if L.get("quiz"):
-            data += f'const quiz={js(L["quiz"])};'
-        if L.get("quizTags"):
-            data += f'const quizTags={js(L["quizTags"])};'
-        tail = f'<script>{data}</script>\n<script src="{r}assets/js/expression-flash.js"></script>\n'
-        if L.get("quiz"):
-            tail += f'<script src="{r}assets/js/expression-quiz.js"></script>\n'
-        tail += f'<script src="{r}assets/js/site.js"></script>\n<script src="{r}assets/js/alpine.min.js"></script>'
-        head = f'<link rel="stylesheet" href="{r}assets/css/cards.css">\n<link rel="stylesheet" href="{r}assets/css/expression-quiz.css">\n'
-        return frame(rel, f"{title} | {course['name']}", body, L["course"], tail, cls="bg-grid relative min-h-screen", head=head)
+    if L.get("type") == "cards":   # the expression-page design, kept as it was; one page per explanation language
+        langs = lib.explain_langs(L)
+        pages = {k: L["url"] if i == 0 else cards_url(L, k) for i, k in enumerate(langs)}
+        for k in langs[1:]:
+            write(pages[k], cards_page(L, prev, nxt, off_href, off_size, related, pages, k))
+        return cards_page(L, prev, nxt, off_href, off_size, related, pages)
 
     if L.get("type") == "reader":   # one screen: the picture stays put, the text scrolls beside or under it
         end = f'''<div class="flex flex-wrap items-center gap-3" x-data="progress('{L["id"]}')" data-nav>
@@ -1399,17 +1452,69 @@ def forward_pages(all_lessons):
 
 def sitemap(all_lessons):
     """sitemap.xml: the address of every page the build made, and of every hand-made lesson page (a grammar chapter, a
-    mind map), for search engines. robots.txt names it, and keeps the one-file download copies out of search results
-    (each is a second copy of a page that is already listed). Nothing is written without "site_url" in site.json."""
+    mind map), for search engines, each with the day its page last changed (<lastmod>). robots.txt names it, and keeps
+    the one-file download copies out of search results (each is a second copy of a page that is already listed).
+    Nothing is written without "site_url" in site.json.
+    The day: .build_cache/sitemap_dates.json keeps a fingerprint of each page and the day it last changed. A page whose
+    fingerprint is new or different gets today; the version tags of the site's own scripts and styles (site.js?v=...)
+    are left out of the fingerprint, so a change of design does not make every page look new."""
+    import datetime, hashlib
     if not lib.address("index.html"):
         print('  no sitemap.xml: site.json has no "site_url"')
         return 0
     rels = list(PAGES) + [L["url"] for L in all_lessons if L.get("type") in lib.HAND and os.path.exists(os.path.join(ROOT, L["url"]))]
-    urls = sorted({lib.address(rel) for rel in rels}, key=lambda u: (u.count("/"), u))
+    rels += [x for x in chapter_pages(all_lessons) if os.path.exists(os.path.join(ROOT, *x.split("/")))]   # a grammar chapter's page in each other language
+    cache = os.path.join(ROOT, ".build_cache", "sitemap_dates.json")
+    try:
+        old = json.load(open(cache, encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    today, dates = datetime.date.today().isoformat(), {}
+    for rel in rels:
+        url = lib.address(rel)
+        try:
+            page = open(os.path.join(ROOT, *rel.split("/")), "rb").read()
+        except OSError:
+            continue
+        mark = hashlib.md5(re.sub(rb'(assets/[^"?]+)\?v=[0-9a-f]{8}"', rb'\1"', page)).hexdigest()
+        was = old.get(url)
+        dates[url] = [mark, was[1] if was and was[0] == mark else today]
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    with open(cache, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(dates, f, indent=0, sort_keys=True)
+    urls = sorted(dates, key=lambda u: (u.count("/"), u))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n")
+          + "".join(f"<url><loc>{e(u)}</loc><lastmod>{dates[u][1]}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /*/single/\n\nSitemap: {lib.address('sitemap.xml')}\n")
     return len(urls)
+
+
+def chapter_pages(all_lessons):
+    """The pages of the grammar chapters in their other explanation languages, as tools/grammar_chapter.py
+    (7_grammar.bat) writes them: eng/grammar/vi/g001_present_simple.html."""
+    return [lib.lang_url(L, k) for L in all_lessons if L.get("type") in lib.HAND for k in lib.explain_langs(L)[1:]]
+
+
+def clear_old_copies(all_lessons):
+    """Takes away the pages in one explanation language that no lesson has any more (a language taken out of a lesson's
+    "langs", a lesson renamed or retired): <course>/<strand>/<lang>/<slug>.html that is neither an expression page this
+    build wrote nor a grammar chapter's page in one of its languages."""
+    made, n = set(PAGES) | set(chapter_pages(all_lessons)), 0
+    for k, c in C["courses"].items():
+        for s in c["strands"]:
+            for lang in LANG_NAMES:
+                d = os.path.join(ROOT, k, s, lang)
+                if not os.path.isdir(d):
+                    continue
+                for f in os.listdir(d):
+                    if f.endswith(".html") and f"{k}/{s}/{lang}/{f}" not in made:
+                        os.remove(os.path.join(d, f))
+                        n += 1
+                if not os.listdir(d):
+                    os.rmdir(d)
+    if n:
+        print(f"  removed {n} old page(s) of a language a lesson no longer has")
+    return n
 
 
 def offline_copies():
@@ -1495,6 +1600,7 @@ def main():
         os.remove(old)
         print("  removed offline/index.html")
     fwd = forward_pages(all_lessons + extras)
+    clear_old_copies(all_lessons + extras)
     listed = sitemap(all_lessons + extras)
     write("assets/data/catalog.json", json.dumps(catalog, ensure_ascii=False, indent=1) + "\n")
     print(f"built {len(catalog)} lesson pages and {len(extras)} supplement pages, {len(have)} with an offline copy, {fwd} forwarding pages, {videos} videos listed on videos.html, {listed} addresses in sitemap.xml")

@@ -38,7 +38,7 @@ Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files
 | `4_check.bat` | Write and open the status report | `tools\check.py` |
 | `vocab_video.bat` | Write a hotspot picture's reel files (a lit close-up, sound and caption per word, then a recall round) into `G:\My Drive\_VIDEO`, ready for `make_video.bat`. It asks for the lesson, or: `vocab_video.bat eng/vocabulary/kitchen_hotspots` | `tools\spot_video.py` |
 | `grammar_video.bat` | Write a grammar chapter's reel files (scene audio joined from its clips, captions, script) into `G:\My Drive\_VIDEO`, ready for `make_video.bat`. It lists the chapters and asks which ones: Enter = those with no video yet, numbers such as `12 14`, or `all` | `tools\chapter_video.py` |
-| `7_grammar.bat` | Write the page of each grammar chapter (`eng\grammar\g001_present_simple.html` …) from its lesson file. Run it after editing a chapter (an audio upload rewrites the page itself) | `tools\grammar_chapter.py` |
+| `7_grammar.bat` | Write the page of each grammar chapter (`eng\grammar\g001_present_simple.html` …) from its lesson file, and its page in each other explanation language (`eng\grammar\vi\g001_present_simple.html` …). Run it after editing a chapter (an audio upload rewrites the page itself) | `tools\grammar_chapter.py` |
 | `6_transcripts.bat` | Make the printable transcripts (PDF) of the speaking lessons that are missing or out of date, then rebuild the pages | `tools\transcript.py` |
 | `5_publish.bat` | Rebuild every page; commit and push when the folder is a git repository | `tools\build.py`, then git |
 | `SETUP.bat` | Run once on a new computer: unpack the site and copy `img\` and `media\` from the old LANGUAGES folder | `tools\build.py`, `tools\check.py` |

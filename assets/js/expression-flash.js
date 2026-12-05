@@ -51,14 +51,21 @@
   const CLIPBOARD = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>`;
 
   // Explanation languages: the page's `langs`, the visitor's last choice for this course, else the first.
+  // The build also makes one page per language (eng/expressions/es/illnesses.html): such a page defines
+  //   PAGE_LANG = "es"     and opens in that language, whatever was chosen before
+  // and every page lists them all in  LANG_PAGES = { my: "<address>", es: "<address>", … }.  Online, choosing a
+  // language in the menu opens its page; the offline copy (EMBED) has only one page, so there the cards are redrawn.
   const LANGS = typeof langs !== "undefined" && Array.isArray(langs) ? langs : [];
   const NAMES = { my: "မြန်မာ", en: "English", es: "Español", fr: "Français", hi: "हिन्दी", vi: "Tiếng Việt" };
   const KEY = "explain:" + (typeof COURSE !== "undefined" ? COURSE : "");
+  const PAGES = typeof LANG_PAGES !== "undefined" && typeof EMBED === "undefined" ? LANG_PAGES : null;
   let lang = LANGS[0] || "";
-  try {
-    const saved = localStorage.getItem(KEY);
-    if (LANGS.includes(saved)) lang = saved;
-  } catch (e) {}
+  if (typeof PAGE_LANG !== "undefined" && LANGS.includes(PAGE_LANG)) lang = PAGE_LANG;
+  else
+    try {
+      const saved = localStorage.getItem(KEY);
+      if (LANGS.includes(saved)) lang = saved;
+    } catch (e) {}
   const other = () => LANGS.length > 1 && lang !== LANGS[0];   // a language other than the one the cards are written in
   const isObj = (x) => x && typeof x === "object" && !Array.isArray(x);
 
@@ -124,6 +131,10 @@
       try {
         localStorage.setItem(KEY, lang);
       } catch (err) {}
+      if (PAGES && PAGES[lang]) {   // online: the page in that language
+        location.href = PAGES[lang];
+        return;
+      }
       if (playing) playing.pause();
       draw();
       document.dispatchEvent(new CustomEvent("explain:change", { detail: lang }));   // expression-quiz.js follows

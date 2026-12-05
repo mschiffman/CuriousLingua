@@ -223,14 +223,193 @@ def level_code(code):
 
 
 def lesson_title(L, parent=None):
-    """A lesson's page title, written the way people search: "The Shopping List · A2 English Listening | <brand>"."""
+    """A lesson's page title, written the way people search: "The Shopping List · A2 English Listening | <brand>".
+    "seo_title" in the lesson file stands in for the lesson's title there: "Present Simple: Rules and Examples · A1
+    English Grammar | <brand>". An expression page (type "cards") is titled by cards_title() instead."""
+    if L.get("type") == "cards":
+        return cards_title(L)
     C = _c()
     what = " ".join(x for x in (level_code(L.get("level") or (parent or {}).get("level")), C["courses"][L["course"]]["name"], C["strands"][L["strand"]][0]) if x)
-    return f'{L.get("title", L["slug"])} · {what} | {brand()}'
+    return f'{(L.get("seo_title") or "").strip() or L.get("title", L["slug"])} · {what} | {brand()}'
+
+
+# ---- expression pages (type "cards") in each explanation language
+# An expression page with several explanation languages ("langs") gets one page per language: the lesson's own page in
+# the first language, and <course>/<strand>/<lang>/<slug>.html for each of the others (build.py, cards_page()). Search
+# engines index a page in the language its text is in, so each language needs a page whose text is in it.
+# Per explanation language: the search title, the description, and the name of each course's language in it.
+# {topic} the lesson's name in that language, {n} the number of cards, {taught} the language being learned,
+# {q} the first phrases of the page with their meaning, {level} the level (A2).
+# The Burmese, Hindi and Vietnamese lines are drafts by Claude: a native speaker should check them.
+EXPLAIN = {
+    "en": {"title": "{topic} in {taught}: {n} Phrases with Audio",
+           "desc": "{q} {n} {taught} phrases with audio, explained in English. Free, level {level}."},
+    "my": {"title": "{taught}စကား – {topic}: အသံပါ စကားစု {n} ခု",
+           "desc": "{q} အသံပါ {taught}စကားစု {n} ခု၊ မြန်မာလို ရှင်းပြထားသည်။ အခမဲ့၊ {level} အဆင့်။",
+           "taught": {"eng": "အင်္ဂလိပ်", "jap": "ဂျပန်", "kor": "ကိုရီးယား"}},
+    "es": {"title": "{topic} en {taught}: {n} frases con audio",
+           "desc": "{q} {n} frases en {taught} con audio, explicadas en español. Gratis, nivel {level}.",
+           "taught": {"eng": "inglés", "fr": "francés", "jap": "japonés", "kor": "coreano"}},
+    "fr": {"title": "{topic} en {taught} : {n} phrases avec audio",
+           "desc": "{q} {n} phrases en {taught} avec audio, expliquées en français. Gratuit, niveau {level}.",
+           "taught": {"eng": "anglais", "jap": "japonais", "kor": "coréen", "spa": "espagnol"}},
+    "hi": {"title": "{taught} में {topic}: ऑडियो के साथ {n} वाक्य",
+           "desc": "{q} ऑडियो के साथ {n} {taught} वाक्य, हिन्दी में समझाए गए। मुफ़्त, स्तर {level}।",
+           "taught": {"eng": "अंग्रेज़ी"}},
+    "vi": {"title": "{topic} bằng {taught}: {n} câu có âm thanh",
+           "desc": "{q} {n} câu {taught} có âm thanh, giải thích bằng tiếng Việt. Miễn phí, trình độ {level}.",
+           "taught": {"eng": "tiếng Anh"}},
+}
+_SCRIPT = re.compile("[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")   # Japanese or Korean script
+
+
+LANG_NAMES = {"my": "မြန်မာ", "en": "English", "es": "Español", "fr": "Français", "hi": "हिन्दी", "vi": "Tiếng Việt"}   # each explanation language in its own words, as the pages' menus name it
+
+
+def explain_langs(L):
+    """The explanation languages of a lesson that gets one page per language, the first being the lesson's own page:
+    an expression page's "langs", a grammar chapter's "chapter": {"langs": [...]}. [] for a lesson with one."""
+    if L.get("type") == "cards":
+        langs = L.get("langs") or []
+    elif isinstance(L.get("chapter"), dict):
+        langs = L["chapter"].get("langs") or []
+    else:
+        langs = []
+    return list(langs) if len(langs) > 1 else []
+
+
+def lang_url(L, lang):
+    """The page of lesson L in explanation language `lang`: eng/expressions/es/illnesses.html, eng/grammar/vi/g001_present_simple.html."""
+    return f'{L["course"]}/{L["strand"]}/{lang}/{L["slug"]}.html'
+
+
+def _plain(s):
+    return " ".join(re.sub(r"<[^>]+>", "", str(s or "")).split())
+
+
+def cards_fill(L, lang, text):
+    """`text` with {topic} {n} {taught} {q} {level} filled in for the page in explanation language `lang`."""
+    C = _c()
+    cards = [c for cat in L.get("categories", []) for c in cat.get("cards", [])]
+    first = (explain_langs(L) or [None])[0]
+    own = first is None or lang == first   # the language the cards themselves are written in
+    tr = {} if own else (L.get("tr") or {}).get(lang) or {}
+    taught = (EXPLAIN.get(lang, {}).get("taught") or {}).get(L["course"]) or C["courses"][L["course"]]["name"]
+
+    def phrase(c, with_meaning):
+        more = c[-1] if isinstance(c[-1], dict) else {}
+        meaning = c[1] if own else (more.get(lang) or [None])[0]
+        note = c[2] if len(c) > 2 and isinstance(c[2], str) else ""
+        script = note.split("\n")[0] if _SCRIPT.search(note.split("\n")[0]) else ""   # a Japanese or Korean card: its note opens with the phrase in script
+        out = " ".join(x for x in (_plain(c[0]), _plain(script)) if x)
+        return f"{out} ({_plain(meaning)})" if with_meaning and meaning else out
+
+    def fill(q):
+        return (text.replace("{topic}", tr.get("title") or L.get("title", L["slug"])).replace("{n}", str(len(cards)))
+                .replace("{taught}", taught).replace("{level}", level_code(L.get("level"))).replace("{q}", q)).strip()
+    if "{q}" not in text:
+        return fill("")
+    for q in ([phrase(c, True) for c in cards[:2]], [phrase(cards[0], True), phrase(cards[1], False)] if len(cards) > 1 else [],
+              [phrase(cards[0], True)] if cards else [], [phrase(cards[0], False)] if cards else []):
+        out = fill(" ".join(q))
+        if q and len(out) <= 158:
+            return out
+    return fill(" ".join(q))
+
+
+def cards_title(L, lang=None):
+    """The page title of an expression page in explanation language `lang` (None: the lesson's own page). The own page
+    uses "seo_title" (written in English; "{n}" is the number of cards), else the English pattern in EXPLAIN; an
+    English course page adds its Burmese name (the subtitle). Another language's page uses "tr": {"<lang>":
+    {"seo_title": ...}}, else that language's pattern with "tr": {"<lang>": {"title": ...}} as the topic."""
+    langs = explain_langs(L)
+    if lang is None or not langs or lang == langs[0]:
+        text = cards_fill(L, "en", (L.get("seo_title") or "").strip() or EXPLAIN["en"]["title"])
+        if langs and langs[0] == "my" and L.get("subtitle"):
+            text += f' · {L["subtitle"]}'
+    else:
+        tr = (L.get("tr") or {}).get(lang) or {}
+        text = cards_fill(L, lang, (tr.get("seo_title") or "").strip() or EXPLAIN.get(lang, EXPLAIN["en"])["title"])
+    return f"{text} | {brand()}"
+
+
+def cards_brief(L, lang=None):
+    """The description of an expression page in explanation language `lang` (None: the lesson's own page): "seo_desc"
+    (or "tr": {"<lang>": {"seo_desc": ...}}), else the first phrases and what the page is, in that language."""
+    langs = explain_langs(L)
+    lang = lang or (langs[0] if langs else "en")
+    own = not langs or lang == langs[0]
+    text = (L.get("seo_desc") if own else ((L.get("tr") or {}).get(lang) or {}).get("seo_desc")) or ""
+    return brief(cards_fill(L, lang, text.strip() or EXPLAIN.get(lang, EXPLAIN["en"])["desc"]))
+
+
+# ---- grammar chapters in each explanation language (tools/grammar_chapter.py)
+# A chapter with several explanation languages also gets one page per language: <course>/grammar/<lang>/<slug>.html.
+# Per language: the search title, and how the description ends. {topic} the chapter's name in that language ("tr"), {taught}
+# the language being taught (as EXPLAIN names it), {level} the level. The English page keeps the usual title
+# (lesson_title, with "seo_title"). The Burmese and Hindi lines are drafts by Claude: a native speaker should check them.
+CHAPTER = {
+    "en": {"more": "Scenes with audio, practice and a quiz. Free, level {level}."},
+    "my": {"title": "{topic} – မြန်မာလို ရှင်းပြထားသော {taught}သဒ္ဒါ",
+           "more": "အသံပါ ဇာတ်ကွက်များ၊ လေ့ကျင့်ခန်းနှင့် စစ်ဆေးမေးခွန်းများ။ အခမဲ့၊ {level} အဆင့်။"},
+    "es": {"title": "{topic} en {taught}: lección con audio y ejercicios",
+           "more": "Escenas con audio, práctica y una prueba. Gratis, nivel {level}."},
+    "hi": {"title": "{topic} हिन्दी में: ऑडियो के साथ {taught} ग्रामर",
+           "more": "ऑडियो वाले दृश्य, अभ्यास और क्विज़। मुफ़्त, स्तर {level}।"},
+    "vi": {"title": "{topic} trong {taught}: bài học có âm thanh và bài tập",
+           "more": "Các cảnh có âm thanh, luyện tập và bài kiểm tra. Miễn phí, trình độ {level}."},
+}
+STOP = {"my": "။", "hi": "।"}   # a language's own full stop
+
+
+def chapter_title(L, lang=None):
+    """The page title of a grammar chapter in explanation language `lang` (None: the chapter's own page, in its first
+    language). In English, and for a chapter with one language: lesson_title(). Otherwise "tr": {"<lang>": {"seo_title":
+    ...}}, else that language's pattern in CHAPTER with "tr": {"<lang>": {"title": ...}} (else the English title) as the topic."""
+    langs = explain_langs(L)
+    lang = lang or (langs[0] if langs else "en")
+    if not langs or "title" not in CHAPTER.get(lang, {}):
+        return lesson_title(L)
+    tr = (L.get("tr") or {}).get(lang) or {}
+    taught = (EXPLAIN.get(lang, {}).get("taught") or {}).get(L["course"]) or _c()["courses"][L["course"]]["name"]
+    text = ((tr.get("seo_title") or "").strip() or CHAPTER[lang]["title"]).replace("{topic}", tr.get("title") or L.get("title", L["slug"]))
+    return f'{text.replace("{taught}", taught).replace("{level}", level_code(L.get("level")))} | {brand()}'
+
+
+def chapter_brief(L, lang=None):
+    """The description of a grammar chapter in explanation language `lang` (None: its own page): "tr": {"<lang>":
+    {"seo_desc": ...}} ("seo_desc" for English), else the chapter's subtitle and the first point of its rule in that
+    language, then what the page holds (CHAPTER). A chapter with one language: lesson_brief()."""
+    langs = explain_langs(L)
+    lang = lang or (langs[0] if langs else "en")
+    if not langs:
+        return lesson_brief(L)
+    own = (L.get("seo_desc") if lang == "en" else ((L.get("tr") or {}).get(lang) or {}).get("seo_desc")) or ""
+    if own.strip():
+        return brief(own)
+    ch = L["chapter"]
+    pick = lambda v: v.get(lang) if isinstance(v, dict) else v
+    sub = _plain(pick(ch.get("subtitle")) or "")
+    if sub and sub[-1] not in ".!?…။।":
+        sub += STOP.get(lang, ".")
+    points = pick((ch.get("rule") or {}).get("points")) or []
+    point = _plain(str(points[0]).replace("[[", "").replace("]]", "")) if points else ""
+    more = CHAPTER.get(lang, CHAPTER["en"])["more"].replace("{level}", level_code(L.get("level")))
+    for parts in ((sub, point, more), (point, more)):
+        text = " ".join(p for p in parts if p)
+        if len(text) <= 158:
+            return text
+    room = 158 - len(more) - 1   # the rule's first point names the grammar in that language: keep it, shortened
+    return f"{brief(point, room)} {more}" if point and room >= 60 else brief(" ".join(p for p in (sub, more) if p))
 
 
 def lesson_brief(L, parent=None):
-    """A lesson's description: its subtitle and introduction, else a plain line saying what kind of lesson it is."""
+    """A lesson's description: "seo_desc" in the lesson file, else its subtitle and introduction, else a plain line
+    saying what kind of lesson it is. An expression page (type "cards") is described by cards_brief() instead."""
+    if L.get("type") == "cards":
+        return cards_brief(L)
+    if (L.get("seo_desc") or "").strip():
+        return brief(L["seo_desc"])
     C = _c()
     text = " ".join(x.strip() + ("" if x.strip()[-1] in ".!?…" else ".") for x in (L.get("subtitle"), L.get("intro")) if x and x.strip())
     course, strand = C["courses"][L["course"]]["name"], C["strands"][L["strand"]][0].lower()

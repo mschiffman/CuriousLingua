@@ -1,6 +1,25 @@
 {
  "title": "Classroom English",
  "subtitle": "စာသင်ခန်းသုံး အင်္ဂလိပ်စကား",
+ "seo_title": "Classroom English for Students: {n} Phrases",
+ "tr": {
+  "es": {
+   "title": "Inglés para el aula",
+   "seo_title": "Inglés para el aula: {n} frases con audio"
+  },
+  "fr": {
+   "title": "L'anglais en classe",
+   "seo_title": "L'anglais en classe : {n} phrases avec audio"
+  },
+  "hi": {
+   "title": "कक्षा की अंग्रेज़ी",
+   "seo_title": "कक्षा की अंग्रेज़ी: ऑडियो के साथ {n} वाक्य"
+  },
+  "vi": {
+   "title": "Tiếng Anh trong lớp học",
+   "seo_title": "Tiếng Anh trong lớp học: {n} câu có âm thanh"
+  }
+ },
  "level": "a2",
  "level_provisional": true,
  "order": 23,
