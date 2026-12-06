@@ -1,0 +1,190 @@
+{
+ "title": "How old are you?",
+ "subtitle": "なんさいですか",
+ "level": "a1",
+ "topic": "People",
+ "order": 50.1,
+ "type": "words",
+ "review": "Written by Claude. The Japanese and the romaji have not been checked by a Japanese speaker. English support only: no Burmese yet. Not recorded yet: record with `audio.py words`, and listen to the one-syllable numbers (ni, go, ku, yo-ji), which a voice can misread on their own.",
+ "intro": "Age is a number + sai, with small changes at 1, 8 and 10, and one word of its own: twenty.",
+ "glossary_dir": "jap/fundamentals/age/",
+ "audio_ver": "2612060929",
+ "voices": [
+  "ilBjLtdEW3SkjRXakAkO",
+  "r4qMc0xxpfgMQciUmPHW"
+ ],
+ "groups": [
+  {
+   "title": "Asking",
+   "sub": "nan-sai, o-ikutsu",
+   "notes": [
+    "Nan-sai is fine for children and friends. To an adult you do not know well, o-ikutsu is the polite choice, and often the question is simply not asked."
+   ],
+   "words": [
+    {
+     "fr": "Nan-sai desu ka.",
+     "ipa": "なんさいですか。",
+     "en": "How old are you?",
+     "say": "何歳ですか。",
+     "audio": "001.mp3"
+    },
+    {
+     "fr": "O-ikutsu desu ka.",
+     "ipa": "おいくつですか。",
+     "en": "How old are you? (polite)",
+     "say": "おいくつですか。",
+     "audio": "002.mp3"
+    }
+   ]
+  },
+  {
+   "title": "One to ten",
+   "sub": "number + sai",
+   "notes": [
+    "Three change: is-sai (1), has-sai (8), jus-sai (10). The same happens in bigger numbers: ni-jū-is-sai (21), san-jū-has-sai (38)."
+   ],
+   "words": [
+    {
+     "fr": "is-sai",
+     "ipa": "いっさい",
+     "en": "1 year old",
+     "say": "いっさい",
+     "audio": "003.mp3"
+    },
+    {
+     "fr": "ni-sai",
+     "ipa": "にさい",
+     "en": "2 years old",
+     "say": "にさい",
+     "audio": "004.mp3"
+    },
+    {
+     "fr": "san-sai",
+     "ipa": "さんさい",
+     "en": "3 years old",
+     "say": "さんさい",
+     "audio": "005.mp3"
+    },
+    {
+     "fr": "yon-sai",
+     "ipa": "よんさい",
+     "en": "4 years old",
+     "say": "よんさい",
+     "audio": "006.mp3"
+    },
+    {
+     "fr": "go-sai",
+     "ipa": "ごさい",
+     "en": "5 years old",
+     "say": "ごさい",
+     "audio": "007.mp3"
+    },
+    {
+     "fr": "roku-sai",
+     "ipa": "ろくさい",
+     "en": "6 years old",
+     "say": "ろくさい",
+     "audio": "008.mp3"
+    },
+    {
+     "fr": "nana-sai",
+     "ipa": "ななさい",
+     "en": "7 years old",
+     "say": "ななさい",
+     "audio": "009.mp3"
+    },
+    {
+     "fr": "has-sai",
+     "ipa": "はっさい",
+     "en": "8 years old",
+     "say": "はっさい",
+     "audio": "010.mp3"
+    },
+    {
+     "fr": "kyū-sai",
+     "ipa": "きゅうさい",
+     "en": "9 years old",
+     "say": "きゅうさい",
+     "audio": "011.mp3"
+    },
+    {
+     "fr": "jus-sai",
+     "ipa": "じゅっさい",
+     "en": "10 years old",
+     "say": "じゅっさい",
+     "audio": "012.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Twenty and after",
+   "sub": "hatachi",
+   "notes": [
+    "Twenty is hatachi, a word of its own, from the same family as hatsuka, the 20th of the month. In Japan it is the age of the coming-of-age ceremony."
+   ],
+   "words": [
+    {
+     "fr": "hatachi",
+     "ipa": "はたち",
+     "en": "20 years old",
+     "say": "はたち",
+     "audio": "013.mp3"
+    },
+    {
+     "fr": "ni-jū-is-sai",
+     "ipa": "にじゅういっさい",
+     "en": "21 years old",
+     "say": "にじゅういっさい",
+     "audio": "014.mp3"
+    },
+    {
+     "fr": "san-jus-sai",
+     "ipa": "さんじゅっさい",
+     "en": "30 years old",
+     "say": "さんじゅっさい",
+     "audio": "015.mp3"
+    },
+    {
+     "fr": "yon-jū-go-sai",
+     "ipa": "よんじゅうごさい",
+     "en": "45 years old",
+     "say": "よんじゅうごさい",
+     "audio": "016.mp3"
+    },
+    {
+     "fr": "nana-jus-sai",
+     "ipa": "ななじゅっさい",
+     "en": "70 years old",
+     "say": "ななじゅっさい",
+     "audio": "017.mp3"
+    }
+   ]
+  },
+  {
+   "title": "In a sentence",
+   "words": [
+    {
+     "fr": "Watashi wa san-jū-go-sai desu.",
+     "ipa": "わたしはさんじゅうごさいです。",
+     "en": "I am thirty-five.",
+     "say": "私はさんじゅうごさいです。",
+     "audio": "018.mp3"
+    },
+    {
+     "fr": "Musume wa has-sai desu.",
+     "ipa": "むすめははっさいです。",
+     "en": "My daughter is eight.",
+     "say": "むすめははっさいです。",
+     "audio": "019.mp3"
+    },
+    {
+     "fr": "Otanjōbi omedetō gozaimasu.",
+     "ipa": "おたんじょうびおめでとうございます。",
+     "en": "Happy birthday.",
+     "say": "お誕生日おめでとうございます。",
+     "audio": "020.mp3"
+    }
+   ]
+  }
+ ]
+}

@@ -2,11 +2,13 @@
 
     python -E tools/pitch.py                              asks for the lesson
     python -E tools/pitch.py jap/speaking/hello_goodbye   every line of the lesson
+    python -E tools/pitch.py jap/fundamentals/numbers_0_10   a word list (Fundamentals, Sounds): every word, numbered in page order
     python -E tools/pitch.py <lesson> --only 4 12         only clips 4 and 12
     python -E tools/pitch.py <lesson> --ref "コハク/ノーマル"  another AivisSpeech voice as the reference
     python -E tools/pitch.py <lesson> --no-ref            only the recorded clips, no AivisSpeech
 
-For each line it draws the pitch of the lesson's clip (media/<aud_dir>/NN.mp3, the ElevenLabs take) and, when
+For each line it draws the pitch of the lesson's clip (media/<aud_dir>/NN.mp3, the ElevenLabs take; for a word list,
+the word's own file in media/<glossary_dir>) and, when
 AivisSpeech is open, the pitch of the same text read by AivisSpeech, which takes its accents from a pronunciation
 dictionary. Both curves are in semitones around the speaker's own middle pitch, so a man and a woman can be compared,
 and both are stretched to the same width, so only the shape counts, not the speed.
@@ -60,15 +62,25 @@ def get(lid):
 
 
 def lines(L):
-    """[(clip number, who, what the page shows, what the voice reads)]"""
+    """[(clip number, who, what the page shows, what the voice reads, the clip's file or None)]"""
+    if L.get("type") == "words":   # a word list (Fundamentals, Sounds): one named clip per word, in media/<glossary_dir>
+        d = (L.get("glossary_dir") or "").strip("/")
+        home = (lib.find("media/" + d) or os.path.join(lib.ROOT, "media", *d.split("/"))) if d else None
+        out = []
+        for g in L.get("groups", []):
+            for w in g.get("words", []):
+                name = str(w.get("audio") or "").split("?")[0]   # "sept.mp3?v=261121" is the file sept.mp3
+                said = w.get("say") or w.get("ipa") or w.get("fr", "") if L.get("course") in ("jap", "kor") else w.get("fr", "")
+                out.append((len(out) + 1, g.get("title", ""), w.get("fr", ""), lib.spoken(said), os.path.join(home, name) if home and name else None))
+        return out
     if L.get("type") != "dialogue":
-        return [(n, "", text, lib.spoken(text)) for n, text in lib.clips(L)]
+        return [(n, "", text, lib.spoken(text), lib.clip_file(L, n)) for n, text in lib.clips(L)]
     out = []
     for sec in L["sections"]:
         for l in sec["lines"]:
             shown = l.get("romaji") or l.get("rom") or l.get("text") or l.get("kana") or ""
             said = l.get("say") or l.get("kana") or l.get("hangul") or l.get("text") or l.get("romaji", "")
-            out.append((l["n"], L.get("speakers", {}).get(l.get("who"), l.get("who", "")), lib.spoken(shown), lib.spoken(said)))
+            out.append((l["n"], L.get("speakers", {}).get(l.get("who"), l.get("who", "")), lib.spoken(shown), lib.spoken(said), lib.clip_file(L, l["n"])))
     return out
 
 
@@ -203,7 +215,7 @@ td,th{{border-top:1px solid #ddd;padding:8px 10px;vertical-align:top;text-align:
 def run(L, only, wanted, with_ref):
     todo = [x for x in lines(L) if not only or x[0] in only]
     if not todo:
-        sys.exit("no such clip")
+        sys.exit("no such clip" if only else "this lesson has no clips to check")
     home = os.path.join(lib.ROOT, "_reports", "pitch", f"{L['course']}-{L['slug']}")
     os.makedirs(home, exist_ok=True)
     sid, ref_name = (None, "not used")
@@ -214,8 +226,7 @@ def run(L, only, wanted, with_ref):
         print(f"Reference: {ref_name}" if sid is not None else ref_name)
     note = "" if sid is not None else f"<p><b>No reference in this report.</b> {html.escape(ref_name)}</p>"
     rows, flagged = [], []
-    for n, who, shown, said in todo:
-        clip = lib.clip_file(L, n)
+    for n, who, shown, said, clip in todo:
         if not clip or not os.path.exists(clip):
             print(f"  {n:02d}  no clip yet")
             rows.append(f'<tr><td class="n">{n:02d}</td><td>{html.escape(shown)}</td><td colspan="3"><small>no clip yet</small></td></tr>')

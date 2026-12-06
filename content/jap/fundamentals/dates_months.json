@@ -1,0 +1,255 @@
+{
+ "title": "The months and the seasons",
+ "subtitle": "いちがつ、にがつ",
+ "level": "a1",
+ "topic": "Dates",
+ "order": 30.2,
+ "type": "words",
+ "review": "Written by Claude. The Japanese and the romaji have not been checked by a Japanese speaker. English support only: no Burmese yet. Not recorded yet: record with `audio.py words`, and listen to the one-syllable numbers (ni, go, ku, yo-ji), which a voice can misread on their own.",
+ "intro": "The easiest months in any language: a number + gatsu. One-month, two-month, three-month. Only three need care: April, July and September.",
+ "glossary_dir": "jap/fundamentals/dates_months/",
+ "audio_ver": "2612060930",
+ "voices": [
+  "ilBjLtdEW3SkjRXakAkO",
+  "r4qMc0xxpfgMQciUmPHW"
+ ],
+ "groups": [
+  {
+   "title": "The twelve months",
+   "sub": "number + gatsu",
+   "notes": [
+    "April is shi-gatsu (not yon-gatsu), July is shichi-gatsu (not nana-gatsu), September is ku-gatsu (not kyū-gatsu). The 'second names' of 4, 7 and 9 live here.",
+    "gatsu names a month. To count months, the word is kagetsu: ik-kagetsu (one month), san-kagetsu (three months)."
+   ],
+   "words": [
+    {
+     "fr": "ichi-gatsu",
+     "ipa": "いちがつ",
+     "en": "January",
+     "say": "いちがつ",
+     "audio": "001.mp3"
+    },
+    {
+     "fr": "ni-gatsu",
+     "ipa": "にがつ",
+     "en": "February",
+     "say": "にがつ",
+     "audio": "002.mp3"
+    },
+    {
+     "fr": "san-gatsu",
+     "ipa": "さんがつ",
+     "en": "March",
+     "say": "さんがつ",
+     "audio": "003.mp3"
+    },
+    {
+     "fr": "shi-gatsu",
+     "ipa": "しがつ",
+     "en": "April",
+     "say": "しがつ",
+     "audio": "004.mp3"
+    },
+    {
+     "fr": "go-gatsu",
+     "ipa": "ごがつ",
+     "en": "May",
+     "say": "ごがつ",
+     "audio": "005.mp3"
+    },
+    {
+     "fr": "roku-gatsu",
+     "ipa": "ろくがつ",
+     "en": "June",
+     "say": "ろくがつ",
+     "audio": "006.mp3"
+    },
+    {
+     "fr": "shichi-gatsu",
+     "ipa": "しちがつ",
+     "en": "July",
+     "say": "しちがつ",
+     "audio": "007.mp3"
+    },
+    {
+     "fr": "hachi-gatsu",
+     "ipa": "はちがつ",
+     "en": "August",
+     "say": "はちがつ",
+     "audio": "008.mp3"
+    },
+    {
+     "fr": "ku-gatsu",
+     "ipa": "くがつ",
+     "en": "September",
+     "say": "くがつ",
+     "audio": "009.mp3"
+    },
+    {
+     "fr": "jū-gatsu",
+     "ipa": "じゅうがつ",
+     "en": "October",
+     "say": "じゅうがつ",
+     "audio": "010.mp3"
+    },
+    {
+     "fr": "jū-ichi-gatsu",
+     "ipa": "じゅういちがつ",
+     "en": "November",
+     "say": "じゅういちがつ",
+     "audio": "011.mp3"
+    },
+    {
+     "fr": "jū-ni-gatsu",
+     "ipa": "じゅうにがつ",
+     "en": "December",
+     "say": "じゅうにがつ",
+     "audio": "012.mp3"
+    }
+   ]
+  },
+  {
+   "title": "This month, this year",
+   "sub": "kon-, rai-, sen-, mai-",
+   "notes": [
+    "The same four beginnings as with the weeks, with two surprises: 'this year' is kotoshi and 'last year' is kyonen."
+   ],
+   "words": [
+    {
+     "fr": "kongetsu",
+     "ipa": "こんげつ",
+     "en": "this month",
+     "say": "今月",
+     "audio": "013.mp3"
+    },
+    {
+     "fr": "raigetsu",
+     "ipa": "らいげつ",
+     "en": "next month",
+     "say": "来月",
+     "audio": "014.mp3"
+    },
+    {
+     "fr": "sengetsu",
+     "ipa": "せんげつ",
+     "en": "last month",
+     "say": "先月",
+     "audio": "015.mp3"
+    },
+    {
+     "fr": "maitsuki",
+     "ipa": "まいつき",
+     "en": "every month",
+     "say": "まいつき",
+     "audio": "016.mp3"
+    },
+    {
+     "fr": "kotoshi",
+     "ipa": "ことし",
+     "en": "this year",
+     "say": "ことし",
+     "audio": "017.mp3"
+    },
+    {
+     "fr": "rainen",
+     "ipa": "らいねん",
+     "en": "next year",
+     "say": "来年",
+     "audio": "018.mp3"
+    },
+    {
+     "fr": "kyonen",
+     "ipa": "きょねん",
+     "en": "last year",
+     "say": "去年",
+     "audio": "019.mp3"
+    },
+    {
+     "fr": "maitoshi",
+     "ipa": "まいとし",
+     "en": "every year",
+     "say": "まいとし",
+     "audio": "020.mp3"
+    }
+   ]
+  },
+  {
+   "title": "The four seasons",
+   "sub": "haru, natsu, aki, fuyu",
+   "words": [
+    {
+     "fr": "haru",
+     "ipa": "はる",
+     "en": "spring",
+     "say": "はる",
+     "audio": "021.mp3"
+    },
+    {
+     "fr": "natsu",
+     "ipa": "なつ",
+     "en": "summer",
+     "say": "なつ",
+     "audio": "022.mp3"
+    },
+    {
+     "fr": "aki",
+     "ipa": "あき",
+     "en": "autumn",
+     "say": "あき",
+     "audio": "023.mp3"
+    },
+    {
+     "fr": "fuyu",
+     "ipa": "ふゆ",
+     "en": "winter",
+     "say": "ふゆ",
+     "audio": "024.mp3"
+    }
+   ]
+  },
+  {
+   "title": "In a sentence",
+   "sub": "nan-gatsu",
+   "notes": [
+    "'In' a month is ni: shi-gatsu ni. But kongetsu, raigetsu, kotoshi and rainen take no ni."
+   ],
+   "words": [
+    {
+     "fr": "Nan-gatsu desu ka.",
+     "ipa": "なんがつですか。",
+     "en": "What month is it?",
+     "say": "なんがつですか。",
+     "audio": "025.mp3"
+    },
+    {
+     "fr": "Tanjōbi wa nan-gatsu desu ka.",
+     "ipa": "たんじょうびはなんがつですか。",
+     "en": "What month is your birthday?",
+     "say": "誕生日はなんがつですか。",
+     "audio": "026.mp3"
+    },
+    {
+     "fr": "Shi-gatsu ni Nihon ni ikimasu.",
+     "ipa": "しがつににほんにいきます。",
+     "en": "I'm going to Japan in April.",
+     "say": "しがつに日本に行きます。",
+     "audio": "027.mp3"
+    },
+    {
+     "fr": "Hachi-gatsu wa atsui desu.",
+     "ipa": "はちがつはあついです。",
+     "en": "August is hot.",
+     "say": "はちがつは暑いです。",
+     "audio": "028.mp3"
+    },
+    {
+     "fr": "Rainen, Nihon ni ikitai desu.",
+     "ipa": "らいねん、にほんにいきたいです。",
+     "en": "Next year, I want to go to Japan.",
+     "say": "来年、日本に行きたいです。",
+     "audio": "029.mp3"
+    }
+   ]
+  }
+ ]
+}

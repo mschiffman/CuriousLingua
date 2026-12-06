@@ -1,0 +1,239 @@
+{
+ "title": "The days of the week",
+ "subtitle": "げつようび、かようび",
+ "level": "a1",
+ "topic": "Dates",
+ "order": 30.1,
+ "type": "words",
+ "review": "Written by Claude. The Japanese and the romaji have not been checked by a Japanese speaker. English support only: no Burmese yet. Not recorded yet: record with `audio.py words`, and listen to the one-syllable numbers (ni, go, ku, yo-ji), which a voice can misread on their own.",
+ "intro": "Seven days, all ending in -yōbi, each named after something in the sky or on the earth: moon, fire, water, wood, gold, earth, sun.",
+ "glossary_dir": "jap/fundamentals/dates_days/",
+ "audio_ver": "2612060925",
+ "voices": [
+  "ilBjLtdEW3SkjRXakAkO",
+  "r4qMc0xxpfgMQciUmPHW"
+ ],
+ "groups": [
+  {
+   "title": "The seven days",
+   "sub": "Monday to Sunday",
+   "notes": [
+    "The first part is the name; -yōbi means 'day of the week'. getsu: moon. ka: fire. sui: water. moku: wood. kin: gold. do: earth. nichi: sun.",
+    "kin'yōbi: the mark shows that n and y are separate sounds. Say kin-yōbi, not ki-nyōbi.",
+    "In speech the -bi is often dropped: getsuyō, kayō. In a diary you will see only the first part."
+   ],
+   "words": [
+    {
+     "fr": "getsuyōbi",
+     "ipa": "げつようび",
+     "en": "Monday",
+     "say": "月曜日",
+     "audio": "001.mp3"
+    },
+    {
+     "fr": "kayōbi",
+     "ipa": "かようび",
+     "en": "Tuesday",
+     "say": "火曜日",
+     "audio": "002.mp3"
+    },
+    {
+     "fr": "suiyōbi",
+     "ipa": "すいようび",
+     "en": "Wednesday",
+     "say": "水曜日",
+     "audio": "003.mp3"
+    },
+    {
+     "fr": "mokuyōbi",
+     "ipa": "もくようび",
+     "en": "Thursday",
+     "say": "木曜日",
+     "audio": "004.mp3"
+    },
+    {
+     "fr": "kin'yōbi",
+     "ipa": "きんようび",
+     "en": "Friday",
+     "say": "金曜日",
+     "audio": "005.mp3"
+    },
+    {
+     "fr": "doyōbi",
+     "ipa": "どようび",
+     "en": "Saturday",
+     "say": "土曜日",
+     "audio": "006.mp3"
+    },
+    {
+     "fr": "nichiyōbi",
+     "ipa": "にちようび",
+     "en": "Sunday",
+     "say": "日曜日",
+     "audio": "007.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Today and tomorrow",
+   "sub": "kyō, ashita, kinō",
+   "notes": [
+    "kyō and kinō end in a long vowel. Short, kyo and kino are not words."
+   ],
+   "words": [
+    {
+     "fr": "kyō",
+     "ipa": "きょう",
+     "en": "today",
+     "say": "きょう",
+     "audio": "008.mp3"
+    },
+    {
+     "fr": "ashita",
+     "ipa": "あした",
+     "en": "tomorrow",
+     "say": "あした",
+     "audio": "009.mp3"
+    },
+    {
+     "fr": "kinō",
+     "ipa": "きのう",
+     "en": "yesterday",
+     "say": "きのう",
+     "audio": "010.mp3"
+    },
+    {
+     "fr": "asatte",
+     "ipa": "あさって",
+     "en": "the day after tomorrow",
+     "say": "あさって",
+     "audio": "011.mp3"
+    },
+    {
+     "fr": "ototoi",
+     "ipa": "おととい",
+     "en": "the day before yesterday",
+     "say": "おととい",
+     "audio": "012.mp3"
+    },
+    {
+     "fr": "mainichi",
+     "ipa": "まいにち",
+     "en": "every day",
+     "say": "毎日",
+     "audio": "013.mp3"
+    },
+    {
+     "fr": "shūmatsu",
+     "ipa": "しゅうまつ",
+     "en": "the weekend",
+     "say": "週末",
+     "audio": "014.mp3"
+    }
+   ]
+  },
+  {
+   "title": "This week, next week",
+   "sub": "konshū, raishū, senshū",
+   "notes": [
+    "kon-: this. rai-: next. sen-: last. mai-: every. The same four go with months and years later.",
+    "'Next Monday' is 'next week's Monday': raishū no getsuyōbi."
+   ],
+   "words": [
+    {
+     "fr": "konshū",
+     "ipa": "こんしゅう",
+     "en": "this week",
+     "say": "今週",
+     "audio": "015.mp3"
+    },
+    {
+     "fr": "raishū",
+     "ipa": "らいしゅう",
+     "en": "next week",
+     "say": "来週",
+     "audio": "016.mp3"
+    },
+    {
+     "fr": "senshū",
+     "ipa": "せんしゅう",
+     "en": "last week",
+     "say": "先週",
+     "audio": "017.mp3"
+    },
+    {
+     "fr": "maishū",
+     "ipa": "まいしゅう",
+     "en": "every week",
+     "say": "毎週",
+     "audio": "018.mp3"
+    },
+    {
+     "fr": "raishū no getsuyōbi",
+     "ipa": "らいしゅうのげつようび",
+     "en": "next Monday",
+     "say": "来週の月曜日",
+     "audio": "019.mp3"
+    },
+    {
+     "fr": "senshū no doyōbi",
+     "ipa": "せんしゅうのどようび",
+     "en": "last Saturday",
+     "say": "先週の土曜日",
+     "audio": "020.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Talking about days",
+   "sub": "nan-yōbi",
+   "notes": [
+    "'On' a day is ni: doyōbi ni. But kyō, ashita, kinō, mainichi, konshū and raishū take no ni: Ashita aimashō."
+   ],
+   "words": [
+    {
+     "fr": "Kyō wa nan-yōbi desu ka.",
+     "ipa": "きょうはなんようびですか。",
+     "en": "What day is it today?",
+     "say": "きょうは何曜日ですか。",
+     "audio": "021.mp3"
+    },
+    {
+     "fr": "Kyō wa suiyōbi desu.",
+     "ipa": "きょうはすいようびです。",
+     "en": "Today is Wednesday.",
+     "say": "きょうは水曜日です。",
+     "audio": "022.mp3"
+    },
+    {
+     "fr": "Doyōbi ni aimashō.",
+     "ipa": "どようびにあいましょう。",
+     "en": "Let's meet on Saturday.",
+     "say": "土曜日に会いましょう。",
+     "audio": "023.mp3"
+    },
+    {
+     "fr": "Raishū no kin'yōbi wa dō desu ka.",
+     "ipa": "らいしゅうのきんようびはどうですか。",
+     "en": "How about next Friday?",
+     "say": "来週の金曜日はどうですか。",
+     "audio": "024.mp3"
+    },
+    {
+     "fr": "Nichiyōbi wa yasumi desu.",
+     "ipa": "にちようびはやすみです。",
+     "en": "Sunday is my day off.",
+     "say": "日曜日は休みです。",
+     "audio": "025.mp3"
+    },
+    {
+     "fr": "Getsuyōbi kara kin'yōbi made hatarakimasu.",
+     "ipa": "げつようびからきんようびまではたらきます。",
+     "en": "I work from Monday to Friday.",
+     "say": "月曜日から金曜日まで働きます。",
+     "audio": "026.mp3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "title": "Prices and phone numbers",
+ "subtitle": "いくらですか",
+ "level": "a1",
+ "topic": "Numbers",
+ "order": 20.4,
+ "type": "words",
+ "review": "Written by Claude. The Japanese and the romaji have not been checked by a Japanese speaker. English support only: no Burmese yet. Not recorded yet: record with `audio.py words`, and listen to the one-syllable numbers (ni, go, ku), which a voice can misread on their own.",
+ "intro": "Where the numbers get used: asking what something costs, understanding the answer, and giving a phone number.",
+ "glossary_dir": "jap/fundamentals/numbers_prices/",
+ "audio_ver": "2612060918",
+ "voices": [
+  "ilBjLtdEW3SkjRXakAkO",
+  "r4qMc0xxpfgMQciUmPHW"
+ ],
+ "groups": [
+  {
+   "title": "Asking the price",
+   "sub": "ikura",
+   "words": [
+    {
+     "fr": "Ikura desu ka.",
+     "ipa": "いくらですか。",
+     "en": "How much is it?",
+     "say": "いくらですか。",
+     "audio": "001.mp3"
+    },
+    {
+     "fr": "Kore wa ikura desu ka.",
+     "ipa": "これはいくらですか。",
+     "en": "How much is this?",
+     "say": "これはいくらですか。",
+     "audio": "002.mp3"
+    },
+    {
+     "fr": "Zenbu de ikura desu ka.",
+     "ipa": "ぜんぶでいくらですか。",
+     "en": "How much is it altogether?",
+     "say": "全部でいくらですか。",
+     "audio": "003.mp3"
+    },
+    {
+     "fr": "Okaikei, onegai shimasu.",
+     "ipa": "おかいけい、おねがいします。",
+     "en": "The bill, please.",
+     "say": "お会計、お願いします。",
+     "audio": "004.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Saying the price",
+   "sub": "number + en",
+   "notes": [
+    "The money is en, said 'en', not 'yen'.",
+    "4 yen is yo-en, not yon-en. So 14 yen is jū-yo-en, 104 yen is hyaku-yo-en.",
+    "In a shop you will hear 'desu' or the very polite 'de gozaimasu' after the price: Sen-en desu. Sen-en de gozaimasu."
+   ],
+   "words": [
+    {
+     "fr": "hyaku-en",
+     "ipa": "ひゃくえん",
+     "en": "100 yen",
+     "say": "百円",
+     "audio": "005.mp3"
+    },
+    {
+     "fr": "go-hyaku-en",
+     "ipa": "ごひゃくえん",
+     "en": "500 yen",
+     "say": "五百円",
+     "audio": "006.mp3"
+    },
+    {
+     "fr": "sen-en",
+     "ipa": "せんえん",
+     "en": "1,000 yen",
+     "say": "千円",
+     "audio": "007.mp3"
+    },
+    {
+     "fr": "sen-ni-hyaku-en",
+     "ipa": "せんにひゃくえん",
+     "en": "1,200 yen",
+     "say": "千二百円",
+     "audio": "008.mp3"
+    },
+    {
+     "fr": "sanzen-en",
+     "ipa": "さんぜんえん",
+     "en": "3,000 yen",
+     "say": "三千円",
+     "audio": "009.mp3"
+    },
+    {
+     "fr": "yo-en",
+     "ipa": "よえん",
+     "en": "4 yen",
+     "say": "よえん",
+     "audio": "010.mp3"
+    },
+    {
+     "fr": "ichi-man-en",
+     "ipa": "いちまんえん",
+     "en": "10,000 yen",
+     "say": "一万円",
+     "audio": "011.mp3"
+    }
+   ]
+  },
+  {
+   "title": "In the shop",
+   "sub": "what you will hear and say",
+   "words": [
+    {
+     "fr": "Sen-en desu.",
+     "ipa": "せんえんです。",
+     "en": "It's 1,000 yen.",
+     "say": "千円です。",
+     "audio": "012.mp3"
+    },
+    {
+     "fr": "Takai desu ne.",
+     "ipa": "たかいですね。",
+     "en": "That's expensive.",
+     "say": "高いですね。",
+     "audio": "013.mp3"
+    },
+    {
+     "fr": "Yasui desu ne.",
+     "ipa": "やすいですね。",
+     "en": "That's cheap.",
+     "say": "安いですね。",
+     "audio": "014.mp3"
+    },
+    {
+     "fr": "Kādo de onegai shimasu.",
+     "ipa": "カードでおねがいします。",
+     "en": "By card, please.",
+     "say": "カードでお願いします。",
+     "audio": "015.mp3"
+    },
+    {
+     "fr": "Genkin de onegai shimasu.",
+     "ipa": "げんきんでおねがいします。",
+     "en": "In cash, please.",
+     "say": "現金でお願いします。",
+     "audio": "016.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Phone numbers",
+   "sub": "one figure at a time",
+   "notes": [
+    "Say each figure on its own, with yon, nana and kyū, and zero for 0.",
+    "The dash is said no: zero kyū zero no … Short numbers are often stretched to two beats on the phone: nī (2), gō (5)."
+   ],
+   "words": [
+    {
+     "fr": "Denwa bangō wa nan-ban desu ka.",
+     "ipa": "でんわばんごうはなんばんですか。",
+     "en": "What is your phone number?",
+     "say": "電話番号は何番ですか。",
+     "audio": "017.mp3"
+    },
+    {
+     "fr": "zero kyū zero",
+     "ipa": "ゼロきゅうゼロ",
+     "en": "090",
+     "say": "ゼロきゅうゼロ",
+     "audio": "018.mp3"
+    },
+    {
+     "fr": "ichi ni san yon",
+     "ipa": "いち、に、さん、よん",
+     "en": "1234",
+     "say": "いち、に、さん、よん",
+     "audio": "019.mp3"
+    },
+    {
+     "fr": "go roku nana hachi",
+     "ipa": "ご、ろく、なな、はち",
+     "en": "5678",
+     "say": "ご、ろく、なな、はち",
+     "audio": "020.mp3"
+    },
+    {
+     "fr": "Zero kyū zero no, ichi ni san yon no, go roku nana hachi desu.",
+     "ipa": "ゼロきゅうゼロの、いちにさんよんの、ごろくななはちです。",
+     "en": "It's 090-1234-5678.",
+     "say": "ゼロきゅうゼロの、いちにさんよんの、ごろくななはちです。",
+     "audio": "021.mp3"
+    }
+   ]
+  }
+ ]
+}
