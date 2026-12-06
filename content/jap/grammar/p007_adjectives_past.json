@@ -1,0 +1,659 @@
+{
+  "code": "P7",
+  "video": "https://youtube.com/shorts/Fgx0wLT2cf0",
+  "title": "-katta desu and deshita",
+  "subtitle": "Saying how it was: adjectives in the past, and Dō deshita ka",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 7,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "The trip was cold, the crab was delicious, and nobody remembers the work. The film was long and dark, and the seat was very good. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p007_adjectives_past/",
+  "aud_ext": "mp3?v=2612060503",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Saying how it was: adjectives in the past, and Dō deshita ka"
+    },
+    "scenes": [
+      {
+        "title": "Ryokō",
+        "title_en": "The trip",
+        "image_note": "Hallway. Riku just back from a business trip in a thick coat and scarf, suitcase beside him, holding out a large box with a crab drawn on it; Emi with her arms crossed.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ryokō wa dō [[deshita]] ka.",
+            "kana": "りょこうはどうでしたか。",
+            "say": "旅行はどうでしたか。",
+            "tr": {
+              "en": "How was the trip?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Samukatta]] desu.",
+            "kana": "さむかったです。",
+            "say": "寒かったです。",
+            "tr": {
+              "en": "It was cold."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Tabemono wa?",
+            "kana": "たべものは？",
+            "say": "食べ物は？",
+            "tr": {
+              "en": "And the food?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Oishikatta]] desu. Totemo.",
+            "kana": "おいしかったです。とても。",
+            "say": "おいしかったです。とても。",
+            "tr": {
+              "en": "It was delicious. Very."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Shigoto wa dō [[deshita]] ka.",
+            "kana": "しごとはどうでしたか。",
+            "say": "仕事はどうでしたか。",
+            "tr": {
+              "en": "And how was the work?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Shigoto? … Kani ga [[oishikatta]] desu.",
+            "kana": "しごと？…かにがおいしかったです。",
+            "say": "仕事？…カニがおいしかったです。",
+            "tr": {
+              "en": "The work? … The crab was delicious."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Eiga",
+        "title_en": "The film",
+        "image_note": "Outside a cinema at night. Emi wiping her eyes with a tissue, moved; Riku stretching and yawning, the mark of a seat cushion on his cheek.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Eiga wa [[omoshirokatta]] desu ne.",
+            "kana": "えいがはおもしろかったですね。",
+            "say": "映画は面白かったですね。",
+            "tr": {
+              "en": "The film was good, wasn't it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai, [[yokatta]] desu.",
+            "kana": "はい、よかったです。",
+            "say": "はい、よかったです。",
+            "tr": {
+              "en": "Yes, it was good."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Nani ga ichiban [[yokatta]] desu ka.",
+            "kana": "なにがいちばんよかったですか。",
+            "say": "何が一番よかったですか。",
+            "tr": {
+              "en": "What was the best thing?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Isu ga [[yokatta]] desu.",
+            "kana": "いすがよかったです。",
+            "say": "椅子がよかったです。",
+            "tr": {
+              "en": "The seat was good."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Nemashita ne.",
+            "kana": "ねましたね。",
+            "say": "寝ましたね。",
+            "tr": {
+              "en": "You slept, didn't you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Nagakatta]] desu. Soshite, [[kurakatta]] desu.",
+            "kana": "ながかったです。そして、くらかったです。",
+            "say": "長かったです。そして、暗かったです。",
+            "tr": {
+              "en": "It was long. And it was dark."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Pātī",
+        "title_en": "The party",
+        "image_note": "Kitchen, the morning after a party: paper plates, balloons, a large dish still almost full. Emi washing up; Riku holding a plate of the leftovers, frozen mid-sentence.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kinō no pātī wa [[nigiyaka deshita]] ne.",
+            "kana": "きのうのパーティーはにぎやかでしたね。",
+            "say": "昨日のパーティーはにぎやかでしたね。",
+            "tr": {
+              "en": "Yesterday's party was lively, wasn't it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi wa [[genki ja nakatta]] desu.",
+            "kana": "わたしはげんきじゃなかったです。",
+            "say": "私は元気じゃなかったです。",
+            "tr": {
+              "en": "I wasn't feeling great."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Minna, [[shinsetsu deshita]] yo.",
+            "kana": "みんな、しんせつでしたよ。",
+            "say": "みんな、親切でしたよ。",
+            "tr": {
+              "en": "Everyone was kind, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Demo, tabemono wa [[oishikunakatta]] desu.",
+            "kana": "はい。でも、たべものはおいしくなかったです。",
+            "say": "はい。でも、食べ物はおいしくなかったです。",
+            "tr": {
+              "en": "Yes. But the food wasn't good."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Watashi ga tsukurimashita.",
+            "kana": "わたしがつくりました。",
+            "say": "私が作りました。",
+            "tr": {
+              "en": "I made it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "… [[Oishikatta]] desu. Totemo.",
+            "kana": "…おいしかったです。とても。",
+            "say": "…おいしかったです。とても。",
+            "tr": {
+              "en": "… It was delicious. Very."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Shūmatsu",
+        "title_en": "The weekend",
+        "image_note": "Front door, Sunday evening. Emi coming in with a weekend bag; behind Riku, the living room: pizza boxes, cans, a game controller on the sofa. Riku smiling, trying to fill the doorway.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Tadaima. Shūmatsu wa dō [[deshita]] ka.",
+            "kana": "ただいま。しゅうまつはどうでしたか。",
+            "say": "ただいま。週末はどうでしたか。",
+            "tr": {
+              "en": "I'm home. How was the weekend?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Shizuka deshita]]. Totemo [[yokatta]] desu.",
+            "kana": "しずかでした。とてもよかったです。",
+            "say": "静かでした。とてもよかったです。",
+            "tr": {
+              "en": "It was quiet. It was very nice."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Sabishikunakatta]] desu ka.",
+            "kana": "さびしくなかったですか。",
+            "say": "寂しくなかったですか。",
+            "tr": {
+              "en": "Weren't you lonely?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "A. Hai. [[Sabishikatta]] desu.",
+            "kana": "あ。はい。さびしかったです。",
+            "say": "あ。はい。寂しかったです。",
+            "tr": {
+              "en": "Oh. Yes. I was lonely."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Heya wa [[kirei deshita]] ka.",
+            "kana": "へやはきれいでしたか。",
+            "say": "部屋はきれいでしたか。",
+            "tr": {
+              "en": "Was the room tidy?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kinō made wa, [[kirei deshita]].",
+            "kana": "きのうまでは、きれいでした。",
+            "say": "昨日までは、きれいでした。",
+            "tr": {
+              "en": "Until yesterday, it was tidy."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: samui desu → samukatta desu. Where is the past: in the adjective, or in desu?"
+        },
+        "a": {
+          "en": "In the [[adjective]]: samu-i → samu-katta. desu stays desu. An i-adjective carries its own past."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: ii desu → yokatta desu. Why yo-?"
+        },
+        "a": {
+          "en": "ii is irregular, as in the negative: yokunai, [[yokatta]]. Every form except ii itself starts with yo-."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: nigiyaka deshita. Here the past is in desu. Why?"
+        },
+        "a": {
+          "en": "Nigiyaka is a [[na-adjective]]. It never changes, so desu does the work: deshita, as with a noun."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: oishikunakatta desu. Scene 4: sabishikunakatta desu. How is 'was not' built?"
+        },
+        "a": {
+          "en": "From the negative: oishiku-na-i → oishiku-na-[[katta]]. -kunai is itself an i-adjective, so it takes -katta."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Past of an i-adjective: take off -i, add [[-katta desu]]. samu-i → samu[[katta desu]]; oishi-i → oishi[[katta desu]]. desu does not change.",
+          "Never 'samui deshita'. The past is inside the adjective.",
+          "Was not, for an i-adjective: [[-kunakatta desu]]. oishi[[kunakatta desu]], samu[[kunakatta desu]].",
+          "[[ii]] → [[yokatta desu]] (was good), [[yokunakatta desu]] (was not good). Yokatta! on its own means 'Good!' or 'I'm glad.'",
+          "Past of a na-adjective: [[deshita]], as with a noun. Shizuka [[deshita]]. Kirei [[deshita]].",
+          "Was not, for a na-adjective: [[ja nakatta desu]]. Genki [[ja nakatta desu]].",
+          "To ask how something was: [[Dō deshita ka]]. Ryokō wa dō deshita ka. Answer with an adjective in the past: Tanoshikatta desu (it was fun).",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "i-adjectives: is · was · was not",
+          "rows": [
+            ["samui", "samu[[i]] · samu[[katta]] · samu[[kunakatta]]"],
+            ["oishii", "oishi[[i]] · oishi[[katta]] · oishi[[kunakatta]]"],
+            [
+              "tanoshii",
+              "tanoshi[[i]] · tanoshi[[katta]] · tanoshi[[kunakatta]]"
+            ],
+            ["ii", "[[ii]] · [[yokatta]] · [[yokunakatta]]"]
+          ]
+        },
+        {
+          "title": "na-adjectives: is · was · was not",
+          "rows": [
+            [
+              "shizuka",
+              "shizuka desu · shizuka [[deshita]] · shizuka [[ja nakatta desu]]"
+            ],
+            [
+              "kirei",
+              "kirei desu · kirei [[deshita]] · kirei [[ja nakatta desu]]"
+            ],
+            [
+              "genki",
+              "genki desu · genki [[deshita]] · genki [[ja nakatta desu]]"
+            ]
+          ]
+        },
+        {
+          "title": "Dō deshita ka",
+          "rows": [
+            ["Ryokō wa [[dō deshita ka]].", "How was the trip?"],
+            ["Tanoshi[[katta]] desu.", "It was fun."],
+            ["Taihen [[deshita]].", "It was hard work."],
+            ["Amari omoshiro[[kunakatta]] desu.", "It wasn't very interesting."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Samui deshita.",
+        "right": "Samu[[katta]] desu.",
+        "note": {
+          "en": "An i-adjective makes its own past: -katta desu."
+        }
+      },
+      {
+        "wrong": "Oishii katta desu.",
+        "right": "Oishi[[katta]] desu.",
+        "note": {
+          "en": "Take the -i off first."
+        }
+      },
+      {
+        "wrong": "Ikatta desu.",
+        "right": "[[Yokatta]] desu.",
+        "note": {
+          "en": "ii → yokatta."
+        }
+      },
+      {
+        "wrong": "Shizukakatta desu.",
+        "right": "Shizuka [[deshita]].",
+        "note": {
+          "en": "A na-adjective does not change: deshita."
+        }
+      },
+      {
+        "wrong": "Kireikatta desu.",
+        "right": "Kirei [[deshita]].",
+        "note": {
+          "en": "Kirei is a na-adjective."
+        }
+      },
+      {
+        "wrong": "Oishikunai deshita.",
+        "right": "Oishi[[kunakatta]] desu.",
+        "note": {
+          "en": "Was not: -kunakatta desu."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Now, or in the past?"
+        },
+        "labels": ["now", "past"],
+        "items": [
+          {
+            "s": "Samui desu.",
+            "answer": 0
+          },
+          {
+            "s": "Samukatta desu.",
+            "answer": 1
+          },
+          {
+            "s": "Shizuka deshita.",
+            "answer": 1
+          },
+          {
+            "s": "Oishikunai desu.",
+            "answer": 0
+          },
+          {
+            "s": "Yokatta desu.",
+            "answer": 1
+          },
+          {
+            "s": "Kirei ja nai desu.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Kinō wa samu___ desu.",
+            "options": ["i", "katta", "deshita"],
+            "answer": 1
+          },
+          {
+            "s": "Pātī wa nigiyaka ___.",
+            "options": ["katta desu", "deshita", "kunakatta"],
+            "answer": 1
+          },
+          {
+            "s": "Eiga wa ___ desu.  (was good)",
+            "options": ["ikatta", "ii deshita", "yokatta"],
+            "answer": 2
+          },
+          {
+            "s": "Tabemono wa oishi___ desu.  (was not)",
+            "options": ["kunakatta", "kunai deshita", "ja nakatta"],
+            "answer": 0
+          },
+          {
+            "s": "Watashi wa genki ___ desu.  (was not)",
+            "options": ["kunakatta", "ja nakatta", "nakatta"],
+            "answer": 1
+          },
+          {
+            "s": "Ryokō wa ___ deshita ka.",
+            "options": ["nan", "dō", "dare"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the past"
+        },
+        "items": [
+          {
+            "s": "oishii desu → ___ desu",
+            "answers": ["oishikatta"]
+          },
+          {
+            "s": "nagai desu → ___ desu",
+            "answers": ["nagakatta"]
+          },
+          {
+            "s": "ii desu → ___ desu",
+            "answers": ["yokatta"]
+          },
+          {
+            "s": "shizuka desu → shizuka ___",
+            "answers": ["deshita"]
+          },
+          {
+            "s": "samukunai desu → ___ desu",
+            "answers": ["samukunakatta"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Samui deshita.",
+            "answers": ["Samukatta desu."]
+          },
+          {
+            "s": "Ikatta desu.",
+            "answers": ["Yokatta desu."]
+          },
+          {
+            "s": "Kireikatta desu.",
+            "answers": ["Kirei deshita."]
+          },
+          {
+            "s": "Oishikunai deshita.",
+            "answers": ["Oishikunakatta desu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Ryokō wa dō [[deshita]] ka.",
+        "kana": "りょこうはどうでしたか。",
+        "say": "旅行はどうでしたか。",
+        "tr": {
+          "en": "How was the trip?"
+        }
+      },
+      {
+        "text": "Totemo [[oishikatta]] desu.",
+        "kana": "とてもおいしかったです。",
+        "say": "とてもおいしかったです。",
+        "tr": {
+          "en": "It was really delicious."
+        }
+      },
+      {
+        "text": "Eiga wa [[yokatta]] desu.",
+        "kana": "えいがはよかったです。",
+        "say": "映画はよかったです。",
+        "tr": {
+          "en": "The film was good."
+        }
+      },
+      {
+        "text": "[[Shizuka deshita]].",
+        "kana": "しずかでした。",
+        "say": "静かでした。",
+        "tr": {
+          "en": "It was quiet."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'It was cold.'",
+        "options": ["Samui deshita.", "Samukatta desu.", "Samukatta deshita."],
+        "answer": 1
+      },
+      {
+        "s": "'It was delicious.'",
+        "options": ["Oishikatta desu.", "Oishii deshita.", "Oishiikatta desu."],
+        "answer": 0
+      },
+      {
+        "s": "'It was good.'",
+        "options": ["Ikatta desu.", "Ii deshita.", "Yokatta desu."],
+        "answer": 2
+      },
+      {
+        "s": "'It was quiet.'",
+        "options": ["Shizukakatta desu.", "Shizuka deshita.", "Shizuka katta."],
+        "answer": 1
+      },
+      {
+        "s": "'It wasn't delicious.'",
+        "options": [
+          "Oishikunakatta desu.",
+          "Oishikunai deshita.",
+          "Oishii ja nakatta desu."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'I wasn't well.' Genki ___.",
+        "options": ["kunakatta desu", "ja nakatta desu", "nai deshita"],
+        "answer": 1
+      },
+      {
+        "s": "'How was the film?' Eiga wa ___.",
+        "options": ["dō desu ka", "dō deshita ka", "nan deshita ka"],
+        "answer": 1
+      },
+      {
+        "s": "'It was tidy.' Kirei ___.",
+        "options": ["katta desu", "deshita", "kunakatta"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "旅行はどうでしたか。",
+    "寒かったです。",
+    "食べ物は？",
+    "おいしかったです。とても。",
+    "仕事はどうでしたか。",
+    "仕事？…カニがおいしかったです。",
+    "映画は面白かったですね。",
+    "はい、よかったです。",
+    "何が一番よかったですか。",
+    "椅子がよかったです。",
+    "寝ましたね。",
+    "長かったです。そして、暗かったです。",
+    "昨日のパーティーはにぎやかでしたね。",
+    "私は元気じゃなかったです。",
+    "みんな、親切でしたよ。",
+    "はい。でも、食べ物はおいしくなかったです。",
+    "私が作りました。",
+    "…おいしかったです。とても。",
+    "ただいま。週末はどうでしたか。",
+    "静かでした。とてもよかったです。",
+    "寂しくなかったですか。",
+    "あ。はい。寂しかったです。",
+    "部屋はきれいでしたか。",
+    "昨日までは、きれいでした。",
+    "とてもおいしかったです。",
+    "映画はよかったです。",
+    "静かでした。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}

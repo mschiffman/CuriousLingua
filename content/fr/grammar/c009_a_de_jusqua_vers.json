@@ -1,0 +1,608 @@
+{
+  "code": "C9",
+  "video": "https://youtube.com/shorts/iXlq6vqLM9E",
+  "title": "Le lieu et le temps : à, de… à, jusqu'à, vers, environ, entre",
+  "subtitle": "At, from ... to, until, from ... on, around, about, between, among: the small words that place things in space and time",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 9,
+  "review": "Written by Claude. Check the French, the English explanations and the answers. Not recorded yet; no video yet.",
+  "intro": "Lucas travels from the bed to the sofa, runs as far as the bakery, comes home around eight, meaning nine twenty, and listens to Emma between two matches. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c009_a_de_jusqua_vers/",
+  "aud_ext": "mp3?v=2612060420",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c008_present_usage",
+    "fr/grammar/c007_present_irreguliers"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "At, from ... to, until, from ... on, around, about, between, among: the small words that place things in space and time"
+    },
+    "scenes": [
+      {
+        "title": "Le dimanche de Lucas",
+        "image_note": "Living room, Sunday. Lucas lying on the sofa in pyjamas under a blanket, eyes half closed; a dotted trail of footprints on the floor from the bedroom door to the sofa and from the sofa to the fridge; Emma standing with a coffee, following the trail with her eyes; a wall clock showing two o'clock.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu fais quoi dimanche ?",
+            "tr": {
+              "en": "What are you doing on Sunday?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je suis [[à]] la maison. [[De]] neuf heures [[à]] midi, je dors.",
+            "tr": {
+              "en": "I'm at home. From nine to noon, I sleep."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[de]] midi [[à]] deux heures ?",
+            "tr": {
+              "en": "And from noon to two?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je mange. [[À]] deux heures, je fais la sieste.",
+            "tr": {
+              "en": "I eat. At two, I take a nap."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Du]] lit [[au]] canapé, il y a cinq mètres. C'est ton seul voyage de la journée ?",
+            "tr": {
+              "en": "From the bed to the sofa, it's five metres. Is that your only trip of the day?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non. Je vais aussi [[du]] canapé [[au]] frigo.",
+            "tr": {
+              "en": "No. I also go from the sofa to the fridge."
+            }
+          }
+        ]
+      },
+      {
+        "title": "À partir de lundi",
+        "image_note": "Street in the early morning. Emma in running clothes, already far ahead, pointing at a park in the distance; Lucas in a brand-new tracksuit stopped at the bakery door, fifty metres from their house, a croissant in his hand; a calendar page in the corner with Monday circled.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[À partir de]] lundi, on fait du sport.",
+            "tr": {
+              "en": "Starting Monday, we're doing sport."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Jusqu'à]] quand ?",
+            "tr": {
+              "en": "Until when?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Jusqu'à]] l'été. On court [[jusqu'au]] parc, tous les matins.",
+            "tr": {
+              "en": "Until summer. We run as far as the park, every morning."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Le parc, c'est loin. Moi, je cours [[jusqu'à]] la boulangerie.",
+            "tr": {
+              "en": "The park is far. Me, I run as far as the bakery."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "La boulangerie est [[à]] cinquante mètres.",
+            "tr": {
+              "en": "The bakery is fifty metres away."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Et [[à partir de]] la boulangerie, je marche. Avec un croissant.",
+            "tr": {
+              "en": "Yes. And from the bakery on, I walk. With a croissant."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Vers huit heures",
+        "image_note": "Split picture. Left: Emma at home, on the phone, a table set for two, a wall clock showing seven. Right: Lucas at his office desk, on the phone, behind a very tall pile of files, relaxed, his jacket still on the back of the chair.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu rentres à quelle heure ce soir ?",
+            "tr": {
+              "en": "What time are you coming home tonight?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Vers]] huit heures.",
+            "tr": {
+              "en": "Around eight."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "« Vers huit heures », c'est huit heures ou dix heures ?",
+            "tr": {
+              "en": "'Around eight': is that eight or ten?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il reste [[environ]] deux heures de travail. Et [[environ]] vingt minutes de route.",
+            "tr": {
+              "en": "There's about two hours of work left. And about twenty minutes' drive."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il est [[environ]] sept heures. Ça fait neuf heures vingt.",
+            "tr": {
+              "en": "It's about seven. That makes nine twenty."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Voilà. [[Vers]] huit heures.",
+            "tr": {
+              "en": "Exactly. Around eight."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Entre nous",
+        "image_note": "Clothes shop. Emma holding up two dresses on hangers, one blue and one black, both with price tags, a long rail of dresses behind her; Lucas on the shop's waiting chair, eyes on his phone, which shows a football match.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "J'hésite [[entre]] la robe bleue et la robe noire.",
+            "tr": {
+              "en": "I can't decide between the blue dress and the black dress."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Parmi]] toutes tes robes, je préfère la bleue.",
+            "tr": {
+              "en": "Among all your dresses, I prefer the blue one."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elles sont pas à moi. Elles sont au magasin.",
+            "tr": {
+              "en": "They're not mine. They're in the shop."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors, [[entre]] les deux, je préfère la moins chère.",
+            "tr": {
+              "en": "Then, between the two, I prefer the cheaper one."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Entre nous]], tu m'écoutes quand je parle ?",
+            "tr": {
+              "en": "Between you and me, do you listen when I talk?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. [[Entre]] deux matchs.",
+            "tr": {
+              "en": "Yes. Between two matches."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: De neuf heures à midi, je dors. / Du lit au canapé, il y a cinq mètres. One is about time, the other about place. What changes in the French?"
+        },
+        "a": {
+          "en": "[[Nothing]]. De ... à = from ... to, for hours and for places alike. Du and au are only de + le and à + le."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Jusqu'à l'été. / Jusqu'au parc. Is jusqu'à 'until', or 'as far as'?"
+        },
+        "a": {
+          "en": "[[Both]]. Jusqu'à marks a limit, in time (until summer) or in space (as far as the park). À partir de is its opposite: the starting point."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Vers huit heures. / Environ deux heures de travail. / Il est environ sept heures. Which word goes with what?"
+        },
+        "a": {
+          "en": "[[Vers]] + a time on the clock: around eight. [[Environ]] + a quantity: about two hours, about twenty minutes. After il est, the time takes environ too."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: entre la robe bleue et la robe noire / parmi toutes tes robes. Why two different words?"
+        },
+        "a": {
+          "en": "[[Entre]] is for two things, parmi for one in a group of several. Entre nous = just between us."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "These small words work the same way for places and for times. Learn each one once and you have it for both.",
+          "[[à]] marks a point: [[à]] huit heures, [[à]] Paris, [[à]] la maison, [[au]] deuxième étage. With a distance, it says how far away: La boulangerie est [[à]] cinquante mètres.",
+          "[[de]] ... [[à]] goes from one point to another: [[de]] neuf heures [[à]] midi, [[du]] lundi [[au]] vendredi, [[de]] Paris [[à]] Lyon. Il y a 400 kilomètres [[de]] Paris [[à]] Lyon.",
+          "à and de join up with le and les: à + le = [[au]], à + les = [[aux]], de + le = [[du]], de + les = [[des]]. So: jusqu'[[au]] parc, à partir [[du]] 22 septembre. Nothing happens with la or l': à la gare, de l'école.",
+          "[[jusqu'à]] marks a limit: until, as far as. Je dors [[jusqu'à]] midi. Le bus va [[jusqu'à]] la gare.",
+          "[[à partir de]] marks a starting point: from ... on. [[À partir de]] lundi, on fait du sport. [[À partir de]] la boulangerie, je marche.",
+          "[[vers]] and [[environ]] are approximate. [[vers]] + a direction or a time on the clock: On roule [[vers]] le sud. On arrive [[vers]] midi. [[environ]] + a quantity: [[environ]] 100 kilomètres, [[environ]] trente ans, [[environ]] deux heures de route.",
+          "After il est, the time takes environ, not vers: Il est [[environ]] sept heures. But: Je rentre [[vers]] sept heures.",
+          "[[entre]] is for two things, [[parmi]] for one in a group: J'hésite [[entre]] deux métiers. Il y a un médecin [[parmi]] les invités. [[Entre nous]] = just between us, nobody else.",
+          "In everyday speech the ne of ne ... pas is dropped: Elles sont [[pas]] à moi. In writing and in formal situations, keep it: Elles [[ne]] sont [[pas]] à moi.",
+          "A place name: cities take à ([[à]] Paris, [[à]] Tokyo); countries take en, au or aux ([[en]] France, [[au]] Japon, [[aux]] États-Unis)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "One word for time · and for place",
+          "rows": [
+            ["[[à]]", "à huit heures · à Paris, au deuxième étage"],
+            ["[[de]] ... [[à]]", "de neuf heures à midi · de Paris à Lyon"],
+            ["[[jusqu'à]]", "jusqu'à midi · jusqu'à la gare"],
+            [
+              "[[à partir de]]",
+              "à partir de lundi · à partir de la boulangerie"
+            ],
+            ["[[vers]]", "vers midi · vers le sud"],
+            ["[[entre]]", "entre midi et deux heures · entre Paris et Lyon"]
+          ]
+        },
+        {
+          "title": "à and de + le, les",
+          "rows": [
+            [
+              "à + le",
+              "[[au]] parc · jusqu'[[au]] parc · du lundi [[au]] vendredi"
+            ],
+            ["à + les", "[[aux]] États-Unis · jusqu'[[aux]] vacances"],
+            ["de + le", "[[du]] lundi · à partir [[du]] 22 septembre"],
+            ["de + les", "à partir [[des]] vacances"],
+            ["la, l'", "à la gare · de l'école: no change"]
+          ]
+        },
+        {
+          "title": "vers · environ",
+          "rows": [
+            ["[[vers]] + direction", "On roule vers le sud."],
+            ["[[vers]] + time on the clock", "On arrive vers midi."],
+            [
+              "[[environ]] + quantity",
+              "environ 100 km · environ trente ans · environ 2 000 euros"
+            ],
+            ["il est + [[environ]]", "Il est environ sept heures."]
+          ]
+        },
+        {
+          "title": "entre · parmi",
+          "rows": [
+            ["[[entre]] + two", "J'hésite entre la bleue et la noire."],
+            [
+              "[[parmi]] + several",
+              "Parmi toutes tes robes, je préfère la bleue."
+            ],
+            ["[[entre nous]]", "Entre nous, tu m'écoutes ?"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je vais à le cinéma.",
+        "right": "Je vais [[au]] cinéma.",
+        "note": {
+          "en": "à + le = au."
+        }
+      },
+      {
+        "wrong": "On court jusqu'à le parc.",
+        "right": "On court [[jusqu'au]] parc.",
+        "note": {
+          "en": "jusqu'à + le = jusqu'au."
+        }
+      },
+      {
+        "wrong": "Je travaille depuis neuf heures à midi.",
+        "right": "Je travaille [[de]] neuf heures à midi.",
+        "note": {
+          "en": "From ... to = de ... à. Depuis means 'since' and has no end."
+        }
+      },
+      {
+        "wrong": "À partir lundi, on fait du sport.",
+        "right": "[[À partir de]] lundi, on fait du sport.",
+        "note": {
+          "en": "À partir de: don't lose the de."
+        }
+      },
+      {
+        "wrong": "Il est vers huit heures.",
+        "right": "Il est [[environ]] huit heures.",
+        "note": {
+          "en": "After il est, use environ."
+        }
+      },
+      {
+        "wrong": "Il a vers trente ans.",
+        "right": "Il a [[environ]] trente ans.",
+        "note": {
+          "en": "A quantity (age, price, distance) takes environ."
+        }
+      },
+      {
+        "wrong": "J'hésite parmi deux métiers.",
+        "right": "J'hésite [[entre]] deux métiers.",
+        "note": {
+          "en": "Two things: entre."
+        }
+      },
+      {
+        "wrong": "J'habite en Paris.",
+        "right": "J'habite [[à]] Paris.",
+        "note": {
+          "en": "A city takes à. En is for countries: en France."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Time, or place?"
+        },
+        "labels": ["temps", "lieu"],
+        "items": [
+          {
+            "s": "Je termine à dix-huit heures.",
+            "answer": 0
+          },
+          {
+            "s": "On habite au deuxième étage.",
+            "answer": 1
+          },
+          {
+            "s": "Je dors jusqu'à midi.",
+            "answer": 0
+          },
+          {
+            "s": "Le bus va jusqu'à la gare.",
+            "answer": 1
+          },
+          {
+            "s": "On arrive vers midi.",
+            "answer": 0
+          },
+          {
+            "s": "On roule vers le sud.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je travaille ___ lundi au vendredi.",
+            "options": ["de", "du", "à"],
+            "answer": 1
+          },
+          {
+            "s": "Le métro marche ___ minuit.",
+            "options": ["jusqu'à", "à partir", "parmi"],
+            "answer": 0
+          },
+          {
+            "s": "Les soldes commencent ___ 10 janvier.",
+            "options": ["à partir de", "à partir du", "jusqu'à"],
+            "answer": 1
+          },
+          {
+            "s": "Elle a ___ quarante ans.",
+            "options": ["vers", "environ", "entre"],
+            "answer": 1
+          },
+          {
+            "s": "On dîne ___ huit heures, huit heures et quart.",
+            "options": ["vers", "parmi", "jusqu'au"],
+            "answer": 0
+          },
+          {
+            "s": "Il y a un médecin ___ les invités ?",
+            "options": ["entre", "parmi", "vers"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Il y a 400 kilomètres ___ Paris à Lyon.",
+            "answers": ["de"]
+          },
+          {
+            "s": "Le magasin est ouvert du mardi ___ samedi.",
+            "answers": ["au"]
+          },
+          {
+            "s": "Il est ___ sept heures. (about)",
+            "answers": ["environ"]
+          },
+          {
+            "s": "J'hésite ___ le train et l'avion.",
+            "answers": ["entre"]
+          },
+          {
+            "s": "On court jusqu'___ parc.",
+            "answers": ["au"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je vais à le cinéma.",
+            "answers": ["Je vais au cinéma."]
+          },
+          {
+            "s": "Il est vers huit heures.",
+            "answers": ["Il est environ huit heures."]
+          },
+          {
+            "s": "À partir lundi, on fait du sport.",
+            "answers": ["À partir de lundi, on fait du sport."]
+          },
+          {
+            "s": "J'hésite parmi deux métiers.",
+            "answers": ["J'hésite entre deux métiers."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[De]] neuf heures [[à]] midi, je dors.",
+      "Je cours [[jusqu'à]] la boulangerie.",
+      "Il est [[environ]] sept heures.",
+      "J'hésite [[entre]] la robe bleue et la robe noire."
+    ],
+    "quiz": [
+      {
+        "s": "Je termine mon travail ___ dix-huit heures.",
+        "options": ["à", "de", "entre"],
+        "answer": 0
+      },
+      {
+        "s": "Le musée est ouvert ___ dix heures à dix-huit heures.",
+        "options": ["à", "de", "vers"],
+        "answer": 1
+      },
+      {
+        "s": "Le train va ___ Marseille. Après, on prend le bus.",
+        "options": ["jusqu'à", "à partir de", "parmi"],
+        "answer": 0
+      },
+      {
+        "s": "___ demain, j'arrête le sucre.",
+        "options": ["Jusqu'à", "Environ", "À partir de"],
+        "answer": 2
+      },
+      {
+        "s": "Il gagne ___ 2 000 euros par mois.",
+        "options": ["vers", "environ", "entre"],
+        "answer": 1
+      },
+      {
+        "s": "Il est ___ midi.",
+        "options": ["vers", "environ", "parmi"],
+        "answer": 1
+      },
+      {
+        "s": "La boulangerie est ___ la banque et la pharmacie.",
+        "options": ["parmi", "entre", "jusqu'à"],
+        "answer": 1
+      },
+      {
+        "s": "___ tous ces films, je préfère le premier.",
+        "options": ["Parmi", "Entre", "Vers"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Tu fais quoi dimanche ?",
+    "Je suis à la maison. De neuf heures à midi, je dors.",
+    "Et de midi à deux heures ?",
+    "Je mange. À deux heures, je fais la sieste.",
+    "Du lit au canapé, il y a cinq mètres. C'est ton seul voyage de la journée ?",
+    "Non. Je vais aussi du canapé au frigo.",
+    "À partir de lundi, on fait du sport.",
+    "Jusqu'à quand ?",
+    "Jusqu'à l'été. On court jusqu'au parc, tous les matins.",
+    "Le parc, c'est loin. Moi, je cours jusqu'à la boulangerie.",
+    "La boulangerie est à cinquante mètres.",
+    "Oui. Et à partir de la boulangerie, je marche. Avec un croissant.",
+    "Tu rentres à quelle heure ce soir ?",
+    "Vers huit heures.",
+    "« Vers huit heures », c'est huit heures ou dix heures ?",
+    "Il reste environ deux heures de travail. Et environ vingt minutes de route.",
+    "Il est environ sept heures. Ça fait neuf heures vingt.",
+    "Voilà. Vers huit heures.",
+    "J'hésite entre la robe bleue et la robe noire.",
+    "Parmi toutes tes robes, je préfère la bleue.",
+    "Elles sont pas à moi. Elles sont au magasin.",
+    "Alors, entre les deux, je préfère la moins chère.",
+    "Entre nous, tu m'écoutes quand je parle ?",
+    "Oui. Entre deux matchs.",
+    "De neuf heures à midi, je dors.",
+    "Je cours jusqu'à la boulangerie.",
+    "Il est environ sept heures."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}

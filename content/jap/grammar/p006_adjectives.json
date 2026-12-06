@@ -1,0 +1,662 @@
+{
+  "code": "P6",
+  "video": "https://youtube.com/shorts/OVvbDMBYGxI",
+  "title": "i-adjectives and na-adjectives",
+  "subtitle": "Describing things: oishii desu, shizuka desu, and how to say they aren't",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 6,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "The ramen is hot, spicy and big, until Emi offers to eat it. Riku's room is not tidy, but it is quiet. And the sofa is closer than the park. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p006_adjectives/",
+  "aud_ext": "mp3?v=2612060503",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Describing things: oishii desu, shizuka desu, and how to say they aren't"
+    },
+    "scenes": [
+      {
+        "title": "Rāmen",
+        "title_en": "The ramen",
+        "image_note": "Ramen shop counter. Two steaming bowls; Riku's is enormous. Riku fanning his mouth with his hand; Emi's chopsticks already reaching towards his bowl.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kono rāmen wa [[oishii]] desu ne.",
+            "kana": "このラーメンはおいしいですね。",
+            "say": "このラーメンはおいしいですね。",
+            "tr": {
+              "en": "This ramen is delicious, isn't it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Demo, [[atsui]] desu. Sukoshi [[karai]] desu.",
+            "kana": "でも、あついです。すこしからいです。",
+            "say": "でも、熱いです。少し辛いです。",
+            "tr": {
+              "en": "But it's hot. It's a bit spicy."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Karakunai]] desu yo. Zenzen.",
+            "kana": "からくないですよ。ぜんぜん。",
+            "say": "辛くないですよ。全然。",
+            "tr": {
+              "en": "It isn't spicy. Not at all."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sorekara, [[ōkii]] desu.",
+            "kana": "それから、おおきいです。",
+            "say": "それから、大きいです。",
+            "tr": {
+              "en": "And also, it's big."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, watashi ga tabemasu.",
+            "kana": "じゃ、わたしがたべます。",
+            "say": "じゃ、私が食べます。",
+            "tr": {
+              "en": "Then I'll eat it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Iie. [[Atsukunai]] desu. [[Karakunai]] desu. [[Oishii]] desu.",
+            "kana": "いいえ。あつくないです。からくないです。おいしいです。",
+            "say": "いいえ。熱くないです。辛くないです。おいしいです。",
+            "tr": {
+              "en": "No. It isn't hot. It isn't spicy. It's delicious."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Heya",
+        "title_en": "The room",
+        "image_note": "Riku's room: clothes on the floor, books in piles, cups everywhere. Riku lying on the bed with his hands behind his head; Emi in the doorway, not coming in.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Riku no heya wa [[kirei]] desu ka.",
+            "kana": "リクのへやはきれいですか。",
+            "say": "リクの部屋はきれいですか。",
+            "tr": {
+              "en": "Is your room tidy?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai, [[kirei]] desu.",
+            "kana": "はい、きれいです。",
+            "say": "はい、きれいです。",
+            "tr": {
+              "en": "Yes, it's tidy."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Zenzen [[kirei ja nai]] desu.",
+            "kana": "ぜんぜんきれいじゃないです。",
+            "say": "全然きれいじゃないです。",
+            "tr": {
+              "en": "It isn't tidy at all."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Shizuka]] desu yo.",
+            "kana": "しずかですよ。",
+            "say": "静かですよ。",
+            "tr": {
+              "en": "It's quiet, though."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Shizuka]] desu. Demo, [[kirei ja nai]] desu.",
+            "kana": "しずかです。でも、きれいじゃないです。",
+            "say": "静かです。でも、きれいじゃないです。",
+            "tr": {
+              "en": "It's quiet. But it isn't tidy."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi wa [[hima ja nai]] desu. Ima, [[isogashii]] desu.",
+            "kana": "わたしはひまじゃないです。いま、いそがしいです。",
+            "say": "私は暇じゃないです。今、忙しいです。",
+            "tr": {
+              "en": "I'm not free. I'm busy right now."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Atarashii kuruma",
+        "title_en": "The new car",
+        "image_note": "Street in front of the house. A shiny new car in the neighbour's drive; Riku gazing at it; behind him, their own small old car with a dent and a puff of smoke.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Are wa [[atarashii]] kuruma desu ne.",
+            "kana": "あれはあたらしいくるまですね。",
+            "say": "あれは新しい車ですね。",
+            "tr": {
+              "en": "That's a new car, isn't it."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. [[Kirei na]] kuruma desu.",
+            "kana": "はい。きれいなくるまです。",
+            "say": "はい。きれいな車です。",
+            "tr": {
+              "en": "Yes. A beautiful car."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Takai]] kuruma desu yo.",
+            "kana": "たかいくるまですよ。",
+            "say": "高い車ですよ。",
+            "tr": {
+              "en": "It's an expensive car, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Ii]] kuruma desu.",
+            "kana": "いいくるまです。",
+            "say": "いい車です。",
+            "tr": {
+              "en": "It's a good car."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Uchi no kuruma mo [[ii]] kuruma desu.",
+            "kana": "うちのくるまもいいくるまです。",
+            "say": "うちの車もいい車です。",
+            "tr": {
+              "en": "Our car is a good car too."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Uchi no wa [[furui]] kuruma desu. [[Shizuka na]] kuruma ja nai desu.",
+            "kana": "うちのはふるいくるまです。しずかなくるまじゃないです。",
+            "say": "うちのは古い車です。静かな車じゃないです。",
+            "tr": {
+              "en": "Ours is an old car. It is not a quiet car."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Tenki",
+        "title_en": "The weather",
+        "image_note": "Living room, bright sun through the window. Emi at the door with her shoes on; Riku on the sofa under a blanket, measuring the distance to the door with his eyes.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kyō wa tenki ga [[ii]] desu ne.",
+            "kana": "きょうはてんきがいいですね。",
+            "say": "今日は天気がいいですね。",
+            "tr": {
+              "en": "The weather's nice today."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Yokunai]] desu. [[Samui]] desu.",
+            "kana": "よくないです。さむいです。",
+            "say": "よくないです。寒いです。",
+            "tr": {
+              "en": "It isn't. It's cold."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Samukunai]] desu yo. Sanpo ni ikimasu.",
+            "kana": "さむくないですよ。さんぽにいきます。",
+            "say": "寒くないですよ。散歩に行きます。",
+            "tr": {
+              "en": "It isn't cold. I'm going for a walk."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kōen wa [[tōi]] desu.",
+            "kana": "こうえんはとおいです。",
+            "say": "公園は遠いです。",
+            "tr": {
+              "en": "The park is far."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Tōkunai]] desu. Go-fun desu.",
+            "kana": "とおくないです。ごふんです。",
+            "say": "遠くないです。5分です。",
+            "tr": {
+              "en": "It isn't far. It's five minutes."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sofa wa motto [[chikai]] desu.",
+            "kana": "ソファはもっとちかいです。",
+            "say": "ソファはもっと近いです。",
+            "tr": {
+              "en": "The sofa is closer."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: karai desu → karakunai desu. What happened to the last i?"
+        },
+        "a": {
+          "en": "It became [[-kunai]]: kara-i → kara-kunai. That is how every i-adjective says 'not'."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: kirei desu → kirei ja nai desu. Kirei ends in i too. Why not 'kireikunai'?"
+        },
+        "a": {
+          "en": "Kirei is a [[na-adjective]]: its i is part of the word, not an ending. Na-adjectives say 'not' the way nouns do: ja nai desu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: atarashii kuruma, but kirei na kuruma. What is the extra word?"
+        },
+        "a": {
+          "en": "[[na]]. Before a noun, a na-adjective needs na; an i-adjective goes straight on."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: ii desu → yokunai desu. Where did ii go?"
+        },
+        "a": {
+          "en": "ii is the one irregular adjective. Its old form is yoi, and every other form is built on [[yo-]]: yokunai."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Japanese has two kinds of adjectives. [[i-adjectives]] end in -i: oishi[[i]], taka[[i]], samu[[i]]. [[na-adjectives]] do not change: shizuka, hima, genki.",
+          "Both go before desu: Oishii desu. Shizuka desu. With an i-adjective, desu only makes it polite.",
+          "Not, for an i-adjective: take off -i, add [[-kunai desu]]. oishi-i → oishi[[kunai desu]]; samu-i → samu[[kunai desu]].",
+          "[[ii]] (good) is irregular: [[yokunai desu]]. Never 'iikunai'.",
+          "Not, for a na-adjective: [[ja nai desu]], as with a noun. Shizuka [[ja nai desu]]. Hima [[ja nai desu]].",
+          "Before a noun: an i-adjective goes straight on (atarashii kuruma); a na-adjective takes [[na]] (shizuka [[na]] heya, kirei [[na]] kuruma).",
+          "Three na-adjectives look like i-adjectives: [[kirei]] (pretty, clean), [[yūmei]] (famous), [[kirai]] (disliked). So: kirei ja nai desu, kirei na heya.",
+          "Words that go in front: [[totemo]] (very), [[sukoshi]] (a little), and with a negative, [[amari]] (not very) and [[zenzen]] (not at all): Zenzen karakunai desu.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "i-adjectives",
+          "rows": [
+            ["oishi[[i]] desu · delicious", "oishi[[kunai]] desu"],
+            ["taka[[i]] desu · expensive, high", "taka[[kunai]] desu"],
+            ["samu[[i]] desu · cold", "samu[[kunai]] desu"],
+            ["tō[[i]] desu · far", "tō[[kunai]] desu"],
+            ["[[ii]] desu · good", "[[yokunai]] desu"]
+          ]
+        },
+        {
+          "title": "na-adjectives",
+          "rows": [
+            ["shizuka desu · quiet", "shizuka [[ja nai]] desu"],
+            ["kirei desu · pretty, clean", "kirei [[ja nai]] desu"],
+            ["hima desu · free", "hima [[ja nai]] desu"],
+            ["genki desu · well", "genki [[ja nai]] desu"]
+          ]
+        },
+        {
+          "title": "Before a noun",
+          "rows": [
+            ["atarashii kuruma", "a new car"],
+            ["ii kuruma", "a good car"],
+            ["kirei [[na]] kuruma", "a beautiful car"],
+            ["shizuka [[na]] heya", "a quiet room"]
+          ]
+        },
+        {
+          "title": "Pairs",
+          "rows": [
+            ["ōkii · chiisai", "big · small"],
+            ["atarashii · furui", "new · old"],
+            ["takai · yasui", "expensive · cheap"],
+            ["atsui · samui", "hot · cold"],
+            ["tōi · chikai", "far · near"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Oishii ja nai desu.",
+        "right": "Oishi[[kunai]] desu.",
+        "note": {
+          "en": "An i-adjective: -i → -kunai."
+        }
+      },
+      {
+        "wrong": "Iikunai desu.",
+        "right": "[[Yokunai]] desu.",
+        "note": {
+          "en": "ii is irregular: yokunai."
+        }
+      },
+      {
+        "wrong": "Kireikunai desu.",
+        "right": "Kirei [[ja nai]] desu.",
+        "note": {
+          "en": "Kirei is a na-adjective, whatever it looks like."
+        }
+      },
+      {
+        "wrong": "Kirei kuruma desu.",
+        "right": "Kirei [[na]] kuruma desu.",
+        "note": {
+          "en": "A na-adjective needs na before a noun."
+        }
+      },
+      {
+        "wrong": "Atarashii na kuruma desu.",
+        "right": "[[Atarashii]] kuruma desu.",
+        "note": {
+          "en": "No na after an i-adjective."
+        }
+      },
+      {
+        "wrong": "Oishii no rāmen desu.",
+        "right": "[[Oishii]] rāmen desu.",
+        "note": {
+          "en": "No no either. no joins two nouns, not an adjective and a noun."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Which kind of adjective?"
+        },
+        "labels": ["i-adjective", "na-adjective"],
+        "items": [
+          {
+            "s": "oishii",
+            "answer": 0
+          },
+          {
+            "s": "shizuka",
+            "answer": 1
+          },
+          {
+            "s": "takai",
+            "answer": 0
+          },
+          {
+            "s": "kirei",
+            "answer": 1
+          },
+          {
+            "s": "samui",
+            "answer": 0
+          },
+          {
+            "s": "hima",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Kono rāmen wa kara___ desu.  (not spicy)",
+            "options": ["i ja nai", "kunai", "ja nai"],
+            "answer": 1
+          },
+          {
+            "s": "Heya wa kirei ___ desu.  (not tidy)",
+            "options": ["kunai", "ja nai", "nai"],
+            "answer": 1
+          },
+          {
+            "s": "Kirei ___ kuruma desu.",
+            "options": ["na", "no", "i"],
+            "answer": 0
+          },
+          {
+            "s": "Tenki wa ___ desu.  (not good)",
+            "options": ["iikunai", "ii ja nai", "yokunai"],
+            "answer": 2
+          },
+          {
+            "s": "___ kuruma desu.  (new)",
+            "options": ["Atarashii na", "Atarashii no", "Atarashii"],
+            "answer": 2
+          },
+          {
+            "s": "Zenzen samu___ desu.",
+            "options": ["i", "kunai", "ja nai"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the negative"
+        },
+        "items": [
+          {
+            "s": "oishii desu → ___ desu",
+            "answers": ["oishikunai"]
+          },
+          {
+            "s": "tōi desu → ___ desu",
+            "answers": ["tōkunai", "tookunai"]
+          },
+          {
+            "s": "ii desu → ___ desu",
+            "answers": ["yokunai"]
+          },
+          {
+            "s": "shizuka desu → shizuka ___ desu",
+            "answers": ["ja nai", "janai"]
+          },
+          {
+            "s": "takai desu → ___ desu",
+            "answers": ["takakunai"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Oishii ja nai desu.",
+            "answers": ["Oishikunai desu."]
+          },
+          {
+            "s": "Iikunai desu.",
+            "answers": ["Yokunai desu."]
+          },
+          {
+            "s": "Kirei kuruma desu.",
+            "answers": ["Kirei na kuruma desu."]
+          },
+          {
+            "s": "Kireikunai desu.",
+            "answers": ["Kirei ja nai desu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Kono rāmen wa [[oishii]] desu.",
+        "kana": "このラーメンはおいしいです。",
+        "say": "このラーメンはおいしいです。",
+        "tr": {
+          "en": "This ramen is delicious."
+        }
+      },
+      {
+        "text": "Zenzen [[karakunai]] desu.",
+        "kana": "ぜんぜんからくないです。",
+        "say": "全然辛くないです。",
+        "tr": {
+          "en": "It isn't spicy at all."
+        }
+      },
+      {
+        "text": "[[Kirei na]] kuruma desu.",
+        "kana": "きれいなくるまです。",
+        "say": "きれいな車です。",
+        "tr": {
+          "en": "It's a beautiful car."
+        }
+      },
+      {
+        "text": "Tenki wa [[yokunai]] desu.",
+        "kana": "てんきはよくないです。",
+        "say": "天気はよくないです。",
+        "tr": {
+          "en": "The weather isn't good."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'It's delicious.'",
+        "options": ["Oishii desu.", "Oishii na desu.", "Oishi desu."],
+        "answer": 0
+      },
+      {
+        "s": "'It isn't cold.'",
+        "options": ["Samui ja nai desu.", "Samukunai desu.", "Samunai desu."],
+        "answer": 1
+      },
+      {
+        "s": "'It isn't quiet.'",
+        "options": [
+          "Shizukakunai desu.",
+          "Shizuka ja nai desu.",
+          "Shizuka nai desu."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "'It isn't good.'",
+        "options": ["Iikunai desu.", "Ii ja nai desu.", "Yokunai desu."],
+        "answer": 2
+      },
+      {
+        "s": "'A quiet room.'",
+        "options": ["Shizuka heya.", "Shizuka na heya.", "Shizuka no heya."],
+        "answer": 1
+      },
+      {
+        "s": "'An old car.'",
+        "options": ["Furui kuruma.", "Furui na kuruma.", "Furui no kuruma."],
+        "answer": 0
+      },
+      {
+        "s": "Which one is a na-adjective?",
+        "options": ["samui", "kirei", "takai"],
+        "answer": 1
+      },
+      {
+        "s": "'It isn't expensive at all.' Zenzen ___ desu.",
+        "options": ["takai", "takakunai", "taka ja nai"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "このラーメンはおいしいですね。",
+    "でも、熱いです。少し辛いです。",
+    "辛くないですよ。全然。",
+    "それから、大きいです。",
+    "じゃ、私が食べます。",
+    "いいえ。熱くないです。辛くないです。おいしいです。",
+    "リクの部屋はきれいですか。",
+    "はい、きれいです。",
+    "全然きれいじゃないです。",
+    "静かですよ。",
+    "静かです。でも、きれいじゃないです。",
+    "私は暇じゃないです。今、忙しいです。",
+    "あれは新しい車ですね。",
+    "はい。きれいな車です。",
+    "高い車ですよ。",
+    "いい車です。",
+    "うちの車もいい車です。",
+    "うちのは古い車です。静かな車じゃないです。",
+    "今日は天気がいいですね。",
+    "よくないです。寒いです。",
+    "寒くないですよ。散歩に行きます。",
+    "公園は遠いです。",
+    "遠くないです。5分です。",
+    "ソファはもっと近いです。",
+    "このラーメンはおいしいです。",
+    "全然辛くないです。",
+    "きれいな車です。",
+    "天気はよくないです。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

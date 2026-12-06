@@ -1,0 +1,670 @@
+{
+  "code": "P8",
+  "video": "https://youtube.com/shorts/sxgvu7b_d28",
+  "title": "suki desu and jōzu desu",
+  "subtitle": "What you like, what you don't, and what you are good at, with ga",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 8,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku likes vegetables: French fries, and ketchup, which is tomato. He does not hate natto, he loves cake, and curry is his speciality. So is curry udon. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p008_suki_jozu/",
+  "aud_ext": "mp3?v=2612060504",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "What you like, what you don't, and what you are good at, with ga"
+    },
+    "scenes": [
+      {
+        "title": "Yasai",
+        "title_en": "Vegetables",
+        "image_note": "Dinner table. Emi's plate full of green vegetables; Riku's plate a mountain of French fries with a bottle of ketchup standing guard beside it.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Riku wa yasai ga [[suki]] desu ka.",
+            "kana": "リクはやさいがすきですか。",
+            "say": "リクは野菜が好きですか。",
+            "tr": {
+              "en": "Do you like vegetables?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai, [[suki]] desu.",
+            "kana": "はい、すきです。",
+            "say": "はい、好きです。",
+            "tr": {
+              "en": "Yes, I do."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Donna yasai ga [[suki]] desu ka.",
+            "kana": "どんなやさいがすきですか。",
+            "say": "どんな野菜が好きですか。",
+            "tr": {
+              "en": "What kind of vegetables do you like?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Furaido poteto ga [[suki]] desu.",
+            "kana": "フライドポテトがすきです。",
+            "say": "フライドポテトが好きです。",
+            "tr": {
+              "en": "I like French fries."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Sore wa yasai ja nai desu.",
+            "kana": "それはやさいじゃないです。",
+            "say": "それは野菜じゃないです。",
+            "tr": {
+              "en": "That's not a vegetable."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Kechappu mo [[suki]] desu. Tomato desu yo.",
+            "kana": "ケチャップもすきです。トマトですよ。",
+            "say": "ケチャップも好きです。トマトですよ。",
+            "tr": {
+              "en": "I like ketchup too. It's tomato, you know."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Nattō",
+        "title_en": "Natto",
+        "image_note": "Breakfast table. A small bowl of sticky natto in front of Riku, who leans as far back in his chair as it will go; Emi stirring her own natto happily; a slice of cake visible on the counter behind.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Asagohan wa nattō desu.",
+            "kana": "あさごはんはなっとうです。",
+            "say": "朝ご飯は納豆です。",
+            "tr": {
+              "en": "Breakfast is natto."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Nattō wa [[suki ja nai]] desu.",
+            "kana": "なっとうはすきじゃないです。",
+            "say": "納豆は好きじゃないです。",
+            "tr": {
+              "en": "I don't like natto."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Kirai]] desu ka.",
+            "kana": "きらいですか。",
+            "say": "嫌いですか。",
+            "tr": {
+              "en": "You hate it?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Kirai]] ja nai desu. [[Amari suki ja nai]] desu.",
+            "kana": "きらいじゃないです。あまりすきじゃないです。",
+            "say": "嫌いじゃないです。あまり好きじゃないです。",
+            "tr": {
+              "en": "I don't hate it. I don't like it much."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Karada ni ii desu yo.",
+            "kana": "からだにいいですよ。",
+            "say": "体にいいですよ。",
+            "tr": {
+              "en": "It's good for you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi wa kēki ga [[daisuki]] desu. Kēki mo karada ni ii desu ka.",
+            "kana": "わたしはケーキがだいすきです。ケーキもからだにいいですか。",
+            "say": "私はケーキが大好きです。ケーキも体にいいですか。",
+            "tr": {
+              "en": "I love cake. Is cake good for you too?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Ryōri",
+        "title_en": "Cooking",
+        "image_note": "Kitchen. Riku in an apron stirring a huge pot of curry, waving the compliment away with one hand; Emi tasting from a spoon; on the shelf, nothing but boxes of curry roux.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Riku wa ryōri ga [[jōzu]] desu ne.",
+            "kana": "リクはりょうりがじょうずですね。",
+            "say": "リクは料理が上手ですね。",
+            "tr": {
+              "en": "You're good at cooking, aren't you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Iie, iie. Mada [[heta]] desu.",
+            "kana": "いいえ、いいえ。まだへたです。",
+            "say": "いいえ、いいえ。まだ下手です。",
+            "tr": {
+              "en": "No, no. I'm still bad at it."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kono karē wa oishii desu yo.",
+            "kana": "このカレーはおいしいですよ。",
+            "say": "このカレーはおいしいですよ。",
+            "tr": {
+              "en": "This curry is delicious, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Arigatō. Karē wa [[tokui]] desu.",
+            "kana": "ありがとう。カレーはとくいです。",
+            "say": "ありがとう。カレーは得意です。",
+            "tr": {
+              "en": "Thank you. Curry is my speciality."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Hoka no ryōri wa?",
+            "kana": "ほかのりょうりは？",
+            "say": "他の料理は？",
+            "tr": {
+              "en": "And other dishes?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Karē udon mo [[tokui]] desu.",
+            "kana": "カレーうどんもとくいです。",
+            "say": "カレーうどんも得意です。",
+            "tr": {
+              "en": "Curry udon is also my speciality."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Karaoke",
+        "title_en": "Karaoke",
+        "image_note": "Karaoke room. Riku standing on the sofa with the microphone, eyes closed, mouth wide open; Emi with both hands over her ears; the glass of water on the table rippling.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Karaoke ni ikimasu ka.",
+            "kana": "カラオケにいきますか。",
+            "say": "カラオケに行きますか。",
+            "tr": {
+              "en": "Are we going to karaoke?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai! Watashi wa uta ga [[daisuki]] desu.",
+            "kana": "はい！わたしはうたがだいすきです。",
+            "say": "はい！私は歌が大好きです。",
+            "tr": {
+              "en": "Yes! I love singing."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Shitte imasu. Demo, [[jōzu ja nai]] desu ne.",
+            "kana": "しっています。でも、じょうずじゃないですね。",
+            "say": "知っています。でも、上手じゃないですね。",
+            "tr": {
+              "en": "I know. But you're not good at it, are you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Heta]] desu ka.",
+            "kana": "へたですか。",
+            "say": "下手ですか。",
+            "tr": {
+              "en": "Am I bad?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Uta wa [[heta]] desu. Demo, koe wa ōkii desu.",
+            "kana": "うたはへたです。でも、こえはおおきいです。",
+            "say": "歌は下手です。でも、声は大きいです。",
+            "tr": {
+              "en": "Your singing is bad. But your voice is loud."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Arigatō. Ōkii koe ga [[tokui]] desu.",
+            "kana": "ありがとう。おおきいこえがとくいです。",
+            "say": "ありがとう。大きい声が得意です。",
+            "tr": {
+              "en": "Thank you. A loud voice is my speciality."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: yasai ga suki desu. English says 'I like vegetables', with a verb. Is suki a verb?"
+        },
+        "a": {
+          "en": "No: it goes with [[desu]], like shizuka. Suki is a na-adjective, 'liked'. So the thing you like takes ga, not o."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: suki ja nai desu. How do you say you don't like something?"
+        },
+        "a": {
+          "en": "[[ja nai desu]], as for every na-adjective. Softer still: amari suki ja nai desu, I don't like it much."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Emi says jōzu desu ne. Riku answers Iie, iie. Mada heta desu. Is he really bad at cooking?"
+        },
+        "a": {
+          "en": "No. He is being [[modest]]. In Japanese you do not agree with praise, and you do not call yourself jōzu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Karē wa tokui desu. Riku does not say jōzu about himself. What does he say?"
+        },
+        "a": {
+          "en": "[[tokui]]: something I do well and am comfortable with. jōzu is for praising other people."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "A wa B [[ga suki desu]] = A likes B. Watashi wa yasai [[ga suki desu]]. The thing liked takes [[ga]], never o.",
+          "suki is a na-adjective, so the endings are the ones you know: suki [[ja nai desu]] (don't like), suki [[deshita]] (liked), suki [[na]] tabemono (a food I like).",
+          "[[daisuki]] = love, like very much. Kēki ga [[daisuki]] desu.",
+          "[[kirai]] = dislike, hate. It is a strong word. To be gentle, say [[amari suki ja nai desu]]: I don't like it much.",
+          "A wa B [[ga jōzu desu]] = A is good at B. A wa B [[ga heta desu]] = A is bad at B. Both are na-adjectives too.",
+          "Use jōzu for other people, as praise. About yourself, say [[tokui]] (my strong point) or, to be modest, mada heta desu.",
+          "When someone says Nihongo ga jōzu desu ne (your Japanese is good), the expected answer is Iie, mada mada desu: no, not yet.",
+          "To ask what kind: [[donna]] + noun. [[Donna]] ongaku ga suki desu ka: what kind of music do you like?",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Liking",
+          "rows": [
+            ["B ga [[daisuki]] desu", "love"],
+            ["B ga [[suki]] desu", "like"],
+            ["B wa [[amari suki ja nai]] desu", "don't like much"],
+            ["B wa [[suki ja nai]] desu", "don't like"],
+            ["B ga [[kirai]] desu", "dislike, hate"]
+          ]
+        },
+        {
+          "title": "Being good at",
+          "rows": [
+            [
+              "Emi wa uta ga [[jōzu]] desu.",
+              "Emi is good at singing. (praise)"
+            ],
+            [
+              "Watashi wa karē ga [[tokui]] desu.",
+              "Curry is my strong point. (yourself)"
+            ],
+            ["Watashi wa uta ga [[heta]] desu.", "I'm bad at singing."],
+            ["Iie, mada mada desu.", "No, not yet. (answer to praise)"]
+          ]
+        },
+        {
+          "title": "The same endings as shizuka",
+          "rows": [
+            ["suki desu", "suki [[ja nai]] desu"],
+            ["suki [[deshita]]", "suki [[ja nakatta]] desu"],
+            ["suki [[na]] tabemono", "a food I like"],
+            ["jōzu [[na]] hito", "a skilful person"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Sushi o suki desu.",
+        "right": "Sushi [[ga]] suki desu.",
+        "note": {
+          "en": "suki is not a verb, so no o. The thing liked takes ga."
+        }
+      },
+      {
+        "wrong": "Sushi ga sukimasu.",
+        "right": "Sushi ga [[suki desu]].",
+        "note": {
+          "en": "No -masu: suki goes with desu."
+        }
+      },
+      {
+        "wrong": "Nattō wa sukikunai desu.",
+        "right": "Nattō wa suki [[ja nai]] desu.",
+        "note": {
+          "en": "suki is a na-adjective: ja nai."
+        }
+      },
+      {
+        "wrong": "Amari suki desu.",
+        "right": "Amari suki [[ja nai]] desu.",
+        "note": {
+          "en": "amari needs a negative: not very."
+        }
+      },
+      {
+        "wrong": "Suki tabemono wa sushi desu.",
+        "right": "Suki [[na]] tabemono wa sushi desu.",
+        "note": {
+          "en": "na before a noun."
+        }
+      },
+      {
+        "wrong": "Watashi wa ryōri ga jōzu desu.",
+        "right": "Watashi wa ryōri ga [[tokui]] desu.",
+        "note": {
+          "en": "Not wrong grammar, but it sounds like boasting. About yourself: tokui."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Likes it, or doesn't?"
+        },
+        "labels": ["likes", "doesn't like"],
+        "items": [
+          {
+            "s": "Kēki ga daisuki desu.",
+            "answer": 0
+          },
+          {
+            "s": "Nattō wa suki ja nai desu.",
+            "answer": 1
+          },
+          {
+            "s": "Yasai ga suki desu.",
+            "answer": 0
+          },
+          {
+            "s": "Nattō ga kirai desu.",
+            "answer": 1
+          },
+          {
+            "s": "Uta ga suki desu.",
+            "answer": 0
+          },
+          {
+            "s": "Amari suki ja nai desu.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Watashi wa sushi ___ suki desu.",
+            "options": ["o", "ga", "ni"],
+            "answer": 1
+          },
+          {
+            "s": "Nattō wa suki ___ desu.  (don't like)",
+            "options": ["kunai", "ja nai", "masen"],
+            "answer": 1
+          },
+          {
+            "s": "Emi wa uta ga ___ desu ne.  (praise)",
+            "options": ["jōzu", "tokui", "suki"],
+            "answer": 0
+          },
+          {
+            "s": "Watashi wa karē ga ___ desu.  (about yourself)",
+            "options": ["jōzu", "tokui", "kirai na"],
+            "answer": 1
+          },
+          {
+            "s": "___ ongaku ga suki desu ka.  (what kind of)",
+            "options": ["Dō", "Donna", "Dare"],
+            "answer": 1
+          },
+          {
+            "s": "Suki ___ tabemono wa nan desu ka.",
+            "options": ["na", "no", "i"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Kēki ___ suki desu.  (particle)",
+            "answers": ["ga"]
+          },
+          {
+            "s": "Kēki ga ___ desu.  (love)",
+            "answers": ["daisuki"]
+          },
+          {
+            "s": "Nattō wa suki ___ desu.  (not: two words)",
+            "answers": ["ja nai", "janai"]
+          },
+          {
+            "s": "Riku wa uta ga ___ desu.  (bad at)",
+            "answers": ["heta"]
+          },
+          {
+            "s": "___ suki ja nai desu.  (not much)",
+            "answers": ["amari"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Sushi o suki desu.",
+            "answers": ["Sushi ga suki desu."]
+          },
+          {
+            "s": "Sushi ga sukimasu.",
+            "answers": ["Sushi ga suki desu."]
+          },
+          {
+            "s": "Nattō wa sukikunai desu.",
+            "answers": ["Nattō wa suki ja nai desu."]
+          },
+          {
+            "s": "Suki tabemono wa sushi desu.",
+            "answers": ["Suki na tabemono wa sushi desu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Kēki ga [[daisuki]] desu.",
+        "kana": "ケーキがだいすきです。",
+        "say": "ケーキが大好きです。",
+        "tr": {
+          "en": "I love cake."
+        }
+      },
+      {
+        "text": "Nattō wa [[amari suki ja nai]] desu.",
+        "kana": "なっとうはあまりすきじゃないです。",
+        "say": "納豆はあまり好きじゃないです。",
+        "tr": {
+          "en": "I don't like natto much."
+        }
+      },
+      {
+        "text": "Ryōri ga [[jōzu]] desu ne.",
+        "kana": "りょうりがじょうずですね。",
+        "say": "料理が上手ですね。",
+        "tr": {
+          "en": "You're good at cooking."
+        }
+      },
+      {
+        "text": "Iie, mada mada desu.",
+        "kana": "いいえ、まだまだです。",
+        "say": "いいえ、まだまだです。",
+        "tr": {
+          "en": "No, not yet."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'I like sushi.' Sushi ___ suki desu.",
+        "options": ["o", "ga", "de"],
+        "answer": 1
+      },
+      {
+        "s": "'I don't like natto.'",
+        "options": [
+          "Nattō wa suki ja nai desu.",
+          "Nattō wa sukikunai desu.",
+          "Nattō wa sukimasen."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'I love cake.'",
+        "options": [
+          "Kēki ga totemo desu.",
+          "Kēki ga daisuki desu.",
+          "Kēki o daisuki shimasu."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "The gentle way to say you don't like something:",
+        "options": ["Kirai desu.", "Daikirai desu.", "Amari suki ja nai desu."],
+        "answer": 2
+      },
+      {
+        "s": "Praising a friend's cooking:",
+        "options": [
+          "Ryōri ga jōzu desu ne.",
+          "Ryōri ga tokui desu ne.",
+          "Ryōri ga suki desu ne."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "Someone says: Nihongo ga jōzu desu ne. You answer:",
+        "options": [
+          "Hai, jōzu desu.",
+          "Iie, mada mada desu.",
+          "Hai, tokui desu."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "'A food I like.'",
+        "options": ["suki tabemono", "suki no tabemono", "suki na tabemono"],
+        "answer": 2
+      },
+      {
+        "s": "'What kind of music do you like?' ___ ongaku ga suki desu ka.",
+        "options": ["Donna", "Dō", "Nan"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "リクは野菜が好きですか。",
+    "はい、好きです。",
+    "どんな野菜が好きですか。",
+    "フライドポテトが好きです。",
+    "それは野菜じゃないです。",
+    "ケチャップも好きです。トマトですよ。",
+    "朝ご飯は納豆です。",
+    "納豆は好きじゃないです。",
+    "嫌いですか。",
+    "嫌いじゃないです。あまり好きじゃないです。",
+    "体にいいですよ。",
+    "私はケーキが大好きです。ケーキも体にいいですか。",
+    "リクは料理が上手ですね。",
+    "いいえ、いいえ。まだ下手です。",
+    "このカレーはおいしいですよ。",
+    "ありがとう。カレーは得意です。",
+    "他の料理は？",
+    "カレーうどんも得意です。",
+    "カラオケに行きますか。",
+    "はい！私は歌が大好きです。",
+    "知っています。でも、上手じゃないですね。",
+    "下手ですか。",
+    "歌は下手です。でも、声は大きいです。",
+    "ありがとう。大きい声が得意です。",
+    "ケーキが大好きです。",
+    "納豆はあまり好きじゃないです。",
+    "料理が上手ですね。",
+    "いいえ、まだまだです。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

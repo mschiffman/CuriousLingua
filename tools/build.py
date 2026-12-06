@@ -163,7 +163,8 @@ def code_of(L):
 
 
 def find_text(L):
-    """Every word a visitor may type to find this lesson: its number, title, heading, level, "keywords" and notes.
+    """Every word a visitor may type to find this lesson: its number, title, heading, level, "keywords" and notes,
+    and for an expression page the names of its groups and its title in each explanation language.
     The lines of a dialogue are left out: with them, an everyday word (merci, ça va) finds half the lessons."""
     parts = [L.get("title", ""), L.get("subtitle", ""), L.get("topic", ""), L.get("level", ""), L["slug"].replace("_", " ")]
     c = code_of(L)
@@ -171,6 +172,12 @@ def find_text(L):
         parts += [f"{c[0]}{c[1]}", f"{c[0]}{c[1]:03d}", str(c[1])]
     parts += list(L.get("keywords", ())) + list(L.get("notes", ()))
     parts += [sec.get("title", "") for sec in L.get("sections", ()) if isinstance(sec, dict)]
+    for cat in L.get("categories", ()):   # an expression page: the names of its groups, in every language it is explained in (not the cards)
+        if isinstance(cat, dict):
+            parts += [v for key, v in cat.items() if key != "desc" and isinstance(v, str)]
+            parts += [v[0] for v in (cat.get("tr") or {}).values() if isinstance(v, list) and v and isinstance(v[0], str)]
+    if isinstance(L.get("tr"), dict):   # and its own name in those languages
+        parts += [v.get("title", "") for v in L["tr"].values() if isinstance(v, dict)]
     raw = " ".join(str(x) for x in parts if x)
     closed = []   # d'accord is also found as daccord
     for w in raw.split():

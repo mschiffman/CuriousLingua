@@ -151,3 +151,22 @@ Living room, Friday evening. Emma showing Lucas a train time on her phone, '08:0
 **4. Depuis dix ans** (4.jpg)
 
 Living room. Lucas at a desk with a very thick, very dusty English textbook open at page one; a certificate on the wall reading 'Hello'; Emma leaning on the door frame.
+
+## C9: Le lieu et le temps : à, de… à, jusqu'à, vers, environ, entre
+Folder: img\grammar\fr\c009_a_de_jusqua_vers\
+
+**1. Le dimanche de Lucas** (1.jpg)
+
+Living room, Sunday. Lucas lying on the sofa in pyjamas under a blanket, eyes half closed; a dotted trail of footprints on the floor from the bedroom door to the sofa and from the sofa to the fridge; Emma standing with a coffee, following the trail with her eyes; a wall clock showing two o'clock.
+
+**2. À partir de lundi** (2.jpg)
+
+Street in the early morning. Emma in running clothes, already far ahead, pointing at a park in the distance; Lucas in a brand-new tracksuit stopped at the bakery door, fifty metres from their house, a croissant in his hand; a calendar page in the corner with Monday circled.
+
+**3. Vers huit heures** (3.jpg)
+
+Split picture. Left: Emma at home, on the phone, a table set for two, a wall clock showing seven. Right: Lucas at his office desk, on the phone, behind a very tall pile of files, relaxed, his jacket still on the back of the chair.
+
+**4. Entre nous** (4.jpg)
+
+Clothes shop. Emma holding up two dresses on hangers, one blue and one black, both with price tags, a long rail of dresses behind her; Lucas on the shop's waiting chair, eyes on his phone, which shows a football match.

@@ -1,0 +1,654 @@
+{
+  "code": "P9",
+  "video": "https://youtube.com/shorts/r8WScBL4QOQ",
+  "title": "-masen ka and -mashō",
+  "subtitle": "Inviting someone, saying 'let's', and offering to do something",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 9,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Emi invites Riku for a walk. He agrees: let's go in spring. He offers to carry her bag and needs a rest before they leave the front door. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p009_masen_ka_masho/",
+  "aud_ext": "mp3?v=2612060504",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Inviting someone, saying 'let's', and offering to do something"
+    },
+    "scenes": [
+      {
+        "title": "Sanpo",
+        "title_en": "A walk",
+        "image_note": "Living room, winter light. Emi at the door with her coat and scarf on, holding out Riku's coat; Riku on the sofa under a blanket, pointing at a wall calendar open at a page with cherry blossom.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Issho ni sanpo shi[[masen ka]].",
+            "kana": "いっしょにさんぽしませんか。",
+            "say": "一緒に散歩しませんか。",
+            "tr": {
+              "en": "Won't you come for a walk with me?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ii desu ne. Iki[[mashō]].",
+            "kana": "いいですね。いきましょう。",
+            "say": "いいですね。行きましょう。",
+            "tr": {
+              "en": "Good idea. Let's go."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, ima iki[[mashō]].",
+            "kana": "じゃ、いまいきましょう。",
+            "say": "じゃ、今行きましょう。",
+            "tr": {
+              "en": "Then let's go now."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ima desu ka. Ima wa chotto…",
+            "kana": "いまですか。いまはちょっと…",
+            "say": "今ですか。今はちょっと…",
+            "tr": {
+              "en": "Now? Now is a little…"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Itsu ga ii desu ka.",
+            "kana": "いつがいいですか。",
+            "say": "いつがいいですか。",
+            "tr": {
+              "en": "When is good?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Haru ni iki[[mashō]].",
+            "kana": "はるにいきましょう。",
+            "say": "春に行きましょう。",
+            "tr": {
+              "en": "Let's go in spring."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Resutoran",
+        "title_en": "The restaurant",
+        "image_note": "Kitchen, evening, an empty fridge standing open. Emi showing a restaurant on her phone; Riku nodding warmly, both hands deep in his pockets.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Konban, soto de tabe[[masen ka]].",
+            "kana": "こんばん、そとでたべませんか。",
+            "say": "今晩、外で食べませんか。",
+            "tr": {
+              "en": "Shall we eat out tonight?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ii desu ne. Nani o tabe[[mashō ka]].",
+            "kana": "いいですね。なにをたべましょうか。",
+            "say": "いいですね。何を食べましょうか。",
+            "tr": {
+              "en": "Lovely. What shall we eat?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Itarian wa dō desu ka.",
+            "kana": "イタリアンはどうですか。",
+            "say": "イタリアンはどうですか。",
+            "tr": {
+              "en": "How about Italian?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ii desu ne. Doko de tabe[[mashō ka]].",
+            "kana": "いいですね。どこでたべましょうか。",
+            "say": "いいですね。どこで食べましょうか。",
+            "tr": {
+              "en": "Lovely. Where shall we eat?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Eki no mae no mise wa dō desu ka.",
+            "kana": "えきのまえのみせはどうですか。",
+            "say": "駅の前の店はどうですか。",
+            "tr": {
+              "en": "How about the place in front of the station?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ii desu ne. Dare ga harai[[mashō ka]].",
+            "kana": "いいですね。だれがはらいましょうか。",
+            "say": "いいですね。誰が払いましょうか。",
+            "tr": {
+              "en": "Lovely. Who shall pay?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Nimotsu",
+        "title_en": "The bag",
+        "image_note": "Front hall. Riku holding Emi's large travel bag with both arms, knees bent, red in the face, one step from where he picked it up; Emi at the open door, keys in hand.",
+        "lines": [
+          {
+            "who": "Riku",
+            "text": "Sono nimotsu, mochi[[mashō ka]].",
+            "kana": "そのにもつ、もちましょうか。",
+            "say": "その荷物、持ちましょうか。",
+            "tr": {
+              "en": "Shall I carry that bag?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Arigatō. Onegai shimasu.",
+            "kana": "ありがとう。おねがいします。",
+            "say": "ありがとう。お願いします。",
+            "tr": {
+              "en": "Thank you. Yes, please."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "… Omoi desu ne.",
+            "kana": "…おもいですね。",
+            "say": "…重いですね。",
+            "tr": {
+              "en": "… It's heavy, isn't it."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Tetsudai[[mashō ka]].",
+            "kana": "てつだいましょうか。",
+            "say": "手伝いましょうか。",
+            "tr": {
+              "en": "Shall I help?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Iie, daijōbu desu. Sukoshi yasumi[[mashō]].",
+            "kana": "いいえ、だいじょうぶです。すこしやすみましょう。",
+            "say": "いいえ、大丈夫です。少し休みましょう。",
+            "tr": {
+              "en": "No, I'm fine. Let's rest a little."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Mada genkan desu yo.",
+            "kana": "まだげんかんですよ。",
+            "say": "まだ玄関ですよ。",
+            "tr": {
+              "en": "We're still at the front door."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sōji",
+        "title_en": "Cleaning",
+        "image_note": "Living room. Emi holding a vacuum cleaner in one hand and two cold beers in the other; Riku jumping up from the sofa, already reaching for a cloth.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kyō, issho ni sōji shi[[masen ka]].",
+            "kana": "きょう、いっしょにそうじしませんか。",
+            "say": "今日、一緒に掃除しませんか。",
+            "tr": {
+              "en": "Shall we clean together today?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sōji desu ka. Kyō wa chotto…",
+            "kana": "そうじですか。きょうはちょっと…",
+            "say": "掃除ですか。今日はちょっと…",
+            "tr": {
+              "en": "Cleaning? Today is a little…"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, ashita shi[[mashō]].",
+            "kana": "じゃ、あしたしましょう。",
+            "say": "じゃ、明日しましょう。",
+            "tr": {
+              "en": "Then let's do it tomorrow."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ashita mo chotto…",
+            "kana": "あしたもちょっと…",
+            "say": "明日もちょっと…",
+            "tr": {
+              "en": "Tomorrow is also a little…"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, watashi ga hitori de shimasu. Bīru mo hitori de nomimasu.",
+            "kana": "じゃ、わたしがひとりでします。ビールもひとりでのみます。",
+            "say": "じゃ、私が一人でします。ビールも一人で飲みます。",
+            "tr": {
+              "en": "Then I'll do it alone. And I'll drink the beer alone too."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sōji, shi[[mashō]]! Ima, shi[[mashō]]!",
+            "kana": "そうじ、しましょう！いま、しましょう！",
+            "say": "掃除、しましょう！今、しましょう！",
+            "tr": {
+              "en": "Let's clean! Let's do it now!"
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: sanpo shimasen ka. -masen is 'don't'. Is Emi asking why he doesn't walk?"
+        },
+        "a": {
+          "en": "No. A negative question is a polite [[invitation]]: won't you …? would you like to …?"
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 1: Ikimashō. What does -mashō add to the verb?"
+        },
+        "a": {
+          "en": "[[Let's]]. iki-masu → iki-mashō: let's go. It is also the way to say yes to an invitation."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Nani o tabemashō ka. Scene 3: Mochimashō ka. Same ending. Same meaning?"
+        },
+        "a": {
+          "en": "Almost. With 'we' in mind: [[shall we]] …? When you are the one who will do it: [[shall I]] …? An offer of help."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Kyō wa chotto… Riku never finishes the sentence. What is he saying?"
+        },
+        "a": {
+          "en": "[[No]]. 'Today is a little…' and the rest is left unsaid. It is the polite way to refuse: nobody says a flat iie."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "To invite: verb + [[-masen ka]]. Issho ni tabe[[masen ka]]: won't you eat with me? It is softer than asking with -masu ka.",
+          "Let's: take off -masu, add [[-mashō]]. iki-masu → iki[[mashō]]; tabe-masu → tabe[[mashō]]; shi-masu → shi[[mashō]].",
+          "To accept an invitation: Ii desu ne. Iki[[mashō]]. Or simply: Hai, zehi (yes, gladly).",
+          "To refuse without saying no: Sumimasen, kyō wa [[chotto]]… Leave it unfinished. The other person understands.",
+          "Shall we …? [[-mashō ka]], usually with a question word: Nani o tabe[[mashō ka]]. Doko de ai[[mashō ka]] (where shall we meet?).",
+          "Shall I …? The same [[-mashō ka]], offering to do something for someone: Mochi[[mashō ka]] (shall I carry it?). Mado o ake[[mashō ka]] (shall I open the window?).",
+          "To accept an offer: Onegai shimasu (yes, please). To decline: Iie, daijōbu desu (no, I'm fine).",
+          "[[issho ni]] = together. It often goes with an invitation: Issho ni ikimasen ka.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "-masu → -mashō",
+          "rows": [
+            ["iki[[masu]]", "iki[[mashō]] · let's go"],
+            ["tabe[[masu]]", "tabe[[mashō]] · let's eat"],
+            ["shi[[masu]]", "shi[[mashō]] · let's do it"],
+            ["yasumi[[masu]]", "yasumi[[mashō]] · let's rest"],
+            ["ai[[masu]]", "ai[[mashō]] · let's meet"]
+          ]
+        },
+        {
+          "title": "Three endings",
+          "rows": [
+            ["Iki[[masen ka]].", "Won't you come? (invitation)"],
+            ["Iki[[mashō]].", "Let's go."],
+            ["Doko ni iki[[mashō ka]].", "Where shall we go?"],
+            ["Mochi[[mashō ka]].", "Shall I carry it? (offer)"]
+          ]
+        },
+        {
+          "title": "Answers",
+          "rows": [
+            ["to an invitation, yes", "Ii desu ne. Ikimashō."],
+            ["to an invitation, no", "Sumimasen, kyō wa [[chotto]]…"],
+            ["to an offer, yes", "Arigatō. Onegai shimasu."],
+            ["to an offer, no", "Iie, daijōbu desu."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Issho ni ikitai desu ka.",
+        "right": "Issho ni iki[[masen ka]].",
+        "note": {
+          "en": "Don't invite with -tai: 'do you want to' is too direct. Use -masen ka."
+        }
+      },
+      {
+        "wrong": "Tabemasumashō.",
+        "right": "Tabe[[mashō]].",
+        "note": {
+          "en": "Take -masu off first: tabe + mashō."
+        }
+      },
+      {
+        "wrong": "Ikimasen ka. — Hai, ikimasen.",
+        "right": "Ikimasen ka. — Hai, iki[[mashō]].",
+        "note": {
+          "en": "It was an invitation, not a negative. 'Hai, ikimasen' means 'that's right, I'm not going'."
+        }
+      },
+      {
+        "wrong": "Ikimasen ka. — Iie, ikimasen.",
+        "right": "Ikimasen ka. — Sumimasen, kyō wa [[chotto]]…",
+        "note": {
+          "en": "Correct grammar, but much too blunt. Refuse with chotto…"
+        }
+      },
+      {
+        "wrong": "Mochimasu ka.",
+        "right": "Mochi[[mashō ka]].",
+        "note": {
+          "en": "Mochimasu ka asks 'will you carry it?'. To offer, use -mashō ka."
+        }
+      },
+      {
+        "wrong": "Nani o tabemasen ka.",
+        "right": "Nani o tabe[[mashō ka]].",
+        "note": {
+          "en": "With a question word (nani, doko, itsu), use -mashō ka."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "An invitation, or an offer to do it yourself?"
+        },
+        "labels": ["invitation", "offer"],
+        "items": [
+          {
+            "s": "Issho ni tabemasen ka.",
+            "answer": 0
+          },
+          {
+            "s": "Mochimashō ka.",
+            "answer": 1
+          },
+          {
+            "s": "Eiga o mimasen ka.",
+            "answer": 0
+          },
+          {
+            "s": "Tetsudaimashō ka.",
+            "answer": 1
+          },
+          {
+            "s": "Sanpo shimasen ka.",
+            "answer": 0
+          },
+          {
+            "s": "Mado o akemashō ka.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Issho ni iki___.  (invitation)",
+            "options": ["masen ka", "tai desu ka", "masu"],
+            "answer": 0
+          },
+          {
+            "s": "Ii desu ne. Iki___.",
+            "options": ["masen", "mashō", "mashita"],
+            "answer": 1
+          },
+          {
+            "s": "Nani o tabe___.  (what shall we eat?)",
+            "options": ["masen ka", "mashō ka", "masu"],
+            "answer": 1
+          },
+          {
+            "s": "Sumimasen, kyō wa ___…",
+            "options": ["chotto", "totemo", "zenzen"],
+            "answer": 0
+          },
+          {
+            "s": "Mochimashō ka. — Arigatō. ___.",
+            "options": ["Daijōbu desu", "Onegai shimasu", "Chotto"],
+            "answer": 1
+          },
+          {
+            "s": "___ ni sōji shimasen ka.  (together)",
+            "options": ["Hitori", "Issho", "Chotto"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the form asked for"
+        },
+        "items": [
+          {
+            "s": "ikimasu → let's go: ___",
+            "answers": ["ikimashō", "ikimashou", "ikimasho"]
+          },
+          {
+            "s": "tabemasu → let's eat: ___",
+            "answers": ["tabemashō", "tabemashou", "tabemasho"]
+          },
+          {
+            "s": "mimasu → won't you watch?: ___ ka",
+            "answers": ["mimasen"]
+          },
+          {
+            "s": "shimasu → let's do it: ___",
+            "answers": ["shimashō", "shimashou", "shimasho"]
+          },
+          {
+            "s": "mochimasu → shall I carry it?: ___ ka",
+            "answers": ["mochimashō", "mochimashou", "mochimasho"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Issho ni ikitai desu ka.",
+            "answers": ["Issho ni ikimasen ka."]
+          },
+          {
+            "s": "Tabemasumashō.",
+            "answers": ["Tabemashō."]
+          },
+          {
+            "s": "Nani o tabemasen ka.",
+            "answers": ["Nani o tabemashō ka."]
+          },
+          {
+            "s": "Mochimasu ka.",
+            "answers": ["Mochimashō ka."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Issho ni iki[[masen ka]].",
+        "kana": "いっしょにいきませんか。",
+        "say": "一緒に行きませんか。",
+        "tr": {
+          "en": "Won't you come with me?"
+        }
+      },
+      {
+        "text": "Ii desu ne. Iki[[mashō]].",
+        "kana": "いいですね。いきましょう。",
+        "say": "いいですね。行きましょう。",
+        "tr": {
+          "en": "Good idea. Let's go."
+        }
+      },
+      {
+        "text": "Sumimasen, kyō wa [[chotto]]…",
+        "kana": "すみません、きょうはちょっと…",
+        "say": "すみません、今日はちょっと…",
+        "tr": {
+          "en": "Sorry, today is a little…"
+        }
+      },
+      {
+        "text": "Tetsudai[[mashō ka]].",
+        "kana": "てつだいましょうか。",
+        "say": "手伝いましょうか。",
+        "tr": {
+          "en": "Shall I help?"
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'Won't you eat with me?' Issho ni ___.",
+        "options": ["tabetai desu ka", "tabemasen ka", "tabemasen"],
+        "answer": 1
+      },
+      {
+        "s": "'Let's go.'",
+        "options": ["Ikimashō.", "Ikimasen.", "Ikimashita."],
+        "answer": 0
+      },
+      {
+        "s": "Ikimasen ka. — You want to go. You say:",
+        "options": [
+          "Hai, ikimasen.",
+          "Ii desu ne. Ikimashō.",
+          "Hai, ikimasen ka."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "Ikimasen ka. — You don't want to go. You say:",
+        "options": [
+          "Iie, ikimasen.",
+          "Ikitakunai desu.",
+          "Sumimasen, kyō wa chotto…"
+        ],
+        "answer": 2
+      },
+      {
+        "s": "'Where shall we eat?' Doko de ___.",
+        "options": ["tabemashō ka", "tabemasen ka", "tabetai"],
+        "answer": 0
+      },
+      {
+        "s": "You see someone with a heavy bag. You say:",
+        "options": ["Mochimasu ka.", "Mochimashō ka.", "Mochimasen ka."],
+        "answer": 1
+      },
+      {
+        "s": "Tetsudaimashō ka. — You would like the help. You say:",
+        "options": ["Onegai shimasu.", "Daijōbu desu.", "Chotto…"],
+        "answer": 0
+      },
+      {
+        "s": "shimasu → 'let's do it'",
+        "options": ["shimasen", "shimashō", "shitai"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "一緒に散歩しませんか。",
+    "いいですね。行きましょう。",
+    "じゃ、今行きましょう。",
+    "今ですか。今はちょっと…",
+    "いつがいいですか。",
+    "春に行きましょう。",
+    "今晩、外で食べませんか。",
+    "いいですね。何を食べましょうか。",
+    "イタリアンはどうですか。",
+    "いいですね。どこで食べましょうか。",
+    "駅の前の店はどうですか。",
+    "いいですね。誰が払いましょうか。",
+    "その荷物、持ちましょうか。",
+    "ありがとう。お願いします。",
+    "…重いですね。",
+    "手伝いましょうか。",
+    "いいえ、大丈夫です。少し休みましょう。",
+    "まだ玄関ですよ。",
+    "今日、一緒に掃除しませんか。",
+    "掃除ですか。今日はちょっと…",
+    "じゃ、明日しましょう。",
+    "明日もちょっと…",
+    "じゃ、私が一人でします。ビールも一人で飲みます。",
+    "掃除、しましょう！今、しましょう！",
+    "一緒に行きませんか。",
+    "いいですね。行きましょう。",
+    "すみません、今日はちょっと…"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "code": "P10",
+  "video": "https://youtube.com/shorts/cTr0BroGock",
+  "title": "hitotsu, futatsu and counters",
+  "subtitle": "Counting things, people, flat things and long things, and asking how many and how much",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 10,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku orders three cakes: one for tomorrow, one for today, one for now. He orders six pizzas for four people. And his new shoes cost three thousand yen, give or take a zero. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p010_counting/",
+  "aud_ext": "mp3?v=2612060504",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Counting things, people, flat things and long things, and asking how many and how much"
+    },
+    "scenes": [
+      {
+        "title": "Kēki-ya",
+        "title_en": "The cake shop",
+        "image_note": "Cake shop counter. Emi holding up two fingers to the assistant; Riku beside her holding up three, his other hand already pointing at a cake in the glass case.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Sumimasen. Kono kēki o [[futatsu]] kudasai.",
+            "kana": "すみません。このケーキをふたつください。",
+            "say": "すみません。このケーキを二つください。",
+            "tr": {
+              "en": "Excuse me. Two of these cakes, please."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi wa [[mittsu]] kudasai.",
+            "kana": "わたしはみっつください。",
+            "say": "私は三つください。",
+            "tr": {
+              "en": "Three for me, please."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Mittsu desu ka. Zenbu de [[itsutsu]] desu yo.",
+            "kana": "みっつですか。ぜんぶでいつつですよ。",
+            "say": "三つですか。全部で五つですよ。",
+            "tr": {
+              "en": "Three? That makes five altogether."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. [[Hitotsu]] wa ashita no desu.",
+            "kana": "はい。ひとつはあしたのです。",
+            "say": "はい。一つは明日のです。",
+            "tr": {
+              "en": "Yes. One is for tomorrow."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Futatsu]] wa?",
+            "kana": "ふたつは？",
+            "say": "二つは？",
+            "tr": {
+              "en": "And the other two?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Hitotsu]] wa kyō no desu. [[Hitotsu]] wa ima no desu.",
+            "kana": "ひとつはきょうのです。ひとつはいまのです。",
+            "say": "一つは今日のです。一つは今のです。",
+            "tr": {
+              "en": "One is for today. One is for now."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Nan-nin",
+        "title_en": "How many people",
+        "image_note": "Living room. Riku on the phone ordering, six fingers up; Emi counting four on her own fingers; a party list on the table with four names.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Doyōbi no pātī wa [[nan-nin]] desu ka.",
+            "kana": "どようびのパーティーはなんにんですか。",
+            "say": "土曜日のパーティーは何人ですか。",
+            "tr": {
+              "en": "How many people for Saturday's party?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Yo-nin]] desu. Tanaka-san to, Satō-san to, Emi to watashi desu.",
+            "kana": "よにんです。たなかさんと、さとうさんと、エミとわたしです。",
+            "say": "四人です。田中さんと、佐藤さんと、エミと私です。",
+            "tr": {
+              "en": "Four. Mr Tanaka, Mr Sato, you and me."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Piza wa [[nan-mai]] chūmon shimasu ka.",
+            "kana": "ピザはなんまいちゅうもんしますか。",
+            "say": "ピザは何枚注文しますか。",
+            "tr": {
+              "en": "How many pizzas are we ordering?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Roku-mai]] desu.",
+            "kana": "ろくまいです。",
+            "say": "六枚です。",
+            "tr": {
+              "en": "Six."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Yo-nin]] de [[roku-mai]] desu ka.",
+            "kana": "よにんでろくまいですか。",
+            "say": "四人で六枚ですか。",
+            "tr": {
+              "en": "Six for four people?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Minna wa [[ichi-mai]] desu. Watashi wa [[san-mai]] desu.",
+            "kana": "はい。みんなはいちまいです。わたしはさんまいです。",
+            "say": "はい。みんなは一枚です。私は三枚です。",
+            "tr": {
+              "en": "Yes. One for everyone else. Three for me."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Bīru",
+        "title_en": "The beer",
+        "image_note": "Kitchen. Emi holding the fridge door open: one lonely bottle of beer on the shelf; Riku counting on his fingers; five empty bottles lined up by the bin.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Reizōko ni bīru ga [[nan-bon]] arimasu ka.",
+            "kana": "れいぞうこにビールがなんぼんありますか。",
+            "say": "冷蔵庫にビールが何本ありますか。",
+            "tr": {
+              "en": "How many beers are there in the fridge?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Ip-pon]] arimasu.",
+            "kana": "いっぽんあります。",
+            "say": "一本あります。",
+            "tr": {
+              "en": "There is one."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Kinō, [[rop-pon]] kaimashita yo.",
+            "kana": "きのう、ろっぽんかいましたよ。",
+            "say": "昨日、六本買いましたよ。",
+            "tr": {
+              "en": "I bought six yesterday."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Kinō wa [[rop-pon]] arimashita.",
+            "kana": "はい。きのうはろっぽんありました。",
+            "say": "はい。昨日は六本ありました。",
+            "tr": {
+              "en": "Yes. Yesterday there were six."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ja, [[go-hon]] wa doko desu ka.",
+            "kana": "じゃ、ごほんはどこですか。",
+            "say": "じゃ、五本はどこですか。",
+            "tr": {
+              "en": "Then where are the other five?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tanaka-san ga [[ni-hon]] nomimashita. Watashi wa [[san-bon]] dake desu.",
+            "kana": "たなかさんがにほんのみました。わたしはさんぼんだけです。",
+            "say": "田中さんが二本飲みました。私は三本だけです。",
+            "tr": {
+              "en": "Mr Tanaka drank two. I only had three."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Ikura",
+        "title_en": "How much",
+        "image_note": "Hallway. Riku in shiny new shoes, hands behind his back; Emi holding a long receipt up to the light and counting the zeros with her finger.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Atarashii kutsu desu ne. [[Ikura]] deshita ka.",
+            "kana": "あたらしいくつですね。いくらでしたか。",
+            "say": "新しい靴ですね。いくらでしたか。",
+            "tr": {
+              "en": "New shoes. How much were they?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "[[Sanzen-en]] deshita.",
+            "kana": "さんぜんえんでした。",
+            "say": "三千円でした。",
+            "tr": {
+              "en": "Three thousand yen."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Yasui desu ne. Reshīto wa arimasu ka.",
+            "kana": "やすいですね。レシートはありますか。",
+            "say": "安いですね。レシートはありますか。",
+            "tr": {
+              "en": "That's cheap. Do you have the receipt?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "… Hai.",
+            "kana": "…はい。",
+            "say": "…はい。",
+            "tr": {
+              "en": "… Yes."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "[[Sanman-en]] desu yo. Zero ga [[hitotsu]] ōi desu.",
+            "kana": "さんまんえんですよ。ゼロがひとつおおいです。",
+            "say": "三万円ですよ。ゼロが一つ多いです。",
+            "tr": {
+              "en": "It says thirty thousand yen. That's one zero more."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Zero wa chiisai sūji desu.",
+            "kana": "ゼロはちいさいすうじです。",
+            "say": "ゼロは小さい数字です。",
+            "tr": {
+              "en": "Zero is a small number."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Kēki o futatsu kudasai. Where is the number: before the cake, or after?"
+        },
+        "a": {
+          "en": "[[After]] the thing and its particle, just before the verb: kēki o futatsu kudasai. And the number takes no particle of its own."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: yo-nin, roku-mai. Scene 3: rop-pon. The number is followed by a little word. Why three different ones?"
+        },
+        "a": {
+          "en": "They are [[counters]], chosen by what you count: -nin for people, -mai for flat things (pizzas, paper, tickets), -hon for long things (bottles, pens, umbrellas)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: ip-pon, ni-hon, san-bon. The counter is -hon. What is going on?"
+        },
+        "a": {
+          "en": "Its first sound changes after some numbers: [[-pon]] after 1, 6, 8, 10; [[-bon]] after 3 and nan; -hon after the rest."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: sanzen-en, sanman-en. What are sen and man?"
+        },
+        "a": {
+          "en": "[[sen]] = 1,000. [[man]] = 10,000. Japanese counts in ten-thousands: 30,000 is 'three man', sanman."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "For things with no special counter, up to ten: [[hitotsu, futatsu, mittsu, yottsu, itsutsu, muttsu, nanatsu, yattsu, kokonotsu, tō]]. They work for almost anything: cakes, apples, chairs, ideas.",
+          "The number goes after the thing and its particle, and takes no particle itself: Kēki o [[futatsu]] kudasai. Ringo ga [[mittsu]] arimasu.",
+          "People: [[hitori]] (1), [[futari]] (2), then number + [[-nin]]: san-nin, yo-nin, go-nin. Four is yo-nin, not yon-nin or shi-nin.",
+          "Flat things (paper, tickets, pizzas, shirts): number + [[-mai]]. ichi-mai, ni-mai, san-mai. No sound changes.",
+          "Long things (bottles, pens, umbrellas, bananas): number + [[-hon]], with sound changes: ip-[[pon]], ni-hon, san-[[bon]], yon-hon, go-hon, rop-[[pon]], nana-hon, hap-[[pon]], kyū-hon, jup-[[pon]].",
+          "To ask how many: [[ikutsu]] (things), [[nan-nin]] (people), [[nan-mai]], [[nan-bon]]. Ikutsu arimasu ka.",
+          "To ask the price: [[Ikura desu ka]]. Prices: hyaku (100), sen (1,000), man (10,000) + en. Watch sanbyaku (300), roppyaku (600), happyaku (800), sanzen (3,000), hassen (8,000).",
+          "10,000 is [[ichiman]], always with ichi. 100 and 1,000 are plain hyaku and sen.",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Things: 1 to 10",
+          "rows": [
+            ["1 · 2", "[[hitotsu]] · [[futatsu]]"],
+            ["3 · 4", "[[mittsu]] · [[yottsu]]"],
+            ["5 · 6", "[[itsutsu]] · [[muttsu]]"],
+            ["7 · 8", "[[nanatsu]] · [[yattsu]]"],
+            ["9 · 10", "[[kokonotsu]] · [[tō]]"],
+            ["how many?", "[[ikutsu]]"]
+          ]
+        },
+        {
+          "title": "People and flat things",
+          "rows": [
+            ["1", "[[hitori]] · ichi-mai"],
+            ["2", "[[futari]] · ni-mai"],
+            ["3", "san-nin · san-mai"],
+            ["4", "[[yo-nin]] · yon-mai"],
+            ["5", "go-nin · go-mai"],
+            ["how many?", "nan-nin · nan-mai"]
+          ]
+        },
+        {
+          "title": "Long things: -hon",
+          "rows": [
+            ["1 · 2 · 3", "ip-[[pon]] · ni-hon · san-[[bon]]"],
+            ["4 · 5 · 6", "yon-hon · go-hon · rop-[[pon]]"],
+            ["7 · 8", "nana-hon · hap-[[pon]]"],
+            ["9 · 10", "kyū-hon · jup-[[pon]]"],
+            ["how many?", "nan-[[bon]]"]
+          ]
+        },
+        {
+          "title": "Prices",
+          "rows": [
+            [
+              "100 · 300 · 600 · 800",
+              "hyaku · san[[byaku]] · rop[[pyaku]] · hap[[pyaku]]"
+            ],
+            ["1,000 · 3,000 · 8,000", "sen · san[[zen]] · has[[sen]]"],
+            ["10,000 · 30,000", "[[ichiman]] · sanman"],
+            ["Ikura desu ka.", "How much is it?"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Kēki o ni kudasai.",
+        "right": "Kēki o [[futatsu]] kudasai.",
+        "note": {
+          "en": "A bare number is not enough: use futatsu, or a counter."
+        }
+      },
+      {
+        "wrong": "Kēki o futatsu o kudasai.",
+        "right": "Kēki o [[futatsu]] kudasai.",
+        "note": {
+          "en": "No particle after the number."
+        }
+      },
+      {
+        "wrong": "Ichi-nin desu.",
+        "right": "[[Hitori]] desu.",
+        "note": {
+          "en": "One person is hitori; two is futari."
+        }
+      },
+      {
+        "wrong": "Shi-nin desu.",
+        "right": "[[Yo-nin]] desu.",
+        "note": {
+          "en": "Four people is yo-nin. Shinin sounds like 'a dead person'."
+        }
+      },
+      {
+        "wrong": "Bīru o ichi-hon kudasai.",
+        "right": "Bīru o [[ip-pon]] kudasai.",
+        "note": {
+          "en": "1, 6, 8 and 10 take -pon: ip-pon, rop-pon, hap-pon, jup-pon."
+        }
+      },
+      {
+        "wrong": "Jūsen-en desu.",
+        "right": "[[Ichiman]]-en desu.",
+        "note": {
+          "en": "10,000 is one man, not 'ten thousand'."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Flat or long? Which counter?"
+        },
+        "labels": ["-mai", "-hon"],
+        "items": [
+          {
+            "s": "piza (pizza)",
+            "answer": 0
+          },
+          {
+            "s": "bīru (bottle of beer)",
+            "answer": 1
+          },
+          {
+            "s": "kippu (ticket)",
+            "answer": 0
+          },
+          {
+            "s": "kasa (umbrella)",
+            "answer": 1
+          },
+          {
+            "s": "kami (paper)",
+            "answer": 0
+          },
+          {
+            "s": "pen (pen)",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Kēki o ___ kudasai.  (2)",
+            "options": ["ni", "futatsu", "futari"],
+            "answer": 1
+          },
+          {
+            "s": "Pātī wa ___ desu.  (4 people)",
+            "options": ["yo-nin", "shi-nin", "yottsu"],
+            "answer": 0
+          },
+          {
+            "s": "Bīru ga ___ arimasu.  (1 bottle)",
+            "options": ["ichi-hon", "ip-pon", "ichi-mai"],
+            "answer": 1
+          },
+          {
+            "s": "Kippu o ___ kudasai.  (2 tickets)",
+            "options": ["ni-hon", "futari", "ni-mai"],
+            "answer": 2
+          },
+          {
+            "s": "Kono kutsu wa ___ desu ka.  (how much)",
+            "options": ["ikutsu", "ikura", "nan-nin"],
+            "answer": 1
+          },
+          {
+            "s": "30,000 yen = ___-en",
+            "options": ["sanzen", "sanman", "sanjūsen"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the number word"
+        },
+        "items": [
+          {
+            "s": "3 cakes: kēki o ___ kudasai",
+            "answers": ["mittsu"]
+          },
+          {
+            "s": "2 people: ___ desu",
+            "answers": ["futari"]
+          },
+          {
+            "s": "3 bottles: ___ arimasu",
+            "answers": ["san-bon", "sanbon"]
+          },
+          {
+            "s": "5 things: ___ kudasai",
+            "answers": ["itsutsu"]
+          },
+          {
+            "s": "6 bottles: ___ kaimashita",
+            "answers": ["rop-pon", "roppon"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Kēki o ni kudasai.",
+            "answers": ["Kēki o futatsu kudasai."]
+          },
+          {
+            "s": "Ichi-nin desu.",
+            "answers": ["Hitori desu."]
+          },
+          {
+            "s": "Kēki o futatsu o kudasai.",
+            "answers": ["Kēki o futatsu kudasai."]
+          },
+          {
+            "s": "Bīru o ichi-hon kudasai.",
+            "answers": ["Bīru o ip-pon kudasai.", "Bīru o ippon kudasai."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Kēki o [[futatsu]] kudasai.",
+        "kana": "ケーキをふたつください。",
+        "say": "ケーキを二つください。",
+        "tr": {
+          "en": "Two cakes, please."
+        }
+      },
+      {
+        "text": "[[Yo-nin]] desu.",
+        "kana": "よにんです。",
+        "say": "四人です。",
+        "tr": {
+          "en": "There are four of us."
+        }
+      },
+      {
+        "text": "Bīru o [[ip-pon]] kudasai.",
+        "kana": "ビールをいっぽんください。",
+        "say": "ビールを一本ください。",
+        "tr": {
+          "en": "One beer, please."
+        }
+      },
+      {
+        "text": "[[Ikura]] desu ka.",
+        "kana": "いくらですか。",
+        "say": "いくらですか。",
+        "tr": {
+          "en": "How much is it?"
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'Two cakes, please.' Kēki o ___ kudasai.",
+        "options": ["ni", "futatsu", "ni-nin"],
+        "answer": 1
+      },
+      {
+        "s": "'Three, please.' (cakes)",
+        "options": ["Mittsu kudasai.", "Muttsu kudasai.", "San kudasai."],
+        "answer": 0
+      },
+      {
+        "s": "'One person.'",
+        "options": ["Ichi-nin.", "Hitotsu.", "Hitori."],
+        "answer": 2
+      },
+      {
+        "s": "'Four people.'",
+        "options": ["Yo-nin.", "Shi-nin.", "Yottsu-nin."],
+        "answer": 0
+      },
+      {
+        "s": "'Six bottles.'",
+        "options": ["Roku-hon.", "Rop-pon.", "Roku-mai."],
+        "answer": 1
+      },
+      {
+        "s": "'Two tickets, please.' Kippu o ___ kudasai.",
+        "options": ["ni-hon", "futari", "ni-mai"],
+        "answer": 2
+      },
+      {
+        "s": "'How much is it?'",
+        "options": ["Ikutsu desu ka.", "Ikura desu ka.", "Nan-nin desu ka."],
+        "answer": 1
+      },
+      {
+        "s": "10,000 yen",
+        "options": ["jūsen-en", "ichiman-en", "sen-en"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "すみません。このケーキを二つください。",
+    "私は三つください。",
+    "三つですか。全部で五つですよ。",
+    "はい。一つは明日のです。",
+    "二つは？",
+    "一つは今日のです。一つは今のです。",
+    "土曜日のパーティーは何人ですか。",
+    "四人です。田中さんと、佐藤さんと、エミと私です。",
+    "ピザは何枚注文しますか。",
+    "六枚です。",
+    "四人で六枚ですか。",
+    "はい。みんなは一枚です。私は三枚です。",
+    "冷蔵庫にビールが何本ありますか。",
+    "一本あります。",
+    "昨日、六本買いましたよ。",
+    "はい。昨日は六本ありました。",
+    "じゃ、五本はどこですか。",
+    "田中さんが二本飲みました。私は三本だけです。",
+    "新しい靴ですね。いくらでしたか。",
+    "三千円でした。",
+    "安いですね。レシートはありますか。",
+    "…はい。",
+    "三万円ですよ。ゼロが一つ多いです。",
+    "ゼロは小さい数字です。",
+    "ケーキを二つください。",
+    "四人です。",
+    "ビールを一本ください。",
+    "いくらですか。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

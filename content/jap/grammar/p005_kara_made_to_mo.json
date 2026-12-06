@@ -1,0 +1,650 @@
+{
+  "code": "P5",
+  "video": "https://youtube.com/shorts/AXxHtaL4uI8",
+  "title": "kara, made, to, mo",
+  "subtitle": "From, until, with, and too: four small words after the noun",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 5,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other. Not recorded yet. No video line yet.",
+  "intro": "Riku works from nine to five, with lunch from twelve to two. He walks from the house to the taxi. And he will do the diet too, from tomorrow. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p005_kara_made_to_mo/",
+  "aud_ext": "mp3?v=2612060502",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "From, until, with, and too: four small words after the noun"
+    },
+    "scenes": [
+      {
+        "title": "Shigoto",
+        "title_en": "Work",
+        "image_note": "Kitchen, morning. Emi with a coffee, looking at a wall clock; Riku in a shirt and tie, relaxed, holding a large lunch box in one hand and a small pillow under the other arm.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Shigoto wa nan-ji [[kara]] desu ka.",
+            "kana": "しごとはなんじからですか。",
+            "say": "仕事は何時からですか。",
+            "tr": {
+              "en": "What time does work start?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ku-ji [[kara]] go-ji [[made]] desu.",
+            "kana": "くじからごじまでです。",
+            "say": "九時から五時までです。",
+            "tr": {
+              "en": "It's from nine to five."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Hirugohan wa?",
+            "kana": "ひるごはんは？",
+            "say": "昼ご飯は？",
+            "tr": {
+              "en": "And lunch?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Jūni-ji [[kara]] ni-ji [[made]] desu.",
+            "kana": "じゅうにじからにじまでです。",
+            "say": "十二時から二時までです。",
+            "tr": {
+              "en": "From twelve to two."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ni-jikan desu ka. Nagai desu ne.",
+            "kana": "にじかんですか。ながいですね。",
+            "say": "二時間ですか。長いですね。",
+            "tr": {
+              "en": "Two hours? That's long."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Ichi-ji [[kara]] ni-ji [[made]], nemasu.",
+            "kana": "はい。いちじからにじまで、ねます。",
+            "say": "はい。一時から二時まで、寝ます。",
+            "tr": {
+              "en": "Yes. From one to two, I sleep."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Eki",
+        "title_en": "The station",
+        "image_note": "Front door of a house. Emi in walking shoes pointing down the street to a small station in the distance; a taxi parked at the kerb three steps from the door; Riku already walking towards the taxi.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Uchi [[kara]] eki [[made]], aruite juppun desu.",
+            "kana": "うちからえきまで、あるいてじゅっぷんです。",
+            "say": "うちから駅まで、歩いて10分です。",
+            "tr": {
+              "en": "From home to the station, it's ten minutes on foot."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Tōi desu ne. Takushī de ikimasu.",
+            "kana": "とおいですね。タクシーでいきます。",
+            "say": "遠いですね。タクシーで行きます。",
+            "tr": {
+              "en": "That's far. I'll go by taxi."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Juppun desu yo. Arukimasu.",
+            "kana": "じゅっぷんですよ。あるきます。",
+            "say": "10分ですよ。歩きます。",
+            "tr": {
+              "en": "It's ten minutes! We're walking."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Doko [[kara]] doko [[made]] desu ka.",
+            "kana": "どこからどこまでですか。",
+            "say": "どこからどこまでですか。",
+            "tr": {
+              "en": "From where to where?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Uchi [[kara]] eki [[made]] desu.",
+            "kana": "うちからえきまでです。",
+            "say": "うちから駅までです。",
+            "tr": {
+              "en": "From home to the station."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Wakarimashita. Uchi [[kara]] takushī [[made]], arukimasu.",
+            "kana": "わかりました。うちからタクシーまで、あるきます。",
+            "say": "分かりました。うちからタクシーまで、歩きます。",
+            "tr": {
+              "en": "Understood. I'll walk from the house to the taxi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Dare to",
+        "title_en": "With whom",
+        "image_note": "Living room. Emi putting on her coat, cinema tickets in her hand; Riku on the sofa next to a cat; on the low table, a box of sushi with a note stuck on it.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Doyōbi, tomodachi [[to]] eiga o mimasu.",
+            "kana": "どようび、ともだちとえいがをみます。",
+            "say": "土曜日、友達と映画を見ます。",
+            "tr": {
+              "en": "On Saturday, I'm seeing a film with a friend."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sō desu ka. Watashi wa dare [[to]] bangohan o tabemasu ka.",
+            "kana": "そうですか。わたしはだれとばんごはんをたべますか。",
+            "say": "そうですか。私は誰と晩ご飯を食べますか。",
+            "tr": {
+              "en": "I see. And who do I have dinner with?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Neko [[to]] tabete kudasai.",
+            "kana": "ねことたべてください。",
+            "say": "猫と食べてください。",
+            "tr": {
+              "en": "Eat with the cat."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Neko wa hanashimasen.",
+            "kana": "ねこははなしません。",
+            "say": "猫は話しません。",
+            "tr": {
+              "en": "The cat doesn't talk."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Ii desu ne. Shizuka desu.",
+            "kana": "いいですね。しずかです。",
+            "say": "いいですね。静かです。",
+            "tr": {
+              "en": "Lovely. Nice and quiet."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Ja, neko [[to]] sushi o tabemasu. Emi no sushi desu.",
+            "kana": "じゃ、ねことすしをたべます。エミのすしです。",
+            "say": "じゃ、猫と寿司を食べます。エミの寿司です。",
+            "tr": {
+              "en": "Then I'll eat sushi with the cat. Your sushi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Watashi mo",
+        "title_en": "Me too",
+        "image_note": "Café counter. Emi ordering, one finger raised; Riku beside her with his hand raised too, like a pupil; behind the glass: cakes and ice cream.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kōhī [[to]] kēki o kudasai.",
+            "kana": "コーヒーとケーキをください。",
+            "say": "コーヒーとケーキをください。",
+            "tr": {
+              "en": "A coffee and a cake, please."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi [[mo]] kōhī [[to]] kēki o kudasai.",
+            "kana": "わたしもコーヒーとケーキをください。",
+            "say": "私もコーヒーとケーキをください。",
+            "tr": {
+              "en": "A coffee and a cake for me too, please."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Aisu [[mo]] kudasai.",
+            "kana": "アイスもください。",
+            "say": "アイスもください。",
+            "tr": {
+              "en": "And an ice cream too, please."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi [[mo]].",
+            "kana": "わたしも。",
+            "say": "私も。",
+            "tr": {
+              "en": "Me too."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Riku, daietto wa?",
+            "kana": "リク、ダイエットは？",
+            "say": "リク、ダイエットは？",
+            "tr": {
+              "en": "Riku, what about the diet?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Daietto [[mo]] shimasu. Ashita [[kara]].",
+            "kana": "ダイエットもします。あしたから。",
+            "say": "ダイエットもします。明日から。",
+            "tr": {
+              "en": "I'll do the diet too. From tomorrow."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Ku-ji kara go-ji made desu. Where do kara and made stand: before the time, or after it?"
+        },
+        "a": {
+          "en": "[[After]]. English says 'from nine'; Japanese says 'nine from': ku-ji kara. Every particle follows its word."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Uchi kara eki made. Scene 1 was about hours, this is about places. Do the words change?"
+        },
+        "a": {
+          "en": "[[No]]. kara = from, made = until or as far as, for times and for places alike."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: tomodachi to eiga o mimasu. Scene 4: kōhī to kēki. Is to the same word in both?"
+        },
+        "a": {
+          "en": "Yes, with two jobs: [[with]] a person (tomodachi to), and [[and]] between two nouns (kōhī to kēki)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Watashi mo. Aisu mo kudasai. Where did wa and o go?"
+        },
+        "a": {
+          "en": "[[mo]] took their place. mo (too, also) replaces wa, ga and o: watashi wa → watashi mo; aisu o → aisu mo."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "[[kara]] = from. It follows the starting point, a time or a place: ku-ji [[kara]] (from nine), uchi [[kara]] (from home), ashita [[kara]] (from tomorrow).",
+          "[[made]] = until, as far as. It follows the end point: go-ji [[made]] (until five), eki [[made]] (as far as the station).",
+          "Together: A [[kara]] B [[made]]. Ku-ji [[kara]] go-ji [[made]] hatarakimasu: I work from nine to five. With desu they can end the sentence: Shigoto wa ku-ji [[kara]] desu.",
+          "[[to]] after a person = with: tomodachi [[to]] ikimasu. Dare [[to]]: with whom? Issho ni (together) often follows: Emi [[to]] issho ni ikimasu.",
+          "[[to]] between two nouns = and: kōhī [[to]] kēki. It joins nouns only, never two verbs or two sentences. For those, start a new sentence with sorekara (and then).",
+          "[[mo]] = too, also. It replaces wa, ga and o: Watashi [[mo]] ikimasu (I'm going too). Kēki [[mo]] tabemasu (I'll eat cake too).",
+          "After ni, de, kara and made, mo is added and nothing is lost: Kyōto ni [[mo]] ikimasu (I'm going to Kyoto too).",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "kara · made",
+          "rows": [
+            ["ku-ji [[kara]]", "from nine"],
+            ["go-ji [[made]]", "until five"],
+            ["uchi [[kara]] eki [[made]]", "from home to the station"],
+            ["ashita [[kara]]", "from tomorrow"],
+            ["Nan-ji [[kara]] desu ka.", "What time does it start?"],
+            ["Doko [[made]] ikimasu ka.", "How far are you going?"]
+          ]
+        },
+        {
+          "title": "to",
+          "rows": [
+            ["tomodachi [[to]] ikimasu", "go with a friend"],
+            ["dare [[to]]", "with whom"],
+            ["kōhī [[to]] kēki", "coffee and cake"],
+            ["Emi [[to]] watashi", "Emi and I"]
+          ]
+        },
+        {
+          "title": "mo",
+          "rows": [
+            ["watashi [[wa]] → watashi [[mo]]", "Watashi mo ikimasu."],
+            ["neko [[ga]] → neko [[mo]]", "Neko mo imasu."],
+            ["aisu [[o]] → aisu [[mo]]", "Aisu mo kudasai."],
+            ["Kyōto [[ni]] → Kyōto [[ni mo]]", "Kyōto ni mo ikimasu."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Kara ku-ji made go-ji desu.",
+        "right": "Ku-ji [[kara]] go-ji [[made]] desu.",
+        "note": {
+          "en": "The particle comes after its word: 'nine from, five until'."
+        }
+      },
+      {
+        "wrong": "Ku-ji kara go-ji ni hatarakimasu.",
+        "right": "Ku-ji kara go-ji [[made]] hatarakimasu.",
+        "note": {
+          "en": "'Until five' is made. ni is a point in time, not an end."
+        }
+      },
+      {
+        "wrong": "Tomodachi de eiga o mimasu.",
+        "right": "Tomodachi [[to]] eiga o mimasu.",
+        "note": {
+          "en": "With a person: to. de is for a tool or a place: basu de, uchi de."
+        }
+      },
+      {
+        "wrong": "Watashi wa mo ikimasu.",
+        "right": "Watashi [[mo]] ikimasu.",
+        "note": {
+          "en": "mo replaces wa. Never both."
+        }
+      },
+      {
+        "wrong": "Aisu mo o kudasai.",
+        "right": "Aisu [[mo]] kudasai.",
+        "note": {
+          "en": "mo replaces o as well."
+        }
+      },
+      {
+        "wrong": "Tabemasu to nemasu.",
+        "right": "Tabemasu. [[Sorekara]], nemasu.",
+        "note": {
+          "en": "to joins nouns only. Two actions: two sentences, with sorekara."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "to: 'with', or 'and'?"
+        },
+        "labels": ["with", "and"],
+        "items": [
+          {
+            "s": "Tomodachi to ikimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Pan to tamago o tabemasu.",
+            "answer": 1
+          },
+          {
+            "s": "Neko to terebi o mimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Kōhī to kēki o kudasai.",
+            "answer": 1
+          },
+          {
+            "s": "Emi to hanashimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Inu to neko ga imasu.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Shigoto wa ku-ji ___ desu.  (from)",
+            "options": ["kara", "made", "to"],
+            "answer": 0
+          },
+          {
+            "s": "Go-ji ___ hatarakimasu.  (until)",
+            "options": ["kara", "made", "mo"],
+            "answer": 1
+          },
+          {
+            "s": "Tomodachi ___ eiga o mimasu.",
+            "options": ["de", "o", "to"],
+            "answer": 2
+          },
+          {
+            "s": "Watashi ___ ikimasu.  (too)",
+            "options": ["wa mo", "mo", "mo wa"],
+            "answer": 1
+          },
+          {
+            "s": "Uchi kara eki ___ arukimasu.",
+            "options": ["made", "to", "mo"],
+            "answer": 0
+          },
+          {
+            "s": "Kōhī ___ kēki o kudasai.",
+            "options": ["mo", "to", "kara"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing particle"
+        },
+        "items": [
+          {
+            "s": "Ashita ___ daietto o shimasu.  (from)",
+            "answers": ["kara"]
+          },
+          {
+            "s": "Ni-ji ___ nemasu.  (until)",
+            "answers": ["made"]
+          },
+          {
+            "s": "Dare ___ ikimasu ka.  (with)",
+            "answers": ["to"]
+          },
+          {
+            "s": "Aisu ___ kudasai.  (too)",
+            "answers": ["mo"]
+          },
+          {
+            "s": "Jūni-ji ___ ni-ji made desu.",
+            "answers": ["kara"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Watashi wa mo ikimasu.",
+            "answers": ["Watashi mo ikimasu."]
+          },
+          {
+            "s": "Tomodachi de eiga o mimasu.",
+            "answers": ["Tomodachi to eiga o mimasu."]
+          },
+          {
+            "s": "Aisu mo o kudasai.",
+            "answers": ["Aisu mo kudasai."]
+          },
+          {
+            "s": "Kara ku-ji made go-ji desu.",
+            "answers": ["Ku-ji kara go-ji made desu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Ku-ji [[kara]] go-ji [[made]] desu.",
+        "kana": "くじからごじまでです。",
+        "say": "九時から五時までです。",
+        "tr": {
+          "en": "It's from nine to five."
+        }
+      },
+      {
+        "text": "Tomodachi [[to]] eiga o mimasu.",
+        "kana": "ともだちとえいがをみます。",
+        "say": "友達と映画を見ます。",
+        "tr": {
+          "en": "I'm seeing a film with a friend."
+        }
+      },
+      {
+        "text": "Kōhī [[to]] kēki o kudasai.",
+        "kana": "コーヒーとケーキをください。",
+        "say": "コーヒーとケーキをください。",
+        "tr": {
+          "en": "A coffee and a cake, please."
+        }
+      },
+      {
+        "text": "Watashi [[mo]] ikimasu.",
+        "kana": "わたしもいきます。",
+        "say": "私も行きます。",
+        "tr": {
+          "en": "I'm going too."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'From nine.'",
+        "options": ["Kara ku-ji.", "Ku-ji kara.", "Ku-ji made."],
+        "answer": 1
+      },
+      {
+        "s": "'Until five.'",
+        "options": ["Go-ji made.", "Go-ji kara.", "Made go-ji."],
+        "answer": 0
+      },
+      {
+        "s": "Uchi ___ eki ___ arukimasu.",
+        "options": ["made / kara", "kara / made", "to / mo"],
+        "answer": 1
+      },
+      {
+        "s": "'I'm going with Emi.' Emi ___ ikimasu.",
+        "options": ["mo", "de", "to"],
+        "answer": 2
+      },
+      {
+        "s": "'Bread and eggs.'",
+        "options": ["Pan mo tamago.", "Pan to tamago.", "Pan kara tamago."],
+        "answer": 1
+      },
+      {
+        "s": "'Me too.'",
+        "options": ["Watashi mo.", "Watashi wa mo.", "Watashi to."],
+        "answer": 0
+      },
+      {
+        "s": "'Ice cream too, please.'",
+        "options": [
+          "Aisu mo o kudasai.",
+          "Aisu o mo kudasai.",
+          "Aisu mo kudasai."
+        ],
+        "answer": 2
+      },
+      {
+        "s": "'From tomorrow.'",
+        "options": ["Ashita made.", "Ashita kara.", "Ashita to."],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "仕事は何時からですか。",
+    "九時から五時までです。",
+    "昼ご飯は？",
+    "十二時から二時までです。",
+    "二時間ですか。長いですね。",
+    "はい。一時から二時まで、寝ます。",
+    "うちから駅まで、歩いて10分です。",
+    "遠いですね。タクシーで行きます。",
+    "10分ですよ。歩きます。",
+    "どこからどこまでですか。",
+    "うちから駅までです。",
+    "分かりました。うちからタクシーまで、歩きます。",
+    "土曜日、友達と映画を見ます。",
+    "そうですか。私は誰と晩ご飯を食べますか。",
+    "猫と食べてください。",
+    "猫は話しません。",
+    "いいですね。静かです。",
+    "じゃ、猫と寿司を食べます。エミの寿司です。",
+    "コーヒーとケーキをください。",
+    "私もコーヒーとケーキをください。",
+    "アイスもください。",
+    "私も。",
+    "リク、ダイエットは？",
+    "ダイエットもします。明日から。",
+    "九時から五時までです。",
+    "友達と映画を見ます。",
+    "私も行きます。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}
