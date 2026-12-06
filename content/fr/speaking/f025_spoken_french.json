@@ -1,0 +1,400 @@
+{
+  "code": "F25",
+  "video": "https://youtube.com/shorts/_QrXljO4pIY",
+  "scene": 25,
+  "title": "Le français parlé : j'sais pas, y'a, t'as",
+  "subtitle": "The short forms of everyday French, and the e that disappears",
+  "level": "a2",
+  "topic": "Spoken French",
+  "type": "dialogue",
+  "register": "casual (tu), a couple at home; the lines are spelled the way they are said",
+  "review": "Script, notes, translations and questions written by Claude. Check the French, the English lines, the notes and the questions. The lines are spelled as they are spoken (j'sais pas, y'a, qu'est-c'que): that is the lesson, and each note gives the full written form. Listen to the takes: the voices must say « chais pas », « chuis », « keske », « ske », not spell the letters out; a line that comes out wrong can be given a \"say\". The first line of scene 4 is the one place where Lucas speaks in full forms, on purpose. Not recorded yet; no video yet.",
+  "intro": "Lost keys, no coffee, no bread, and a phone call from Emma's mother: four short scenes between Emma and Lucas, written the way French is spoken at home. Je ne sais pas becomes j'sais pas, il y a becomes y'a, tu as becomes t'as, and the little e of je, me, te, se, le, de, ce and que keeps disappearing. Read the note under a line for the full form.",
+  "aud_dir": "fr/speaking/f025_spoken_french/",
+  "aud_ext": "mp3?v=2612061045",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "support": ["en"],
+  "related": ["fr/expressions/fillers"],
+  "keywords": [
+    "spoken French",
+    "fast French",
+    "contractions",
+    "chais pas",
+    "chuis",
+    "y a",
+    "ya",
+    "t'as",
+    "t'es",
+    "e muet",
+    "silent e",
+    "schwa",
+    "ne",
+    "listening"
+  ],
+  "notes": [
+    "This is how French sounds at home and among friends. It is not slang and not careless: everybody does it. Write the full forms; learn to hear the short ones.",
+    "First the ne goes: je ne sais pas → je sais pas. Then the e of je: j'sais pas.",
+    "je + consonant → j': j'sais, j'peux, j'suis, j'vais, j'fais, j'trouve. Before s, j' sounds like « ch »: « chais pas », « chuis ».",
+    "tu + vowel → t': t'as, t'es, t'aimes. Never before a consonant: tu veux stays tu veux.",
+    "il y a → y'a: y'a plus de café, y'a pas d'pain, y'en a, y'a rien. Careful writers spell it y a, without the apostrophe.",
+    "The little e of me, te, se, le, de, ce and que drops after a vowel sound: tu m'prends, tu t'dépêches, pas d'pain, c'que tu veux.",
+    "qu'est-ce que → « keske ». ce que → « ske ». petit → p'tit.",
+    "Two e's in a row: only one drops. J'te prends, or je t'prends: never j't'prends.",
+    "The full forms come back when you are careful: with a stranger, at work, with your partner's mother, and always in writing."
+  ],
+  "questions": [
+    {
+      "q": "You hear « chais pas ». What is the full sentence?",
+      "options": ["Je sais pas.", "Je ne sais pas.", "Je ne suis pas."],
+      "answer": 1,
+      "why": "Je ne sais pas → je sais pas → j'sais pas. J + s sound like « ch »."
+    },
+    {
+      "q": "You hear « chuis occupé ». What is it?",
+      "options": ["Je suis occupé.", "Je sais occupé.", "Tu es occupé."],
+      "answer": 0,
+      "why": "Je suis → j'suis → « chuis »."
+    },
+    {
+      "q": "Y'a plus de café. What is the full form?",
+      "options": [
+        "Il a plus de café.",
+        "Il n'y a plus de café.",
+        "Il y va plus de café."
+      ],
+      "answer": 1,
+      "why": "Il n'y a plus → y'a plus: there is none left."
+    },
+    {
+      "q": "Which of these is NOT said?",
+      "options": ["T'as raison.", "T'es grand.", "T'veux un café ?"],
+      "answer": 2,
+      "why": "Tu becomes t' only before a vowel: t'as, t'es. Before a consonant it stays: tu veux."
+    },
+    {
+      "q": "You hear « keske tu veux ? ». How is it written?",
+      "options": [
+        "Qu'est-ce que tu veux ?",
+        "Quel est ce que tu veux ?",
+        "Qui est-ce que tu veux ?"
+      ],
+      "answer": 0,
+      "why": "Qu'est-ce que → qu'est-c'que → « keske »."
+    },
+    {
+      "q": "Y'a pas d'pain. What has happened to de?",
+      "options": ["It is gone.", "It has lost its e.", "It has become du."],
+      "answer": 1,
+      "why": "Pas de pain → pas d'pain. The d is still there: « pad pain »."
+    },
+    {
+      "q": "Why does Lucas say « Je ne sais pas » on the phone?",
+      "options": [
+        "He is angry.",
+        "He is speaking to Emma's mother and being careful.",
+        "It is a different verb."
+      ],
+      "answer": 1,
+      "why": "The full forms are the careful, polite ones. J'fais attention. C'est ta mère."
+    },
+    {
+      "q": "Je te prends ce que je trouve. Which short form is possible?",
+      "options": [
+        "J't'prends c'qu'j'trouve.",
+        "J'te prends c'que j'trouve.",
+        "Je te prends ce que je trouve only."
+      ],
+      "answer": 1,
+      "why": "When two e's follow each other, only one drops: j'te, c'que, j'trouve."
+    }
+  ],
+  "sections": [
+    {
+      "title": "J'sais pas",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Elles sont où, mes clés ?",
+          "tr": {
+            "en": "Where are my keys?"
+          },
+          "note": "Everyday word order: the question word at the end. Careful French: Où sont mes clés ?"
+        },
+        {
+          "who": "L",
+          "text": "J'sais pas.",
+          "tr": {
+            "en": "Dunno."
+          },
+          "note": "Je ne sais pas → je sais pas → j'sais pas. The ne goes first, then the e of je. J + s melt into one sound: you hear « chais pas »."
+        },
+        {
+          "who": "E",
+          "text": "Tu peux m'aider à chercher ?",
+          "tr": {
+            "en": "Can you help me look?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "J'peux pas. J'suis occupé.",
+          "tr": {
+            "en": "I can't. I'm busy."
+          },
+          "note": "Je ne peux pas → j'peux pas. Je suis → j'suis, which sounds like « chuis »."
+        },
+        {
+          "who": "E",
+          "text": "T'es sur le canapé.",
+          "tr": {
+            "en": "You're on the sofa."
+          },
+          "note": "Tu es → t'es. Before a vowel, tu loses its u."
+        },
+        {
+          "who": "L",
+          "text": "J'réfléchis.",
+          "tr": {
+            "en": "I'm thinking."
+          },
+          "note": "Je réfléchis → j'réfléchis. Any je can do this before a consonant."
+        },
+        {
+          "who": "E",
+          "text": "À quoi ?",
+          "tr": {
+            "en": "About what?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "J'sais plus. Tu m'as parlé.",
+          "tr": {
+            "en": "I don't know any more. You spoke to me."
+          },
+          "note": "Je ne sais plus → j'sais plus. Plus without ne still means 'no longer'; the s is silent."
+        }
+      ]
+    },
+    {
+      "title": "Y'a plus de café",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Y'a plus de café.",
+          "tr": {
+            "en": "There's no coffee left."
+          },
+          "note": "Il n'y a plus de café → il y a plus → y'a plus. Il y a is almost always « ya » in speech. Careful writers spell it y a."
+        },
+        {
+          "who": "E",
+          "text": "Y'en a dans le placard.",
+          "tr": {
+            "en": "There's some in the cupboard."
+          },
+          "note": "Il y en a → y'en a. En: some of it."
+        },
+        {
+          "who": "L",
+          "text": "Y'a rien dans le placard.",
+          "tr": {
+            "en": "There's nothing in the cupboard."
+          },
+          "note": "Il n'y a rien → y'a rien."
+        },
+        {
+          "who": "E",
+          "text": "T'as regardé en haut ?",
+          "tr": {
+            "en": "Did you look at the top?"
+          },
+          "note": "Tu as → t'as."
+        },
+        {
+          "who": "L",
+          "text": "T'as mis le café en haut ? Pourquoi ?",
+          "tr": {
+            "en": "You put the coffee at the top? Why?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Parce que t'es grand.",
+          "tr": {
+            "en": "Because you're tall."
+          }
+        },
+        {
+          "who": "L",
+          "text": "J'suis grand, mais y'a pas d'café en haut non plus.",
+          "tr": {
+            "en": "I'm tall, but there's no coffee at the top either."
+          },
+          "note": "Pas de café → pas d'café: the e of de drops, and you hear « pad café »."
+        },
+        {
+          "who": "E",
+          "text": "Alors t'as raison. Y'a plus de café. T'as fini le paquet hier.",
+          "tr": {
+            "en": "Then you're right. There's no coffee left. You finished the packet yesterday."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Le p'tit déj",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Qu'est-c'que tu veux pour le p'tit déj ?",
+          "tr": {
+            "en": "What do you want for breakfast?"
+          },
+          "note": "Qu'est-ce que → qu'est-c'que: you hear « keske ». Le petit déjeuner → le p'tit déj."
+        },
+        {
+          "who": "L",
+          "text": "C'que tu veux.",
+          "tr": {
+            "en": "Whatever you want."
+          },
+          "note": "Ce que → c'que: you hear « ske »."
+        },
+        {
+          "who": "E",
+          "text": "Y'a pas d'pain.",
+          "tr": {
+            "en": "There's no bread."
+          },
+          "note": "Il n'y a pas de pain: four words become « yapad pain »."
+        },
+        {
+          "who": "L",
+          "text": "Alors j'vais chercher des croissants.",
+          "tr": {
+            "en": "Then I'll go and get some croissants."
+          },
+          "note": "Je vais → j'vais."
+        },
+        {
+          "who": "E",
+          "text": "Tu m'prends un pain au chocolat ?",
+          "tr": {
+            "en": "Will you get me a pain au chocolat?"
+          },
+          "note": "Tu me prends → tu m'prends. Me, te, se, le, de, que, ce: each can lose its e when the word before it ends in a vowel sound."
+        },
+        {
+          "who": "L",
+          "text": "J'te prends c'que j'trouve.",
+          "tr": {
+            "en": "I'll get you what I find."
+          },
+          "note": "Je te prends ce que je trouve. Only one e in two drops: j'te, not j't'."
+        },
+        {
+          "who": "E",
+          "text": "Et tu t'dépêches. J'ai faim.",
+          "tr": {
+            "en": "And hurry up. I'm hungry."
+          },
+          "note": "Tu te dépêches → tu t'dépêches."
+        },
+        {
+          "who": "L",
+          "text": "J'me dépêche. T'as vu mes clés ?",
+          "tr": {
+            "en": "I'm hurrying. Have you seen my keys?"
+          },
+          "note": "Je me dépêche → j'me dépêche."
+        },
+        {
+          "who": "E",
+          "text": "J'sais pas. J'réfléchis.",
+          "tr": {
+            "en": "Dunno. I'm thinking."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ta mère au téléphone",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Bonjour, madame. Oui, je vais bien. Non, je ne sais pas. Oui, je le lui dis. Au revoir, madame.",
+          "tr": {
+            "en": "Good morning, madam. Yes, I'm well. No, I don't know. Yes, I'll tell her. Goodbye, madam."
+          },
+          "note": "On the phone, to someone he wants to impress: every ne and every e is back. Je ne sais pas, not j'sais pas."
+        },
+        {
+          "who": "E",
+          "text": "C'était qui ?",
+          "tr": {
+            "en": "Who was that?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Ta mère.",
+          "tr": {
+            "en": "Your mother."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Et tu lui parles comme ça ? « Je ne sais pas » ?",
+          "tr": {
+            "en": "And you talk to her like that? 'I do not know'?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "J'fais attention. C'est ta mère.",
+          "tr": {
+            "en": "I'm being careful. She's your mother."
+          },
+          "note": "Je fais → j'fais. The full forms are not wrong: they are careful, polite, a little stiff."
+        },
+        {
+          "who": "E",
+          "text": "Qu'est-c'qu'elle voulait ?",
+          "tr": {
+            "en": "What did she want?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "J'sais pas. Elle parle vite. « J'suis en bas, y'a pas d'place, j'peux pas m'garer. »",
+          "tr": {
+            "en": "Dunno. She talks fast. 'I'm downstairs, there's no space, I can't park.'"
+          },
+          "note": "Je suis en bas, il n'y a pas de place, je ne peux pas me garer. On the page it is three careful sentences; she says it in one breath."
+        },
+        {
+          "who": "E",
+          "text": "Elle est en bas ?",
+          "tr": {
+            "en": "She's downstairs?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Ah. C'est ça qu'elle a dit.",
+          "tr": {
+            "en": "Ah. So that's what she said."
+          }
+        }
+      ]
+    }
+  ]
+}

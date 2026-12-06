@@ -945,6 +945,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f025_spoken_french",
+  "url": "fr/speaking/f025_spoken_french.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Spoken French",
+  "type": "dialogue",
+  "title": "Le français parlé : j'sais pas, y'a, t'as",
+  "clips": 34,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/cuisine_hotspots",
   "url": "fr/vocabulary/cuisine_hotspots.html",
   "course": "fr",
