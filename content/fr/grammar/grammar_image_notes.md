@@ -170,3 +170,22 @@ Split picture. Left: Emma at home, on the phone, a table set for two, a wall clo
 **4. Entre nous** (4.jpg)
 
 Clothes shop. Emma holding up two dresses on hangers, one blue and one black, both with price tags, a long rail of dresses behind her; Lucas on the shop's waiting chair, eyes on his phone, which shows a football match.
+
+## C10: À, de, chez : où on est, d'où on est, chez qui
+Folder: img\grammar\fr\c010_a_de_chez\
+
+**1. Chez Marc** (1.jpg)
+
+Split picture. Left: Emma at home beside a table set for two, on the phone, a steaming dish in front of her. Right: a living room that is clearly not theirs (a framed photo of Marc on the wall, a postcard of Bordeaux on the shelf); Lucas alone in the middle of a very large sofa, phone at his ear, feet on the coffee table, a football match on a huge TV.
+
+**2. Tu es d'où ?** (2.jpg)
+
+Kitchen table, evening. Lucas holding a folded crêpe halfway to his mouth, his other hand on his heart; on the wall behind him, two framed photos of two different elderly ladies; Emma opposite him, arms crossed, one eyebrow raised.
+
+**3. Chez le dentiste** (3.jpg)
+
+Inside a bakery. Lucas at the counter, phone at his ear, a paper bag of croissants in his hand and one already in his mouth; a wall clock showing ten past three; through the shop window, across the street, a dentist's brass plate beside a door.
+
+**4. Chez nous** (4.jpg)
+
+Living room. Lucas lying on the sofa hugging a cushion, suddenly sitting half up, alarmed; Emma standing with her phone, the screen showing 'Maman', her thumb about to press call; a wall calendar with Sunday circled.

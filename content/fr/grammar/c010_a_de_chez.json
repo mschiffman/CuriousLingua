@@ -1,0 +1,590 @@
+{
+  "code": "C10",
+  "video": "https://youtube.com/shorts/M21ekrYrFxs",
+  "title": "À, de, chez : où on est, d'où on est, chez qui",
+  "subtitle": "In Lyon, from Nantes, at Marc's: three small words for where you are, where you are from and whose place you are at",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 10,
+  "review": "Written by Claude. Check the French, the English explanations and the answers. Not recorded yet; no video yet.",
+  "intro": "Lucas is at Marc's without Marc, from Orléans or Quimper depending on the menu, at the baker's instead of the dentist's, and very happy at home until Emma's parents are invited there. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c010_a_de_chez/",
+  "aud_ext": "mp3?v=2612070858",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c009_a_de_jusqua_vers",
+    "fr/grammar/c007_present_irreguliers"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "In Lyon, from Nantes, at Marc's: three small words for where you are, where you are from and whose place you are at"
+    },
+    "scenes": [
+      {
+        "title": "Chez Marc",
+        "image_note": "Split picture. Left: Emma at home beside a table set for two, on the phone, a steaming dish in front of her. Right: a living room that is clearly not theirs (a framed photo of Marc on the wall, a postcard of Bordeaux on the shelf); Lucas alone in the middle of a very large sofa, phone at his ear, feet on the coffee table, a football match on a huge TV.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu es où ? Le dîner est prêt.",
+            "tr": {
+              "en": "Where are you? Dinner's ready."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je suis [[chez]] Marc.",
+            "tr": {
+              "en": "I'm at Marc's."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Marc est [[à]] Bordeaux cette semaine.",
+            "tr": {
+              "en": "Marc is in Bordeaux this week."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. Mais sa télé est [[à]] Paris. Et il y a le match.",
+            "tr": {
+              "en": "Yes. But his TV is in Paris. And the match is on."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu es [[chez]] Marc, sans Marc ?",
+            "tr": {
+              "en": "You're at Marc's, without Marc?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Avec son canapé. Lui, il parle pas pendant le match.",
+            "tr": {
+              "en": "With his sofa. It doesn't talk during the match."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Tu es d'où ?",
+        "image_note": "Kitchen table, evening. Lucas holding a folded crêpe halfway to his mouth, his other hand on his heart; on the wall behind him, two framed photos of two different elderly ladies; Emma opposite him, arms crossed, one eyebrow raised.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ta nouvelle collègue, elle est [[d']]où ?",
+            "tr": {
+              "en": "Your new colleague, where's she from?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Elle est [[d']]Orléans. Comme moi.",
+            "tr": {
+              "en": "She's from Orléans. Like me."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu es pas [[d']]Orléans. Tu es [[de]] Nantes.",
+            "tr": {
+              "en": "You're not from Orléans. You're from Nantes."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ma grand-mère est [[d']]Orléans.",
+            "tr": {
+              "en": "My grandmother is from Orléans."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et devant une crêpe, tu es [[de]] Quimper.",
+            "tr": {
+              "en": "And in front of a crêpe, you're from Quimper."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ça, c'est l'autre grand-mère.",
+            "tr": {
+              "en": "That's the other grandmother."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Chez le dentiste",
+        "image_note": "Inside a bakery. Lucas at the counter, phone at his ear, a paper bag of croissants in his hand and one already in his mouth; a wall clock showing ten past three; through the shop window, across the street, a dentist's brass plate beside a door.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas ! Tu as rendez-vous [[chez]] le dentiste à trois heures.",
+            "tr": {
+              "en": "Lucas! You have an appointment at the dentist's at three."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je sais. Je suis [[à]] la boulangerie.",
+            "tr": {
+              "en": "I know. I'm at the bakery."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[À]] la boulangerie ? Avant d'aller [[chez]] le dentiste ?",
+            "tr": {
+              "en": "At the bakery? Before going to the dentist's?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je prends des forces. [[Chez]] le boulanger, ça fait pas mal.",
+            "tr": {
+              "en": "I'm building up my strength. At the baker's, it doesn't hurt."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il est trois heures dix. Le dentiste t'attend.",
+            "tr": {
+              "en": "It's ten past three. The dentist is waiting for you."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Dis-lui que je suis [[chez]] un autre spécialiste.",
+            "tr": {
+              "en": "Tell him I'm with another specialist."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Chez nous",
+        "image_note": "Living room. Lucas lying on the sofa hugging a cushion, suddenly sitting half up, alarmed; Emma standing with her phone, the screen showing 'Maman', her thumb about to press call; a wall calendar with Sunday circled.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Dimanche, on déjeune [[chez]] mes parents.",
+            "tr": {
+              "en": "On Sunday, we're having lunch at my parents'."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Encore [[chez]] eux ? Je préfère rester [[chez]] moi.",
+            "tr": {
+              "en": "At their place again? I'd rather stay at my place."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Chez]] toi ? C'est aussi [[chez]] moi.",
+            "tr": {
+              "en": "Your place? It's my place too."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors on reste [[chez]] nous. Tous les deux. Sur le canapé.",
+            "tr": {
+              "en": "Then we stay at our place. Just the two of us. On the sofa."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "D'accord. J'invite mes parents [[chez]] nous.",
+            "tr": {
+              "en": "All right. I'm inviting my parents to our place."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Finalement, on est très bien [[chez]] eux.",
+            "tr": {
+              "en": "On second thoughts, it's very nice at their place."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Je suis chez Marc. / Marc est à Bordeaux. Both say where someone is. Why two different words?"
+        },
+        "a": {
+          "en": "[[à]] goes with a city: à Bordeaux, à Paris. [[chez]] goes with a person: chez Marc. Bordeaux is a place; Marc is not."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Tu es de Nantes. / Elle est d'Orléans. What happens to de, and why?"
+        },
+        "a": {
+          "en": "de says where someone is from. Before a vowel it loses its e: [[d']]Orléans, [[d']]où. Before a consonant it stays whole: [[de]] Nantes, [[de]] Quimper."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: à la boulangerie / chez le boulanger. It is the same shop. What changes?"
+        },
+        "a": {
+          "en": "The word after it. La boulangerie is a place: [[à]]. Le boulanger is a person: [[chez]]. A dentist is always a person, so it is always chez le dentiste."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: chez moi, chez toi, chez nous, chez eux. Why not chez je, chez tu, chez ils?"
+        },
+        "a": {
+          "en": "After chez, as after any preposition, French uses the strong pronouns: [[moi]], [[toi]], [[lui]], [[elle]], [[nous]], [[vous]], [[eux]], [[elles]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Three small words, three questions. Où ? [[à]] Lyon. D'où ? [[de]] Nantes. Chez qui ? [[chez]] Marc.",
+          "[[à]] + a city says where you are, or where you are going: Marc est [[à]] Bordeaux. Demain, je vais [[à]] Lille.",
+          "[[de]] + a city says where you are from: Lucas est [[de]] Nantes. The question is: Tu es [[d']]où ? Vous êtes [[d']]où ?",
+          "Before a vowel or a silent h, de becomes [[d']]: [[d']]Orléans, [[d']]Amiens, [[d']]ici.",
+          "So one letter changes the meaning. Je suis [[à]] Nantes: I am there now. Je suis [[de]] Nantes: I come from there, wherever I am today.",
+          "[[chez]] + a person means at that person's home or place: [[chez]] Marc, [[chez]] ma sœur, [[chez]] mes parents, [[chez]] des amis. It works for going there too: On va [[chez]] Marc.",
+          "After chez, use the strong pronouns: chez [[moi]], chez [[toi]], chez [[lui]], chez [[elle]], chez [[nous]], chez [[vous]], chez [[eux]], chez [[elles]]. Chez moi = at my place, at home.",
+          "A shop is a place, the person who runs it is a person: [[à]] la boulangerie, but [[chez]] le boulanger; [[à]] la pharmacie, but [[chez]] le pharmacien. With le dentiste, le médecin, le coiffeur there is only the person: [[chez]] le dentiste.",
+          "Don't mix up à moi and chez moi. C'est [[à]] moi: it's mine. C'est [[chez]] moi: it's my place.",
+          "With le and les, à and de join up (au, aux, du, des): that is in chapter C9. Chez never changes: [[chez]] le dentiste, [[chez]] les voisins.",
+          "In everyday speech the ne of ne ... pas is dropped: Tu es [[pas]] d'Orléans. In writing and in formal situations, keep it: Tu [[n']]es [[pas]] d'Orléans."
+        ]
+      },
+      "tables": [
+        {
+          "title": "à · de · chez",
+          "rows": [
+            ["[[à]] + city", "Je suis à Lyon. · Je vais à Lyon."],
+            ["[[de]] + city", "Je suis de Nantes. · Tu es d'où ?"],
+            ["[[d']] + vowel", "Elle est d'Orléans. · Il est d'Amiens."],
+            ["[[chez]] + person", "Je suis chez Marc. · On va chez des amis."]
+          ]
+        },
+        {
+          "title": "chez + moi, toi, lui…",
+          "rows": [
+            ["je", "chez [[moi]]"],
+            ["tu", "chez [[toi]]"],
+            ["il · elle", "chez [[lui]] · chez [[elle]]"],
+            ["on · nous", "chez [[nous]]"],
+            ["vous", "chez [[vous]]"],
+            ["ils · elles", "chez [[eux]] · chez [[elles]]"]
+          ]
+        },
+        {
+          "title": "The place · the person",
+          "rows": [
+            ["[[à]] la boulangerie", "[[chez]] le boulanger"],
+            ["[[à]] la pharmacie", "[[chez]] le pharmacien"],
+            ["[[à]] la fromagerie", "[[chez]] le fromager"],
+            [
+              "no shop word",
+              "[[chez]] le dentiste · [[chez]] le médecin · [[chez]] le coiffeur"
+            ]
+          ]
+        },
+        {
+          "title": "à moi · chez moi",
+          "rows": [
+            ["C'est [[à]] moi.", "It's mine."],
+            ["C'est [[chez]] moi.", "It's my place."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je suis à Marc.",
+        "right": "Je suis [[chez]] Marc.",
+        "note": {
+          "en": "A person takes chez. Je suis à Marc would mean that you belong to him."
+        }
+      },
+      {
+        "wrong": "Elle est de Orléans.",
+        "right": "Elle est [[d']]Orléans.",
+        "note": {
+          "en": "de + vowel = d'."
+        }
+      },
+      {
+        "wrong": "Je vais au dentiste.",
+        "right": "Je vais [[chez]] le dentiste.",
+        "note": {
+          "en": "A dentist is a person: chez. You will hear au dentiste in the street, but not in a French exam."
+        }
+      },
+      {
+        "wrong": "Je suis chez la boulangerie.",
+        "right": "Je suis [[à]] la boulangerie.",
+        "note": {
+          "en": "The shop takes à. The baker takes chez: chez le boulanger."
+        }
+      },
+      {
+        "wrong": "On déjeune chez ils.",
+        "right": "On déjeune chez [[eux]].",
+        "note": {
+          "en": "After chez: moi, toi, lui, elle, nous, vous, eux, elles."
+        }
+      },
+      {
+        "wrong": "Je suis à chez moi.",
+        "right": "Je suis [[chez]] moi.",
+        "note": {
+          "en": "Chez already means 'at'. No à in front of it."
+        }
+      },
+      {
+        "wrong": "Je reste à ma maison.",
+        "right": "Je reste [[chez]] moi.",
+        "note": {
+          "en": "At home = chez moi, or à la maison."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "à, or chez?"
+        },
+        "labels": ["à", "chez"],
+        "items": [
+          {
+            "s": "… Lyon",
+            "answer": 0
+          },
+          {
+            "s": "… Marc",
+            "answer": 1
+          },
+          {
+            "s": "… la pharmacie",
+            "answer": 0
+          },
+          {
+            "s": "… le pharmacien",
+            "answer": 1
+          },
+          {
+            "s": "… Toulouse",
+            "answer": 0
+          },
+          {
+            "s": "… des amis",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma est ___ Paris, au bureau.",
+            "options": ["à", "de", "chez"],
+            "answer": 0
+          },
+          {
+            "s": "Lucas regarde le match ___ Marc.",
+            "options": ["à", "chez", "de"],
+            "answer": 1
+          },
+          {
+            "s": "Ta collègue est ___ Lille ou de Lyon ?",
+            "options": ["chez", "de", "d'"],
+            "answer": 1
+          },
+          {
+            "s": "Tu as rendez-vous ___ le médecin à quelle heure ?",
+            "options": ["à", "chez", "de"],
+            "answer": 1
+          },
+          {
+            "s": "Ma sœur ? Je dors chez ___ ce week-end.",
+            "options": ["elle", "la", "lui"],
+            "answer": 0
+          },
+          {
+            "s": "On achète l'aspirine ___ la pharmacie.",
+            "options": ["chez", "à", "de"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Je suis fatigué. Je rentre chez ___. (my place)",
+            "answers": ["moi"]
+          },
+          {
+            "s": "Le dentiste de Lucas est ___ Paris, en face de la boulangerie.",
+            "answers": ["à"]
+          },
+          {
+            "s": "Tes parents sont là dimanche ? On déjeune chez ___ ? (them)",
+            "answers": ["eux"]
+          },
+          {
+            "s": "Emma est née à Rennes : elle est ___ Rennes.",
+            "answers": ["de"]
+          },
+          {
+            "s": "Ce soir, Lucas dîne ___ sa grand-mère.",
+            "answers": ["chez"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je suis à Marc.",
+            "answers": ["Je suis chez Marc."]
+          },
+          {
+            "s": "Elle est de Orléans.",
+            "answers": ["Elle est d'Orléans."]
+          },
+          {
+            "s": "On déjeune chez ils.",
+            "answers": ["On déjeune chez eux."]
+          },
+          {
+            "s": "Je suis chez la boulangerie.",
+            "answers": ["Je suis à la boulangerie."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Je suis [[chez]] Marc.",
+      "Tu es pas [[d']]Orléans. Tu es [[de]] Nantes.",
+      "J'ai rendez-vous [[chez]] le dentiste.",
+      "On reste [[chez]] nous."
+    ],
+    "quiz": [
+      {
+        "s": "Marc est ___ Bordeaux cette semaine.",
+        "options": ["à", "de", "chez"],
+        "answer": 0
+      },
+      {
+        "s": "— Tu es d'où ? — Je suis ___ Nantes.",
+        "options": ["à", "chez", "de"],
+        "answer": 2
+      },
+      {
+        "s": "Ce soir, on dîne ___ des amis.",
+        "options": ["à", "chez", "de"],
+        "answer": 1
+      },
+      {
+        "s": "Sa grand-mère est née à Orléans : elle est ___ Orléans.",
+        "options": ["de", "d'", "chez"],
+        "answer": 1
+      },
+      {
+        "s": "J'ai rendez-vous ___ le coiffeur à dix heures.",
+        "options": ["à", "chez", "de"],
+        "answer": 1
+      },
+      {
+        "s": "J'achète le pain ___ la boulangerie.",
+        "options": ["chez", "à", "de"],
+        "answer": 1
+      },
+      {
+        "s": "Mes parents ? On déjeune chez ___ dimanche.",
+        "options": ["ils", "eux", "leur"],
+        "answer": 1
+      },
+      {
+        "s": "Je sors pas ce soir. Je reste chez ___.",
+        "options": ["je", "me", "moi"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Tu es où ? Le dîner est prêt.",
+    "Je suis chez Marc.",
+    "Marc est à Bordeaux cette semaine.",
+    "Oui. Mais sa télé est à Paris. Et il y a le match.",
+    "Tu es chez Marc, sans Marc ?",
+    "Avec son canapé. Lui, il parle pas pendant le match.",
+    "Ta nouvelle collègue, elle est d'où ?",
+    "Elle est d'Orléans. Comme moi.",
+    "Tu es pas d'Orléans. Tu es de Nantes.",
+    "Ma grand-mère est d'Orléans.",
+    "Et devant une crêpe, tu es de Quimper.",
+    "Ça, c'est l'autre grand-mère.",
+    "Lucas ! Tu as rendez-vous chez le dentiste à trois heures.",
+    "Je sais. Je suis à la boulangerie.",
+    "À la boulangerie ? Avant d'aller chez le dentiste ?",
+    "Je prends des forces. Chez le boulanger, ça fait pas mal.",
+    "Il est trois heures dix. Le dentiste t'attend.",
+    "Dis-lui que je suis chez un autre spécialiste.",
+    "Dimanche, on déjeune chez mes parents.",
+    "Encore chez eux ? Je préfère rester chez moi.",
+    "Chez toi ? C'est aussi chez moi.",
+    "Alors on reste chez nous. Tous les deux. Sur le canapé.",
+    "D'accord. J'invite mes parents chez nous.",
+    "Finalement, on est très bien chez eux.",
+    "J'ai rendez-vous chez le dentiste.",
+    "On reste chez nous.",
+    "Je suis chez Marc."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E"
+  ]
+}
