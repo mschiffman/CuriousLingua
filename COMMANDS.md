@@ -37,7 +37,7 @@ Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files
 | `kor_check.bat` | Check a Korean lesson's clips by ear: reads each line with Supertonic, a Korean-made voice on this computer, puts it beside the lesson's clip, and opens the report. Or type a Korean sentence to hear it | `tools\kor_check.py` |
 | `my_single.bat` | Build an offline copy for yourself, of any course, without uploading it: type a lesson, a strand or a course (`fr/vocabulary/marche`). The copy lands in `G:\My Drive\SINGLES\<LANGUAGE>\` | `tools\offline.py` |
 | `3_offline.bat` | Build single-file offline lessons in `<course>\single\`: English by default, and it offers to upload them so each English page gets its Download button. For grammar chapters, run it before `5_publish.bat`: their copies are published | `tools\offline.py` |
-| `4_check.bat` | Write and open the status report | `tools\check.py` |
+| `4_check.bat` | Write and open the status report, with the site-wide checks at the top | `tools\check.py`, `tools\site_check.py` |
 | `vocab_video.bat` | Write a hotspot picture's reel files (a lit close-up, sound and caption per word, then a recall round) into `G:\My Drive\_VIDEO`, ready for `make_video.bat`. It asks for the lesson, or: `vocab_video.bat eng/vocabulary/kitchen_hotspots` | `tools\spot_video.py` |
 | `grammar_video.bat` | Write a grammar chapter's reel files (scene audio joined from its clips, captions, script) into `G:\My Drive\_VIDEO`, ready for `make_video.bat`. It lists the chapters and asks which ones: Enter = those with no video yet, numbers such as `12 14`, or `all` | `tools\chapter_video.py` |
 | `7_grammar.bat` | Write the page of each grammar chapter (`eng\grammar\g001_present_simple.html` …) from its lesson file, and its page in each other explanation language (`eng\grammar\vi\g001_present_simple.html` …). Run it after editing a chapter (an audio upload rewrites the page itself) | `tools\grammar_chapter.py` |
@@ -86,6 +86,8 @@ python -E tools\check.py
 ```
 
 Counts per level and strand, audio still to record, clips not on this computer, missing pictures, lessons flagged for review. Same as `4_check.bat`. The report is `_reports\status.md`.
+
+The report opens with the **site-wide checks** (`tools\site_check.py`; alone: `python -E tools\site_check.py`): grammar chapters with fewer pictures than scenes; chapter pages written before their pictures were in the folder (run `7_grammar.bat`); lessons with no page or no short address page; `related` lines that name no lesson; and every link and picture in every page that points to a file that is not there, or is there with different capitals (fine on this computer, broken on the website). It reads the pages as they are on this computer, so run it after `preview.bat` or `7_grammar.bat`, before `5_publish.bat`. The one-file copies in `single\` are not read.
 
 ```
 python -E tools\images.py

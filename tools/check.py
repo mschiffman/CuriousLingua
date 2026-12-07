@@ -1,4 +1,5 @@
-"""Status report: what exists, what is missing. Prints a summary and writes _reports/status.md.
+"""Status report: what exists, what is missing, and the site-wide checks of tools/site_check.py.
+Prints a summary and writes _reports/status.md.
 
     python tools/check.py
 """
@@ -57,6 +58,14 @@ if not have_media:
 if not have_img:
     out += ["", "*img/ is not here yet, so pictures were not checked.*"]
     print("img/ is not here yet: pictures not checked")
+try:   # the site-wide checks: pictures of the grammar chapters, pages, short addresses, links (tools/site_check.py)
+    import site_check
+    wide, line = site_check.run()
+    out[2:2] = wide
+    print(line)
+except Exception as err:   # the status report above must come out even if these fail
+    out[2:2] = ["## Site-wide checks", "", f"*These did not run: {err!r}*", ""]
+    print("site-wide checks did not run:", repr(err))
 os.makedirs(os.path.join(ROOT, "_reports"), exist_ok=True)
 open(os.path.join(ROOT, "_reports", "status.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("full report: _reports\\status.md")
