@@ -172,6 +172,8 @@ def find_text(L):
         parts += [f"{c[0]}{c[1]}", f"{c[0]}{c[1]:03d}", str(c[1])]
     parts += list(L.get("keywords", ())) + list(L.get("notes", ()))
     parts += [sec.get("title", "") for sec in L.get("sections", ()) if isinstance(sec, dict)]
+    if isinstance(L.get("chapter"), dict):   # a grammar chapter: the titles of its scenes
+        parts += [sc.get("title", "") for sc in L["chapter"].get("scenes", ()) if isinstance(sc, dict)]
     for cat in L.get("categories", ()):   # an expression page: the names of its groups, in every language it is explained in (not the cards)
         if isinstance(cat, dict):
             parts += [v for key, v in cat.items() if key != "desc" and isinstance(v, str)]
