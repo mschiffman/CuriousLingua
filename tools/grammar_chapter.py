@@ -151,7 +151,8 @@ def one(path):
                 .replace("__FONTS__", fonts(ch["langs"]))
                 .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
                 .replace("/*__KEYS__*/{}", json.dumps(keys))
-                .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": up + name + "_audio/", "base": base, "ext": doc.get("aud_ext", "mp3?v=pending"),
+                .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": "", "base": base,   # no clip folder beside a chapter's page: it plays from R2, its one-file copy has them inside
+                                                                                                  "ext": doc.get("aud_ext", "mp3?v=pending"),
                                                                                                   "single": f"{up}../single/{strand}__{name}.html",   # the Download button: the one-file copy made by 3_offline.bat
                                                                                                   "file": re.sub(r"[^A-Za-z0-9]+", "_", f"{code} {doc['title']}").strip("_") + ".html"}))
                 .replace("/*__IMG__*/{}", json.dumps(img))

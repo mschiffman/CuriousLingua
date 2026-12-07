@@ -16,7 +16,7 @@ is online there; the build gives every listed lesson a "Download for offline use
 made only when it is named, and stay on this computer.
 A game page ("type": "game") gets two things: its clips, small, in <course>/<strand>/<slug>_audio/ beside
 the page (which plays them before the online ones), and a one-file copy in <course>/single/ like every other
-lesson, with its scripts and clips inside.
+lesson, with its scripts and clips inside. A grammar chapter gets only the one-file copy: its page plays from R2.
 Audio comes from media/ (the local copy). English is shrunk to 96 kbps mono (cached in
 .build_cache/); French, Japanese and every shadowing page are embedded exactly as recorded.
 Clips that are not on disk are left out and reported: those buttons stay silent offline.
@@ -158,22 +158,31 @@ def single_file(L):
 
 def game(L):
     """A game page is hand-made, so nothing is embedded in it. Its clips are copied, small (96 kbps mono),
-    into <slug>_audio beside the page, and the page plays those first: it then has its voice without internet."""
+    into <slug>_audio beside the page, and the page plays those first: it then has its voice without internet.
+    A grammar chapter gets no such folder: its page plays from R2, and its one-file copy is enough offline."""
+    beside = not L.get("chapter")
     dest = game_dir(L)
-    os.makedirs(dest, exist_ok=True)
-    want, missing = set(), []
+    if beside:
+        os.makedirs(dest, exist_ok=True)
+    want, missing, inside = set(), [], {}
     for n, _ in lib.clips(L):
         f = lib.clip_file(L, n)
         if f and os.path.exists(f):
-            want.add(f"{n:02d}.mp3")
-            open(os.path.join(dest, f"{n:02d}.mp3"), "wb").write(small(f))
+            data = small(f)
+            inside[n] = uri(f"{n:02d}.mp3", data)
+            if beside:
+                want.add(f"{n:02d}.mp3")
+                open(os.path.join(dest, f"{n:02d}.mp3"), "wb").write(data)
         else:
             missing.append(n)
-    for old in os.listdir(dest):   # clips the game no longer has
-        if old.endswith(".mp3") and old not in want:
-            os.remove(os.path.join(dest, old))
-    size = sum(os.path.getsize(os.path.join(dest, x)) for x in want)
-    print(f"  {L['id']:<46} {size / 1048576:5.1f} MB  {len(want)} clips beside the page, 96 kbps" + (f"   <<< {len(missing)} clip(s) not on disk" if missing else ""))
+    if beside:
+        for old in os.listdir(dest):   # clips the game no longer has
+            if old.endswith(".mp3") and old not in want:
+                os.remove(os.path.join(dest, old))
+        size = sum(os.path.getsize(os.path.join(dest, x)) for x in want)
+        print(f"  {L['id']:<46} {size / 1048576:5.1f} MB  {len(want)} clips beside the page, 96 kbps" + (f"   <<< {len(missing)} clip(s) not on disk" if missing else ""))
+    elif missing:
+        print(f"  {L['id']:<46} <<< {len(missing)} clip(s) not on disk")
 
     # The same game as ONE file, like the other offline lessons: the scripts it loads and its clips are written
     # into the page. The link to Google Fonts is dropped (the device's own fonts are used) and so is the Back button.
@@ -187,7 +196,6 @@ def game(L):
     src = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>\n?', "", src)
     src = icon(src)
     src = re.sub(r'\s*<a class="back".*?</a>', "", src, flags=re.S)
-    inside = {int(x[:-4]): uri(os.path.join(dest, x)) for x in sorted(want)}
     src = src.replace("<body>", "<body data-offline>\n<script>window.GAME_CLIPS=" + json.dumps(inside) + ";</script>", 1)
     out = single_file(L)
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -197,10 +205,13 @@ def game(L):
 
 def stale(L):
     if L.get("type") == "game":
-        pairs = [(lib.clip_file(L, n), os.path.join(game_dir(L), f"{n:02d}.mp3")) for n, _ in lib.clips(L)]
         one_file, page = single_file(L), os.path.join(ROOT, *L["url"].split("/"))
         if not os.path.exists(one_file) or os.path.getmtime(page) > os.path.getmtime(one_file):
             return True
+        if L.get("chapter"):   # no folder beside the page: a clip newer than the one-file copy
+            t = os.path.getmtime(one_file)
+            return any(f and os.path.exists(f) and os.path.getmtime(f) > t for f in (lib.clip_file(L, n) for n, _ in lib.clips(L)))
+        pairs = [(lib.clip_file(L, n), os.path.join(game_dir(L), f"{n:02d}.mp3")) for n, _ in lib.clips(L)]
         return any(f and os.path.exists(f) and (not os.path.exists(o) or os.path.getmtime(f) > os.path.getmtime(o)) for f, o in pairs)
     out = os.path.join(ROOT, L["course"], "single", f"{L['strand']}__{L['slug']}.html")
     if not os.path.exists(out):

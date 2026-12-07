@@ -161,8 +161,8 @@ function voice(text,who,fin){const ms=900+text.length*75;
 const RECORDED=()=>!!window.GAME_CLIPS||!/pending/.test(CLIPS.ext);
 function say(key,text,who){return new Promise(res=>{stopSound();let done=false;const fin=()=>{if(!done){done=true;if(curDone===fin)curDone=null;res()}};curDone=fin;
   const n=KEY[key],inside=window.GAME_CLIPS&&window.GAME_CLIPS[n];
-  if(n&&(inside||!/pending/.test(CLIPS.ext))){const nn=String(n).padStart(2,"0"),a=new Audio(inside||CLIPS.local+nn+".mp3");curA=a;
-    let step=inside||document.body.hasAttribute("data-offline")?1:0;   // beside the page first, then online, then the device voice
+  if(n&&(inside||!/pending/.test(CLIPS.ext))){const nn=String(n).padStart(2,"0"),a=new Audio(inside||(CLIPS.local?CLIPS.local+nn+".mp3":CLIPS.base+nn+"."+CLIPS.ext));curA=a;
+    let step=inside||!CLIPS.local||document.body.hasAttribute("data-offline")?1:0;   // inside the one-file copy, else beside the page if there is a folder (none now), then online, then the device voice
     a.onended=fin;a.onerror=()=>{if(done)return;if(step==0){step=1;a.src=CLIPS.base+nn+"."+CLIPS.ext;a.play().catch(()=>{})}else{curA=null;voice(text,who,fin)}};
     a.play().catch(()=>{});return}
   voice(text,who,fin)})}
