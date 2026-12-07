@@ -404,19 +404,19 @@
         {
           "title": "have",
           "rows": [
-            ["I / you / we / they", "[[have]] a car"],
-            ["he / she / it", "[[has]] a car"],
-            ["question", "[[Do]] you [[have]] a car?"],
-            ["negative", "I [[don't have]] a car."]
+            ["I / you / we / they", "[[have]] a ladder"],
+            ["he / she / it", "[[has]] a ladder"],
+            ["question", "[[Do]] you [[have]] a ladder?"],
+            ["negative", "I [[don't have]] a ladder."]
           ]
         },
         {
           "title": "have got",
           "rows": [
-            ["I / you / we / they", "[[have got]] a car · [['ve got]]"],
-            ["he / she / it", "[[has got]] a car · [['s got]]"],
-            ["question", "[[Have]] you [[got]] a car?"],
-            ["negative", "I [[haven't got]] a car."]
+            ["I / you / we / they", "[[have got]] a ladder · [['ve got]]"],
+            ["he / she / it", "[[has got]] a ladder · [['s got]]"],
+            ["question", "[[Have]] you [[got]] a ladder?"],
+            ["negative", "I [[haven't got]] a ladder."]
           ]
         },
         {
@@ -430,8 +430,8 @@
     },
     "mistakes": [
       {
-        "wrong": "Have you a car?",
-        "right": "[[Do]] you [[have]] a car?",
+        "wrong": "Have you a ladder?",
+        "right": "[[Do]] you [[have]] a ladder?",
         "note": {
           "my": "မေးခွန်း − Do you have ...? သို့မဟုတ် Have you got ...?",
           "en": "Question: Do you have ...? or Have you got ...?",
@@ -452,8 +452,8 @@
         }
       },
       {
-        "wrong": "She doesn't has a car.",
-        "right": "She doesn't [[have]] a car.",
+        "wrong": "She doesn't has a ladder.",
+        "right": "She doesn't [[have]] a ladder.",
         "note": {
           "my": "doesn't နောက်မှာ have။",
           "en": "After doesn't, use have.",
@@ -463,8 +463,8 @@
         }
       },
       {
-        "wrong": "I'm having a car.",
-        "right": "I [[have]] a car.",
+        "wrong": "I'm having a ladder.",
+        "right": "I [[have]] a ladder.",
         "note": {
           "my": "ပိုင်ဆိုင်မှုအတွက် -ing မသုံးပါ။",
           "en": "For things you own, no -ing.",
@@ -474,8 +474,8 @@
         }
       },
       {
-        "wrong": "I had got a bike when I was a child.",
-        "right": "I [[had]] a bike when I was a child.",
+        "wrong": "I had got a red bike when I was ten.",
+        "right": "I [[had]] a red bike when I was ten.",
         "note": {
           "my": "အတိတ်အတွက် had။",
           "en": "In the past, use had.",
@@ -513,8 +513,8 @@
       },
       {
         "langs": ["my", "vi"],
-        "wrong": "There has a hole in the roof.",
-        "right": "There [[is]] a hole in the roof.",
+        "wrong": "There has a hole in my sock.",
+        "right": "There [[is]] a hole in my sock.",
         "note": {
           "my": "'ရှိတယ်' သည် have လည်း ဖြစ်နိုင်၊ there is လည်း ဖြစ်နိုင်သည်။ တစ်နေရာရာမှာ ရှိတာကို there is ဖြင့် ပြောပါ။",
           "vi": "'Có' vừa là have vừa là there is. Nói cái gì tồn tại ở đâu thì dùng there is."
@@ -525,13 +525,13 @@
       {
         "type": "sort",
         "prompt": {
-          "my": "ပိုင်ဆိုင်တာလား၊ လုပ်ရပ်လား",
-          "en": "Something you own, or something you do?",
-          "es": "¿Algo que tienes, o algo que haces?",
-          "hi": "पास की चीज़, या किया जाने वाला काम?",
-          "vi": "Thứ mình có, hay việc mình làm?"
+          "my": "ဒီနေရာမှာ have got သုံးလို့ ရလား",
+          "en": "Can you say have got here?",
+          "es": "¿Se puede decir have got aquí?",
+          "hi": "क्या यहाँ have got कह सकते हैं?",
+          "vi": "Ở đây có dùng have got được không?"
         },
-        "labels": ["own", "do"],
+        "labels": ["yes", "no"],
         "items": [
           {
             "s": "I have a car.",
@@ -573,7 +573,7 @@
             "answer": 1
           },
           {
-            "s": "I ___ have any money.",
+            "s": "I ___ have any coins for the trolley.",
             "options": ["don't", "haven't", "am not"],
             "answer": 0
           },
@@ -636,14 +636,18 @@
         "items": [
           {
             "s": "She have got a new car.",
-            "answers": ["She has got a new car.", "She's got a new car."]
+            "answers": [
+              "She has got a new car.",
+              "She's got a new car.",
+              "She has a new car."
+            ]
           },
           {
-            "s": "I'm having a headache.",
+            "s": "She's having blue eyes.",
             "answers": [
-              "I have a headache.",
-              "I have got a headache.",
-              "I've got a headache."
+              "She has blue eyes.",
+              "She has got blue eyes.",
+              "She's got blue eyes."
             ]
           },
           {
@@ -696,7 +700,7 @@
         "answer": 1
       },
       {
-        "s": "She ___ have a car.",
+        "s": "She ___ have a ladder.",
         "options": ["doesn't", "hasn't", "isn't"],
         "answer": 0
       },

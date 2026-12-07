@@ -484,8 +484,8 @@
         }
       },
       {
-        "wrong": "I think it won't rain.",
-        "right": "I [[don't think]] it [[will]] rain.",
+        "wrong": "I think Ben won't come.",
+        "right": "I [[don't think]] Ben [[will]] come.",
         "note": {
           "my": "I don't think ... will ဟု ပြောပါ။",
           "en": "Say I don't think ... will.",
@@ -593,7 +593,7 @@
             "answer": 1
           },
           {
-            "s": "He has a beard now. You ___ know him.",
+            "s": "He has a beard now. You ___ recognise him.",
             "options": ["won't", "don't will", "willn't"],
             "answer": 0
           },
@@ -638,7 +638,7 @@
             "answers": ["won't tell", "will not tell"]
           },
           {
-            "s": "Take the bus. It ___ (be) faster.",
+            "s": "Take the stairs. It ___ (be) quicker.",
             "answers": ["will be", "'ll be"]
           },
           {
@@ -723,7 +723,7 @@
       },
       {
         "s": "Do you think it ___ tomorrow?",
-        "options": ["rains will", "will rain", "will rains"],
+        "options": ["snows will", "will snow", "will snows"],
         "answer": 1
       },
       {

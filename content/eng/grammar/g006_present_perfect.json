@@ -707,7 +707,7 @@
       "options": [
        "just",
        "yet",
-       "already"
+       "ever"
       ],
       "answer": 1
      },
@@ -721,7 +721,7 @@
       "answer": 1
      },
      {
-      "s": "___ you looked in the door?",
+      "s": "___ you checked the door?",
       "options": [
        "Have",
        "Has",
@@ -783,10 +783,10 @@
     "type": "fix",
     "items": [
      {
-      "s": "I have see the floor.",
+      "s": "I have see the footprints.",
       "answers": [
-       "I have seen the floor.",
-       "I've seen the floor."
+       "I have seen the footprints.",
+       "I've seen the footprints."
       ]
      },
      {
@@ -890,7 +890,7 @@
     "options": [
      "yet",
      "just",
-     "already"
+     "ever"
     ],
     "answer": 0
    },

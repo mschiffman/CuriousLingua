@@ -613,8 +613,8 @@
             "answer": 0
           },
           {
-            "s": "'I've decided to buy a new sofa.' 'Nice. Where ___ it?'",
-            "options": ["will you put", "are you going to put", "do you put"],
+            "s": "'Where's the new sofa going?' 'I've already decided. ___ it by the window.'",
+            "options": ["I'll put", "I'm going to put", "I put"],
             "answer": 1
           }
         ]
@@ -639,7 +639,12 @@
           },
           {
             "s": "The film starts in five minutes and we are still at home. We ___ (be) late.",
-            "answers": ["are going to be", "'re going to be"]
+            "answers": [
+              "are going to be",
+              "'re going to be",
+              "will be",
+              "'ll be"
+            ]
           },
           {
             "s": "'Tea or coffee?' 'I ___ (have) coffee, please.'",
@@ -671,7 +676,7 @@
             ]
           },
           {
-            "s": "Wait. I going to help you.",
+            "s": "Wait. I will helping you.",
             "answers": ["Wait. I'll help you.", "Wait. I will help you."]
           }
         ]
@@ -710,12 +715,12 @@
     ],
     "quiz": [
       {
-        "s": "'Your sister called.' 'Did she? OK, ___ her back.'",
+        "s": "'Ben phoned.' 'Did he? OK, ___ him back.'",
         "options": ["I'll call", "I'm going to call", "I call"],
         "answer": 0
       },
       {
-        "s": "'Your sister called.' 'Yes, I know. ___ her back tonight.'",
+        "s": "'Ben phoned.' 'I saw. ___ him back after dinner.'",
         "options": ["I'll call", "I'm going to call", "I call"],
         "answer": 1
       },
@@ -741,7 +746,7 @@
       },
       {
         "s": "It's 7:58 and the bus leaves at 8:00. We ___ miss it.",
-        "options": ["'ll", "'re going to", "going"],
+        "options": ["'m going to", "'re going to", "going"],
         "answer": 1
       },
       {

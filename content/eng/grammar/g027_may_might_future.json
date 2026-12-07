@@ -1,0 +1,798 @@
+{
+  "code": "G27",
+  "video": "https://youtube.com/shorts/lUbW-aV4Lhc",
+  "title": "may and might: the future",
+  "subtitle": "may and might for a possible future; might with if; might as well",
+  "tr": {
+    "es": {
+      "title": "May y might para el futuro"
+    },
+    "hi": {
+      "title": "भविष्य के लिए may और might"
+    },
+    "vi": {
+      "title": "May và might cho tương lai"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 27,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Lucas might paint the fence this weekend, or it might rain, or he might not have enough paint. He might learn the guitar if he had one, and he has one. And when the last bus has gone, you might as well walk. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g027_may_might_future/",
+  "aud_ext": "mp3?v=2612070537",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g026_may_and_might",
+    "eng/grammar/g019_will_predictions",
+    "eng/grammar/g017_going_to"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "may / might − အနာဂတ်တွင် ဖြစ်နိုင်ခြေ၊ if နှင့် might၊ might as well",
+      "en": "may and might for a possible future; might with if; might as well",
+      "es": "may y might para un futuro posible; might con if; might as well",
+      "hi": "may और might: भविष्य की संभावना; if के साथ might; might as well",
+      "vi": "may và might cho tương lai có thể xảy ra; might với if; might as well"
+    },
+    "scenes": [
+      {
+        "title": "The Fence",
+        "image_note": "Garden, bright sun. The same half-painted fence, one tin of paint with a dry brush lying on top; Lucas in a deckchair with a newspaper; Emma standing over him, holding out a second brush.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "What are you doing this weekend?",
+            "tr": {
+              "my": "ဒီအပတ်ကုန် ဘာလုပ်မလဲ။",
+              "es": "¿Qué vas a hacer este fin de semana?",
+              "hi": "इस वीकेंड तुम क्या कर रहे हो?",
+              "vi": "Cuối tuần này anh làm gì?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[might paint]] the fence.",
+            "tr": {
+              "my": "ခြံစည်းရိုး ဆေးသုတ်ချင်သုတ်မယ်။",
+              "es": "A lo mejor pinto la cerca.",
+              "hi": "शायद मैं बाड़ रंग दूँ।",
+              "vi": "Có thể anh sẽ sơn hàng rào."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You said that last weekend.",
+            "tr": {
+              "my": "အရင်အပတ်ကုန်ကလည်း ဒီလိုပဲ ပြောခဲ့တာ။",
+              "es": "Eso dijiste el fin de semana pasado.",
+              "hi": "तुमने पिछले वीकेंड भी यही कहा था।",
+              "vi": "Cuối tuần trước anh cũng nói vậy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[might rain]].",
+            "tr": {
+              "my": "မိုးရွာချင်ရွာမယ်။",
+              "es": "A lo mejor llueve.",
+              "hi": "शायद बारिश हो जाए।",
+              "vi": "Trời có thể mưa."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The forecast says sun all week.",
+            "tr": {
+              "my": "မိုးလေဝသက တစ်ပတ်လုံး နေသာမယ်တဲ့။",
+              "es": "El pronóstico dice sol toda la semana.",
+              "hi": "मौसम की ख़बर में पूरे हफ़्ते धूप बताई है।",
+              "vi": "Dự báo nói nắng cả tuần."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then I [[might not have]] enough paint.",
+            "tr": {
+              "my": "ဒါဆို ဆေး မလောက်တာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "Entonces a lo mejor no me alcanza la pintura.",
+              "hi": "तो शायद मेरे पास काफ़ी पेंट न हो।",
+              "vi": "Vậy có thể anh không đủ sơn."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Umbrella",
+        "image_note": "Front door, grey sky outside. Lucas in a smart new suit, one foot outside, looking up at dark clouds; Emma holding out a large umbrella.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Take an umbrella. It [[might rain]].",
+            "tr": {
+              "my": "ထီး ယူသွားပါ။ မိုးရွာချင်ရွာမယ်။",
+              "es": "Llévate un paraguas. A lo mejor llueve.",
+              "hi": "छाता ले जाओ। शायद बारिश हो।",
+              "vi": "Anh mang dù theo đi. Trời có thể mưa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[may not rain]]. Then I'll carry it all day for nothing.",
+            "tr": {
+              "my": "မရွာတာလည်း ဖြစ်နိုင်တယ်။ ဒါဆို တစ်နေကုန် အလကား သယ်နေရမယ်။",
+              "es": "Puede que no llueva. Y lo cargo todo el día para nada.",
+              "hi": "हो सकता है बारिश न हो। फिर मैं उसे दिन भर बेकार ढोता रहूँगा।",
+              "vi": "Có thể không mưa. Rồi anh phải xách nó cả ngày vô ích."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And if it rains?",
+            "tr": {
+              "my": "ရွာရင်ကော။",
+              "es": "¿Y si llueve?",
+              "hi": "और अगर बारिश हुई तो?",
+              "vi": "Còn nếu mưa thì sao?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then I [[might get]] a little wet.",
+            "tr": {
+              "my": "ဒါဆို နည်းနည်း စိုချင်စိုမယ်။",
+              "es": "Entonces a lo mejor me mojo un poquito.",
+              "hi": "तो शायद मैं थोड़ा भीग जाऊँ।",
+              "vi": "Thì có thể anh hơi ướt chút."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You're wearing your new suit.",
+            "tr": {
+              "my": "ရှင် ဝတ်စုံအသစ် ဝတ်ထားတာနော်။",
+              "es": "Traes puesto tu traje nuevo.",
+              "hi": "तुमने अपना नया सूट पहना है।",
+              "vi": "Anh đang mặc bộ vest mới đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Where's the umbrella?",
+            "tr": {
+              "my": "ထီး ဘယ်မှာလဲ။",
+              "es": "¿Dónde está el paraguas?",
+              "hi": "छाता कहाँ है?",
+              "vi": "Cây dù đâu rồi?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Guitar",
+        "image_note": "Bedroom. Emma on her knees pulling a dusty guitar with cobwebs on it from under the bed; Lucas in the doorway with the TV remote in his hand; a football match on the TV behind him.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "If I had more time, I [[might learn]] the guitar.",
+            "tr": {
+              "my": "အချိန်ပိုရှိရင် ဂစ်တာ သင်ချင်သင်မှာ။",
+              "es": "Si tuviera más tiempo, a lo mejor aprendería a tocar la guitarra.",
+              "hi": "अगर मेरे पास ज़्यादा समय होता, तो शायद मैं गिटार सीख लेता।",
+              "vi": "Nếu có nhiều thời gian hơn, có thể anh sẽ học ghi-ta."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You have time. You watch TV four hours a day.",
+            "tr": {
+              "my": "အချိန်ရှိတာပဲ။ တစ်နေ့ လေးနာရီ တီဗီကြည့်နေတာလေ။",
+              "es": "Tienes tiempo. Ves la tele cuatro horas al día.",
+              "hi": "समय तो है। तुम रोज़ चार घंटे टीवी देखते हो।",
+              "vi": "Anh có thời gian mà. Ngày nào anh cũng coi tivi bốn tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "If I had a guitar, I [[might practise]] every day.",
+            "tr": {
+              "my": "ဂစ်တာရှိရင် နေ့တိုင်း လေ့ကျင့်ချင်လေ့ကျင့်မှာ။",
+              "es": "Si tuviera guitarra, a lo mejor practicaría todos los días.",
+              "hi": "अगर मेरे पास गिटार होता, तो शायद मैं रोज़ अभ्यास करता।",
+              "vi": "Nếu có cây ghi-ta, có thể ngày nào anh cũng tập."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You have a guitar. It's under the bed.",
+            "tr": {
+              "my": "ဂစ်တာရှိတာပဲ။ ကုတင်အောက်မှာ။",
+              "es": "Tienes guitarra. Está debajo de la cama.",
+              "hi": "गिटार तो है। पलंग के नीचे पड़ा है।",
+              "vi": "Anh có ghi-ta mà. Nó nằm dưới gầm giường."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then at eight tonight I [[might be practising]].",
+            "tr": {
+              "my": "ဒါဆို ဒီည ရှစ်နာရီမှာ လေ့ကျင့်နေချင်နေမယ်။",
+              "es": "Entonces hoy a las ocho a lo mejor estoy practicando.",
+              "hi": "तो आज रात आठ बजे शायद मैं अभ्यास कर रहा होऊँ।",
+              "vi": "Vậy tám giờ tối nay có thể anh đang tập."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "At eight tonight you'll be watching football.",
+            "tr": {
+              "my": "ဒီည ရှစ်နာရီမှာ ရှင် ဘောလုံးပွဲ ကြည့်နေမှာပါ။",
+              "es": "Hoy a las ocho vas a estar viendo el fútbol.",
+              "hi": "आज रात आठ बजे तुम फ़ुटबॉल देख रहे होगे।",
+              "vi": "Tám giờ tối nay anh sẽ đang coi bóng đá."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Last Bus",
+        "image_note": "Country bus stop at dusk, an empty road. A timetable on the post; the bus very small in the distance, driving away; Emma already walking; Lucas beside two heavy bags, pointing at them.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "We've missed the last bus.",
+            "tr": {
+              "my": "နောက်ဆုံးဘတ်စ်ကား လွတ်သွားပြီ။",
+              "es": "Perdimos el último autobús.",
+              "hi": "हमारी आख़िरी बस छूट गई।",
+              "vi": "Mình lỡ chuyến xe buýt cuối rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "The next one is tomorrow morning.",
+            "tr": {
+              "my": "နောက်တစ်စီးက မနက်ဖြန် မနက်မှ။",
+              "es": "El siguiente sale mañana en la mañana.",
+              "hi": "अगली बस कल सुबह है।",
+              "vi": "Chuyến kế tiếp là sáng mai."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "We [[might as well walk]]. It's only an hour.",
+            "tr": {
+              "my": "လမ်းလျှောက်သွားတာပဲ ကောင်းမယ်။ တစ်နာရီပဲ ကြာတာ။",
+              "es": "Pues mejor caminamos. Es solo una hora.",
+              "hi": "तो फिर पैदल ही चल देते हैं। बस एक घंटे का रास्ता है।",
+              "vi": "Vậy mình đi bộ luôn cho rồi. Chỉ một tiếng thôi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Or we could wait here.",
+            "tr": {
+              "my": "ဒါမှမဟုတ် ဒီမှာပဲ စောင့်လို့ရတယ်။",
+              "es": "O podríamos esperar aquí.",
+              "hi": "या हम यहीं इंतज़ार कर सकते हैं।",
+              "vi": "Hoặc mình có thể chờ ở đây."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "For nine hours?",
+            "tr": {
+              "my": "ကိုးနာရီတောင်လား။",
+              "es": "¿Nueve horas?",
+              "hi": "नौ घंटे?",
+              "vi": "Chín tiếng hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Fine, we [[may as well walk]]. And you [[might as well carry]] the bags. It was your idea.",
+            "tr": {
+              "my": "ကောင်းပြီ၊ လျှောက်တာပဲ ကောင်းမယ်။ အိတ်တွေလည်း မင်းပဲ သယ်လိုက်တော့။ မင်းအကြံပဲလေ။",
+              "es": "Bueno, pues caminamos. Y ya que estamos, carga tú las bolsas. Fue idea tuya.",
+              "hi": "ठीक है, पैदल ही चलते हैं। और बैग भी तुम ही उठा लो। आइडिया तुम्हारा था।",
+              "vi": "Được, vậy đi bộ luôn. Và em xách luôn mấy cái túi đi. Ý của em mà."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − I might paint the fence. Lucas ဆေးသုတ်မှာ သေချာလား။",
+          "en": "Scene 1: I might paint the fence. Is Lucas sure he will paint it?",
+          "es": "Escena 1: I might paint the fence. ¿Lucas está seguro de que la va a pintar?",
+          "hi": "दृश्य 1: I might paint the fence. क्या लुकास को पक्का है कि वह रंगेगा?",
+          "vi": "Cảnh 1: I might paint the fence. Lucas có chắc là sẽ sơn không?"
+        },
+        "a": {
+          "my": "[[မသေချာပါ]]။ might + ကြိယာ = လုပ်ချင်လုပ်မည်။ သေချာလျှင် − I'm [[going to]] paint it.",
+          "en": "[[No]]. might + verb = perhaps I will. When it is sure: I'm [[going to]] paint it.",
+          "es": "[[No]]. might + verbo = a lo mejor lo hago. Si es seguro: I'm [[going to]] paint it.",
+          "hi": "[[नहीं]]। might + क्रिया = शायद करूँ। पक्का हो तो: I'm [[going to]] paint it.",
+          "vi": "[[Không]]. might + động từ = có thể sẽ làm. Khi chắc chắn: I'm [[going to]] paint it."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − It might rain. / It may not rain. may / might ကို ဘယ်လို ငြင်းသလဲ။",
+          "en": "Scene 2: It might rain. / It may not rain. How do we make may and might negative?",
+          "es": "Escena 2: It might rain. / It may not rain. ¿Cómo se niegan may y might?",
+          "hi": "दृश्य 2: It might rain. / It may not rain. may और might का नकारात्मक कैसे बनता है?",
+          "vi": "Cảnh 2: It might rain. / It may not rain. Phủ định của may và might thế nào?"
+        },
+        "a": {
+          "my": "may [[not]] / might [[not]] + ကြိယာ = မဖြစ်တာလည်း ဖြစ်နိုင်။ don't / doesn't မသုံးရ။",
+          "en": "may [[not]] / might [[not]] + verb = perhaps it won't. No don't or doesn't.",
+          "es": "may [[not]] / might [[not]] + verbo = a lo mejor no. Sin don't ni doesn't.",
+          "hi": "may [[not]] / might [[not]] + क्रिया = शायद न हो। don't या doesn't नहीं।",
+          "vi": "may [[not]] / might [[not]] + động từ = có thể không. Không dùng don't hay doesn't."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − If I had more time, I might learn the guitar. ဒီနေရာမှာ may သုံးလို့ ရလား။",
+          "en": "Scene 3: If I had more time, I might learn the guitar. Can we say may here?",
+          "es": "Escena 3: If I had more time, I might learn the guitar. ¿Se puede decir may aquí?",
+          "hi": "दृश्य 3: If I had more time, I might learn the guitar. क्या यहाँ may कह सकते हैं?",
+          "vi": "Cảnh 3: If I had more time, I might learn the guitar. Ở đây dùng may được không?"
+        },
+        "a": {
+          "my": "[[မရပါ]]။ အခြေအနေက တကယ်မဟုတ် (if + past) − ထိုအခါ [[might]] သာ သုံးသည်။",
+          "en": "[[No]]. The situation is not real (if + past), so only [[might]].",
+          "es": "[[No]]. La situación no es real (if + pasado), así que solo [[might]].",
+          "hi": "[[नहीं]]। स्थिति असली नहीं है (if + past), इसलिए सिर्फ़ [[might]]।",
+          "vi": "[[Không]]. Tình huống không có thật (if + quá khứ), nên chỉ dùng [[might]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − We might as well walk. Emma တကယ် လမ်းလျှောက်ချင်လို့လား။",
+          "en": "Scene 4: We might as well walk. Does Emma really want to walk?",
+          "es": "Escena 4: We might as well walk. ¿Emma de verdad quiere caminar?",
+          "hi": "दृश्य 4: We might as well walk. क्या एम्मा सच में पैदल चलना चाहती है?",
+          "vi": "Cảnh 4: We might as well walk. Emma có thật sự muốn đi bộ không?"
+        },
+        "a": {
+          "my": "[[သိပ်မဟုတ်ပါ]]။ ဒီထက်ကောင်းတာ [[မရှိ]]၍ လုပ်လိုက်တာပဲ ကောင်းသည်။ might as well / may as well + ကြိယာ။",
+          "en": "[[Not really]]. There is [[nothing better]] to do, so why not. might as well / may as well + verb.",
+          "es": "[[No mucho]]. No hay [[nada mejor]] que hacer, así que por qué no. might as well / may as well + verbo.",
+          "hi": "[[ख़ास नहीं]]। करने को [[इससे बेहतर कुछ नहीं]], तो क्यों नहीं। might as well / may as well + क्रिया।",
+          "vi": "[[Không hẳn]]. Không có gì [[hay hơn]] để làm, nên làm luôn cho rồi. might as well / may as well + động từ."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "may / might + ကြိယာ = ဖြစ်ချင်ဖြစ်မည် (အနာဂတ်) − I [[might go]] out tonight. It [[may rain]] later.",
+          "အငြင်း − may not / might not − It [[might not rain]]. She [[may not come]].",
+          "သေချာလား၊ ဖြစ်နိုင်ရုံလား − I'm going to paint the fence. (sure) I [[might paint]] the fence. (possible)",
+          "အခြေအနေက တကယ်မဟုတ်လျှင် (if + past) might ကိုသာ သုံးသည်၊ may မသုံးရ − If I had more time, I [[might learn]] the guitar.",
+          "may / might be + -ing − ထိုအချိန်တွင် ဖြစ်နေချင်ဖြစ်နေမည်၊ သို့မဟုတ် ဖြစ်နိုင်သော အစီအစဉ် − At eight I [[might be working]]. I [[may be going]] to Japan in May.",
+          "might as well / may as well + ကြိယာ − ဒီထက်ကောင်းတာ မရှိ၍ လုပ်လိုက်တာပဲ ကောင်းသည် − The bus has gone, so we [[might as well start]] walking.",
+          "မြန်မာလို '... ချင် ... မယ်' (သွားချင်သွားမယ်) နှင့် တူသည်။ may / might နောက်တွင် to မပါ၊ -s မပါ၊ will လည်း မပါ − I [[might be]] late."
+        ],
+        "en": [
+          "may / might + verb = perhaps it will happen: I [[might go]] out tonight. It [[may rain]] later.",
+          "Not: may not / might not: It [[might not rain]]. She [[may not come]].",
+          "Sure, or only possible? I'm going to paint the fence. (sure) I [[might paint]] the fence. (possible)",
+          "After an unreal if (if + past), only might is possible, never may: If I had more time, I [[might learn]] the guitar.",
+          "may / might be + -ing: perhaps it will be going on then, or a possible plan: At eight I [[might be working]]. I [[may be going]] to Japan in May.",
+          "might as well / may as well + verb: there is nothing better to do, so why not: The bus has gone, so we [[might as well start]] walking.",
+          "After may / might: the verb with no to and no -s, and never will: I [[might be]] late. (not I will might be late)"
+        ],
+        "es": [
+          "may / might + verbo = a lo mejor pasa: I [[might go]] out tonight. It [[may rain]] later.",
+          "Negación: may not / might not: It [[might not rain]]. She [[may not come]].",
+          "¿Seguro, o solo posible? I'm going to paint the fence. (sure) I [[might paint]] the fence. (possible)",
+          "Cuando la situación no es real (if + pasado), se usa might, no may: If I had more time, I [[might learn]] the guitar.",
+          "may / might be + -ing: a lo mejor estará pasando en ese momento, o un plan posible: At eight I [[might be working]]. I [[may be going]] to Japan in May.",
+          "might as well / may as well + verbo: no hay nada mejor que hacer, así que por qué no: The bus has gone, so we [[might as well start]] walking.",
+          "Como 'a lo mejor' o 'puede que': a lo mejor voy = I might go. Después de may / might, el verbo va sin to, sin -s y nunca con will: I [[might be]] late."
+        ],
+        "hi": [
+          "may / might + क्रिया = शायद ऐसा हो: I [[might go]] out tonight. It [[may rain]] later.",
+          "नकारात्मक: may not / might not: It [[might not rain]]. She [[may not come]].",
+          "पक्का, या सिर्फ़ संभव? I'm going to paint the fence. (sure) I [[might paint]] the fence. (possible)",
+          "जब स्थिति असली न हो (if + past), तो might, may नहीं: If I had more time, I [[might learn]] the guitar.",
+          "may / might be + -ing: शायद उस समय चल रहा हो, या संभावित योजना: At eight I [[might be working]]. I [[may be going]] to Japan in May.",
+          "might as well / may as well + क्रिया: करने को इससे बेहतर कुछ नहीं, तो क्यों नहीं: The bus has gone, so we [[might as well start]] walking.",
+          "हिंदी के 'शायद मैं जाऊँ' जैसा: I might go. may / might के बाद to नहीं, -s नहीं, और will कभी नहीं: I [[might be]] late."
+        ],
+        "vi": [
+          "may / might + động từ = có thể sẽ xảy ra: I [[might go]] out tonight. It [[may rain]] later.",
+          "Phủ định: may not / might not: It [[might not rain]]. She [[may not come]].",
+          "Chắc chắn, hay chỉ có thể? I'm going to paint the fence. (sure) I [[might paint]] the fence. (possible)",
+          "Khi tình huống không có thật (if + quá khứ), dùng might, không dùng may: If I had more time, I [[might learn]] the guitar.",
+          "may / might be + -ing: có thể lúc đó đang diễn ra, hoặc một kế hoạch có thể có: At eight I [[might be working]]. I [[may be going]] to Japan in May.",
+          "might as well / may as well + động từ: không có gì hay hơn để làm, nên làm luôn cho rồi: The bus has gone, so we [[might as well start]] walking.",
+          "Giống 'có thể', 'có lẽ sẽ': có thể anh sẽ đi = I might go. Sau may / might không có to, không thêm -s, không dùng will: I [[might be]] late."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Sure · possible",
+          "rows": [
+            ["I'm going to paint the fence.", "I [[might paint]] the fence."],
+            ["It will rain tomorrow.", "It [[may rain]] tomorrow."],
+            ["She isn't coming.", "She [[might not come]]."]
+          ]
+        },
+        {
+          "title": "will be -ing · might be -ing",
+          "rows": [
+            [
+              "At eight I'll be watching football.",
+              "At eight I [[might be watching]] football."
+            ],
+            [
+              "I'm going to Japan in May.",
+              "I [[may be going]] to Japan in May."
+            ]
+          ]
+        },
+        {
+          "title": "might as well",
+          "rows": [
+            ["We've missed the bus.", "We [[might as well start]] walking."],
+            ["I'm in the kitchen anyway.", "I [[may as well cook]]."],
+            ["The film is boring.", "We [[might as well go]] home."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I might to go out tonight.",
+        "right": "I might [[go]] out tonight.",
+        "note": {
+          "my": "might + ကြိယာ၊ to မပါ။",
+          "en": "might + verb, no to.",
+          "es": "might + verbo, sin to.",
+          "hi": "might + क्रिया, to नहीं।",
+          "vi": "might + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "It might rains later.",
+        "right": "It might [[rain]] later.",
+        "note": {
+          "my": "might နောက်တွင် -s မပါ။",
+          "en": "No -s after might.",
+          "es": "Sin -s después de might.",
+          "hi": "might के बाद -s नहीं।",
+          "vi": "Sau might không thêm -s."
+        }
+      },
+      {
+        "wrong": "I will might be late.",
+        "right": "I [[might]] be late.",
+        "note": {
+          "my": "will နှင့် might တွဲမသုံးရ။",
+          "en": "Never will and might together.",
+          "es": "Nunca will y might juntos.",
+          "hi": "will और might साथ कभी नहीं।",
+          "vi": "Không bao giờ dùng will với might."
+        }
+      },
+      {
+        "wrong": "If I had more time, I may learn the guitar.",
+        "right": "If I had more time, I [[might]] learn the guitar.",
+        "note": {
+          "my": "တကယ်မဟုတ်သော အခြေအနေ − might၊ may မဟုတ်။",
+          "en": "Not a real situation: might, not may.",
+          "es": "Situación no real: might, no may.",
+          "hi": "स्थिति असली नहीं: might, may नहीं।",
+          "vi": "Tình huống không có thật: might, không phải may."
+        }
+      },
+      {
+        "wrong": "She doesn't might come.",
+        "right": "She [[might not]] come.",
+        "note": {
+          "my": "အငြင်း − might not၊ doesn't မသုံးရ။",
+          "en": "Negative: might not, no doesn't.",
+          "es": "Negación: might not, sin doesn't.",
+          "hi": "नकारात्मक: might not, doesn't नहीं।",
+          "vi": "Phủ định: might not, không dùng doesn't."
+        }
+      },
+      {
+        "wrong": "We might as well to start walking.",
+        "right": "We might as well [[start]] walking.",
+        "note": {
+          "my": "might as well + ကြိယာ၊ to မပါ။",
+          "en": "might as well + verb, no to.",
+          "es": "might as well + verbo, sin to.",
+          "hi": "might as well + क्रिया, to नहीं।",
+          "vi": "might as well + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "At eight I might be work.",
+        "right": "At eight I might be [[working]].",
+        "note": {
+          "my": "ထိုအချိန်တွင် ဖြစ်နေမည် − be + -ing။",
+          "en": "Going on at that time: be + -ing.",
+          "es": "Algo en curso a esa hora: be + -ing.",
+          "hi": "उस समय चल रहा होगा: be + -ing.",
+          "vi": "Đang diễn ra lúc đó: be + -ing."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "သေချာလား၊ ဖြစ်နိုင်ရုံလား",
+          "en": "Sure, or only possible?",
+          "es": "¿Seguro, o solo posible?",
+          "hi": "पक्का, या सिर्फ़ संभव?",
+          "vi": "Chắc chắn, hay chỉ có thể?"
+        },
+        "labels": ["sure", "possible"],
+        "items": [
+          {
+            "s": "I'm going to the dentist on Friday.",
+            "answer": 0
+          },
+          {
+            "s": "I might go to the dentist on Friday.",
+            "answer": 1
+          },
+          {
+            "s": "It will be cold tonight.",
+            "answer": 0
+          },
+          {
+            "s": "It may be cold tonight.",
+            "answer": 1
+          },
+          {
+            "s": "She isn't coming on Sunday.",
+            "answer": 0
+          },
+          {
+            "s": "She might not come on Sunday.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Take a jumper. It ___ cold later.",
+            "options": ["might be", "might to be", "will might be"],
+            "answer": 0
+          },
+          {
+            "s": "I'm not sure about Saturday. I ___ to the party.",
+            "options": ["don't might go", "might not go", "might not to go"],
+            "answer": 1
+          },
+          {
+            "s": "If I knew her number, I ___ her.",
+            "options": ["may call", "might call", "might to call"],
+            "answer": 1
+          },
+          {
+            "s": "Don't come at six. We ___ dinner.",
+            "options": ["might having", "might be having", "might be have"],
+            "answer": 1
+          },
+          {
+            "s": "The shop is closed. We ___ go home.",
+            "options": ["might as well", "might as well to", "might well as"],
+            "answer": 0
+          },
+          {
+            "s": "'What are you doing tonight?' 'I don't know. I ___ a film.'",
+            "options": ["might watch", "am might watch", "might watching"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "might (သို့) might not + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type might or might not + the verb",
+          "es": "Escribe might o might not + el verbo",
+          "hi": "might या might not + क्रिया लिखें",
+          "vi": "Gõ might hoặc might not + động từ"
+        },
+        "items": [
+          {
+            "s": "Buy a ticket now. There ___ (not / be) any left tomorrow.",
+            "answers": ["might not be", "may not be"]
+          },
+          {
+            "s": "I'm very tired. I ___ (go) to bed early tonight.",
+            "answers": ["might go", "may go"]
+          },
+          {
+            "s": "Don't wait for me. I ___ (be) late.",
+            "answers": ["might be", "may be"]
+          },
+          {
+            "s": "If it were cheaper, I ___ (buy) it.",
+            "answers": ["might buy"]
+          },
+          {
+            "s": "There's nothing on TV. We ___ (as well / go) to bed.",
+            "answers": ["might as well go", "may as well go"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "It might rains later.",
+            "answers": ["It might rain later.", "It may rain later."]
+          },
+          {
+            "s": "I will might be late.",
+            "answers": ["I might be late.", "I may be late."]
+          },
+          {
+            "s": "We might as well to start walking.",
+            "answers": [
+              "We might as well start walking.",
+              "We may as well start walking."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "it might not rain",
+            "options": ["it might rain", "it might not rain"],
+            "answer": 1
+          },
+          {
+            "say": "I might go",
+            "options": ["I might go", "I might be going"],
+            "answer": 0
+          },
+          {
+            "say": "we might as well walk",
+            "options": ["we might walk", "we might as well walk"],
+            "answer": 1
+          },
+          {
+            "say": "she may come",
+            "options": ["she may come", "she may not come"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Take an umbrella. It [[might rain]].",
+      "We [[might as well walk]]. It's only an hour.",
+      "I [[might paint]] the fence.",
+      "If I had more time, I [[might learn]] the guitar."
+    ],
+    "quiz": [
+      {
+        "s": "I'm not sure yet. I ___ to Ben's party.",
+        "options": ["might go", "might to go", "mights go"],
+        "answer": 0
+      },
+      {
+        "s": "Take your keys. I ___ at home when you get back.",
+        "options": ["don't might be", "might not be", "might not to be"],
+        "answer": 1
+      },
+      {
+        "s": "It's very cloudy. It ___ later.",
+        "options": ["may rains", "may raining", "may rain"],
+        "answer": 2
+      },
+      {
+        "s": "If I spoke French, I ___ a job in Paris.",
+        "options": ["might get", "may get", "might got"],
+        "answer": 0
+      },
+      {
+        "s": "Don't phone at eight. I ___ the children to bed.",
+        "options": ["might putting", "might be putting", "might be put"],
+        "answer": 1
+      },
+      {
+        "s": "We've missed the train. We ___ have a coffee.",
+        "options": ["might so well", "might as well to", "might as well"],
+        "answer": 2
+      },
+      {
+        "s": "'Are you coming tomorrow?' 'I ___. I'll tell you tonight.'",
+        "options": ["will might", "might", "might to"],
+        "answer": 1
+      },
+      {
+        "s": "She hasn't decided. She ___ the job.",
+        "options": ["might not take", "doesn't might take", "might not takes"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "What are you doing this weekend?",
+    "I might paint the fence.",
+    "You said that last weekend.",
+    "It might rain.",
+    "The forecast says sun all week.",
+    "Then I might not have enough paint.",
+    "Take an umbrella. It might rain.",
+    "It may not rain. Then I'll carry it all day for nothing.",
+    "And if it rains?",
+    "Then I might get a little wet.",
+    "You're wearing your new suit.",
+    "Where's the umbrella?",
+    "If I had more time, I might learn the guitar.",
+    "You have time. You watch TV four hours a day.",
+    "If I had a guitar, I might practise every day.",
+    "You have a guitar. It's under the bed.",
+    "Then at eight tonight I might be practising.",
+    "At eight tonight you'll be watching football.",
+    "We've missed the last bus.",
+    "The next one is tomorrow morning.",
+    "We might as well walk. It's only an hour.",
+    "Or we could wait here.",
+    "For nine hours?",
+    "Fine, we may as well walk. And you might as well carry the bags. It was your idea.",
+    "it might not rain",
+    "I might go",
+    "we might as well walk",
+    "she may come",
+    "I might paint the fence.",
+    "If I had more time, I might learn the guitar."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

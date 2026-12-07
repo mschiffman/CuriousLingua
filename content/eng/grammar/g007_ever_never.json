@@ -466,7 +466,7 @@
      "title": "Ever and never",
      "rows": [
       [
-       "[[Have]] you [[ever]] been to Japan?",
+       "[[Have]] you [[ever]] eaten snails?",
        "Yes, I [[have]]. / No, I [[haven't]]."
       ],
       [
@@ -570,8 +570,8 @@
     }
    },
    {
-    "wrong": "Did you ever been to Japan?",
-    "right": "[[Have]] you ever been to Japan?",
+    "wrong": "Did you ever seen a ghost?",
+    "right": "[[Have]] you ever seen a ghost?",
     "note": {
      "my": "ever been နှင့် Did မဟုတ်ဘဲ Have ကို သုံးပါ။",
      "en": "Use Have, not Did, with ever been.",
@@ -599,7 +599,7 @@
      {
       "s": "Have you ___ eaten snails?",
       "options": [
-       "never",
+       "still",
        "ever",
        "yet"
       ],
@@ -675,7 +675,7 @@
       "answer": 1
      },
      {
-      "s": "today (it is 3 p.m.)",
+      "s": "so far",
       "answer": 0
      },
      {
@@ -683,7 +683,7 @@
       "answer": 1
      },
      {
-      "s": "this week",
+      "s": "since Monday",
       "answer": 0
      },
      {
@@ -710,9 +710,9 @@
       ]
      },
      {
-      "s": "___ (you / ever / be) to Japan?",
+      "s": "___ (you / ever / ride) on a camel?",
       "answers": [
-       "Have you ever been"
+       "Have you ever ridden"
       ]
      },
      {
@@ -746,14 +746,16 @@
       "answers": [
        "I have never tried.",
        "I've never tried.",
-       "I haven't ever tried."
+       "I haven't ever tried.",
+       "I haven't tried."
       ]
      },
      {
       "s": "Have you ever went to Japan?",
       "answers": [
        "Have you ever been to Japan?",
-       "Have you ever gone to Japan?"
+       "Have you ever gone to Japan?",
+       "Did you ever go to Japan?"
       ]
      },
      {
@@ -811,7 +813,7 @@
   ],
   "quiz": [
    {
-    "s": "___ you ever been to Japan?",
+    "s": "___ you ever cooked for ten people?",
     "options": [
      "Did",
      "Have",

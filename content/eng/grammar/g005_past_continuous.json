@@ -491,7 +491,7 @@
      "title": "Positive",
      "rows": [
       [
-       "I / he / she / it",
+       "I / she / he / it",
        "[[was]] work[[ing]]"
       ],
       [
@@ -504,7 +504,7 @@
      "title": "Negative",
      "rows": [
       [
-       "I / he / she / it",
+       "I / she / he / it",
        "[[wasn't]] working"
       ],
       [
@@ -517,7 +517,7 @@
      "title": "Question",
      "rows": [
       [
-       "[[Was]] I / he / she / it",
+       "[[Was]] I / she / he / it",
        "working?"
       ],
       [
@@ -704,7 +704,7 @@
       "answer": 0
      },
      {
-      "s": "At eight, the neighbours ___ football.",
+      "s": "When I called at eight, the neighbours ___ football.",
       "options": [
        "watched",
        "were watching",
@@ -761,9 +761,9 @@
     "type": "fix",
     "items": [
      {
-      "s": "The cat walking on the table.",
+      "s": "When I came in, the cat walking on the table.",
       "answers": [
-       "The cat was walking on the table."
+       "When I came in, the cat was walking on the table."
       ]
      },
      {
@@ -775,7 +775,8 @@
      {
       "s": "Were you sleep?",
       "answers": [
-       "Were you sleeping?"
+       "Were you sleeping?",
+       "Were you asleep?"
       ]
      }
     ]
@@ -826,7 +827,7 @@
   ],
   "quiz": [
    {
-    "s": "At eight I ___ working.",
+    "s": "Yesterday at eight I ___ working.",
     "options": [
      "was",
      "were",

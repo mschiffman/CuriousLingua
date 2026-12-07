@@ -426,7 +426,7 @@
           "title": "First, then",
           "rows": [
             ["She [[had gone]] home", "when I arrived."],
-            ["The plane [[had left]]", "when we got to the airport."],
+            ["The plane [[had left]]", "when we reached the airport."],
             ["I [[had seen]] the movie", "so I didn't watch it."]
           ]
         },
@@ -565,7 +565,7 @@
             "answer": 0
           },
           {
-            "s": "I didn't watch it. I ___ it before.",
+            "s": "I didn't watch the movie last night. I ___ it the week before.",
             "options": ["have seen", "had seen", "see"],
             "answer": 1
           },
@@ -630,11 +630,21 @@
           },
           {
             "s": "The plane had already leave.",
-            "answers": ["The plane had already left."]
+            "answers": [
+              "The plane had already left.",
+              "The plane has already left.",
+              "The plane already left."
+            ]
           },
           {
             "s": "I had saw it before.",
-            "answers": ["I had seen it before.", "I'd seen it before."]
+            "answers": [
+              "I had seen it before.",
+              "I'd seen it before.",
+              "I have seen it before.",
+              "I've seen it before.",
+              "I saw it before."
+            ]
           }
         ]
       },
@@ -697,17 +707,17 @@
         "answer": 0
       },
       {
-        "s": "We ___ the plane because Lucas had left his passport at home.",
+        "s": "Yesterday we ___ the plane because Lucas had left his passport at home.",
         "options": ["missed", "had missed", "miss"],
         "answer": 0
       },
       {
-        "s": "I ___ seen it before, so I didn't watch it.",
+        "s": "I ___ seen it the week before, so I didn't watch it.",
         "options": ["'d", "'ve", "'s"],
         "answer": 0
       },
       {
-        "s": "They ___ locked the door, so the cat got out.",
+        "s": "They ___ closed the door, so the cat got out.",
         "options": ["hadn't", "haven't", "didn't"],
         "answer": 0
       }

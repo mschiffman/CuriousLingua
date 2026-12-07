@@ -672,7 +672,7 @@
       "answer": 1
      },
      {
-      "s": "Lucas ___ to the shop.",
+      "s": "Lucas ___ to the shop an hour ago.",
       "options": [
        "goed",
        "went",
@@ -690,7 +690,7 @@
       "answer": 0
      },
      {
-      "s": "___ you lose your keys?",
+      "s": "___ you lose your keys last night?",
       "options": [
        "Do",
        "Did",
@@ -708,7 +708,7 @@
       "answer": 1
      },
      {
-      "s": "I ___ the milk.",
+      "s": "I ___ the milk this morning.",
       "options": [
        "forget",
        "forgot",
@@ -762,25 +762,25 @@
     "type": "type",
     "items": [
      {
-      "s": "Emma ___ (wash) the floor.",
+      "s": "Yesterday Emma ___ (wash) the floor.",
       "answers": [
        "washed"
       ]
      },
      {
-      "s": "Lucas ___ (buy) ice cream.",
+      "s": "This morning Lucas ___ (buy) ice cream.",
       "answers": [
        "bought"
       ]
      },
      {
-      "s": "Emma ___ (see) the chocolate.",
+      "s": "Emma ___ (see) the chocolate last night.",
       "answers": [
        "saw"
       ]
      },
      {
-      "s": "I ___ (not / hear) you.",
+      "s": "I ___ (not / hear) you last night.",
       "answers": [
        "didn't hear",
        "did not hear"
@@ -881,7 +881,7 @@
     "answer": 2
    },
    {
-    "s": "Lucas ___ chocolate and chips.",
+    "s": "Lucas ___ chocolate and chips yesterday.",
     "options": [
      "buyed",
      "bought",
@@ -890,7 +890,7 @@
     "answer": 1
    },
    {
-    "s": "He ___ the milk.",
+    "s": "He ___ the milk yesterday.",
     "options": [
      "forgot",
      "forget",
@@ -908,7 +908,7 @@
     "answer": 1
    },
    {
-    "s": "___ you water the plant?",
+    "s": "___ you water the plant last week?",
     "options": [
      "Did",
      "Do",
@@ -935,7 +935,7 @@
     "answer": 1
    },
    {
-    "s": "She ___ him three times.",
+    "s": "Yesterday she ___ him three times.",
     "options": [
      "asks",
      "ask",

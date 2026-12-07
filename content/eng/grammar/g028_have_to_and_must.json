@@ -1,0 +1,802 @@
+{
+  "code": "G28",
+  "video": "https://youtube.com/shorts/xVoV5HN7g5I",
+  "title": "have to and must",
+  "subtitle": "have to and must (it is necessary); mustn't and don't have to; had to, will have to",
+  "tr": {
+    "es": {
+      "title": "Have to y must: obligación"
+    },
+    "hi": {
+      "title": "Have to और must: ज़रूरत और मजबूरी"
+    },
+    "vi": {
+      "title": "Have to và must: phải"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 28,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Lucas has to get up at six to find the iron. He mustn't tell Ben about the surprise party, which Ben told him about. On Sunday he doesn't have to get up, until there are pancakes. And he had to leave the dentist's: it was the wrong dentist. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g028_have_to_and_must/",
+  "aud_ext": "mp3?v=2612070537",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g029_must_mustnt_neednt",
+    "eng/grammar/g025_must_and_cant",
+    "eng/grammar/g014_have_and_have_got"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "have to နှင့် must (လုပ်ရမည်)၊ mustn't နှင့် don't have to၊ had to, will have to",
+      "en": "have to and must (it is necessary); mustn't and don't have to; had to, will have to",
+      "es": "have to y must (es necesario); mustn't y don't have to; had to, will have to",
+      "hi": "have to और must (ज़रूरी है); mustn't और don't have to; had to, will have to",
+      "vi": "have to và must (phải); mustn't và don't have to; had to, will have to"
+    },
+    "scenes": [
+      {
+        "title": "Monday",
+        "image_note": "Bedroom, night. Lucas setting an alarm clock to six; an open wardrobe with empty hangers; a pile of crumpled shirts on a chair; Emma in bed reading, not looking up.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "I [[have to get up]] at six tomorrow.",
+            "tr": {
+              "my": "မနက်ဖြန် ခြောက်နာရီ ထရမယ်။",
+              "es": "Mañana tengo que levantarme a las seis.",
+              "hi": "कल मुझे छह बजे उठना है।",
+              "vi": "Mai anh phải dậy lúc sáu giờ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Why? You start at nine.",
+            "tr": {
+              "my": "ဘာလို့လဲ။ ကိုးနာရီမှ အလုပ်စတာလေ။",
+              "es": "¿Por qué? Entras a las nueve.",
+              "hi": "क्यों? तुम्हारा काम नौ बजे शुरू होता है।",
+              "vi": "Sao vậy? Chín giờ anh mới làm mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[have to iron]] a shirt.",
+            "tr": {
+              "my": "ရှပ်အင်္ကျီ မီးပူတိုက်ရမယ်။",
+              "es": "Tengo que planchar una camisa.",
+              "hi": "मुझे एक कमीज़ प्रेस करनी है।",
+              "vi": "Anh phải ủi một cái áo sơ mi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "That takes five minutes.",
+            "tr": {
+              "my": "အဲဒါ ငါးမိနစ်ပဲ ကြာတာ။",
+              "es": "Eso toma cinco minutos.",
+              "hi": "उसमें पाँच मिनट लगते हैं।",
+              "vi": "Chuyện đó mất có năm phút."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[have to find]] the iron first.",
+            "tr": {
+              "my": "အရင်ဆုံး မီးပူကို ရှာရမယ်။",
+              "es": "Primero tengo que encontrar la plancha.",
+              "hi": "पहले मुझे प्रेस ढूँढ़नी है।",
+              "vi": "Anh phải tìm cái bàn ủi trước đã."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then get up at five. You [[have to find]] a shirt too.",
+            "tr": {
+              "my": "ဒါဆို ငါးနာရီ ထပါ။ ရှပ်အင်္ကျီလည်း ရှာရဦးမယ်။",
+              "es": "Entonces levántate a las cinco. También tienes que encontrar una camisa.",
+              "hi": "तो पाँच बजे उठो। तुम्हें कमीज़ भी ढूँढ़नी है।",
+              "vi": "Vậy dậy lúc năm giờ đi. Anh còn phải tìm cái áo nữa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Secret",
+        "image_note": "Kitchen. Emma holding a party list with balloons drawn on it, a finger on her lips; Lucas nodding seriously; on his phone on the table, a message from Ben with a party-hat emoji.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "It's Ben's birthday on Friday. I've planned a surprise party.",
+            "tr": {
+              "my": "သောကြာနေ့ Ben မွေးနေ့။ သူမသိအောင် ပါတီတစ်ခု စီစဉ်ထားတယ်။",
+              "es": "El viernes es el cumpleaños de Ben. Le organicé una fiesta sorpresa.",
+              "hi": "शुक्रवार को बेन का जन्मदिन है। मैंने सरप्राइज़ पार्टी रखी है।",
+              "vi": "Thứ Sáu là sinh nhật Ben. Em đã lên kế hoạch một bữa tiệc bất ngờ."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Great. I [[must tell]] Ben.",
+            "tr": {
+              "my": "ကောင်းတယ်။ Ben ကို ပြောရမယ်။",
+              "es": "Qué bien. Tengo que decirle a Ben.",
+              "hi": "बढ़िया। मुझे बेन को ज़रूर बताना है।",
+              "vi": "Hay quá. Anh phải nói cho Ben biết."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No! You [[mustn't tell]] him. It's a surprise.",
+            "tr": {
+              "my": "မဟုတ်ဘူး။ သူ့ကို မပြောရဘူး။ သူမသိစေချင်တာလေ။",
+              "es": "¡No! No debes decirle. Es una sorpresa.",
+              "hi": "नहीं! उसे बिल्कुल मत बताना। यह सरप्राइज़ है।",
+              "vi": "Không! Anh không được nói với anh ấy. Bất ngờ mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "All right. I [[mustn't tell]] Ben.",
+            "tr": {
+              "my": "ကောင်းပြီ။ Ben ကို မပြောရဘူး။",
+              "es": "Está bien. No debo decirle a Ben.",
+              "hi": "ठीक है। मुझे बेन को नहीं बताना है।",
+              "vi": "Được rồi. Anh không được nói với Ben."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[must keep]] it a secret.",
+            "tr": {
+              "my": "လျှို့ဝှက်ထားရမယ်နော်။",
+              "es": "Tienes que guardar el secreto.",
+              "hi": "तुम्हें यह बात राज़ रखनी है।",
+              "vi": "Anh phải giữ bí mật đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Of course. That's what Ben said when he told me about it.",
+            "tr": {
+              "my": "ရတာပေါ့။ Ben လည်း ဒီအကြောင်း ပြောပြတုန်းက ဒီလိုပဲ ပြောခဲ့တာ။",
+              "es": "Claro. Eso mismo dijo Ben cuando me lo contó.",
+              "hi": "बिल्कुल। बेन ने भी मुझे यह बताते समय यही कहा था।",
+              "vi": "Dĩ nhiên. Ben cũng nói y vậy lúc kể cho anh nghe."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sunday",
+        "image_note": "Split picture. Bedroom: Lucas halfway out of bed, the duvet flying. Kitchen: Emma at the table with a tall pile of pancakes, calmly pouring syrup over them.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "It's Sunday. I [[don't have to get up]].",
+            "tr": {
+              "my": "ဒီနေ့ တနင်္ဂနွေ။ ထစရာ မလိုဘူး။",
+              "es": "Es domingo. No tengo que levantarme.",
+              "hi": "आज रविवार है। मुझे उठने की ज़रूरत नहीं।",
+              "vi": "Hôm nay Chủ nhật. Anh không cần phải dậy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[don't have to]], but breakfast is ready.",
+            "tr": {
+              "my": "မလိုပါဘူး၊ ဒါပေမဲ့ မနက်စာ အဆင်သင့်ဖြစ်ပြီ။",
+              "es": "No tienes que, pero el desayuno está listo.",
+              "hi": "ज़रूरत नहीं, पर नाश्ता तैयार है।",
+              "vi": "Không cần, nhưng bữa sáng xong rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[don't have to eat]] it now.",
+            "tr": {
+              "my": "အခု စားစရာ မလိုပါဘူး။",
+              "es": "No tengo que comérmelo ahorita.",
+              "hi": "मुझे अभी खाने की ज़रूरत नहीं।",
+              "vi": "Anh không cần ăn ngay bây giờ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No. But I made pancakes, and I [[don't have to leave]] you any.",
+            "tr": {
+              "my": "မလိုပါဘူး။ ဒါပေမဲ့ ပန်ကိတ် လုပ်ထားတယ်၊ ရှင့်အတွက် ချန်ထားစရာလည်း မလိုဘူးနော်။",
+              "es": "No. Pero hice panqueques, y no tengo que dejarte ninguno.",
+              "hi": "नहीं। पर मैंने पैनकेक बनाए हैं, और तुम्हारे लिए छोड़ना मेरे लिए ज़रूरी नहीं।",
+              "vi": "Ừ. Nhưng em làm bánh kếp, và em không cần phải chừa cho anh cái nào."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'm up.",
+            "tr": {
+              "my": "ထပြီ။",
+              "es": "Ya me levanté.",
+              "hi": "मैं उठ गया।",
+              "vi": "Anh dậy rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[didn't have to run]].",
+            "tr": {
+              "my": "ပြေးလာစရာ မလိုပါဘူး။",
+              "es": "No tenías que correr.",
+              "hi": "दौड़ने की ज़रूरत नहीं थी।",
+              "vi": "Anh đâu cần phải chạy."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Dentist",
+        "image_note": "Hallway. Lucas just home, one hand on his cheek; Emma with her arms folded; in a thought bubble, Lucas in a waiting room full of people holding dogs, cats and a parrot.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You're late. What happened?",
+            "tr": {
+              "my": "နောက်ကျလိုက်တာ။ ဘာဖြစ်တာလဲ။",
+              "es": "Llegas tarde. ¿Qué pasó?",
+              "hi": "तुम देर से आए। क्या हुआ?",
+              "vi": "Anh về trễ vậy. Có chuyện gì?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[had to wait]] an hour at the dentist's.",
+            "tr": {
+              "my": "သွားဆရာဝန်ဆီမှာ တစ်နာရီ စောင့်ခဲ့ရတယ်။",
+              "es": "Tuve que esperar una hora en el dentista.",
+              "hi": "मुझे दाँतों के डॉक्टर के यहाँ एक घंटा इंतज़ार करना पड़ा।",
+              "vi": "Anh phải chờ một tiếng ở phòng nha sĩ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Did]] you [[have to]] have a filling?",
+            "tr": {
+              "my": "သွားဖာခဲ့ရလား။",
+              "es": "¿Te tuvieron que tapar una muela?",
+              "hi": "क्या दाँत भरवाना पड़ा?",
+              "vi": "Anh có phải trám răng không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No. I [[had to leave]]. It was the wrong dentist.",
+            "tr": {
+              "my": "မဟုတ်ဘူး။ ပြန်ထွက်လာခဲ့ရတယ်။ သွားဆရာဝန် မှားသွားတာ။",
+              "es": "No. Me tuve que ir. Me equivoqué de dentista.",
+              "hi": "नहीं। मुझे वहाँ से निकलना पड़ा। मैं ग़लत डॉक्टर के यहाँ पहुँच गया था।",
+              "vi": "Không. Anh phải đi về. Anh vô lộn phòng nha."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "So you still have a toothache.",
+            "tr": {
+              "my": "ဒါဆို သွားက ကိုက်နေတုန်းပေါ့။",
+              "es": "O sea que todavía te duele la muela.",
+              "hi": "तो तुम्हारे दाँत में अब भी दर्द है।",
+              "vi": "Vậy là anh vẫn còn đau răng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes. I[['ve got to go]] back tomorrow, and I[['ll have to wait]] again.",
+            "tr": {
+              "my": "ဟုတ်တယ်။ မနက်ဖြန် ပြန်သွားရမယ်၊ ထပ်စောင့်ရဦးမယ်။",
+              "es": "Sí. Tengo que volver mañana, y voy a tener que esperar otra vez.",
+              "hi": "हाँ। मुझे कल फिर जाना है, और फिर इंतज़ार करना पड़ेगा।",
+              "vi": "Ừ. Mai anh phải đi lại, và lại phải chờ nữa."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − I have to get up at six. Lucas က ထချင်လို့လား၊ မဖြစ်မနေ လိုအပ်လို့လား။",
+          "en": "Scene 1: I have to get up at six. Does Lucas want to, or is it necessary?",
+          "es": "Escena 1: I have to get up at six. ¿Lucas quiere, o es necesario?",
+          "hi": "दृश्य 1: I have to get up at six. लुकास चाहता है, या यह ज़रूरी है?",
+          "vi": "Cảnh 1: I have to get up at six. Lucas muốn vậy, hay bắt buộc?"
+        },
+        "a": {
+          "my": "[[လိုအပ်လို့]]။ have to + ကြိယာ။ he / she နှင့် − [[has to]]။",
+          "en": "It is [[necessary]]. have to + verb. With he / she: [[has to]].",
+          "es": "Es [[necesario]]. have to + verbo. Con he / she: [[has to]].",
+          "hi": "यह [[ज़रूरी]] है। have to + क्रिया। he / she के साथ: [[has to]]।",
+          "vi": "Đó là [[bắt buộc]]. have to + động từ. Với he / she: [[has to]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − You mustn't tell him. Lucas က ပြောချင်ရင် ပြောလို့ ရလား။",
+          "en": "Scene 2: You mustn't tell him. Can Lucas tell Ben if he wants to?",
+          "es": "Escena 2: You mustn't tell him. ¿Lucas puede decírselo a Ben si quiere?",
+          "hi": "दृश्य 2: You mustn't tell him. क्या लुकास चाहे तो बेन को बता सकता है?",
+          "vi": "Cảnh 2: You mustn't tell him. Lucas muốn thì có được nói với Ben không?"
+        },
+        "a": {
+          "my": "[[မရပါ]]။ mustn't = [[မလုပ်ရ]]။",
+          "en": "[[No]]. mustn't = [[don't do it]].",
+          "es": "[[No]]. mustn't = [[no lo hagas]].",
+          "hi": "[[नहीं]]। mustn't = [[मत करो]]।",
+          "vi": "[[Không]]. mustn't = [[không được làm]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − I don't have to get up. Lucas က ထချင်ရင် ထလို့ ရလား။",
+          "en": "Scene 3: I don't have to get up. Can Lucas get up if he wants to?",
+          "es": "Escena 3: I don't have to get up. ¿Lucas puede levantarse si quiere?",
+          "hi": "दृश्य 3: I don't have to get up. क्या लुकास चाहे तो उठ सकता है?",
+          "vi": "Cảnh 3: I don't have to get up. Lucas muốn thì có dậy được không?"
+        },
+        "a": {
+          "my": "[[ရပါသည်]]။ don't have to = မလိုအပ်၊ သို့သော် [[လုပ်ချင်လျှင် လုပ်နိုင်]]။ mustn't နှင့် လုံးဝ မတူ။",
+          "en": "[[Yes]]. don't have to = it isn't necessary, but [[you can]] if you want. Very different from mustn't.",
+          "es": "[[Sí]]. don't have to = no es necesario, pero [[puedes]] si quieres. Muy distinto de mustn't.",
+          "hi": "[[हाँ]]। don't have to = ज़रूरी नहीं, पर चाहो तो [[कर सकते हो]]। mustn't से बिल्कुल अलग।",
+          "vi": "[[Được]]. don't have to = không cần, nhưng muốn thì [[vẫn được]]. Khác hẳn mustn't."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − I had to wait. / I'll have to wait again. ဘာလို့ must မသုံးတာလဲ။",
+          "en": "Scene 4: I had to wait. / I'll have to wait again. Why not must?",
+          "es": "Escena 4: I had to wait. / I'll have to wait again. ¿Por qué no must?",
+          "hi": "दृश्य 4: I had to wait. / I'll have to wait again. must क्यों नहीं?",
+          "vi": "Cảnh 4: I had to wait. / I'll have to wait again. Sao không dùng must?"
+        },
+        "a": {
+          "my": "must တွင် [[အတိတ်ပုံစံ မရှိ]]။ အတိတ် − [[had to]]။ အနာဂတ် − will have to။ မေးခွန်း − Did you have to ...?",
+          "en": "must has [[no past form]]. Past: [[had to]]. Future: will have to. Question: Did you have to ...?",
+          "es": "must [[no tiene pasado]]. Pasado: [[had to]]. Futuro: will have to. Pregunta: Did you have to ...?",
+          "hi": "must का [[अतीत रूप नहीं]] होता। अतीत: [[had to]]। भविष्य: will have to। प्रश्न: Did you have to ...?",
+          "vi": "must [[không có dạng quá khứ]]. Quá khứ: [[had to]]. Tương lai: will have to. Câu hỏi: Did you have to ...?"
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "have to + ကြိယာ = လုပ်ရမည်၊ လိုအပ်သည် − I [[have to iron]] five shirts. She [[has to work]] on Saturdays.",
+          "မေးခွန်းနှင့် အငြင်းတွင် do / does / did သုံးသည် − [[Do]] you [[have to]] leave so soon? Why [[did]] she [[have to]] leave? (not Have you to leave?)",
+          "must လည်း လုပ်ရမည်ဟု ဆိုလိုသည်။ ကိုယ့်စိတ်ထဲက လိုအပ်သည်ဟု ခံစားလျှင် must − I [[must call]] my mother. အချက်အလက် သို့မဟုတ် သူတစ်ပါး၏ စည်းကမ်းဆိုလျှင် have to − I [[have to wear]] a tie at work. မသေချာလျှင် have to သုံးပါ။ စာဖြင့်ရေးထားသော စည်းကမ်းတွင် must − Visitors [[must sign]] the book.",
+          "must သည် အခုနှင့် အနာဂတ်အတွက်သာ။ အတိတ် − I [[had to wait]]. အနာဂတ် − I[['ll have to wait]]. အခြားပုံစံများ − I've [[had to]] wait. I might [[have to]] wait.",
+          "mustn't = မလုပ်ရ − You [[mustn't tell]] anyone. don't have to = မလိုအပ်၊ လုပ်ချင်လျှင် လုပ်နိုင် − You [[don't have to wait]]. I can lock up.",
+          "နေ့စဉ်စကားတွင် have got to = have to − I[['ve got to go]]. အမေရိကန် အင်္ဂလိပ်စကားတွင် များသောအားဖြင့် have to ဟု ပြောသည် − I [[have to go]].",
+          "မြန်မာလို − have to / must = '... ရမယ်'။ mustn't = 'မ ... ရဘူး'။ don't have to = '... စရာ မလိုဘူး'။ must နောက်တွင် to မပါ၊ have နောက်တွင် to ပါသည်။"
+        ],
+        "en": [
+          "have to + verb = it is necessary: I [[have to iron]] five shirts. She [[has to work]] on Saturdays.",
+          "Questions and negatives use do / does / did: [[Do]] you [[have to]] leave so soon? Why [[did]] she [[have to]] leave? (not Have you to leave?)",
+          "must also means it is necessary. Use must when it is your own feeling: I [[must call]] my mother. Use have to for a fact, or somebody else's rule: I [[have to wear]] a tie at work. When you are not sure, have to is safe. Written rules use must: Visitors [[must sign]] the book.",
+          "must is only for now and the future. Past: I [[had to wait]]. Future: I[['ll have to wait]]. Other forms: I've [[had to]] wait. I might [[have to]] wait.",
+          "mustn't = don't do it: You [[mustn't tell]] anyone. don't have to = it isn't necessary, but you can: You [[don't have to wait]]. I can lock up.",
+          "have got to = have to, in everyday speech: I[['ve got to go]]. American English usually says have to: I [[have to go]].",
+          "must and mustn't + verb, with no to. have / has / had + to + verb."
+        ],
+        "es": [
+          "have to + verbo = es necesario: I [[have to iron]] five shirts. She [[has to work]] on Saturdays.",
+          "Las preguntas y negaciones llevan do / does / did: [[Do]] you [[have to]] leave so soon? Why [[did]] she [[have to]] leave? (not Have you to leave?)",
+          "must también significa que es necesario. Se usa must cuando es lo que tú sientes: I [[must call]] my mother. Se usa have to para un hecho o una regla de otra persona: I [[have to wear]] a tie at work. Si no estás seguro, have to siempre sirve. Las reglas escritas usan must: Visitors [[must sign]] the book.",
+          "must solo sirve para ahora y el futuro. Pasado: I [[had to wait]]. Futuro: I[['ll have to wait]]. Otras formas: I've [[had to]] wait. I might [[have to]] wait.",
+          "mustn't = no lo hagas: You [[mustn't tell]] anyone. don't have to = no es necesario, pero puedes: You [[don't have to wait]]. I can lock up.",
+          "have got to = have to, al hablar: I[['ve got to go]]. En inglés americano se dice normalmente have to: I [[have to go]].",
+          "En español: have to / must = tener que. mustn't = no debes (prohibido). don't have to = no tienes que, no hace falta. must va sin to; have va con to."
+        ],
+        "hi": [
+          "have to + क्रिया = ज़रूरी है: I [[have to iron]] five shirts. She [[has to work]] on Saturdays.",
+          "प्रश्न और नकारात्मक में do / does / did: [[Do]] you [[have to]] leave so soon? Why [[did]] she [[have to]] leave? (not Have you to leave?)",
+          "must का मतलब भी ज़रूरी है। जब यह आपकी अपनी भावना हो, तो must: I [[must call]] my mother. तथ्य या किसी और का नियम हो, तो have to: I [[have to wear]] a tie at work. पक्का न हो तो have to कहें। लिखे हुए नियमों में must: Visitors [[must sign]] the book.",
+          "must सिर्फ़ अभी और भविष्य के लिए है। अतीत: I [[had to wait]]. भविष्य: I[['ll have to wait]]. दूसरे रूप: I've [[had to]] wait. I might [[have to]] wait.",
+          "mustn't = मत करो: You [[mustn't tell]] anyone. don't have to = ज़रूरी नहीं, पर कर सकते हो: You [[don't have to wait]]. I can lock up.",
+          "बोलचाल में have got to = have to: I[['ve got to go]]. अमेरिकी अंग्रेज़ी में आम तौर पर have to कहते हैं: I [[have to go]].",
+          "हिंदी में: have to / must = '... ना है', '... ना पड़ता है'। mustn't = '... मत करो'। don't have to = '... की ज़रूरत नहीं'। must के बाद to नहीं; have के बाद to आता है।"
+        ],
+        "vi": [
+          "have to + động từ = phải, cần thiết: I [[have to iron]] five shirts. She [[has to work]] on Saturdays.",
+          "Câu hỏi và phủ định dùng do / does / did: [[Do]] you [[have to]] leave so soon? Why [[did]] she [[have to]] leave? (not Have you to leave?)",
+          "must cũng có nghĩa là phải. Dùng must khi đó là cảm nghĩ của chính mình: I [[must call]] my mother. Dùng have to cho sự thật hoặc quy định của người khác: I [[have to wear]] a tie at work. Khi không chắc, cứ dùng have to. Quy định viết dùng must: Visitors [[must sign]] the book.",
+          "must chỉ dùng cho hiện tại và tương lai. Quá khứ: I [[had to wait]]. Tương lai: I[['ll have to wait]]. Các dạng khác: I've [[had to]] wait. I might [[have to]] wait.",
+          "mustn't = không được làm: You [[mustn't tell]] anyone. don't have to = không cần, nhưng muốn thì vẫn được: You [[don't have to wait]]. I can lock up.",
+          "Khi nói chuyện, have got to = have to: I[['ve got to go]]. Tiếng Anh Mỹ thường nói have to: I [[have to go]].",
+          "Tiếng Việt: have to / must = 'phải'. mustn't = 'không được'. don't have to = 'không cần', 'không phải'. Sau must không có to; sau have có to."
+        ]
+      },
+      "tables": [
+        {
+          "title": "have to",
+          "rows": [
+            [
+              "I / you / we / they [[have to]] queue.",
+              "He / she [[has to]] queue."
+            ],
+            ["[[Do]] you [[have to]] queue?", "[[Does]] he [[have to]] queue?"],
+            ["I [[don't have to]] queue.", "She [[doesn't have to]] queue."]
+          ]
+        },
+        {
+          "title": "Now · past · future",
+          "rows": [
+            ["now", "I [[have to]] wait. I [[must]] wait."],
+            ["past", "I [[had to]] wait. [[Did]] you [[have to]] wait?"],
+            ["future", "I[['ll have to]] wait."]
+          ]
+        },
+        {
+          "title": "mustn't · don't have to",
+          "rows": [
+            [
+              "You [[mustn't tell]] Ben. (Don't!)",
+              "You [[don't have to tell]] Ben. (You can if you want.)"
+            ],
+            ["I [[mustn't be]] late.", "I [[don't have to be]] the first."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "He have to work tomorrow.",
+        "right": "He [[has]] to work tomorrow.",
+        "note": {
+          "my": "he / she / it − has to။",
+          "en": "he / she / it: has to.",
+          "es": "he / she / it: has to.",
+          "hi": "he / she / it: has to.",
+          "vi": "he / she / it: has to."
+        }
+      },
+      {
+        "wrong": "I must to go now.",
+        "right": "I must [[go]] now.",
+        "note": {
+          "my": "must + ကြိယာ၊ to မပါ။",
+          "en": "must + verb, no to.",
+          "es": "must + verbo, sin to.",
+          "hi": "must + क्रिया, to नहीं।",
+          "vi": "must + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "Have you to work on Saturdays?",
+        "right": "[[Do]] you [[have]] to work on Saturdays?",
+        "note": {
+          "my": "မေးခွန်း − Do / Does ... have to။",
+          "en": "Question: Do / Does ... have to.",
+          "es": "Pregunta: Do / Does ... have to.",
+          "hi": "प्रश्न: Do / Does ... have to.",
+          "vi": "Câu hỏi: Do / Does ... have to."
+        }
+      },
+      {
+        "wrong": "Yesterday I must wait an hour.",
+        "right": "Yesterday I [[had to]] wait an hour.",
+        "note": {
+          "my": "အတိတ် − had to၊ must မဟုတ်။",
+          "en": "The past: had to, not must.",
+          "es": "Pasado: had to, no must.",
+          "hi": "अतीत: had to, must नहीं।",
+          "vi": "Quá khứ: had to, không phải must."
+        }
+      },
+      {
+        "wrong": "It's Sunday. You mustn't get up early.",
+        "right": "It's Sunday. You [[don't have to]] get up early.",
+        "note": {
+          "my": "မလိုအပ်ရုံသာ − don't have to။",
+          "en": "It just isn't necessary: don't have to.",
+          "es": "Solo no es necesario: don't have to.",
+          "hi": "बस ज़रूरी नहीं: don't have to.",
+          "vi": "Chỉ là không cần: don't have to."
+        }
+      },
+      {
+        "wrong": "I hadn't to queue.",
+        "right": "I [[didn't have to]] queue.",
+        "note": {
+          "my": "အတိတ် အငြင်း − didn't have to။",
+          "en": "Past negative: didn't have to.",
+          "es": "Negación en pasado: didn't have to.",
+          "hi": "अतीत नकारात्मक: didn't have to.",
+          "vi": "Phủ định quá khứ: didn't have to."
+        }
+      },
+      {
+        "wrong": "It's a surprise party. You don't have to tell Ben.",
+        "right": "It's a surprise party. You [[mustn't]] tell Ben.",
+        "note": {
+          "my": "မလုပ်ရ − mustn't။",
+          "en": "Don't do it: mustn't.",
+          "es": "No lo hagas: mustn't.",
+          "hi": "मत करो: mustn't.",
+          "vi": "Không được làm: mustn't."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "မလုပ်ရတာလား၊ မလိုအပ်တာလား",
+          "en": "Don't do it, or it isn't necessary?",
+          "es": "¿No lo hagas, o no es necesario?",
+          "hi": "मत करो, या ज़रूरी नहीं?",
+          "vi": "Không được làm, hay không cần?"
+        },
+        "labels": ["mustn't", "don't have to"],
+        "items": [
+          {
+            "s": "It's a surprise party. You ___ tell Ben.",
+            "answer": 0
+          },
+          {
+            "s": "It's Sunday. You ___ get up early.",
+            "answer": 1
+          },
+          {
+            "s": "The baby is asleep. We ___ make a noise.",
+            "answer": 0
+          },
+          {
+            "s": "The museum is free. You ___ pay.",
+            "answer": 1
+          },
+          {
+            "s": "This knife is very sharp. You ___ touch it.",
+            "answer": 0
+          },
+          {
+            "s": "I can hear you. You ___ shout.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "My sister ___ get up at five. She's a baker.",
+            "options": ["have to", "has to", "must to"],
+            "answer": 1
+          },
+          {
+            "s": "___ you have to wear a uniform at school?",
+            "options": ["Have", "Do", "Are"],
+            "answer": 1
+          },
+          {
+            "s": "Last night the train was cancelled, so we ___ take a taxi.",
+            "options": ["had to", "must", "have to"],
+            "answer": 0
+          },
+          {
+            "s": "You can stay if you like, but you ___.",
+            "options": ["mustn't", "don't have to", "haven't to"],
+            "answer": 1
+          },
+          {
+            "s": "If the bus doesn't come, we ___ walk.",
+            "options": ["will must", "must to", "will have to"],
+            "answer": 2
+          },
+          {
+            "s": "The floor is wet. You ___ run.",
+            "options": ["mustn't", "don't have to", "haven't to"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "have to ပုံစံမှန် + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type the right form of have to + the verb",
+          "es": "Escribe la forma correcta de have to + el verbo",
+          "hi": "have to का सही रूप + क्रिया लिखें",
+          "vi": "Gõ dạng đúng của have to + động từ"
+        },
+        "items": [
+          {
+            "s": "My brother works in a hospital. He ___ (work) at night.",
+            "answers": ["has to work"]
+          },
+          {
+            "s": "The bus was full, so I ___ (stand).",
+            "answers": ["had to stand"]
+          },
+          {
+            "s": "'What time ___ (you / leave) tomorrow?' 'At seven.'",
+            "answers": ["do you have to leave", "will you have to leave"]
+          },
+          {
+            "s": "It was free. We ___ (not / pay).",
+            "answers": ["didn't have to pay", "did not have to pay"]
+          },
+          {
+            "s": "The last bus has gone. We'll ___ (walk).",
+            "answers": ["have to walk"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "He have to work tomorrow.",
+            "answers": [
+              "He has to work tomorrow.",
+              "He's got to work tomorrow.",
+              "He has got to work tomorrow.",
+              "He'll have to work tomorrow."
+            ]
+          },
+          {
+            "s": "I must to go now.",
+            "answers": [
+              "I must go now.",
+              "I have to go now.",
+              "I've got to go now."
+            ]
+          },
+          {
+            "s": "I hadn't to queue.",
+            "answers": ["I didn't have to queue.", "I did not have to queue."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I had to go",
+            "options": ["I have to go", "I had to go"],
+            "answer": 1
+          },
+          {
+            "say": "he has to work",
+            "options": ["he has to work", "he had to work"],
+            "answer": 0
+          },
+          {
+            "say": "you mustn't tell",
+            "options": ["you must tell", "you mustn't tell"],
+            "answer": 1
+          },
+          {
+            "say": "we don't have to wait",
+            "options": ["we don't have to wait", "we didn't have to wait"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "No! You [[mustn't tell]] him. It's a surprise.",
+      "You [[must keep]] it a secret.",
+      "You [[didn't have to run]].",
+      "I [[had to wait]] an hour at the dentist's."
+    ],
+    "quiz": [
+      {
+        "s": "My father ___ wear glasses to read.",
+        "options": ["have to", "has to", "must to"],
+        "answer": 1
+      },
+      {
+        "s": "What time ___ get up tomorrow?",
+        "options": ["do you have to", "have you to", "must you to"],
+        "answer": 0
+      },
+      {
+        "s": "I was late, so I ___ run.",
+        "options": ["must", "have to", "had to"],
+        "answer": 2
+      },
+      {
+        "s": "It's a surprise. You ___ tell her.",
+        "options": ["mustn't", "don't have to", "haven't to"],
+        "answer": 0
+      },
+      {
+        "s": "Tomorrow is a holiday. We ___ go to school.",
+        "options": ["mustn't", "don't have to", "haven't to"],
+        "answer": 1
+      },
+      {
+        "s": "The lift is broken. We'll ___ use the stairs.",
+        "options": ["must", "had to", "have to"],
+        "answer": 2
+      },
+      {
+        "s": "___ she have to work last Sunday?",
+        "options": ["Does", "Did", "Had"],
+        "answer": 1
+      },
+      {
+        "s": "It's late. I've ___ go.",
+        "options": ["got to", "got", "to got"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "I have to get up at six tomorrow.",
+    "Why? You start at nine.",
+    "I have to iron a shirt.",
+    "That takes five minutes.",
+    "I have to find the iron first.",
+    "Then get up at five. You have to find a shirt too.",
+    "It's Ben's birthday on Friday. I've planned a surprise party.",
+    "Great. I must tell Ben.",
+    "No! You mustn't tell him. It's a surprise.",
+    "All right. I mustn't tell Ben.",
+    "You must keep it a secret.",
+    "Of course. That's what Ben said when he told me about it.",
+    "It's Sunday. I don't have to get up.",
+    "You don't have to, but breakfast is ready.",
+    "I don't have to eat it now.",
+    "No. But I made pancakes, and I don't have to leave you any.",
+    "I'm up.",
+    "You didn't have to run.",
+    "You're late. What happened?",
+    "I had to wait an hour at the dentist's.",
+    "Did you have to have a filling?",
+    "No. I had to leave. It was the wrong dentist.",
+    "So you still have a toothache.",
+    "Yes. I've got to go back tomorrow, and I'll have to wait again.",
+    "I had to go",
+    "he has to work",
+    "you mustn't tell",
+    "we don't have to wait",
+    "I had to wait an hour at the dentist's."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

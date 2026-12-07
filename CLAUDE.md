@@ -18,6 +18,7 @@ A free language-learning site, curiouslingua.com, with five courses (French, Eng
 8. **File names use underscores, never dashes.**
 9. **One fact, one place.** Do not copy voice IDs, paths or settings into a second file. Point to the file that owns them.
 10. **English is British on the card, American in the note.** Where the American expression differs (my nose is plugged, I threw up, the stomach flu, a trash can), it goes in the note, in every explanation language. A lesson already written in American English keeps it, with the British form in the note: the Emma and Lucas speaking lessons set in America (the check, the DMV, the trash) and the kitchen and chores word lessons.
+11. **Lessons are in our own words.** A grammar book (Murphy's *English Grammar in Use*, the French grammar books) shows which points to teach and in what order, and nothing more: no example sentence, exercise or character comes from it. After writing or changing a grammar chapter, run `tools\book_check.py` against the book and rewrite what it lists, before saying the chapter is done. See `README.md`, "Grammar chapters".
 
 ## Where things are
 
@@ -43,6 +44,7 @@ Everything in this folder that is in git is public. Keys stay in the system envi
 | Lesson files and their formats, lesson types, the audio wire, renaming, publishing, changing the design | `README.md` |
 | What to run for each task | `COMMANDS.md` |
 | Grammar chapters (`g001_present_simple`: scenes, rule, practice, quiz, five explanation languages) | `README.md`, "Grammar chapters" |
+| Checking a chapter against the book it was planned from | `README.md`, "Grammar chapters" (Own words); the tool is `tools\book_check.py` |
 | Speaking lesson names, numbers, short addresses, old addresses | `README.md`, "Speaking lessons: numbers and short addresses" |
 | Search box, "Goes with this lesson", other languages | `README.md`, "What the numbers do on the pages" |
 | Page titles and descriptions for search engines (`seo_title`), one page per explanation language (expression pages and grammar chapters), sitemap dates | `README.md`, "Search engines and link previews"; the patterns are `EXPLAIN` and `CHAPTER` in `tools\lib.py` |

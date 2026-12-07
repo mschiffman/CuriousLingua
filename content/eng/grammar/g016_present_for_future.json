@@ -421,8 +421,8 @@
             ["[[I'm meeting]] Ben at six.", "The class [[starts]] at six."],
             ["[[We're flying]] on Monday.", "The plane [[leaves]] at 7:30."],
             [
-              "What time [[are]] you [[arriving]]?",
-              "What time [[does]] the train [[arrive]]?"
+              "When [[are]] you [[seeing]] the dentist?",
+              "When [[does]] the last bus [[leave]]?"
             ]
           ]
         },
@@ -431,7 +431,7 @@
           "rows": [
             ["I'm working. Call me later.", "I'm working [[tomorrow]]."],
             ["She's cooking dinner.", "She's cooking dinner [[on Saturday]]."],
-            ["What are you doing?", "What are you doing [[tonight]]?"]
+            ["What are you doing?", "What are you cooking [[tonight]]?"]
           ]
         },
         {
@@ -576,7 +576,7 @@
         "type": "choose",
         "items": [
           {
-            "s": "What ___ on Sunday afternoon?",
+            "s": "What ___ this Sunday afternoon?",
             "options": ["do you do", "are you doing", "you are doing"],
             "answer": 1
           },
@@ -591,7 +591,7 @@
             "answer": 0
           },
           {
-            "s": "What time ___ the film start?",
+            "s": "When ___ the football start?",
             "options": ["is", "does", "do"],
             "answer": 1
           },
@@ -618,24 +618,29 @@
         },
         "items": [
           {
-            "s": "We ___ (have) dinner with my parents on Saturday.",
+            "s": "We ___ (have) dinner with my parents this Saturday.",
             "answers": ["are having", "'re having"]
           },
           {
             "s": "The train ___ (leave) at 9:15.",
-            "answers": ["leaves"]
+            "answers": ["leaves", "is leaving", "'s leaving"]
           },
           {
-            "s": "My sister ___ (come) on Sunday.",
+            "s": "My sister ___ (come) this Sunday.",
             "answers": ["is coming", "'s coming"]
           },
           {
             "s": "The film ___ (start) at eight.",
-            "answers": ["starts"]
+            "answers": ["starts", "is starting", "'s starting"]
           },
           {
             "s": "They ___ (not / work) tomorrow.",
-            "answers": ["aren't working", "are not working", "'re not working"]
+            "answers": [
+              "aren't working",
+              "are not working",
+              "'re not working",
+              "don't work"
+            ]
           }
         ]
       },
@@ -646,7 +651,8 @@
             "s": "I go to the dentist tomorrow morning.",
             "answers": [
               "I'm going to the dentist tomorrow morning.",
-              "I am going to the dentist tomorrow morning."
+              "I am going to the dentist tomorrow morning.",
+              "I'm going to go to the dentist tomorrow morning."
             ]
           },
           {
@@ -655,7 +661,10 @@
           },
           {
             "s": "What do you do tonight?",
-            "answers": ["What are you doing tonight?"]
+            "answers": [
+              "What are you doing tonight?",
+              "What are you going to do tonight?"
+            ]
           }
         ]
       },
@@ -703,7 +712,7 @@
         "answer": 1
       },
       {
-        "s": "The film ___ at 8:15.",
+        "s": "The match ___ at 8:15.",
         "options": ["starts", "start", "is start"],
         "answer": 0
       },
@@ -713,7 +722,7 @@
         "answer": 1
       },
       {
-        "s": "Emma's sister ___ on Sunday.",
+        "s": "Emma's sister ___ this Sunday.",
         "options": ["comes", "is coming", "coming"],
         "answer": 1
       },

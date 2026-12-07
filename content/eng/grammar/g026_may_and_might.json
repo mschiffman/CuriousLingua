@@ -1,0 +1,817 @@
+{
+  "code": "G26",
+  "video": "https://youtube.com/shorts/wvaZxfDhJ68",
+  "title": "may and might: perhaps",
+  "subtitle": "may and might (perhaps it's true), now and in the past; might not and couldn't",
+  "tr": {
+    "es": {
+      "title": "May y might: posibilidad"
+    },
+    "hi": {
+      "title": "संभावना के लिए may और might"
+    },
+    "vi": {
+      "title": "May và might: có lẽ, có thể"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 26,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Ben is late. He might be stuck in traffic, or he might know that Lucas is cooking. Lucas might have left his phone in the car, and his sister might be hiding from Emma's five messages. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g026_may_and_might/",
+  "aud_ext": "mp3?v=2612070536",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g025_must_and_cant",
+    "eng/grammar/g024_could_have",
+    "eng/grammar/g027_may_might_future"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "may / might (ဖြစ်နိုင်တယ်) − အခု နှင့် အတိတ်၊ might not နှင့် couldn't",
+      "en": "may and might (perhaps it's true), now and in the past; might not and couldn't",
+      "es": "may y might (a lo mejor es verdad), ahora y en el pasado; might not y couldn't",
+      "hi": "may और might (शायद सच हो), अभी और अतीत में; might not और couldn't",
+      "vi": "may và might (có lẽ đúng), hiện tại và quá khứ; might not và couldn't"
+    },
+    "scenes": [
+      {
+        "title": "Where's Ben?",
+        "image_note": "Kitchen, evening. Lucas in an apron stirring a large smoking pot; the table laid for three with one empty chair; Emma looking at the clock on the wall, her phone in her hand.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Ben's late. He [[might be]] stuck in traffic.",
+            "tr": {
+              "my": "Ben နောက်ကျနေတယ်။ ကားပိတ်နေတာ ဖြစ်နိုင်တယ်။",
+              "es": "Ben viene tarde. A lo mejor está atorado en el tráfico.",
+              "hi": "बेन को देर हो गई। शायद वह ट्रैफ़िक में फँसा हो।",
+              "vi": "Ben tới trễ rồi. Có thể anh ấy bị kẹt xe."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "He [[may be]] working late.",
+            "tr": {
+              "my": "အလုပ်မှာ နောက်ကျတဲ့အထိ လုပ်နေတာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "Puede que esté trabajando hasta tarde.",
+              "hi": "हो सकता है वह देर तक काम कर रहा हो।",
+              "vi": "Có thể anh ấy đang làm việc trễ."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Or he [[might not know]] the address.",
+            "tr": {
+              "my": "ဒါမှမဟုတ် လိပ်စာ မသိတာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "O a lo mejor no sabe la dirección.",
+              "hi": "या शायद उसे पता मालूम न हो।",
+              "vi": "Hoặc có thể anh ấy không biết địa chỉ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "He's been here twenty times.",
+            "tr": {
+              "my": "သူ ဒီကို အခေါက်နှစ်ဆယ် ရောက်ဖူးပြီလေ။",
+              "es": "Ha venido veinte veces.",
+              "hi": "वह यहाँ बीस बार आ चुका है।",
+              "vi": "Anh ấy tới đây hai chục lần rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then he [[might be]] lost.",
+            "tr": {
+              "my": "ဒါဆို လမ်းပျောက်နေတာ ဖြစ်နိုင်တယ်။",
+              "es": "Entonces a lo mejor está perdido.",
+              "hi": "तो शायद वह रास्ता भटक गया हो।",
+              "vi": "Vậy có thể anh ấy bị lạc."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Or he [[might know]] you're cooking.",
+            "tr": {
+              "my": "ဒါမှမဟုတ် ရှင် ချက်နေတာကို သိသွားတာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "O a lo mejor sabe que cocinas tú.",
+              "hi": "या शायद उसे पता हो कि खाना तुम बना रहे हो।",
+              "vi": "Hoặc có thể anh ấy biết là anh nấu."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Phone",
+        "image_note": "Dark garage beside the car. Lucas bending to look under the car seat, lighting the way with the torch of the phone in his own hand; Emma in the doorway, pointing at it.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "I can't find my phone. I [[might have left]] it in the car.",
+            "tr": {
+              "my": "ဖုန်း ရှာမတွေ့ဘူး။ ကားထဲမှာ ကျန်ခဲ့တာ ဖြစ်နိုင်တယ်။",
+              "es": "No encuentro mi celular. A lo mejor lo dejé en el carro.",
+              "hi": "मेरा फ़ोन नहीं मिल रहा। शायद मैं उसे गाड़ी में छोड़ आया।",
+              "vi": "Anh tìm không thấy điện thoại. Có thể anh để quên trong xe."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Or you [[may have left]] it at work.",
+            "tr": {
+              "my": "ဒါမှမဟုတ် ရုံးမှာ ကျန်ခဲ့တာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "O puede que lo hayas dejado en el trabajo.",
+              "hi": "या हो सकता है तुम उसे दफ़्तर में छोड़ आए हो।",
+              "vi": "Hoặc có thể anh để quên ở chỗ làm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Somebody [[might have taken]] it.",
+            "tr": {
+              "my": "တစ်ယောက်ယောက် ယူသွားတာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "A lo mejor alguien se lo llevó.",
+              "hi": "शायद किसी ने उठा लिया हो।",
+              "vi": "Có thể ai đó lấy mất rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "What are you holding?",
+            "tr": {
+              "my": "ရှင့်လက်ထဲမှာ ဘာကိုင်ထားတာလဲ။",
+              "es": "¿Qué tienes en la mano?",
+              "hi": "तुम्हारे हाथ में क्या है?",
+              "vi": "Anh đang cầm cái gì vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "My phone. I'm using its light to look.",
+            "tr": {
+              "my": "ကျွန်တော့်ဖုန်း။ သူ့မီးနဲ့ ထိုးပြီး ရှာနေတာ။",
+              "es": "Mi celular. Estoy usando la linterna para buscar.",
+              "hi": "मेरा फ़ोन। उसी की रोशनी में ढूँढ़ रहा हूँ।",
+              "vi": "Điện thoại của anh. Anh đang bật đèn nó để tìm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then it [[may not have gone]] very far.",
+            "tr": {
+              "my": "ဒါဆို အဝေးကြီး ရောက်မသွားလောက်ပါဘူး။",
+              "es": "Entonces puede que no haya ido muy lejos.",
+              "hi": "तो शायद वह ज़्यादा दूर नहीं गया।",
+              "vi": "Vậy có lẽ nó chưa đi xa lắm đâu."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sunday",
+        "image_note": "Living room. Lucas on the phone, looking worried; a wall calendar with Sunday circled; in a thought bubble, his mother at a railway station with three enormous suitcases.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Is your mother coming on Sunday?",
+            "tr": {
+              "my": "တနင်္ဂနွေနေ့ ရှင့်အမေ လာမှာလား။",
+              "es": "¿Tu mamá viene el domingo?",
+              "hi": "क्या तुम्हारी माँ रविवार को आ रही हैं?",
+              "vi": "Chủ nhật này mẹ anh có tới không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Maybe. She [[may be]] busy.",
+            "tr": {
+              "my": "လာချင်လာမယ်။ မအားတာလည်း ဖြစ်နိုင်တယ်။",
+              "es": "Tal vez. Puede que esté ocupada.",
+              "hi": "शायद। हो सकता है वे व्यस्त हों।",
+              "vi": "Có lẽ. Có thể mẹ bận."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "She retired five years ago.",
+            "tr": {
+              "my": "အငြိမ်းစားယူတာ ငါးနှစ်ရှိပြီလေ။",
+              "es": "Se jubiló hace cinco años.",
+              "hi": "वे पाँच साल पहले रिटायर हो चुकी हैं।",
+              "vi": "Mẹ nghỉ hưu năm năm rồi mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then she [[might be]] coming.",
+            "tr": {
+              "my": "ဒါဆို လာချင်လာမယ်။",
+              "es": "Entonces a lo mejor viene.",
+              "hi": "तो शायद वे आ रही हों।",
+              "vi": "Vậy có thể mẹ sẽ tới."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "For how long?",
+            "tr": {
+              "my": "ဘယ်လောက်ကြာကြာ နေမှာလဲ။",
+              "es": "¿Por cuánto tiempo?",
+              "hi": "कितने दिन के लिए?",
+              "vi": "Ở bao lâu?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "She [[might not have decided]]. She's bringing three suitcases.",
+            "tr": {
+              "my": "မဆုံးဖြတ်ရသေးတာ ဖြစ်နိုင်တယ်။ ခရီးဆောင်အိတ် သုံးလုံး ယူလာမှာ။",
+              "es": "A lo mejor no lo ha decidido. Trae tres maletas.",
+              "hi": "शायद उन्होंने अभी तय नहीं किया। वे तीन सूटकेस ला रही हैं।",
+              "vi": "Có thể mẹ chưa quyết định. Mẹ mang theo ba cái va li."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Message",
+        "image_note": "Split picture. Left: Emma on the sofa frowning at her phone, the screen showing five sent messages in a row. Right: Lucas's sister hiding behind a curtain, her phone glowing on the table.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Your sister hasn't answered my message.",
+            "tr": {
+              "my": "ရှင့်ညီမက ကျွန်မ မက်ဆေ့ချ်ကို ပြန်မဖြေသေးဘူး။",
+              "es": "Tu hermana no ha contestado mi mensaje.",
+              "hi": "तुम्हारी बहन ने मेरे मैसेज का जवाब नहीं दिया।",
+              "vi": "Em gái anh chưa trả lời tin nhắn của em."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "She [[might not have seen]] it.",
+            "tr": {
+              "my": "မမြင်သေးတာ ဖြစ်နိုင်တယ်။",
+              "es": "A lo mejor no lo ha visto.",
+              "hi": "शायद उसने देखा न हो।",
+              "vi": "Có thể nó chưa thấy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "She [[couldn't have missed]] it. I sent it five times.",
+            "tr": {
+              "my": "မမြင်ဘဲ မနေနိုင်ဘူး။ ငါးခါ ပို့ထားတာ။",
+              "es": "No puede no haberlo visto. Lo mandé cinco veces.",
+              "hi": "उससे छूट ही नहीं सकता। मैंने पाँच बार भेजा है।",
+              "vi": "Không thể nào không thấy được. Em gửi năm lần rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then she [[may be]] asleep.",
+            "tr": {
+              "my": "ဒါဆို အိပ်နေတာ ဖြစ်နိုင်တယ်။",
+              "es": "Entonces puede que esté dormida.",
+              "hi": "तो हो सकता है वह सो रही हो।",
+              "vi": "Vậy có thể nó đang ngủ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "It's two in the afternoon.",
+            "tr": {
+              "my": "အခု နေ့လယ် နှစ်နာရီလေ။",
+              "es": "Son las dos de la tarde.",
+              "hi": "दोपहर के दो बजे हैं।",
+              "vi": "Bây giờ là hai giờ chiều."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "She [[might be]] hiding. Five messages is a lot.",
+            "tr": {
+              "my": "ပုန်းနေတာ ဖြစ်နိုင်တယ်။ မက်ဆေ့ချ် ငါးစောင်ဆိုတာ များတယ်။",
+              "es": "A lo mejor se está escondiendo. Cinco mensajes son muchos.",
+              "hi": "शायद वह छिप रही हो। पाँच मैसेज बहुत होते हैं।",
+              "vi": "Có thể nó đang trốn. Năm tin nhắn là nhiều lắm."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − He might be stuck in traffic. / He may be working late. Ben ဘယ်မှာလဲဆိုတာ သူတို့ သိလား။",
+          "en": "Scene 1: He might be stuck in traffic. / He may be working late. Do they know where Ben is?",
+          "es": "Escena 1: He might be stuck in traffic. / He may be working late. ¿Saben dónde está Ben?",
+          "hi": "दृश्य 1: He might be stuck in traffic. / He may be working late. क्या उन्हें पता है कि बेन कहाँ है?",
+          "vi": "Cảnh 1: He might be stuck in traffic. / He may be working late. Họ có biết Ben đang ở đâu không?"
+        },
+        "a": {
+          "my": "[[မသိပါ]]။ မသေချာ − ဖြစ်ချင်ဖြစ်မည်။ ဒီနေရာတွင် may နှင့် might အဓိပ္ပာယ်တူသည် − [[ဖြစ်နိုင်သည်]]။",
+          "en": "[[No]]. They are not sure: perhaps it's true. may and might mean the same here: [[it's possible]].",
+          "es": "[[No]]. No están seguros: a lo mejor es verdad. Aquí may y might significan lo mismo: [[es posible]].",
+          "hi": "[[नहीं]]। उन्हें पक्का नहीं: शायद सच हो। यहाँ may और might का मतलब एक ही है: [[हो सकता है]]।",
+          "vi": "[[Không]]. Họ không chắc: có lẽ đúng. Ở đây may và might nghĩa như nhau: [[có thể]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − I might have left it in the car. အခုအကြောင်းလား၊ အတိတ်အကြောင်းလား။ have နောက်မှာ ဘာလာလဲ။",
+          "en": "Scene 2: I might have left it in the car. Is this about now or the past? What comes after have?",
+          "es": "Escena 2: I might have left it in the car. ¿Es sobre ahora o sobre el pasado? ¿Qué va después de have?",
+          "hi": "दृश्य 2: I might have left it in the car. यह अभी की बात है या अतीत की? have के बाद क्या आता है?",
+          "vi": "Cảnh 2: I might have left it in the car. Nói về bây giờ hay quá khứ? Sau have là gì?"
+        },
+        "a": {
+          "my": "[[အတိတ်]] − might have / may have + [[past participle]] (left, taken, gone)။",
+          "en": "The [[past]]: might have / may have + [[past participle]] (left, taken, gone).",
+          "es": "El [[pasado]]: might have / may have + [[participio]] (left, taken, gone).",
+          "hi": "[[अतीत]]: might have / may have + [[past participle]] (left, taken, gone).",
+          "vi": "[[Quá khứ]]: might have / may have + [[quá khứ phân từ]] (left, taken, gone)."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − Maybe. She may be busy. maybe နှင့် may be အတူတူပဲလား။",
+          "en": "Scene 3: Maybe. She may be busy. Are maybe and may be the same?",
+          "es": "Escena 3: Maybe. She may be busy. ¿Maybe y may be son lo mismo?",
+          "hi": "दृश्य 3: Maybe. She may be busy. क्या maybe और may be एक ही हैं?",
+          "vi": "Cảnh 3: Maybe. She may be busy. Maybe và may be có giống nhau không?"
+        },
+        "a": {
+          "my": "[[မတူပါ]]။ maybe (စာလုံးတစ်လုံး) = ဖြစ်ချင်ဖြစ်မယ်။ may be (နှစ်လုံး) = may + ကြိယာ [[be]]။",
+          "en": "[[No]]. maybe (one word) = perhaps. may be (two words) = may + the verb [[be]].",
+          "es": "[[No]]. maybe (una palabra) = tal vez. may be (dos palabras) = may + el verbo [[be]].",
+          "hi": "[[नहीं]]। maybe (एक शब्द) = शायद। may be (दो शब्द) = may + क्रिया [[be]]।",
+          "vi": "[[Không]]. maybe (một từ) = có lẽ. may be (hai từ) = may + động từ [[be]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − She might not have seen it. / She couldn't have missed it. ဘယ်ဟာက 'မဖြစ်နိုင်ဘူး' လို့ ဆိုလိုတာလဲ။",
+          "en": "Scene 4: She might not have seen it. / She couldn't have missed it. Which one means 'it's impossible'?",
+          "es": "Escena 4: She might not have seen it. / She couldn't have missed it. ¿Cuál quiere decir 'es imposible'?",
+          "hi": "दृश्य 4: She might not have seen it. / She couldn't have missed it. किसका मतलब है 'यह नामुमकिन है'?",
+          "vi": "Cảnh 4: She might not have seen it. / She couldn't have missed it. Câu nào nghĩa là 'không thể nào'?"
+        },
+        "a": {
+          "my": "[[couldn't have]] = မဖြစ်နိုင်။ might not have = [[မဟုတ်တာလည်း ဖြစ်နိုင်]] (မြင်ချင်မြင်မယ်၊ မမြင်ချင်လည်း မမြင်ဘူး)။",
+          "en": "[[couldn't have]] = it's impossible. might not have = [[perhaps not]] (perhaps she saw it, perhaps she didn't).",
+          "es": "[[couldn't have]] = es imposible. might not have = [[a lo mejor no]] (quizá lo vio, quizá no).",
+          "hi": "[[couldn't have]] = नामुमकिन है। might not have = [[शायद नहीं]] (शायद देखा, शायद नहीं देखा)।",
+          "vi": "[[couldn't have]] = không thể nào. might not have = [[có lẽ không]] (có thể thấy, có thể chưa)."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "may / might = ဖြစ်ချင်ဖြစ်မည်၊ ဖြစ်နိုင်သည်။ အဓိပ္ပာယ်တူသည် − He [[may be]] at work. He [[might be]] at work.",
+          "အငြင်း − may not / might not = မဟုတ်တာလည်း ဖြစ်နိုင်သည် − She [[might not know]]. He [[may not be]] at home.",
+          "အခု − may / might + be၊ be + -ing သို့မဟုတ် ကြိယာ − She [[might be working]]. Ask Emma. She [[might know]].",
+          "အတိတ် − may have / might have + past participle − I [[might have left]] the oven on. She [[may have been]] in the bath.",
+          "could လည်း may / might နှင့် အဓိပ္ပာယ်တူသည် − It [[could be]] true. သို့သော် couldn't have = မဖြစ်နိုင်၊ might not have = မဟုတ်တာလည်း ဖြစ်နိုင် − She [[couldn't have missed]] it. She [[might not have seen]] it.",
+          "may be (နှစ်လုံး) က ကြိယာ − It [[may be]] true. maybe (တစ်လုံး) = ဖြစ်ချင်ဖြစ်မယ် − [[Maybe]] it's true.",
+          "မြန်မာလို '... ဖြစ်နိုင်တယ်'၊ '... ချင် ... မယ်' (လာချင်လာမယ်) နှင့် တူသည်။ may / might နောက်တွင် to မပါ၊ -s မပါ − He [[might come]]."
+        ],
+        "en": [
+          "may / might = perhaps, it's possible. They mean the same: He [[may be]] at work. He [[might be]] at work.",
+          "Not: may not / might not = perhaps not: She [[might not know]]. He [[may not be]] at home.",
+          "Now: may / might + be, be + -ing, or a verb: She [[might be working]]. Ask Emma. She [[might know]].",
+          "The past: may have / might have + past participle: I [[might have left]] the oven on. She [[may have been]] in the bath.",
+          "could means the same as may / might: It [[could be]] true. But couldn't have = it's impossible, and might not have = perhaps not: She [[couldn't have missed]] it. She [[might not have seen]] it.",
+          "may be (two words) is a verb: It [[may be]] true. maybe (one word) = perhaps: [[Maybe]] it's true.",
+          "After may / might: the verb with no to and no -s: He [[might come]]. In everyday speech, might is more common than may."
+        ],
+        "es": [
+          "may / might = a lo mejor, es posible. Significan lo mismo: He [[may be]] at work. He [[might be]] at work.",
+          "Negación: may not / might not = a lo mejor no: She [[might not know]]. He [[may not be]] at home.",
+          "Ahora: may / might + be, be + -ing o un verbo: She [[might be working]]. Ask Emma. She [[might know]].",
+          "Pasado: may have / might have + participio: I [[might have left]] the oven on. She [[may have been]] in the bath.",
+          "could significa lo mismo que may / might: It [[could be]] true. Pero couldn't have = es imposible, y might not have = a lo mejor no: She [[couldn't have missed]] it. She [[might not have seen]] it.",
+          "may be (dos palabras) es un verbo: It [[may be]] true. maybe (una palabra) = tal vez: [[Maybe]] it's true.",
+          "Como 'a lo mejor' o 'puede que' en español: a lo mejor está en casa = he might be at home. Después de may / might, el verbo va sin to y sin -s: He [[might come]]."
+        ],
+        "hi": [
+          "may / might = शायद, हो सकता है। दोनों का मतलब एक ही है: He [[may be]] at work. He [[might be]] at work.",
+          "नकारात्मक: may not / might not = शायद नहीं: She [[might not know]]. He [[may not be]] at home.",
+          "अभी: may / might + be, be + -ing या क्रिया: She [[might be working]]. Ask Emma. She [[might know]].",
+          "अतीत: may have / might have + past participle: I [[might have left]] the oven on. She [[may have been]] in the bath.",
+          "could का मतलब भी may / might जैसा है: It [[could be]] true. पर couldn't have = नामुमकिन है, और might not have = शायद नहीं: She [[couldn't have missed]] it. She [[might not have seen]] it.",
+          "may be (दो शब्द) क्रिया है: It [[may be]] true. maybe (एक शब्द) = शायद: [[Maybe]] it's true.",
+          "हिंदी के 'शायद ... हो' / 'हो सकता है' जैसा: शायद वह घर पर हो = he might be at home. may / might के बाद क्रिया में to नहीं, -s नहीं: He [[might come]]."
+        ],
+        "vi": [
+          "may / might = có lẽ, có thể. Nghĩa như nhau: He [[may be]] at work. He [[might be]] at work.",
+          "Phủ định: may not / might not = có lẽ không: She [[might not know]]. He [[may not be]] at home.",
+          "Hiện tại: may / might + be, be + -ing hoặc động từ: She [[might be working]]. Ask Emma. She [[might know]].",
+          "Quá khứ: may have / might have + quá khứ phân từ: I [[might have left]] the oven on. She [[may have been]] in the bath.",
+          "could cũng có nghĩa như may / might: It [[could be]] true. Nhưng couldn't have = không thể nào, còn might not have = có lẽ không: She [[couldn't have missed]] it. She [[might not have seen]] it.",
+          "may be (hai từ) là động từ: It [[may be]] true. maybe (một từ) = có lẽ: [[Maybe]] it's true.",
+          "Giống 'có thể', 'có lẽ' trong tiếng Việt: có lẽ anh ấy ở nhà = he might be at home. Sau may / might, động từ không có to, không thêm -s: He [[might come]]."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Perhaps · perhaps not",
+          "rows": [
+            ["He [[may be]] at work.", "He [[may not be]] at work."],
+            ["She [[might know]].", "She [[might not know]]."],
+            ["They [[might be waiting]].", "They [[might not be waiting]]."]
+          ]
+        },
+        {
+          "title": "Now · past",
+          "rows": [
+            ["He [[might be]] lost.", "He [[might have been]] lost."],
+            [
+              "She [[may be]] in the bath.",
+              "She [[may have been]] in the bath."
+            ],
+            [
+              "Ben [[might not know]] yet.",
+              "Ben [[might not have known]] then."
+            ]
+          ]
+        },
+        {
+          "title": "Forms",
+          "rows": [
+            [
+              "now",
+              "may / might (not) + be · be + -ing · know, come, have ..."
+            ],
+            [
+              "past",
+              "may / might (not) + have + been · been + -ing · left, seen, known ..."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "He might to be at work.",
+        "right": "He might [[be]] at work.",
+        "note": {
+          "my": "might + ကြိယာ၊ to မပါ။",
+          "en": "might + verb, no to.",
+          "es": "might + verbo, sin to.",
+          "hi": "might + क्रिया, to नहीं।",
+          "vi": "might + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "She mights know the answer.",
+        "right": "She [[might]] know the answer.",
+        "note": {
+          "my": "might တွင် -s မထည့်ရ။",
+          "en": "might never takes -s.",
+          "es": "might nunca lleva -s.",
+          "hi": "might में -s कभी नहीं लगता।",
+          "vi": "might không bao giờ thêm -s."
+        }
+      },
+      {
+        "wrong": "It maybe true.",
+        "right": "It [[may be]] true.",
+        "note": {
+          "my": "ကြိယာ လိုသည် − may be (နှစ်လုံး)။",
+          "en": "It needs a verb: may be (two words).",
+          "es": "Hace falta un verbo: may be (dos palabras).",
+          "hi": "यहाँ क्रिया चाहिए: may be (दो शब्द)।",
+          "vi": "Cần động từ: may be (hai từ)."
+        }
+      },
+      {
+        "wrong": "I might left the oven on.",
+        "right": "I might [[have left]] the oven on.",
+        "note": {
+          "my": "အတိတ် − might have + past participle။",
+          "en": "The past: might have + past participle.",
+          "es": "Pasado: might have + participio.",
+          "hi": "अतीत: might have + past participle.",
+          "vi": "Quá khứ: might have + quá khứ phân từ."
+        }
+      },
+      {
+        "wrong": "She might have forget.",
+        "right": "She might have [[forgotten]].",
+        "note": {
+          "my": "have + past participle (forgotten)။",
+          "en": "have + past participle (forgotten).",
+          "es": "have + participio (forgotten).",
+          "hi": "have + past participle (forgotten).",
+          "vi": "have + quá khứ phân từ (forgotten)."
+        }
+      },
+      {
+        "wrong": "She might not has seen it.",
+        "right": "She might not [[have]] seen it.",
+        "note": {
+          "my": "might နောက်တွင် အမြဲ have၊ has မဟုတ်။",
+          "en": "After might, always have, never has.",
+          "es": "Después de might, siempre have, nunca has.",
+          "hi": "might के बाद हमेशा have, has नहीं।",
+          "vi": "Sau might luôn là have, không phải has."
+        }
+      },
+      {
+        "wrong": "I sent it five times. She might not have missed it.",
+        "right": "I sent it five times. She [[couldn't have]] missed it.",
+        "note": {
+          "my": "မဖြစ်နိုင်ဟု ဆိုလိုလျှင် couldn't have။",
+          "en": "It's impossible: couldn't have.",
+          "es": "Es imposible: couldn't have.",
+          "hi": "नामुमकिन है: couldn't have.",
+          "vi": "Không thể nào: couldn't have."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "အခုအကြောင်းလား၊ အတိတ်အကြောင်းလား",
+          "en": "Now or the past?",
+          "es": "¿Ahora o pasado?",
+          "hi": "अभी या अतीत?",
+          "vi": "Hiện tại hay quá khứ?"
+        },
+        "labels": ["now", "past"],
+        "items": [
+          {
+            "s": "She might be in the garden.",
+            "answer": 0
+          },
+          {
+            "s": "He may have missed the train.",
+            "answer": 1
+          },
+          {
+            "s": "They might not know the way.",
+            "answer": 0
+          },
+          {
+            "s": "I might have left the oven on.",
+            "answer": 1
+          },
+          {
+            "s": "He may be having a shower.",
+            "answer": 0
+          },
+          {
+            "s": "She might not have heard the bell.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "'Where's Emma?' 'I'm not sure. She ___ in the kitchen.'",
+            "options": ["might be", "might have been", "might"],
+            "answer": 0
+          },
+          {
+            "s": "I can't find my keys. I ___ them at the shop.",
+            "options": ["might leave", "might have left", "might left"],
+            "answer": 1
+          },
+          {
+            "s": "Don't ring the bell. The baby ___.",
+            "options": ["may be sleeping", "may sleeping", "may to sleep"],
+            "answer": 0
+          },
+          {
+            "s": "'Is it true?' '___ it is. I don't know.'",
+            "options": ["May be", "Maybe", "Might"],
+            "answer": 1
+          },
+          {
+            "s": "She walked past without saying hello. She ___ me.",
+            "options": [
+              "might not see",
+              "might not have seen",
+              "might not saw"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "I put the letter in her hand. She ___ it.",
+            "options": [
+              "might not have got",
+              "couldn't have missed",
+              "may not get"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "might + ကြိယာ ပုံစံမှန် ကို ရိုက်ပါ",
+          "en": "Type might + the right form of the verb",
+          "es": "Escribe might + la forma correcta del verbo",
+          "hi": "might + क्रिया का सही रूप लिखें",
+          "vi": "Gõ might + dạng đúng của động từ"
+        },
+        "items": [
+          {
+            "s": "'Whose bag is this?' 'Ask Ben. It ___ (be) his.'",
+            "answers": ["might be", "may be"]
+          },
+          {
+            "s": "He isn't answering his phone. He ___ (drive).",
+            "answers": ["might be driving", "may be driving"]
+          },
+          {
+            "s": "My wallet isn't in my bag. I ___ (leave) it at home.",
+            "answers": ["might have left", "may have left"]
+          },
+          {
+            "s": "She looked tired this morning. She ___ (not / sleep) well.",
+            "answers": ["might not have slept", "may not have slept"]
+          },
+          {
+            "s": "Ask at the café. They ___ (know) where the station is.",
+            "answers": ["might know", "may know"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "He might to be at work.",
+            "answers": ["He might be at work.", "He may be at work."]
+          },
+          {
+            "s": "It maybe true.",
+            "answers": [
+              "It may be true.",
+              "Maybe it's true.",
+              "Maybe it is true.",
+              "It might be true."
+            ]
+          },
+          {
+            "s": "I might left the oven on.",
+            "answers": [
+              "I might have left the oven on.",
+              "I may have left the oven on."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "he might be",
+            "options": ["he might be", "he might have been"],
+            "answer": 0
+          },
+          {
+            "say": "she may not know",
+            "options": ["she may know", "she may not know"],
+            "answer": 1
+          },
+          {
+            "say": "you might have left it",
+            "options": ["you might leave it", "you might have left it"],
+            "answer": 1
+          },
+          {
+            "say": "they might come",
+            "options": ["they might come", "they might not come"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "He [[may be]] working late.",
+      "Or you [[may have left]] it at work.",
+      "Then it [[may not have gone]] very far.",
+      "She [[couldn't have missed]] it. I sent it five times."
+    ],
+    "quiz": [
+      {
+        "s": "'Where's Ben?' 'I don't know. He ___ in the garden.'",
+        "options": ["might be", "might to be", "mights be"],
+        "answer": 0
+      },
+      {
+        "s": "Ask Emma. She ___ the answer.",
+        "options": ["might knows", "might know", "might knowing"],
+        "answer": 1
+      },
+      {
+        "s": "I can't find my glasses. I ___ them in the car.",
+        "options": ["might leave", "might left", "might have left"],
+        "answer": 2
+      },
+      {
+        "s": "'Why didn't she come?' 'She ___ about the party.'",
+        "options": ["might not have known", "might not know", "might not knew"],
+        "answer": 0
+      },
+      {
+        "s": "'Is Lucas at home?' '___ he is. His car is outside.'",
+        "options": ["May be", "Maybe", "May"],
+        "answer": 1
+      },
+      {
+        "s": "Don't call now. They ___ dinner.",
+        "options": ["may having", "may to have", "may be having"],
+        "answer": 2
+      },
+      {
+        "s": "Nobody believes him, but his story ___ true.",
+        "options": ["could to be", "could be", "could being"],
+        "answer": 1
+      },
+      {
+        "s": "The note is on her computer screen, and she has been at her desk all day. She ___ it.",
+        "options": [
+          "might not have seen",
+          "couldn't have missed",
+          "may not see"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Ben's late. He might be stuck in traffic.",
+    "He may be working late.",
+    "Or he might not know the address.",
+    "He's been here twenty times.",
+    "Then he might be lost.",
+    "Or he might know you're cooking.",
+    "I can't find my phone. I might have left it in the car.",
+    "Or you may have left it at work.",
+    "Somebody might have taken it.",
+    "What are you holding?",
+    "My phone. I'm using its light to look.",
+    "Then it may not have gone very far.",
+    "Is your mother coming on Sunday?",
+    "Maybe. She may be busy.",
+    "She retired five years ago.",
+    "Then she might be coming.",
+    "For how long?",
+    "She might not have decided. She's bringing three suitcases.",
+    "Your sister hasn't answered my message.",
+    "She might not have seen it.",
+    "She couldn't have missed it. I sent it five times.",
+    "Then she may be asleep.",
+    "It's two in the afternoon.",
+    "She might be hiding. Five messages is a lot.",
+    "he might be",
+    "she may not know",
+    "you might have left it",
+    "they might come"
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

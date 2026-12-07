@@ -656,11 +656,11 @@
     "type": "choose",
     "items": [
      {
-      "s": "How long have you been ___ that book?",
+      "s": "How long has Lucas been ___ that jigsaw?",
       "options": [
-       "read",
-       "reading",
-       "reads"
+       "do",
+       "doing",
+       "does"
       ],
       "answer": 1
      },
@@ -701,7 +701,7 @@
       "answer": 2
      },
      {
-      "s": "How long have you ___ that phone?",
+      "s": "How long have you ___ those boots?",
       "options": [
        "had",
        "been having",
@@ -779,7 +779,8 @@
       "s": "She has wrote five emails.",
       "answers": [
        "She has written five emails.",
-       "She's written five emails."
+       "She's written five emails.",
+       "She wrote five emails."
       ]
      }
     ]
@@ -848,11 +849,11 @@
     "answer": 0
    },
    {
-    "s": "How long have you ___ that book?",
+    "s": "How long has Lucas ___ that jigsaw?",
     "options": [
-     "read",
-     "been reading",
-     "reading"
+     "done",
+     "been doing",
+     "doing"
     ],
     "answer": 1
    },
@@ -893,7 +894,7 @@
     "answer": 1
    },
    {
-    "s": "How long have you ___ that phone?",
+    "s": "How long have you ___ those boots?",
     "options": [
      "been having",
      "have",

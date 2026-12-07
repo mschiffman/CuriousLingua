@@ -162,7 +162,9 @@ const mark=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<span class="t">$1</span>');
 const plain=s=>s.replace(/\[\[|\]\]/g,"");
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
 const MACRON={"ā":"a","ī":"i","ū":"u","ē":"e","ō":"o"};   // typed romaji: "toukyou" is not asked for, but "tokyo" for "tōkyō" is accepted
-const norm=s=>{s=s.toLowerCase().replace(/[‘’]/g,"'").replace(/[.?!,]/g,"").replace(/\s+/g," ").trim();return L.speech=="ja-JP"?s.replace(/[āīūēō]/g,c=>MACRON[c]).replace(/-/g,""):s};
+const LONG={ve:"have",ll:"will",re:"are",m:"am"};   // typed English: a short form counts as its long form (needn't = need not, should've = should have); not 's or 'd, which have two meanings
+const longForm=s=>s.replace(/\b(can't|cannot)\b/g,"can not").replace(/\bwon't\b/g,"will not").replace(/\bshan't\b/g,"shall not").replace(/n't\b/g," not").replace(/'(ve|ll|re|m)\b/g,(x,k)=>" "+LONG[k]);
+const norm=s=>{s=s.toLowerCase().replace(/[‘’]/g,"'");if(/^en/.test(L.speech||"en"))s=longForm(s);s=s.replace(/[.?!,]/g,"").replace(/\s+/g," ").trim();return L.speech=="ja-JP"?s.replace(/[āīūēō]/g,c=>MACRON[c]).replace(/-/g,""):s};
 const ROLE={Emi:"Emma",Riku:"Lucas"};   // the Japanese names take the colours and the device-voice pitch of Emma and Lucas
 const heard=l=>typeof l=="string"?plain(l):l.say||l.kana||plain(l.text);   // what the voice reads: a Japanese line is read from its script, not its romaji
 const lc=()=>LANG!="en"?' class="my"':"";

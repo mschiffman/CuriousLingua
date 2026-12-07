@@ -381,7 +381,7 @@
           "မြန်မြန်ပြောသောအခါ 'gonna' ဟု ကြားရသည်။ စာရေးသောအခါ going to ဟု ရေးပါ။"
         ],
         "en": [
-          "am / is / are + going to + verb: I[['m going to fix]] it. She[['s going to buy]] a car.",
+          "am / is / are + going to + verb: I[['m going to fix]] it. She[['s going to paint]] the door.",
           "You have already decided to do it; you intend to do it: [[I'm going to eat]] healthy food.",
           "Something you can see now shows what is coming: Look at those clouds. It[['s going to rain]].",
           "I'm doing = arranged (a time, people, tickets). I'm going to do = decided, maybe arranged, maybe not. Often both are possible.",
@@ -390,7 +390,7 @@
           "In fast speech you will hear 'gonna'. Write going to."
         ],
         "es": [
-          "am / is / are + going to + verbo: I[['m going to fix]] it. She[['s going to buy]] a car. Es como 'voy a ...'.",
+          "am / is / are + going to + verbo: I[['m going to fix]] it. She[['s going to paint]] the door. Es como 'voy a ...'.",
           "Ya decidiste hacerlo; tienes la intención: [[I'm going to eat]] healthy food.",
           "Algo que ves ahora muestra lo que viene: Look at those clouds. It[['s going to rain]].",
           "I'm doing = acordado (hora, personas, boletos). I'm going to do = decidido, quizá acordado, quizá no. Muchas veces sirven los dos.",
@@ -399,7 +399,7 @@
           "Al hablar rápido se oye 'gonna'. Al escribir, going to."
         ],
         "hi": [
-          "am / is / are + going to + क्रिया: I[['m going to fix]] it. She[['s going to buy]] a car. हिंदी का 'करने वाला हूँ'।",
+          "am / is / are + going to + क्रिया: I[['m going to fix]] it. She[['s going to paint]] the door. हिंदी का 'करने वाला हूँ'।",
           "आप पहले ही तय कर चुके हैं; करने का इरादा है: [[I'm going to eat]] healthy food.",
           "जो अभी दिख रहा है, वह बताता है कि क्या होने वाला है: Look at those clouds. It[['s going to rain]].",
           "I'm doing = इंतज़ाम हो चुका (समय, लोग, टिकट)। I'm going to do = तय कर लिया, इंतज़ाम हुआ हो या नहीं। अक्सर दोनों चलते हैं।",
@@ -408,7 +408,7 @@
           "तेज़ बोलने में 'gonna' सुनाई देता है। लिखते समय going to लिखिए।"
         ],
         "vi": [
-          "am / is / are + going to + động từ: I[['m going to fix]] it. She[['s going to buy]] a car. Giống 'định ...', 'sắp ...'.",
+          "am / is / are + going to + động từ: I[['m going to fix]] it. She[['s going to paint]] the door. Giống 'định ...', 'sắp ...'.",
           "Bạn đã quyết định làm, có ý định làm: [[I'm going to eat]] healthy food.",
           "Điều bạn thấy bây giờ cho biết chuyện sắp xảy ra: Look at those clouds. It[['s going to rain]].",
           "I'm doing = đã sắp xếp (giờ, người, vé). I'm going to do = đã quyết định, có thể đã sắp xếp hoặc chưa. Thường dùng cái nào cũng được.",
@@ -505,8 +505,8 @@
         }
       },
       {
-        "wrong": "Are you go to eat that?",
-        "right": "[[Are]] you [[going to]] eat that?",
+        "wrong": "Are you go to finish that?",
+        "right": "[[Are]] you [[going to]] finish that?",
         "note": {
           "my": "မေးခွန်း − am / is / are + ကတ္တား + going to။",
           "en": "Question: am / is / are + subject + going to.",
@@ -686,7 +686,10 @@
             "s": "She is going to starting on Monday.",
             "answers": [
               "She is going to start on Monday.",
-              "She's going to start on Monday."
+              "She's going to start on Monday.",
+              "She is starting on Monday.",
+              "She's starting on Monday.",
+              "She starts on Monday."
             ]
           },
           {

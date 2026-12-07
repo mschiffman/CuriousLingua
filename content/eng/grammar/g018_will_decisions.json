@@ -379,7 +379,7 @@
           "I think I'll ... / I don't think I'll ... ဟု မကြာခဏ သုံးသည် − I think [[I'll have]] the fish။",
           "ကမ်းလှမ်းခြင်း − [[I'll help]] you။ သဘောတူခြင်း − OK, [[I'll do]] it tonight။ ကတိပေးခြင်း − [[I'll be]] there at six. I [[won't be]] late။",
           "won't (= will not) သည် 'လုပ်ဖို့ ငြင်းသည်' ဟုလည်း အဓိပ္ပာယ်ရသည် − He [[won't eat]] his vegetables. The car [[won't start]]။",
-          "[[Will you]] ...? = ကျေးဇူးပြု၍ လုပ်ပေးပါ။ [[Shall I]] ...? / [[Shall we]] ...? = လုပ်ရမလား၊ ဘာလုပ်ကြမလဲ။ shall ကို I နှင့် we တွင်သာ သုံးသည်။",
+          "[[Will you]] ...? = ကျေးဇူးပြု၍ လုပ်ပေးပါ။ [[Shall I]] ...? / [[Shall we]] ...? = လုပ်ရမလား၊ ဘာလုပ်ကြမလဲ။ shall ကို I နှင့် we တွင်သာ သုံးသည်။ အမေရိကန် အင်္ဂလိပ်စကားတွင် များသောအားဖြင့် Should I ...? ဟု ပြောသည်။",
           "ကြိုတင်ဆုံးဖြတ်ပြီး (သို့) စီစဉ်ပြီးသားအရာအတွက် will မသုံးပါ − [[I'm meeting]] my sister tomorrow (I'll meet မဟုတ်)။"
         ],
         "en": [
@@ -387,7 +387,7 @@
           "We often say I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
           "Offering: [[I'll help]] you. Agreeing: OK, [[I'll do]] it tonight. Promising: [[I'll be]] there at six. I [[won't be]] late.",
           "won't (= will not) also means somebody or something refuses: He [[won't eat]] his vegetables. The car [[won't start]].",
-          "[[Will you]] ...? = please do it. [[Shall I]] ...? / [[Shall we]] ...? = do you want me to? what do you suggest? Use shall only with I and we.",
+          "[[Will you]] ...? = please do it. [[Shall I]] ...? / [[Shall we]] ...? = an offer, or asking what to do. shall goes with I and we only. In American English, people usually say Should I ...?",
           "Do not use will for what was decided or arranged before: [[I'm meeting]] my sister tomorrow (not I'll meet)."
         ],
         "es": [
@@ -395,7 +395,7 @@
           "Se dice mucho I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
           "Ofrecerse: [[I'll help]] you ('te ayudo'). Aceptar: OK, [[I'll do]] it tonight. Prometer: [[I'll be]] there at six. I [[won't be]] late.",
           "won't (= will not) también significa que alguien o algo se niega: He [[won't eat]] his vegetables. The car [[won't start]] ('no quiere arrancar').",
-          "[[Will you]] ...? = por favor, hazlo. [[Shall I]] ...? / [[Shall we]] ...? = ¿quieres que ...? ¿qué sugieres? ('¿Abro la ventana?'). shall solo con I y we.",
+          "[[Will you]] ...? = por favor, hazlo. [[Shall I]] ...? / [[Shall we]] ...? = ¿quieres que ...? ¿qué sugieres? ('¿Abro la ventana?'). shall solo con I y we. En inglés americano se dice normalmente Should I ...?",
           "No uses will para lo que ya estaba decidido o acordado: [[I'm meeting]] my sister tomorrow (no I'll meet)."
         ],
         "hi": [
@@ -403,7 +403,7 @@
           "अक्सर I think I'll ... / I don't think I'll ... कहते हैं: I think [[I'll have]] the fish.",
           "पेशकश: [[I'll help]] you. हामी भरना: OK, [[I'll do]] it tonight. वादा: [[I'll be]] there at six. I [[won't be]] late.",
           "won't (= will not) का मतलब 'करने से इनकार' भी है: He [[won't eat]] his vegetables. The car [[won't start]].",
-          "[[Will you]] ...? = कृपया यह कर दीजिए। [[Shall I]] ...? / [[Shall we]] ...? = क्या मैं करूँ? क्या करें? shall सिर्फ़ I और we के साथ।",
+          "[[Will you]] ...? = कृपया यह कर दीजिए। [[Shall I]] ...? / [[Shall we]] ...? = क्या मैं करूँ? क्या करें? shall सिर्फ़ I और we के साथ। अमेरिकी अंग्रेज़ी में आम तौर पर Should I ...? कहते हैं।",
           "जो पहले से तय या इंतज़ाम हो चुका है, उसके लिए will नहीं: [[I'm meeting]] my sister tomorrow (I'll meet नहीं)।"
         ],
         "vi": [
@@ -411,7 +411,7 @@
           "Thường nói I think I'll ... / I don't think I'll ...: I think [[I'll have]] the fish.",
           "Đề nghị giúp: [[I'll help]] you ('để tôi giúp'). Đồng ý: OK, [[I'll do]] it tonight. Hứa: [[I'll be]] there at six. I [[won't be]] late.",
           "won't (= will not) còn có nghĩa là không chịu làm: He [[won't eat]] his vegetables. The car [[won't start]].",
-          "[[Will you]] ...? = làm ơn làm việc đó. [[Shall I]] ...? / [[Shall we]] ...? = tôi làm ... nhé? mình làm gì đây? shall chỉ dùng với I và we.",
+          "[[Will you]] ...? = làm ơn làm việc đó. [[Shall I]] ...? / [[Shall we]] ...? = tôi làm ... nhé? mình làm gì đây? shall chỉ dùng với I và we. Tiếng Anh Mỹ thường nói Should I ...?",
           "Không dùng will cho việc đã quyết định hoặc sắp xếp từ trước: [[I'm meeting]] my sister tomorrow (không nói I'll meet)."
         ]
       },
@@ -604,12 +604,12 @@
             "answer": 0
           },
           {
-            "s": "___ I open the window?",
-            "options": ["Will", "Shall", "Do"],
+            "s": "___ I carry that box for you?",
+            "options": ["Will", "Shall", "Am"],
             "answer": 1
           },
           {
-            "s": "I can't come on Sunday. ___ lunch with my parents.",
+            "s": "I can't come on Sunday. ___ lunch with my parents. They invited us yesterday.",
             "options": ["I'll have", "I'm having", "I have"],
             "answer": 1
           },
@@ -643,8 +643,8 @@
             "answers": ["I won't tell", "I will not tell"]
           },
           {
-            "s": "I'm tired. I think ___ (go) to bed early.",
-            "answers": ["I'll go", "I will go"]
+            "s": "I'm full. I think ___ (skip) dessert.",
+            "answers": ["I'll skip", "I will skip"]
           },
           {
             "s": "Don't wait for me. ___ (not / be) home before nine.",
@@ -660,12 +660,15 @@
             "answers": ["I will help you.", "I'll help you."]
           },
           {
-            "s": "The car don't start.",
+            "s": "The car willn't start.",
             "answers": ["The car won't start.", "The car will not start."]
           },
           {
             "s": "Shall I to call the mechanic?",
-            "answers": ["Shall I call the mechanic?"]
+            "answers": [
+              "Shall I call the mechanic?",
+              "Should I call the mechanic?"
+            ]
           }
         ]
       },

@@ -210,6 +210,8 @@ Then `5_publish.bat` (for a grammar chapter, `7_grammar.bat` first). The page sh
 
 A grammar chapter (`content\eng\grammar\g001_present_simple.json`; `README.md`, "Grammar chapters") has its own page tool. The French chapters (`content\fr\grammar\c001_passe_compose_avoir.json`, codes C1, C2 …) and the Japanese sentence patterns (`content\jap\grammar\p001_wa_desu.json`, codes P1, P2 …) go through the same steps; step 4 is skipped for them, since their offline copies are not published. In this order:
 
+Before step 2, check a new or changed chapter against the book it was planned from: `python -E tools\book_check.py "C:\Users\mschi\Downloads\Raymond Murphy.pdf" eng/grammar/g026_may_and_might` (leave the chapter out to check them all). It lists the sentences that are also in the book; rewrite those in the lesson file. It needs `pdftotext` or `pip install pypdf` to read a PDF. See `README.md`, "Grammar chapters" (Own words).
+
 1. Edit the lesson file (or copy one to start a new chapter). Pictures, if any, go in the chapter's picture folder as `1.jpg` … one per scene.
 2. `7_grammar.bat`: writes the page, and adds any new lines to the lesson's list of clips.
 3. `record_pending.bat`: records the missing clips (Emma's and Lucas's lines each in their own voice), waits for you to listen, uploads, and rewrites the page so it plays the recordings. One chapter alone: `python -E tools\audio.py make eng/grammar/g001_present_simple`, then `upload`.

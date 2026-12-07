@@ -387,7 +387,7 @@
           "It explains a situation in the past: The ground was wet. It [[had been raining]].",
           "It goes with for and since: She [[had been talking]] for an hour. Question: How long [[had]] you [[been]] cooking?",
           "Compare: I [[have been waiting]] (until now). I [[had been waiting]] (until then, in the past).",
-          "Verbs like know, like, want and have (own) do not take -ing: We [[had known]] each other for years."
+          "Verbs like know, like, want and have (own) do not take -ing: They [[had known]] each other since school."
         ],
         "es": [
           "[[had been]] + verbo con -ing: I [[had been waiting]]. Es igual para todas las personas. Forma corta: I[['d been]] waiting.",
@@ -395,7 +395,7 @@
           "Explica una situación del pasado: The ground was wet. It [[had been raining]].",
           "Va con for y since: She [[had been talking]] for an hour. Pregunta: How long [[had]] you [[been]] cooking?",
           "Compara: I [[have been waiting]] (hasta ahora). I [[had been waiting]] (hasta entonces, en el pasado).",
-          "Verbos como know, like, want y have (tener) no llevan -ing: We [[had known]] each other for years."
+          "Verbos como know, like, want y have (tener) no llevan -ing: They [[had known]] each other since school."
         ],
         "hi": [
           "[[had been]] + क्रिया-ing: I [[had been waiting]]. सबके लिए एक ही रूप। छोटा रूप: I[['d been]] waiting.",
@@ -403,7 +403,7 @@
           "यह बीते समय की किसी हालत की वजह बताता है: The ground was wet. It [[had been raining]].",
           "for और since के साथ आता है: She [[had been talking]] for an hour. सवाल: How long [[had]] you [[been]] cooking?",
           "तुलना करें: I [[have been waiting]] (अब तक)। I [[had been waiting]] (तब तक)। हिंदी का 'एक घंटे से ... कर रहा था' = had been ...ing, was ...ing नहीं।",
-          "know, like, want और have (पास होना) के साथ -ing नहीं लगता: We [[had known]] each other for years."
+          "know, like, want और have (पास होना) के साथ -ing नहीं लगता: They [[had known]] each other since school."
         ],
         "vi": [
           "[[had been]] + động từ-ing: I [[had been waiting]]. Giống nhau cho mọi ngôi. Dạng rút gọn: I[['d been]] waiting.",
@@ -411,7 +411,7 @@
           "Nó giải thích một tình huống trong quá khứ: The ground was wet. It [[had been raining]].",
           "Đi với for và since: She [[had been talking]] for an hour. Câu hỏi: How long [[had]] you [[been]] cooking?",
           "So sánh: I [[have been waiting]] (đến bây giờ). I [[had been waiting]] (đến lúc đó). Tiếng Việt không đổi động từ; tiếng Anh phải đổi have thành had.",
-          "Các động từ như know, like, want và have (sở hữu) không dùng -ing: We [[had known]] each other for years."
+          "Các động từ như know, like, want và have (sở hữu) không dùng -ing: They [[had known]] each other since school."
         ]
       },
       "tables": [
@@ -436,7 +436,7 @@
         {
           "title": "was doing · had been doing",
           "rows": [
-            ["It [[was raining]] when I left.", "at that moment"],
+            ["It [[was raining]] when the bus came.", "at that moment"],
             [
               "It [[had been raining]]. The ground was wet.",
               "before that moment"
@@ -469,8 +469,8 @@
         }
       },
       {
-        "wrong": "It has been raining, so the ground was wet.",
-        "right": "It [[had been raining]], so the ground was wet.",
+        "wrong": "It has been snowing, so the garden was white.",
+        "right": "It [[had been snowing]], so the garden was white.",
         "note": {
           "my": "ဇာတ်လမ်းက အတိတ်မှာ ဖြစ်၍ had been။",
           "en": "The story is in the past: had been.",
@@ -480,8 +480,8 @@
         }
       },
       {
-        "wrong": "We had been knowing each other for years.",
-        "right": "We [[had known]] each other for years.",
+        "wrong": "They had been knowing each other since school.",
+        "right": "They [[had known]] each other since school.",
         "note": {
           "my": "know ကို -ing မသုံးပါ။",
           "en": "know does not take -ing.",
@@ -540,7 +540,7 @@
         "labels": ["at that moment", "before it"],
         "items": [
           {
-            "s": "It was raining when I left.",
+            "s": "It was raining when the bus came.",
             "answer": 0
           },
           {
@@ -584,7 +584,7 @@
             "answer": 0
           },
           {
-            "s": "We ___ each other for years.",
+            "s": "They ___ each other since school.",
             "options": ["had been knowing", "had known", "were knowing"],
             "answer": 1
           },
@@ -639,18 +639,24 @@
             "s": "I had been wait for an hour.",
             "answers": [
               "I had been waiting for an hour.",
-              "I'd been waiting for an hour."
+              "I'd been waiting for an hour.",
+              "I had waited for an hour.",
+              "I'd waited for an hour."
             ]
           },
           {
-            "s": "It has been raining, so the ground was wet.",
-            "answers": ["It had been raining, so the ground was wet."]
+            "s": "It has been snowing, so the garden was white.",
+            "answers": [
+              "It had been snowing, so the garden was white.",
+              "It'd been snowing, so the garden was white.",
+              "It has been snowing, so the garden is white."
+            ]
           },
           {
-            "s": "We had been knowing each other for years.",
+            "s": "They had been knowing each other since school.",
             "answers": [
-              "We had known each other for years.",
-              "We'd known each other for years."
+              "They had known each other since school.",
+              "They'd known each other since school."
             ]
           }
         ]

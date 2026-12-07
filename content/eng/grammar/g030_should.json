@@ -1,0 +1,814 @@
+{
+  "code": "G30",
+  "video": "https://youtube.com/shorts/506xr6DLHLI",
+  "title": "should and should have",
+  "subtitle": "should and shouldn't (a good idea, the right thing, what I expect); should have done; ought to",
+  "tr": {
+    "es": {
+      "title": "Should y should have: consejos"
+    },
+    "hi": {
+      "title": "सलाह के लिए should और should have"
+    },
+    "vi": {
+      "title": "Should và should have: lời khuyên"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 30,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Lucas has a cough, so he should stay in bed, and Emma should bring him soup. He should have watched the chicken. The taxi should be here by now, and it will be: tomorrow. And should he buy a motorbike? Emma doesn't think he should. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g030_should/",
+  "aud_ext": "mp3?v=2612070538",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "related": [
+    "eng/grammar/g028_have_to_and_must",
+    "eng/grammar/g029_must_mustnt_neednt",
+    "eng/grammar/g024_could_have"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "should / shouldn't (လုပ်သင့်၊ မလုပ်သင့်၊ ဖြစ်သင့်)၊ should have done၊ ought to",
+      "en": "should and shouldn't (a good idea, the right thing, what I expect); should have done; ought to",
+      "es": "should y shouldn't (buena idea, lo correcto, lo que espero); should have done; ought to",
+      "hi": "should और shouldn't (अच्छी सलाह, सही बात, उम्मीद); should have done; ought to",
+      "vi": "should và shouldn't (nên, việc đúng, điều mong đợi); should have done; ought to"
+    },
+    "scenes": [
+      {
+        "title": "The Cough",
+        "image_note": "Bedroom. Lucas in bed with a scarf round his neck, the TV remote in one hand and an empty soup bowl held out in the other; Emma in the doorway with a thermometer, one eyebrow raised.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "That cough sounds terrible. You [[should see]] a doctor.",
+            "tr": {
+              "my": "ချောင်းဆိုးသံက ဆိုးလိုက်တာ။ ဆရာဝန် ပြသင့်တယ်။",
+              "es": "Esa tos suena horrible. Deberías ir al doctor.",
+              "hi": "यह खाँसी बहुत बुरी लग रही है। तुम्हें डॉक्टर को दिखाना चाहिए।",
+              "vi": "Anh ho nghe ghê quá. Anh nên đi bác sĩ."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[should]], but I'm too busy.",
+            "tr": {
+              "my": "ပြသင့်တာပေါ့၊ ဒါပေမဲ့ အရမ်း အလုပ်များနေတယ်။",
+              "es": "Debería, pero estoy muy ocupado.",
+              "hi": "दिखाना तो चाहिए, पर मैं बहुत व्यस्त हूँ।",
+              "vi": "Nên thiệt, nhưng anh bận quá."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[shouldn't go]] to work today.",
+            "tr": {
+              "my": "ဒီနေ့ အလုပ် မသွားသင့်ဘူး။",
+              "es": "No deberías ir a trabajar hoy.",
+              "hi": "आज तुम्हें काम पर नहीं जाना चाहिए।",
+              "vi": "Hôm nay anh không nên đi làm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "You're right. I [[should stay]] in bed.",
+            "tr": {
+              "my": "ဟုတ်တယ်။ အိပ်ရာထဲမှာပဲ နေသင့်တယ်။",
+              "es": "Tienes razón. Debería quedarme en la cama.",
+              "hi": "तुम ठीक कहती हो। मुझे बिस्तर में ही रहना चाहिए।",
+              "vi": "Em nói đúng. Anh nên nằm nghỉ trên giường."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good.",
+            "tr": {
+              "my": "ကောင်းတယ်။",
+              "es": "Bien.",
+              "hi": "अच्छा।",
+              "vi": "Tốt."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "With the TV on. And you [[should bring]] me soup every hour.",
+            "tr": {
+              "my": "တီဗီလည်း ဖွင့်ထားမယ်။ ပြီးတော့ တစ်နာရီတစ်ခါ ဟင်းချို လာပို့ပေးသင့်တယ်။",
+              "es": "Con la tele prendida. Y tú deberías traerme sopa cada hora.",
+              "hi": "टीवी चलाकर। और तुम्हें हर घंटे मेरे लिए सूप लाना चाहिए।",
+              "vi": "Có mở tivi. Và em nên mang súp cho anh mỗi tiếng một lần."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Barbecue",
+        "image_note": "Garden. A smoking barbecue with one completely black chicken on it; Lucas holding his phone in one hand and tongs in the other; Emma holding up her own phone, its screen showing three missed calls.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "The chicken is black.",
+            "tr": {
+              "my": "ကြက်သားက မည်းသွားပြီ။",
+              "es": "El pollo está negro.",
+              "hi": "चिकन काला हो गया।",
+              "vi": "Con gà đen thui rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[should have turned]] it over.",
+            "tr": {
+              "my": "လှန်ပေးသင့်ခဲ့တာ။",
+              "es": "Debiste haberlo volteado.",
+              "hi": "तुम्हें उसे पलटना चाहिए था।",
+              "vi": "Lẽ ra anh nên trở nó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[should have watched]] it. I was on the phone.",
+            "tr": {
+              "my": "ကြည့်နေသင့်ခဲ့တာ။ ဖုန်းပြောနေလို့။",
+              "es": "Debí haberlo cuidado. Estaba en el teléfono.",
+              "hi": "मुझे उस पर नज़र रखनी चाहिए थी। मैं फ़ोन पर था।",
+              "vi": "Lẽ ra anh nên canh nó. Lúc đó anh đang nói điện thoại."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[shouldn't have left]] it for an hour.",
+            "tr": {
+              "my": "တစ်နာရီလုံး ပစ်မထားသင့်ခဲ့ဘူး။",
+              "es": "No debiste haberlo dejado una hora.",
+              "hi": "तुम्हें उसे एक घंटे के लिए छोड़ना नहीं चाहिए था।",
+              "vi": "Lẽ ra anh không nên bỏ nó cả tiếng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "You [[should have reminded]] me.",
+            "tr": {
+              "my": "သတိပေးသင့်ခဲ့တာပေါ့။",
+              "es": "Debiste haberme avisado.",
+              "hi": "तुम्हें मुझे याद दिलाना चाहिए था।",
+              "vi": "Lẽ ra em nên nhắc anh."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I tried. I called three times. Your phone was busy.",
+            "tr": {
+              "my": "ကြိုးစားခဲ့ပါတယ်။ သုံးခါ ဖုန်းခေါ်တယ်။ ရှင့်ဖုန်းက မအားဘူး။",
+              "es": "Lo intenté. Te llamé tres veces. Tu teléfono estaba ocupado.",
+              "hi": "मैंने कोशिश की। तीन बार फ़ोन किया। तुम्हारा फ़ोन व्यस्त था।",
+              "vi": "Em có thử. Em gọi ba lần. Máy anh bận."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Taxi",
+        "image_note": "Outside the house, evening. Emma in a party dress looking at her watch; two small suitcases on the pavement; Lucas staring at his phone with his mouth open; an empty street.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "The taxi [[should be]] here by now.",
+            "tr": {
+              "my": "တက္ကစီက အခုလောက်ဆို ရောက်သင့်ပြီ။",
+              "es": "El taxi ya debería estar aquí.",
+              "hi": "टैक्सी को अब तक आ जाना चाहिए था।",
+              "vi": "Giờ này taxi lẽ ra phải tới rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[should arrive]] any minute. I ordered it for seven.",
+            "tr": {
+              "my": "ခဏနေ ရောက်လာမှာပါ။ ခုနစ်နာရီအတွက် မှာထားတာ။",
+              "es": "Debe de llegar en cualquier momento. Lo pedí para las siete.",
+              "hi": "बस आती ही होगी। मैंने सात बजे के लिए बुलाई थी।",
+              "vi": "Chắc nó sắp tới rồi. Anh đặt lúc bảy giờ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "It's half past seven. It [[shouldn't take]] this long.",
+            "tr": {
+              "my": "ခုနစ်နာရီခွဲပြီ။ ဒီလောက် မကြာသင့်ဘူး။",
+              "es": "Son las siete y media. No debería tardar tanto.",
+              "hi": "साढ़े सात बज गए। इतनी देर नहीं लगनी चाहिए।",
+              "vi": "Bảy giờ rưỡi rồi. Đâu có lý nào lâu vậy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'll check the app. Oh.",
+            "tr": {
+              "my": "အက်ပ်ထဲ ကြည့်လိုက်မယ်။ အို။",
+              "es": "Voy a ver la app. Ah.",
+              "hi": "मैं ऐप में देखता हूँ। ओह।",
+              "vi": "Để anh coi app. Ồ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "What?",
+            "tr": {
+              "my": "ဘာဖြစ်လို့လဲ။",
+              "es": "¿Qué?",
+              "hi": "क्या हुआ?",
+              "vi": "Sao vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It [[should be]] here at seven. Tomorrow.",
+            "tr": {
+              "my": "ခုနစ်နာရီမှာ ရောက်မှာ။ မနက်ဖြန်။",
+              "es": "Debe llegar a las siete. Mañana.",
+              "hi": "वह सात बजे आ जाएगी। कल।",
+              "vi": "Nó sẽ tới lúc bảy giờ. Ngày mai."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Motorbike",
+        "image_note": "Living room. Lucas on the sofa with a motorbike magazine, dreaming; in a thought bubble, Ben pushing a motorbike with a price tag hanging from the handlebar, his trousers torn at the knee; Emma reading a book.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[Do you think I should buy]] a motorbike?",
+            "tr": {
+              "my": "ဆိုင်ကယ်တစ်စီး ဝယ်သင့်တယ်လို့ ထင်လား။",
+              "es": "¿Crees que debería comprarme una moto?",
+              "hi": "क्या तुम्हें लगता है कि मुझे मोटरसाइकिल ख़रीदनी चाहिए?",
+              "vi": "Em nghĩ anh có nên mua xe mô tô không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[I don't think you should]].",
+            "tr": {
+              "my": "မဝယ်သင့်ဘူး ထင်တယ်။",
+              "es": "No creo que debas.",
+              "hi": "मुझे नहीं लगता कि ख़रीदनी चाहिए।",
+              "vi": "Em nghĩ là không nên."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ben says I [[ought to enjoy]] life more.",
+            "tr": {
+              "my": "Ben က ကျွန်တော် ဘဝကို ပိုပျော်ပျော်နေသင့်တယ်တဲ့။",
+              "es": "Ben dice que debería disfrutar más la vida.",
+              "hi": "बेन कहता है कि मुझे ज़िंदगी का ज़्यादा मज़ा लेना चाहिए।",
+              "vi": "Ben nói anh nên tận hưởng cuộc sống nhiều hơn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then Ben [[should buy]] one.",
+            "tr": {
+              "my": "ဒါဆို Ben ပဲ ဝယ်သင့်တာပေါ့။",
+              "es": "Entonces que se compre una Ben.",
+              "hi": "तो बेन को ख़रीदनी चाहिए।",
+              "vi": "Vậy Ben nên mua một chiếc đi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "He did. He sold it after a week.",
+            "tr": {
+              "my": "ဝယ်ခဲ့တယ်။ တစ်ပတ်ကြာတော့ ပြန်ရောင်းလိုက်တယ်။",
+              "es": "Ya lo hizo. La vendió a la semana.",
+              "hi": "उसने ख़रीदी थी। एक हफ़्ते बाद बेच दी।",
+              "vi": "Ảnh mua rồi. Một tuần sau ảnh bán luôn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then you [[should listen]] to Ben.",
+            "tr": {
+              "my": "ဒါဆို Ben ပြောတာ နားထောင်သင့်တယ်။",
+              "es": "Entonces deberías hacerle caso a Ben.",
+              "hi": "तो तुम्हें बेन की बात माननी चाहिए।",
+              "vi": "Vậy anh nên nghe theo Ben."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − You should see a doctor. အမိန့်လား၊ အကြံကောင်းလား။",
+          "en": "Scene 1: You should see a doctor. Is it an order, or a good idea?",
+          "es": "Escena 1: You should see a doctor. ¿Es una orden o una buena idea?",
+          "hi": "दृश्य 1: You should see a doctor. यह आदेश है, या अच्छी सलाह?",
+          "vi": "Cảnh 1: You should see a doctor. Đây là mệnh lệnh, hay một ý hay?"
+        },
+        "a": {
+          "my": "[[အကြံကောင်း]]၊ အကြံပေးခြင်း။ should + ကြိယာ။ [[must]] လောက် မပြင်းပါ။",
+          "en": "A [[good idea]]: advice. should + verb. It is not as strong as [[must]].",
+          "es": "Una [[buena idea]]: un consejo. should + verbo. No es tan fuerte como [[must]].",
+          "hi": "[[अच्छी सलाह]]। should + क्रिया। यह [[must]] जितना ज़ोरदार नहीं।",
+          "vi": "Một [[ý hay]]: lời khuyên. should + động từ. Không mạnh bằng [[must]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − You should have turned it over. Lucas ကြက်သားကို လှန်ခဲ့လား။",
+          "en": "Scene 2: You should have turned it over. Did Lucas turn the chicken over?",
+          "es": "Escena 2: You should have turned it over. ¿Lucas volteó el pollo?",
+          "hi": "दृश्य 2: You should have turned it over. क्या लुकास ने चिकन पलटा?",
+          "vi": "Cảnh 2: You should have turned it over. Lucas có trở con gà không?"
+        },
+        "a": {
+          "my": "[[မလှန်ခဲ့ပါ]]။ should have + past participle = လုပ်သင့်ခဲ့သော်လည်း [[မလုပ်ခဲ့]]။ shouldn't have = လုပ်ခဲ့ပြီး၊ မှားခဲ့သည်။",
+          "en": "[[No]]. should have + past participle = it was the right thing, but he [[didn't do]] it. shouldn't have = he did it, and it was wrong.",
+          "es": "[[No]]. should have + participio = era lo correcto, pero [[no lo hizo]]. shouldn't have = lo hizo, y estuvo mal.",
+          "hi": "[[नहीं]]। should have + past participle = करना सही था, पर [[किया नहीं]]। shouldn't have = किया, और वह ग़लत था।",
+          "vi": "[[Không]]. should have + quá khứ phân từ = đó là việc nên làm, nhưng [[đã không làm]]. shouldn't have = đã làm, và việc đó sai."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − The taxi should be here by now. ဒါ အကြံပေးတာလား။",
+          "en": "Scene 3: The taxi should be here by now. Is this advice?",
+          "es": "Escena 3: The taxi should be here by now. ¿Es un consejo?",
+          "hi": "दृश्य 3: The taxi should be here by now. क्या यह सलाह है?",
+          "vi": "Cảnh 3: The taxi should be here by now. Đây có phải lời khuyên không?"
+        },
+        "a": {
+          "my": "[[မဟုတ်ပါ]]။ ဒီနေရာတွင် should = [[ဖြစ်မည်ဟု မျှော်လင့်သည်]]။ It shouldn't take this long = ဒီလောက်ကြာမည်ဟု မထင်။",
+          "en": "[[No]]. Here should = [[I expect it]]. It shouldn't take this long = I don't expect it to.",
+          "es": "[[No]]. Aquí should = [[es lo que espero]]. It shouldn't take this long = no espero que tarde tanto.",
+          "hi": "[[नहीं]]। यहाँ should = [[मुझे यही उम्मीद है]]। It shouldn't take this long = इतनी देर की उम्मीद नहीं।",
+          "vi": "[[Không]]. Ở đây should = [[tôi nghĩ sẽ như vậy]]. It shouldn't take this long = không nghĩ là lâu vậy."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − I don't think you should. Emma က 'I think you shouldn't' လို့ ပြောလား။",
+          "en": "Scene 4: I don't think you should. Does Emma say 'I think you shouldn't'?",
+          "es": "Escena 4: I don't think you should. ¿Emma dice 'I think you shouldn't'?",
+          "hi": "दृश्य 4: I don't think you should. क्या एम्मा 'I think you shouldn't' कहती है?",
+          "vi": "Cảnh 4: I don't think you should. Emma có nói 'I think you shouldn't' không?"
+        },
+        "a": {
+          "my": "[[မပြောပါ]]။ များသောအားဖြင့် I [[don't think]] ... should ဟု ပြောသည်။ ought [[to]] = should။",
+          "en": "[[No]]. We usually say I [[don't think]] ... should. And ought [[to]] = should.",
+          "es": "[[No]]. Normalmente se dice I [[don't think]] ... should. Y ought [[to]] = should.",
+          "hi": "[[नहीं]]। आम तौर पर I [[don't think]] ... should कहते हैं। और ought [[to]] = should।",
+          "vi": "[[Không]]. Người ta thường nói I [[don't think]] ... should. Và ought [[to]] = should."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "should + ကြိယာ = လုပ်သင့်သည် ('... သင့်တယ်') − You [[should take]] a day off. shouldn't = မလုပ်သင့် − You [[shouldn't work]] so hard.",
+          "I think / I don't think / Do you think နှင့် တွဲသုံးလေ့ရှိသည် − [[I think you should]] rest. [[I don't think you should]] drive tonight. [[Do you think I should]] call her?",
+          "should သည် must သို့မဟုတ် have to လောက် မပြင်းပါ − You [[should]] apologise. (a good idea) You [[must]] apologise. (you have no choice)",
+          "should = ဖြစ်မည်ဟု မျှော်လင့်သည် − The taxi [[should be]] here soon. It [[shouldn't take]] long.",
+          "should have + past participle − လုပ်သင့်ခဲ့သော်လည်း မလုပ်ခဲ့ ('... သင့်ခဲ့တာ') − You [[should have come]]. The party was great.",
+          "shouldn't have + past participle − လုပ်ခဲ့ပြီး၊ မှားခဲ့သည် − I [[shouldn't have bought]] those shoes.",
+          "ought to = should − You [[ought to see]] a doctor. ought နောက်တွင် to အမြဲပါသည်။"
+        ],
+        "en": [
+          "should + verb = it is a good idea, or the right thing to do: You [[should take]] a day off. shouldn't = it isn't a good idea: You [[shouldn't work]] so hard.",
+          "should often follows I think, I don't think and Do you think: [[I think you should]] rest. [[I don't think you should]] drive tonight. [[Do you think I should]] call her?",
+          "must and have to are stronger than should: You [[should]] apologise. (a good idea) You [[must]] apologise. (you have no choice)",
+          "should = I expect it: The taxi [[should be]] here soon. It [[shouldn't take]] long.",
+          "should have + past participle: it was the right thing, but you didn't do it: You [[should have come]]. The party was great.",
+          "shouldn't have + past participle: you did it, and it was wrong: I [[shouldn't have bought]] those shoes.",
+          "ought to = should: You [[ought to see]] a doctor. After ought, always to."
+        ],
+        "es": [
+          "should + verbo = es buena idea, o lo correcto (= deberías): You [[should take]] a day off. shouldn't = no es buena idea: You [[shouldn't work]] so hard.",
+          "Se usa mucho con I think / I don't think / Do you think: [[I think you should]] rest. [[I don't think you should]] drive tonight. [[Do you think I should]] call her?",
+          "should no es tan fuerte como must o have to: You [[should]] apologise. (a good idea) You [[must]] apologise. (you have no choice)",
+          "should = es lo que espero: The taxi [[should be]] here soon. It [[shouldn't take]] long.",
+          "should have + participio: era lo correcto, pero no lo hiciste (= debiste, deberías haber): You [[should have come]]. The party was great.",
+          "shouldn't have + participio: lo hiciste, y estuvo mal: I [[shouldn't have bought]] those shoes.",
+          "ought to = should: You [[ought to see]] a doctor. Después de ought, siempre to."
+        ],
+        "hi": [
+          "should + क्रिया = अच्छी सलाह, या सही बात ('... चाहिए'): You [[should take]] a day off. shouldn't = अच्छा विचार नहीं: You [[shouldn't work]] so hard.",
+          "अक्सर I think / I don't think / Do you think के साथ: [[I think you should]] rest. [[I don't think you should]] drive tonight. [[Do you think I should]] call her?",
+          "should उतना ज़ोरदार नहीं जितना must या have to: You [[should]] apologise. (a good idea) You [[must]] apologise. (you have no choice)",
+          "should = मुझे यही उम्मीद है: The taxi [[should be]] here soon. It [[shouldn't take]] long.",
+          "should have + past participle: करना सही था, पर किया नहीं ('... चाहिए था'): You [[should have come]]. The party was great.",
+          "shouldn't have + past participle: किया, और वह ग़लत था: I [[shouldn't have bought]] those shoes.",
+          "ought to = should: You [[ought to see]] a doctor. ought के बाद हमेशा to."
+        ],
+        "vi": [
+          "should + động từ = đó là ý hay, hoặc việc đúng nên làm ('nên'): You [[should take]] a day off. shouldn't = không nên: You [[shouldn't work]] so hard.",
+          "Thường dùng với I think / I don't think / Do you think: [[I think you should]] rest. [[I don't think you should]] drive tonight. [[Do you think I should]] call her?",
+          "should không mạnh bằng must hay have to: You [[should]] apologise. (a good idea) You [[must]] apologise. (you have no choice)",
+          "should = tôi nghĩ sẽ như vậy: The taxi [[should be]] here soon. It [[shouldn't take]] long.",
+          "should have + quá khứ phân từ: đó là việc nên làm, nhưng đã không làm ('lẽ ra nên'): You [[should have come]]. The party was great.",
+          "shouldn't have + quá khứ phân từ: đã làm, và việc đó sai: I [[shouldn't have bought]] those shoes.",
+          "ought to = should: You [[ought to see]] a doctor. Sau ought luôn có to."
+        ]
+      },
+      "tables": [
+        {
+          "title": "should · shouldn't",
+          "rows": [
+            ["You [[should take]] a day off.", "You [[shouldn't go]] to work."],
+            [
+              "I [[think]] you [[should]] rest.",
+              "I [[don't think]] you [[should]] carry that alone."
+            ],
+            ["The taxi [[should be]] here soon.", "It [[shouldn't take]] long."]
+          ]
+        },
+        {
+          "title": "Now · past",
+          "rows": [
+            [
+              "You [[should turn]] it over.",
+              "You [[should have turned]] it over."
+            ],
+            ["You [[shouldn't leave]] it.", "You [[shouldn't have left]] it."],
+            [
+              "I [[should go]] to bed early.",
+              "I [[should have gone]] to bed early."
+            ]
+          ]
+        },
+        {
+          "title": "should · must",
+          "rows": [
+            [
+              "You [[should]] wear a coat. (a good idea)",
+              "You [[must]] wear a helmet. (the rule)"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "You should to take a day off.",
+        "right": "You should [[take]] a day off.",
+        "note": {
+          "my": "should + ကြိယာ၊ to မပါ။",
+          "en": "should + verb, no to.",
+          "es": "should + verbo, sin to.",
+          "hi": "should + क्रिया, to नहीं।",
+          "vi": "should + động từ, không có to."
+        }
+      },
+      {
+        "wrong": "He shoulds stay in bed.",
+        "right": "He [[should]] stay in bed.",
+        "note": {
+          "my": "should တွင် -s မထည့်ရ။",
+          "en": "should never takes -s.",
+          "es": "should nunca lleva -s.",
+          "hi": "should में -s कभी नहीं लगता।",
+          "vi": "should không bao giờ thêm -s."
+        }
+      },
+      {
+        "wrong": "You don't should work so hard.",
+        "right": "You [[shouldn't]] work so hard.",
+        "note": {
+          "my": "အငြင်း − shouldn't၊ don't မသုံးရ။",
+          "en": "Negative: shouldn't, no don't.",
+          "es": "Negación: shouldn't, sin don't.",
+          "hi": "नकारात्मक: shouldn't, don't नहीं।",
+          "vi": "Phủ định: shouldn't, không dùng don't."
+        }
+      },
+      {
+        "wrong": "You should came to the party last night.",
+        "right": "You should [[have come]] to the party last night.",
+        "note": {
+          "my": "အတိတ် − should have + past participle။",
+          "en": "The past: should have + past participle.",
+          "es": "Pasado: should have + participio.",
+          "hi": "अतीत: should have + past participle.",
+          "vi": "Quá khứ: should have + quá khứ phân từ."
+        }
+      },
+      {
+        "wrong": "I shouldn't have buy those shoes.",
+        "right": "I shouldn't have [[bought]] those shoes.",
+        "note": {
+          "my": "have + past participle (bought)။",
+          "en": "have + past participle (bought).",
+          "es": "have + participio (bought).",
+          "hi": "have + past participle (bought).",
+          "vi": "have + quá khứ phân từ (bought)."
+        }
+      },
+      {
+        "wrong": "You ought see a doctor.",
+        "right": "You ought [[to]] see a doctor.",
+        "note": {
+          "my": "ought နောက်တွင် to ပါသည်။",
+          "en": "After ought: to.",
+          "es": "Después de ought: to.",
+          "hi": "ought के बाद to आता है।",
+          "vi": "Sau ought phải có to."
+        }
+      },
+      {
+        "wrong": "Do I should call her?",
+        "right": "[[Should I]] call her?",
+        "note": {
+          "my": "မေးခွန်း − Should I ...? do မသုံးရ။",
+          "en": "Question: Should I ...? No do.",
+          "es": "Pregunta: Should I ...? Sin do.",
+          "hi": "प्रश्न: Should I ...? do नहीं।",
+          "vi": "Câu hỏi: Should I ...? Không dùng do."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "အခု သို့မဟုတ် နောက်မှလား၊ အတိတ်လား",
+          "en": "Now or later, or the past?",
+          "es": "¿Ahora o después, o pasado?",
+          "hi": "अभी या बाद में, या अतीत?",
+          "vi": "Bây giờ hoặc sau này, hay quá khứ?"
+        },
+        "labels": ["now / later", "past"],
+        "items": [
+          {
+            "s": "You should drink more water.",
+            "answer": 0
+          },
+          {
+            "s": "You should have told me.",
+            "answer": 1
+          },
+          {
+            "s": "We shouldn't be late tomorrow.",
+            "answer": 0
+          },
+          {
+            "s": "I shouldn't have said that.",
+            "answer": 1
+          },
+          {
+            "s": "The bus should be here in a minute.",
+            "answer": 0
+          },
+          {
+            "s": "They should have arrived an hour ago.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "You keep yawning. You ___ to bed now.",
+            "options": ["should go", "should to go", "should have gone"],
+            "answer": 0
+          },
+          {
+            "s": "The film was wonderful. You ___ with us last night.",
+            "options": ["should come", "should have come", "should came"],
+            "answer": 1
+          },
+          {
+            "s": "I feel sick. I ___ three ice creams.",
+            "options": [
+              "shouldn't eat",
+              "shouldn't ate",
+              "shouldn't have eaten"
+            ],
+            "answer": 2
+          },
+          {
+            "s": "___ I should phone her?",
+            "options": ["Do you think", "Do you should", "Think you"],
+            "answer": 0
+          },
+          {
+            "s": "We'll be there soon. It's only two stops, so the journey ___ long.",
+            "options": [
+              "shouldn't to take",
+              "shouldn't take",
+              "shouldn't have taken"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "You ___ to wear a hat in this sun.",
+            "options": ["should", "must", "ought"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "should, shouldn't, should have (သို့) shouldn't have + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type should, shouldn't, should have or shouldn't have + the verb",
+          "es": "Escribe should, shouldn't, should have o shouldn't have + el verbo",
+          "hi": "should, shouldn't, should have या shouldn't have + क्रिया लिखें",
+          "vi": "Gõ should, shouldn't, should have hoặc shouldn't have + động từ"
+        },
+        "items": [
+          {
+            "s": "It's very cold. You ___ (wear) a coat.",
+            "answers": ["should wear"]
+          },
+          {
+            "s": "We missed the train. We ___ (leave) earlier.",
+            "answers": ["should have left"]
+          },
+          {
+            "s": "My head hurts. I ___ (not / stay) up so late last night.",
+            "answers": ["shouldn't have stayed", "should not have stayed"]
+          },
+          {
+            "s": "You ___ (not / drive) so fast. This road is dangerous.",
+            "answers": [
+              "shouldn't drive",
+              "should not drive",
+              "shouldn't be driving"
+            ]
+          },
+          {
+            "s": "The bread has been in the oven for an hour. It ___ (be) ready now.",
+            "answers": ["should be"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "You should to take a day off.",
+            "answers": [
+              "You should take a day off.",
+              "You ought to take a day off."
+            ]
+          },
+          {
+            "s": "You should came to the party last night.",
+            "answers": ["You should have come to the party last night."]
+          },
+          {
+            "s": "You ought see a doctor.",
+            "answers": [
+              "You ought to see a doctor.",
+              "You should see a doctor."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "you shouldn't go",
+            "options": ["you should go", "you shouldn't go"],
+            "answer": 1
+          },
+          {
+            "say": "you should have come",
+            "options": ["you should have come", "you should come"],
+            "answer": 0
+          },
+          {
+            "say": "it should be here",
+            "options": ["it should be here", "it shouldn't be here"],
+            "answer": 0
+          },
+          {
+            "say": "I shouldn't have said it",
+            "options": ["I shouldn't say it", "I shouldn't have said it"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "That cough sounds terrible. You [[should see]] a doctor.",
+      "You [[should have turned]] it over.",
+      "The taxi [[should be]] here by now.",
+      "[[I don't think you should]]."
+    ],
+    "quiz": [
+      {
+        "s": "You have a headache. You ___ some water.",
+        "options": ["should drink", "should to drink", "shoulds drink"],
+        "answer": 0
+      },
+      {
+        "s": "It's ten o'clock. The children ___ be in bed.",
+        "options": ["should to", "should", "ought"],
+        "answer": 1
+      },
+      {
+        "s": "I failed the exam yesterday. I ___ more last week.",
+        "options": ["should study", "should studied", "should have studied"],
+        "answer": 2
+      },
+      {
+        "s": "She's angry with me. I ___ that.",
+        "options": ["shouldn't say", "shouldn't have said", "shouldn't said"],
+        "answer": 1
+      },
+      {
+        "s": "I ___ you should buy it. It's too expensive.",
+        "options": ["think not", "don't think", "am not think"],
+        "answer": 1
+      },
+      {
+        "s": "I posted the letter on Monday, so it ___ tomorrow.",
+        "options": ["should arrive", "should arrived", "should to arrive"],
+        "answer": 0
+      },
+      {
+        "s": "You ___ to be more careful.",
+        "options": ["should", "shouldn't", "ought"],
+        "answer": 2
+      },
+      {
+        "s": "___ I tell him the truth?",
+        "options": ["Do I should", "Should I", "Should I to"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "That cough sounds terrible. You should see a doctor.",
+    "I should, but I'm too busy.",
+    "You shouldn't go to work today.",
+    "You're right. I should stay in bed.",
+    "Good.",
+    "With the TV on. And you should bring me soup every hour.",
+    "The chicken is black.",
+    "You should have turned it over.",
+    "I should have watched it. I was on the phone.",
+    "You shouldn't have left it for an hour.",
+    "You should have reminded me.",
+    "I tried. I called three times. Your phone was busy.",
+    "The taxi should be here by now.",
+    "It should arrive any minute. I ordered it for seven.",
+    "It's half past seven. It shouldn't take this long.",
+    "I'll check the app. Oh.",
+    "What?",
+    "It should be here at seven. Tomorrow.",
+    "Do you think I should buy a motorbike?",
+    "I don't think you should.",
+    "Ben says I ought to enjoy life more.",
+    "Then Ben should buy one.",
+    "He did. He sold it after a week.",
+    "Then you should listen to Ben.",
+    "you shouldn't go",
+    "you should have come",
+    "it should be here",
+    "I shouldn't have said it"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

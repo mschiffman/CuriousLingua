@@ -513,8 +513,8 @@
     }
    },
    {
-    "wrong": "I cook dinner now.",
-    "right": "I [[am cooking]] dinner now.",
+    "wrong": "I can't talk now. I cook dinner.",
+    "right": "I can't talk now. I [[am cooking]] dinner.",
     "note": {
      "my": "now ပါလျှင် am / is / are + -ing။",
      "en": "With now, use am / is / are + -ing.",
@@ -712,10 +712,10 @@
     "type": "fix",
     "items": [
      {
-      "s": "I cook dinner now.",
+      "s": "I can't talk now. I cook dinner.",
       "answers": [
-       "I am cooking dinner now.",
-       "I'm cooking dinner now."
+       "I can't talk now. I am cooking dinner.",
+       "I can't talk now. I'm cooking dinner."
       ]
      },
      {

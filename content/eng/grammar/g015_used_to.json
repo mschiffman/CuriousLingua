@@ -425,7 +425,7 @@
           "rows": [
             ["I [[used to have]] long hair.", "Now I have short hair."],
             ["He [[used to hate]] coffee.", "Now he drinks six cups a day."],
-            ["There [[used to be]] a bakery.", "Now there is a gym."]
+            ["There [[used to be]] two bakeries.", "Now there is a gym."]
           ]
         },
         {
@@ -464,8 +464,8 @@
         }
       },
       {
-        "wrong": "I didn't used to drink coffee.",
-        "right": "I didn't [[use to]] drink coffee.",
+        "wrong": "I didn't used to eat olives.",
+        "right": "I didn't [[use to]] eat olives.",
         "note": {
           "my": "didn't နောက်မှာ use to။",
           "en": "After didn't: use to.",
@@ -554,7 +554,7 @@
             "answer": 0
           },
           {
-            "s": "There used to be a bakery.",
+            "s": "There used to be two bakeries.",
             "answer": 1
           },
           {
@@ -585,7 +585,7 @@
             "answer": 0
           },
           {
-            "s": "She didn't ___ to drink coffee.",
+            "s": "She didn't ___ to eat olives.",
             "options": ["used", "use", "using"],
             "answer": 1
           },
@@ -643,7 +643,10 @@
         "items": [
           {
             "s": "I use to play the guitar.",
-            "answers": ["I used to play the guitar."]
+            "answers": [
+              "I used to play the guitar.",
+              "I usually play the guitar."
+            ]
           },
           {
             "s": "Did you used to live here?",
@@ -651,7 +654,11 @@
           },
           {
             "s": "She used to going to the gym.",
-            "answers": ["She used to go to the gym."]
+            "answers": [
+              "She used to go to the gym.",
+              "She is used to going to the gym.",
+              "She's used to going to the gym."
+            ]
           }
         ]
       },

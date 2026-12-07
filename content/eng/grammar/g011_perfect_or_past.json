@@ -437,7 +437,7 @@
      "Present Perfect သည် အတိတ်ကို အခုနှင့် ဆက်ပေးသည် − Somebody [[has broken]] my vase (အခု ကွဲနေသည်)။",
      "Past Simple သည် အတိတ်အကြောင်းသာ ဖြစ်သည်။ ပြီးသွားသော အချိန်နှင့် သုံးပါ − yesterday, last year, five minutes ago, in 2020။ မြန်မာလို 'ခဲ့' နှင့် ဆင်တူသည်။",
      "[[When]] ...? နှင့် [[What time]] ...? တို့ကို Past Simple နှင့် သုံးသည် − When [[did]] it happen?",
-     "မကုန်သေးသော အချိန်နှင့် Present Perfect ကို သုံးသည် − today, this week, this year။ [[Have]] you [[done]] any work today?",
+     "မကုန်သေးသော အချိန်နှင့် Present Perfect ကို သုံးသည် − this morning, this week, this month။ [[Have]] you [[done]] any work today?",
      "သတင်းကို Present Perfect ဖြင့် ပြောပြီး အသေးစိတ်ကို Past Simple ဖြင့် ဆက်ပြောသည် − I [[have seen]] it. I [[saw]] it last year။",
      "for ကို နှစ်မျိုးလုံးနှင့် သုံးနိုင်သည် − We [[lived]] there for two years (ပြီးသွားပြီ)။ We [[have lived]] here for five years (အခုထိ)။"
     ],
@@ -445,7 +445,7 @@
      "The present perfect connects the past with now: Somebody [[has broken]] my vase (it is broken now).",
      "The past simple is only about the past. Use it with a finished time: yesterday, last year, five minutes ago, in 2020.",
      "[[When]] ...? and [[What time]] ...? take the past simple: When [[did]] it happen?",
-     "A time that is not finished takes the present perfect: today, this week, this year. [[Have]] you [[done]] any work today?",
+     "A time that is not finished takes the present perfect: this morning, this week, this month. [[Have]] you [[done]] any work today?",
      "Give the news with the present perfect, then the details with the past simple: I [[have seen]] it. I [[saw]] it last year.",
      "for goes with both: We [[lived]] there for two years (finished). We [[have lived]] here for five years (until now)."
     ],
@@ -453,7 +453,7 @@
      "El present perfect une el pasado con el ahora: Somebody [[has broken]] my vase (ahora está roto).",
      "El past simple habla solo del pasado. Úsalo con un tiempo terminado: yesterday, last year, five minutes ago, in 2020. 'He visto' ≈ have seen; 'vi' ≈ saw.",
      "[[When]] ...? y [[What time]] ...? van con past simple: When [[did]] it happen?",
-     "Un tiempo que no ha terminado lleva present perfect: today, this week, this year. [[Have]] you [[done]] any work today?",
+     "Un tiempo que no ha terminado lleva present perfect: this morning, this week, this month. [[Have]] you [[done]] any work today?",
      "Da la noticia con el present perfect y los detalles con el past simple: I [[have seen]] it. I [[saw]] it last year.",
      "for va con los dos: We [[lived]] there for two years (terminado). We [[have lived]] here for five years (hasta ahora)."
     ],
@@ -461,7 +461,7 @@
      "present perfect बीते समय को अभी से जोड़ता है: Somebody [[has broken]] my vase (अभी टूटा पड़ा है)।",
      "past simple सिर्फ़ बीते समय की बात करता है। इसे बीते हुए समय के साथ लगाएँ: yesterday, last year, five minutes ago, in 2020. हिंदी में 'कल देखी है' चलता है, पर अंग्रेज़ी में yesterday के साथ have नहीं आता।",
      "[[When]] ...? और [[What time]] ...? के साथ past simple आता है: When [[did]] it happen?",
-     "जो समय अभी ख़त्म नहीं हुआ, उसके साथ present perfect: today, this week, this year. [[Have]] you [[done]] any work today?",
+     "जो समय अभी ख़त्म नहीं हुआ, उसके साथ present perfect: this morning, this week, this month. [[Have]] you [[done]] any work today?",
      "ख़बर present perfect में दें, फिर ब्योरा past simple में: I [[have seen]] it. I [[saw]] it last year.",
      "for दोनों के साथ आता है: We [[lived]] there for two years (ख़त्म)। We [[have lived]] here for five years (अब तक)।"
     ],
@@ -469,7 +469,7 @@
      "Hiện tại hoàn thành nối quá khứ với bây giờ: Somebody [[has broken]] my vase (bây giờ nó đang vỡ).",
      "Quá khứ đơn chỉ nói về quá khứ. Dùng với thời gian đã qua: yesterday, last year, five minutes ago, in 2020. Chữ 'rồi' không cho biết thì; hãy nhìn từ chỉ thời gian.",
      "[[When]] ...? và [[What time]] ...? đi với quá khứ đơn: When [[did]] it happen?",
-     "Thời gian chưa kết thúc thì dùng hiện tại hoàn thành: today, this week, this year. [[Have]] you [[done]] any work today?",
+     "Thời gian chưa kết thúc thì dùng hiện tại hoàn thành: this morning, this week, this month. [[Have]] you [[done]] any work today?",
      "Báo tin bằng hiện tại hoàn thành, rồi kể chi tiết bằng quá khứ đơn: I [[have seen]] it. I [[saw]] it last year.",
      "for đi với cả hai: We [[lived]] there for two years (đã xong). We [[have lived]] here for five years (đến bây giờ)."
     ]
@@ -631,7 +631,7 @@
       "answer": 1
      },
      {
-      "s": "I did a lot of work yesterday.",
+      "s": "I did three loads of washing yesterday.",
       "answer": 0
      },
      {
@@ -723,7 +723,8 @@
       "s": "Somebody ___ (break) my vase. Look at it!",
       "answers": [
        "has broken",
-       "'s broken"
+       "'s broken",
+       "broke"
       ]
      },
      {
@@ -736,14 +737,17 @@
       "s": "Today ___ (not / finish) yet.",
       "answers": [
        "hasn't finished",
-       "has not finished"
+       "has not finished",
+       "'s not finished"
       ]
      },
      {
       "s": "We ___ (live) here for five years. We love it.",
       "answers": [
        "have lived",
-       "'ve lived"
+       "'ve lived",
+       "have been living",
+       "'ve been living"
       ]
      }
     ]
@@ -767,7 +771,8 @@
       "s": "I have saw this movie.",
       "answers": [
        "I have seen this movie.",
-       "I've seen this movie."
+       "I've seen this movie.",
+       "I saw this movie."
       ]
      }
     ]
@@ -863,7 +868,7 @@
     "answer": 1
    },
    {
-    "s": "I ___ a lot of work yesterday.",
+    "s": "I ___ three loads of washing yesterday.",
     "options": [
      "have done",
      "did",

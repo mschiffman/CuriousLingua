@@ -474,3 +474,117 @@ Hallway by the coat rack. Lucas holding up one brown glove and looking around on
 **4. The Neighbours** (4.jpg)
 
 Kitchen, morning. Emma at the table with tired eyes and a big coffee; Lucas cheerful in his pyjamas; through the doorway, the living room TV with a football match on, the volume bars on the screen at maximum.
+
+## G26: may and might: perhaps
+Folder: img\grammar\eng\g026_may_and_might\
+
+**1. Where's Ben?** (1.jpg)
+
+Kitchen, evening. Lucas in an apron stirring a large smoking pot; the table laid for three with one empty chair; Emma looking at the clock on the wall, her phone in her hand.
+
+**2. The Phone** (2.jpg)
+
+Dark garage beside the car. Lucas bending to look under the car seat, lighting the way with the torch of the phone in his own hand; Emma in the doorway, pointing at it.
+
+**3. Sunday** (3.jpg)
+
+Living room. Lucas on the phone, looking worried; a wall calendar with Sunday circled; in a thought bubble, his mother at a railway station with three enormous suitcases.
+
+**4. The Message** (4.jpg)
+
+Split picture. Left: Emma on the sofa frowning at her phone, the screen showing five sent messages in a row. Right: Lucas's sister hiding behind a curtain, her phone glowing on the table.
+
+## G27: may and might: the future
+Folder: img\grammar\eng\g027_may_might_future\
+
+**1. The Fence** (1.jpg)
+
+Garden, bright sun. The same half-painted fence, one tin of paint with a dry brush lying on top; Lucas in a deckchair with a newspaper; Emma standing over him, holding out a second brush.
+
+**2. The Umbrella** (2.jpg)
+
+Front door, grey sky outside. Lucas in a smart new suit, one foot outside, looking up at dark clouds; Emma holding out a large umbrella.
+
+**3. The Guitar** (3.jpg)
+
+Bedroom. Emma on her knees pulling a dusty guitar with cobwebs on it from under the bed; Lucas in the doorway with the TV remote in his hand; a football match on the TV behind him.
+
+**4. The Last Bus** (4.jpg)
+
+Country bus stop at dusk, an empty road. A timetable on the post; the bus very small in the distance, driving away; Emma already walking; Lucas beside two heavy bags, pointing at them.
+
+## G28: have to and must
+Folder: img\grammar\eng\g028_have_to_and_must\
+
+**1. Monday** (1.jpg)
+
+Bedroom, night. Lucas setting an alarm clock to six; an open wardrobe with empty hangers; a pile of crumpled shirts on a chair; Emma in bed reading, not looking up.
+
+**2. The Secret** (2.jpg)
+
+Kitchen. Emma holding a party list with balloons drawn on it, a finger on her lips; Lucas nodding seriously; on his phone on the table, a message from Ben with a party-hat emoji.
+
+**3. Sunday** (3.jpg)
+
+Split picture. Bedroom: Lucas halfway out of bed, the duvet flying. Kitchen: Emma at the table with a tall pile of pancakes, calmly pouring syrup over them.
+
+**4. The Dentist** (4.jpg)
+
+Hallway. Lucas just home, one hand on his cheek; Emma with her arms folded; in a thought bubble, Lucas in a waiting room full of people holding dogs, cats and a parrot.
+
+## G29: must, mustn't, needn't
+Folder: img\grammar\eng\g029_must_mustnt_neednt\
+
+**1. Shh** (1.jpg)
+
+Ben's living room, evening, the lights low. A baby asleep in a cot; Emma with a finger on her lips; Lucas tiptoeing with one foot on the tail of a very angry cat, its fur standing up.
+
+**2. Packing** (2.jpg)
+
+Bedroom. An open suitcase on the bed, overflowing with jumpers, two winter coats and a pair of boots; Emma holding up a swimsuit and sunglasses; a wall calendar with a sun on it showing July.
+
+**3. The Shopping** (3.jpg)
+
+Kitchen. The fridge door open, full of milk bottles; Lucas holding four more bottles; Emma holding a bunch of flowers and looking past him into the hall, where a very large TV box is standing.
+
+**4. The Meeting** (4.jpg)
+
+Kitchen, morning. Lucas in a suit with dark circles under his eyes and a large coffee, the clock showing five past nine; Emma in pyjamas, fresh and smiling, stretching.
+
+## G30: should and should have
+Folder: img\grammar\eng\g030_should\
+
+**1. The Cough** (1.jpg)
+
+Bedroom. Lucas in bed with a scarf round his neck, the TV remote in one hand and an empty soup bowl held out in the other; Emma in the doorway with a thermometer, one eyebrow raised.
+
+**2. The Barbecue** (2.jpg)
+
+Garden. A smoking barbecue with one completely black chicken on it; Lucas holding his phone in one hand and tongs in the other; Emma holding up her own phone, its screen showing three missed calls.
+
+**3. The Taxi** (3.jpg)
+
+Outside the house, evening. Emma in a party dress looking at her watch; two small suitcases on the pavement; Lucas staring at his phone with his mouth open; an empty street.
+
+**4. The Motorbike** (4.jpg)
+
+Living room. Lucas on the sofa with a motorbike magazine, dreaming; in a thought bubble, Ben pushing a motorbike with a price tag hanging from the handlebar, his trousers torn at the knee; Emma reading a book.
+
+## G31: should after suggest, insist, important
+Folder: img\grammar\eng\g031_should_suggest_insist\
+
+**1. The Sofa** (1.jpg)
+
+Furniture shop. A salesman pointing with both hands at an enormous sofa; Emma holding a tape measure; Lucas sitting happily on a small sofa; in a thought bubble above Emma, a sofa standing in the rain in their garden.
+
+**2. The Music** (2.jpg)
+
+Living room, evening. A loudspeaker with sound lines; the neighbour in a dressing gown and slippers dancing on the coffee table with a glass in his hand; Lucas clapping; Emma in the doorway with her coat still on.
+
+**3. The Interview** (3.jpg)
+
+Hallway by the mirror. Lucas in a smart suit, straightening a bright tie covered in yellow ducks; Emma pointing at the tie; a clock on the wall showing half past eight.
+
+**4. The Washing** (4.jpg)
+
+Garden. Washing on the line, dark clouds above, the first drops falling; Emma at the gate with her bag and an umbrella; Lucas in a deckchair with a cup of tea, pointing at the washing without getting up.
