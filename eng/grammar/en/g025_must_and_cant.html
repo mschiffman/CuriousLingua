@@ -75,6 +75,11 @@ details p{color:var(--acc);font-weight:600}
 ul.pts{margin:6px 0;padding-left:20px} ul.pts li{margin:6px 0}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
 caption{text-align:left;font-weight:700;color:var(--acc);padding-bottom:4px;font-size:14px}
+.fig{display:block;width:100%;padding:0;margin:0 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;min-height:0;cursor:zoom-in}
+.fig img{display:block;width:100%;height:auto}
+.zoom{position:fixed;inset:0;z-index:20;background:rgba(20,22,26,.94);overflow:auto;display:flex;cursor:zoom-out;-webkit-overflow-scrolling:touch}
+.zoom img{display:block;flex:none;width:max(100%,1000px);max-width:none;height:auto;margin:auto}   /* on a phone the picture is wider than the screen: slide it sideways */
+.zoom button{position:fixed;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;line-height:1;padding:0;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 td{border:1px solid var(--line);padding:7px 9px} td:first-child{background:#faf8f3;width:46%}
 @media(max-width:500px){td .t{white-space:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}}   /* in a table on a phone a highlight may wrap, or the table runs off the screen */
 .snd{display:flex;gap:8px;flex-wrap:wrap}
@@ -123,31 +128,31 @@ const IMG = {"s1": "data:image/jpeg;base64,/9j/2wBDAAgICAgJCAkKCgkNDgwODRMREBARE
 const PAGE = {"lang": "en", "pages": {"my": "../../../eng/grammar/g025_must_and_cant.html", "en": "../../../eng/grammar/en/g025_must_and_cant.html", "es": "../../../eng/grammar/es/g025_must_and_cant.html", "hi": "../../../eng/grammar/hi/g025_must_and_cant.html", "vi": "../../../eng/grammar/vi/g025_must_and_cant.html"}};  // {lang, pages}: the chapter has one page per explanation language (tools/grammar_chapter.py). lang: this page's, null on the chapter's own page
 const LANGNAME = {my:"မြန်မာ",en:"English",es:"Español",vi:"Tiếng Việt",hi:"हिन्दी",fr:"Français"};
 const UI = {
- es:{yt:"Ver el video en YouTube",dl:"Descargar para usar sin internet",scenes:"Las escenas",play:"Reproducir",pause:"Pausa",all:"Mostrar todas las líneas",tr:"Mostrar traducción",tap:"Toca una línea para oírla otra vez.",
+ es:{zoom:"Toca la imagen para verla más grande.",close:"Cerrar",yt:"Ver el video en YouTube",dl:"Descargar para usar sin internet",scenes:"Las escenas",play:"Reproducir",pause:"Pausa",all:"Mostrar todas las líneas",tr:"Mostrar traducción",tap:"Toca una línea para oírla otra vez.",
   notice:"Observa",rule:"La regla",sounds:"Pronuncia el final",mistakes:"Errores comunes",practice:"Práctica",speak:"Habla",quiz:"Prueba",
   see:"Ver la respuesta",check:"Comprobar",ok:"¡Correcto!",no:"Todavía no. Inténtalo otra vez.",ans:"Respuesta: ",score:"Puntos",again:"Empezar de nuevo",
   choose:"Elige la forma correcta",sort:"¿Cuál es?",type:"Escribe el verbo",fix:"Corrige la oración",hear:"¿Qué oyes?",
   speakhint:"Escucha y di cada línea en voz alta. No te comas el final.",listen:"Escuchar",scene:"Escena",image:"Aquí va la imagen",
   noaudio:"Todavía no hay audio grabado. Por ahora se usa la voz del dispositivo."},
- vi:{yt:"Xem video trên YouTube",dl:"Tải về để dùng khi không có mạng",scenes:"Các cảnh",play:"Phát",pause:"Dừng",all:"Hiện tất cả các câu",tr:"Hiện bản dịch",tap:"Chạm vào một câu để nghe lại.",
+ vi:{zoom:"Chạm vào hình để xem lớn hơn.",close:"Đóng",yt:"Xem video trên YouTube",dl:"Tải về để dùng khi không có mạng",scenes:"Các cảnh",play:"Phát",pause:"Dừng",all:"Hiện tất cả các câu",tr:"Hiện bản dịch",tap:"Chạm vào một câu để nghe lại.",
   notice:"Quan sát",rule:"Quy tắc",sounds:"Đọc rõ âm cuối",mistakes:"Lỗi thường gặp",practice:"Luyện tập",speak:"Nói",quiz:"Bài kiểm tra",
   see:"Xem đáp án",check:"Kiểm tra",ok:"Đúng rồi!",no:"Chưa đúng. Hãy thử lại.",ans:"Đáp án: ",score:"Điểm",again:"Làm lại từ đầu",
   choose:"Chọn dạng đúng",sort:"Cái nào?",type:"Gõ động từ",fix:"Sửa câu cho đúng",hear:"Bạn nghe thấy gì?",
   speakhint:"Nghe rồi đọc to từng câu. Đừng bỏ âm cuối.",listen:"Nghe",scene:"Cảnh",image:"Chỗ đặt hình",
   noaudio:"Chưa có âm thanh thu sẵn. Tạm thời dùng giọng đọc của máy."},
- hi:{yt:"YouTube पर वीडियो देखें",dl:"ऑफ़लाइन इस्तेमाल के लिए डाउनलोड करें",scenes:"दृश्य",play:"चलाएँ",pause:"रोकें",all:"सभी पंक्तियाँ दिखाएँ",tr:"अनुवाद दिखाएँ",tap:"दोबारा सुनने के लिए किसी पंक्ति पर टैप करें।",
+ hi:{zoom:"चित्र को बड़ा देखने के लिए उस पर टैप करें।",close:"बंद करें",yt:"YouTube पर वीडियो देखें",dl:"ऑफ़लाइन इस्तेमाल के लिए डाउनलोड करें",scenes:"दृश्य",play:"चलाएँ",pause:"रोकें",all:"सभी पंक्तियाँ दिखाएँ",tr:"अनुवाद दिखाएँ",tap:"दोबारा सुनने के लिए किसी पंक्ति पर टैप करें।",
   notice:"ध्यान दें",rule:"नियम",sounds:"अंत की ध्वनि बोलें",mistakes:"आम गलतियाँ",practice:"अभ्यास",speak:"बोलें",quiz:"क्विज़",
   see:"उत्तर देखें",check:"जाँचें",ok:"सही!",no:"अभी नहीं। फिर कोशिश करें।",ans:"उत्तर: ",score:"अंक",again:"फिर से शुरू करें",
   choose:"सही रूप चुनें",sort:"कौन सा?",type:"क्रिया लिखें",fix:"वाक्य ठीक करें",hear:"आपने क्या सुना?",
   speakhint:"सुनें, फिर हर पंक्ति ज़ोर से बोलें। अंत की ध्वनि न छोड़ें।",listen:"सुनें",scene:"दृश्य",image:"यहाँ चित्र आएगा",
   noaudio:"रिकॉर्ड की हुई आवाज़ अभी नहीं जुड़ी है। फ़िलहाल आपके फ़ोन की आवाज़ इस्तेमाल हो रही है।"},
- en:{yt:"Watch the video on YouTube",dl:"Download for offline use",scenes:"The scenes",play:"Play",pause:"Pause",all:"Show all lines",tr:"Show translation",tap:"Tap a line to hear it again.",
+ en:{zoom:"Tap the picture to make it bigger.",close:"Close",yt:"Watch the video on YouTube",dl:"Download for offline use",scenes:"The scenes",play:"Play",pause:"Pause",all:"Show all lines",tr:"Show translation",tap:"Tap a line to hear it again.",
   notice:"Notice",rule:"The rule",sounds:"Say the ending",mistakes:"Common mistakes",practice:"Practice",speak:"Speak",quiz:"Quiz",
   see:"Show the answer",check:"Check",ok:"Correct!",no:"Not yet. Try again.",ans:"Answer: ",score:"Score",again:"Start again",
   choose:"Choose the correct form",sort:"Which one?",type:"Type the verb",fix:"Fix the sentence",hear:"What do you hear?",
   speakhint:"Listen, then say each line aloud. Do not drop the ending.",listen:"Listen",scene:"Scene",image:"Picture goes here",
   noaudio:"Recorded audio is not added yet. Your device voice is used for now."},
- my:{yt:"YouTube တွင် ဗီဒီယိုကြည့်မည်",dl:"အင်တာနက်မလိုဘဲ သုံးရန် ဒေါင်းလုဒ်လုပ်မည်",scenes:"ဇာတ်ကွက်များ",play:"ဖွင့်မည်",pause:"ရပ်မည်",all:"စာကြောင်းအားလုံး ပြမည်",tr:"ဘာသာပြန် ပြမည်",tap:"စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်သည်။",
+ my:{zoom:"ပုံကို နှိပ်ပြီး အကြီးချဲ့ကြည့်ပါ။",close:"ပိတ်မည်",yt:"YouTube တွင် ဗီဒီယိုကြည့်မည်",dl:"အင်တာနက်မလိုဘဲ သုံးရန် ဒေါင်းလုဒ်လုပ်မည်",scenes:"ဇာတ်ကွက်များ",play:"ဖွင့်မည်",pause:"ရပ်မည်",all:"စာကြောင်းအားလုံး ပြမည်",tr:"ဘာသာပြန် ပြမည်",tap:"စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်သည်။",
   notice:"သတိပြုကြည့်ပါ",rule:"စည်းမျဉ်း",sounds:"အဆုံးသံကို ထွက်ပါ",mistakes:"မှားတတ်သော အမှားများ",practice:"လေ့ကျင့်ခန်း",speak:"ပြောကြည့်ပါ",quiz:"စစ်ဆေးမေးခွန်း",
   see:"အဖြေကြည့်မည်",check:"စစ်မည်",ok:"မှန်ပါတယ်!",no:"မမှန်သေးပါ။ ထပ်ကြိုးစားပါ။",ans:"အဖြေ − ",score:"ရမှတ်",again:"အစက ပြန်လုပ်မည်",
   choose:"မှန်သောပုံစံကို ရွေးပါ",sort:"ဘယ်ဟာလဲ",type:"ကြိယာကို ရိုက်ထည့်ပါ",fix:"စာကြောင်းကို အမှန်ပြင်ပါ",hear:"ဘာကြားရသလဲ",
@@ -227,6 +232,10 @@ function scenes(root){const sec=el("section");sec.innerHTML=`<h2><span class="n"
 function notice(root){const sec=el("section",null,`<h2><span class="n">2</span><span${lc()}>${u("notice")}</span></h2>`);
   L.notice.forEach(n=>{sec.append(el("details",null,`<summary${lc()}>${mark(t(n.q))}</summary><p${lc()}>${mark(t(n.a))}</p>`))});root.append(sec)}
 function rule(root){const sec=el("section",null,`<h2><span class="n">3</span><span${lc()}>${u("rule")}</span></h2>`);
+  if(L.rule.figure&&IMG.fig){const f=L.rule.figure,b=el("button","fig",`<img alt="${esc(f.alt||"").replace(/"/g,"&quot;")}" src="${IMG.fig}">`);   // the rule's picture; a tap opens it full size
+    b.onclick=()=>{const z=el("div","zoom",`<img alt="" src="${IMG.fig}"><button aria-label="${u("close")}">&times;</button>`),shut=()=>{z.remove();document.removeEventListener("keydown",key);b.focus()},key=e=>{if(e.key=="Escape")shut()};
+      z.onclick=shut;document.addEventListener("keydown",key);document.body.append(z);z.querySelector("button").focus()};
+    sec.append(b,el("p","hint"+(LANG!="en"?" my":""),u("zoom")))}
   sec.append(el("ul","pts"+(LANG!="en"?" my":""),t(L.rule.points).map(p=>`<li>${mark(p)}</li>`).join("")));
   (L.rule.tables||[]).forEach(tb=>{sec.append(el("table",null,`<caption>${esc(tb.title)}</caption>`+tb.rows.map(r=>`<tr>${r.map(c=>`<td>${mark(c)}</td>`).join("")}</tr>`).join("")))});
   if(L.sounds){sec.append(el("h3",LANG!="en"?"my":"",u("sounds")),el("p","hint"+(LANG!="en"?" my":""),mark(t(L.sounds.intro))));

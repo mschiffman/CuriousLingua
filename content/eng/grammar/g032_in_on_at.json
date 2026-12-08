@@ -376,6 +376,10 @@
       }
     ],
     "rule": {
+      "figure": {
+        "img": "in_on_at.jpg",
+        "alt": "An upside-down triangle in three bands. IN, the wide top: big, general (in 2026, in June, in Myanmar, in Yangon). ON, the middle: smaller, specific (on Monday, on 3 June, on Park Street, on the table). AT, the point: exact (at five o'clock, at midnight, at the bus stop, at the door)."
+      },
       "points": {
         "my": [
           "တြိဂံတစ်ခုကို မြင်ကြည့်ပါ။ အပေါ်ဆုံး အကျယ်ဆုံးက [[in]] − ကြီးတာ၊ ယေဘုယျ။ အလယ်က [[on]] − ပိုတိကျတာ။ အောက်ဆုံး အချွန်က [[at]] − အတိအကျ အမှတ်။ အချိန်ရော နေရာပါ ဒီအတိုင်းပဲ။",
@@ -439,23 +443,6 @@
         ]
       },
       "tables": [
-        {
-          "title": "The triangle: big → small",
-          "rows": [
-            [
-              "[[in]] · big",
-              "in 2026 · in June · in Myanmar · in Yangon · in the kitchen"
-            ],
-            [
-              "[[on]] · smaller",
-              "on Monday · on 3 June · on Park Street · on the table"
-            ],
-            [
-              "[[at]] · a point",
-              "at five o'clock · at the door · at midnight · at the bus stop"
-            ]
-          ]
-        },
         {
           "title": "Time",
           "rows": [

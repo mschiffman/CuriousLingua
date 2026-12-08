@@ -16,6 +16,8 @@ speaker's voice ("voice": {"E": ..., "L": ...}); 3_offline.bat makes the one-fil
 
 Run it again after editing a chapter, and after an audio upload (the page carries the lesson's "aud_ext").
 Pictures are optional: img/grammar/<course>/<slug>/1.jpg ... one per scene, written into the page so the offline copy has them.
+A rule may have one picture of its own, shown above its points and opened full size by a tap:
+"rule": {"figure": {"img": "in_on_at.jpg", "alt": "..."}}, a file in img/grammar/<course>/ (README, "Grammar chapters").
 Standard library only.
 """
 import base64, html, json, os, re, sys
@@ -112,6 +114,15 @@ def one(path):
                 img[f"s{si}"] = uri(f)
                 break
 
+    scene_pics = len(img)
+    fig = (ch.get("rule") or {}).get("figure")   # the rule's own picture: img/<strand>/<course>/<img>
+    if fig and fig.get("img"):
+        f = os.path.join(ROOT, "img", strand, course, *fig["img"].split("/"))
+        if os.path.exists(f):
+            img["fig"] = uri(f)
+        else:
+            print(f"   {rel}: the rule's picture is missing: img/{strand}/{course}/{fig['img']} (the page is written without it)")
+
     code = str(doc.get("code") or "").strip()
     videos = [v for v in ([doc["video"]] if isinstance(doc.get("video"), str) else list(doc.get("video") or ())) if v]   # "video": the chapter's video on YouTube, shown as a link. "" is a placeholder: no link
     L = dict(ch, code=code, title=doc["title"], level=C["levels"].get(doc.get("level"), doc.get("level") or ""), videos=videos,
@@ -165,7 +176,7 @@ def one(path):
             made += 1
         total += len(page.encode("utf-8"))
     more = f" + {len(langs) - 1} language pages" if langs else ""
-    print(f"  {rel:<44} {total / 1024 / max(1, len(langs)):5.0f} KB  {len(clips)} clips  {len(img)}/{len(ch['scenes'])} pictures{more}" + ("" if made else "   (no change)"))
+    print(f"  {rel:<44} {total / 1024 / max(1, len(langs)):5.0f} KB  {len(clips)} clips  {scene_pics}/{len(ch['scenes'])} pictures{' + rule picture' if 'fig' in img else ''}{more}" + ("" if made else "   (no change)"))
     return True
 
 
