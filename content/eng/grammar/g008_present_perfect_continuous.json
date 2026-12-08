@@ -656,27 +656,33 @@
     "items": [
      {
       "s": "Be quiet. I ___ (work).",
-      "answer": 0
+      "answer": 0,
+      "fill": "am working"
      },
      {
       "s": "I ___ (work) since six o'clock.",
-      "answer": 1
+      "answer": 1,
+      "fill": "have been working"
      },
      {
       "s": "Listen! It ___ (rain).",
-      "answer": 0
+      "answer": 0,
+      "fill": "is raining"
      },
      {
       "s": "It ___ (rain) all day.",
-      "answer": 1
+      "answer": 1,
+      "fill": "has been raining"
      },
      {
       "s": "She ___ (wait) for an hour.",
-      "answer": 1
+      "answer": 1,
+      "fill": "has been waiting"
      },
      {
       "s": "Shh! The baby ___ (sleep).",
-      "answer": 0
+      "answer": 0,
+      "fill": "is sleeping"
      }
     ]
    },
@@ -742,11 +748,11 @@
    {
     "type": "type",
     "prompt": {
-     "my": "have / has been + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
-     "en": "Type have / has been + the verb",
-     "es": "Escribe have / has been + el verbo",
-     "hi": "have / has been + क्रिया लिखें",
-     "vi": "Gõ have / has been + động từ"
+     "my": "have / has been + ကြိယာ၏ -ing ပုံစံဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has been + the -ing form",
+     "es": "Escribe have / has been + el verbo en -ing",
+     "hi": "have / has been + क्रिया का -ing रूप लिखें",
+     "vi": "Gõ have / has been + động từ thêm -ing"
     },
     "items": [
      {

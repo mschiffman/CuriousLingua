@@ -176,26 +176,27 @@ function scenes(root){const sec=el("section");sec.innerHTML=`<h2><span class="n"
   const hasTr=L.scenes.some(s=>s.lines.some(l=>l.tr&&l.tr[LANG]));
   const chk=el("label","chk",`<input type="checkbox"><span${lc()}>${u("tr")}</span>`);
   const hasKana=L.scenes.some(s=>s.lines.some(l=>l.kana)),chkK=el("label","chk",`<input type="checkbox"><span lang="ja">かな</span>`);   // Japanese: the line in kana under the romaji, off until asked for
-  let si=0,cur=-1,tok=0,playing=false;
+  let si=0,cur=-1,tok=0,playing=false,cut=false;   // cut: Pause stopped a line part-way, so Play says that line again from its start
   function setBtn(){bPlay.innerHTML=`<span${lc()}>${playing?"❚❚ "+u("pause"):"▶ "+u("play")}</span>`}
-  function load(i){tok++;stopSound();playing=false;si=i;cur=-1;const s=L.scenes[i];
+  function load(i){tok++;stopSound();playing=false;cut=false;si=i;cur=-1;const s=L.scenes[i];
     [...tabs.children].forEach((b,j)=>b.classList.toggle("on",j==i));
     const im=IMG["s"+(i+1)];
     stage.innerHTML=im?`<img alt="" src="${im}">`:`<div class="ph"><b>${esc(s.title)}</b><span${lc()}>${u("image")}</span></div>`;
     lines.innerHTML="";s.lines.forEach((l,j)=>{const d=el("div","ln "+(ROLE[l.who]||l.who),`<span class="who">${l.who}</span>${mark(l.text)}`+(l.kana?`<span class="kana" lang="ja" hidden>${esc(l.kana)}</span>`:"")+
       (l.tr&&l.tr[LANG]?`<span class="tr my" lang="${LANG}" hidden>${esc(l.tr[LANG])}</span>`:""));
-      d.onclick=()=>{tok++;playing=false;setBtn();hi(j);say(`s${i+1}_${String(j+1).padStart(2,"0")}`,heard(l),l.who)};
+      d.onclick=()=>{tok++;playing=false;cut=false;setBtn();hi(j);say(`s${i+1}_${String(j+1).padStart(2,"0")}`,heard(l),l.who)};
       d.tabIndex=0;d.setAttribute("role","button");d.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();d.onclick()}};lines.append(d)});   // a line can be replayed from the keyboard too
     showTr();setBtn()}
   function hi(j){cur=j;[...lines.children].forEach((d,k)=>{if(k<=j)d.classList.add("show");d.classList.toggle("cur",k==j)});
     lines.children[j].scrollIntoView({block:"nearest",behavior:"smooth"})}
   function showTr(){const on=chk.querySelector("input").checked;lines.querySelectorAll(".tr").forEach(x=>x.hidden=!on);const k=chkK.querySelector("input").checked;lines.querySelectorAll(".kana").forEach(x=>x.hidden=!k)}
   async function play(){const s=L.scenes[si],my=++tok,dr=DRAWN;playing=true;setBtn();
-    for(let j=cur+1>=s.lines.length?0:cur+1;j<s.lines.length;j++){if(j==0)[...lines.children].forEach(d=>d.classList.remove("show","cur"));
+    const from=cut&&cur>=0?cur:cur+1;cut=false;
+    for(let j=from>=s.lines.length?0:from;j<s.lines.length;j++){if(j==0)[...lines.children].forEach(d=>d.classList.remove("show","cur"));
       hi(j);await say(`s${si+1}_${String(j+1).padStart(2,"0")}`,heard(s.lines[j]),s.lines[j].who);if(tok!=my||dr!=DRAWN)return;await wait(350);if(tok!=my||dr!=DRAWN)return}
     playing=false;setBtn()}
   L.scenes.forEach((s,i)=>{const b=el("button",null,`${i+1}. ${esc(s.title)}`);b.onclick=()=>load(i);tabs.append(b)});
-  bPlay.onclick=()=>{if(playing){tok++;stopSound();playing=false;setBtn()}else play()};
+  bPlay.onclick=()=>{if(playing){tok++;stopSound();playing=false;cut=true;setBtn()}else play()};
   bAll.onclick=()=>{[...lines.children].forEach(d=>d.classList.add("show"))};
   chk.querySelector("input").onchange=showTr;chkK.querySelector("input").onchange=showTr;
   row.append(bPlay,bAll);if(hasTr)row.append(chk);if(hasKana)row.append(chkK);
@@ -220,7 +221,8 @@ function pick(box,items,options,onFirst){items.forEach((q,qi)=>{const it=el("div
   if(q.say){const b=el("button",null,"▶ "+`<span${lc()}>${u("listen")}</span>`);b.onclick=()=>say("w_"+slug(q.say),q.say);s.append(b)}
   else s.innerHTML=`${qi+1}. `+esc(q.s).replace("___",'<span class="blank">&nbsp;</span>');
   (q.options||options).forEach((o,oi)=>{const b=el("button",null,esc(o));b.onclick=()=>{const good=oi==q.answer;if(!tried&&onFirst)onFirst(good);tried=true;
-    if(good){b.classList.add("good");b.setAttribute("aria-label",o+" ✓");const bl=s.querySelector(".blank");if(bl)bl.textContent=o;ops.querySelectorAll("button").forEach(x=>x.disabled=true)}
+    if(good){b.classList.add("good");b.setAttribute("aria-label",o+" ✓");const bl=s.querySelector(".blank");if(bl){bl.textContent=q.fill||o;   // "fill": what goes in the gap when the buttons are categories, not the missing words (G8, G9, G23)
+      const nx=bl.nextSibling;if(q.fill&&nx&&nx.nodeType==3)nx.textContent=nx.textContent.replace(/^ \([^)]*\)/,"")}ops.querySelectorAll("button").forEach(x=>x.disabled=true)}
     else{b.classList.add("wrong");b.setAttribute("aria-label",o+" ✗");b.disabled=true;if(onFirst){ops.querySelectorAll("button").forEach((x,k)=>{x.disabled=true;if(k==q.answer){x.classList.add("good");x.setAttribute("aria-label",x.textContent+" ✓")}})}}
     live.textContent=good?u("ok"):onFirst?u("ans")+(q.options||options)[q.answer]:u("no")};ops.append(b)});
   const live=el("div","sr");live.setAttribute("role","status");if(LANG!="en")live.lang=LANG;   // heard, not seen: the result of each answer, for a screen reader

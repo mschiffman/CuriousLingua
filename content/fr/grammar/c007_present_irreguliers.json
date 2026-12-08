@@ -362,27 +362,33 @@
         "items": [
           {
             "s": "Je ___ fatigué.",
-            "answer": 0
+            "answer": 0,
+            "fill": "suis"
           },
           {
             "s": "J'___ faim.",
-            "answer": 1
+            "answer": 1,
+            "fill": "ai"
           },
           {
             "s": "Elle ___ trente ans.",
-            "answer": 1
+            "answer": 1,
+            "fill": "a"
           },
           {
             "s": "Nous ___ en retard.",
-            "answer": 0
+            "answer": 0,
+            "fill": "sommes"
           },
           {
             "s": "Tu ___ raison.",
-            "answer": 1
+            "answer": 1,
+            "fill": "as"
           },
           {
             "s": "Ils ___ français.",
-            "answer": 0
+            "answer": 0,
+            "fill": "sont"
           }
         ]
       },

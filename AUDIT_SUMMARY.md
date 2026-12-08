@@ -1,3 +1,70 @@
+# English grammar audit · G006–G010
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+The five lessons contain **42 new findings** (22 critical, 10 major, 7 minor, 3 advisory). All **122 practice items** and **40 quiz questions** have a defensible intended answer. Several items also admit an answer the interface marks wrong. The most consequential feedback appears in G009, where a correct click produces “She have been doing (paint).”
+
+## Findings for review
+
+| Lesson | Decision for the editor |
+|---|---|
+| G006 · Present Perfect | Keep the distinction between *only* and *a moment ago*. “I have washed just the floor” is grammatical and means only the floor was washed. The correction changes its meaning. Fix 3 also rejects the grammatical formal order “Have you yet called your mother?” Document the everyday order and the US simple-past alternative. See G6-01, G6-02 and G6-08. |
+| G007 · Ever and Never | The Burmese rule glosses *ever* as တစ်ခါတလေ (“sometimes”). The dialogue itself asks the right question with ဖူး. The Spanish note labels emphatic *never have* incorrect, the Hindi note implies *gone* guarantees arrival, and the Vietnamese note rules out affirmative *ever*, including superlatives. Each has a separate proposed correction. See G7-01 and G7-03 through G7-05. |
+| G008 · Present Perfect Continuous | “I am waiting for an hour” can describe a planned wait. Supply an elapsed-time cue when the answer must be “I have been waiting”. The garden scene also gives insufficient evidence for the model answer that Emma has just stopped working. Every correct sorting answer currently inserts a grammatical formula into the sentence. See G8-01 through G8-03. |
+| G009 · Done or Been Doing? | The rule assigns *how long* to the continuous, yet the chapter itself asks “How long have you had those boots?” Quiz 7 marks *written* wrong in “He has ___ emails all morning.” Correct category choices in the sort exercise display malformed sentences as correct. See G9-01 through G9-04. |
+| G010 · How Long? For and Since | The last meeting was ten years ago, but the friendship started thirty years ago. “When did you last see him?” asks about the meeting. A ten-month interval without visits does not establish the exact last-visit date unless the speaker supplies it. Quiz 1 also admits *for breakfast* when understood as the purpose of a visit. See G10-01, G10-02 and G10-04. |
+
+Two technical findings affect all five chapters. **Pause skips the remainder of the current line** when playback resumes, both online and offline (SH-09). The public download buttons also deliver HTML with a Cloudflare analytics script. Opening each saved file offline attempts one external request. The exercises, score and audio still work with the network disabled (SH-08).
+
+## Findings by severity and language
+
+| Scope | Critical | Major | Minor | Advisory | Total |
+|---|---:|---:|---:|---:|---:|
+| New findings | 22 | 10 | 7 | 3 | 42 |
+| English | 16 | 10 | 6 | 1 | 33 |
+| Burmese | 19 | 10 | 5 | 0 | 34 |
+| Spanish | 16 | 10 | 5 | 2 | 33 |
+| Hindi | 16 | 10 | 5 | 2 | 33 |
+| Vietnamese | 17 | 10 | 6 | 0 | 33 |
+
+Each CSV row counts once in the first row. A finding appears in every language row it affects. G7-10 covers the same incomplete typing instruction in G006, G007 and G010. G9-05 covers a shared grammar explanation in G008 and G009. English target-language corrections apply to every explanation version that displays the item. Localized prose corrections are in the CSV.
+
+## Coverage
+
+| Lesson | Scene lines | Notice | Tables | Mistake entries | Practice | Speak | Quiz | Clips |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| G6 · Present Perfect | 21 | 4 | 4 | 8 | 24 | 4 | 8 | 30 |
+| G7 · Ever and Never | 22 | 4 | 3 | 9 | 24 | 4 | 8 | 29 |
+| G8 · Present Perfect Continuous | 22 | 4 | 4 | 8 | 24 | 4 | 8 | 32 |
+| G9 · Done or Been Doing? | 23 | 4 | 4 | 7 | 24 | 4 | 8 | 29 |
+| G10 · How Long? For and Since | 22 | 4 | 3 | 8 | 26 | 4 | 8 | 30 |
+
+The review covered the 110 English dialogue lines and every scene translation, all 20 Notice questions and model answers, every rule point, table cell, common-mistake entry and localized note, both pronunciation panels, all 20 Speak lines, exercise instructions, stems, distractors, accepted answers, feedback and quiz keys. English examples and table text are shared intentionally across explanation languages. The independent answers recorded in the tracker were solved from stems, options and listening transcripts before the designated keys were revealed. The review also compared the scene dialogue with each companion script and inspected all 20 illustrations against the scenes.
+
+## Tests and evidence
+
+| Check | Result |
+|---|---|
+| Source and generated files | Parsed all five source JSON files as UTF-8 with duplicate-key detection. Checked language coverage, localized mistake filters, related links, script lines, five public language pages per chapter and all five single files against the source chapter data. Inspected rendered IDs and checked local link targets with exact filename case. The scene images decoded in all 30 generated files. The expected embedded font resources were present. |
+| Language and navigation | Chromium opened each published language route, switched among all five languages, checked the rendered text, and followed the Burmese footer link after choosing Spanish. From each chapter, the Back link opened the index and its search opened the next chapter in this batch, wrapping G010 to G006. All five video links resolved and YouTube returned chapter-matching titles. |
+| Practice and scoring | Exercised every item at widths of 390 and 1280 pixels in all five explanation languages. Tried wrong options, correct answers, each accepted text variant, retries, model-answer reveals and Enter submission. Inputs included upper case, repeated spaces, curly apostrophes and final punctuation. Quiz runs covered all-wrong, mixed and perfect scores, first-answer locking and reset. Separate off-key trials reproduced the rejections documented in the CSV. |
+| Layout and scene controls | No horizontal document overflow or duplicate rendered ID appeared in the tested states. Inspected Burmese at phone width and Hindi at desktop width. Tested scene changes, dialogue reveal, translation toggles, Notice answers and playback controls. Switching language during offline playback stopped the previous scene. Pausing and resuming a line reproduced SH-09 in ten online/offline trials. |
+| Actual downloads | Clicked all five public download buttons. Each browser-saved file differed from its local counterpart by one injected script. Removing the script line for comparison gave identical bytes. With networking disabled, the complete widget suite passed against each downloaded copy and each local single file in all five languages, subject to the content and feedback defects above. No page-script exception surfaced in the downloaded-file suite. |
+| Recorded audio | Verified all 150 clip texts, numbered asset associations and speaker keys. All public MP3s returned successfully and matched the local bytes. Decoded all local and embedded recordings. The lowest aligned waveform correlation was 0.9994. Unprompted Whisper small transcribed every local clip, with no lexical differences after allowing for spelling, punctuation, capitalisation and numeral formatting. Playback advanced through the scene, listening and Speak controls, and through the pronunciation controls where present. |
+| File integrity | Re-read the reports after writing. The five source hashes matched their initial values. No lesson, template, generated output or production script was edited. |
+
+## Open verification and remaining work
+
+- A listener still needs to assess accent, pronunciation, stress, speaker identity, artefacts and teaching-quality pacing. Automated word agreement does not settle these questions. All five audio checks remain **REQUIRES VERIFICATION**.
+- Three editorial choices are explicitly **REQUIRES VERIFICATION** in the CSV. G6-06 asks whether specifying “the lock” would help the English, Hindi and Spanish clue. G10-07 concerns the nuance of *pedir prestado* in the Spanish dialogue. G10-08 concerns a conversational Hindi response. The five language reviews are complete. Independent native-speaker sign-off remains open.
+- Browser coverage was Chromium on Windows at two viewport widths. Physical devices, other browser engines and spoken screen-reader output were outside the tests. The linked videos were checked for availability and identity. Their full audiovisual content was not reviewed.
+- **40 grammar lesson files have never been audited** in this tracker: 21 numbered chapters, G011–G031, and 19 other grammar JSON files. G011 was outside this five-lesson batch.
+- The prior pilot's five source files, its 30 generated files and both recorded renderer dependencies now differ from their 7 December hashes. In accordance with the audit standard, the tracker preserves the dated pilot checks and marks the current G001–G005 checks **REQUIRES VERIFICATION**. Only hashes were compared for those chapters. The historical pilot findings below describe the older versions.
+
+The cumulative CSV contains the full issue records and proposed corrections. The tracker records the per-lesson dates, hashes, independent answers and verification status. The historical pilot is reproduced below for reference.
+
+---
+
 # English grammar pilot audit
 
 7 December 2026 · G1–G5 · English, Burmese, Spanish, Hindi and Vietnamese

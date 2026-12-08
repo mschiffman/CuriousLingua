@@ -396,11 +396,11 @@
      "vi": "Cảnh 3: thì nào đi với When? Còn với How long?"
     },
     "a": {
-     "my": "When + Past Simple − When [[did]] you see him? How long + Present Perfect − How long [[have]] you known him?",
-     "en": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
-     "es": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
-     "hi": "When + past simple: When [[did]] you see him? How long + present perfect: How long [[have]] you known him?",
-     "vi": "When + quá khứ đơn: When [[did]] you see him? How long + hiện tại hoàn thành: How long [[have]] you known him?"
+     "my": "When + Past Simple − When [[did]] you last see him? How long + Present Perfect − How long [[have]] you known him?",
+     "en": "When + past simple: When [[did]] you last see him? How long + present perfect: How long [[have]] you known him?",
+     "es": "When + past simple: When [[did]] you last see him? How long + present perfect: How long [[have]] you known him?",
+     "hi": "When + past simple: When [[did]] you last see him? How long + present perfect: How long [[have]] you known him?",
+     "vi": "When + quá khứ đơn: When [[did]] you last see him? How long + hiện tại hoàn thành: How long [[have]] you known him?"
     }
    },
    {
@@ -427,7 +427,7 @@
      "[[for]] + ကြာချိန် − for eight hours, for ten years, for a long time။",
      "[[since]] + စသည့်အချိန် ('ကတည်းက') − since breakfast, since January, since Monday, since school။",
      "know၊ have (= ပိုင်ဆိုင်)၊ be တို့ကို -ing မတွဲပါ − I [[have known]] him for thirty years. He [[has had]] my bike for ten years။",
-     "[[When]] ...? သည် စသည့်အချိန်ကို မေးပြီး Past Simple နှင့် တွဲသည် − When [[did]] you see him? Ten years ago။ [[How long]] ...? သည် အခုထိ ကြာချိန်ကို မေးသည် − How long [[have]] you two been friends?",
+     "[[When]] ...? သည် အတိတ်က အချိန်တစ်ခုကို မေးပြီး Past Simple နှင့် တွဲသည် − When [[did]] you last see him? Ten years ago။ [[How long]] ...? သည် အခုထိ ကြာချိန်ကို မေးသည် − How long [[have]] you two been friends?",
      "I [[haven't been]] there for ten months = နောက်ဆုံးအကြိမ်သည် လွန်ခဲ့သော ဆယ်လက ဖြစ်သည်။ ထို့အတူ − It [[has been]] three days [[since]] you washed the dishes။"
     ],
     "en": [
@@ -435,7 +435,7 @@
      "[[for]] + a length of time: for eight hours, for ten years, for a long time.",
      "[[since]] + the start: since breakfast, since January, since Monday, since school.",
      "know, have (= own) and be do not take -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
-     "[[When]] ...? asks for the start, with the past simple: When [[did]] you see him? Ten years ago. [[How long]] ...? asks for the time until now: How long [[have]] you two been friends?",
+     "[[When]] ...? asks for a moment in the past, with the past simple: When [[did]] you last see him? Ten years ago. [[How long]] ...? asks for the time until now: How long [[have]] you two been friends?",
      "I [[haven't been]] there for ten months = the last time was ten months ago. Also: It [[has been]] three days [[since]] you washed the dishes."
     ],
     "es": [
@@ -443,7 +443,7 @@
      "[[for]] + duración ('desde hace', 'durante'): for eight hours, for ten years, for a long time.",
      "[[since]] + el inicio ('desde'): since breakfast, since January, since Monday, since school.",
      "know, have (= tener) y be no llevan -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
-     "[[When]] ...? pregunta por el inicio, con past simple: When [[did]] you see him? Ten years ago. [[How long]] ...? pregunta por el tiempo hasta ahora: How long [[have]] you two been friends?",
+     "[[When]] ...? pregunta por un momento del pasado, con past simple: When [[did]] you last see him? Ten years ago. [[How long]] ...? pregunta por el tiempo hasta ahora: How long [[have]] you two been friends?",
      "I [[haven't been]] there for ten months = la última vez fue hace diez meses. También: It [[has been]] three days [[since]] you washed the dishes."
     ],
     "hi": [
@@ -451,7 +451,7 @@
      "[[for]] + अवधि: for eight hours, for ten years, for a long time. हिंदी का 'से' यहाँ for है।",
      "[[since]] + शुरुआत: since breakfast, since January, since Monday, since school. हिंदी का 'से' यहाँ since है।",
      "know, have (= पास होना) और be के साथ -ing नहीं लगता: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
-     "[[When]] ...? शुरुआत पूछता है, past simple के साथ: When [[did]] you see him? Ten years ago. [[How long]] ...? अब तक का समय पूछता है: How long [[have]] you two been friends?",
+     "[[When]] ...? पूछता है कि बात कब हुई, past simple के साथ: When [[did]] you last see him? Ten years ago. [[How long]] ...? अब तक का समय पूछता है: How long [[have]] you two been friends?",
      "I [[haven't been]] there for ten months = पिछली बार दस महीने पहले थी। ऐसे भी: It [[has been]] three days [[since]] you washed the dishes."
     ],
     "vi": [
@@ -459,7 +459,7 @@
      "[[for]] + khoảng thời gian: for eight hours, for ten years, for a long time.",
      "[[since]] + mốc bắt đầu ('từ'): since breakfast, since January, since Monday, since school.",
      "know, have (= có) và be không thêm -ing: I [[have known]] him for thirty years. He [[has had]] my bike for ten years.",
-     "[[When]] ...? hỏi mốc bắt đầu, dùng quá khứ đơn: When [[did]] you see him? Ten years ago. [[How long]] ...? hỏi khoảng thời gian đến bây giờ: How long [[have]] you two been friends?",
+     "[[When]] ...? hỏi một thời điểm trong quá khứ, dùng quá khứ đơn: When [[did]] you last see him? Ten years ago. [[How long]] ...? hỏi khoảng thời gian đến bây giờ: How long [[have]] you two been friends?",
      "I [[haven't been]] there for ten months = lần cuối là mười tháng trước. Cũng nói: It [[has been]] three days [[since]] you washed the dishes."
     ]
    },
@@ -709,11 +709,11 @@
    {
     "type": "type",
     "prompt": {
-     "my": "have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
-     "en": "Type have / has + the verb",
-     "es": "Escribe have / has + el verbo",
-     "hi": "have / has + क्रिया लिखें",
-     "vi": "Gõ have / has + động từ"
+     "my": "have / has + past participle ဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has + the past participle",
+     "es": "Escribe have / has + el participio",
+     "hi": "have / has + past participle लिखें",
+     "vi": "Gõ have / has + quá khứ phân từ"
     },
     "items": [
      {

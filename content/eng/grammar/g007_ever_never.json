@@ -362,7 +362,7 @@
      "vi": "Cảnh 1: ever nghĩa là gì và đứng ở đâu?"
     },
     "a": {
-     "my": "[[ever]] = ဘဝတစ်လျှောက် တစ်ခါတလေ ('ဖူး')။ မေးခွန်းတွင် ကြိယာ၏ ရှေ့၌ ထားသည်။",
+     "my": "[[ever]] = ဘဝတစ်လျှောက် တစ်ခါဖြစ်ဖြစ် ('ဖူး')။ မေးခွန်းတွင် ကြိယာ၏ ရှေ့၌ ထားသည်။",
      "en": "[[ever]] = at any time in your life. It goes before the verb, in questions.",
      "es": "[[ever]] = alguna vez en la vida. Va antes del verbo, en preguntas.",
      "hi": "[[ever]] = जीवन में कभी भी। यह प्रश्न में क्रिया से पहले आता है।",
@@ -422,7 +422,7 @@
    "points": {
     "my": [
      "မွေးကတည်းက အခုထိ ဘဝအတွေ့အကြုံအတွက် Present Perfect ကို သုံးသည်။ ဘယ်အချိန်ကဟု မပြောပါ။",
-     "[[ever]] = တစ်ခါတလေ ('ဖူး')။ မေးခွန်းတွင် သုံးသည် − Have you [[ever]] eaten snails? (ခရု စားဖူးလား)",
+     "[[ever]] = တစ်ခါဖြစ်ဖြစ် ('ဖူး')။ မေးခွန်းတွင် သုံးသည် − Have you [[ever]] eaten snails? (ခရု စားဖူးလား)",
      "[[never]] = တစ်ခါမှ မ...ဖူး။ not ထပ်မထည့်ရ − I have [[never]] eaten snails။",
      "မြန်မာလို 'ဖူး' နှင့် ဆင်တူသည်။ အကြိမ်ရေကို once, twice, three times ဖြင့် ပြောသည် − I have been there [[twice]]။",
      "[[been to]] = သွားပြီး ပြန်လာပြီ − I have [[been to]] Japan (ဂျပန် ရောက်ဖူးတယ်)။",
@@ -573,11 +573,11 @@
     "wrong": "Did you ever seen a ghost?",
     "right": "[[Have]] you ever seen a ghost?",
     "note": {
-     "my": "ever been နှင့် Did မဟုတ်ဘဲ Have ကို သုံးပါ။",
-     "en": "Use Have, not Did, with ever been.",
-     "es": "Con ever been se usa Have, no Did.",
-     "hi": "ever been के साथ Did नहीं, Have लगाएँ।",
-     "vi": "Với ever been, dùng Have, không dùng Did."
+     "my": "ever seen နှင့် Did မဟုတ်ဘဲ Have ကို သုံးပါ။",
+     "en": "Use Have, not Did, with ever seen.",
+     "es": "Con ever seen se usa Have, no Did.",
+     "hi": "ever seen के साथ Did नहीं, Have लगाएँ।",
+     "vi": "Với ever seen, dùng Have, không dùng Did."
     }
    },
    {
@@ -662,7 +662,7 @@
      "vi": "Hiện tại hoàn thành hay quá khứ đơn?"
     },
     "labels": [
-     "have / has + verb",
+     "present perfect",
      "past simple"
     ],
     "items": [
@@ -695,11 +695,11 @@
    {
     "type": "type",
     "prompt": {
-     "my": "have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
-     "en": "Type have / has + the verb",
-     "es": "Escribe have / has + el verbo",
-     "hi": "have / has + क्रिया लिखें",
-     "vi": "Gõ have / has + động từ"
+     "my": "have / has + past participle ဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type have / has + the past participle",
+     "es": "Escribe have / has + el participio",
+     "hi": "have / has + past participle लिखें",
+     "vi": "Gõ have / has + quá khứ phân từ"
     },
     "items": [
      {

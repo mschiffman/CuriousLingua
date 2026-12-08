@@ -563,27 +563,33 @@
         "items": [
           {
             "s": "My grandfather ___ speak five languages.",
-            "answer": 0
+            "answer": 0,
+            "fill": "could"
           },
           {
             "s": "The lift was broken, but we ___ carry the sofa upstairs.",
-            "answer": 1
+            "answer": 1,
+            "fill": "were able to"
           },
           {
             "s": "When I was young, I ___ run very fast.",
-            "answer": 0
+            "answer": 0,
+            "fill": "could"
           },
           {
             "s": "It was hard, but I ___ finish the marathon.",
-            "answer": 1
+            "answer": 1,
+            "fill": "was able to"
           },
           {
             "s": "She ___ play the piano very well.",
-            "answer": 0
+            "answer": 0,
+            "fill": "could"
           },
           {
             "s": "The thief ___ get away before the police came.",
-            "answer": 1
+            "answer": 1,
+            "fill": "was able to"
           }
         ]
       },

@@ -628,27 +628,33 @@
     "items": [
      {
       "s": "There is paint in her hair. She ___ (paint).",
-      "answer": 0
+      "answer": 0,
+      "fill": "has been painting"
      },
      {
       "s": "Two walls are yellow now. She ___ (paint) them.",
-      "answer": 1
+      "answer": 1,
+      "fill": "has painted"
      },
      {
       "s": "He ___ (read) twelve pages.",
-      "answer": 1
+      "answer": 1,
+      "fill": "has read"
      },
      {
       "s": "He ___ (read) for a month.",
-      "answer": 0
+      "answer": 0,
+      "fill": "has been reading"
      },
      {
       "s": "I ___ (send) three emails.",
-      "answer": 1
+      "answer": 1,
+      "fill": "have sent"
      },
      {
       "s": "I'm tired. I ___ (write) all morning.",
-      "answer": 0
+      "answer": 0,
+      "fill": "have been writing"
      }
     ]
    },
