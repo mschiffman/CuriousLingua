@@ -2070,6 +2070,36 @@
   "quiz": false
  },
  {
+  "id": "fr/grammar/c011_adjectif_accord",
+  "url": "fr/grammar/c011_adjectif_accord.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "L'adjectif : masculin, féminin, pluriel",
+  "clips": 25,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/grammar/c012_adjectif_place",
+  "url": "fr/grammar/c012_adjectif_place.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "La place de l'adjectif : avant ou après le nom",
+  "clips": 28,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/pronunciation/shadow_greetings",
   "url": "fr/pronunciation/shadow_greetings.html",
   "course": "fr",

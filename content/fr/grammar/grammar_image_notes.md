@@ -189,3 +189,41 @@ Inside a bakery. Lucas at the counter, phone at his ear, a paper bag of croissan
 **4. Chez nous** (4.jpg)
 
 Living room. Lucas lying on the sofa hugging a cushion, suddenly sitting half up, alarmed; Emma standing with her phone, the screen showing 'Maman', her thumb about to press call; a wall calendar with Sunday circled.
+
+## C11: L'adjectif : masculin, féminin, pluriel
+Folder: img\grammar\fr\c011_adjectif_accord\
+
+**1. L'horoscope** (1.jpg)
+
+Sofa, evening. Lucas lying full length on the sofa reading a magazine open at the horoscope page, a lion drawn at the top of the page; Emma in running clothes and trainers, a towel round her neck, a water bottle in her hand, looking down at him.
+
+**2. La lessive** (2.jpg)
+
+Laundry corner. Emma holding up a shirt that is clearly pink, a basket of pink shirts at her feet; Lucas beside the open washing machine, proudly holding a pair of bright red socks; his own T-shirt is pink too.
+
+**3. Les coussins** (3.jpg)
+
+Living room with light green walls. Lucas arriving with shopping bags, pulling out bright orange cushions; a pair of brown curtains over his shoulder; Emma on the sofa, looking from the cushions to the walls and back.
+
+**4. Prêts ?** (4.jpg)
+
+Hallway by the front door. Emma dressed to go out, coat on, bag on her shoulder, hand on the door handle; Lucas beside her in striped pyjamas and slippers, car keys in his hand, perfectly calm; a wall clock showing eight.
+
+## C12: La place de l'adjectif : avant ou après le nom
+Folder: img\grammar\fr\c012_adjectif_place\
+
+**1. Une petite surprise** (1.jpg)
+
+Living room. An enormous black television, still half in its cardboard box, taking up the whole wall and hiding part of the window; Lucas beside it with his arms spread like a presenter; Emma in the doorway, shopping bag in hand, staring.
+
+**2. Un vieil ami** (2.jpg)
+
+Sofa. Emma holding an old printed photo of two young men in front of a building, one of them a younger Lucas; Lucas beside her, arms crossed, looking at an empty hook on the wall above a toolbox where a drill should hang.
+
+**3. Neuf ou nouveau ?** (3.jpg)
+
+In front of the house. Lucas, a grown man, proudly holding a very small pink child's bicycle with a little white basket and streamers on the handlebars; Emma on the doorstep, one hand over her mouth.
+
+**4. La semaine prochaine** (4.jpg)
+
+Garage door wide open on a mountain of boxes, old skis, a broken chair and a deflated paddling pool; Emma pointing at it; Lucas with a coffee cup, looking at a wall calendar where the same note, 'garage', is crossed out week after week.

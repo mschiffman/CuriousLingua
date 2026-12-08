@@ -1,3 +1,62 @@
+# English grammar audit · G011–G015
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+**36 distinct findings affect these five lessons.** The CSV adds 35 issue IDs and extends the previously recorded offline analytics finding, SH-08. The critical count includes one potential audio discrepancy awaiting a listener. All 120 practice items and all 40 quiz questions have defensible intended answers. Several prompts also permit an answer the interface rejects.
+
+## Findings for the editor
+
+| Chapter | Priority finding |
+|---|---|
+| G011 · Present Perfect or Past Simple? | Quiz 2 gives zero for *did break* in “Look! Somebody ___ my vase.” The emphatic past is valid when the speaker has just found evidence. The Vietnamese explanation also says the vase is *đang vỡ* (in the process of breaking), although the scene shows the broken vase afterwards. See G11-01 and G11-04. |
+| G012 · Past Perfect | The Burmese Notice question drops “When we got to the airport,” although the model answer depends on the time of arrival. The Hindi mistakes panel crosses out a past perfect with *yesterday* even though a later past reference point can make it appropriate. See G12-05 and G12-01. |
+| G013 · Past Perfect Continuous | The illustration suggests the rain stopped, but “It had been raining” does not establish that. For clip 16, the script says *I had been talking*. Two transcription models returned *have* and a third returned *had*. A listener should check the auxiliary before any recording change. See G13-01 and G13-05. |
+| G014 · have and have got | “Have you a ladder?” is marked wrong and the typing exercise rejects “I haven't any aspirin.” Both have a place in British English. The two more common question forms already taught can remain the main models. See G14-01. |
+| G015 · used to | The quiz treats *did you used to* as unconditionally wrong. Specify exam spelling to make *did you use to* the unique answer. The rule also excludes durations and counts too broadly, even though Lucas says he used to go three times a week. See G15-01 and G15-02. [Cambridge English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/used-to) |
+
+Correct feedback in G012 and G014 inserts an extra space inside contractions. Learners see “I 'd seen it” and “We 've got a bucket” alongside a correct result. SH-10 includes all affected items. G012–G015 also retain the editorial note “No video line yet” despite working video links.
+
+## Findings by severity and language
+
+| Affected | Critical | Major | Minor | Advisory | Total |
+|---|---:|---:|---:|---:|---:|
+| Distinct findings | 19 | 8 | 8 | 1 | 36 |
+| English | 13 | 6 | 7 | 0 | 26 |
+| Burmese | 14 | 7 | 7 | 1 | 29 |
+| Spanish | 13 | 6 | 6 | 0 | 25 |
+| Hindi | 16 | 7 | 6 | 0 | 29 |
+| Vietnamese | 15 | 6 | 6 | 1 | 28 |
+
+The first row counts each issue once. Language rows overlap because learners in several languages see the same English exercise. The CSV gives the original wording, location, affected files, language-specific proposals, severity, confidence, evidence and verification status.
+
+## Coverage
+
+| Lesson | Scene lines | Notice | Tables | Mistakes | Practice | Speak | Quiz | Clips |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| G11 · Present Perfect or Past Simple? | 23 | 4 | 3 | 7 | 24 | 4 | 8 | 30 |
+| G12 · Past Perfect | 24 | 4 | 3 | 7 | 24 | 4 | 8 | 32 |
+| G13 · Past Perfect Continuous | 24 | 4 | 3 | 8 | 24 | 4 | 8 | 32 |
+| G14 · have and have got | 23 | 4 | 3 | 9 | 24 | 4 | 8 | 31 |
+| G15 · used to | 24 | 4 | 3 | 9 | 24 | 4 | 8 | 31 |
+
+Reviewed every scene line and translation, Notice question and model answer, rule point, table, common-mistake entry and language-specific note. The review included all practice instructions, choices, accepted text forms, listening contrasts, Speak lines and quiz keys. Independent solutions were recorded from prompts, options and listening transcripts before the supplied answers were opened. The tracker retains the responses in exercise order.
+
+## Technical and functional evidence
+
+- **Pages and resources.** Checked five source JSON files for valid UTF-8 and duplicate keys, localized fields, companion dialogue scripts, related links, generated page IDs, case-sensitive local targets, embedded images and font resources. The 25 public language pages and five public single files carried matching chapter content. All five short links and video links responded. YouTube returned titles matching the chapters. All 20 scene illustrations were inspected against their scenes.
+- **Controls and scoring.** Tested the five language settings on the public pages and offline files in Chromium at 390- and 1280-pixel widths. Checked scene selection and reveal, translation toggles, Notice answers, available audio controls, every practice item, wrong attempts and retries, typed variants, Enter submission, case, whitespace, apostrophes and final punctuation. Quiz trials covered wrong, mixed and perfect scores, first-answer locking and reset. Targeted submissions reproduced the rejections in G11-01, G11-06, G12-04, G13-04, G14-01, G14-05 and G15-01. No horizontal document overflow or duplicate ID appeared. The visual check included a Burmese phone view and Hindi desktop view.
+- **Navigation.** The language selector and Burmese footer link worked. The Back link, index search and next chapter opened for each lesson, including G015 back to G011. Chromium reported an aborted view transition during live navigation. The expected destination opened in each run.
+- **Downloads and pause.** Saved all five chapters using their public download buttons and exercised the downloaded copies with network access disabled. Each attempted an external Cloudflare analytics request (SH-08). Rendering, language selection, embedded playback and scoring still worked. An initial live pause test skipped to the next line in G011–G014, and the first G011 download retained that behaviour. On the final retest all 25 public language pages, all five local files and all five fresh public downloads restarted the interrupted line. The fresh downloads matched the local files after removing the injected analytics script. The earlier G011 download behaved differently from its replacement. The batch counts therefore exclude the earlier pause defect.
+- **Audio.** All 156 remote MP3s matched their local bytes. Checked clip numbers, text and speaker assignments and decoded the local and embedded recordings. Minimum aligned waveform correlation was 0.9996. Whisper small transcribed all 156 clips. Medium and large-v3 also checked G013 clip 16 and G015 clip 21. Both larger models recovered *Now* in G015 where the smaller model wrote *Know*. Differences in number formatting, punctuation, UK/US spelling and the acoustically indistinguishable *didn't use(d) to* spelling were not counted as recording faults.
+
+## Open verification and remaining work
+
+Human listening for pronunciation, voice identity, noise and pacing remains open for all five chapters. G13-05 specifically requires a decision on *had* versus *have*. G13-06 asks whether the sister is older or younger before harmonising Burmese and Vietnamese. G15-05 asks a Burmese editor to confirm Lucas's form of address. No independent native-speaker sign-off was available. Browser testing used Chromium on Windows and two viewport sizes. Physical devices, other engines, spoken screen-reader output and end-to-end video playback were outside the tests.
+
+All five source hashes matched their pre-review values. Changes in this batch were confined to the audit reports and tracker. **35 grammar files remain unstarted**: 16 numbered chapters (G016–G031) and 19 other grammar files. G001–G005 retain earlier re-verification flags. Hash checks flagged the following previously reviewed G006–G010 lessons for re-verification of affected checks: G6, G7, G8, G9, G10. The older summaries below describe their dated snapshots.
+
+---
+
 # English grammar audit · G006–G010
 
 8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese

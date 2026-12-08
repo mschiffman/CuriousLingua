@@ -18,7 +18,7 @@
   "topic": "Grammar chapters",
   "type": "game",
   "order": 15,
-  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
   "intro": "Lucas used to have long hair, a guitar and a gym habit. Now he has a sofa and six cups of coffee a day. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "eng/grammar/g015_used_to/",
   "aud_ext": "mp3?v=2612010730",
@@ -293,7 +293,7 @@
             "who": "Lucas",
             "text": "You [[used to make]] tea. Then you bought the coffee machine.",
             "tr": {
-              "my": "ရှင် အရင်က လက်ဖက်ရည် ဖျော်ခဲ့တာ။ ပြီးတော့ ကော်ဖီစက် ဝယ်လိုက်တာလေ။",
+              "my": "မင်း အရင်က လက်ဖက်ရည် ဖျော်ခဲ့တာ။ ပြီးတော့ ကော်ဖီစက် ဝယ်လိုက်တာလေ။",
               "es": "Tú antes hacías té. Luego compraste la cafetera.",
               "hi": "तुम पहले चाय बनाया करती थीं। फिर तुमने कॉफ़ी मशीन ख़रीद ली।",
               "vi": "Hồi đó em pha trà. Rồi em mua cái máy pha cà phê."
@@ -376,7 +376,7 @@
           "လူတိုင်းအတွက် ပုံစံတူသည် − I / she / they [[used to]] play။",
           "မေးခွန်း − [[Did]] you [[use to]] ...? အငြင်း − I [[didn't use to]] ... (did နောက်မှာ d မပါ)။",
           "ပစ္စုပ္ပန်ပုံစံ မရှိပါ။ အခုအတွက် Present Simple ကို သုံးပါ − I [[usually go]] on Sundays။",
-          "တစ်ကြိမ်တည်း ဖြစ်ခဲ့တာ၊ ဘယ်လောက်ကြာကြာ၊ ဘယ်နှစ်ကြိမ် ဆိုလျှင် Past Simple − I [[lived]] there for two years. I [[went]] twice။"
+          "တစ်ကြိမ်တည်း ဖြစ်ခဲ့တာ၊ ဘယ်လောက်ကြာကြာ၊ စုစုပေါင်း ဘယ်နှစ်ကြိမ် ဆိုလျှင် Past Simple − I [[lived]] there for two years. I [[went]] twice။"
         ],
         "en": [
           "used to + verb: something happened regularly in the past, but not now: I [[used to go]] to the gym.",
@@ -384,7 +384,7 @@
           "It is the same for every person: I / she / they [[used to]] play.",
           "Question: [[Did]] you [[use to]] ...? Negative: I [[didn't use to]] ... (no d after did).",
           "There is no present form. For now, use the present simple: I [[usually go]] on Sundays.",
-          "For one finished event, or with how long and how many times, use the past simple: I [[lived]] there for two years. I [[went]] twice."
+          "For one finished event, or with how long and how many times in total, use the past simple: I [[lived]] there for two years. I [[went]] twice."
         ],
         "es": [
           "used to + verbo: algo pasaba con regularidad en el pasado, pero ya no: I [[used to go]] to the gym. Es como 'iba' o 'solía ir'.",
@@ -392,7 +392,7 @@
           "Es igual para todas las personas: I / she / they [[used to]] play.",
           "Pregunta: [[Did]] you [[use to]] ...? Negativo: I [[didn't use to]] ... (sin d después de did).",
           "No hay forma de presente. Para ahora, present simple: I [[usually go]] on Sundays ('suelo ir').",
-          "Para un hecho terminado, o con cuánto tiempo y cuántas veces, past simple: I [[lived]] there for two years. I [[went]] twice."
+          "Para un hecho terminado, o con cuánto tiempo y cuántas veces en total, past simple: I [[lived]] there for two years. I [[went]] twice."
         ],
         "hi": [
           "used to + क्रिया: बीते समय में कोई बात बार-बार होती थी, पर अब नहीं: I [[used to go]] to the gym. हिंदी का 'जाया करता था'।",
@@ -400,7 +400,7 @@
           "सबके लिए एक ही रूप: I / she / they [[used to]] play.",
           "सवाल: [[Did]] you [[use to]] ...? नकारात्मक: I [[didn't use to]] ... (did के बाद d नहीं)।",
           "इसका वर्तमान रूप नहीं होता। अभी के लिए present simple: I [[usually go]] on Sundays.",
-          "एक बार हुई बात के लिए, या कितनी देर और कितनी बार के साथ, past simple: I [[lived]] there for two years. I [[went]] twice."
+          "एक बार हुई बात के लिए, या कितनी देर और कुल कितनी बार के साथ, past simple: I [[lived]] there for two years. I [[went]] twice."
         ],
         "vi": [
           "used to + động từ: việc từng xảy ra đều đặn trong quá khứ, nhưng bây giờ thì không: I [[used to go]] to the gym. Giống 'hồi trước hay ...', 'đã từng ...'.",
@@ -408,7 +408,7 @@
           "Giống nhau cho mọi ngôi: I / she / they [[used to]] play.",
           "Câu hỏi: [[Did]] you [[use to]] ...? Phủ định: I [[didn't use to]] ... (sau did không có d).",
           "Không có dạng hiện tại. Với hiện tại dùng hiện tại đơn: I [[usually go]] on Sundays.",
-          "Với một việc đã xong, hoặc khi nói bao lâu và mấy lần, dùng quá khứ đơn: I [[lived]] there for two years. I [[went]] twice."
+          "Với một việc đã xong, hoặc khi nói bao lâu và tổng cộng mấy lần, dùng quá khứ đơn: I [[lived]] there for two years. I [[went]] twice."
         ]
       },
       "tables": [
@@ -433,7 +433,7 @@
           "rows": [
             ["a past habit or situation", "I [[used to go]] every week."],
             [
-              "one time · how long · how many times",
+              "one time · how long · how many times in total",
               "I [[went]] yesterday. I [[lived]] there for two years."
             ]
           ]

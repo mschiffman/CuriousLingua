@@ -19,7 +19,7 @@
   "topic": "Grammar chapters",
   "type": "game",
   "order": 12,
-  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
   "intro": "When Lucas arrived, the party had finished, somebody had eaten the cake, and the plane had already left. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "eng/grammar/g012_past_perfect/",
   "aud_ext": "mp3?v=2612010729",
@@ -338,7 +338,7 @@
       },
       {
         "q": {
-          "my": "ဇာတ်ကွက် ၃ − the plane left နှင့် the plane had left ဘာကွာသလဲ။",
+          "my": "ဇာတ်ကွက် ၃ − When we got to the airport, the plane left / had left။ ဘာကွာသလဲ။",
           "en": "Scene 3: When we got to the airport, the plane left / had left. What is the difference?",
           "es": "Escena 3: When we got to the airport, the plane left / had left. ¿Cuál es la diferencia?",
           "hi": "दृश्य 3: When we got to the airport, the plane left / had left. फ़र्क़ क्या है?",
@@ -589,11 +589,11 @@
       {
         "type": "type",
         "prompt": {
-          "my": "had + ကြိယာ ကို ရိုက်ပါ",
-          "en": "Type had + the verb",
-          "es": "Escribe had + el verbo",
-          "hi": "had + क्रिया लिखें",
-          "vi": "Gõ had + động từ"
+          "my": "had + past participle ကို ရိုက်ပါ",
+          "en": "Type had + the past participle",
+          "es": "Escribe had + el participio",
+          "hi": "had + past participle लिखें",
+          "vi": "Gõ had + quá khứ phân từ"
         },
         "items": [
           {

@@ -1,0 +1,637 @@
+{
+  "code": "C11",
+  "video": "https://youtube.com/shorts/oqq5oGkh480",
+  "title": "L'adjectif : masculin, féminin, pluriel",
+  "subtitle": "Petit, petite, petits, petites: how an adjective follows the person or thing it describes, and when you can hear it",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 11,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Emma is a Leo too, so she is generous, brave and, living with Lucas, very patient. White shirts come out of the wash pink, orange cushions meet light green walls, and Lucas is ready to go out, in his head. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c011_adjectif_accord/",
+  "aud_ext": "mp3?v=2612080710",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c012_adjectif_place",
+    "fr/grammar/c007_present_irreguliers"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Petit, petite, petits, petites: how an adjective follows the person or thing it describes, and when you can hear it"
+    },
+    "scenes": [
+      {
+        "title": "L'horoscope",
+        "image_note": "Sofa, evening. Lucas lying full length on the sofa reading a magazine open at the horoscope page, a lion drawn at the top of the page; Emma in running clothes and trainers, a towel round her neck, a water bottle in her hand, looking down at him.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Écoute mon horoscope : « Le Lion est [[généreux]], [[courageux]] et [[patient]]. »",
+            "tr": {
+              "en": "Listen to my horoscope: 'Leo is generous, brave and patient.'"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Je suis Lion aussi. Donc je suis [[généreuse]], [[courageuse]]…",
+            "tr": {
+              "en": "I'm a Leo too. So I'm generous, brave…"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et [[patiente]] ?",
+            "tr": {
+              "en": "And patient?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Très [[patiente]]. Je vis avec toi.",
+            "tr": {
+              "en": "Very patient. I live with you."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il dit aussi que le Lion est [[sportif]].",
+            "tr": {
+              "en": "It also says that Leo is sporty."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Moi, je suis [[sportive]]. Toi, tu es Lion ascendant canapé.",
+            "tr": {
+              "en": "I'm sporty. You're a Leo with sofa rising."
+            }
+          }
+        ]
+      },
+      {
+        "title": "La lessive",
+        "image_note": "Laundry corner. Emma holding up a shirt that is clearly pink, a basket of pink shirts at her feet; Lucas beside the open washing machine, proudly holding a pair of bright red socks; his own T-shirt is pink too.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas, mes chemises sont [[roses]].",
+            "tr": {
+              "en": "Lucas, my shirts are pink."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Elles sont [[jolies]], non ?",
+            "tr": {
+              "en": "They're pretty, aren't they?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ce matin, elles étaient [[blanches]].",
+            "tr": {
+              "en": "This morning, they were white."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Mes chaussettes [[rouges]] sont très [[propres]], regarde.",
+            "tr": {
+              "en": "My red socks are very clean, look."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tes chaussettes [[rouges]], avec mes chemises [[blanches]] ?",
+            "tr": {
+              "en": "Your red socks, with my white shirts?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Mes tee-shirts sont [[roses]] aussi. On est [[assortis]].",
+            "tr": {
+              "en": "My T-shirts are pink too. We match."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Les coussins",
+        "image_note": "Living room with light green walls. Lucas arriving with shopping bags, pulling out bright orange cushions; a pair of brown curtains over his shoulder; Emma on the sofa, looking from the cushions to the walls and back.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "J'ai acheté des coussins [[orange]] et des rideaux [[marron]].",
+            "tr": {
+              "en": "I bought orange cushions and brown curtains."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Orange]] et [[marron]]. Avec nos murs [[vert clair]].",
+            "tr": {
+              "en": "Orange and brown. With our light green walls."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Les couleurs sont [[originales]], non ?",
+            "tr": {
+              "en": "The colours are original, aren't they?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tes goûts sont [[originaux]].",
+            "tr": {
+              "en": "Your taste is original."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Merci.",
+            "tr": {
+              "en": "Thank you."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "C'était pas un compliment.",
+            "tr": {
+              "en": "That wasn't a compliment."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Prêts ?",
+        "image_note": "Hallway by the front door. Emma dressed to go out, coat on, bag on her shoulder, hand on the door handle; Lucas beside her in striped pyjamas and slippers, car keys in his hand, perfectly calm; a wall clock showing eight.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Tu es [[prête]] ? Il est huit heures.",
+            "tr": {
+              "en": "Are you ready? It's eight o'clock."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Je suis [[prête]] depuis une heure. Et toi, tu es [[prêt]] ?",
+            "tr": {
+              "en": "I've been ready for an hour. And you, are you ready?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. On est [[prêts]] tous les deux.",
+            "tr": {
+              "en": "Yes. We're both ready."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu es en pyjama.",
+            "tr": {
+              "en": "You're in pyjamas."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je suis [[prêt]] dans ma tête.",
+            "tr": {
+              "en": "I'm ready in my head."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Alors ta tête vient avec moi. Le pyjama reste ici.",
+            "tr": {
+              "en": "Then your head comes with me. The pyjamas stay here."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Lucas says généreux, patient, sportif. Emma says généreuse, patiente, sportive. What changes, and can you hear it?"
+        },
+        "a": {
+          "en": "The feminine is usually the masculine + e: patient → [[patiente]]. That e wakes up the silent t: you hear it. Some endings change completely: -eux → [[-euse]], -if → [[-ive]]."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: mes chemises sont roses, blanches; mes chaussettes rouges. Why the s?"
+        },
+        "a": {
+          "en": "The noun is plural, so the adjective is too: add [[-s]] (you don't hear it). For blanches there are two steps: blanc → blanche (feminine) → [[blanches]] (plural)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: des coussins orange, des rideaux marron, des murs vert clair. No s. Why? And why originales, then originaux?"
+        },
+        "a": {
+          "en": "A colour that is also the name of a thing (an orange, a chestnut) never changes, and neither does a colour in two words ([[vert clair]]). Adjectives in -al make their masculine plural in [[-aux]]: originaux. The feminine is regular: originales."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Tu es prête. / Tu es prêt. / On est prêts. Same verb, three spellings. Why?"
+        },
+        "a": {
+          "en": "With je and tu, the adjective follows the person: [[prête]] for Emma, [[prêt]] for Lucas. When on means 'we', the verb stays singular (est) but the adjective is plural: on est [[prêts]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "An adjective takes the gender and number of what it describes: un pull [[vert]], une robe [[verte]], des pulls [[verts]], des robes [[vertes]].",
+          "Feminine: usually the masculine + [[e]]: petit → petit[[e]], bleu → bleu[[e]], fatigué → fatigué[[e]]. If it already ends in -e, nothing changes: Lucas est [[calme]], Emma est [[calme]].",
+          "Listen for it: a final d, s or t is silent in the masculine and heard in the feminine. Petit → peti[[te]], grand → gran[[de]], français → françai[[se]]. Often that is the only difference you hear.",
+          "Some adjectives double the last consonant: parisien → parisien[[ne]], bon → bon[[ne]], naturel → naturel[[le]].",
+          "Some change the whole ending: actif → acti[[ve]], heureux → heureu[[se]], travailleur → travailleu[[se]], créateur → créa[[trice]], léger → lég[[ère]], inquiet → inqui[[ète]].",
+          "A few have a feminine of their own, to learn by heart: beau → [[belle]], vieux → [[vieille]], blanc → [[blanche]], long → [[longue]], fou → [[folle]]. The list is in the table below.",
+          "Plural: add [[-s]], which is silent. If the adjective already ends in -s or -x, nothing changes: un pull [[gris]], des pulls [[gris]]; il est [[heureux]], ils sont [[heureux]].",
+          "-eau → [[-eaux]] and -al → [[-aux]]: nouveau → nouv[[eaux]], normal → norm[[aux]]. Four keep a plain s: banals, fatals, finals, navals. The feminine plural is always regular: normale → normale[[s]].",
+          "One man in the group is enough for the masculine plural: Emma et Lucas sont [[contents]]. Emma, sa mère, ses sœurs et Lucas sont [[contents]].",
+          "Colours agree like any adjective: une jupe [[noire]], des yeux [[bleus]]. Two kinds never change: a colour that is also a thing (orange, marron, noisette, olive) and a colour in two words (bleu marine, vert clair, gris foncé). But rose, mauve, violet and châtain do agree: des chemises [[roses]].",
+          "Je and tu: the adjective follows the person speaking or spoken to. Vous for one person (polite) is singular: Vous êtes [[contente]], madame ? Vous for several people is plural: Vous êtes [[contents]], les enfants ?",
+          "On = nous, in everyday speech: the verb is singular, the adjective plural. Marc et moi, on est [[fatigués]]. Ma sœur et moi, on est [[fatiguées]]. On = people in general: masculine singular. Quand on est [[amoureux]], on est [[patient]].",
+          "In everyday speech the ne of ne ... pas is dropped: C'était [[pas]] un compliment. In writing and in formal situations, keep it: Ce [[n']]était [[pas]] un compliment."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Masculine → feminine",
+          "rows": [
+            ["+ [[e]]", "petit → petite · bleu → bleue · fatigué → fatiguée"],
+            ["-e: no change", "calme → calme · jeune → jeune"],
+            ["-en → [[-enne]]", "parisien → parisienne"],
+            ["-on → [[-onne]]", "bon → bonne · breton → bretonne"],
+            ["-el → [[-elle]]", "naturel → naturelle"],
+            ["-f → [[-ve]]", "actif → active · neuf → neuve"],
+            ["-eux → [[-euse]]", "heureux → heureuse · courageux → courageuse"],
+            ["-eur → [[-euse]]", "travailleur → travailleuse"],
+            ["-teur → [[-trice]]", "créateur → créatrice"],
+            ["-er → [[-ère]]", "léger → légère · cher → chère"],
+            ["-et → [[-ète]]", "inquiet → inquiète · complet → complète"]
+          ]
+        },
+        {
+          "title": "To learn by heart",
+          "rows": [
+            [
+              "beau · nouveau · vieux",
+              "[[belle]] · [[nouvelle]] · [[vieille]]"
+            ],
+            ["gentil · gros · bas", "[[gentille]] · [[grosse]] · [[basse]]"],
+            ["blanc · frais · sec", "[[blanche]] · [[fraîche]] · [[sèche]]"],
+            [
+              "doux · faux · roux · jaloux",
+              "[[douce]] · [[fausse]] · [[rousse]] · [[jalouse]]"
+            ],
+            ["long · fou", "[[longue]] · [[folle]]"],
+            ["public · grec", "[[publique]] · [[grecque]]"]
+          ]
+        },
+        {
+          "title": "Singular → plural",
+          "rows": [
+            ["+ [[s]]", "petit → petits · petite → petites"],
+            ["-s, -x: no change", "gris → gris · heureux → heureux"],
+            ["-eau → [[-eaux]]", "beau → beaux · nouveau → nouveaux"],
+            ["-al → [[-aux]]", "normal → normaux · génial → géniaux"],
+            ["but", "banals · fatals · finals · navals"],
+            ["feminine: always + s", "normale → normales · belle → belles"]
+          ]
+        },
+        {
+          "title": "Colours",
+          "rows": [
+            [
+              "they agree",
+              "une jupe [[noire]] · des yeux [[bleus]] · des chemises [[roses]]"
+            ],
+            [
+              "also a thing: no change",
+              "des coussins [[orange]] · des yeux [[marron]] · des yeux [[noisette]]"
+            ],
+            [
+              "two words: no change",
+              "une veste [[bleu marine]] · des murs [[vert clair]]"
+            ]
+          ]
+        },
+        {
+          "title": "Who is it?",
+          "rows": [
+            [
+              "je · tu",
+              "Je suis content. (Lucas) · Je suis content[[e]]. (Emma)"
+            ],
+            [
+              "vous, one person",
+              "Vous êtes content, monsieur ? · Vous êtes content[[e]], madame ?"
+            ],
+            [
+              "vous, several",
+              "Vous êtes content[[s]] ? · Vous êtes content[[es]] ?"
+            ],
+            ["on = nous", "On est content[[s]]. · On est content[[es]]."],
+            ["on = people", "Quand on est amoureux, on est patient."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Emma est patient.",
+        "right": "Emma est [[patiente]].",
+        "note": {
+          "en": "Feminine: + e, and now the t is heard."
+        }
+      },
+      {
+        "wrong": "Emma est heureuxe.",
+        "right": "Emma est [[heureuse]].",
+        "note": {
+          "en": "-eux → -euse."
+        }
+      },
+      {
+        "wrong": "Elle est belle et gentile.",
+        "right": "Elle est belle et [[gentille]].",
+        "note": {
+          "en": "Gentil doubles its l: gentille."
+        }
+      },
+      {
+        "wrong": "Des coussins oranges.",
+        "right": "Des coussins [[orange]].",
+        "note": {
+          "en": "Orange is a fruit before it is a colour: no s."
+        }
+      },
+      {
+        "wrong": "Ils sont normals.",
+        "right": "Ils sont [[normaux]].",
+        "note": {
+          "en": "-al → -aux in the masculine plural."
+        }
+      },
+      {
+        "wrong": "Emma et Lucas sont contentes.",
+        "right": "Emma et Lucas sont [[contents]].",
+        "note": {
+          "en": "A man and a woman together: masculine plural."
+        }
+      },
+      {
+        "wrong": "Lucas et moi, on est prêt.",
+        "right": "Lucas et moi, on est [[prêts]].",
+        "note": {
+          "en": "On = nous: est stays singular, the adjective goes plural."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Il est…, or elle est…?"
+        },
+        "labels": ["il est…", "elle est…"],
+        "items": [
+          {
+            "s": "… heureuse",
+            "answer": 1
+          },
+          {
+            "s": "… sportif",
+            "answer": 0
+          },
+          {
+            "s": "… bretonne",
+            "answer": 1
+          },
+          {
+            "s": "… léger",
+            "answer": 0
+          },
+          {
+            "s": "… gentille",
+            "answer": 1
+          },
+          {
+            "s": "… vieux",
+            "answer": 0
+          },
+          {
+            "s": "… fraîche",
+            "answer": 1
+          },
+          {
+            "s": "… roux",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma est très ___.",
+            "options": ["patient", "patiente", "patients"],
+            "answer": 1
+          },
+          {
+            "s": "Les voisins sont ___.",
+            "options": ["gentil", "gentille", "gentils"],
+            "answer": 2
+          },
+          {
+            "s": "Lucas a deux pulls ___.",
+            "options": ["marron", "marrons", "marronne"],
+            "answer": 0
+          },
+          {
+            "s": "Ces deux films sont ___.",
+            "options": ["géniaux", "génials", "géniales"],
+            "answer": 0
+          },
+          {
+            "s": "Emma et sa sœur sont ___.",
+            "options": ["roux", "rousse", "rousses"],
+            "answer": 2
+          },
+          {
+            "s": "Emma et Lucas : « On est ___ ! »",
+            "options": ["prêt", "prêts", "prêtes"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the adjective in the right form"
+        },
+        "items": [
+          {
+            "s": "Emma est ___. (heureux)",
+            "answers": ["heureuse"]
+          },
+          {
+            "s": "Une baguette bien ___. (frais)",
+            "answers": ["fraîche", "fraiche"]
+          },
+          {
+            "s": "Des journaux ___. (national)",
+            "answers": ["nationaux"]
+          },
+          {
+            "s": "Des chaussures ___. (neuf)",
+            "answers": ["neuves"]
+          },
+          {
+            "s": "Une veste ___. (bleu marine)",
+            "answers": ["bleu marine"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Emma est patient.",
+            "answers": ["Emma est patiente."]
+          },
+          {
+            "s": "Des coussins oranges.",
+            "answers": ["Des coussins orange."]
+          },
+          {
+            "s": "Ils sont normals.",
+            "answers": ["Ils sont normaux."]
+          },
+          {
+            "s": "Emma et Lucas sont contentes.",
+            "answers": ["Emma et Lucas sont contents."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Très [[patiente]]. Je vis avec toi.",
+      "Lucas, mes chemises sont [[roses]].",
+      "Tes goûts sont [[originaux]].",
+      "On est [[prêts]] tous les deux."
+    ],
+    "quiz": [
+      {
+        "s": "Emma est ___ et sportive.",
+        "options": ["généreux", "généreuse", "généreuses"],
+        "answer": 1
+      },
+      {
+        "s": "Lucas est pas très ___.",
+        "options": ["sportif", "sportive", "sportifs"],
+        "answer": 0
+      },
+      {
+        "s": "Ce matin, mes chemises étaient ___.",
+        "options": ["blancs", "blanche", "blanches"],
+        "answer": 2
+      },
+      {
+        "s": "Lucas a acheté des rideaux ___.",
+        "options": ["marron", "marrons", "marronnes"],
+        "answer": 0
+      },
+      {
+        "s": "Tes goûts sont ___.",
+        "options": ["originals", "originaux", "originales"],
+        "answer": 1
+      },
+      {
+        "s": "Emma et Lucas sont ___ ce soir.",
+        "options": ["fatigué", "fatigués", "fatiguées"],
+        "answer": 1
+      },
+      {
+        "s": "« Vous êtes ___, madame ? »",
+        "options": ["prêt", "prête", "prêts"],
+        "answer": 1
+      },
+      {
+        "s": "Emma et sa mère : « On est ___. »",
+        "options": ["content", "contents", "contentes"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Écoute mon horoscope : « Le Lion est généreux, courageux et patient. »",
+    "Je suis Lion aussi. Donc je suis généreuse, courageuse…",
+    "Et patiente ?",
+    "Très patiente. Je vis avec toi.",
+    "Il dit aussi que le Lion est sportif.",
+    "Moi, je suis sportive. Toi, tu es Lion ascendant canapé.",
+    "Lucas, mes chemises sont roses.",
+    "Elles sont jolies, non ?",
+    "Ce matin, elles étaient blanches.",
+    "Mes chaussettes rouges sont très propres, regarde.",
+    "Tes chaussettes rouges, avec mes chemises blanches ?",
+    "Mes tee-shirts sont roses aussi. On est assortis.",
+    "J'ai acheté des coussins orange et des rideaux marron.",
+    "Orange et marron. Avec nos murs vert clair.",
+    "Les couleurs sont originales, non ?",
+    "Tes goûts sont originaux.",
+    "Merci.",
+    "C'était pas un compliment.",
+    "Tu es prête ? Il est huit heures.",
+    "Je suis prête depuis une heure. Et toi, tu es prêt ?",
+    "Oui. On est prêts tous les deux.",
+    "Tu es en pyjama.",
+    "Je suis prêt dans ma tête.",
+    "Alors ta tête vient avec moi. Le pyjama reste ici.",
+    "On est prêts tous les deux."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E"
+  ]
+}

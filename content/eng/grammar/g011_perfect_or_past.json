@@ -379,7 +379,7 @@
      "en": "It is news, and it matters [[now]]: the vase is broken. No time is given.",
      "es": "Es una noticia y importa [[ahora]]: el florero está roto. No se dice cuándo.",
      "hi": "यह नई ख़बर है और [[अभी]] मायने रखती है: फूलदान टूटा पड़ा है। समय नहीं बताया गया।",
-     "vi": "Đó là tin mới và quan trọng với [[bây giờ]]: bình hoa đang vỡ. Không nói thời điểm."
+     "vi": "Đó là tin mới và quan trọng với [[bây giờ]]: bình hoa đã vỡ rồi. Không nói thời điểm."
     }
    },
    {
@@ -466,7 +466,7 @@
      "for दोनों के साथ आता है: We [[lived]] there for two years (ख़त्म)। We [[have lived]] here for five years (अब तक)।"
     ],
     "vi": [
-     "Hiện tại hoàn thành nối quá khứ với bây giờ: Somebody [[has broken]] my vase (bây giờ nó đang vỡ).",
+     "Hiện tại hoàn thành nối quá khứ với bây giờ: Somebody [[has broken]] my vase (bây giờ nó đã vỡ rồi).",
      "Quá khứ đơn chỉ nói về quá khứ. Dùng với thời gian đã qua: yesterday, last year, five minutes ago, in 2020. Chữ 'rồi' không cho biết thì; hãy nhìn từ chỉ thời gian.",
      "[[When]] ...? và [[What time]] ...? đi với quá khứ đơn: When [[did]] it happen?",
      "Thời gian chưa kết thúc thì dùng hiện tại hoàn thành: this morning, this week, this month. [[Have]] you [[done]] any work today?",
@@ -706,11 +706,11 @@
    {
     "type": "type",
     "prompt": {
-     "my": "Past Simple သို့မဟုတ် have / has + ကြိယာဖြင့် ရိုက်ထည့်ပါ",
-     "en": "Type the past simple, or have / has + the verb",
-     "es": "Escribe el past simple, o have / has + el verbo",
-     "hi": "past simple लिखें, या have / has + क्रिया",
-     "vi": "Gõ quá khứ đơn, hoặc have / has + động từ"
+     "my": "Past Simple သို့မဟုတ် have / has + past participle ဖြင့် ရိုက်ထည့်ပါ",
+     "en": "Type the past simple, or have / has + the past participle",
+     "es": "Escribe el past simple, o have / has + el participio",
+     "hi": "past simple लिखें, या have / has + past participle",
+     "vi": "Gõ quá khứ đơn, hoặc have / has + quá khứ phân từ"
     },
     "items": [
      {

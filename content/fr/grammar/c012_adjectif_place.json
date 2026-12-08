@@ -1,0 +1,648 @@
+{
+  "code": "C12",
+  "video": "https://youtube.com/shorts/5a1fvyQvYdo",
+  "title": "La place de l'adjectif : avant ou après le nom",
+  "subtitle": "Un chat noir but un petit chat: where the adjective goes, and what changes when it moves",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 12,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas brings home a small surprise that covers a whole wall, an old friend who is not a good friend, a new bike that is not brand new, and a promise about the garage that Emma has heard before. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c012_adjectif_place/",
+  "aud_ext": "mp3?v=2612080710",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c011_adjectif_accord", "fr/grammar/c010_a_de_chez"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Un chat noir but un petit chat: where the adjective goes, and what changes when it moves"
+    },
+    "scenes": [
+      {
+        "title": "Une petite surprise",
+        "image_note": "Living room. An enormous black television, still half in its cardboard box, taking up the whole wall and hiding part of the window; Lucas beside it with his arms spread like a presenter; Emma in the doorway, shopping bag in hand, staring.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "J'ai une [[petite]] surprise pour toi.",
+            "tr": {
+              "en": "I have a little surprise for you."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Une [[bonne]] surprise ou une [[mauvaise]] surprise ?",
+            "tr": {
+              "en": "A good surprise or a bad surprise?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Une [[belle]] télé [[noire]]. Un [[petit]] modèle.",
+            "tr": {
+              "en": "A beautiful black TV. A small model."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas, c'est un écran [[géant]].",
+            "tr": {
+              "en": "Lucas, that's a giant screen."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est un [[petit]] écran [[géant]].",
+            "tr": {
+              "en": "It's a small giant screen."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et le prix ? Un [[petit]] prix [[géant]] aussi ?",
+            "tr": {
+              "en": "And the price? A small giant price too?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Un vieil ami",
+        "image_note": "Sofa. Emma holding an old printed photo of two young men in front of a building, one of them a younger Lucas; Lucas beside her, arms crossed, looking at an empty hook on the wall above a toolbox where a drill should hang.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "C'est qui, ce [[bel]] homme sur la photo ?",
+            "tr": {
+              "en": "Who's this handsome man in the photo?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est moi. Devant mon [[ancien]] appartement.",
+            "tr": {
+              "en": "That's me. In front of my old flat."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non. À côté de toi.",
+            "tr": {
+              "en": "No. Next to you."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ah. Antoine. Un [[vieil]] ami.",
+            "tr": {
+              "en": "Ah. Antoine. An old friend."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il a un [[nouvel]] appartement, non ? On va le voir ?",
+            "tr": {
+              "en": "He has a new flat, doesn't he? Shall we go and see him?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Un [[vieil]] ami, oui. Un [[bon]] ami, non. Il a toujours ma perceuse.",
+            "tr": {
+              "en": "An old friend, yes. A good friend, no. He still has my drill."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Neuf ou nouveau ?",
+        "image_note": "In front of the house. Lucas, a grown man, proudly holding a very small pink child's bicycle with a little white basket and streamers on the handlebars; Emma on the doorstep, one hand over her mouth.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Regarde ! J'ai un [[nouveau]] vélo.",
+            "tr": {
+              "en": "Look! I have a new bike."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Un vélo [[neuf]] ? Tu as payé combien ?",
+            "tr": {
+              "en": "A brand-new bike? How much did you pay?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Rien. Il est pas [[neuf]], il est [[nouveau]]. C'est l'[[ancien]] vélo de ma sœur.",
+            "tr": {
+              "en": "Nothing. It isn't brand new, it's new to me. It's my sister's old bike."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il est [[rose]]. Avec un [[petit]] panier [[blanc]].",
+            "tr": {
+              "en": "It's pink. With a little white basket."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est un [[bon]] vélo [[solide]].",
+            "tr": {
+              "en": "It's a good, solid bike."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ta sœur avait huit ans.",
+            "tr": {
+              "en": "Your sister was eight."
+            }
+          }
+        ]
+      },
+      {
+        "title": "La semaine prochaine",
+        "image_note": "Garage door wide open on a mountain of boxes, old skis, a broken chair and a deflated paddling pool; Emma pointing at it; Lucas with a coffee cup, looking at a wall calendar where the same note, 'garage', is crossed out week after week.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu ranges le garage quand ?",
+            "tr": {
+              "en": "When are you tidying the garage?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "La semaine [[prochaine]].",
+            "tr": {
+              "en": "Next week."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Comme la semaine [[dernière]]. Et le mois [[dernier]].",
+            "tr": {
+              "en": "Like last week. And last month."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Cette fois, c'est la [[dernière]] fois. Promis.",
+            "tr": {
+              "en": "This time is the last time. Promise."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Les [[dix premières]] fois, j'étais patiente.",
+            "tr": {
+              "en": "The first ten times, I was patient."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "D'accord. La [[prochaine]] fois, je dis « le mois [[prochain]] ».",
+            "tr": {
+              "en": "All right. Next time, I'll say 'next month'."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: une belle télé noire, un petit écran géant. Which adjectives come before the noun, and which after?"
+        },
+        "a": {
+          "en": "Most adjectives come after the noun: [[noire]], [[géant]]. A handful of short, very common ones come before: [[belle]], [[petit]], [[bonne]], [[mauvaise]]."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: ce bel homme, un vieil ami, un nouvel appartement. Why not beau, vieux, nouveau?"
+        },
+        "a": {
+          "en": "Homme, ami and appartement are masculine and start with a vowel sound. Before those, beau, vieux and nouveau become [[bel]], [[vieil]], [[nouvel]]: easier to say."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: un nouveau vélo / un vélo neuf. English says 'new' twice. What is the difference?"
+        },
+        "a": {
+          "en": "[[neuf]], after the noun: brand new, never used. [[nouveau]], before the noun: new to you, a different one. And ancien before the noun means 'former': l'[[ancien]] vélo de ma sœur was hers before."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: la semaine prochaine, but la prochaine fois. Why does prochain move?"
+        },
+        "a": {
+          "en": "After a time word (semaine, mois, an, lundi), prochain and dernier count from today: la semaine [[prochaine]], le mois [[dernier]]. Before any other noun they mean next or last in a series: la [[prochaine]] fois. And a number comes first of all: les [[dix premières]] fois."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Most adjectives go after the noun, above all colours, nationalities, shapes and most long ones: un chat [[noir]], un film [[japonais]], une table [[ronde]], une idée [[intéressante]].",
+          "A few short, very common ones go before it: petit, grand, gros, long, bon, mauvais, joli, beau, jeune, vieux, nouveau, autre, même. Une [[petite]] surprise, un [[bon]] vélo, une [[autre]] question.",
+          "One of each kind is no problem: un [[petit]] chat [[noir]], une [[belle]] télé [[noire]].",
+          "A number always goes before the noun, and before any other adjective: les [[dix premières]] fois, mes [[deux meilleurs]] amis.",
+          "Premier, dernier and prochain go before the noun when you count things in order: la [[première]] fois, le [[dernier]] bus, le [[prochain]] train. With a time word, dernier and prochain go after it and count from today: la semaine [[dernière]], lundi [[prochain]], l'an [[dernier]].",
+          "Beau, vieux and nouveau have a second masculine form, [[bel]], [[vieil]], [[nouvel]], used in the singular when the next word begins with a vowel or a silent h: un [[bel]] homme, un [[vieil]] ami, un [[nouvel]] appartement. In the plural they go back to normal: de [[beaux]] hommes, de [[vieux]] amis.",
+          "Before an adjective, des becomes [[de]]: [[de]] belles photos, [[de]] vieux amis, [[d']]autres questions. People often say des when they talk; write de.",
+          "An adjective before the noun links to a vowel: un petit‿écran (you hear the t), un grand‿appartement (the d sounds like t), de vieux‿amis (the x sounds like z).",
+          "Some adjectives change meaning when they move. After the noun they keep their plain, dictionary meaning; before it they say something more personal: une chemise [[propre]] is clean, ma [[propre]] chemise is my own. The pairs are in the table below.",
+          "Two words for 'new'. [[neuf]] (after the noun): just made, never used; its opposite is vieux. [[nouveau]] (before the noun): different from the one before; its opposite is ancien. And to ask for news: Quoi de [[neuf]] ?",
+          "Grand, petit and vieux before a noun for a person can say how much or how long: un [[grand]] lecteur reads a lot, un [[petit]] mangeur eats little, une [[vieille]] amie has been a friend for years.",
+          "In everyday speech the ne of ne ... pas is dropped: Il est [[pas]] neuf. In writing and in formal situations, keep it: Il [[n']]est [[pas]] neuf."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Before the noun",
+          "rows": [
+            ["beau · joli", "une [[belle]] photo · un [[joli]] jardin"],
+            ["bon · mauvais", "un [[bon]] film · une [[mauvaise]] idée"],
+            [
+              "petit · grand · gros · long",
+              "un [[petit]] café · une [[grande]] cuisine · un [[gros]] chien · un [[long]] voyage"
+            ],
+            [
+              "jeune · vieux · nouveau",
+              "un [[jeune]] voisin · une [[vieille]] radio · un [[nouveau]] canapé"
+            ],
+            ["autre · même", "une [[autre]] question · le [[même]] pull"],
+            ["numbers", "les [[dix premières]] fois"]
+          ]
+        },
+        {
+          "title": "bel · vieil · nouvel",
+          "rows": [
+            ["beau → [[bel]]", "un bel homme · un bel hôtel"],
+            ["vieux → [[vieil]]", "un vieil ami · un vieil arbre"],
+            ["nouveau → [[nouvel]]", "un nouvel appartement · un nouvel ami"],
+            [
+              "plural: back to normal",
+              "de beaux hôtels · de vieux amis · de nouveaux appartements"
+            ]
+          ]
+        },
+        {
+          "title": "After the noun · before the noun",
+          "rows": [
+            ["une actrice [[grande]] · tall", "une [[grande]] actrice · great"],
+            [
+              "un chat [[curieux]] · inquisitive",
+              "un [[curieux]] chat · strange"
+            ],
+            [
+              "un étudiant [[pauvre]] · with no money",
+              "mon [[pauvre]] chéri · to be pitied"
+            ],
+            ["un enfant [[seul]] · alone", "un [[seul]] enfant · only one"],
+            ["un restaurant [[cher]] · expensive", "ma [[chère]] Emma · dear"],
+            [
+              "une chemise [[propre]] · clean",
+              "ma [[propre]] chemise · my own"
+            ],
+            [
+              "un meuble [[ancien]] · old, antique",
+              "mon [[ancien]] patron · former"
+            ],
+            ["des mains [[sales]] · dirty", "une [[sale]] journée · rotten"],
+            [
+              "des couleurs [[différentes]] · not the same",
+              "[[différentes]] couleurs · several"
+            ],
+            [
+              "le mois [[dernier]] · the one before this one",
+              "le [[dernier]] mois · the final one"
+            ]
+          ]
+        },
+        {
+          "title": "neuf · nouveau",
+          "rows": [
+            ["un vélo [[neuf]]", "brand new, never used (≠ vieux)"],
+            ["un [[nouveau]] vélo", "new to me, a different one (≠ ancien)"],
+            ["Quoi de [[neuf]] ?", "What's new?"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Emma a un noir chat.",
+        "right": "Emma a un chat [[noir]].",
+        "note": {
+          "en": "Colours go after the noun."
+        }
+      },
+      {
+        "wrong": "Lucas a une voiture petite.",
+        "right": "Lucas a une [[petite]] voiture.",
+        "note": {
+          "en": "Petit is one of the short ones that go before."
+        }
+      },
+      {
+        "wrong": "C'est un beau homme.",
+        "right": "C'est un [[bel]] homme.",
+        "note": {
+          "en": "Beau → bel before a masculine noun that starts with a vowel or a silent h."
+        }
+      },
+      {
+        "wrong": "Antoine est un vieux ami.",
+        "right": "Antoine est un [[vieil]] ami.",
+        "note": {
+          "en": "Vieux → vieil before a vowel sound."
+        }
+      },
+      {
+        "wrong": "J'ai des belles photos.",
+        "right": "J'ai [[de]] belles photos.",
+        "note": {
+          "en": "Des → de before an adjective. You will hear des; write de."
+        }
+      },
+      {
+        "wrong": "On part la prochaine semaine.",
+        "right": "On part la semaine [[prochaine]].",
+        "note": {
+          "en": "With a time word, prochain and dernier go after it."
+        }
+      },
+      {
+        "wrong": "Les premières deux fois.",
+        "right": "Les [[deux premières]] fois.",
+        "note": {
+          "en": "The number goes first. English does it the other way round."
+        }
+      },
+      {
+        "wrong": "Lucas a un neuf téléphone.",
+        "right": "Lucas a un téléphone [[neuf]].",
+        "note": {
+          "en": "Neuf always goes after the noun. If it is simply a different one: un nouveau téléphone."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Before the noun, or after it?"
+        },
+        "labels": ["avant", "après"],
+        "items": [
+          {
+            "s": "petit",
+            "answer": 0
+          },
+          {
+            "s": "rouge",
+            "answer": 1
+          },
+          {
+            "s": "bon",
+            "answer": 0
+          },
+          {
+            "s": "japonais",
+            "answer": 1
+          },
+          {
+            "s": "vieux",
+            "answer": 0
+          },
+          {
+            "s": "carré",
+            "answer": 1
+          },
+          {
+            "s": "joli",
+            "answer": 0
+          },
+          {
+            "s": "intéressant",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma porte une ___.",
+            "options": [
+              "robe jolie bleue",
+              "jolie robe bleue",
+              "bleue jolie robe"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "Antoine est un ___ ami de Lucas.",
+            "options": ["vieux", "vieil", "vieille"],
+            "answer": 1
+          },
+          {
+            "s": "Ils ont un ___ appartement.",
+            "options": ["nouveau", "nouvel", "nouvelle"],
+            "answer": 1
+          },
+          {
+            "s": "On part en vacances ___.",
+            "options": [
+              "la prochaine semaine",
+              "la semaine prochaine",
+              "le semaine prochain"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "Lucas a ___ bons amis à Nantes.",
+            "options": ["des", "de", "du"],
+            "answer": 1
+          },
+          {
+            "s": "Mon ___ patron est à la retraite. J'ai une nouvelle patronne.",
+            "options": ["ancien", "neuf", "antique"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Put the words in the right order, in the right form"
+        },
+        "items": [
+          {
+            "s": "un chat + noir → un ___",
+            "answers": ["chat noir"]
+          },
+          {
+            "s": "une surprise + petit → une ___",
+            "answers": ["petite surprise"]
+          },
+          {
+            "s": "un hôtel + beau → un ___",
+            "answers": ["bel hôtel"]
+          },
+          {
+            "s": "les fois + premières + deux → les ___",
+            "answers": ["deux premières fois"]
+          },
+          {
+            "s": "une voiture + rouge + vieux → une ___",
+            "answers": ["vieille voiture rouge"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Emma a un noir chat.",
+            "answers": ["Emma a un chat noir."]
+          },
+          {
+            "s": "C'est un beau homme.",
+            "answers": ["C'est un bel homme."]
+          },
+          {
+            "s": "On part la prochaine semaine.",
+            "answers": ["On part la semaine prochaine."]
+          },
+          {
+            "s": "Lucas a une voiture petite.",
+            "answers": ["Lucas a une petite voiture."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "C'est un [[petit]] écran [[géant]].",
+      "Un [[vieil]] ami, oui. Un [[bon]] ami, non.",
+      "Il est pas [[neuf]], il est [[nouveau]].",
+      "La semaine [[prochaine]]."
+    ],
+    "quiz": [
+      {
+        "s": "Emma a acheté une ___.",
+        "options": ["rouge robe", "robe rouge", "robes rouge"],
+        "answer": 1
+      },
+      {
+        "s": "Un dîner chez nous ? C'est ___.",
+        "options": ["une idée bonne", "une bonne idée", "un bon idée"],
+        "answer": 1
+      },
+      {
+        "s": "Regarde ce ___ arbre !",
+        "options": ["beau", "bel", "belle"],
+        "answer": 1
+      },
+      {
+        "s": "Antoine a un ___ appartement.",
+        "options": ["nouveau", "nouvel", "nouvelle"],
+        "answer": 1
+      },
+      {
+        "s": "Ce vélo a vingt ans, mais pour Lucas c'est un ___ vélo.",
+        "options": ["neuf", "nouveau", "nouvel"],
+        "answer": 1
+      },
+      {
+        "s": "Hier soir, on a regardé ___ vieux films.",
+        "options": ["des", "de", "du"],
+        "answer": 1
+      },
+      {
+        "s": "Lucas range le garage ___.",
+        "options": [
+          "la semaine prochaine",
+          "la prochaine semaine",
+          "prochaine la semaine"
+        ],
+        "answer": 0
+      },
+      {
+        "s": "C'est pas la chemise de Marc, c'est ma ___.",
+        "options": ["propre chemise", "chemise propre", "chemise ancienne"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "J'ai une petite surprise pour toi.",
+    "Une bonne surprise ou une mauvaise surprise ?",
+    "Une belle télé noire. Un petit modèle.",
+    "Lucas, c'est un écran géant.",
+    "C'est un petit écran géant.",
+    "Et le prix ? Un petit prix géant aussi ?",
+    "C'est qui, ce bel homme sur la photo ?",
+    "C'est moi. Devant mon ancien appartement.",
+    "Non. À côté de toi.",
+    "Ah. Antoine. Un vieil ami.",
+    "Il a un nouvel appartement, non ? On va le voir ?",
+    "Un vieil ami, oui. Un bon ami, non. Il a toujours ma perceuse.",
+    "Regarde ! J'ai un nouveau vélo.",
+    "Un vélo neuf ? Tu as payé combien ?",
+    "Rien. Il est pas neuf, il est nouveau. C'est l'ancien vélo de ma sœur.",
+    "Il est rose. Avec un petit panier blanc.",
+    "C'est un bon vélo solide.",
+    "Ta sœur avait huit ans.",
+    "Tu ranges le garage quand ?",
+    "La semaine prochaine.",
+    "Comme la semaine dernière. Et le mois dernier.",
+    "Cette fois, c'est la dernière fois. Promis.",
+    "Les dix premières fois, j'étais patiente.",
+    "D'accord. La prochaine fois, je dis « le mois prochain ».",
+    "C'est un petit écran géant.",
+    "Un vieil ami, oui. Un bon ami, non.",
+    "Il est pas neuf, il est nouveau.",
+    "La semaine prochaine."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
