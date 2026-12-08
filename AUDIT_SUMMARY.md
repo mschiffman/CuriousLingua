@@ -1,3 +1,85 @@
+# English grammar audit · G031–G032
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+**Eight findings across two chapters.** G032 quiz question 3 and the first two sentence corrections penalize natural English. These are the two critical findings. G031’s first comparison table extends 63 pixels beyond a 390-pixel phone screen in every language.
+
+| Chapter | Critical | Major | Minor | Advisory |
+|---|---:|---:|---:|---:|
+| G031 · Should after suggest, insist, important | 0 | 3 | 1 | 0 |
+| G032 · In, on, at for time and place | 2 | 0 | 2 | 0 |
+| **Total** | **2** | **3** | **3** | **0** |
+
+Seven findings affect each of the English, Burmese, Spanish and Hindi editions. Eight affect Vietnamese. Shared English questions and layout issues count once across the batch.
+
+## Findings
+
+| ID | What the learner encounters | Proposed change |
+|---|---|---|
+| G32-01 | The quiz rejects “Let’s meet in the coffee shop.” Both *in* and *at* are natural answers. | Accept both, or specify that meeting just outside is also fine to elicit *at*. |
+| G32-02 | Two open corrections reject “See you Monday” and “I’m home.” Both preserve the intended meaning. | Add the equivalent answers, including “I am home.” |
+| G31-01 | Lucas’s Vietnamese reply reads as a promise to bring the washing in. His next reply calls it advice. | Keep both suggested actions inside the “if I were you” construction. |
+| G31-02 | The first rule table pushes part of its right column off the phone screen. | Let highlighted phrases wrap inside table cells. An in-browser test brought the page width down from 453 to 390 pixels. |
+| G31-03 | Fix 1 accepts “She suggested seeing a doctor,” which leaves the patient unspecified. | Keep the four corrections that retain *I* as the person who should see the doctor. |
+| G31-04 | The rule about using the base form after *insist* omits the distinction between demanding an action and asserting a fact. | Qualify the rule and contrast a demand with “Ben insisted that he had paid.” |
+| G32-03 | Sort 6 rejects *on my bag*. *In* is the expected choice, but a surface reading is possible. | Name an object and give a clue that it is inside the bag. |
+| G32-04 | Quiz 7 rejects *in work*. The lesson asks about location, but the isolated sentence also admits the less likely British employment reading. | Ask explicitly where the mother is. |
+
+The CSV contains the source locations, affected editions, evidence and proposed wording. All eight findings were confirmed. The same intended answers were obtained independently for all 52 practice items and 16 quiz questions.
+
+## Verification and remaining work
+
+- Reviewed 48 dialogue lines, eight Notice questions and answers, seven tables, 15 mistakes-panel entries and eight speaking prompts across both chapters. Compared all five language versions with the sources and inspected all eight scene illustrations.
+- Tested the live lessons and offline downloads in Chromium at 390 and 1280 CSS pixels. Checked language selection, translated content, audio controls, correct and incorrect submissions, retry, scores, reset and chapter navigation. Chromium reported an aborted view transition when opening each chapter from the index. Both destinations opened and displayed the correct lesson.
+- Checked published lesson links and assets. All 61 public MP3s matched the local originals. Decoded embedded audio matched the source waveforms, and the actual downloads carried the same chapter, image and audio payloads as the local standalone copies. Whisper medium found no mismatch in the grammar being taught.
+- Pronunciation, stress, intonation and recording quality still require a human listening review. Browser testing covered Chromium at the two stated viewport widths. Physical devices and other browser engines were outside this run.
+- **19 inventoried grammar files remain unstarted.** G026–G030 also changed after their earlier audit. Their previous findings have been preserved and their tracker entries marked for re-verification. The G031–G032 sources and generated files retained their initial hashes through the final check.
+
+## Earlier audit reports
+
+# English grammar audit · G026–G030
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+**26 distinct findings affect these chapters**, including 25 new issue IDs and the recurring download issue SH-08. **Correct G030 quiz question 8 first.** The live grader awards a point for “Should I I tell him the truth?” All three choices produce malformed questions. Removing the extra *I* from the stem preserves the answer choices and yields *Should I tell him the truth?*
+
+## Findings by chapter
+
+| Chapter | What learners encounter | Proposed correction |
+|---|---|---|
+| G026 · May and might | “Why didn’t she come?” accepts *might not have known* but rejects *might not know*, even though she could still be unaware of the party. A second question treats sitting at a desk as proof that a note was seen. | Specify whether learners should describe a past state, continuing uncertainty or a firm deduction. G26-01. |
+| G027 · Future possibility | A forecast and a plan both receive the label *sure*. A second explanation says Lucas’s hypothetical situation is unreal, even as Emma points out that he owns the guitar. | Describe how the speaker presents the plan or prediction. Keep *might* as the model in the hypothetical and distinguish the speaker’s assumption from an established fact. G27-01 and G27-02. |
+| G028 · Have to and must | Fix 3 rejects *I didn’t need to queue*, an equivalent correction taught in G029. In the pancake scene, the Spanish translation leaves *No tienes que* without its required completion. | Accept the equivalent answer or explicitly request *have to*. Complete the Spanish reply with *No hace falta que te levantes*. G28-03 and G28-04. |
+| G029 · Mustn’t and needn’t | The rule says *didn’t need to* means the person knew at the time that the action was unnecessary. The phrase establishes only the absence of necessity. Fix 2 also penalises a grammatical prohibition when the intended message is that leaving is optional. | Use the story to establish what Emma knew and what she did. State the intended meaning in the rewrite prompt. G29-01 and G29-02. |
+| G030 · Should and should have | Alongside the broken final question, the chapter defines *should have* only as a missed opportunity or duty. Its own exercise uses *They should have arrived an hour ago* as an expectation. Two grading prompts omit the time cue needed to choose present advice or past regret. | Repair quiz 8, teach both meanings of *should have*, and add a time cue to each disputed stem. G30-01 to G30-03. |
+
+The CSV contains exact locations, live grading evidence, affected outputs and proposed wording in the affected languages. The first row below counts distinct issues. Language rows overlap because learners share the English examples and grading logic. [Cambridge on hypothetical conditions](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if) · [Cambridge on past necessity](https://dictionary.cambridge.org/grammar/british-grammar/need) · [Cambridge on future obligation](https://dictionary.cambridge.org/grammar/british-grammar/must)
+
+| Affected | Critical | Major | Minor | Advisory | Total |
+|---|---:|---:|---:|---:|---:|
+| Distinct findings | 7 | 8 | 11 | 0 | 26 |
+| English | 7 | 6 | 9 | 0 | 22 |
+| Burmese | 7 | 5 | 8 | 0 | 20 |
+| Spanish | 7 | 6 | 7 | 0 | 20 |
+| Hindi | 7 | 5 | 9 | 0 | 21 |
+| Vietnamese | 7 | 6 | 8 | 0 | 21 |
+
+## Verification
+
+- **Content and answer keys.** Reviewed the five language versions of each chapter, including 120 dialogue lines, 20 Notice exchanges, 15 rule tables, 35 mistake entries and 20 Speak models. Independent solutions matched an intended key for all 120 practice items and 39 of 40 quiz questions. The tracker records the absence of a valid option in G030 quiz 8. On the live pages, G026 rejected two defensible alternatives, G028 rejected the equivalent queue sentence, and G030 accepted its duplicated subject.
+- **Public pages and assets.** Checked UTF-8 decoding, duplicate JSON keys, required language fields, companion scripts, embedded fonts, scene images and case-sensitive local references. Inspected all 20 illustrations. The embedded chapter data matched the source on all 25 public language pages and five downloadable single files. The five short links, five video URLs and all 36 distinct links on the rendered English pages returned HTTP 200. The video titles identified the matching chapters.
+- **Browser and downloads.** Exercised all five languages at 390 and 1280 pixels in Chromium, including scene selection, translation reveal, audio controls, typed retries, input normalization, Enter submission, quiz locking, wrong/mixed/perfect scores and reset. The pages had no duplicate IDs or horizontal overflow at those widths. Index and language navigation reached the intended chapters despite a Chromium view-transition warning. Fresh downloads worked with the network blocked. Each still attempted an external analytics request. Two downloads of each chapter matched, and removing the injected script restored the local file byte for byte.
+- **Audio.** All 144 public MP3s matched their local originals. Clip text, order and assigned speakers matched the chapter. The local and embedded audio decoded with minimum aligned waveform correlation above 0.9995. Pause and restart returned to the interrupted line, and switching languages stopped playback. Whisper small transcribed all clips. G028 clip 20 omitted the possessive in *at the dentist’s* on that pass. Medium and large-v3 both recovered it. The other differences were spelling, punctuation or number formatting.
+- **Book comparison.** The project checker returned zero items in its rewrite group. It flagged seven recorded occurrences, including repetitions in the Speak activity. G028 had two for keeping a secret, G029 had two for getting up early, and G030 had three from the motorbike exchange. The shared wording was short and conventional.
+
+## Remaining work
+
+Human listening for pronunciation, pacing, voice identity and recording quality remains open. The review did not include independent native-speaker sign-off, physical devices, other browser engines, spoken screen-reader output or complete video playback.
+
+The audit updated only the three reports. The five lesson sources matched their initial hashes. A separate renderer update changed how long highlighted text wraps during the audit, so the browser, grading and download checks were repeated on the regenerated pages. The tracker preserves both sets of hashes. The preceding batch also changed: G021, G022, G024 and G025 have new source hashes, and G023 has new generated pages. Their affected checks are marked for re-verification. **21 English grammar files remain unstarted**, comprising G031, G032 and 19 other grammar files. G031 is the next numbered chapter.
+
+---
+
 # English grammar audit · G021–G025
 
 8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
@@ -301,15 +383,3 @@ The progress tracker records the independent, ordered solutions for all six exer
 The CSV contains the locations, evidence, proposed corrections, confidence and verification status. The JSON tracker distinguishes completed checks from open listening work and lists every in-scope-folder lesson file. For a future review, compare the current source SHA-256 with the recorded value before carrying forward a status. Recheck the shared-template findings after any renderer change.
 
 The pilot stops at G5. The remaining inventory is **26 numbered chapters (G6–G31) and 19 other grammar lesson files**, 45 files in total. They are marked **NOT STARTED**. All five pilot chapters retain open audio verification.
-
-## G026–G030 checkpoints
-
-- G26 · may and might: perhaps · 4 content findings. See the CSV and per-lesson tracker.
-
-- G27 · may and might: the future · 4 content findings. See the CSV and per-lesson tracker.
-
-- G28 · have to and must · 5 content findings. See the CSV and per-lesson tracker.
-
-- G29 · must, mustn't, needn't · 5 content findings. See the CSV and per-lesson tracker.
-
-- G30 · should and should have · 5 content findings. See the CSV and per-lesson tracker.

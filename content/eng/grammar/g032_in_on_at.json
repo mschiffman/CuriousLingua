@@ -711,11 +711,11 @@
         "items": [
           {
             "s": "See you in Monday.",
-            "answers": ["See you on Monday."]
+            "answers": ["See you on Monday.", "See you Monday."]
           },
           {
             "s": "I'm in home.",
-            "answers": ["I'm at home.", "I am at home."]
+            "answers": ["I'm at home.", "I am at home.", "I'm home.", "I am home."]
           },
           {
             "s": "The keys are in the table.",
@@ -771,7 +771,7 @@
         "answer": 2
       },
       {
-        "s": "Let's meet ___ the coffee shop.",
+        "s": "Let's meet ___ the door of the coffee shop.",
         "options": ["in", "on", "at"],
         "answer": 2
       },

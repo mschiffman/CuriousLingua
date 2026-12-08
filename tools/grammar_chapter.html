@@ -58,6 +58,7 @@ ul.pts{margin:6px 0;padding-left:20px} ul.pts li{margin:6px 0}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
 caption{text-align:left;font-weight:700;color:var(--acc);padding-bottom:4px;font-size:14px}
 td{border:1px solid var(--line);padding:7px 9px} td:first-child{background:#faf8f3;width:46%}
+@media(max-width:500px){td .t{white-space:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}}   /* in a table on a phone a highlight may wrap, or the table runs off the screen */
 .snd{display:flex;gap:8px;flex-wrap:wrap}
 .snd button{display:flex;flex-direction:column;align-items:center;min-width:86px}
 .snd small{color:var(--mut)}

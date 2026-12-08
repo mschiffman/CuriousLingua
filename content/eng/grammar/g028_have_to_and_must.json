@@ -192,7 +192,7 @@
             "text": "You [[don't have to]], but breakfast is ready.",
             "tr": {
               "my": "မလိုပါဘူး၊ ဒါပေမဲ့ မနက်စာ အဆင်သင့်ဖြစ်ပြီ။",
-              "es": "No tienes que, pero el desayuno está listo.",
+              "es": "No hace falta, pero el desayuno está listo.",
               "hi": "ज़रूरत नहीं, पर नाश्ता तैयार है।",
               "vi": "Không cần, nhưng bữa sáng xong rồi."
             }
@@ -364,11 +364,11 @@
           "vi": "Cảnh 4: I had to wait. / I'll have to wait again. Sao không dùng must?"
         },
         "a": {
-          "my": "must တွင် [[အတိတ်ပုံစံ မရှိ]]။ အတိတ် − [[had to]]။ အနာဂတ် − will have to။ မေးခွန်း − Did you have to ...?",
-          "en": "must has [[no past form]]. Past: [[had to]]. Future: will have to. Question: Did you have to ...?",
-          "es": "must [[no tiene pasado]]. Pasado: [[had to]]. Futuro: will have to. Pregunta: Did you have to ...?",
-          "hi": "must का [[अतीत रूप नहीं]] होता। अतीत: [[had to]]। भविष्य: will have to। प्रश्न: Did you have to ...?",
-          "vi": "must [[không có dạng quá khứ]]. Quá khứ: [[had to]]. Tương lai: will have to. Câu hỏi: Did you have to ...?"
+          "my": "must တွင် [[အတိတ်ပုံစံ မရှိ]]။ အတိတ် − [[had to]]။ will နောက်တွင် − will have to (will must မဟုတ်)။ မေးခွန်း − Did you have to ...?",
+          "en": "must has [[no past form]]. Past: [[had to]]. After will: will have to (not will must). Question: Did you have to ...?",
+          "es": "must [[no tiene pasado]]. Pasado: [[had to]]. Con will: will have to (no will must). Pregunta: Did you have to ...?",
+          "hi": "must का [[अतीत रूप नहीं]] होता। अतीत: [[had to]]। will के साथ: will have to (will must नहीं)। प्रश्न: Did you have to ...?",
+          "vi": "must [[không có dạng quá khứ]]. Quá khứ: [[had to]]. Với will: will have to (không nói will must). Câu hỏi: Did you have to ...?"
         }
       }
     ],
@@ -512,11 +512,11 @@
         "wrong": "I hadn't to queue.",
         "right": "I [[didn't have to]] queue.",
         "note": {
-          "my": "အတိတ် အငြင်း − didn't have to။",
-          "en": "Past negative: didn't have to.",
-          "es": "Negación en pasado: didn't have to.",
-          "hi": "अतीत नकारात्मक: didn't have to.",
-          "vi": "Phủ định quá khứ: didn't have to."
+          "my": "အတိတ် အငြင်း − didn't have to။ အမေရိကန် အင်္ဂလိပ်စကားတွင် queue အစား wait in line ဟု ပြောသည်။",
+          "en": "Past negative: didn't have to. American English says wait in line, not queue: I didn't have to wait in line.",
+          "es": "Negación en pasado: didn't have to. En inglés americano se dice wait in line en vez de queue.",
+          "hi": "अतीत नकारात्मक: didn't have to. अमेरिकी अंग्रेज़ी में queue की जगह wait in line कहते हैं।",
+          "vi": "Phủ định quá khứ: didn't have to. Tiếng Anh Mỹ nói wait in line thay cho queue."
         }
       },
       {
@@ -658,7 +658,7 @@
           },
           {
             "s": "I hadn't to queue.",
-            "answers": ["I didn't have to queue.", "I did not have to queue."]
+            "answers": ["I didn't have to queue.", "I did not have to queue.", "I didn't need to queue.", "I did not need to queue."]
           }
         ]
       },

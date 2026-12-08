@@ -573,7 +573,7 @@
         "type": "choose",
         "items": [
           {
-            "s": "Take a jumper. It ___ cold later.",
+            "s": "Take a coat. It ___ cold later.",
             "options": ["might be", "might to be", "will might be"],
             "answer": 0
           },

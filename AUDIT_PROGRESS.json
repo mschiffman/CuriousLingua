@@ -1,6 +1,6 @@
 {
   "audit_date": "2026-12-08",
-  "scope": "Earlier chapters preserved. Current authorized batch G26–G30.",
+  "scope": "G031–G032 audited against the revised standards. Earlier findings retained as history. The revised G026–G030 require re-verification.",
   "lessons": [
     {
       "path": "content/eng/grammar/be_going_to.json",
@@ -2154,16 +2154,16 @@
       "path": "content/eng/grammar/g021_will_be_doing.json",
       "in_pilot": false,
       "checks": {
-        "English": "REVIEWED — ISSUES FOUND",
-        "Burmese": "REVIEWED — ISSUES FOUND",
-        "Spanish": "REVIEWED — ISSUES FOUND",
-        "Hindi": "REVIEWED — ISSUES FOUND",
-        "Vietnamese": "REVIEWED — ISSUES FOUND",
-        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
-        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
-        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "REVIEWED — ISSUES FOUND",
-        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2263,12 +2263,8 @@
         "transcription": "Whisper small, all clips. Formatting differences disregarded.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
-    },
-    {
-      "path": "content/eng/grammar/g022_when_i_do.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Previous audit retained. Recheck the affected results before reusing them.",
+      "historical_checks_G021_G025": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2279,6 +2275,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G026_G030": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g021_will_be_doing.html",
+          "eng/grammar/en/g021_will_be_doing.html",
+          "eng/grammar/es/g021_will_be_doing.html",
+          "eng/grammar/hi/g021_will_be_doing.html",
+          "eng/grammar/vi/g021_will_be_doing.html",
+          "eng/single/grammar__g021_will_be_doing.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g022_when_i_do.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2382,7 +2407,32 @@
         "human_listening": "REQUIRES VERIFICATION",
         "follow_up": "Clip 07 needs a listener. Small and medium omitted the target auxiliary and large-v3 recovered it. For clip 10, both larger models recovered the scripted news."
       },
-      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
+      "completion": "Previous audit retained. Recheck the affected results before reusing them.",
+      "historical_checks_G021_G025": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G026_G030": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g022_when_i_do.html",
+          "eng/grammar/en/g022_when_i_do.html",
+          "eng/grammar/es/g022_when_i_do.html",
+          "eng/grammar/hi/g022_when_i_do.html",
+          "eng/grammar/vi/g022_when_i_do.html",
+          "eng/single/grammar__g022_when_i_do.html"
+        ],
+        "renderer_changed": true
+      }
     },
     {
       "path": "content/eng/grammar/g023_can_could_able_to.json",
@@ -2396,8 +2446,8 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "REVIEWED — ISSUES FOUND",
-        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2497,12 +2547,8 @@
         "transcription": "Whisper small, all clips. Formatting differences disregarded.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
-    },
-    {
-      "path": "content/eng/grammar/g024_could_have.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Previous audit retained. Recheck the affected results before reusing them.",
+      "historical_checks_G021_G025": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2513,6 +2559,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G026_G030": {
+        "source_changed": false,
+        "changed_outputs": [
+          "eng/grammar/g023_can_could_able_to.html",
+          "eng/grammar/en/g023_can_could_able_to.html",
+          "eng/grammar/es/g023_can_could_able_to.html",
+          "eng/grammar/hi/g023_can_could_able_to.html",
+          "eng/grammar/vi/g023_can_could_able_to.html",
+          "eng/single/grammar__g023_can_could_able_to.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g024_could_have.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2616,12 +2691,8 @@
         "transcription": "Whisper small, all clips. Formatting differences disregarded.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
-    },
-    {
-      "path": "content/eng/grammar/g025_must_and_cant.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Previous audit retained. Recheck the affected results before reusing them.",
+      "historical_checks_G021_G025": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2632,6 +2703,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G026_G030": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g024_could_have.html",
+          "eng/grammar/en/g024_could_have.html",
+          "eng/grammar/es/g024_could_have.html",
+          "eng/grammar/hi/g024_could_have.html",
+          "eng/grammar/vi/g024_could_have.html",
+          "eng/single/grammar__g024_could_have.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g025_must_and_cant.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2734,12 +2834,8 @@
         "human_listening": "REQUIRES VERIFICATION",
         "follow_up": "Two small-model deviations in clips 09 and 15 resolved with medium and large-v3."
       },
-      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
-    },
-    {
-      "path": "content/eng/grammar/g026_may_and_might.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Previous audit retained. Recheck the affected results before reusing them.",
+      "historical_checks_G021_G025": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2748,8 +2844,37 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G026_G030": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g025_must_and_cant.html",
+          "eng/grammar/en/g025_must_and_cant.html",
+          "eng/grammar/es/g025_must_and_cant.html",
+          "eng/grammar/hi/g025_must_and_cant.html",
+          "eng/grammar/vi/g025_must_and_cant.html",
+          "eng/single/grammar__g025_must_and_cant.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g026_may_and_might.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2758,14 +2883,14 @@
       "initial_sha256": "bb4c32809dd3c709d1b44ae9371b717e395715a027b4d180ea8e804cc0de44f7",
       "sha256": "bb4c32809dd3c709d1b44ae9371b717e395715a027b4d180ea8e804cc0de44f7",
       "generated_file_sha256": {
-        "eng/grammar/g026_may_and_might.html": "1ef7a1aa010cdb5eb197cc310eddd7bf94ecc1feb62512c610d4d36878ca7f22",
-        "eng/grammar/en/g026_may_and_might.html": "135076f00eeecc9dc5fc73dc4114bb4e4b42f232769481d25c1ba76bac2f1d88",
-        "eng/grammar/es/g026_may_and_might.html": "8a84115e0a7c8ad42b63ea810ff6bd69cf8e4b468bc7c4dbfc3d6e3446826b8b",
-        "eng/grammar/hi/g026_may_and_might.html": "de50b3a6b3d47cbdf8649669678b82040388402c128358eb95d888a005895317",
-        "eng/grammar/vi/g026_may_and_might.html": "9e909367907a8f2fc7f9a894145021dc63b7835281c62a0b64461b81b8d9f4a8",
-        "eng/single/grammar__g026_may_and_might.html": "f7f0d067e238dddb638361d3bf3096212ab04031502dc91a9d5981c5534e1429"
+        "eng/grammar/g026_may_and_might.html": "d396821d50a89c337a98bb2b25a35e95e872b8d767a391f098571ff2913d4b99",
+        "eng/grammar/en/g026_may_and_might.html": "1d7d314c83df335da01dcd03c085efc414e3c44f753e6a96a3ce17ef0f8dc0d8",
+        "eng/grammar/es/g026_may_and_might.html": "92597abb53191b5fac254c88dce7913aa53304aefd3808064ef8e248332d9f00",
+        "eng/grammar/hi/g026_may_and_might.html": "5cecf6ccbf8b9f6fb3a4df095dd8e8e40241ce7ab6198dd2d008d5c67cfa3e51",
+        "eng/grammar/vi/g026_may_and_might.html": "9d0ef84346a46376b2233970bf1645751402ebea0487deaf4e3b22650d65ada9",
+        "eng/single/grammar__g026_may_and_might.html": "fb9a6b2bbc725f000763918d72cec1d69a17aeac72b188c2c32459f545efe000"
       },
-      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
       "blind_solutions": {
         "sort": [
           0,
@@ -2813,26 +2938,54 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G26-01",
         "G26-02",
         "G26-03",
-        "G26-04"
+        "G26-04",
+        "G27-03"
       ],
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 28
-      }
-    },
-    {
-      "path": "content/eng/grammar/g027_may_might_future.json",
-      "in_pilot": false,
-      "checks": {
+        "clips": 28,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "pre_retest_generated_file_sha256": {
+        "eng/grammar/g026_may_and_might.html": "1ef7a1aa010cdb5eb197cc310eddd7bf94ecc1feb62512c610d4d36878ca7f22",
+        "eng/grammar/en/g026_may_and_might.html": "135076f00eeecc9dc5fc73dc4114bb4e4b42f232769481d25c1ba76bac2f1d88",
+        "eng/grammar/es/g026_may_and_might.html": "8a84115e0a7c8ad42b63ea810ff6bd69cf8e4b468bc7c4dbfc3d6e3446826b8b",
+        "eng/grammar/hi/g026_may_and_might.html": "de50b3a6b3d47cbdf8649669678b82040388402c128358eb95d888a005895317",
+        "eng/grammar/vi/g026_may_and_might.html": "9e909367907a8f2fc7f9a894145021dc63b7835281c62a0b64461b81b8d9f4a8",
+        "eng/single/grammar__g026_may_and_might.html": "f7f0d067e238dddb638361d3bf3096212ab04031502dc91a9d5981c5534e1429"
+      },
+      "pre_retest_shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "renderer_retest": "The long-highlight wrapping update triggered repeat technical, browser, grading and download checks against the new hashes.",
+      "requires_verification": [],
+      "assessment_note": "Each intended solution matched a stored answer. See the findings for additional defensible readings.",
+      "completion": "Historical audit retained. The revised chapter requires re-verification.",
+      "audio_evidence": {
+        "clips": 28,
+        "mapping": "Text, speaker roles and clip identifiers matched. All public MP3s matched local originals. Embedded and local audio decoded and waveforms matched.",
+        "transcription": "Whisper small checked every recording. No unresolved spoken-text discrepancy.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "historical_checks_G026_G030": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2841,8 +2994,38 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G031_G032": {
+        "source_changed": true,
+        "observed_source_sha256": "35cb481707cecd1798ffc85905f3ae0e0bec1ab99db9169744f94d3186c25fb6",
+        "changed_outputs": [
+          "eng/grammar/g026_may_and_might.html",
+          "eng/grammar/en/g026_may_and_might.html",
+          "eng/grammar/es/g026_may_and_might.html",
+          "eng/grammar/hi/g026_may_and_might.html",
+          "eng/grammar/vi/g026_may_and_might.html"
+        ],
+        "renderer_changed": false,
+        "reason": "The shared English learner-facing content changed since the previous audit. The historical standalone file still contains the earlier chapter payload. The previous findings are retained pending re-verification."
+      }
+    },
+    {
+      "path": "content/eng/grammar/g027_may_might_future.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2851,14 +3034,14 @@
       "initial_sha256": "7ccfacfbe95ad15a3e8c55b4f61becf763660200991b8825753c8f5040490bf9",
       "sha256": "7ccfacfbe95ad15a3e8c55b4f61becf763660200991b8825753c8f5040490bf9",
       "generated_file_sha256": {
-        "eng/grammar/g027_may_might_future.html": "54148039e9fa0cb9dd28f11cd7f539fff880427cade289b4dfc3e9eb66b9525d",
-        "eng/grammar/en/g027_may_might_future.html": "8e733b3a37b4d175888e48b7c6b27e947a166f32144bfb97af89a3b80445d512",
-        "eng/grammar/es/g027_may_might_future.html": "b6ca8d5985b8834b1873c6865cd593f7b3696530cb71bab542260b1208691e1b",
-        "eng/grammar/hi/g027_may_might_future.html": "e88b8e96bad61b04b84d6dac442406245811ec1c514a915c8bccee7fcc0e425f",
-        "eng/grammar/vi/g027_may_might_future.html": "dd90950f6a41e3ff2263ae9ad0ce4ca84187c561638c73a6d3b7a6de6e8a2bf3",
-        "eng/single/grammar__g027_may_might_future.html": "c8826c668a26d33637c17a2056cc527334b4c7dd9bc1845e683ed72539a3dbb2"
+        "eng/grammar/g027_may_might_future.html": "3e1353cde6b6cfc1382a9a1d448ac901568b27c5fa08b0b7406ce3facc2e85f0",
+        "eng/grammar/en/g027_may_might_future.html": "85115393a0781a4a86eb8a6622ae2d0a2fe4ec9e1cf50c04cd677449b944dca8",
+        "eng/grammar/es/g027_may_might_future.html": "d41667d1ac1bf155b07d5e98c45ca7d7d7984980b7c8a614cab727327a7305c7",
+        "eng/grammar/hi/g027_may_might_future.html": "dfb17027155808bf553dac8c7e72f5d192a22271bce8d5e879798322c7eff34a",
+        "eng/grammar/vi/g027_may_might_future.html": "a6641edc0852a122a49ce331495beb1a5b36c2849b4c36d5597c8b7c69bed45e",
+        "eng/single/grammar__g027_may_might_future.html": "a210b8df2ac938057c529024594809fc387e229e7d1b33c3cbfb37b042c62786"
       },
-      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
       "blind_solutions": {
         "sort": [
           0,
@@ -2906,26 +3089,54 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G27-01",
         "G27-02",
         "G27-03",
-        "G27-04"
+        "G27-04",
+        "G27-05"
       ],
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 30
-      }
-    },
-    {
-      "path": "content/eng/grammar/g028_have_to_and_must.json",
-      "in_pilot": false,
-      "checks": {
+        "clips": 30,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "pre_retest_generated_file_sha256": {
+        "eng/grammar/g027_may_might_future.html": "54148039e9fa0cb9dd28f11cd7f539fff880427cade289b4dfc3e9eb66b9525d",
+        "eng/grammar/en/g027_may_might_future.html": "8e733b3a37b4d175888e48b7c6b27e947a166f32144bfb97af89a3b80445d512",
+        "eng/grammar/es/g027_may_might_future.html": "b6ca8d5985b8834b1873c6865cd593f7b3696530cb71bab542260b1208691e1b",
+        "eng/grammar/hi/g027_may_might_future.html": "e88b8e96bad61b04b84d6dac442406245811ec1c514a915c8bccee7fcc0e425f",
+        "eng/grammar/vi/g027_may_might_future.html": "dd90950f6a41e3ff2263ae9ad0ce4ca84187c561638c73a6d3b7a6de6e8a2bf3",
+        "eng/single/grammar__g027_may_might_future.html": "c8826c668a26d33637c17a2056cc527334b4c7dd9bc1845e683ed72539a3dbb2"
+      },
+      "pre_retest_shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "renderer_retest": "The long-highlight wrapping update triggered repeat technical, browser, grading and download checks against the new hashes.",
+      "requires_verification": [],
+      "assessment_note": "Each intended solution matched a stored answer. See the findings for additional defensible readings.",
+      "completion": "Historical audit retained. The revised chapter requires re-verification.",
+      "audio_evidence": {
+        "clips": 30,
+        "mapping": "Text, speaker roles and clip identifiers matched. All public MP3s matched local originals. Embedded and local audio decoded and waveforms matched.",
+        "transcription": "Whisper small checked every recording. No unresolved spoken-text discrepancy.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "historical_checks_G026_G030": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -2934,8 +3145,38 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G031_G032": {
+        "source_changed": true,
+        "observed_source_sha256": "9115c98f5f1f89a125fb5ed0a1517e979d0195cd70f50a79f4420d3c0c281663",
+        "changed_outputs": [
+          "eng/grammar/g027_may_might_future.html",
+          "eng/grammar/en/g027_may_might_future.html",
+          "eng/grammar/es/g027_may_might_future.html",
+          "eng/grammar/hi/g027_may_might_future.html",
+          "eng/grammar/vi/g027_may_might_future.html"
+        ],
+        "renderer_changed": false,
+        "reason": "The shared English learner-facing content changed since the previous audit. The historical standalone file still contains the earlier chapter payload. The previous findings are retained pending re-verification."
+      }
+    },
+    {
+      "path": "content/eng/grammar/g028_have_to_and_must.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2944,14 +3185,14 @@
       "initial_sha256": "fd870bd8adc1c11bad550d82290b42e48ec9f994e30d2a4c567fb2cd627d9b32",
       "sha256": "fd870bd8adc1c11bad550d82290b42e48ec9f994e30d2a4c567fb2cd627d9b32",
       "generated_file_sha256": {
-        "eng/grammar/g028_have_to_and_must.html": "ad3f4c0081d5dc0d633ff19f6cf88a8c87c6d676284950824abf89b830f626c4",
-        "eng/grammar/en/g028_have_to_and_must.html": "cde2c85ef3bb3da120c7f999354017a64bc577f1b9408cb77b2b97d158dda400",
-        "eng/grammar/es/g028_have_to_and_must.html": "fdda2095fdad36f7133f73cd8ac8eb0e008a00265c1bbff592cb926053dbd8b7",
-        "eng/grammar/hi/g028_have_to_and_must.html": "7e823ee4816b23cb9784848c1948c7043b1966a37f12bb3cd103ebdcffa8ab2f",
-        "eng/grammar/vi/g028_have_to_and_must.html": "5e09de99e2739f6217ca2ec7bc7a5eee611527ea5b4db74ec6c275469219519f",
-        "eng/single/grammar__g028_have_to_and_must.html": "2d62ceef0836e2d8589550f0ee771b7b96e5a97228d7832ef6d9a46c716b7c9b"
+        "eng/grammar/g028_have_to_and_must.html": "f9c75c608501d38bbf1b405e008590aa2cedf5e9963c8be2be034dfc9291c3ba",
+        "eng/grammar/en/g028_have_to_and_must.html": "922bbc3b4e0f3991d1ff6822b27e9b27111e8308051e52a1c5f59040c09f4a99",
+        "eng/grammar/es/g028_have_to_and_must.html": "f2713b3d6c598dd6221d8c70f0563809f901ac04945f5201c9ac0fda81428f2b",
+        "eng/grammar/hi/g028_have_to_and_must.html": "b94a8ee38a257d0b76f128fda4682338dca57d338b10e88c8b2dbf3615e2a103",
+        "eng/grammar/vi/g028_have_to_and_must.html": "40b67a39c1d029253818e1ec49c254d4f02e166b2c71762566987b1546abfeda",
+        "eng/single/grammar__g028_have_to_and_must.html": "b066f1a543e06a38ac99f96327d37465f0af9e18ea649d90737a4ccf2bef96bc"
       },
-      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
       "blind_solutions": {
         "sort": [
           0,
@@ -2999,27 +3240,56 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G28-01",
         "G28-02",
         "G28-03",
         "G28-04",
-        "G28-05"
+        "G28-05",
+        "G28-06"
       ],
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 29
-      }
-    },
-    {
-      "path": "content/eng/grammar/g029_must_mustnt_neednt.json",
-      "in_pilot": false,
-      "checks": {
+        "clips": 29,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "pre_retest_generated_file_sha256": {
+        "eng/grammar/g028_have_to_and_must.html": "ad3f4c0081d5dc0d633ff19f6cf88a8c87c6d676284950824abf89b830f626c4",
+        "eng/grammar/en/g028_have_to_and_must.html": "cde2c85ef3bb3da120c7f999354017a64bc577f1b9408cb77b2b97d158dda400",
+        "eng/grammar/es/g028_have_to_and_must.html": "fdda2095fdad36f7133f73cd8ac8eb0e008a00265c1bbff592cb926053dbd8b7",
+        "eng/grammar/hi/g028_have_to_and_must.html": "7e823ee4816b23cb9784848c1948c7043b1966a37f12bb3cd103ebdcffa8ab2f",
+        "eng/grammar/vi/g028_have_to_and_must.html": "5e09de99e2739f6217ca2ec7bc7a5eee611527ea5b4db74ec6c275469219519f",
+        "eng/single/grammar__g028_have_to_and_must.html": "2d62ceef0836e2d8589550f0ee771b7b96e5a97228d7832ef6d9a46c716b7c9b"
+      },
+      "pre_retest_shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "renderer_retest": "The long-highlight wrapping update triggered repeat technical, browser, grading and download checks against the new hashes.",
+      "requires_verification": [],
+      "assessment_note": "Each intended solution matched a stored answer. See the findings for additional defensible readings.",
+      "completion": "Historical audit retained. The revised chapter requires re-verification.",
+      "audio_evidence": {
+        "clips": 29,
+        "mapping": "Text, speaker roles and clip identifiers matched. All public MP3s matched local originals. Embedded and local audio decoded and waveforms matched.",
+        "transcription": "Whisper small checked every recording. No unresolved spoken-text discrepancy.",
+        "human_listening": "REQUIRES VERIFICATION",
+        "clip_20": "Small transcribed dentist. Medium and large-v3 both recovered the scripted possessive."
+      },
+      "historical_checks_G026_G030": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -3028,8 +3298,38 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G031_G032": {
+        "source_changed": true,
+        "observed_source_sha256": "d64c05687e2bbe6c722cb32b51624bcfd7aa6e57330085a546bcf939290cbe4a",
+        "changed_outputs": [
+          "eng/grammar/g028_have_to_and_must.html",
+          "eng/grammar/en/g028_have_to_and_must.html",
+          "eng/grammar/es/g028_have_to_and_must.html",
+          "eng/grammar/hi/g028_have_to_and_must.html",
+          "eng/grammar/vi/g028_have_to_and_must.html"
+        ],
+        "renderer_changed": false,
+        "reason": "The shared English learner-facing content changed since the previous audit. The historical standalone file still contains the earlier chapter payload. The previous findings are retained pending re-verification."
+      }
+    },
+    {
+      "path": "content/eng/grammar/g029_must_mustnt_neednt.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -3038,14 +3338,14 @@
       "initial_sha256": "4389ba5692b2b4df7a1ace857f404011a5fdabea447ee25b44a530eab589f0c6",
       "sha256": "4389ba5692b2b4df7a1ace857f404011a5fdabea447ee25b44a530eab589f0c6",
       "generated_file_sha256": {
-        "eng/grammar/g029_must_mustnt_neednt.html": "cc797c6847d682ba69fc4c7ea0b3d90ac8e9c2bdefcf78b8cd57d8703652494b",
-        "eng/grammar/en/g029_must_mustnt_neednt.html": "cc5526905d86f21e4acf5e3bc898744e4c0df4eccbb2fc8c2c80fbeee6349a28",
-        "eng/grammar/es/g029_must_mustnt_neednt.html": "6be0d8ade158408f0138452bfb5cc27f7afd950923edeabc5ab20aa8dc9b80f8",
-        "eng/grammar/hi/g029_must_mustnt_neednt.html": "77cc709616d4c53419fd159ebd66a1f0942274303a8fe4c8ea4a0c4efda706c6",
-        "eng/grammar/vi/g029_must_mustnt_neednt.html": "e6b581f27a823b0419a3bca8d30b2163a69fc3d1694b928d2e5b4c09fb9bad89",
-        "eng/single/grammar__g029_must_mustnt_neednt.html": "6ddbd19ede13157cb46b5a54146b2404866c1d796f5dd9d185a59940ad13eaef"
+        "eng/grammar/g029_must_mustnt_neednt.html": "873adebad6e34416d4a9ceee8aa309289153f9e9048249a49dbedda25c24ac71",
+        "eng/grammar/en/g029_must_mustnt_neednt.html": "8a72eb3dd40618920f3f84d105da2632adb0b7edadc0b42d7169b51d88d92e57",
+        "eng/grammar/es/g029_must_mustnt_neednt.html": "6be94a4d76a1bd2d6e087d4780231e55b21c0ecc845652963d8a036746b59a2d",
+        "eng/grammar/hi/g029_must_mustnt_neednt.html": "f2fd35f880bd9badec6ec6652ae94c0364e22f82d1886a82494798eb1f12c119",
+        "eng/grammar/vi/g029_must_mustnt_neednt.html": "3bf45a29c7dfcccfcf2cb78c8248d15a9f4f7fce967f44bc3ed8e0d239043377",
+        "eng/single/grammar__g029_must_mustnt_neednt.html": "e60d03b2a692d85566ff2eb55fb0917672191ceefbc3845db864b3cb95005e53"
       },
-      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
       "blind_solutions": {
         "sort": [
           0,
@@ -3093,6 +3393,7 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G29-01",
         "G29-02",
         "G29-03",
@@ -3102,18 +3403,44 @@
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 29
-      }
-    },
-    {
-      "path": "content/eng/grammar/g030_should.json",
-      "in_pilot": false,
-      "checks": {
+        "clips": 29,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "pre_retest_generated_file_sha256": {
+        "eng/grammar/g029_must_mustnt_neednt.html": "cc797c6847d682ba69fc4c7ea0b3d90ac8e9c2bdefcf78b8cd57d8703652494b",
+        "eng/grammar/en/g029_must_mustnt_neednt.html": "cc5526905d86f21e4acf5e3bc898744e4c0df4eccbb2fc8c2c80fbeee6349a28",
+        "eng/grammar/es/g029_must_mustnt_neednt.html": "6be0d8ade158408f0138452bfb5cc27f7afd950923edeabc5ab20aa8dc9b80f8",
+        "eng/grammar/hi/g029_must_mustnt_neednt.html": "77cc709616d4c53419fd159ebd66a1f0942274303a8fe4c8ea4a0c4efda706c6",
+        "eng/grammar/vi/g029_must_mustnt_neednt.html": "e6b581f27a823b0419a3bca8d30b2163a69fc3d1694b928d2e5b4c09fb9bad89",
+        "eng/single/grammar__g029_must_mustnt_neednt.html": "6ddbd19ede13157cb46b5a54146b2404866c1d796f5dd9d185a59940ad13eaef"
+      },
+      "pre_retest_shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "renderer_retest": "The long-highlight wrapping update triggered repeat technical, browser, grading and download checks against the new hashes.",
+      "requires_verification": [],
+      "assessment_note": "Each intended solution matched a stored answer. See the findings for additional defensible readings.",
+      "completion": "Historical audit retained. The revised chapter requires re-verification.",
+      "audio_evidence": {
+        "clips": 29,
+        "mapping": "Text, speaker roles and clip identifiers matched. All public MP3s matched local originals. Embedded and local audio decoded and waveforms matched.",
+        "transcription": "Whisper small checked every recording. No unresolved spoken-text discrepancy.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "historical_checks_G026_G030": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -3122,8 +3449,38 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G031_G032": {
+        "source_changed": true,
+        "observed_source_sha256": "426a7d3f78637059be0d6fd3e78b51edc2ee9ded2810cd76d5dd53ccf99d0653",
+        "changed_outputs": [
+          "eng/grammar/g029_must_mustnt_neednt.html",
+          "eng/grammar/en/g029_must_mustnt_neednt.html",
+          "eng/grammar/es/g029_must_mustnt_neednt.html",
+          "eng/grammar/hi/g029_must_mustnt_neednt.html",
+          "eng/grammar/vi/g029_must_mustnt_neednt.html"
+        ],
+        "renderer_changed": false,
+        "reason": "The shared English learner-facing content changed since the previous audit. The historical standalone file still contains the earlier chapter payload. The previous findings are retained pending re-verification."
+      }
+    },
+    {
+      "path": "content/eng/grammar/g030_should.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -3132,14 +3489,14 @@
       "initial_sha256": "fa19ec9949397b8721715fe49088c413ee552141e287917e55990c5b98fc384f",
       "sha256": "fa19ec9949397b8721715fe49088c413ee552141e287917e55990c5b98fc384f",
       "generated_file_sha256": {
-        "eng/grammar/g030_should.html": "8632025bbd90d33748c7ae9e953b81e876db02a20deb8c124b8f2ae9aff3acea",
-        "eng/grammar/en/g030_should.html": "fea80fc04101f85fbf8801cdefceeafd060e6bfbc798ceb15e9e4bc089a67709",
-        "eng/grammar/es/g030_should.html": "f5aa3908785be4c687d369582921a6a77b5ec16cd7795ab88cc305e85de9bd9f",
-        "eng/grammar/hi/g030_should.html": "81d18a123439f70c5cc942e97b8e874d00fefc146ce972d0a3118ac5f54657b3",
-        "eng/grammar/vi/g030_should.html": "0bf2f20c07e0971527dae704493992d13d944c8965956fc6a6c9d08ac9ff2c8f",
-        "eng/single/grammar__g030_should.html": "e558257fa9b94c0c9628e8d099b1abf53021f0e73212ac997de84e0b59a4a72a"
+        "eng/grammar/g030_should.html": "80fe2d15db5b1ab3793bdddff9677e6f25080cc61e943e59f81fcc9660db4067",
+        "eng/grammar/en/g030_should.html": "7772cd2a243710d5c15678649df143474203aa5633aa9cd0d51febfb167e433c",
+        "eng/grammar/es/g030_should.html": "2168f7f43662312766c952353a188f01f138333268c4676a1cfe5f3d44cb5fd3",
+        "eng/grammar/hi/g030_should.html": "f295f0f999532e6eea39fbf930a3653257ee6128511667ec6aa7438fbdb65f4c",
+        "eng/grammar/vi/g030_should.html": "2da6df0224aaf46c77f65568359b271516873d0ac99cc083b4058d78a64d9537",
+        "eng/single/grammar__g030_should.html": "d67d04bd2a094810378504f4dba2816ba5021433f4bfc1ef850524b6ab50c8b8"
       },
-      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
       "blind_solutions": {
         "sort": [
           0,
@@ -3187,6 +3544,7 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G30-01",
         "G30-02",
         "G30-03",
@@ -3196,47 +3554,311 @@
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 28
+        "clips": 28,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "pre_retest_generated_file_sha256": {
+        "eng/grammar/g030_should.html": "8632025bbd90d33748c7ae9e953b81e876db02a20deb8c124b8f2ae9aff3acea",
+        "eng/grammar/en/g030_should.html": "fea80fc04101f85fbf8801cdefceeafd060e6bfbc798ceb15e9e4bc089a67709",
+        "eng/grammar/es/g030_should.html": "f5aa3908785be4c687d369582921a6a77b5ec16cd7795ab88cc305e85de9bd9f",
+        "eng/grammar/hi/g030_should.html": "81d18a123439f70c5cc942e97b8e874d00fefc146ce972d0a3118ac5f54657b3",
+        "eng/grammar/vi/g030_should.html": "0bf2f20c07e0971527dae704493992d13d944c8965956fc6a6c9d08ac9ff2c8f",
+        "eng/single/grammar__g030_should.html": "e558257fa9b94c0c9628e8d099b1abf53021f0e73212ac997de84e0b59a4a72a"
+      },
+      "pre_retest_shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "renderer_retest": "The long-highlight wrapping update triggered repeat technical, browser, grading and download checks against the new hashes.",
+      "requires_verification": [],
+      "assessment_note": "Quiz 8 has no grammatical completion. Null records the independent result. The grader accepts the duplicated I. See G30-01.",
+      "completion": "Historical audit retained. The revised chapter requires re-verification.",
+      "audio_evidence": {
+        "clips": 28,
+        "mapping": "Text, speaker roles and clip identifiers matched. All public MP3s matched local originals. Embedded and local audio decoded and waveforms matched.",
+        "transcription": "Whisper small checked every recording. No unresolved spoken-text discrepancy.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "historical_checks_G026_G030": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G031_G032": {
+        "source_changed": true,
+        "observed_source_sha256": "ed7464807bb16c2084d831b9059ec0248b9986f69eebc6b6a917f0613c5071f6",
+        "changed_outputs": [
+          "eng/grammar/g030_should.html",
+          "eng/grammar/en/g030_should.html",
+          "eng/grammar/es/g030_should.html",
+          "eng/grammar/hi/g030_should.html",
+          "eng/grammar/vi/g030_should.html"
+        ],
+        "renderer_changed": false,
+        "reason": "The shared English learner-facing content changed since the previous audit. The historical standalone file still contains the earlier chapter payload. The previous findings are retained pending re-verification."
       }
     },
     {
       "path": "content/eng/grammar/g031_should_suggest_insist.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G31",
+      "title": "should after suggest, insist, important",
+      "initial_sha256": "e7ebdc79d2323954b79b036af12f5f5d75463319fca6621b619ab73f74f67f73",
+      "sha256": "e7ebdc79d2323954b79b036af12f5f5d75463319fca6621b619ab73f74f67f73",
+      "generated_file_sha256": {
+        "eng/grammar/g031_should_suggest_insist.html": "099b6a5e2d76b99e7c8c438d9cabc64afa7cd169bdd8ac1252c468ce265d6ed6",
+        "eng/grammar/en/g031_should_suggest_insist.html": "b823ab26a2f489c36b4f789f6e1db87413384dbaf699f899b805b08cb514ebef",
+        "eng/grammar/es/g031_should_suggest_insist.html": "fb96066d7034021524d56ebc0b21e23720594d1b7cd64f1e6170ee3684b4f93e",
+        "eng/grammar/hi/g031_should_suggest_insist.html": "d78c50805cf1611b8802d5c94926285576eaf03d1a9e86e75ef5dde75ab601b5",
+        "eng/grammar/vi/g031_should_suggest_insist.html": "2eb7b4177960d8efceb5de10cca7fbb7d515d46625e57209ef744024ef8a49c0",
+        "eng/single/grammar__g031_should_suggest_insist.html": "4c75dac256be17661906a5be1bc14fac537103927fdc07dfeb2c7f2197f55ffa"
+      },
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "type": [
+          "should read",
+          "should forget",
+          "should change",
+          "should give",
+          "should wear"
+        ],
+        "fix": [
+          "She suggested that I should see a doctor.",
+          "If it should rain, bring the washing in.",
+          "I insisted that Ben should pay."
+        ],
+        "hear": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "quiz": [
+          0,
+          1,
+          2,
+          1,
+          0,
+          2,
+          0,
+          1
+        ]
+      },
+      "findings": [
+        "G31-01",
+        "G31-02",
+        "G31-03",
+        "G31-04"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 30,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_points_per_language": 7
+      },
+      "audit_standards_sha256": "4b4bd4b65fee4d2f4f6fb5f4e942cbfb3e41f89c38d62818bc73cedff51e567f",
+      "script_sha256": "b6ece45adfe7d6bbf360db3273740db2f81b7c019528dd2173f2637c890d4586",
+      "audio_evidence": {
+        "clips": 30,
+        "mapping": "Public MP3s matched local originals byte for byte. Embedded audio was decoded and compared with the originals. The downloaded file’s embedded audio and clip map matched the local standalone copy.",
+        "transcription": "Whisper medium transcribed every clip. Comparison with the written lines found no discrepancy in a target form.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "requires_verification": [
+        "Human listening for pronunciation, prosody and recording quality."
+      ],
+      "assessment_note": "Independent solutions matched every designated key. See the issue IDs for accepted alternatives, rejected answers and interpretation.",
+      "browser_evidence": "Tested public pages, local single files and actual downloads. Correct and incorrect states, retry, scoring, reset, navigation, translations and audio controls exercised. Chromium reported an aborted view transition on index-to-chapter navigation. The correct chapter opened in both cases.",
+      "completion": "All five language reviews and scoped technical and functional tests completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g032_in_on_at.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — NO ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — NO ISSUES FOUND",
+        "functional_testing": "REVIEWED — NO ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G32",
+      "title": "in, on, at: time and place",
+      "initial_sha256": "4a5687a28f5c3b6ba252d86dfbb671572131c7adc16a0b7799214a4861261ea8",
+      "sha256": "4a5687a28f5c3b6ba252d86dfbb671572131c7adc16a0b7799214a4861261ea8",
+      "generated_file_sha256": {
+        "eng/grammar/g032_in_on_at.html": "5c830863d6c7ef47ed0fb32ac12de53122dbc5bff1a1734ba1321335c80b6742",
+        "eng/grammar/en/g032_in_on_at.html": "faa6840ae1cfde439c1ebeadd7fecf48f0d13dfd733f42ab5ab21b7a97ec7a48",
+        "eng/grammar/es/g032_in_on_at.html": "aebd56aa91693e20f0b0925ebcebbed62ea289502fdb1dea4bddd002cbec3488",
+        "eng/grammar/hi/g032_in_on_at.html": "a7bb927240c01cb06f9f9eed5f4fdd10c3e0a2b1e317571e71fe481093c0381c",
+        "eng/grammar/vi/g032_in_on_at.html": "ba52a9054060fc65a73e72005ca3ccd4130a368f2616891e976dc7d9dc02ad30",
+        "eng/single/grammar__g032_in_on_at.html": "51d1a25a27b600b1cb50a46c4a3bf662196764e937a4203a6fd7161d51e62b68"
+      },
+      "shared_renderer_sha256": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
+      "blind_solutions": {
+        "sort": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        "choose": [
+          2,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "type": [
+          "at",
+          "on",
+          "in",
+          "on",
+          "at"
+        ],
+        "fix": [
+          "See you on Monday.",
+          "I'm at home.",
+          "The keys are on the table.",
+          "My birthday is in June."
+        ],
+        "hear": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "quiz": [
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      "findings": [
+        "G32-01",
+        "G32-02",
+        "G32-03",
+        "G32-04"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 4,
+        "mistakes": 8,
+        "practice": 28,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_points_per_language": 10
+      },
+      "audit_standards_sha256": "4b4bd4b65fee4d2f4f6fb5f4e942cbfb3e41f89c38d62818bc73cedff51e567f",
+      "script_sha256": "bf5b92adcd79d235ae158569a0d0e89f5ed7bd4f08858978a523bf0d384be1f6",
+      "audio_evidence": {
+        "clips": 31,
+        "mapping": "Public MP3s matched local originals byte for byte. Embedded audio was decoded and compared with the originals. The downloaded file’s embedded audio and clip map matched the local standalone copy.",
+        "transcription": "Whisper medium transcribed every clip. Comparison with the written lines found no discrepancy in a target form.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "requires_verification": [
+        "Human listening for pronunciation, prosody and recording quality."
+      ],
+      "assessment_note": "Independent solutions matched every designated key. Quiz 3 and Fix 1–2 reject natural answers. Sort 6 and Quiz 7 allow less likely readings.",
+      "browser_evidence": "Tested public pages, local single files and actual downloads. Correct and incorrect states, retry, scoring, reset, navigation, translations and audio controls exercised. Chromium reported an aborted view transition on index-to-chapter navigation. The correct chapter opened in both cases.",
+      "completion": "All five language reviews and scoped technical and functional tests completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/past_continuous.json",
@@ -3533,14 +4155,14 @@
     "tools/grammar_chapter.py": "bd4cbad459e2eb3cb14c401872ccf071a9a1127e0ce3100a4fbce759f521189e"
   },
   "reverification_rule": "When a source hash changes, mark the corresponding checks REQUIRES VERIFICATION before reusing prior results. Changes in shared dependencies or generated files require renewed affected technical and functional checks.",
-  "issue_count": 191,
+  "issue_count": 201,
   "severity_counts": {
-    "CRITICAL": 83,
-    "MAJOR": 54,
-    "MINOR": 47,
+    "CRITICAL": 85,
+    "MAJOR": 57,
+    "MINOR": 52,
     "ADVISORY": 7
   },
-  "remaining_files": 21,
+  "remaining_files": 19,
   "batch_2026_12_08": {
     "lesson_ids": [
       "G6",
@@ -3811,5 +4433,130 @@
     },
     "human_listening": "REQUIRES VERIFICATION",
     "unstarted_inventory_files": 26
+  },
+  "batch_G026_G030": {
+    "audit_date": "2026-12-08",
+    "lesson_ids": [
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30"
+    ],
+    "finding_count": 26,
+    "new_issue_ids": 25,
+    "reproduced_prior_issues": [
+      "SH-08"
+    ],
+    "severity_counts": {
+      "CRITICAL": 7,
+      "MAJOR": 8,
+      "MINOR": 11,
+      "ADVISORY": 0
+    },
+    "language_counts": {
+      "English": {
+        "CRITICAL": 7,
+        "MAJOR": 6,
+        "MINOR": 9,
+        "ADVISORY": 0
+      },
+      "Burmese": {
+        "CRITICAL": 7,
+        "MAJOR": 5,
+        "MINOR": 8,
+        "ADVISORY": 0
+      },
+      "Spanish": {
+        "CRITICAL": 7,
+        "MAJOR": 6,
+        "MINOR": 7,
+        "ADVISORY": 0
+      },
+      "Hindi": {
+        "CRITICAL": 7,
+        "MAJOR": 5,
+        "MINOR": 9,
+        "ADVISORY": 0
+      },
+      "Vietnamese": {
+        "CRITICAL": 7,
+        "MAJOR": 6,
+        "MINOR": 8,
+        "ADVISORY": 0
+      }
+    },
+    "shared_dependencies": {
+      "tools/grammar_chapter.html": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
+      "tools/grammar_chapter.py": "451a15de6567084ec64e5c741f57560acd4cc7a3aed94068013de86bee23e2c9"
+    },
+    "audited_source_hashes_stable": true,
+    "earlier_batch_hash_changes": [
+      "G21",
+      "G22",
+      "G23",
+      "G24",
+      "G25"
+    ],
+    "browser": "Chromium on Windows, 390 and 1280 px, public pages and detached single files.",
+    "reference_book": {
+      "rewrite": 0,
+      "recorded_occurrences": {
+        "G26": 0,
+        "G27": 0,
+        "G28": 2,
+        "G29": 2,
+        "G30": 3
+      }
+    },
+    "human_listening": "REQUIRES VERIFICATION",
+    "unstarted_inventory_files": 21
+  },
+  "batch_G031_G032": {
+    "audit_date": "2026-12-08",
+    "lesson_ids": [
+      "G31",
+      "G32"
+    ],
+    "finding_count": 8,
+    "new_issue_ids": [
+      "G31-01",
+      "G31-02",
+      "G31-03",
+      "G31-04",
+      "G32-01",
+      "G32-02",
+      "G32-03",
+      "G32-04"
+    ],
+    "severity_counts": {
+      "CRITICAL": 2,
+      "MAJOR": 3,
+      "MINOR": 3,
+      "ADVISORY": 0
+    },
+    "language_counts": {
+      "English": 7,
+      "Burmese": 7,
+      "Spanish": 7,
+      "Hindi": 7,
+      "Vietnamese": 8
+    },
+    "standards_sha256": "4b4bd4b65fee4d2f4f6fb5f4e942cbfb3e41f89c38d62818bc73cedff51e567f",
+    "shared_dependencies": {
+      "tools/grammar_chapter.html": "6f36f559171bec4478f7e5b589f24075beb6dd638a98ca6c8570a0b02c195f2b",
+      "tools/grammar_chapter.py": "451a15de6567084ec64e5c741f57560acd4cc7a3aed94068013de86bee23e2c9"
+    },
+    "audited_source_hashes_stable": true,
+    "earlier_batch_hash_changes": [
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30"
+    ],
+    "browser": "Chromium on Windows, public pages and standalone files, all five languages at 390 and 1280 CSS pixels. Actual downloads tested with network disabled.",
+    "human_listening": "REQUIRES VERIFICATION",
+    "unstarted_inventory_files": 19
   }
 }

@@ -194,7 +194,7 @@
               "my": "ခဏနေ ရောက်လာမှာပါ။ ခုနစ်နာရီအတွက် မှာထားတာ။",
               "es": "Debe de llegar en cualquier momento. Lo pedí para las siete.",
               "hi": "बस आती ही होगी। मैंने सात बजे के लिए बुलाई थी।",
-              "vi": "Chắc nó sắp tới rồi. Anh đặt lúc bảy giờ."
+              "vi": "Chắc nó sắp tới rồi. Anh đã đặt xe đến đón lúc bảy giờ."
             }
           },
           {
@@ -588,7 +588,7 @@
             "answer": 1
           },
           {
-            "s": "I feel sick. I ___ three ice creams.",
+            "s": "I feel sick. I ___ those three ice creams.",
             "options": [
               "shouldn't eat",
               "shouldn't ate",
@@ -725,7 +725,7 @@
         "answer": 2
       },
       {
-        "s": "She's angry with me. I ___ that.",
+        "s": "She's angry with me. I ___ that yesterday.",
         "options": ["shouldn't say", "shouldn't have said", "shouldn't said"],
         "answer": 1
       },
@@ -745,7 +745,7 @@
         "answer": 2
       },
       {
-        "s": "___ I tell him the truth?",
+        "s": "___ tell him the truth?",
         "options": ["Do I should", "Should I", "Should I to"],
         "answer": 1
       }

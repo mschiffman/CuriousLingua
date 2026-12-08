@@ -269,7 +269,7 @@
             "tr": {
               "my": "မမြင်ဘဲ မနေနိုင်ဘူး။ ငါးခါ ပို့ထားတာ။",
               "es": "No puede no haberlo visto. Lo mandé cinco veces.",
-              "hi": "उससे छूट ही नहीं सकता। मैंने पाँच बार भेजा है।",
+              "hi": "ऐसा हो ही नहीं सकता कि उसने न देखा हो। मैंने पाँच बार भेजा है।",
               "vi": "Không thể nào không thấy được. Em gửi năm lần rồi."
             }
           },
@@ -724,7 +724,7 @@
         "answer": 2
       },
       {
-        "s": "'Why didn't she come?' 'She ___ about the party.'",
+        "s": "'Why didn't she come on Saturday?' 'She ___ about the party at the time.'",
         "options": ["might not have known", "might not know", "might not knew"],
         "answer": 0
       },
