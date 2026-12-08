@@ -1,6 +1,6 @@
 {
   "audit_date": "2026-12-08",
-  "scope": "Earlier chapters preserved. Current authorized batch G21–G25.",
+  "scope": "Earlier chapters preserved. Current authorized batch G26–G30.",
   "lessons": [
     {
       "path": "content/eng/grammar/be_going_to.json",
@@ -1659,16 +1659,16 @@
       "path": "content/eng/grammar/g016_present_for_future.json",
       "in_pilot": false,
       "checks": {
-        "English": "REVIEWED — ISSUES FOUND",
-        "Burmese": "REVIEWED — ISSUES FOUND",
-        "Spanish": "REVIEWED — ISSUES FOUND",
-        "Hindi": "REVIEWED — ISSUES FOUND",
-        "Vietnamese": "REVIEWED — ISSUES FOUND",
-        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
-        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
-        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "REVIEWED — ISSUES FOUND",
-        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1730,12 +1730,8 @@
         "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g017_going_to.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier results retained. Source or generated-file changes require re-verification.",
+      "historical_checks_G016_G020": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1746,6 +1742,28 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G021_G025": {
+        "source_changed": true,
+        "changed_outputs": [],
+        "renderer_changed": false
+      }
+    },
+    {
+      "path": "content/eng/grammar/g017_going_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1805,12 +1823,8 @@
         "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g018_will_decisions.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier results retained. Source or generated-file changes require re-verification.",
+      "historical_checks_G016_G020": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1821,6 +1835,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G021_G025": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g017_going_to.html",
+          "eng/grammar/en/g017_going_to.html",
+          "eng/grammar/es/g017_going_to.html",
+          "eng/grammar/hi/g017_going_to.html",
+          "eng/grammar/vi/g017_going_to.html",
+          "eng/single/grammar__g017_going_to.html"
+        ],
+        "renderer_changed": false
+      }
+    },
+    {
+      "path": "content/eng/grammar/g018_will_decisions.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1884,12 +1927,8 @@
         "human_listening": "REQUIRES VERIFICATION",
         "clip_26": "Target: we’ll go. Small: Will Go. Medium and large-v3: Will gum. Listening decision required."
       },
-      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g019_will_predictions.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier results retained. Source or generated-file changes require re-verification.",
+      "historical_checks_G016_G020": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1900,6 +1939,28 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G021_G025": {
+        "source_changed": true,
+        "changed_outputs": [],
+        "renderer_changed": false
+      }
+    },
+    {
+      "path": "content/eng/grammar/g019_will_predictions.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1961,12 +2022,8 @@
         "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g020_will_or_going_to.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier results retained. Source or generated-file changes require re-verification.",
+      "historical_checks_G016_G020": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1977,6 +2034,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G021_G025": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g019_will_predictions.html",
+          "eng/grammar/en/g019_will_predictions.html",
+          "eng/grammar/es/g019_will_predictions.html",
+          "eng/grammar/hi/g019_will_predictions.html",
+          "eng/grammar/vi/g019_will_predictions.html",
+          "eng/single/grammar__g019_will_predictions.html"
+        ],
+        "renderer_changed": false
+      }
+    },
+    {
+      "path": "content/eng/grammar/g020_will_or_going_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2037,7 +2123,32 @@
         "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
+      "completion": "Earlier results retained. Source or generated-file changes require re-verification.",
+      "historical_checks_G016_G020": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G021_G025": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g020_will_or_going_to.html",
+          "eng/grammar/en/g020_will_or_going_to.html",
+          "eng/grammar/es/g020_will_or_going_to.html",
+          "eng/grammar/hi/g020_will_or_going_to.html",
+          "eng/grammar/vi/g020_will_or_going_to.html",
+          "eng/single/grammar__g020_will_or_going_to.html"
+        ],
+        "renderer_changed": false
+      }
     },
     {
       "path": "content/eng/grammar/g021_will_be_doing.json",
@@ -2051,8 +2162,8 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2116,6 +2227,7 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G21-01",
         "G21-02",
         "G21-03",
@@ -2125,13 +2237,33 @@
       "coverage": {
         "scene_lines": 24,
         "notice": 4,
-        "tables": 3,
-        "mistakes": 7,
-        "practice": 24,
         "speak": 4,
-        "quiz": 8,
-        "clips": 31
-      }
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [],
+      "assessment_note": "All independent intended solutions match a supplied answer. Grading and context issues are identified individually in the CSV.",
+      "audio_evidence": {
+        "clips": 31,
+        "mapping": "Clip numbering, expected text and speaker assignments matched. Public MP3 bytes matched local files. Local and embedded waveforms were decoded and compared.",
+        "transcription": "Whisper small, all clips. Formatting differences disregarded.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
     },
     {
       "path": "content/eng/grammar/g022_when_i_do.json",
@@ -2145,8 +2277,8 @@
         "grammar_accuracy": "REVIEWED — ISSUES FOUND",
         "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "IN PROGRESS",
-        "functional_testing": "IN PROGRESS",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -2210,11 +2342,481 @@
         ]
       },
       "findings": [
+        "SH-08",
         "G22-01",
         "G22-02",
         "G22-03",
         "G22-04",
-        "G22-05"
+        "G22-05",
+        "G22-06"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [
+        "G22-06"
+      ],
+      "assessment_note": "All independent intended solutions match a supplied answer. Grading and context issues are identified individually in the CSV.",
+      "audio_evidence": {
+        "clips": 31,
+        "mapping": "Clip numbering, expected text and speaker assignments matched. Public MP3 bytes matched local files. Local and embedded waveforms were decoded and compared.",
+        "transcription": "Whisper small, all clips. Formatting differences disregarded.",
+        "human_listening": "REQUIRES VERIFICATION",
+        "follow_up": "Clip 07 needs a listener. Small and medium omitted the target auxiliary and large-v3 recovered it. For clip 10, both larger models recovered the scripted news."
+      },
+      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
+    },
+    {
+      "path": "content/eng/grammar/g023_can_could_able_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G23",
+      "title": "can, could and (be) able to",
+      "initial_sha256": "7bcd0478321111bc41fde250d9ee82f1df23691e92fdf7f3392d6333fb81cf51",
+      "sha256": "7bcd0478321111bc41fde250d9ee82f1df23691e92fdf7f3392d6333fb81cf51",
+      "generated_file_sha256": {
+        "eng/grammar/g023_can_could_able_to.html": "ec72b67c00321657fcba1f19824ef5d523911e9ea4956c9251b12a8e2588fc8d",
+        "eng/grammar/en/g023_can_could_able_to.html": "1817e43b0207820ce3456696d07639b33363fc2c176668cddf279f05302815af",
+        "eng/grammar/es/g023_can_could_able_to.html": "c34a4380ed4cc19cd519c69a278f853053fbadf402d1ca99598aca4af17b0f9a",
+        "eng/grammar/hi/g023_can_could_able_to.html": "3ff5fc6040065dcef4134477239d4665c2727fa957174897b2f32f96a636ea74",
+        "eng/grammar/vi/g023_can_could_able_to.html": "16d9611a101186e281804c01e4d6b0ca9431d0200a0f1d6c1b86ea8af57dda63",
+        "eng/single/grammar__g023_can_could_able_to.html": "d801f2613cfd999d35169b242978754de1b299a93cf57bb7a9d515ed65b3017b"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "type": [
+          "can",
+          "be able to",
+          "been able to",
+          "can't",
+          "was able to"
+        ],
+        "fix": [
+          "I will be able to help you tomorrow.",
+          "She can swim.",
+          "I haven't been able to find a job."
+        ],
+        "hear": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "quiz": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "findings": [
+        "SH-08",
+        "G23-01",
+        "G23-02",
+        "G23-03",
+        "G23-04",
+        "G23-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [],
+      "assessment_note": "All independent intended solutions match a supplied answer. Grading and context issues are identified individually in the CSV.",
+      "audio_evidence": {
+        "clips": 31,
+        "mapping": "Clip numbering, expected text and speaker assignments matched. Public MP3 bytes matched local files. Local and embedded waveforms were decoded and compared.",
+        "transcription": "Whisper small, all clips. Formatting differences disregarded.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
+    },
+    {
+      "path": "content/eng/grammar/g024_could_have.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G24",
+      "title": "could (do) and could have (done)",
+      "initial_sha256": "787fbaf93e883dfb0b7e9e879b5b918888bb2d9a41418709785629a03575b514",
+      "sha256": "787fbaf93e883dfb0b7e9e879b5b918888bb2d9a41418709785629a03575b514",
+      "generated_file_sha256": {
+        "eng/grammar/g024_could_have.html": "25bc77a77de1f7be435fb6824d439a4ecd096b3b23778dc13db635e23b6d9b4b",
+        "eng/grammar/en/g024_could_have.html": "e1c9c54ce02b5da727e3717b74cc13c703d1009e845a9b5085e94465ead2dfc8",
+        "eng/grammar/es/g024_could_have.html": "0d523f926b0208acee65edaad6f8f65afbd685c6c6208aa0e66b265f1c397c78",
+        "eng/grammar/hi/g024_could_have.html": "5c3b3ffa7674fe56dc7507be14adcaf8f295131bc49bb13696c47455f56af9f4",
+        "eng/grammar/vi/g024_could_have.html": "946bedcfbe0c9e29442cb43dc51ffe395f5b67d65dd607f5419704bef1cf6ac9",
+        "eng/single/grammar__g024_could_have.html": "1ded8a2c259fe2ff633d304d3398bd83555f0df740aa1ab0fb832cf87375f347"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "type": [
+          "could have come",
+          "could be",
+          "could have been",
+          "couldn't have been",
+          "could pick"
+        ],
+        "fix": [
+          "I'm so hungry, I could eat a whole pizza.",
+          "You could have slept at Ben's.",
+          "Why did you walk? You could have taken a taxi."
+        ],
+        "hear": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "quiz": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "findings": [
+        "SH-08",
+        "G24-01",
+        "G24-02",
+        "G24-03",
+        "G24-04",
+        "G24-05",
+        "G24-06",
+        "G24-07"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 32,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [
+        "G24-07"
+      ],
+      "assessment_note": "All independent intended solutions match a supplied answer. Grading and context issues are identified individually in the CSV.",
+      "audio_evidence": {
+        "clips": 32,
+        "mapping": "Clip numbering, expected text and speaker assignments matched. Public MP3 bytes matched local files. Local and embedded waveforms were decoded and compared.",
+        "transcription": "Whisper small, all clips. Formatting differences disregarded.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
+    },
+    {
+      "path": "content/eng/grammar/g025_must_and_cant.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G25",
+      "title": "must and can't: I'm sure",
+      "initial_sha256": "f162e2c67b218a4d3dc11c567cdb0f3fd8eb0c8180bac568b3e4d0e65d6b9eb9",
+      "sha256": "f162e2c67b218a4d3dc11c567cdb0f3fd8eb0c8180bac568b3e4d0e65d6b9eb9",
+      "generated_file_sha256": {
+        "eng/grammar/g025_must_and_cant.html": "9a45d859a47bd7d80344c82e1e5b338bb77e76cc89049f478042b2629cbce710",
+        "eng/grammar/en/g025_must_and_cant.html": "3020eee62e93d182a7eb5c2b311c1dd72718f9acc4abc637959e30fc18923f90",
+        "eng/grammar/es/g025_must_and_cant.html": "7cac929b374590124d66292bd893afc687f825547f8738a8f3e8217200f32615",
+        "eng/grammar/hi/g025_must_and_cant.html": "181b8728d461c3c6a20ad1c5e629c21c2d8f49021d67c1bbd225606658cac0a9",
+        "eng/grammar/vi/g025_must_and_cant.html": "a04afe49a724de1013b8e80c99cd99cd5eb45434783b920f40015e009802aabc",
+        "eng/single/grammar__g025_must_and_cant.html": "728a849b2d10450126175f6d2f94159b787ede9e201a39664702a764fa4ef279"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "type": [
+          "must have gone",
+          "must know",
+          "must have been",
+          "must be",
+          "can't have understood"
+        ],
+        "fix": [
+          "You can't be hungry. You've just eaten.",
+          "They must have gone shopping.",
+          "It must have been noisy last night."
+        ],
+        "hear": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "quiz": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "findings": [
+        "SH-08",
+        "G25-01",
+        "G25-02",
+        "G25-03",
+        "G25-04",
+        "G25-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 29,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [
+        "G25-05"
+      ],
+      "assessment_note": "All independent intended solutions match a supplied answer. Grading and context issues are identified individually in the CSV.",
+      "audio_evidence": {
+        "clips": 29,
+        "mapping": "Clip numbering, expected text and speaker assignments matched. Public MP3 bytes matched local files. Local and embedded waveforms were decoded and compared.",
+        "transcription": "Whisper small, all clips. Formatting differences disregarded.",
+        "human_listening": "REQUIRES VERIFICATION",
+        "follow_up": "Two small-model deviations in clips 09 and 15 resolved with medium and large-v3."
+      },
+      "completion": "Five language reviews and scoped technical and functional tests recorded. Human listening remains open."
+    },
+    {
+      "path": "content/eng/grammar/g026_may_and_might.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G26",
+      "title": "may and might: perhaps",
+      "initial_sha256": "bb4c32809dd3c709d1b44ae9371b717e395715a027b4d180ea8e804cc0de44f7",
+      "sha256": "bb4c32809dd3c709d1b44ae9371b717e395715a027b4d180ea8e804cc0de44f7",
+      "generated_file_sha256": {
+        "eng/grammar/g026_may_and_might.html": "1ef7a1aa010cdb5eb197cc310eddd7bf94ecc1feb62512c610d4d36878ca7f22",
+        "eng/grammar/en/g026_may_and_might.html": "135076f00eeecc9dc5fc73dc4114bb4e4b42f232769481d25c1ba76bac2f1d88",
+        "eng/grammar/es/g026_may_and_might.html": "8a84115e0a7c8ad42b63ea810ff6bd69cf8e4b468bc7c4dbfc3d6e3446826b8b",
+        "eng/grammar/hi/g026_may_and_might.html": "de50b3a6b3d47cbdf8649669678b82040388402c128358eb95d888a005895317",
+        "eng/grammar/vi/g026_may_and_might.html": "9e909367907a8f2fc7f9a894145021dc63b7835281c62a0b64461b81b8d9f4a8",
+        "eng/single/grammar__g026_may_and_might.html": "f7f0d067e238dddb638361d3bf3096212ab04031502dc91a9d5981c5534e1429"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "type": [
+          "might be",
+          "might be driving",
+          "might have left",
+          "might not have slept",
+          "might know"
+        ],
+        "fix": [
+          "He might be at work.",
+          "It may be true.",
+          "I might have left the oven on."
+        ],
+        "hear": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "quiz": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "findings": [
+        "G26-01",
+        "G26-02",
+        "G26-03",
+        "G26-04"
       ],
       "coverage": {
         "scene_lines": 24,
@@ -2224,130 +2826,386 @@
         "practice": 24,
         "speak": 4,
         "quiz": 8,
-        "clips": 31
-      }
-    },
-    {
-      "path": "content/eng/grammar/g023_can_could_able_to.json",
-      "in_pilot": false,
-      "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
-    },
-    {
-      "path": "content/eng/grammar/g024_could_have.json",
-      "in_pilot": false,
-      "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
-    },
-    {
-      "path": "content/eng/grammar/g025_must_and_cant.json",
-      "in_pilot": false,
-      "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
-    },
-    {
-      "path": "content/eng/grammar/g026_may_and_might.json",
-      "in_pilot": false,
-      "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "clips": 28
       }
     },
     {
       "path": "content/eng/grammar/g027_may_might_future.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G27",
+      "title": "may and might: the future",
+      "initial_sha256": "7ccfacfbe95ad15a3e8c55b4f61becf763660200991b8825753c8f5040490bf9",
+      "sha256": "7ccfacfbe95ad15a3e8c55b4f61becf763660200991b8825753c8f5040490bf9",
+      "generated_file_sha256": {
+        "eng/grammar/g027_may_might_future.html": "54148039e9fa0cb9dd28f11cd7f539fff880427cade289b4dfc3e9eb66b9525d",
+        "eng/grammar/en/g027_may_might_future.html": "8e733b3a37b4d175888e48b7c6b27e947a166f32144bfb97af89a3b80445d512",
+        "eng/grammar/es/g027_may_might_future.html": "b6ca8d5985b8834b1873c6865cd593f7b3696530cb71bab542260b1208691e1b",
+        "eng/grammar/hi/g027_may_might_future.html": "e88b8e96bad61b04b84d6dac442406245811ec1c514a915c8bccee7fcc0e425f",
+        "eng/grammar/vi/g027_may_might_future.html": "dd90950f6a41e3ff2263ae9ad0ce4ca84187c561638c73a6d3b7a6de6e8a2bf3",
+        "eng/single/grammar__g027_may_might_future.html": "c8826c668a26d33637c17a2056cc527334b4c7dd9bc1845e683ed72539a3dbb2"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "type": [
+          "might not be",
+          "might go",
+          "might be",
+          "might buy",
+          "might as well go"
+        ],
+        "fix": [
+          "It might rain later.",
+          "I might be late.",
+          "We might as well start walking."
+        ],
+        "hear": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "quiz": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      "findings": [
+        "G27-01",
+        "G27-02",
+        "G27-03",
+        "G27-04"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 30
       }
     },
     {
       "path": "content/eng/grammar/g028_have_to_and_must.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G28",
+      "title": "have to and must",
+      "initial_sha256": "fd870bd8adc1c11bad550d82290b42e48ec9f994e30d2a4c567fb2cd627d9b32",
+      "sha256": "fd870bd8adc1c11bad550d82290b42e48ec9f994e30d2a4c567fb2cd627d9b32",
+      "generated_file_sha256": {
+        "eng/grammar/g028_have_to_and_must.html": "ad3f4c0081d5dc0d633ff19f6cf88a8c87c6d676284950824abf89b830f626c4",
+        "eng/grammar/en/g028_have_to_and_must.html": "cde2c85ef3bb3da120c7f999354017a64bc577f1b9408cb77b2b97d158dda400",
+        "eng/grammar/es/g028_have_to_and_must.html": "fdda2095fdad36f7133f73cd8ac8eb0e008a00265c1bbff592cb926053dbd8b7",
+        "eng/grammar/hi/g028_have_to_and_must.html": "7e823ee4816b23cb9784848c1948c7043b1966a37f12bb3cd103ebdcffa8ab2f",
+        "eng/grammar/vi/g028_have_to_and_must.html": "5e09de99e2739f6217ca2ec7bc7a5eee611527ea5b4db74ec6c275469219519f",
+        "eng/single/grammar__g028_have_to_and_must.html": "2d62ceef0836e2d8589550f0ee771b7b96e5a97228d7832ef6d9a46c716b7c9b"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "type": [
+          "has to work",
+          "had to stand",
+          "do you have to leave",
+          "didn't have to pay",
+          "have to walk"
+        ],
+        "fix": [
+          "He has to work tomorrow.",
+          "I must go now.",
+          "I didn't have to queue."
+        ],
+        "hear": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "quiz": [
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      "findings": [
+        "G28-01",
+        "G28-02",
+        "G28-03",
+        "G28-04",
+        "G28-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 29
       }
     },
     {
       "path": "content/eng/grammar/g029_must_mustnt_neednt.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G29",
+      "title": "must, mustn't, needn't",
+      "initial_sha256": "4389ba5692b2b4df7a1ace857f404011a5fdabea447ee25b44a530eab589f0c6",
+      "sha256": "4389ba5692b2b4df7a1ace857f404011a5fdabea447ee25b44a530eab589f0c6",
+      "generated_file_sha256": {
+        "eng/grammar/g029_must_mustnt_neednt.html": "cc797c6847d682ba69fc4c7ea0b3d90ac8e9c2bdefcf78b8cd57d8703652494b",
+        "eng/grammar/en/g029_must_mustnt_neednt.html": "cc5526905d86f21e4acf5e3bc898744e4c0df4eccbb2fc8c2c80fbeee6349a28",
+        "eng/grammar/es/g029_must_mustnt_neednt.html": "6be0d8ade158408f0138452bfb5cc27f7afd950923edeabc5ab20aa8dc9b80f8",
+        "eng/grammar/hi/g029_must_mustnt_neednt.html": "77cc709616d4c53419fd159ebd66a1f0942274303a8fe4c8ea4a0c4efda706c6",
+        "eng/grammar/vi/g029_must_mustnt_neednt.html": "e6b581f27a823b0419a3bca8d30b2163a69fc3d1694b928d2e5b4c09fb9bad89",
+        "eng/single/grammar__g029_must_mustnt_neednt.html": "6ddbd19ede13157cb46b5a54146b2404866c1d796f5dd9d185a59940ad13eaef"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          1,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "type": [
+          "needn't shout",
+          "needn't have studied",
+          "needn't take",
+          "needn't have cooked",
+          "needn't help"
+        ],
+        "fix": [
+          "You needn't hurry.",
+          "It's only seven o'clock. We needn't leave yet.",
+          "You needn't have bought milk."
+        ],
+        "hear": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "quiz": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      },
+      "findings": [
+        "G29-01",
+        "G29-02",
+        "G29-03",
+        "G29-04",
+        "G29-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 29
       }
     },
     {
       "path": "content/eng/grammar/g030_should.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G30",
+      "title": "should and should have",
+      "initial_sha256": "fa19ec9949397b8721715fe49088c413ee552141e287917e55990c5b98fc384f",
+      "sha256": "fa19ec9949397b8721715fe49088c413ee552141e287917e55990c5b98fc384f",
+      "generated_file_sha256": {
+        "eng/grammar/g030_should.html": "8632025bbd90d33748c7ae9e953b81e876db02a20deb8c124b8f2ae9aff3acea",
+        "eng/grammar/en/g030_should.html": "fea80fc04101f85fbf8801cdefceeafd060e6bfbc798ceb15e9e4bc089a67709",
+        "eng/grammar/es/g030_should.html": "f5aa3908785be4c687d369582921a6a77b5ec16cd7795ab88cc305e85de9bd9f",
+        "eng/grammar/hi/g030_should.html": "81d18a123439f70c5cc942e97b8e874d00fefc146ce972d0a3118ac5f54657b3",
+        "eng/grammar/vi/g030_should.html": "0bf2f20c07e0971527dae704493992d13d944c8965956fc6a6c9d08ac9ff2c8f",
+        "eng/single/grammar__g030_should.html": "e558257fa9b94c0c9628e8d099b1abf53021f0e73212ac997de84e0b59a4a72a"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "type": [
+          "should wear",
+          "should have left",
+          "shouldn't have stayed",
+          "shouldn't drive",
+          "should be"
+        ],
+        "fix": [
+          "You should take a day off.",
+          "You should have come to the party last night.",
+          "You ought to see a doctor."
+        ],
+        "hear": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "quiz": [
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          2,
+          null
+        ]
+      },
+      "findings": [
+        "G30-01",
+        "G30-02",
+        "G30-03",
+        "G30-04",
+        "G30-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 28
+      }
+    },
+    {
+      "path": "content/eng/grammar/g031_should_suggest_insist.json",
       "in_pilot": false,
       "checks": {
         "English": "NOT STARTED",
@@ -2364,7 +3222,7 @@
       }
     },
     {
-      "path": "content/eng/grammar/g031_should_suggest_insist.json",
+      "path": "content/eng/grammar/g032_in_on_at.json",
       "in_pilot": false,
       "checks": {
         "English": "NOT STARTED",
@@ -2675,14 +3533,14 @@
     "tools/grammar_chapter.py": "bd4cbad459e2eb3cb14c401872ccf071a9a1127e0ce3100a4fbce759f521189e"
   },
   "reverification_rule": "When a source hash changes, mark the corresponding checks REQUIRES VERIFICATION before reusing prior results. Changes in shared dependencies or generated files require renewed affected technical and functional checks.",
-  "issue_count": 150,
+  "issue_count": 191,
   "severity_counts": {
-    "CRITICAL": 70,
-    "MAJOR": 38,
-    "MINOR": 36,
-    "ADVISORY": 6
+    "CRITICAL": 83,
+    "MAJOR": 54,
+    "MINOR": 47,
+    "ADVISORY": 7
   },
-  "remaining_files": 28,
+  "remaining_files": 21,
   "batch_2026_12_08": {
     "lesson_ids": [
       "G6",
@@ -2875,5 +3733,83 @@
     "audited_source_hashes_stable": true,
     "browser": "Chromium on Windows; public pages, local single files and saved public downloads",
     "book_comparison": "Raymond Murphy OCR.pdf; 0 to rewrite, 6 recorded-line flags covering four everyday expressions."
+  },
+  "batch_G021_G025": {
+    "audit_date": "2026-12-08",
+    "lesson_ids": [
+      "G21",
+      "G22",
+      "G23",
+      "G24",
+      "G25"
+    ],
+    "finding_count": 29,
+    "new_issue_ids": 28,
+    "reproduced_prior_issues": [
+      "SH-08"
+    ],
+    "severity_counts": {
+      "CRITICAL": 12,
+      "MAJOR": 10,
+      "MINOR": 6,
+      "ADVISORY": 1
+    },
+    "language_counts": {
+      "English": {
+        "CRITICAL": 12,
+        "MAJOR": 7,
+        "MINOR": 3,
+        "ADVISORY": 1
+      },
+      "Burmese": {
+        "CRITICAL": 12,
+        "MAJOR": 6,
+        "MINOR": 4,
+        "ADVISORY": 1
+      },
+      "Spanish": {
+        "CRITICAL": 12,
+        "MAJOR": 6,
+        "MINOR": 2,
+        "ADVISORY": 1
+      },
+      "Hindi": {
+        "CRITICAL": 12,
+        "MAJOR": 6,
+        "MINOR": 2,
+        "ADVISORY": 1
+      },
+      "Vietnamese": {
+        "CRITICAL": 12,
+        "MAJOR": 7,
+        "MINOR": 3,
+        "ADVISORY": 1
+      }
+    },
+    "shared_dependencies": {
+      "tools/grammar_chapter.html": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "tools/grammar_chapter.py": "451a15de6567084ec64e5c741f57560acd4cc7a3aed94068013de86bee23e2c9"
+    },
+    "earlier_batch_hash_changes": [
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20"
+    ],
+    "audited_source_hashes_stable": true,
+    "browser": "Chromium on Windows. Public pages, local single files and fresh downloads with network blocked. 390 and 1280 px.",
+    "reference_book": {
+      "rewrite": 0,
+      "recorded_occurrences": {
+        "G21": 0,
+        "G22": 0,
+        "G23": 2,
+        "G24": 10,
+        "G25": 4
+      }
+    },
+    "human_listening": "REQUIRES VERIFICATION",
+    "unstarted_inventory_files": 26
   }
 }

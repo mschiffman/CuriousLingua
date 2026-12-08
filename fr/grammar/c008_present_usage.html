@@ -57,6 +57,7 @@ button:disabled{opacity:.55;cursor:default}
 .ln .tr{display:block;color:var(--mut);font-size:14px}
 .ln .kana,.spk .kana{display:block;color:var(--mut);font-size:15px}
 .t{white-space:nowrap;background:var(--hl);border-radius:4px;padding:0 3px;font-weight:650}
+.t.w{white-space:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 label.chk{font-size:14px;color:var(--mut);display:flex;align-items:center;gap:6px}
 details{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0}
@@ -150,7 +151,7 @@ let LANG = (()=>{if(PAGE&&PAGE.lang&&L.langs.includes(PAGE.lang))return PAGE.lan
 const u=k=>(UI[LANG]||UI.en)[k]||UI.en[k];
 const t=o=>o==null?"":typeof o=="string"?o:(o[LANG]??o.en??"");
 const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const mark=s=>esc(s).replace(/\[\[(.+?)\]\]/g,'<span class="t">$1</span>');
+const mark=s=>esc(s).replace(/\[\[(.+?)\]\]/g,(m,x)=>`<span class="t${x.length>28?" w":""}">${x}</span>`);   // a long highlight (a list of verbs) may wrap, or it pushes the page wider than a phone
 const plain=s=>s.replace(/\[\[|\]\]/g,"");
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"");
 const MACRON={"ā":"a","ī":"i","ū":"u","ē":"e","ō":"o"};   // typed romaji: "toukyou" is not asked for, but "tokyo" for "tōkyō" is accepted

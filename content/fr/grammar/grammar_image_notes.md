@@ -284,3 +284,41 @@ Furniture shop. An enormous sofa with a price tag showing 2 400 €; Lucas alrea
 **4. Plus ou moins** (4.jpg)
 
 Garage door half open on the same mountain of boxes as ever; rain falling outside; Lucas backing away towards the house with his jacket over his head, waving; Emma in the doorway, arms crossed, a broom in her hand.
+
+## C16: Dans, sur, sous : où sont les choses
+Folder: img\grammar\fr\c016_dans_sur_sous\
+
+**1. Où sont mes clés ?** (1.jpg)
+
+Kitchen, morning. The fridge door wide open; Lucas in his coat, holding up a bunch of keys he has just taken from the butter shelf, baffled; Emma at the table with her coffee, one eyebrow raised; a coat with its pockets turned inside out on a chair.
+
+**2. Le chat** (2.jpg)
+
+Living room, winter evening. An empty cat basket next to a radiator; Emma bent over, looking behind the sofa; Lucas sitting very still in an armchair, arms folded over a suspiciously round jumper with a grey tail hanging out below it.
+
+**3. À la télé** (3.jpg)
+
+Living room. On the TV screen, a news report: Lucas in the street outside a bakery, a croissant in each hand, mouth full, caught by the camera; in the room, Emma pointing at the screen with the remote, delighted; the real Lucas arriving from the kitchen, a third croissant in his hand.
+
+**4. L'étagère** (4.jpg)
+
+Living room. Lucas standing on the sofa, holding a long wooden shelf against the wall just above it with one hand, a drill in the other, a tall pile of dictionaries waiting on the armrest; Emma, arms crossed, looking from the shelf down to the cushions where she usually sits.
+
+## C17: En France, au Japon, aux États-Unis : les pays
+Folder: img\grammar\fr\c017_pays_en_au_aux\
+
+**1. Les vacances** (1.jpg)
+
+Sofa, evening. A world map spread over the coffee table; Lucas pointing with great confidence at North America; Emma holding up her phone, showing a banking app with a very small balance; a guidebook to Brittany lying half hidden under the map.
+
+**2. On mange local** (2.jpg)
+
+Dinner table set for two, candles lit. A cheese board, a bottle of wine, a bowl of avocados, walnuts and bright red strawberries, each with a small supermarket sticker showing a different flag; Lucas proudly holding up a baguette; Emma reading the label on the wine bottle.
+
+**3. Tu connais le Japon ?** (3.jpg)
+
+Kitchen. The fridge door covered with takeaway menus held by magnets: a sushi bar, a Chinese restaurant, a pizzeria, a taco place with 'mardi -50 %' in big letters; Lucas pointing at them one by one like a seasoned traveller; Emma, arms folded, amused.
+
+**4. Dans le Périgord** (4.jpg)
+
+Living room. Emma on the phone, smiling, a property brochure in her hand showing a stone house among walnut trees; Lucas beside her with a road map of France open, measuring the distance from Nantes with his fingers, trying hard not to look pleased.

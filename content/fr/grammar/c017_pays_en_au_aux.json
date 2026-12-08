@@ -1,0 +1,628 @@
+{
+  "code": "C17",
+  "video": "https://youtube.com/shorts/339Jf0MDSiE",
+  "title": "En France, au Japon, aux États-Unis : les pays",
+  "subtitle": "In Italy, to Japan, from Chile: how a country's gender decides the small word in front of it",
+  "level": "a1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 17,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas wants a summer in the United States, on four hundred euros. Dinner is local: the cheese is from Switzerland and the wine from Chile. He knows Japan, China and Mexico very well, without leaving the neighbourhood. And Emma's parents are moving six hours away, which is a great pity. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c017_pays_en_au_aux/",
+  "aud_ext": "mp3?v=2612081349",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c016_dans_sur_sous"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "In Italy, to Japan, from Chile: how a country's gender decides the small word in front of it"
+    },
+    "scenes": [
+      {
+        "title": "Les vacances",
+        "image_note": "Sofa, evening. A world map spread over the coffee table; Lucas pointing with great confidence at North America; Emma holding up her phone, showing a banking app with a very small balance; a guidebook to Brittany lying half hidden under the map.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Cet été, on va où ? [[En]] Italie ? [[Au]] Portugal ?",
+            "tr": {
+              "en": "Where are we going this summer? Italy? Portugal?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Aux]] États-Unis !",
+            "tr": {
+              "en": "The United States!"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu as vu le prix des billets ?",
+            "tr": {
+              "en": "Have you seen the price of the tickets?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Au]] Canada, alors.",
+            "tr": {
+              "en": "Canada, then."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas. On a quatre cents euros.",
+            "tr": {
+              "en": "Lucas. We have four hundred euros."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "… [[En]] Bretagne. C'est très bien, la Bretagne.",
+            "tr": {
+              "en": "… Brittany. Brittany is very nice."
+            }
+          }
+        ]
+      },
+      {
+        "title": "On mange local",
+        "image_note": "Dinner table set for two, candles lit. A cheese board, a bottle of wine, a bowl of avocados, walnuts and bright red strawberries, each with a small supermarket sticker showing a different flag; Lucas proudly holding up a baguette; Emma reading the label on the wine bottle.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Il vient d'où, ce fromage ?",
+            "tr": {
+              "en": "Where is this cheese from?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[De]] Suisse. Et le vin vient [[du]] Chili.",
+            "tr": {
+              "en": "From Switzerland. And the wine comes from Chile."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et les avocats ?",
+            "tr": {
+              "en": "And the avocados?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Du]] Mexique. Les noix viennent [[des]] États-Unis et les fraises [[d']]Espagne.",
+            "tr": {
+              "en": "From Mexico. The walnuts come from the United States and the strawberries from Spain."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu m'as dit : « Ce soir, on mange local. »",
+            "tr": {
+              "en": "You told me: 'Tonight, we're eating local.'"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Le pain vient de la boulangerie d'en face.",
+            "tr": {
+              "en": "The bread comes from the bakery across the road."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Tu connais le Japon ?",
+        "image_note": "Kitchen. The fridge door covered with takeaway menus held by magnets: a sushi bar, a Chinese restaurant, a pizzeria, a taco place with 'mardi -50 %' in big letters; Lucas pointing at them one by one like a seasoned traveller; Emma, arms folded, amused.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu connais [[le]] Japon, toi ?",
+            "tr": {
+              "en": "Do you know Japan?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Très bien. [[Le]] Japon, [[la]] Chine, [[l']]Italie, [[le]] Mexique…",
+            "tr": {
+              "en": "Very well. Japan, China, Italy, Mexico…"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu es allé [[au]] Japon ? Et [[en]] Chine ?",
+            "tr": {
+              "en": "You've been to Japan? And to China?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Jamais. Mais je connais tous les restaurants du quartier.",
+            "tr": {
+              "en": "Never. But I know every restaurant in the neighbourhood."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[le]] Mexique, c'est quand ?",
+            "tr": {
+              "en": "And when is Mexico?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Le mardi. Les tacos sont à moitié prix.",
+            "tr": {
+              "en": "On Tuesdays. Tacos are half price."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Dans le Périgord",
+        "image_note": "Living room. Emma on the phone, smiling, a property brochure in her hand showing a stone house among walnut trees; Lucas beside her with a road map of France open, measuring the distance from Nantes with his fingers, trying hard not to look pleased.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Mes parents achètent une maison [[dans le]] Périgord.",
+            "tr": {
+              "en": "My parents are buying a house in the Périgord."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Pas [[en]] Provence ? Pas [[dans les]] Alpes ?",
+            "tr": {
+              "en": "Not in Provence? Not in the Alps?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non. [[Dans le]] Périgord, [[à]] Sarlat.",
+            "tr": {
+              "en": "No. In the Périgord, in Sarlat."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est loin d'ici ?",
+            "tr": {
+              "en": "Is it far from here?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Six heures de route.",
+            "tr": {
+              "en": "Six hours by road."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Parfait. Euh… dommage, je veux dire.",
+            "tr": {
+              "en": "Perfect. Er… what a pity, I mean."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: en Italie / au Portugal / aux États-Unis. Three words for 'in' or 'to'. What decides?"
+        },
+        "a": {
+          "en": "The country's gender and number. Feminine: [[en]] Italie. Masculine: [[au]] Portugal. Plural: [[aux]] États-Unis. A French region works the same way: [[en]] Bretagne."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: de Suisse / du Chili / des États-Unis / d'Espagne. And for 'from'?"
+        },
+        "a": {
+          "en": "The same three groups. Feminine: [[de]] Suisse, with no article, and [[d']] before a vowel. Masculine: [[du]] Chili. Plural: [[des]] États-Unis."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: le Japon, la Chine, l'Italie, le Mexique. How can you tell a feminine country?"
+        },
+        "a": {
+          "en": "Most countries ending in -e are feminine: la Chin[[e]], l'Itali[[e]]. The others are masculine: le Japon. Le Mexique ends in -e and is masculine all the same: one of a few to learn. So: au Mexique."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: en Provence / dans le Périgord / dans les Alpes / à Sarlat. What about regions and towns?"
+        },
+        "a": {
+          "en": "A feminine region takes [[en]], like a country. A masculine one usually takes [[dans le]], a plural one [[dans les]]. A town takes [[à]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "A country has a gender, and it keeps its article: [[la]] Suisse, [[le]] Portugal, [[l']]Italie, [[les]] Pays-Bas. J'aime [[le]] Portugal. [[La]] Suisse est petite. A town has none: Nantes, Lisbonne, Tokyo.",
+          "Most countries that end in -e are feminine: la France, la Chine, la Suisse, la Belgique. The others are masculine: le Japon, le Canada, le Brésil, le Maroc.",
+          "A few end in -e and are masculine anyway, so learn them one by one: [[le]] Mexique (from scene 3), [[le]] Mozambique, [[le]] Zimbabwe.",
+          "In or to a feminine country: [[en]], and the article goes. [[En]] France, [[en]] Chine, [[en]] Italie.",
+          "In or to a masculine country: [[au]] (à + le). [[Au]] Japon, [[au]] Canada, [[au]] Mexique.",
+          "In or to a plural country: [[aux]] (à + les). [[Aux]] États-Unis, [[aux]] Pays-Bas, [[aux]] Philippines.",
+          "A masculine country that starts with a vowel sound takes [[en]], because au would not link: [[en]] Iran, [[en]] Irak, [[en]] Uruguay.",
+          "Continents are feminine: [[en]] Europe, [[en]] Asie, [[en]] Afrique, [[en]] Amérique du Sud.",
+          "French does not separate 'in' and 'to': Je suis [[au]] Japon. Je vais [[au]] Japon.",
+          "From: [[de]] + a feminine country, with no article: [[de]] France, [[de]] Suisse, [[d']]Italie. [[du]] + a masculine one: [[du]] Japon, [[du]] Chili. [[des]] + a plural one: [[des]] États-Unis. Masculine with a vowel: [[d']]Iran.",
+          "A few countries, often islands, have no article and behave like towns: [[à]] Cuba, [[à]] Madagascar, [[à]] Singapour; [[de]] Cuba.",
+          "French regions: [[en]] + a feminine one: en Bretagne, en Provence, en Normandie. [[dans le]] + a masculine one: dans le Périgord, dans le Jura. [[dans les]] + a plural one: dans les Alpes, dans les Pyrénées.",
+          "From small to large: [[à]] Nantes, [[en]] Bretagne, [[en]] France, [[en]] Europe. For towns, see chapter C10."
+        ]
+      },
+      "tables": [
+        {
+          "title": "The country · in, to · from",
+          "rows": [
+            ["la France", "[[en]] France", "[[de]] France"],
+            ["l'Italie", "[[en]] Italie", "[[d']]Italie"],
+            ["le Japon", "[[au]] Japon", "[[du]] Japon"],
+            ["l'Iran (masculine)", "[[en]] Iran", "[[d']]Iran"],
+            ["les États-Unis", "[[aux]] États-Unis", "[[des]] États-Unis"],
+            ["Cuba", "[[à]] Cuba", "[[de]] Cuba"]
+          ]
+        },
+        {
+          "title": "Masculine or feminine?",
+          "rows": [
+            [
+              "ends in -e: feminine",
+              "la Chin[[e]] · la Russi[[e]] · la Belgiqu[[e]]"
+            ],
+            ["other endings: masculine", "le Canada · le Maroc · le Pérou"],
+            ["-e, but masculine", "[[le]] Mexique · [[le]] Cambodge"]
+          ]
+        },
+        {
+          "title": "French regions",
+          "rows": [
+            ["feminine", "[[en]] Bretagne · [[en]] Provence"],
+            ["masculine", "[[dans le]] Périgord · [[dans le]] Jura"],
+            ["plural", "[[dans les]] Alpes · [[dans les]] Pyrénées"]
+          ]
+        },
+        {
+          "title": "From small to large",
+          "rows": [
+            ["a town", "[[à]] Nantes"],
+            ["a region", "[[en]] Bretagne"],
+            ["a country", "[[en]] France"],
+            ["a continent", "[[en]] Europe"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je vais à la France.",
+        "right": "Je vais [[en]] France.",
+        "note": {
+          "en": "A feminine country takes en, and loses its article."
+        }
+      },
+      {
+        "wrong": "Lucas veut aller en Japon.",
+        "right": "Lucas veut aller [[au]] Japon.",
+        "note": {
+          "en": "Japon is masculine: au."
+        }
+      },
+      {
+        "wrong": "Sa sœur habite dans les États-Unis.",
+        "right": "Sa sœur habite [[aux]] États-Unis.",
+        "note": {
+          "en": "A plural country takes aux."
+        }
+      },
+      {
+        "wrong": "On va en Mexique.",
+        "right": "On va [[au]] Mexique.",
+        "note": {
+          "en": "Mexique ends in -e, but it is masculine."
+        }
+      },
+      {
+        "wrong": "Marc travaille au Iran.",
+        "right": "Marc travaille [[en]] Iran.",
+        "note": {
+          "en": "Masculine, but it starts with a vowel sound: en."
+        }
+      },
+      {
+        "wrong": "Le vin vient de le Chili.",
+        "right": "Le vin vient [[du]] Chili.",
+        "note": {
+          "en": "De + le = du."
+        }
+      },
+      {
+        "wrong": "Ce fromage vient de la Suisse.",
+        "right": "Ce fromage vient [[de]] Suisse.",
+        "note": {
+          "en": "After venir de, a feminine country loses its article."
+        }
+      },
+      {
+        "wrong": "J'aime beaucoup Japon.",
+        "right": "J'aime beaucoup [[le]] Japon.",
+        "note": {
+          "en": "As a subject or an object, a country keeps its article."
+        }
+      },
+      {
+        "wrong": "On passe l'été dans la Bretagne.",
+        "right": "On passe l'été [[en]] Bretagne.",
+        "note": {
+          "en": "A feminine region takes en, like a feminine country."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "en, au, or aux?"
+        },
+        "labels": ["en", "au", "aux"],
+        "items": [
+          {
+            "s": "___ Espagne",
+            "answer": 0
+          },
+          {
+            "s": "___ Portugal",
+            "answer": 1
+          },
+          {
+            "s": "___ États-Unis",
+            "answer": 2
+          },
+          {
+            "s": "___ Chine",
+            "answer": 0
+          },
+          {
+            "s": "___ Canada",
+            "answer": 1
+          },
+          {
+            "s": "___ Pays-Bas",
+            "answer": 2
+          },
+          {
+            "s": "___ Iran",
+            "answer": 0
+          },
+          {
+            "s": "___ Brésil",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma passe ses vacances ___ Grèce.",
+            "options": ["en", "au", "à la"],
+            "answer": 0
+          },
+          {
+            "s": "Le frère de Lucas travaille ___ Canada.",
+            "options": ["en", "au", "aux"],
+            "answer": 1
+          },
+          {
+            "s": "Ce café vient ___ Brésil.",
+            "options": ["de", "du", "des"],
+            "answer": 1
+          },
+          {
+            "s": "Ce thé vient ___ Chine.",
+            "options": ["du", "de la", "de"],
+            "answer": 2
+          },
+          {
+            "s": "On a loué une petite maison ___ Normandie.",
+            "options": ["en", "dans la", "à"],
+            "answer": 0
+          },
+          {
+            "s": "L'hiver, ils font du ski ___ Alpes.",
+            "options": ["en", "aux", "dans les"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Tokyo est ___ Japon.",
+            "answers": ["au"]
+          },
+          {
+            "s": "Rome est ___ Italie.",
+            "answers": ["en"]
+          },
+          {
+            "s": "New York est ___ États-Unis.",
+            "answers": ["aux"]
+          },
+          {
+            "s": "Ce chocolat vient ___ Mexique.",
+            "answers": ["du"]
+          },
+          {
+            "s": "J'adore ___ Portugal : je vais à Lisbonne tous les ans.",
+            "answers": ["le"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Je vais à la France.",
+            "answers": ["Je vais en France."]
+          },
+          {
+            "s": "Lucas veut aller en Japon.",
+            "answers": ["Lucas veut aller au Japon."]
+          },
+          {
+            "s": "Le vin vient de le Chili.",
+            "answers": ["Le vin vient du Chili."]
+          },
+          {
+            "s": "On va en Mexique.",
+            "answers": ["On va au Mexique."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "On va [[en]] Italie ou [[au]] Portugal ?",
+      "Le vin vient [[du]] Chili.",
+      "Tu es allé [[au]] Japon ?",
+      "[[Dans le]] Périgord, [[à]] Sarlat."
+    ],
+    "quiz": [
+      {
+        "s": "Emma est née ___ France.",
+        "options": ["en", "au", "à"],
+        "answer": 0
+      },
+      {
+        "s": "Les parents de Marc habitent ___ Portugal.",
+        "options": ["en", "au", "aux"],
+        "answer": 1
+      },
+      {
+        "s": "Cet été, on va ___ Pays-Bas.",
+        "options": ["au", "en", "aux"],
+        "answer": 2
+      },
+      {
+        "s": "Ce thé vient ___ Japon.",
+        "options": ["de", "du", "des"],
+        "answer": 1
+      },
+      {
+        "s": "Elle rentre ___ États-Unis demain.",
+        "options": ["des", "du", "de"],
+        "answer": 0
+      },
+      {
+        "s": "___ Mexique est un grand pays.",
+        "options": ["La", "Le", "Les"],
+        "answer": 1
+      },
+      {
+        "s": "Téhéran est ___ Iran.",
+        "options": ["au", "à", "en"],
+        "answer": 2
+      },
+      {
+        "s": "On passe le week-end ___ Bretagne.",
+        "options": ["dans le", "en", "au"],
+        "answer": 1
+      }
+    ]
+  },
+  "seo_title": "French Prepositions with Countries: en, au, aux, de, du, des",
+  "keywords": [
+    "en",
+    "au",
+    "aux",
+    "de",
+    "du",
+    "des",
+    "pays",
+    "prépositions",
+    "en France",
+    "au Japon",
+    "aux États-Unis",
+    "régions"
+  ],
+  "clips": [
+    "Cet été, on va où ? En Italie ? Au Portugal ?",
+    "Aux États-Unis !",
+    "Tu as vu le prix des billets ?",
+    "Au Canada, alors.",
+    "Lucas. On a quatre cents euros.",
+    "… En Bretagne. C'est très bien, la Bretagne.",
+    "Il vient d'où, ce fromage ?",
+    "De Suisse. Et le vin vient du Chili.",
+    "Et les avocats ?",
+    "Du Mexique. Les noix viennent des États-Unis et les fraises d'Espagne.",
+    "Tu m'as dit : « Ce soir, on mange local. »",
+    "Le pain vient de la boulangerie d'en face.",
+    "Tu connais le Japon, toi ?",
+    "Très bien. Le Japon, la Chine, l'Italie, le Mexique…",
+    "Tu es allé au Japon ? Et en Chine ?",
+    "Jamais. Mais je connais tous les restaurants du quartier.",
+    "Et le Mexique, c'est quand ?",
+    "Le mardi. Les tacos sont à moitié prix.",
+    "Mes parents achètent une maison dans le Périgord.",
+    "Pas en Provence ? Pas dans les Alpes ?",
+    "Non. Dans le Périgord, à Sarlat.",
+    "C'est loin d'ici ?",
+    "Six heures de route.",
+    "Parfait. Euh… dommage, je veux dire.",
+    "On va en Italie ou au Portugal ?",
+    "Le vin vient du Chili.",
+    "Tu es allé au Japon ?",
+    "Dans le Périgord, à Sarlat."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

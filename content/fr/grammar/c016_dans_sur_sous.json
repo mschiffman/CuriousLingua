@@ -1,0 +1,636 @@
+{
+  "code": "C16",
+  "video": "https://youtube.com/shorts/cyqqkay8YFw",
+  "title": "Dans, sur, sous : où sont les choses",
+  "subtitle": "In the fridge, on the table, under the jumper: the small words that say where things are, and the places where French and English disagree",
+  "level": "a1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 16,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas's keys are not on the table or under it; they are somewhere colder. The cat is not in its basket, and Lucas's jumper has a tail. Lucas is on television, in the street, with two croissants. And a shelf goes up above the sofa, until Emma decides to watch the film outside. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c016_dans_sur_sous/",
+  "aud_ext": "mp3?v=2612081349",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c010_a_de_chez"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "In the fridge, on the table, under the jumper: the small words that say where things are, and the places where French and English disagree"
+    },
+    "scenes": [
+      {
+        "title": "Où sont mes clés ?",
+        "image_note": "Kitchen, morning. The fridge door wide open; Lucas in his coat, holding up a bunch of keys he has just taken from the butter shelf, baffled; Emma at the table with her coffee, one eyebrow raised; a coat with its pockets turned inside out on a chair.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Emma, où sont mes clés ?",
+            "tr": {
+              "en": "Emma, where are my keys?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Sur]] la table ?",
+            "tr": {
+              "en": "On the table?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Non. J'ai regardé [[sur]] la table et [[sous]] la table.",
+            "tr": {
+              "en": "No. I've looked on the table and under the table."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[dans]] ton manteau ?",
+            "tr": {
+              "en": "What about in your coat?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il y a rien [[dedans]]. … Ah ! Elles sont [[dans]] le frigo.",
+            "tr": {
+              "en": "There's nothing in it. … Ah! They're in the fridge."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Dans]] le frigo. Et le beurre, il est [[dans]] ta poche ?",
+            "tr": {
+              "en": "In the fridge. And the butter, is it in your pocket?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le chat",
+        "image_note": "Living room, winter evening. An empty cat basket next to a radiator; Emma bent over, looking behind the sofa; Lucas sitting very still in an armchair, arms folded over a suspiciously round jumper with a grey tail hanging out below it.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu as vu le chat ? Il est pas [[dans]] son panier.",
+            "tr": {
+              "en": "Have you seen the cat? He's not in his basket."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Regarde [[derrière]] le canapé.",
+            "tr": {
+              "en": "Look behind the sofa."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Rien. Et [[devant]] la porte, rien non plus.",
+            "tr": {
+              "en": "Nothing. And nothing in front of the door either."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[À côté du]] radiateur ?",
+            "tr": {
+              "en": "Next to the radiator?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non plus. Lucas… c'est quoi, [[sous]] ton pull ?",
+            "tr": {
+              "en": "Not there either. Lucas… what's that under your jumper?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il avait froid. Moi aussi.",
+            "tr": {
+              "en": "He was cold. So was I."
+            }
+          }
+        ]
+      },
+      {
+        "title": "À la télé",
+        "image_note": "Living room. On the TV screen, a news report: Lucas in the street outside a bakery, a croissant in each hand, mouth full, caught by the camera; in the room, Emma pointing at the screen with the remote, delighted; the real Lucas arriving from the kitchen, a third croissant in his hand.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas ! Viens voir ! Tu passes [[à]] la télé !",
+            "tr": {
+              "en": "Lucas! Come and see! You're on TV!"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi ? [[À]] la télé ? Où ça ?",
+            "tr": {
+              "en": "Me? On TV? Where?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Là, [[dans]] la rue du marché. Avec deux croissants.",
+            "tr": {
+              "en": "There, in the market street. With two croissants."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ah oui, il y avait une caméra [[sur]] la place. C'est [[sur]] internet aussi ?",
+            "tr": {
+              "en": "Oh yes, there was a camera on the square. Is it on the internet too?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Oui. Et demain, c'est [[dans]] le journal.",
+            "tr": {
+              "en": "Yes. And tomorrow it's in the newspaper."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Génial ! C'est quoi, le titre ? … « Les Français et le régime ». Ah.",
+            "tr": {
+              "en": "Brilliant! What's the headline? … 'The French and their diets'. Ah."
+            }
+          }
+        ]
+      },
+      {
+        "title": "L'étagère",
+        "image_note": "Living room. Lucas standing on the sofa, holding a long wooden shelf against the wall just above it with one hand, a drill in the other, a tall pile of dictionaries waiting on the armrest; Emma, arms crossed, looking from the shelf down to the cushions where she usually sits.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu la mets où, cette étagère ?",
+            "tr": {
+              "en": "Where are you putting that shelf?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Au-dessus du]] canapé. C'est parfait.",
+            "tr": {
+              "en": "Above the sofa. It's perfect."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Au-dessus du]] canapé. Et nous, on est juste [[au-dessous]].",
+            "tr": {
+              "en": "Above the sofa. And we're right underneath."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Elle est solide ! Regarde, je mets tous les dictionnaires [[dessus]].",
+            "tr": {
+              "en": "It's solid! Look, I'm putting all the dictionaries on it."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "D'accord. Alors ce soir, je regarde le film [[dehors]].",
+            "tr": {
+              "en": "All right. Then tonight I'm watching the film outside."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "… Bon. [[Au-dessus de]] mon bureau, alors.",
+            "tr": {
+              "en": "… Fine. Above my desk, then."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: sur la table / sous la table / dans le frigo / dans ta poche. Which word for which kind of place?"
+        },
+        "a": {
+          "en": "[[sur]]: on top, touching a surface. [[sous]]: under it. [[dans]]: inside something with sides, big or small: a fridge, a coat, a pocket."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: derrière le canapé / devant la porte / à côté du radiateur. Why du in the last one only?"
+        },
+        "a": {
+          "en": "[[devant]] and [[derrière]] go straight to the noun. [[à côté de]] needs de, and de + le = [[du]]: à côté du radiateur, but à côté de la porte."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: à la télé / sur internet / dans le journal / dans la rue / sur la place. Does French choose like English?"
+        },
+        "a": {
+          "en": "Not always. 'On TV' is [[à]] la télé, but 'on the internet' is [[sur]] internet. 'In the street' is [[dans]] la rue, but a square takes sur: [[sur]] la place. These come as fixed pairs."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: au-dessus du canapé / je mets les dictionnaires dessus. What is the difference?"
+        },
+        "a": {
+          "en": "[[au-dessus de]] + noun: higher up, not touching. [[dessus]] has no noun after it: it stands for 'sur l'étagère', on it. In the same way sous becomes dessous and dans becomes dedans."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "[[dans]]: inside a space with sides. [[Dans]] le frigo, [[dans]] ma poche, [[dans]] la cuisine, [[dans]] le jardin.",
+          "[[sur]]: on a surface, touching it. [[Sur]] la table, [[sur]] le mur, [[sur]] le toit. Also [[sur]] la photo: Emma est sur la photo.",
+          "[[sous]]: under. [[Sous]] le lit, [[sous]] la pluie, [[sous]] mon pull.",
+          "[[devant]] (in front of) and [[derrière]] (behind) take the noun directly, with no de: [[devant]] la porte, [[derrière]] le canapé.",
+          "[[à côté de]] (next to), [[près de]] (near), [[loin de]] (far from) and [[en face de]] (opposite) all end in de. Before le, that de turns into [[du]]; before les, into [[des]]: à côté [[du]] lit, en face [[des]] voisins. Nothing happens with la or l': près de la gare, loin de l'école.",
+          "[[au-dessus de]]: above, higher up, without touching. [[au-dessous de]]: below. On habite [[au-dessus de]] la boulangerie. Everyday French often says sous where English says below: Les chaussures de Lucas sont sous le canapé.",
+          "With no noun after them, three of these change shape: sur → [[dessus]], sous → [[dessous]], dans → [[dedans]]. La boîte ? Les verres sont [[dedans]] et les livres sont [[dessus]]. And [[dehors]] is outside: Le chat dort dehors.",
+          "You are [[dans]] any vehicle you get inside: dans le train, dans le bus, dans la voiture, dans l'avion. Sur le train would be on its roof. (How you travel is another matter: en train, en voiture, à vélo, à pied.)",
+          "Screens and pages: [[à]] la télé, [[à]] la radio, but [[sur]] internet and [[dans]] le journal.",
+          "Outdoors: [[dans]] la rue, but [[sur]] la route, [[sur]] le trottoir and [[sur]] la place.",
+          "Sitting down: [[dans]] un fauteuil (it has arms: you are in it), but [[sur]] une chaise and [[sur]] le canapé.",
+          "For a town or a person's home, French uses neither dans nor sur: [[à]] Nantes, [[chez]] Marc. That is chapter C10.",
+          "In everyday speech the ne of the negative is dropped: Il est [[pas]] dans son panier. Il y a [[rien]] dedans. In writing and in formal situations, keep it: Il [[n']]est pas dans son panier. Il [[n']]y a rien dedans."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Where is it?",
+          "rows": [
+            ["[[dans]] le frigo", "in the fridge"],
+            ["[[sur]] la table", "on the table"],
+            ["[[sous]] le lit", "under the bed"],
+            ["[[devant]] la porte", "in front of the door"],
+            ["[[derrière]] le canapé", "behind the sofa"],
+            ["[[à côté de]] la lampe", "next to the lamp"],
+            ["[[au-dessus du]] canapé", "above the sofa"],
+            ["[[au-dessous de]] l'étagère", "below the shelf"]
+          ]
+        },
+        {
+          "title": "With a noun · without",
+          "rows": [
+            ["[[sur]] la table", "[[dessus]]"],
+            ["[[sous]] la table", "[[dessous]]"],
+            ["[[dans]] la boîte", "[[dedans]]"],
+            ["outside", "[[dehors]]"]
+          ]
+        },
+        {
+          "title": "de + le, de + les",
+          "rows": [
+            ["à côté [[de la]] porte", "de + la: no change"],
+            ["à côté [[de l']]armoire", "de + l': no change"],
+            ["à côté [[du]] lit", "de + le = du"],
+            ["à côté [[des]] chaussures", "de + les = des"]
+          ]
+        },
+        {
+          "title": "Not like English",
+          "rows": [
+            ["on TV · on the radio", "[[à]] la télé · [[à]] la radio"],
+            ["on the internet", "[[sur]] internet"],
+            ["in the newspaper", "[[dans]] le journal"],
+            ["in the street", "[[dans]] la rue"],
+            ["in the square", "[[sur]] la place"],
+            [
+              "on the train · on the bus",
+              "[[dans]] le train · [[dans]] le bus"
+            ],
+            ["in an armchair", "[[dans]] un fauteuil"],
+            ["on a chair", "[[sur]] une chaise"],
+            ["in the photo", "[[sur]] la photo"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Lucas dort sur le train.",
+        "right": "Lucas dort [[dans]] le train.",
+        "note": {
+          "en": "He is inside it. Sur le train is on the roof."
+        }
+      },
+      {
+        "wrong": "On regarde un documentaire sur la télé.",
+        "right": "On regarde un documentaire [[à]] la télé.",
+        "note": {
+          "en": "À la télé for what is showing. Sur la télé is on top of the set: the cat, perhaps."
+        }
+      },
+      {
+        "wrong": "Les enfants jouent sur la rue.",
+        "right": "Les enfants jouent [[dans]] la rue.",
+        "note": {
+          "en": "Dans la rue. But sur la route and sur la place."
+        }
+      },
+      {
+        "wrong": "J'ai trouvé la recette dans internet.",
+        "right": "J'ai trouvé la recette [[sur]] internet.",
+        "note": {
+          "en": "Sur internet, with no article."
+        }
+      },
+      {
+        "wrong": "Le chat est devant de la porte.",
+        "right": "Le chat est [[devant]] la porte.",
+        "note": {
+          "en": "Devant and derrière take no de."
+        }
+      },
+      {
+        "wrong": "La lampe est à côté le lit.",
+        "right": "La lampe est à côté [[du]] lit.",
+        "note": {
+          "en": "À côté de, always. And de + le = du."
+        }
+      },
+      {
+        "wrong": "Les voisins habitent au-dessus nous.",
+        "right": "Les voisins habitent au-dessus [[de]] nous.",
+        "note": {
+          "en": "Before a noun or a pronoun, au-dessus needs de."
+        }
+      },
+      {
+        "wrong": "La table ? Les clés sont sur.",
+        "right": "La table ? Les clés sont [[dessus]].",
+        "note": {
+          "en": "With no noun after it, sur becomes dessus."
+        }
+      },
+      {
+        "wrong": "Emma lit sur un fauteuil.",
+        "right": "Emma lit [[dans]] un fauteuil.",
+        "note": {
+          "en": "A fauteuil has arms: you are in it. On a chair: sur une chaise."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "dans, or sur?"
+        },
+        "labels": ["dans", "sur"],
+        "items": [
+          {
+            "s": "___ le frigo",
+            "answer": 0
+          },
+          {
+            "s": "___ la table",
+            "answer": 1
+          },
+          {
+            "s": "___ le train",
+            "answer": 0
+          },
+          {
+            "s": "___ internet",
+            "answer": 1
+          },
+          {
+            "s": "___ la rue",
+            "answer": 0
+          },
+          {
+            "s": "___ la place",
+            "answer": 1
+          },
+          {
+            "s": "___ le journal",
+            "answer": 0
+          },
+          {
+            "s": "___ une chaise",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Le lait est ___ le frigo.",
+            "options": ["sur", "dans", "sous"],
+            "answer": 1
+          },
+          {
+            "s": "Le chat dort ___ le lit : on voit seulement sa queue.",
+            "options": ["sous", "sur", "devant"],
+            "answer": 0
+          },
+          {
+            "s": "Ce soir, on regarde un documentaire ___ la télé.",
+            "options": ["sur", "dans", "à"],
+            "answer": 2
+          },
+          {
+            "s": "La boulangerie est à côté ___ cinéma.",
+            "options": ["de", "du", "de la"],
+            "answer": 1
+          },
+          {
+            "s": "Emma attend Lucas ___ la porte du cinéma.",
+            "options": ["devant", "devant de", "devant du"],
+            "answer": 0
+          },
+          {
+            "s": "On habite au troisième étage, ___ la boulangerie.",
+            "options": ["dessus", "sur", "au-dessus de"],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "— Le livre est sur la table ? — Oui, il est ___.",
+            "answers": ["dessus"]
+          },
+          {
+            "s": "— Les clés sont dans ton sac ? — Oui, elles sont ___.",
+            "answers": ["dedans"]
+          },
+          {
+            "s": "Il fait beau : on déjeune ___, dans le jardin.",
+            "answers": ["dehors"]
+          },
+          {
+            "s": "La lampe est à côté ___ lit.",
+            "answers": ["du"]
+          },
+          {
+            "s": "Lucas lit son journal, assis ___ un fauteuil.",
+            "answers": ["dans"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Lucas dort sur le train.",
+            "answers": ["Lucas dort dans le train."]
+          },
+          {
+            "s": "Emma regarde un match sur la télé.",
+            "answers": ["Emma regarde un match à la télé."]
+          },
+          {
+            "s": "Le chat est devant de la porte.",
+            "answers": ["Le chat est devant la porte."]
+          },
+          {
+            "s": "Les enfants jouent sur la rue.",
+            "answers": ["Les enfants jouent dans la rue."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Elles sont [[dans]] le frigo.",
+      "Regarde [[derrière]] le canapé.",
+      "Tu passes [[à]] la télé !",
+      "Je mets tous les dictionnaires [[dessus]]."
+    ],
+    "quiz": [
+      {
+        "s": "Les assiettes sont ___ le placard.",
+        "options": ["dans", "sur", "à"],
+        "answer": 0
+      },
+      {
+        "s": "Il pleut. Lucas attend le bus ___ un parapluie.",
+        "options": ["sur", "sous", "dans"],
+        "answer": 1
+      },
+      {
+        "s": "J'ai lu ça ___ internet.",
+        "options": ["dans", "à", "sur"],
+        "answer": 2
+      },
+      {
+        "s": "Emma lit un article ___ le journal.",
+        "options": ["sur", "dans", "à"],
+        "answer": 1
+      },
+      {
+        "s": "La voiture est ___ la maison, pas devant.",
+        "options": ["derrière", "derrière de", "derrière du"],
+        "answer": 0
+      },
+      {
+        "s": "La pharmacie est en face ___ gare.",
+        "options": ["du", "de la", "des"],
+        "answer": 1
+      },
+      {
+        "s": "— Ta tasse est sur la table ? — Oui, elle est ___.",
+        "options": ["sur", "dedans", "dessus"],
+        "answer": 2
+      },
+      {
+        "s": "Les enfants jouent ___ la place du village.",
+        "options": ["dans", "sur", "à"],
+        "answer": 1
+      }
+    ]
+  },
+  "seo_title": "French Prepositions of Place: dans, sur, sous, devant, derrière",
+  "keywords": [
+    "dans",
+    "sur",
+    "sous",
+    "devant",
+    "derrière",
+    "à côté de",
+    "au-dessus de",
+    "dessus",
+    "dedans",
+    "dehors",
+    "prépositions de lieu"
+  ],
+  "clips": [
+    "Emma, où sont mes clés ?",
+    "Sur la table ?",
+    "Non. J'ai regardé sur la table et sous la table.",
+    "Et dans ton manteau ?",
+    "Il y a rien dedans. … Ah ! Elles sont dans le frigo.",
+    "Dans le frigo. Et le beurre, il est dans ta poche ?",
+    "Tu as vu le chat ? Il est pas dans son panier.",
+    "Regarde derrière le canapé.",
+    "Rien. Et devant la porte, rien non plus.",
+    "À côté du radiateur ?",
+    "Non plus. Lucas… c'est quoi, sous ton pull ?",
+    "Il avait froid. Moi aussi.",
+    "Lucas ! Viens voir ! Tu passes à la télé !",
+    "Moi ? À la télé ? Où ça ?",
+    "Là, dans la rue du marché. Avec deux croissants.",
+    "Ah oui, il y avait une caméra sur la place. C'est sur internet aussi ?",
+    "Oui. Et demain, c'est dans le journal.",
+    "Génial ! C'est quoi, le titre ? … « Les Français et le régime ». Ah.",
+    "Tu la mets où, cette étagère ?",
+    "Au-dessus du canapé. C'est parfait.",
+    "Au-dessus du canapé. Et nous, on est juste au-dessous.",
+    "Elle est solide ! Regarde, je mets tous les dictionnaires dessus.",
+    "D'accord. Alors ce soir, je regarde le film dehors.",
+    "… Bon. Au-dessus de mon bureau, alors.",
+    "Elles sont dans le frigo.",
+    "Regarde derrière le canapé.",
+    "Tu passes à la télé !",
+    "Je mets tous les dictionnaires dessus."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

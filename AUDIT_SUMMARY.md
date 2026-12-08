@@ -1,3 +1,47 @@
+# English grammar audit · G021–G025
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+**29 distinct findings affect this batch.** 28 have chapter-specific IDs, including the five already saved for G021. One earlier finding, SH-08, also affects all five downloads. Review the critical findings before using these activities for assessment. Several award or withhold credit based on a change of meaning that the instructions never ask the learner to make.
+
+## Editorial decisions
+
+| Chapter | What learners encounter | Proposed action |
+|---|---|---|
+| G021 · Future continuous and future perfect | “By six” is explained as strictly before six. The live quiz rejects “By six, I’ll be cleaning the kitchen,” although the speaker could be describing work in progress at six. | Include the deadline itself. Say what will already be finished when the quiz expects the future perfect. See G21-01 to G21-03. |
+| G022 · Future time and condition clauses | The headline rules out *will* after *when* and *if*, including contexts where these words introduce indirect questions. A note about returning Ben’s drill describes asking someone a question on the phone. | Limit the rule to the clauses taught here and replace the mismatched note. Give scene 2, clip 07, a blind listening check for *you’ve finished*. See G22-01, G22-02 and G22-06. |
+| G023 · Ability and achievement | The quiz rejects *could open the window* without asking whether the speaker actually opened it. Another exercise awards credit for changing *I haven’t been able to find a job* to the simple past. The list of perception verbs also forces sideways scrolling on a phone. | Specify whether the item tests an available option, an achievement or an ongoing period. Allow the verb list in Notice 4 to wrap. See G23-01 to G23-04. |
+| G024 · Could and could have | The chapter says *could have* means the event never happened. That fits the hotel story, but the form can also express uncertainty about what happened. Another explanation says the fishing trip was bad, even as Lucas calls it ideal. | Teach the role of the surrounding evidence. Fix the *sleep/slept* feedback and the Burmese, Hindi and Vietnamese glosses that turn climbing into running. See G24-01 and G24-03 to G24-05. |
+| G025 · Must and can’t for deductions | The rule offers *You must not be hungry* as an American deduction. The live Fix activity rejects that very wording. The first Notice exchange also assigns Lucas’s deduction about the car to Emma. | Accept the taught American form or name the target form in the prompt. Identify the speaker of each deduction. See G25-01 and G25-03. |
+
+The CSV gives precise locations, evidence, severity, confidence and replacement wording. Language counts overlap wherever learners see the same English example or use the same scoring logic. The major total includes one recording and two reference-book findings awaiting verification. [Cambridge on *when*](https://dictionary.cambridge.org/grammar/british-grammar/when) · [Cambridge on *could*](https://dictionary.cambridge.org/grammar/british-grammar/could)
+
+| Affected | Critical | Major | Minor | Advisory | Total |
+|---|---:|---:|---:|---:|---:|
+| Distinct findings | 12 | 10 | 6 | 1 | 29 |
+| English | 12 | 7 | 3 | 1 | 23 |
+| Burmese | 12 | 6 | 4 | 1 | 23 |
+| Spanish | 12 | 6 | 2 | 1 | 21 |
+| Hindi | 12 | 6 | 2 | 1 | 21 |
+| Vietnamese | 12 | 7 | 3 | 1 | 23 |
+
+## Scope and checks
+
+- **Content and grading.** Reviewed all five language versions across 20 scenes with 120 dialogue lines, 20 Notice questions, 15 rule tables, 20 Speak models, 120 practice items and 40 quiz items. The progress record preserves independently selected answers. Each matched a supplied key or accepted variant. Tested the scoring of alternative readings separately. In G023, the live grader correctly accepted *am not able to* even though the source list contains only its contraction.
+- **Pages and navigation.** Parsed the five UTF-8 source files for duplicate keys and language coverage. Checked the corresponding dialogue scripts, 20 scene illustrations, embedded fonts, local asset paths and generated IDs. The chapter payload matched the source on all 25 public language pages and five public single files. All five short links, video URLs and 36 distinct links from the rendered English pages returned HTTP 200. Each video title identified the correct chapter.
+- **Interaction.** Tested public pages and local single files in Chromium at 390 and 1280 pixels. Selected every language, opened scene transcripts and translations, revealed Notice answers, played audio, submitted wrong and correct practice answers, retried, submitted with Enter and tested case, punctuation and contractions. Quiz checks covered wrong, mixed and perfect scores, locking and reset. The G023 list overflowed by 29–33 pixels at 390 pixels in all five languages. Changing that span’s wrapping in browser memory cleared the overflow in every language. Navigation reached the correct chapter despite Chromium logging an aborted view transition.
+- **Downloads.** Downloaded two fresh copies of each chapter and tested detached files with network access blocked. Language selection, embedded audio and grading worked. Every download attempted to contact Cloudflare analytics. Removing that injected script restored the local file byte for byte. SH-08 records the affected downloads.
+- **Audio.** All 154 public MP3s matched their local files byte for byte. Clip text, numbering and speaker assignments matched the source. Local and embedded recordings decoded with aligned waveform correlations above 0.9996. Pause and restart returned to the interrupted first line. Switching languages stopped playback. Whisper small transcribed all clips. Two larger models resolved wording differences in G022 clip 10 and G025 clips 09 and 15. For G022 clip 07, small and medium transcribed *when you finished*, while large-v3 recovered *when you’ve finished*. The separate Hear and Speak recordings matched their scripts.
+- **Book comparison.** The project checker flagged zero items in its rewrite group and 16 recorded occurrences against the local Murphy OCR reference. Two G023 occurrences repeat the same short example. Ten G024 and four G025 occurrences include longer runs of matching wording. G24-07 and G25-05 identify the exchanges for editorial comparison before any decision to revise or record again. These flags establish wording overlap only.
+
+## Open verification and remaining workload
+
+A listener should check G022 clip 07 without the transcript, then compare it with clips 26 and 30. Pronunciation, pacing, voice identity and recording quality still need human sign-off across the batch. Independent native-speaker sign-off, physical devices, other browser engines, spoken screen-reader output and full video playback were outside the completed checks.
+
+The five audited source hashes, generated-page hashes and shared renderer hash matched at close. Only the three audit reports were updated in the project. The tracker now includes G032, which appeared after the previous inventory. **26 English grammar files remain unstarted**: G026–G032 and 19 other grammar files. G016–G020 changed after their audit, and the tracker preserves the earlier results while marking those chapters for re-verification.
+
+---
+
 # English grammar audit · G016–G020
 
 8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
@@ -258,8 +302,14 @@ The CSV contains the locations, evidence, proposed corrections, confidence and v
 
 The pilot stops at G5. The remaining inventory is **26 numbered chapters (G6–G31) and 19 other grammar lesson files**, 45 files in total. They are marked **NOT STARTED**. All five pilot chapters retain open audio verification.
 
-## G021–G025 checkpoints
+## G026–G030 checkpoints
 
-- G21 · will be doing and will have done · 5 content findings. See the CSV and per-lesson tracker.
+- G26 · may and might: perhaps · 4 content findings. See the CSV and per-lesson tracker.
 
-- G22 · when I do and when I've done; if and when · 5 content findings. See the CSV and per-lesson tracker.
+- G27 · may and might: the future · 4 content findings. See the CSV and per-lesson tracker.
+
+- G28 · have to and must · 5 content findings. See the CSV and per-lesson tracker.
+
+- G29 · must, mustn't, needn't · 5 content findings. See the CSV and per-lesson tracker.
+
+- G30 · should and should have · 5 content findings. See the CSV and per-lesson tracker.

@@ -792,6 +792,12 @@ def upload(L):
         ext = "mp3?v=" + datetime.datetime.now().strftime("%y%m%d%H%M")
         src = open(L["file"], encoding="utf-8").read()
         new = re.sub(r'"aud_ext":\s*"[^"]*"', f'"aud_ext": "{ext}"', src, count=1)
+        if new == src:   # a lesson file written without the line: put it in after "aud_dir", where every other lesson has it
+            new = re.sub(r'("aud_dir":\s*"[^"]*",)(\s*)', lambda m: m.group(1) + m.group(2) + f'"aud_ext": "{ext}",' + m.group(2), src, count=1)
+            try:
+                json.loads(new)
+            except ValueError:
+                new = src
         if new == src:
             sys.exit(f'could not find "aud_ext" in {L["file"]}: set it to "{ext}" by hand')
         open(L["file"], "w", encoding="utf-8", newline="\n").write(new)
