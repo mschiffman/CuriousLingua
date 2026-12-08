@@ -1,0 +1,1220 @@
+{
+  "audit_date": "2026-12-07",
+  "scope": "English grammar folder. Numbered G1–G5 reviewed. Remaining files inventoried only.",
+  "lessons": [
+    {
+      "path": "content/eng/grammar/be_going_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/be_going_to_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g001_present_simple.json",
+      "in_pilot": true,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "initial_sha256": "453c2fb658de49189641517bca278957c67dfe79d7d60b387929dfd9b5757725",
+      "audit_date": "2026-12-07",
+      "lesson_id": "G1",
+      "blind_solutions": {
+        "choose": "gets | think | washes | drink | doesn't | Does",
+        "sort": "no | yes | no | yes | no | yes",
+        "type": "runs | cooks | watches | does not eat | do not drink",
+        "fix": "The cat likes your chair. | He doesn't wash the dishes. | Does Lucas get up at six?",
+        "hear": "runs | cook | washes | likes | swim",
+        "quiz": "gets | don't eat | Does | cooks | drink | work | Do | watches"
+      },
+      "findings": [
+        "G1-01",
+        "G1-02",
+        "G1-03",
+        "G1-04",
+        "G1-05",
+        "G1-06",
+        "G1-07",
+        "SH-01",
+        "SH-02",
+        "SH-03",
+        "SH-04",
+        "SH-05",
+        "SH-07"
+      ],
+      "title": "Present Simple",
+      "sha256": "453c2fb658de49189641517bca278957c67dfe79d7d60b387929dfd9b5757725",
+      "shared_renderer_sha256": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+      "generated_file_sha256": {
+        "eng/grammar/g001_present_simple.html": "3998e4b888ed2b84a7169f6039193645667e6cac1f5c0f6b8217abf569ee058f",
+        "eng/grammar/en/g001_present_simple.html": "87646dbe6d70896687f4111a1e8d76da7eac0161f6bd593e0ed22e2be4781b61",
+        "eng/grammar/es/g001_present_simple.html": "a01308743483c19a328ce8b84cd451b218d357ae97f4f70b699682fb6c3cbf10",
+        "eng/grammar/hi/g001_present_simple.html": "d02cc4f92535b860546eb9aefb500d333c2fea07f471f091c06ef425743540aa",
+        "eng/grammar/vi/g001_present_simple.html": "ec99f807ee862a2d644c79e6d2bb4f8b532a015d96d20b0b6e5e086ef2d893a6",
+        "eng/single/grammar__g001_present_simple.html": "f9b5182c7900a67a0a94bda3e03207a263e9c5e9921c1d69d00b3c3b7d99c965"
+      },
+      "requires_verification": [
+        "G1-07"
+      ],
+      "coverage": {
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "scene_lines": 21,
+        "notice": 4,
+        "rule_tables": 3,
+        "mistake_entries": 9,
+        "practice_items": 25,
+        "quiz_items": 8,
+        "speak": 4,
+        "clips": 31,
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ]
+      },
+      "assessment_note": "All designated forms agree with independent solutions. See listed findings for alternative readings, learner-facing instructions and interface feedback.",
+      "audio_evidence": {
+        "source_clip_map": "Checked every text, speaker key and clip number",
+        "cdn": "All public audio bytes match the corresponding local source",
+        "offline": "All numbered embedded audio files decoded and acoustically matched",
+        "asr": "Whisper small, unprompted, all local clips",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Content and functional review complete; human audio verification open."
+    },
+    {
+      "path": "content/eng/grammar/g002_present_continuous.json",
+      "in_pilot": true,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "initial_sha256": "45c6aa922406419c8c6157b06e3baa20b95bb3f4bbd5e5bde913a92404df6087",
+      "audit_date": "2026-12-07",
+      "lesson_id": "G2",
+      "blind_solutions": {
+        "sort": "am | is | are | are | is | are",
+        "choose": "watching | isn't | Are | sitting | is | am",
+        "type": "is cooking | are running | am working | is not raining | is making",
+        "fix": "The cat is sleeping. | They are walking fast. | What are you doing?",
+        "hear": "working | run | he's cooking | they're walking",
+        "quiz": "is | washing | aren't | Is | am | are | coming | is sitting"
+      },
+      "findings": [
+        "G2-01",
+        "G2-02",
+        "G2-03",
+        "G2-04",
+        "G2-05",
+        "SH-01",
+        "SH-02",
+        "SH-03",
+        "SH-04",
+        "SH-05",
+        "SH-06",
+        "SH-07"
+      ],
+      "title": "Present Continuous",
+      "sha256": "45c6aa922406419c8c6157b06e3baa20b95bb3f4bbd5e5bde913a92404df6087",
+      "shared_renderer_sha256": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+      "generated_file_sha256": {
+        "eng/grammar/g002_present_continuous.html": "65700110a4282bc0b2d8d7a85c068deebae7daf3751ed83e4cf3efe4fac51af4",
+        "eng/grammar/en/g002_present_continuous.html": "0bb51a8e7b627bd1fa7518cd0566fee8adad589efa240b7c246f2f838f86e1cc",
+        "eng/grammar/es/g002_present_continuous.html": "de46d07c95fe8b65140955b5304a96d8bd390efe4ca30774e9338a3b8844abc3",
+        "eng/grammar/hi/g002_present_continuous.html": "61ad6b19a773214c6f5b247d7398fb160a39b6ace568b604b14ba281a072277c",
+        "eng/grammar/vi/g002_present_continuous.html": "ecdd520f2958d515b26675b4db0964676ba4b92b6cb95cf5835412f220d78abe",
+        "eng/single/grammar__g002_present_continuous.html": "3763aefdae91e9ddd68787f05f850e6f4235e298da402bf6b963bf68c415a3dc"
+      },
+      "requires_verification": [],
+      "coverage": {
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "scene_lines": 20,
+        "notice": 3,
+        "rule_tables": 3,
+        "mistake_entries": 6,
+        "practice_items": 24,
+        "quiz_items": 8,
+        "speak": 4,
+        "clips": 29,
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ]
+      },
+      "assessment_note": "All designated forms agree with independent solutions. See listed findings for alternative readings, learner-facing instructions and interface feedback.",
+      "audio_evidence": {
+        "source_clip_map": "Checked every text, speaker key and clip number",
+        "cdn": "All public audio bytes match the corresponding local source",
+        "offline": "All numbered embedded audio files decoded and acoustically matched",
+        "asr": "Whisper small, unprompted, all local clips",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Content and functional review complete; human audio verification open."
+    },
+    {
+      "path": "content/eng/grammar/g003_simple_or_continuous.json",
+      "in_pilot": true,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "initial_sha256": "8dd0cfdb9fa478cd87966641643b9d98d0a71b7bfc41eeb9738d55217b10a7ec",
+      "audit_date": "2026-12-07",
+      "lesson_id": "G3",
+      "blind_solutions": {
+        "sort": "now | habit | habit | now | habit | now",
+        "choose": "is sending | sits | want | walks | are you taking | know",
+        "type": "eats | is cooking | is typing | loves | is not raining",
+        "fix": "I can't talk now. I'm cooking dinner. | I need coffee. | She types every day.",
+        "hear": "I'm cooking | she types | he's walking | she sits",
+        "quiz": "eats | am thinking | loves | is raining | walks | are | need | is taking"
+      },
+      "findings": [
+        "G3-01",
+        "G3-02",
+        "G3-03",
+        "G3-04",
+        "G3-05",
+        "G3-06",
+        "G3-07",
+        "G3-08",
+        "SH-01",
+        "SH-02",
+        "SH-03",
+        "SH-04",
+        "SH-05",
+        "SH-07"
+      ],
+      "title": "Simple or Continuous?",
+      "sha256": "8dd0cfdb9fa478cd87966641643b9d98d0a71b7bfc41eeb9738d55217b10a7ec",
+      "shared_renderer_sha256": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+      "generated_file_sha256": {
+        "eng/grammar/g003_simple_or_continuous.html": "9211a693bba6b176533c5dcd140febbd75fa50a5a3b4560dff42c5f75862764d",
+        "eng/grammar/en/g003_simple_or_continuous.html": "6f15a757ef8555f297c52ca03a873bf1761b5d3cf9bdbbc41a35ac9062a9b516",
+        "eng/grammar/es/g003_simple_or_continuous.html": "b36f11f054a0d4d4f86b9a1718bd6ce84a2b10cb1e41d2c48838f0ed21851411",
+        "eng/grammar/hi/g003_simple_or_continuous.html": "102de723d28e137a0464853df6204f57639a6c8753d215709274f5862158ea8d",
+        "eng/grammar/vi/g003_simple_or_continuous.html": "aab2dce0b2bf1801a03ebf465a620aec1491028a9d594f50da8b2914c14a2d2e",
+        "eng/single/grammar__g003_simple_or_continuous.html": "4bb4cea8de67be1ff5e75e043a3a9b2c7e6b580682f747e241225a9a8758b44f"
+      },
+      "requires_verification": [
+        "G3-06",
+        "G3-08"
+      ],
+      "coverage": {
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "scene_lines": 23,
+        "notice": 3,
+        "rule_tables": 2,
+        "mistake_entries": 8,
+        "practice_items": 24,
+        "quiz_items": 8,
+        "speak": 4,
+        "clips": 30,
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ]
+      },
+      "assessment_note": "All designated forms agree with independent solutions. See listed findings for alternative readings, learner-facing instructions and interface feedback.",
+      "audio_evidence": {
+        "source_clip_map": "Checked every text, speaker key and clip number",
+        "cdn": "All public audio bytes match the corresponding local source",
+        "offline": "All numbered embedded audio files decoded and acoustically matched",
+        "asr": "Whisper small, unprompted, all local clips",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Content and functional review complete; human audio verification open."
+    },
+    {
+      "path": "content/eng/grammar/g004_past_simple.json",
+      "in_pilot": true,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "initial_sha256": "2bc31ae6a818f2ac46853b0db75f7174251fd33d6317a76552222a6853065f5f",
+      "audit_date": "2026-12-07",
+      "lesson_id": "G4",
+      "blind_solutions": {
+        "choose": "cleaned | went | water | Did | were | forgot",
+        "sort": "regular | irregular | regular | irregular | irregular | regular",
+        "type": "washed | bought | saw | did not hear | were",
+        "fix": "I didn't touch it. | Lucas forgot the milk. | Did you forget them?",
+        "hear": "cleaned | wash | cooked | wanted | help",
+        "quiz": "cooked | bought | forgot | touch | Did | were | was | asked"
+      },
+      "findings": [
+        "G4-01",
+        "G4-02",
+        "G4-03",
+        "G4-04",
+        "G4-05",
+        "G4-06",
+        "G4-07",
+        "SH-01",
+        "SH-02",
+        "SH-03",
+        "SH-04",
+        "SH-05",
+        "SH-07"
+      ],
+      "title": "Past Simple",
+      "sha256": "2bc31ae6a818f2ac46853b0db75f7174251fd33d6317a76552222a6853065f5f",
+      "shared_renderer_sha256": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+      "generated_file_sha256": {
+        "eng/grammar/g004_past_simple.html": "f825ff65f3896ab1f9b46876ba644848662d23e8c8b8db33e798031825bee7cf",
+        "eng/grammar/en/g004_past_simple.html": "e163a0ccc6da84a1bbe443c4e8b0930892e773010039974ead8656364867606f",
+        "eng/grammar/es/g004_past_simple.html": "f725d110176898ccfa074f0dce113a440b498f44468840c39cbf3ecda7184b3c",
+        "eng/grammar/hi/g004_past_simple.html": "f04ee174b7dfc6a6d78dac2f64cb9f311d487af12a6a68114340f085cc9a3c5d",
+        "eng/grammar/vi/g004_past_simple.html": "3a434e7b4119ce57ed3141882d7dd5dde74406632466a13ca37b9d7c6c8b2ad2",
+        "eng/single/grammar__g004_past_simple.html": "d1028cf5767b0266523b6d939bda2fb469ce12aadf69752477bbf989c155fcae"
+      },
+      "requires_verification": [
+        "G4-05",
+        "G4-07"
+      ],
+      "coverage": {
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "scene_lines": 22,
+        "notice": 4,
+        "rule_tables": 5,
+        "mistake_entries": 8,
+        "practice_items": 25,
+        "quiz_items": 8,
+        "speak": 4,
+        "clips": 34,
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ]
+      },
+      "assessment_note": "All designated forms agree with independent solutions. See listed findings for alternative readings, learner-facing instructions and interface feedback.",
+      "audio_evidence": {
+        "source_clip_map": "Checked every text, speaker key and clip number",
+        "cdn": "All public audio bytes match the corresponding local source",
+        "offline": "All numbered embedded audio files decoded and acoustically matched",
+        "asr": "Whisper small, unprompted, all local clips",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Content and functional review complete; human audio verification open."
+    },
+    {
+      "path": "content/eng/grammar/g005_past_continuous.json",
+      "in_pilot": true,
+      "checks": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "initial_sha256": "a7d00036b75f59d6a5077c9c51a5b0584dce586f96db765b346e95ff339c0708",
+      "audit_date": "2026-12-07",
+      "lesson_id": "G5",
+      "blind_solutions": {
+        "sort": "was | were | were | was | were | was",
+        "choose": "making | rang | wasn't | Were | was | were watching",
+        "type": "was working | were talking | was sleeping | was not touching | were eating",
+        "fix": "When I came in, the cat was walking on the table. | They were talking. | Were you sleeping?",
+        "hear": "was working | were talking | is sleeping | was burning",
+        "quiz": "was | were | making | came | was | Were | wasn't | were"
+      },
+      "findings": [
+        "G5-01",
+        "G5-02",
+        "G5-03",
+        "G5-04",
+        "G5-05",
+        "G5-06",
+        "G5-07",
+        "SH-01",
+        "SH-02",
+        "SH-03",
+        "SH-04",
+        "SH-05",
+        "SH-06",
+        "SH-07"
+      ],
+      "title": "Past Continuous",
+      "sha256": "a7d00036b75f59d6a5077c9c51a5b0584dce586f96db765b346e95ff339c0708",
+      "shared_renderer_sha256": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+      "generated_file_sha256": {
+        "eng/grammar/g005_past_continuous.html": "6a1275f3f65ae60da3647e2a003839889110b13fd3e870cfe5e156fddb30f08a",
+        "eng/grammar/en/g005_past_continuous.html": "3e30d00c5eb73e43896a3393772e29f5f1f802f573713e15d083f64b4cd37f6a",
+        "eng/grammar/es/g005_past_continuous.html": "f5bca609d924ce9a1db2492a8f0784926cbc69942f010dfef67c44131bec07cc",
+        "eng/grammar/hi/g005_past_continuous.html": "4dc58a7c87bb0f757231d78618680747534e67efa2acdbc4d0ac38fa3caccad7",
+        "eng/grammar/vi/g005_past_continuous.html": "61497334f0d631c2cff679f7f1d5b0ce179ba274ec0b8b43db79f60dc4de3207",
+        "eng/single/grammar__g005_past_continuous.html": "7a9c2100e768d83d21275db07bc796497b6ee2b38ea35a00ae7871f212cc2797"
+      },
+      "requires_verification": [
+        "G5-04"
+      ],
+      "coverage": {
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "scene_lines": 24,
+        "notice": 4,
+        "rule_tables": 4,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8,
+        "speak": 4,
+        "clips": 31,
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ]
+      },
+      "assessment_note": "All designated forms agree with independent solutions. See listed findings for alternative readings, learner-facing instructions and interface feedback.",
+      "audio_evidence": {
+        "source_clip_map": "Checked every text, speaker key and clip number",
+        "cdn": "All public audio bytes match the corresponding local source",
+        "offline": "All numbered embedded audio files decoded and acoustically matched",
+        "asr": "Whisper small, unprompted, all local clips",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "Content and functional review complete; human audio verification open."
+    },
+    {
+      "path": "content/eng/grammar/g006_present_perfect.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g007_ever_never.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g008_present_perfect_continuous.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g009_done_or_been_doing.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g010_for_and_since.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g011_perfect_or_past.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g012_past_perfect.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g013_past_perfect_continuous.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g014_have_and_have_got.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g015_used_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g016_present_for_future.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g017_going_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g018_will_decisions.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g019_will_predictions.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g020_will_or_going_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g021_will_be_doing.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g022_when_i_do.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g023_can_could_able_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g024_could_have.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g025_must_and_cant.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g026_may_and_might.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g027_may_might_future.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g028_have_to_and_must.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g029_must_mustnt_neednt.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g030_should.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/g031_should_suggest_insist.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_continuous.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_continuous_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_perfect.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_perfect_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_simple.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/past_simple_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_continuous.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_continuous_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_perfect.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_perfect_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_simple.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/present_simple_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/tenses.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/tenses_builder.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/wheres_the_ball.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/will.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    },
+    {
+      "path": "content/eng/grammar/will_exercises.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "NOT STARTED",
+        "Burmese": "NOT STARTED",
+        "Spanish": "NOT STARTED",
+        "Hindi": "NOT STARTED",
+        "Vietnamese": "NOT STARTED",
+        "grammar_accuracy": "NOT STARTED",
+        "exercises_and_quizzes": "NOT STARTED",
+        "pedagogical_quality": "NOT STARTED",
+        "technical_integrity": "NOT STARTED",
+        "functional_testing": "NOT STARTED",
+        "audio_verification": "NOT STARTED"
+      }
+    }
+  ],
+  "shared_dependencies": {
+    "tools/grammar_chapter.html": "62ddaab5f806f86b7c1e21b1b774d4cf1454e32a3df6e59c5b7ef412b7f30731",
+    "tools/grammar_chapter.py": "bd4cbad459e2eb3cb14c401872ccf071a9a1127e0ce3100a4fbce759f521189e"
+  },
+  "reverification_rule": "When a source hash changes, mark the corresponding checks REQUIRES VERIFICATION before reusing prior results. Changes in shared dependencies or generated files require renewed affected technical and functional checks.",
+  "issue_count": 41,
+  "severity_counts": {
+    "CRITICAL": 13,
+    "MAJOR": 13,
+    "MINOR": 13,
+    "ADVISORY": 2
+  },
+  "remaining_files": 45
+}

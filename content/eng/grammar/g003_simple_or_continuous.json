@@ -18,7 +18,7 @@
  "topic": "Grammar chapters",
  "type": "game",
  "order": 3,
- "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
  "intro": "Lucas cooks dinner, or is cooking dinner: Emma would like to know which. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
  "aud_dir": "eng/grammar/g003_simple_or_continuous/",
  "aud_ext": "mp3?v=2611280721",
@@ -434,7 +434,7 @@
     "vi": [
      "Hiện tại đơn: hằng ngày, luôn luôn, thường xuyên. Từ nhận biết: [[every day]], [[usually]], [[always]].",
      "Hiện tại tiếp diễn: bây giờ, hôm nay, tạm thời. Từ nhận biết: [[now]], [[today]], [[Look!]]",
-     "Tiếng Việt có thể bỏ chữ 'đang'. Tiếng Anh thì không: nói về bây giờ phải dùng am / is / are + -ing.",
+     "Tiếng Việt có thể bỏ chữ 'đang'. Tiếng Anh thì không: nói về việc đang làm lúc này phải dùng am / is / are + -ing.",
      "Một số động từ không thêm -ing: [[want, need, like, love, know]]. Dù là bây giờ, vẫn nói I [[want]]."
     ],
     "hi": [
@@ -841,7 +841,7 @@
     "answer": 2
    },
    {
-    "s": "Today Lucas ___ the car.",
+    "s": "Lucas isn't walking today. He ___ the car.",
     "options": [
      "takes",
      "is taking",

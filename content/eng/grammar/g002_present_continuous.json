@@ -19,7 +19,7 @@
  "topic": "Grammar chapters",
  "type": "game",
  "order": 2,
- "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
  "intro": "Lucas is working, the TV is helping and the rice is certainly not burning. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
  "aud_dir": "eng/grammar/g002_present_continuous/",
  "aud_ext": "mp3?v=2611280719",
@@ -449,7 +449,7 @@
      "rows": [
       [
        "I",
-       "[[am not]] working  (I'm not)"
+       "[[am not]] working  (I'm not working)"
       ],
       [
        "he / she / it",
@@ -678,7 +678,7 @@
    {
     "type": "type",
     "prompt": {
-     "my": "ကြိယာကို -ing ပုံစံဖြင့် ရိုက်ထည့်ပါ (ဥပမာ − is cooking)",
+     "my": "am / is / are နှင့် ကြိယာ၏ -ing ပုံစံ နှစ်ခုလုံးကို ရိုက်ထည့်ပါ (ဥပမာ − is cooking)",
      "en": "Type the verb with am / is / are + -ing",
      "es": "Escribe el verbo con am / is / are + -ing",
      "vi": "Gõ động từ với am / is / are + -ing",

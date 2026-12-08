@@ -140,7 +140,7 @@ def one(path):
             meta += f'<link rel="alternate" hreflang="x-default" href="{html.escape(lib.address(own))}">\n'
         here = ' aria-current="page"'
         links = ("<span>Explanations in</span>" + "".join(
-            f'<a href="{top}{pages[x]}" hreflang="{x}"{here if pages[x] == prel else ""}>{html.escape(lib.LANG_NAMES.get(x, x))}</a>'
+            f'<a href="{top}{pages[x]}{"?lang=" + x if pages[x] == own else ""}" hreflang="{x}"{here if pages[x] == prel else ""}>{html.escape(lib.LANG_NAMES.get(x, x))}</a>'
             for x in langs)) if pages else ""
         page = (template
                 .replace('href="../../assets/img/favicon.png"', f'href="{up}../../assets/img/favicon.png"')

@@ -19,7 +19,7 @@
  "topic": "Grammar chapters",
  "type": "game",
  "order": 1,
- "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No pictures or audio yet.",
+ "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
  "intro": "Emma gets up at six, Lucas thinks in bed, and Mr. Tan next door does everything. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
  "aud_dir": "eng/grammar/g001_present_simple/",
  "aud_ext": "mp3?v=2611280703",
@@ -617,11 +617,11 @@
     "wrong": "You like coffee?",
     "right": "[[Do]] you like coffee?",
     "note": {
-     "my": "မေးခွန်းတွင် Do / Does လိုသည်။ အသံကို မြှင့်ရုံနှင့် မလုံလောက်ပါ။",
-     "en": "A question needs Do / Does. A rising voice is not enough.",
-     "es": "La pregunta necesita Do / Does. No basta con la entonación.",
-     "vi": "Câu hỏi cần Do / Does. Lên giọng thôi thì chưa đủ.",
-     "hi": "प्रश्न में Do / Does चाहिए। सिर्फ़ आवाज़ ऊँची करना काफ़ी नहीं।"
+     "my": "တကယ်မေးလိုလျှင် Do / Does သုံးပါ။ You like coffee? ဟု အသံမြှင့်ပြောခြင်းသည် အံ့ဩ၍ ပြန်မေးခြင်းသာ ဖြစ်သည် (ဇာတ်ကွက် ၂ မှ He runs? ကဲ့သို့)။",
+     "en": "For a real question, use Do / Does. You like coffee? only checks or shows surprise, like He runs? in Scene 2.",
+     "es": "Para preguntar de verdad, usa Do / Does. You like coffee? solo sirve para confirmar o mostrar sorpresa, como He runs? en la escena 2.",
+     "vi": "Muốn hỏi thật thì dùng Do / Does. You like coffee? chỉ để hỏi lại hoặc tỏ ý ngạc nhiên, như He runs? ở Cảnh 2.",
+     "hi": "असली सवाल के लिए Do / Does लगाएँ। You like coffee? सिर्फ़ पुष्टि करने या हैरानी जताने के लिए है, जैसे दृश्य 2 में He runs?"
     }
    }
   ],
