@@ -265,3 +265,22 @@ Kitchen in chaos: every pan out, flour on the floor, a cookbook propped open; Lu
 **4. Pour trois jours** (4.jpg)
 
 Front hall. Four very large suitcases lined up inside the door, a fifth bag on top; Emma on the phone, smiling; Lucas carrying a pillow and a folded blanket towards the sofa, resigned.
+
+## C15: Plus : le s qui change tout
+Folder: img\grammar\fr\c015_plus\
+
+**1. Y a plus de pain** (1.jpg)
+
+Kitchen, morning. Emma holding an empty bread bag upside down; the fridge door open on bare shelves, an empty chocolate wrapper on the counter; Lucas at the table in his dressing gown, very relaxed, a few crumbs on his chin.
+
+**2. J'en veux plus** (2.jpg)
+
+Dinner table. Lucas, serving spoon in hand, dropping a huge extra portion of potato gratin onto Emma's already full plate; Emma with both hands raised to stop him; the gratin dish now empty.
+
+**3. Le plus important** (3.jpg)
+
+Furniture shop. An enormous sofa with a price tag showing 2 400 €; Lucas already lying on it, shoes off, eyes closed, perfectly at home; Emma standing beside it, holding the price tag between two fingers.
+
+**4. Plus ou moins** (4.jpg)
+
+Garage door half open on the same mountain of boxes as ever; rain falling outside; Lucas backing away towards the house with his jacket over his head, waving; Emma in the doorway, arms crossed, a broom in her hand.

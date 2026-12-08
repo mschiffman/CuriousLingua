@@ -1,0 +1,722 @@
+{
+  "code": "C15",
+  "video": "https://youtube.com/shorts/oCstJ7lErzY",
+  "title": "Plus : le s qui change tout",
+  "subtitle": "No more, more, bigger, the most, on top of that: one small word, and a final s that decides what it means",
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 15,
+  "review": "Written by Claude from Marissa's old page (LANGUAGES fr/grammar/adverb/plus_usage). Check the French, the English explanations and the answers. Listen to every plus in the recordings: the voice must say the s, or not, as the lesson says (clips 7, 8 and 9 carry the joke of scene 2).",
+  "intro": "There is no bread left, no cheese either, and Lucas is no longer hungry. Emma wants no more gratin and gets more. A sofa is the most important thing, and the garage is more or less tidy: less. Four short scenes, then the rule, the three sounds of plus, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c015_plus/",
+  "aud_ext": "mp3?v=2612080927",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c012_adjectif_place",
+    "fr/speaking/f025_spoken_french"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "No more, more, bigger, the most, on top of that: one small word, and a final s that decides what it means"
+    },
+    "scenes": [
+      {
+        "title": "Y a plus de pain",
+        "image_note": "Kitchen, morning. Emma holding an empty bread bag upside down; the fridge door open on bare shelves, an empty chocolate wrapper on the counter; Lucas at the table in his dressing gown, very relaxed, a few crumbs on his chin.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Y a [[plus]] de pain.",
+            "tr": {
+              "en": "There's no bread left."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Y a [[plus]] de fromage non [[plus]].",
+            "tr": {
+              "en": "There's no cheese left either."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et le chocolat ? Y en a [[plus]] ?",
+            "tr": {
+              "en": "And the chocolate? Is there none left?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Plus]] rien. C'est bizarre.",
+            "tr": {
+              "en": "Nothing left at all. It's strange."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu as mangé tout ça ce matin ?",
+            "tr": {
+              "en": "Did you eat all that this morning?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai [[plus]] faim, en tout cas.",
+            "tr": {
+              "en": "I'm not hungry anymore, anyway."
+            }
+          }
+        ]
+      },
+      {
+        "title": "J'en veux plus",
+        "image_note": "Dinner table. Lucas, serving spoon in hand, dropping a huge extra portion of potato gratin onto Emma's already full plate; Emma with both hands raised to stop him; the gratin dish now empty.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Tu veux [[plus]] de gratin ?",
+            "tr": {
+              "en": "Do you want more gratin?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Non merci. J'en veux [[plus]].",
+            "tr": {
+              "en": "No thanks. I don't want any more."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Tu en veux [[plus]] ? Tiens.",
+            "tr": {
+              "en": "You want more? Here."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas ! J'ai [[plus]] faim. J'en veux [[plus]] !",
+            "tr": {
+              "en": "Lucas! I'm not hungry anymore. I don't want any more!"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors dis « je [[n']]en veux [[plus]] ». Avec le ne.",
+            "tr": {
+              "en": "Then say 'je n'en veux plus'. With the ne."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Personne dit le ne à table. Sauf ta mère.",
+            "tr": {
+              "en": "Nobody says the ne at the table. Except your mother."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le plus important",
+        "image_note": "Furniture shop. An enormous sofa with a price tag showing 2 400 €; Lucas already lying on it, shoes off, eyes closed, perfectly at home; Emma standing beside it, holding the price tag between two fingers.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ce canapé est [[plus]] grand que l'autre.",
+            "tr": {
+              "en": "This sofa is bigger than the other one."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et [[plus]] confortable. C'est le [[plus]] important.",
+            "tr": {
+              "en": "And more comfortable. That's the most important thing."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il coûte [[plus]] de deux mille euros.",
+            "tr": {
+              "en": "It costs more than two thousand euros."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Les canapés sont [[de plus en plus]] chers.",
+            "tr": {
+              "en": "Sofas are getting more and more expensive."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et toi, tu es [[de plus en plus]] souvent dessus.",
+            "tr": {
+              "en": "And you're on one more and more often."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Justement. C'est moi qui l'utilise le [[plus]].",
+            "tr": {
+              "en": "Exactly. I'm the one who uses it the most."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Plus ou moins",
+        "image_note": "Garage door half open on the same mountain of boxes as ever; rain falling outside; Lucas backing away towards the house with his jacket over his head, waving; Emma in the doorway, arms crossed, a broom in her hand.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu as rangé le garage ?",
+            "tr": {
+              "en": "Have you tidied the garage?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Plus]] ou moins.",
+            "tr": {
+              "en": "More or less."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Plus]], ou moins ?",
+            "tr": {
+              "en": "More, or less?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moins. [[Plus]] j'y pense, [[plus]] je suis fatigué.",
+            "tr": {
+              "en": "Less. The more I think about it, the more tired I am."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[en plus]], il pleut, c'est ça ?",
+            "tr": {
+              "en": "And on top of that, it's raining, is that it?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Voilà. Je le fais [[plus]] tard. Demain [[au plus]] tard. Allez, [[à plus]] !",
+            "tr": {
+              "en": "Exactly. I'll do it later. Tomorrow at the latest. Right, see you!"
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Y a plus de pain. J'ai plus faim. These are negative sentences. Where is the ne, and do you hear the s of plus?"
+        },
+        "a": {
+          "en": "The full form is ne … plus: il [[n']]y a [[plus]] de pain. At home the ne is dropped, and plus does the job alone. In this negative meaning the s is [[never]] pronounced."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Emma says « J'en veux plus » and gets more gratin. What went wrong?"
+        },
+        "a": {
+          "en": "Without ne, 'I want more' and 'I don't want any more' are written the same. Only the sound tells them apart: for more, you [[hear the s]]; for no more, the s is [[silent]]. Lucas heard an s that was not there."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: plus grand, plus confortable, le plus important, c'est moi qui l'utilise le plus. Listen to the four plus. Are they the same?"
+        },
+        "a": {
+          "en": "No. Before a consonant the s is silent: plus grand. Before a vowel sound it links as a [[z]]: le plus‿important. At the end, meaning 'the most', the [[s]] is heard: le plus."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: plus ou moins, en plus, plus tard, au plus tard, à plus. How do you know which sound to use?"
+        },
+        "a": {
+          "en": "These are fixed phrases: learn each one with its sound. The s is heard in [[en plus]] and [[à plus]], silent in [[plus tard]], and it links as a z in [[plus‿ou moins]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "One spelling, three sounds. [ply]: the s is silent. [plys]: you hear the s. [plyz]: the s links to the next vowel as a z. The sound often carries the meaning.",
+          "No more, not anymore: ne … [[plus]]. Always [ply]. In everyday speech the ne is dropped: J'ai [[plus]] faim. Il habite [[plus]] ici. In writing and in formal situations, keep it: Je [[n']]ai [[plus]] faim.",
+          "After the negative plus, a noun takes de, never du or des: Y a [[plus de]] pain. On its own, plus de … means 'no more …': [[Plus de]] gratin pour moi, merci.",
+          "It teams up with other negatives: [[plus rien]] (nothing left), [[plus personne]] (nobody left), [[plus jamais]] (never again). And [[non plus]] is 'neither': — J'aime pas le lundi. — Moi [[non plus]].",
+          "More, as an amount: after a verb, before de + noun, before que. Here you hear the s, [plys]: Il faut dormir [[plus]]. Tu veux [[plus]] de gratin ? Lucas mange [[plus]] que moi.",
+          "So the same written sentence can mean two opposite things: J'en veux plus. In speech, listen for the s. In writing, the ne shows the negative; for 'more' you can also use [[encore]] or [[davantage]]: J'en veux encore.",
+          "Comparing: [[plus]] + adjective or adverb (+ que). Silent s before a consonant, [ply]: plus grand, plus tard. A linking z before a vowel sound, [plyz]: plus‿important, plus‿âgé.",
+          "Not with bon and bien: bon → [[meilleur]], bien → [[mieux]]. Ce gratin est meilleur. Emma cuisine mieux.",
+          "To push it further: [[beaucoup plus]] cher, [[encore plus]] cher, [[un peu plus]] cher, [[deux fois plus]] cher.",
+          "The most: [[le, la, les plus]] + adjective, same sounds as above: la plus jolie rue, le plus‿important. After a verb, le plus ends the phrase and the s comes back, [plys]: C'est Lucas qui dort [[le plus]].",
+          "More than a number is [[plus de]], not plus que: plus de deux mille euros, plus d'une heure. Plus que is for a person or a thing: plus que moi. Before a number the s is usually silent.",
+          "Adding: the s is heard, [plys]. Deux [[plus]] deux. Et [[en plus]], il pleut (on top of that). Le dessert est [[en plus]] (extra). Un jour [[de plus]] (one more day). Parler anglais, c'est [[un plus]] (a bonus).",
+          "The more …, the more …: [[Plus]] … [[plus]] …, with no article. [[Plus]] j'y pense, [[plus]] je suis fatigué. Also [[plus]] … [[moins]] …: Plus je dors, moins je suis en forme.",
+          "More and more: [[de plus en plus]]. The first plus links with a z; the second follows the usual rule. De plus‿en plus cher, de plus‿en plus souvent. The opposite: de moins en moins.",
+          "Don't mix up [[plus tôt]] (earlier: Viens plus tôt) and [[plutôt]] (rather: C'est plutôt bon). They sound the same."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Three sounds",
+          "rows": [
+            [
+              "[ply] · silent s",
+              "no more: J'ai [[plus]] faim. · before a consonant: [[plus]] grand, [[plus]] tard"
+            ],
+            [
+              "[plys] · you hear the s",
+              "more, as an amount: un peu [[plus]] · adding: en [[plus]], deux [[plus]] deux · the most, at the end: le [[plus]]"
+            ],
+            [
+              "[plyz] · linking z",
+              "before a vowel sound: [[plus]]‿important, [[plus]]‿ou moins, de [[plus]]‿en plus"
+            ]
+          ]
+        },
+        {
+          "title": "Same words, opposite meanings",
+          "rows": [
+            [
+              "J'en veux plus.",
+              "[ply] I don't want any more. · [plys] I want more."
+            ],
+            [
+              "J'ai plus de travail.",
+              "[ply] I have no work left. · [plys] I have more work."
+            ],
+            [
+              "Y a plus de place.",
+              "[ply] There's no room left. · [plys] There's more room."
+            ],
+            [
+              "Il en reste plus.",
+              "[ply] There's none left. · [plys] There's more left."
+            ]
+          ]
+        },
+        {
+          "title": "No more · [ply]",
+          "rows": [
+            ["(ne) … [[plus]]", "Je travaille plus le vendredi."],
+            ["(ne) … [[plus de]] + noun", "J'ai plus de batterie."],
+            ["(ne) … [[plus du tout]]", "J'ai plus du tout faim."],
+            ["(ne) … [[plus rien]]", "Je comprends plus rien."],
+            ["(ne) … [[plus personne]]", "Y a plus personne."],
+            ["(ne) … [[plus jamais]]", "Plus jamais ça !"],
+            ["[[plus maintenant]]", "— Tu fumes ? — Plus maintenant."],
+            ["[[non plus]]", "— J'ai pas faim. — Moi non plus."]
+          ]
+        },
+        {
+          "title": "More · most",
+          "rows": [
+            ["verb + [[plus]] · [plys]", "Il faut dormir plus."],
+            ["[[plus de]] + noun · [plys]", "J'ai besoin de plus de temps."],
+            [
+              "[[plus]] + adjective · [ply] or [plyz]",
+              "C'est plus simple. · C'est plus‿intéressant."
+            ],
+            ["[[plus]] … [[que]]", "Elle est plus grande que moi."],
+            ["[[le plus]] + adjective", "C'est le resto le plus proche."],
+            ["verb + [[le plus]] · [plys]", "C'est lui qui travaille le plus."],
+            ["[[plus de]] + number · [ply]", "Ça coûte plus de vingt euros."]
+          ]
+        },
+        {
+          "title": "Fixed phrases, with their sound",
+          "rows": [
+            ["[[à plus !]] · [plys]", "see you!"],
+            ["[[à plus tard]] · [ply]", "see you later"],
+            ["[[en plus]] · [plys]", "on top of that; extra"],
+            [
+              "[[de plus]] · [plys]",
+              "more, extra: une fois de plus (once again)"
+            ],
+            [
+              "[[sans plus]] · [plys]",
+              "nothing special: C'était bien, sans plus."
+            ],
+            ["[[au plus]] · [plys]", "at most: dix minutes au plus"],
+            ["[[plus ou moins]] · [plyz]", "more or less"],
+            [
+              "[[au plus tard]] · [[au plus tôt]] · [ply]",
+              "at the latest · at the earliest"
+            ],
+            ["[[au plus vite]] · [ply]", "as soon as possible"],
+            ["[[le plus possible]] · [ply]", "as much as possible"],
+            ["[[plus que jamais]] · [plys]", "more than ever"],
+            ["[[ni plus ni moins]] · [ply]", "no more, no less"]
+          ]
+        }
+      ]
+    },
+    "sounds": {
+      "intro": {
+        "en": "[[plus]] has three sounds. Tap to listen: is the s silent, do you hear it, or does it link as a z?"
+      },
+      "items": [
+        {
+          "word": "J'ai plus faim.",
+          "ipa": "/ply/"
+        },
+        {
+          "word": "C'est plus simple.",
+          "ipa": "/ply/"
+        },
+        {
+          "word": "Un peu plus, s'il te plaît.",
+          "ipa": "/plys/"
+        },
+        {
+          "word": "Et en plus, il pleut !",
+          "ipa": "/plys/"
+        },
+        {
+          "word": "C'est plus important.",
+          "ipa": "/plyz/"
+        },
+        {
+          "word": "Il fait de plus en plus froid.",
+          "ipa": "/plyz/ + /ply/"
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Je ne veux plus du pain.",
+        "right": "Je ne veux plus [[de]] pain.",
+        "note": {
+          "en": "After a negative, du and des become de."
+        }
+      },
+      {
+        "wrong": "— J'aime pas le lundi. — Moi aussi.",
+        "right": "— J'aime pas le lundi. — Moi [[non plus]].",
+        "note": {
+          "en": "Agreeing with a negative: moi non plus. Moi aussi agrees with a positive."
+        }
+      },
+      {
+        "wrong": "Ce gratin est plus bon.",
+        "right": "Ce gratin est [[meilleur]].",
+        "note": {
+          "en": "No plus with bon: meilleur. And bien gives mieux."
+        }
+      },
+      {
+        "wrong": "Emma est plus grande de moi.",
+        "right": "Emma est plus grande [[que]] moi.",
+        "note": {
+          "en": "Than = que."
+        }
+      },
+      {
+        "wrong": "Ça coûte plus que vingt euros.",
+        "right": "Ça coûte plus [[de]] vingt euros.",
+        "note": {
+          "en": "Before a number: plus de."
+        }
+      },
+      {
+        "wrong": "Le plus je dors, le plus je suis fatigué.",
+        "right": "[[Plus]] je dors, [[plus]] je suis fatigué.",
+        "note": {
+          "en": "No article in French: plus …, plus …"
+        }
+      },
+      {
+        "wrong": "Viens plutôt, le film commence à huit heures.",
+        "right": "Viens [[plus tôt]], le film commence à huit heures.",
+        "note": {
+          "en": "Plus tôt, in two words, is 'earlier'. Plutôt is 'rather'."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Do you hear the s of plus?"
+        },
+        "labels": ["silent s", "you hear the s"],
+        "items": [
+          {
+            "s": "J'ai plus faim.",
+            "answer": 0
+          },
+          {
+            "s": "Un peu plus, s'il te plaît.",
+            "answer": 1
+          },
+          {
+            "s": "C'est plus simple.",
+            "answer": 0
+          },
+          {
+            "s": "Et en plus, il pleut.",
+            "answer": 1
+          },
+          {
+            "s": "Plus jamais !",
+            "answer": 0
+          },
+          {
+            "s": "Deux plus deux.",
+            "answer": 1
+          },
+          {
+            "s": "À plus tard !",
+            "answer": 0
+          },
+          {
+            "s": "À plus !",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "— J'aime pas la pluie. — Moi ___.",
+            "options": ["aussi", "non plus", "plus"],
+            "answer": 1
+          },
+          {
+            "s": "Ce canapé coûte plus ___ mille euros.",
+            "options": ["que", "de", "du"],
+            "answer": 1
+          },
+          {
+            "s": "Emma court plus vite ___ Lucas.",
+            "options": ["que", "de", "comme"],
+            "answer": 0
+          },
+          {
+            "s": "Ce gratin est ___ que l'autre.",
+            "options": ["plus bon", "meilleur", "mieux"],
+            "answer": 1
+          },
+          {
+            "s": "Y a plus ___ lait. Il faut en acheter.",
+            "options": ["du", "de", "le"],
+            "answer": 1
+          },
+          {
+            "s": "___ Lucas dort, plus il est fatigué.",
+            "options": ["Le plus", "Plus", "De plus"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Il fait de plus ___ plus froid.",
+            "answers": ["en"]
+          },
+          {
+            "s": "— J'ai pas faim. — Moi ___ plus.",
+            "answers": ["non"]
+          },
+          {
+            "s": "— Tu as fini ? — Plus ou ___.",
+            "answers": ["moins"]
+          },
+          {
+            "s": "Rends-moi le livre lundi au plus ___. (at the latest)",
+            "answers": ["tard"]
+          },
+          {
+            "s": "J'ai besoin d'un jour ___ plus. (one more day)",
+            "answers": ["de"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Ce gratin est plus bon.",
+            "answers": ["Ce gratin est meilleur."]
+          },
+          {
+            "s": "Ça coûte plus que vingt euros.",
+            "answers": ["Ça coûte plus de vingt euros."]
+          },
+          {
+            "s": "Le plus je dors, le plus je suis fatigué.",
+            "answers": ["Plus je dors, plus je suis fatigué."]
+          },
+          {
+            "s": "Je ne veux plus du pain.",
+            "answers": ["Je ne veux plus de pain."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Y a [[plus]] de pain.",
+      "Tu veux [[plus]] de gratin ?",
+      "C'est le [[plus]] important.",
+      "[[Plus]] j'y pense, [[plus]] je suis fatigué."
+    ],
+    "quiz": [
+      {
+        "s": "« Y a plus de pain. » (silent s) = ___",
+        "options": [
+          "There's no bread left.",
+          "There's more bread.",
+          "There's too much bread."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "« Tu veux plus de gratin ? » (you hear the s) = ___",
+        "options": [
+          "Do you want more gratin?",
+          "Don't you want gratin anymore?",
+          "Is there no gratin left?"
+        ],
+        "answer": 0
+      },
+      {
+        "s": "— J'aime pas le lundi. — Moi ___.",
+        "options": ["aussi", "non plus", "plus"],
+        "answer": 1
+      },
+      {
+        "s": "Emma est ___ grande que sa sœur.",
+        "options": ["plus", "le plus", "plus de"],
+        "answer": 0
+      },
+      {
+        "s": "Ce canapé coûte plus ___ deux mille euros.",
+        "options": ["que", "de", "en"],
+        "answer": 1
+      },
+      {
+        "s": "C'est Lucas qui dort ___.",
+        "options": ["plus de", "le plus", "de plus"],
+        "answer": 1
+      },
+      {
+        "s": "Les canapés sont de plus ___ plus chers.",
+        "options": ["et", "en", "ou"],
+        "answer": 1
+      },
+      {
+        "s": "In writing, « J'ai plus faim » is: ___",
+        "options": [
+          "Je n'ai plus faim.",
+          "J'ai plus de faim.",
+          "Je n'ai pas plus faim."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "seo_title": "Plus in French: When to Pronounce the S",
+  "keywords": [
+    "plus",
+    "ne plus",
+    "non plus",
+    "en plus",
+    "de plus en plus",
+    "à plus",
+    "plus de",
+    "le plus",
+    "prononciation"
+  ],
+  "clips": [
+    "Y a plus de pain.",
+    "Y a plus de fromage non plus.",
+    "Et le chocolat ? Y en a plus ?",
+    "Plus rien. C'est bizarre.",
+    "Tu as mangé tout ça ce matin ?",
+    "J'ai plus faim, en tout cas.",
+    "Tu veux plus de gratin ?",
+    "Non merci. J'en veux plus.",
+    "Tu en veux plus ? Tiens.",
+    "Lucas ! J'ai plus faim. J'en veux plus !",
+    "Alors dis « je n'en veux plus ». Avec le ne.",
+    "Personne dit le ne à table. Sauf ta mère.",
+    "Ce canapé est plus grand que l'autre.",
+    "Et plus confortable. C'est le plus important.",
+    "Il coûte plus de deux mille euros.",
+    "Les canapés sont de plus en plus chers.",
+    "Et toi, tu es de plus en plus souvent dessus.",
+    "Justement. C'est moi qui l'utilise le plus.",
+    "Tu as rangé le garage ?",
+    "Plus ou moins.",
+    "Plus, ou moins ?",
+    "Moins. Plus j'y pense, plus je suis fatigué.",
+    "Et en plus, il pleut, c'est ça ?",
+    "Voilà. Je le fais plus tard. Demain au plus tard. Allez, à plus !",
+    "J'ai plus faim.",
+    "C'est plus simple.",
+    "Un peu plus, s'il te plaît.",
+    "Et en plus, il pleut !",
+    "C'est plus important.",
+    "Il fait de plus en plus froid.",
+    "Tu veux plus de gratin ?",
+    "C'est le plus important.",
+    "Plus j'y pense, plus je suis fatigué."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
