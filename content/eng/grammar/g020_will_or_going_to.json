@@ -18,7 +18,7 @@
   "topic": "Grammar chapters",
   "type": "game",
   "order": 20,
-  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
   "intro": "Lucas will make a cake, so Emma is going to buy one. He won't fall off the ladder, until he looks at his foot. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "eng/grammar/g020_will_or_going_to/",
   "aud_ext": "mp3?v=2612020456",
@@ -99,7 +99,7 @@
             "who": "Lucas",
             "text": "Emma[['s going to buy]] one, too. Yes, Ben. Just in case.",
             "tr": {
-              "my": "Emma လည်း တစ်လုံး ဝယ်မှာ။ ဟုတ်တယ် Ben။ မတော်တဆအတွက်ပေါ့။",
+              "my": "Emma လည်း တစ်လုံး ဝယ်မှာ။ ဟုတ်တယ် Ben။ လိုလိုမယ်မယ်ပေါ့။",
               "es": "Emma también va a comprar uno. Sí, Ben. Por si acaso.",
               "hi": "एम्मा भी एक ख़रीदने वाली है। हाँ, बेन। एहतियात के लिए।",
               "vi": "Emma cũng sẽ mua một cái. Ừ, Ben. Cho chắc ăn."
@@ -622,11 +622,11 @@
       {
         "type": "type",
         "prompt": {
-          "my": "will (သို့) going to + ကြိယာ ကို ရိုက်ပါ",
-          "en": "Type will or going to + the verb",
-          "es": "Escribe will o going to + el verbo",
-          "hi": "will या going to + क्रिया लिखें",
-          "vi": "Gõ will hoặc going to + động từ"
+          "my": "will + ကြိယာ (သို့) am / is / are + going to + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type will + the verb, or am / is / are + going to + the verb",
+          "es": "Escribe will + el verbo, o am / is / are + going to + el verbo",
+          "hi": "will + क्रिया, या am / is / are + going to + क्रिया लिखें",
+          "vi": "Gõ will + động từ, hoặc am / is / are + going to + động từ"
         },
         "items": [
           {
@@ -720,7 +720,7 @@
         "answer": 0
       },
       {
-        "s": "'Ben phoned.' 'I saw. ___ him back after dinner.'",
+        "s": "'Ben phoned.' 'I saw. I've already decided: ___ him back after dinner.'",
         "options": ["I'll call", "I'm going to call", "I call"],
         "answer": 1
       },

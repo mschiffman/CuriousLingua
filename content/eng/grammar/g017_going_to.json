@@ -19,7 +19,7 @@
   "topic": "Grammar chapters",
   "type": "game",
   "order": 17,
-  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. No video line yet.",
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
   "intro": "Lucas is going to fix the shelf. He has been going to fix it since March. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "eng/grammar/g017_going_to/",
   "aud_ext": "mp3?v=2612020456",
@@ -162,7 +162,7 @@
             "who": "Lucas",
             "text": "My phone [[is going to hear]] about this.",
             "tr": {
-              "my": "ဒီကိစ္စ ကျွန်တော့်ဖုန်းကို ပြောရလိမ့်မယ်။",
+              "my": "ဒီဖုန်းတော့ ငါနဲ့တွေ့ကြသေးတာပေါ့။",
               "es": "Mi teléfono se va a enterar de esto.",
               "hi": "मेरे फ़ोन को इसका जवाब देना पड़ेगा।",
               "vi": "Cái điện thoại này sẽ biết tay anh."
@@ -639,11 +639,11 @@
       {
         "type": "type",
         "prompt": {
-          "my": "going to + ကြိယာ ကို ရိုက်ပါ",
-          "en": "Type going to + the verb",
-          "es": "Escribe going to + el verbo",
-          "hi": "going to + क्रिया लिखें",
-          "vi": "Gõ going to + động từ"
+          "my": "am / is / are / were + going to + ကြိယာ ကို ရိုက်ပါ",
+          "en": "Type am / is / are / were + going to + the verb",
+          "es": "Escribe am / is / are / were + going to + el verbo",
+          "hi": "am / is / are / were + going to + क्रिया लिखें",
+          "vi": "Gõ am / is / are / were + going to + động từ"
         },
         "items": [
           {

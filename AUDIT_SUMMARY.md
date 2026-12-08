@@ -1,3 +1,62 @@
+# English grammar audit · G016–G020
+
+8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
+
+**25 distinct findings affect these five lessons.** The audit adds 22 issue IDs and extends three earlier findings to newly verified files. All 120 practice items and 40 quiz questions have defensible intended answers. Several questions also accept another grammatical reading that the grader marks wrong.
+
+## Findings for review
+
+| Lesson | What the learner encounters | Suggested editorial decision |
+|---|---|---|
+| G016 · Present tenses for the future | The lesson crosses out a grammatical future report about dinner with the speaker’s parents. Quiz 2 rejects *meet* for a scheduled meeting and quiz 5 rejects *comes* for a scheduled visit. | Ask for the form that emphasizes the personal arrangement. Reserve error correction for genuine form errors. G16-01, G16-02 |
+| G017 · Going to | The explanation of *was going to* says the plan went unfulfilled. Lucas’s falling asleep establishes that outcome in this scene. The Type prompt also omits the auxiliary that every accepted response requires. | Explain the past intention separately from its outcome. Ask for the whole verb phrase, including *be*. G17-01, G17-02 |
+| G018 · Will for decisions, offers and promises | The lesson rules out *will* for advance plans, and says *shall* is possible only with *I* and *we*. In listening item 2 the intended contrast is *we’ll go / we go*. Three transcription passes failed to recover the target unambiguously. | Narrow the *shall* guidance to conversational offers and suggestions. Give the listening item a blind human check before deciding whether to re-record. G18-01 to G18-03 |
+| G019 · Will for predictions | The quiz gives zero for *I’ll visit my mother* as the explanation for a Friday conflict. The mistake panel crosses out *I think Ben won’t come*. The free-text grader rejects *I think she is going to win*. | State when the learner must use a particular construction and distinguish usual word order from grammatical necessity. G19-01 to G19-03 |
+| G020 · Will or going to? | Quiz 2 treats seeing a missed call as proof of a prior decision to return it. Quiz 3 rejects *will rain* even with thunder in the prompt. The Fix exercise marks *Look! That ladder will fall* wrong. | Teach the speaker’s intended emphasis. Either ask for that emphasis explicitly or accept both forms with an explanation. G20-01, G20-02 |
+
+The Burmese version of G019 leaves the probability in *He’ll probably come* implicit just before asking learners about *probably*. The Burmese and Vietnamese versions of G016 again assign different ages to Emma’s sister. The latter needs an editorial decision on the character’s age. The CSV contains the original wording and proposed replacements. [English Grammar Today on future uses of will](https://dictionary.cambridge.org/grammar/british-grammar/will) · [Going to and past intentions](https://dictionary.cambridge.org/grammar/british-grammar/going-to) · [Negation with think](https://dictionary.cambridge.org/grammar/british-grammar/believe)
+
+## Findings by severity and language
+
+| Affected | Critical | Major | Minor | Advisory | Total |
+|---|---:|---:|---:|---:|---:|
+| Distinct findings | 10 | 5 | 9 | 1 | 25 |
+| English | 10 | 3 | 4 | 0 | 17 |
+| Burmese | 10 | 5 | 5 | 1 | 21 |
+| Spanish | 10 | 3 | 3 | 0 | 16 |
+| Hindi | 10 | 3 | 3 | 0 | 16 |
+| Vietnamese | 10 | 3 | 2 | 1 | 16 |
+
+Each distinct finding counts once in the first row. The language rows overlap because learners in multiple languages encounter the same English models and grading logic. The major count includes the G018 listening item pending verification. The advisory is the recurring sister-age question. G12-06 covers obsolete English editorial notes about missing videos. SH-08 covers analytics requests in public downloads.
+
+## Coverage
+
+| Lesson | Dialogue lines | Notice | Rule tables | Mistakes | Practice | Speak | Quiz | Audio clips |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| G16 · Present tenses for the future | 24 | 4 | 3 | 8 | 24 | 4 | 8 | 31 |
+| G17 · going to | 24 | 4 | 3 | 10 | 24 | 4 | 8 | 31 |
+| G18 · will: decisions, offers, promises | 24 | 4 | 3 | 9 | 24 | 4 | 8 | 31 |
+| G19 · will: what you think will happen | 24 | 4 | 3 | 9 | 24 | 4 | 8 | 31 |
+| G20 · will or going to? | 24 | 4 | 3 | 7 | 24 | 4 | 8 | 32 |
+
+Reviewed the lesson introductions and notes, every dialogue line and translation, Notice question and answer, rule point, table, mistake and language-specific note, practice prompt and response, Speak model, quiz choice and key. Initial solutions used the prompts, options and listening transcripts before the supplied keys were opened. The tracker records these solutions in source order.
+
+## Technical and functional checks
+
+- **Source and pages.** Parsed all five lesson files for UTF-8, duplicate keys and language coverage. Matched the dialogue scripts to the source, decoded all scene images, inspected the 20 illustrations and checked embedded fonts. Checked case-sensitive local paths, generated IDs, chapter payloads on all 25 public language pages and the five public single files. All 36 distinct links found on the five rendered English pages returned HTTP 200, as did the short links and public audio URLs. The video titles identified the corresponding lessons.
+- **Interaction and scoring.** Ran Chromium at widths of 390 and 1280 pixels, using every language on the public pages and local single files. Exercised scene selection, transcript and translation reveal, Notice answers, audio controls, practice retries, input normalization, Enter submission, quiz locking, wrong/mixed/perfect scores and reset. The controls graded the stored keys as configured. Targeted submissions independently reproduced the grading findings above. The test found no duplicate IDs or horizontal document overflow. Visual inspection included Burmese on mobile and Hindi on desktop.
+- **Navigation and downloads.** Used the language menus, Burmese footer links, Back links and grammar-index search to open the next batch lesson from each page. Chromium logged an aborted view transition on live navigation. Each expected destination still opened. Saved all five files via their public Download buttons, blocked the network and exercised the detached lessons. Each attempted an external Cloudflare analytics request. Embedded playback, language switching and scoring worked. Removing the injected analytics module from each saved file recovered the local file byte for byte.
+- **Audio.** Matched clip text, sequence and assigned speaker against the chapter. All 156 public MP3s matched their local originals byte for byte. All local and embedded clips decoded, with a minimum aligned waveform correlation above 0.9996. Checked scene pause and restart and language switching during playback. Whisper small transcribed all clips. Differences in number formatting, punctuation and *OK/okay* preserved the spoken wording. In G018 clip 26, small returned *Will Go*, and medium and large-v3 both returned *Will gum* for the target *we’ll go*. This warrants listening before changing the audio.
+- **Reference-book comparison.** Ran the project’s checker against the local OCR edition of the Murphy reference for G016–G020. It reported zero items in its rewrite group and six recorded occurrences, covering four everyday questions or statements in G016, G017 and G020. Two occurred in both a scene and its Speak activity. Their wording was routine for the grammar point. The overlap alone does not establish copying.
+
+## Open verification and remaining workload
+
+Human verification of pronunciation, pacing, voice identity and recording quality remains open. G18-03 identifies the specific listening contrast to prioritize. G13-06 requires an editorial decision on Emma’s sister. Independent native-speaker sign-off was unavailable. Testing used desktop Chromium on Windows at two viewport widths. Physical-device behavior, other browser engines, spoken screen-reader output and complete YouTube video playback remain unverified.
+
+The five lesson source hashes matched the values recorded before key inspection. The audit changed only the three reports in the project. **30 grammar files remain unstarted** across the inventory, comprising G021–G031 and 19 other grammar files. Earlier summaries describe their dated snapshots. Previously reviewed G011–G015 chapters whose stored source, generated-page or shared-renderer hashes now differ: G11, G12, G13, G14, G15. The tracker marks the affected checks for re-verification and preserves their original results.
+
+---
+
 # English grammar audit · G011–G015
 
 8 December 2026 · English, Burmese, Spanish, Hindi and Vietnamese
@@ -198,3 +257,7 @@ The progress tracker records the independent, ordered solutions for all six exer
 The CSV contains the locations, evidence, proposed corrections, confidence and verification status. The JSON tracker distinguishes completed checks from open listening work and lists every in-scope-folder lesson file. For a future review, compare the current source SHA-256 with the recorded value before carrying forward a status. Recheck the shared-template findings after any renderer change.
 
 The pilot stops at G5. The remaining inventory is **26 numbered chapters (G6–G31) and 19 other grammar lesson files**, 45 files in total. They are marked **NOT STARTED**. All five pilot chapters retain open audio verification.
+
+## G021–G025 checkpoints
+
+- G21 · will be doing and will have done · 5 content findings. See the CSV and per-lesson tracker.

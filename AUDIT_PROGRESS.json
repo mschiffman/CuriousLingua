@@ -1,6 +1,6 @@
 {
   "audit_date": "2026-12-08",
-  "scope": "Earlier G1–G10 review preserved. Current authorized batch G11–G15.",
+  "scope": "Earlier chapters preserved. Current authorized batch G21–G25.",
   "lessons": [
     {
       "path": "content/eng/grammar/be_going_to.json",
@@ -1139,16 +1139,16 @@
       "path": "content/eng/grammar/g011_perfect_or_past.json",
       "in_pilot": false,
       "checks": {
-        "English": "REVIEWED — ISSUES FOUND",
-        "Burmese": "REVIEWED — ISSUES FOUND",
-        "Spanish": "REVIEWED — ISSUES FOUND",
-        "Hindi": "REVIEWED — ISSUES FOUND",
-        "Vietnamese": "REVIEWED — ISSUES FOUND",
-        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
-        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
-        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
-        "technical_integrity": "REVIEWED — ISSUES FOUND",
-        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1210,12 +1210,8 @@
         "transcription": "Whisper small, all clips; G13 clip 16 and G15 clip 21 also checked with medium and large-v3.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g012_past_perfect.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier review preserved. Checks affected by subsequent file changes require re-verification.",
+      "historical_checks_G011_G015": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1226,6 +1222,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G016_G020": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g011_perfect_or_past.html",
+          "eng/grammar/en/g011_perfect_or_past.html",
+          "eng/grammar/es/g011_perfect_or_past.html",
+          "eng/grammar/hi/g011_perfect_or_past.html",
+          "eng/grammar/vi/g011_perfect_or_past.html",
+          "eng/single/grammar__g011_perfect_or_past.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g012_past_perfect.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1287,12 +1312,8 @@
         "transcription": "Whisper small, all clips; G13 clip 16 and G15 clip 21 also checked with medium and large-v3.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g013_past_perfect_continuous.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier review preserved. Checks affected by subsequent file changes require re-verification.",
+      "historical_checks_G011_G015": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1303,6 +1324,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G016_G020": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g012_past_perfect.html",
+          "eng/grammar/en/g012_past_perfect.html",
+          "eng/grammar/es/g012_past_perfect.html",
+          "eng/grammar/hi/g012_past_perfect.html",
+          "eng/grammar/vi/g012_past_perfect.html",
+          "eng/single/grammar__g012_past_perfect.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g013_past_perfect_continuous.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1370,12 +1420,8 @@
         "human_listening": "REQUIRES VERIFICATION",
         "clip_16": "Small and medium heard have. Large-v3 heard had. Request listening check."
       },
-      "completion": "All five language reviews and scoped functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g014_have_and_have_got.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier review preserved. Checks affected by subsequent file changes require re-verification.",
+      "historical_checks_G011_G015": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1386,6 +1432,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G016_G020": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g013_past_perfect_continuous.html",
+          "eng/grammar/en/g013_past_perfect_continuous.html",
+          "eng/grammar/es/g013_past_perfect_continuous.html",
+          "eng/grammar/hi/g013_past_perfect_continuous.html",
+          "eng/grammar/vi/g013_past_perfect_continuous.html",
+          "eng/single/grammar__g013_past_perfect_continuous.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g014_have_and_have_got.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1449,12 +1524,8 @@
         "transcription": "Whisper small, all clips; G13 clip 16 and G15 clip 21 also checked with medium and large-v3.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped functional checks completed. Human audio verification remains open."
-    },
-    {
-      "path": "content/eng/grammar/g015_used_to.json",
-      "in_pilot": false,
-      "checks": {
+      "completion": "Earlier review preserved. Checks affected by subsequent file changes require re-verification.",
+      "historical_checks_G011_G015": {
         "English": "REVIEWED — ISSUES FOUND",
         "Burmese": "REVIEWED — ISSUES FOUND",
         "Spanish": "REVIEWED — ISSUES FOUND",
@@ -1465,6 +1536,35 @@
         "pedagogical_quality": "REVIEWED — ISSUES FOUND",
         "technical_integrity": "REVIEWED — ISSUES FOUND",
         "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G016_G020": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g014_have_and_have_got.html",
+          "eng/grammar/en/g014_have_and_have_got.html",
+          "eng/grammar/es/g014_have_and_have_got.html",
+          "eng/grammar/hi/g014_have_and_have_got.html",
+          "eng/grammar/vi/g014_have_and_have_got.html",
+          "eng/single/grammar__g014_have_and_have_got.html"
+        ],
+        "renderer_changed": true
+      }
+    },
+    {
+      "path": "content/eng/grammar/g015_used_to.json",
+      "in_pilot": false,
+      "checks": {
+        "English": "REQUIRES VERIFICATION",
+        "Burmese": "REQUIRES VERIFICATION",
+        "Spanish": "REQUIRES VERIFICATION",
+        "Hindi": "REQUIRES VERIFICATION",
+        "Vietnamese": "REQUIRES VERIFICATION",
+        "grammar_accuracy": "REQUIRES VERIFICATION",
+        "exercises_and_quizzes": "REQUIRES VERIFICATION",
+        "pedagogical_quality": "REQUIRES VERIFICATION",
+        "technical_integrity": "REQUIRES VERIFICATION",
+        "functional_testing": "REQUIRES VERIFICATION",
         "audio_verification": "REQUIRES VERIFICATION"
       },
       "audit_date": "2026-12-08",
@@ -1528,108 +1628,509 @@
         "transcription": "Whisper small, all clips; G13 clip 16 and G15 clip 21 also checked with medium and large-v3.",
         "human_listening": "REQUIRES VERIFICATION"
       },
-      "completion": "All five language reviews and scoped functional checks completed. Human audio verification remains open."
+      "completion": "Earlier review preserved. Checks affected by subsequent file changes require re-verification.",
+      "historical_checks_G011_G015": {
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "reverification_after_G016_G020": {
+        "source_changed": true,
+        "changed_outputs": [
+          "eng/grammar/g015_used_to.html",
+          "eng/grammar/en/g015_used_to.html",
+          "eng/grammar/es/g015_used_to.html",
+          "eng/grammar/hi/g015_used_to.html",
+          "eng/grammar/vi/g015_used_to.html",
+          "eng/single/grammar__g015_used_to.html"
+        ],
+        "renderer_changed": true
+      }
     },
     {
       "path": "content/eng/grammar/g016_present_for_future.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G16",
+      "title": "Present tenses for the future",
+      "initial_sha256": "e72cee3a27ddd94a2c79b407e7e05e8e72ee9c3548a2cdd542c514cdc7bbe2c8",
+      "sha256": "e72cee3a27ddd94a2c79b407e7e05e8e72ee9c3548a2cdd542c514cdc7bbe2c8",
+      "generated_file_sha256": {
+        "eng/grammar/g016_present_for_future.html": "50e8223f9a1a80f9a673dd80205d4da13f6a673485390128c51635d27ae273f9",
+        "eng/grammar/en/g016_present_for_future.html": "4f72bf918e47c713daa968e794570c651438d1b0a24504d21e1363c907be07b9",
+        "eng/grammar/es/g016_present_for_future.html": "86953293ef5e9f780d58229d20f1f630f7f7943a5775ec70d60ce43b34b1d01e",
+        "eng/grammar/hi/g016_present_for_future.html": "ff5ad95ad9c3fb35f496ffdae7df68ae90ab8c41ef55adfd17843de779223613",
+        "eng/grammar/vi/g016_present_for_future.html": "493b21ad9fe668e64eb351c380967b88dd4d55cabab7d4cadefb447066eab060",
+        "eng/single/grammar__g016_present_for_future.html": "75a95cefd9c24975e22fc39ddd8debe54490baa369815b5cc9ee03cb88748ea7"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": "now|future|now|future|future|now",
+        "choose": "are you doing|leaves|are having|does|I'm going|isn't working",
+        "type": "are having|leaves (also is leaving)|is coming|starts (also is starting)|aren't working (also don't work on a rota)",
+        "fix": "I'm going to the dentist tomorrow morning. (Itinerary simple also possible.)|The film starts at eight.|What are you doing tonight?",
+        "hear": "I'm working tomorrow|the train leaves|we're having dinner|what are you doing",
+        "quiz": "are you doing|'m meeting|starts|does|is coming (comes in an itinerary)|'m not working|I'm coming|begins"
+      },
+      "findings": [
+        "SH-08",
+        "G12-06",
+        "G13-06",
+        "G16-01",
+        "G16-02",
+        "G16-03"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 8,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [
+        "G13-06"
+      ],
+      "audio_evidence": {
+        "mapping": "Clip numbers, transcript and role checked. Public MP3s matched local originals. Embedded audio compared acoustically.",
+        "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g017_going_to.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G17",
+      "title": "going to",
+      "initial_sha256": "5d45d843398b9beb9c495a49cba4c613679405fa7251258507f2e35c10541808",
+      "sha256": "5d45d843398b9beb9c495a49cba4c613679405fa7251258507f2e35c10541808",
+      "generated_file_sha256": {
+        "eng/grammar/g017_going_to.html": "9cda380474780a64e68d5543fee7055d77ac5059c3561d200813e51625a5ab7e",
+        "eng/grammar/en/g017_going_to.html": "484a5447343167ec858472fee7b6207284a890f8b0226a34f78e60ea2b57c0d6",
+        "eng/grammar/es/g017_going_to.html": "428e3cde383fdd583ca553e65da13cf3215ca655d716608781bcf14151267b21",
+        "eng/grammar/hi/g017_going_to.html": "81727d5682e445daab7a66d9f80e293cf72c54ec12f647ab411624e0ef342a67",
+        "eng/grammar/vi/g017_going_to.html": "1ef03b3f73d445c54aecff2ae5c4026b6929517189f48039be522e707168e6db",
+        "eng/single/grammar__g017_going_to.html": "b88f9ab6d062d73d45ddead4a23afa8e3eecb6030963953797405a4e9c496eaa"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": "decided|can see it coming|decided|can see it coming|decided|can see it coming",
+        "choose": "am|rain|Are|isn't|was|to bake",
+        "type": "is going to fix|is going to rain|aren't going to carry|is going to start|were going to call",
+        "fix": "I'm going to buy the screws.|She is going to start on Monday.|It's going to rain.",
+        "hear": "I was going to fix it|it isn't going to rain|are you going to call|we're going to go",
+        "quiz": "'m going to|'s going to|are|'m not going to|were going to|buy|is going to|was going to"
+      },
+      "findings": [
+        "SH-08",
+        "G12-06",
+        "G17-01",
+        "G17-02",
+        "G17-03",
+        "G17-04"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 10,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [],
+      "audio_evidence": {
+        "mapping": "Clip numbers, transcript and role checked. Public MP3s matched local originals. Embedded audio compared acoustically.",
+        "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g018_will_decisions.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G18",
+      "title": "will: decisions, offers, promises",
+      "initial_sha256": "845f6d3bab57b4d53a2e34c3580c80fc80097f6c218861326be5fa7908d5d1ba",
+      "sha256": "845f6d3bab57b4d53a2e34c3580c80fc80097f6c218861326be5fa7908d5d1ba",
+      "generated_file_sha256": {
+        "eng/grammar/g018_will_decisions.html": "6c5331aaa89e9708e953777d8a450b2104417adfdde0b4e5404f19693c78b399",
+        "eng/grammar/en/g018_will_decisions.html": "053d5789bc0a9bfb9a1db12b349b11eb8a46b0000c589e9038a542d34a96ac25",
+        "eng/grammar/es/g018_will_decisions.html": "db41e12277f22b7aee75d32b2a69e14653a1f6c2f249a34a11c5391e92c0cba0",
+        "eng/grammar/hi/g018_will_decisions.html": "916a0949f367c29c6c3f6af2b8fe6beea248dab534f8887d04f50ff3e35fc2e7",
+        "eng/grammar/vi/g018_will_decisions.html": "33822c234dbe000613e02a463a74df41f6d1ed4de5329242d64bd461a960c47c",
+        "eng/single/grammar__g018_will_decisions.html": "a052116384ba9a6f832ae56fbe44f83e2c377f12d8da2a2840a0bb8ae09fd377"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": "deciding now|already decided|deciding now|already decided|deciding now|already decided",
+        "choose": "I'll answer|I'll cook|won't|Shall|I'm having (also I'll have)|meet",
+        "type": "I'll close|I'll give|I won't tell|I'll skip|I won't be",
+        "fix": "I will help you.|The car won't start.|Shall I call the mechanic?",
+        "hear": "I'll help you|we'll go|I won't go|I'll call her",
+        "quiz": "I'll have|I'll turn|'ll bring|won't|won't|shall|Will|I'm having"
+      },
+      "findings": [
+        "SH-08",
+        "G12-06",
+        "G18-01",
+        "G18-02",
+        "G18-03",
+        "G18-04",
+        "G18-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 9,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [
+        "G18-03"
+      ],
+      "audio_evidence": {
+        "mapping": "Clip numbers, transcript and role checked. Public MP3s matched local originals. Embedded audio compared acoustically.",
+        "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
+        "human_listening": "REQUIRES VERIFICATION",
+        "clip_26": "Target: we’ll go. Small: Will Go. Medium and large-v3: Will gum. Listening decision required."
+      },
+      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g019_will_predictions.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G19",
+      "title": "will: what you think will happen",
+      "initial_sha256": "5f06289dbe11e129c3cf7dff836de6051f258c7a77f7044cb306ae91133a73af",
+      "sha256": "5f06289dbe11e129c3cf7dff836de6051f258c7a77f7044cb306ae91133a73af",
+      "generated_file_sha256": {
+        "eng/grammar/g019_will_predictions.html": "e726323c3b783548ea1281cc0049d9a880b30c6133ffe190583e32fec29d5964",
+        "eng/grammar/en/g019_will_predictions.html": "f5c88925e86dfe603d0579989e50d597b5445acd01c5a2c084d9a815c258e016",
+        "eng/grammar/es/g019_will_predictions.html": "7c998452d5587d771b627fc433288ba6aed6e4ade4971c246e5ab48f9a9daa66",
+        "eng/grammar/hi/g019_will_predictions.html": "addf17ada8df69d800cdd945745d6e1709d15ce7e155605df4ab96636186ee82",
+        "eng/grammar/vi/g019_will_predictions.html": "36965f176fac480fbb8993017de25544ad3523b996b10fef7bc0d6d48219cfb2",
+        "eng/single/grammar__g019_will_predictions.html": "739babc9b01369875d2af4dcb43b2f8335c54f8868fb75a89920c1cc94ccf84e"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": "prediction|arranged|prediction|arranged|prediction|arranged",
+        "choose": "'ll get|won't|probably|doesn't forget|I don't think|will like",
+        "type": "will love|won't tell|will be|will come|won't be",
+        "fix": "I think she will win.|He will probably not come.|Will she like it?",
+        "hear": "she'll pass|you'll like it|he won't come|we'll be there",
+        "quiz": "'ll pass|'ll probably|won't|brings|will snow|don't think|'m visiting (also 'll visit)|probably won't"
+      },
+      "findings": [
+        "SH-08",
+        "G12-06",
+        "G19-01",
+        "G19-02",
+        "G19-03",
+        "G19-04",
+        "G19-05",
+        "G19-06"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 31,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 9,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [],
+      "audio_evidence": {
+        "mapping": "Clip numbers, transcript and role checked. Public MP3s matched local originals. Embedded audio compared acoustically.",
+        "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g020_will_or_going_to.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
-      }
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "REVIEWED — ISSUES FOUND",
+        "functional_testing": "REVIEWED — ISSUES FOUND",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G20",
+      "title": "will or going to?",
+      "initial_sha256": "7d3a06b091768df100bd565623cf2ecd2840f5afd80b12e2c44c02336fda95b1",
+      "sha256": "7d3a06b091768df100bd565623cf2ecd2840f5afd80b12e2c44c02336fda95b1",
+      "generated_file_sha256": {
+        "eng/grammar/g020_will_or_going_to.html": "47eb26abec26731a14fede5db1622187c76270ad2849243916fc329cf9e7103b",
+        "eng/grammar/en/g020_will_or_going_to.html": "0b4c649b2143eb2a6cb62631068991dd150651e121860f04bd1ff00f9c858a4e",
+        "eng/grammar/es/g020_will_or_going_to.html": "27d78aa983a0b213ca7d5b4258939058d2f7055476bf92ff988eb2c08d7e6542",
+        "eng/grammar/hi/g020_will_or_going_to.html": "f4ce191f21853ff029652bfa322a75fefcd093aa3bf64df8191a660bfe632772",
+        "eng/grammar/vi/g020_will_or_going_to.html": "22369a77443c86bdc20c8de8f2571beab5a334690466239c737257f28250180d",
+        "eng/single/grammar__g020_will_or_going_to.html": "143b4c8e7c9edc7e5c44cffd683617fcb60791ab67720c2ec3a43e87a00d3f8b"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": "new decision|decided before|new decision|decided before|new decision|decided before",
+        "choose": "I'll open|I'm going to fix|'s going to rain (also will rain)|I'll feed|will be|I'm going to put (also I'll put)",
+        "type": "will help|am going to learn|are going to be (also will be)|will have|am going to fix (also will fix)",
+        "fix": "I will call her. / I'm going to call her.|Look! That ladder is going to fall. (Original also grammatical.)|Wait. I will help you.",
+        "hear": "I'll call him|we're going to be late|it's going to rain|she'll be late",
+        "quiz": "I'll call|I'm going to call (also I'll call)|'s going to rain (also will rain)|I'm not going to drink|I'll get|We're going to paint (also We'll paint)|'re going to|I'm going to wash"
+      },
+      "findings": [
+        "SH-08",
+        "G12-06",
+        "G17-02",
+        "G20-01",
+        "G20-02",
+        "G20-03",
+        "G20-04"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "speak": 4,
+        "clips": 32,
+        "languages": [
+          "English",
+          "Burmese",
+          "Spanish",
+          "Hindi",
+          "Vietnamese"
+        ],
+        "tested_viewport_widths_px": [
+          390,
+          1280
+        ],
+        "rule_tables": 3,
+        "mistake_entries": 7,
+        "practice_items": 24,
+        "quiz_items": 8
+      },
+      "requires_verification": [],
+      "audio_evidence": {
+        "mapping": "Clip numbers, transcript and role checked. Public MP3s matched local originals. Embedded audio compared acoustically.",
+        "transcription": "Whisper small checked every clip. Number, punctuation and spelling normalization applied in manual comparison.",
+        "human_listening": "REQUIRES VERIFICATION"
+      },
+      "completion": "All five language reviews and scoped technical and functional checks completed. Human audio verification remains open."
     },
     {
       "path": "content/eng/grammar/g021_will_be_doing.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G21",
+      "title": "will be doing and will have done",
+      "initial_sha256": "64ad93ca4aba0cbeadf5480ff398f75969946db2dbc220e380a337b9765d4b9f",
+      "sha256": "64ad93ca4aba0cbeadf5480ff398f75969946db2dbc220e380a337b9765d4b9f",
+      "generated_file_sha256": {
+        "eng/grammar/g021_will_be_doing.html": "19a1ad11e32292392dd386b121ff1c96125e28e056c1aabab95495570ee50bed",
+        "eng/grammar/en/g021_will_be_doing.html": "1644729ff0fda0f348b10d794596bdd8928790794ba354dad32938ef8f1990db",
+        "eng/grammar/es/g021_will_be_doing.html": "621d387edbc068ac91d7f99f878086d3b067ff96b66b28537df1ceab58941bae",
+        "eng/grammar/hi/g021_will_be_doing.html": "234b373dd105fbfdeb00fcfbcf99807eb1649c7ef935f64dc587954c6758db24",
+        "eng/grammar/vi/g021_will_be_doing.html": "211b31be0a2618be82cf7d07f37b46ed0fd6883458bc4f1c5759c867e3f72661",
+        "eng/single/grammar__g021_will_be_doing.html": "7e7cfc27d052f8bd065e63b72d557cab80bf7563907e32f54d16299876070ccc"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "type": [
+          "will be playing",
+          "will have finished",
+          "will be staying",
+          "will have spent",
+          "will be working"
+        ],
+        "fix": [
+          "By six I will have made the cake.",
+          "This time tomorrow I will be lying on the beach.",
+          "It will have started by the time we get there."
+        ],
+        "hear": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "quiz": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "findings": [
+        "G21-01",
+        "G21-02",
+        "G21-03",
+        "G21-04",
+        "G21-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 31
       }
     },
     {
@@ -2097,14 +2598,14 @@
     "tools/grammar_chapter.py": "bd4cbad459e2eb3cb14c401872ccf071a9a1127e0ce3100a4fbce759f521189e"
   },
   "reverification_rule": "When a source hash changes, mark the corresponding checks REQUIRES VERIFICATION before reusing prior results. Changes in shared dependencies or generated files require renewed affected technical and functional checks.",
-  "issue_count": 118,
+  "issue_count": 145,
   "severity_counts": {
-    "CRITICAL": 54,
-    "MAJOR": 31,
-    "MINOR": 27,
+    "CRITICAL": 67,
+    "MAJOR": 37,
+    "MINOR": 35,
     "ADVISORY": 6
   },
-  "remaining_files": 35,
+  "remaining_files": 29,
   "batch_2026_12_08": {
     "lesson_ids": [
       "G6",
@@ -2228,5 +2729,74 @@
       "G9",
       "G10"
     ]
+  },
+  "batch_G016_G020": {
+    "audit_date": "2026-12-08",
+    "lesson_ids": [
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20"
+    ],
+    "finding_count": 25,
+    "new_issue_ids": 22,
+    "reproduced_prior_issues": [
+      "SH-08",
+      "G12-06",
+      "G13-06"
+    ],
+    "severity_counts": {
+      "CRITICAL": 10,
+      "MAJOR": 5,
+      "MINOR": 9,
+      "ADVISORY": 1
+    },
+    "language_counts": {
+      "English": {
+        "CRITICAL": 10,
+        "MAJOR": 3,
+        "MINOR": 4,
+        "ADVISORY": 0
+      },
+      "Burmese": {
+        "CRITICAL": 10,
+        "MAJOR": 5,
+        "MINOR": 5,
+        "ADVISORY": 1
+      },
+      "Spanish": {
+        "CRITICAL": 10,
+        "MAJOR": 3,
+        "MINOR": 3,
+        "ADVISORY": 0
+      },
+      "Hindi": {
+        "CRITICAL": 10,
+        "MAJOR": 3,
+        "MINOR": 3,
+        "ADVISORY": 0
+      },
+      "Vietnamese": {
+        "CRITICAL": 10,
+        "MAJOR": 3,
+        "MINOR": 2,
+        "ADVISORY": 1
+      }
+    },
+    "shared_dependencies": {
+      "tools/grammar_chapter.html": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "tools/grammar_chapter.py": "451a15de6567084ec64e5c741f57560acd4cc7a3aed94068013de86bee23e2c9"
+    },
+    "earlier_batch_hash_changes": [
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15"
+    ],
+    "audited_source_hashes_stable": true,
+    "browser": "Chromium on Windows; public pages, local single files and saved public downloads",
+    "book_comparison": "Raymond Murphy OCR.pdf; 0 to rewrite, 6 recorded-line flags covering four everyday expressions."
   }
 }
