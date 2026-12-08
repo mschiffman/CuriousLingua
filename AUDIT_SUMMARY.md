@@ -261,3 +261,5 @@ The pilot stops at G5. The remaining inventory is **26 numbered chapters (G6–G
 ## G021–G025 checkpoints
 
 - G21 · will be doing and will have done · 5 content findings. See the CSV and per-lesson tracker.
+
+- G22 · when I do and when I've done; if and when · 5 content findings. See the CSV and per-lesson tracker.

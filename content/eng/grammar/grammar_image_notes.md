@@ -588,3 +588,22 @@ Hallway by the mirror. Lucas in a smart suit, straightening a bright tie covered
 **4. The Washing** (4.jpg)
 
 Garden. Washing on the line, dark clouds above, the first drops falling; Emma at the gate with her bag and an umbrella; Lucas in a deckchair with a cup of tea, pointing at the washing without getting up.
+
+## G32: in, on, at: time and place
+Folder: img\grammar\eng\g032_in_on_at\
+
+**1. The Coffee Shop** (1.jpg)
+
+Split picture. Left: Emma at a table by the window of a small coffee shop, two cups in front of her, phone at her ear, looking at the door. Right: Lucas in a queue in a different, much bigger coffee shop, phone at his ear, relaxed; a street sign 'Park Street' through the window behind him; a clock showing five past five.
+
+**2. The Birthday** (2.jpg)
+
+Living room. Emma standing with her arms crossed beside a wall calendar open at June, the 3rd circled with a small cake drawn on it; Lucas on the sofa, frozen, a slice of pizza halfway to his mouth, eyes on the calendar.
+
+**3. The Keys** (3.jpg)
+
+Hallway. Lucas on his knees looking under the sofa cushions, his bag emptied on the floor around him; Emma at the open front door, where a neighbour in slippers is holding up a bunch of keys; the keyhole on the outside of the door clearly visible.
+
+**4. The Bus** (4.jpg)
+
+Split picture. Left: Emma at home with her phone, a wall clock showing nine o'clock. Right: Lucas alone on an empty bus, hair flattened on one side from sleeping against the window, phone at his ear; through the window, open countryside and a sign 'Last stop'.

@@ -2137,17 +2137,94 @@
       "path": "content/eng/grammar/g022_when_i_do.json",
       "in_pilot": false,
       "checks": {
-        "English": "NOT STARTED",
-        "Burmese": "NOT STARTED",
-        "Spanish": "NOT STARTED",
-        "Hindi": "NOT STARTED",
-        "Vietnamese": "NOT STARTED",
-        "grammar_accuracy": "NOT STARTED",
-        "exercises_and_quizzes": "NOT STARTED",
-        "pedagogical_quality": "NOT STARTED",
-        "technical_integrity": "NOT STARTED",
-        "functional_testing": "NOT STARTED",
-        "audio_verification": "NOT STARTED"
+        "English": "REVIEWED — ISSUES FOUND",
+        "Burmese": "REVIEWED — ISSUES FOUND",
+        "Spanish": "REVIEWED — ISSUES FOUND",
+        "Hindi": "REVIEWED — ISSUES FOUND",
+        "Vietnamese": "REVIEWED — ISSUES FOUND",
+        "grammar_accuracy": "REVIEWED — ISSUES FOUND",
+        "exercises_and_quizzes": "REVIEWED — ISSUES FOUND",
+        "pedagogical_quality": "REVIEWED — ISSUES FOUND",
+        "technical_integrity": "IN PROGRESS",
+        "functional_testing": "IN PROGRESS",
+        "audio_verification": "REQUIRES VERIFICATION"
+      },
+      "audit_date": "2026-12-08",
+      "lesson_id": "G22",
+      "title": "when I do and when I've done; if and when",
+      "initial_sha256": "2937b50febca267d6bf08036cc0e06652ab043c2a229b83e3a0455e590895d12",
+      "sha256": "2937b50febca267d6bf08036cc0e06652ab043c2a229b83e3a0455e590895d12",
+      "generated_file_sha256": {
+        "eng/grammar/g022_when_i_do.html": "d5384cb3953633da2c2899612b87480e92f9f754785a7ede34239e0618997ee8",
+        "eng/grammar/en/g022_when_i_do.html": "12f82e1ef23565c69f3e7619f4effaaf155bc14d81a517b6f209b16394b4cde4",
+        "eng/grammar/es/g022_when_i_do.html": "3e56020942b4834773a2bb90939647ec81e15a62dac4e01fab64c82f30b3b872",
+        "eng/grammar/hi/g022_when_i_do.html": "32bd3900b7962da3872f08d9e2ee6d2a18bf70aa927990c81923cea6a650719d",
+        "eng/grammar/vi/g022_when_i_do.html": "1ee7e4b684d6944a5988dec954d106e5a7b9dc9929384d030f2dfffa5744b497",
+        "eng/single/grammar__g022_when_i_do.html": "caa6a1143e8766bd95c61258a122482f50d39da74155f120b39499ea59f3c483"
+      },
+      "shared_renderer_sha256": "80e851a1279dcd0585da00d769f317a8c68a40d3637d03192d1b57cffcaae28b",
+      "blind_solutions": {
+        "sort": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "choose": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "type": [
+          "starts",
+          "know",
+          "will let",
+          "see",
+          "are"
+        ],
+        "fix": [
+          "I'll call you when I get home.",
+          "If it is nice tomorrow, we'll go to the beach.",
+          "Start dinner without me if I'm late tonight."
+        ],
+        "hear": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "quiz": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "findings": [
+        "G22-01",
+        "G22-02",
+        "G22-03",
+        "G22-04",
+        "G22-05"
+      ],
+      "coverage": {
+        "scene_lines": 24,
+        "notice": 4,
+        "tables": 3,
+        "mistakes": 7,
+        "practice": 24,
+        "speak": 4,
+        "quiz": 8,
+        "clips": 31
       }
     },
     {
@@ -2598,14 +2675,14 @@
     "tools/grammar_chapter.py": "bd4cbad459e2eb3cb14c401872ccf071a9a1127e0ce3100a4fbce759f521189e"
   },
   "reverification_rule": "When a source hash changes, mark the corresponding checks REQUIRES VERIFICATION before reusing prior results. Changes in shared dependencies or generated files require renewed affected technical and functional checks.",
-  "issue_count": 145,
+  "issue_count": 150,
   "severity_counts": {
-    "CRITICAL": 67,
-    "MAJOR": 37,
-    "MINOR": 35,
+    "CRITICAL": 70,
+    "MAJOR": 38,
+    "MINOR": 36,
     "ADVISORY": 6
   },
-  "remaining_files": 29,
+  "remaining_files": 28,
   "batch_2026_12_08": {
     "lesson_ids": [
       "G6",

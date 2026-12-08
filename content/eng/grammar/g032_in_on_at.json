@@ -1,0 +1,875 @@
+{
+  "code": "G32",
+  "video": "https://youtube.com/shorts/yWdPUHrSpGY",
+  "title": "in, on, at: time and place",
+  "subtitle": "in, on and at for time and place: from big to small, in (months, years, towns), on (days, dates, surfaces), at (clock times, points)",
+  "seo_title": "In, On, At: Rules for Time and Place, with Examples",
+  "tr": {
+    "es": {
+      "title": "In, on, at: tiempo y lugar"
+    },
+    "hi": {
+      "title": "In, on, at: समय और जगह"
+    },
+    "vi": {
+      "title": "In, on, at: thời gian và nơi chốn"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 32,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Emma and Lucas agree to meet on Monday, at five, at the coffee shop, and manage to be at two different ones. Her birthday was in June, on the third, while he was on the sofa. His keys were in the door all night. And he will be at work in an hour, once the bus turns round. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g032_in_on_at/",
+ "aud_ext": "mp3?v=2612081211",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "in on at",
+    "prepositions",
+    "prepositions of time",
+    "prepositions of place"
+  ],
+  "related": ["eng/grammar/wheres_the_ball", "eng/grammar/g010_for_and_since"],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "in, on, at − အချိန်နှင့် နေရာ။ ကြီးရာမှ သေးရာသို့ − in (လ၊ နှစ်၊ မြို့)၊ on (နေ့၊ ရက်စွဲ၊ မျက်နှာပြင်)၊ at (နာရီ၊ အမှတ်)",
+      "en": "in, on and at for time and place: from big to small, in (months, years, towns), on (days, dates, surfaces), at (clock times, points)",
+      "es": "in, on y at para tiempo y lugar: de lo grande a lo pequeño, in (meses, años, ciudades), on (días, fechas, superficies), at (horas, puntos)",
+      "hi": "समय और जगह के लिए in, on, at: बड़े से छोटे की ओर, in (महीने, साल, शहर), on (दिन, तारीख़, सतह), at (घड़ी का समय, बिंदु)",
+      "vi": "in, on, at cho thời gian và nơi chốn: từ lớn tới nhỏ, in (tháng, năm, thành phố), on (thứ, ngày, bề mặt), at (giờ, điểm)"
+    },
+    "scenes": [
+      {
+        "title": "The Coffee Shop",
+        "image_note": "Split picture. Left: Emma at a table by the window of a small coffee shop, two cups in front of her, phone at her ear, looking at the door. Right: Lucas in a queue in a different, much bigger coffee shop, phone at his ear, relaxed; a street sign 'Park Street' through the window behind him; a clock showing five past five.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Let's meet [[on]] Monday, [[at]] five, [[at]] the coffee shop.",
+            "tr": {
+              "my": "တနင်္လာနေ့ ငါးနာရီမှာ ကော်ဖီဆိုင်မှာ တွေ့ကြမယ်။",
+              "es": "Nos vemos el lunes, a las cinco, en la cafetería.",
+              "hi": "सोमवार को, पाँच बजे, कॉफ़ी शॉप पर मिलते हैं।",
+              "vi": "Thứ Hai, năm giờ, mình gặp nhau ở quán cà phê nha."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[On]] Monday, [[at]] five. Easy.",
+            "tr": {
+              "my": "တနင်္လာနေ့ ငါးနာရီ။ လွယ်ပါတယ်။",
+              "es": "El lunes, a las cinco. Fácil.",
+              "hi": "सोमवार को, पाँच बजे। आसान है।",
+              "vi": "Thứ Hai, năm giờ. Dễ ẹc."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas, I'm [[at]] the coffee shop. Where are you?",
+            "tr": {
+              "my": "လူးကပ်စ်၊ ကော်ဖီဆိုင်မှာ ရောက်နေပြီ။ ဘယ်ရောက်နေလဲ။",
+              "es": "Lucas, estoy en la cafetería. ¿Dónde estás?",
+              "hi": "लुकास, मैं कॉफ़ी शॉप पर हूँ। तुम कहाँ हो?",
+              "vi": "Lucas, em đang ở quán cà phê nè. Anh ở đâu vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'm [[at]] the coffee shop too. I'm [[in]] the queue.",
+            "tr": {
+              "my": "ကျွန်တော်လည်း ကော်ဖီဆိုင်မှာပဲ။ တန်းစီနေတယ်။",
+              "es": "Yo también estoy en la cafetería. Estoy en la fila.",
+              "hi": "मैं भी कॉफ़ी शॉप पर हूँ। लाइन में खड़ा हूँ।",
+              "vi": "Anh cũng ở quán cà phê nè. Anh đang xếp hàng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Which coffee shop?",
+            "tr": {
+              "my": "ဘယ်ကော်ဖီဆိုင်လဲ။",
+              "es": "¿Cuál cafetería?",
+              "hi": "कौन-सी कॉफ़ी शॉप?",
+              "vi": "Quán nào?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "The one [[on]] Park Street. Why? Is there another one?",
+            "tr": {
+              "my": "ပန်းခြံလမ်းပေါ်က ဆိုင်လေ။ ဘာလို့လဲ။ နောက်တစ်ဆိုင် ရှိသေးလို့လား။",
+              "es": "La de la calle Park. ¿Por qué? ¿Hay otra?",
+              "hi": "पार्क स्ट्रीट वाली। क्यों? कोई और भी है क्या?",
+              "vi": "Quán trên đường Park. Sao vậy? Còn quán khác nữa hả?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Birthday",
+        "image_note": "Living room. Emma standing with her arms crossed beside a wall calendar open at June, the 3rd circled with a small cake drawn on it; Lucas on the sofa, frozen, a slice of pizza halfway to his mouth, eyes on the calendar.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "When is my birthday, Lucas?",
+            "tr": {
+              "my": "လူးကပ်စ်၊ ကျွန်မ မွေးနေ့က ဘယ်တော့လဲ။",
+              "es": "¿Cuándo es mi cumpleaños, Lucas?",
+              "hi": "लुकास, मेरा जन्मदिन कब है?",
+              "vi": "Lucas, sinh nhật em ngày nào?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[In]] June. … [[On]] the tenth?",
+            "tr": {
+              "my": "ဇွန်လမှာ။ … ဆယ်ရက်နေ့လား။",
+              "es": "En junio. … ¿El diez?",
+              "hi": "जून में। … दस तारीख़ को?",
+              "vi": "Tháng Sáu. … Ngày mười hả?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[On]] the third. It was last Saturday.",
+            "tr": {
+              "my": "သုံးရက်နေ့။ ပြီးခဲ့တဲ့ စနေနေ့က။",
+              "es": "El tres. Fue el sábado pasado.",
+              "hi": "तीन तारीख़ को। पिछले शनिवार को था।",
+              "vi": "Ngày ba. Thứ Bảy tuần rồi đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[At]] the weekend? But I was here [[at]] the weekend!",
+            "tr": {
+              "my": "စနေတနင်္ဂနွေတုန်းကလား။ အဲဒီတုန်းက ကျွန်တော် ဒီမှာ ရှိတာပဲ။",
+              "es": "¿El fin de semana? ¡Pero si yo estuve aquí el fin de semana!",
+              "hi": "वीकेंड पर? पर वीकेंड पर तो मैं यहीं था!",
+              "vi": "Cuối tuần hả? Mà cuối tuần anh ở nhà mà!"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes. You were [[on]] the sofa.",
+            "tr": {
+              "my": "ဟုတ်တယ်။ ဆိုဖာပေါ်မှာ ရှိနေတာ။",
+              "es": "Sí. Estuviste en el sofá.",
+              "hi": "हाँ। तुम सोफ़े पर थे।",
+              "vi": "Ừ. Anh ở trên sofa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'll remember next year. [[In]] June. [[On]] the third. [[At]] midnight.",
+            "tr": {
+              "my": "နောက်နှစ်ကျရင် မှတ်မိမယ်။ ဇွန်လမှာ။ သုံးရက်နေ့မှာ။ သန်းခေါင်တိတိမှာ။",
+              "es": "El próximo año me acuerdo. En junio. El tres. A la medianoche.",
+              "hi": "अगले साल याद रखूँगा। जून में। तीन तारीख़ को। ठीक आधी रात को।",
+              "vi": "Năm sau anh sẽ nhớ. Tháng Sáu. Ngày ba. Đúng nửa đêm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Keys",
+        "image_note": "Hallway. Lucas on his knees looking under the sofa cushions, his bag emptied on the floor around him; Emma at the open front door, where a neighbour in slippers is holding up a bunch of keys; the keyhole on the outside of the door clearly visible.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Where are my keys? They're not [[on]] the table.",
+            "tr": {
+              "my": "ကျွန်တော့် သော့တွေ ဘယ်မှာလဲ။ စားပွဲပေါ်မှာ မရှိဘူး။",
+              "es": "¿Dónde están mis llaves? No están en la mesa.",
+              "hi": "मेरी चाबियाँ कहाँ हैं? मेज़ पर तो नहीं हैं।",
+              "vi": "Chìa khóa anh đâu rồi? Không có trên bàn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Are they [[in]] the kitchen?",
+            "tr": {
+              "my": "မီးဖိုချောင်ထဲမှာလား။",
+              "es": "¿Están en la cocina?",
+              "hi": "क्या रसोई में हैं?",
+              "vi": "Có trong bếp không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No. Not [[in]] the kitchen, not [[in]] my bag, not [[on]] the sofa.",
+            "tr": {
+              "my": "မရှိဘူး။ မီးဖိုချောင်ထဲမှာလည်း မရှိ၊ အိတ်ထဲမှာလည်း မရှိ၊ ဆိုဖာပေါ်မှာလည်း မရှိဘူး။",
+              "es": "No. Ni en la cocina, ni en mi bolsa, ni en el sofá.",
+              "hi": "नहीं। न रसोई में, न मेरे बैग में, न सोफ़े पर।",
+              "vi": "Không. Không có trong bếp, không có trong túi, không có trên sofa."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas. Somebody is [[at]] the door.",
+            "tr": {
+              "my": "လူးကပ်စ်၊ တံခါးဝမှာ တစ်ယောက်ယောက် ရောက်နေတယ်။",
+              "es": "Lucas. Hay alguien en la puerta.",
+              "hi": "लुकास। दरवाज़े पर कोई है।",
+              "vi": "Lucas. Có ai ngoài cửa kìa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Not now. I'm busy.",
+            "tr": {
+              "my": "အခု မအားဘူး။ အလုပ်ရှုပ်နေတယ်။",
+              "es": "Ahora no. Estoy ocupado.",
+              "hi": "अभी नहीं। मैं व्यस्त हूँ।",
+              "vi": "Không phải lúc này. Anh đang bận."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "It's the neighbour. Your keys were [[in]] the door. All night.",
+            "tr": {
+              "my": "အိမ်နီးချင်းပါ။ သော့တွေက တံခါးမှာ တပ်လျက်သား။ တစ်ညလုံးပဲ။",
+              "es": "Es el vecino. Tus llaves estaban en la puerta. Toda la noche.",
+              "hi": "पड़ोसी हैं। तुम्हारी चाबियाँ दरवाज़े में लगी थीं। पूरी रात।",
+              "vi": "Ông hàng xóm đó. Chìa khóa anh cắm ở cửa. Suốt đêm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Bus",
+        "image_note": "Split picture. Left: Emma at home with her phone, a wall clock showing nine o'clock. Right: Lucas alone on an empty bus, hair flattened on one side from sleeping against the window, phone at his ear; through the window, open countryside and a sign 'Last stop'.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Where are you? Are you [[at]] work?",
+            "tr": {
+              "my": "ဘယ်မှာလဲ။ အလုပ်မှာလား။",
+              "es": "¿Dónde estás? ¿Estás en el trabajo?",
+              "hi": "कहाँ हो? काम पर हो?",
+              "vi": "Anh đang ở đâu? Ở chỗ làm hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No. I'm [[on]] the bus.",
+            "tr": {
+              "my": "မဟုတ်ဘူး။ ဘတ်စ်ကားပေါ်မှာ။",
+              "es": "No. Estoy en el autobús.",
+              "hi": "नहीं। बस में हूँ।",
+              "vi": "Không. Anh đang trên xe buýt."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[On]] the bus? You left [[at]] seven. It's nine o'clock.",
+            "tr": {
+              "my": "ဘတ်စ်ကားပေါ်မှာ ဟုတ်လား။ ခုနစ်နာရီမှာ ထွက်သွားတာလေ။ အခု ကိုးနာရီ ရှိပြီ။",
+              "es": "¿En el autobús? Saliste a las siete. Son las nueve.",
+              "hi": "बस में? तुम सात बजे निकले थे। अब नौ बज गए हैं।",
+              "vi": "Trên xe buýt? Anh đi lúc bảy giờ. Giờ chín giờ rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I fell asleep. I woke up [[at]] the last stop.",
+            "tr": {
+              "my": "အိပ်ပျော်သွားတာ။ နောက်ဆုံးမှတ်တိုင်ရောက်မှ နိုးတယ်။",
+              "es": "Me quedé dormido. Me desperté en la última parada.",
+              "hi": "मुझे नींद आ गई। आख़िरी स्टॉप पर आँख खुली।",
+              "vi": "Anh ngủ quên. Tới trạm cuối mới thức dậy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "So where are you now?",
+            "tr": {
+              "my": "ဒါဆို အခု ဘယ်မှာလဲ။",
+              "es": "¿Y ahora dónde estás?",
+              "hi": "तो अब कहाँ हो?",
+              "vi": "Vậy giờ anh ở đâu?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[On]] the same bus, going back. I'll be [[at]] work [[in]] an hour.",
+            "tr": {
+              "my": "အဲဒီ ဘတ်စ်ကားပေါ်မှာပဲ၊ ပြန်လာနေတယ်။ နောက်တစ်နာရီဆို အလုပ်ရောက်မယ်။",
+              "es": "En el mismo autobús, de regreso. Llego al trabajo en una hora.",
+              "hi": "उसी बस में, वापस आ रहा हूँ। एक घंटे में काम पर पहुँच जाऊँगा।",
+              "vi": "Vẫn trên chiếc xe buýt đó, đang quay lại. Một tiếng nữa anh tới chỗ làm."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − on Monday, at five, at the coffee shop. နေ့၊ နာရီ၊ နေရာ − ဘယ်စကားလုံးက ဘယ်ဟာနဲ့ တွဲသလဲ။",
+          "en": "Scene 1: on Monday, at five, at the coffee shop. A day, a time, a place: which word goes with which?",
+          "es": "Escena 1: on Monday, at five, at the coffee shop. Un día, una hora, un lugar: ¿qué palabra va con cada uno?",
+          "hi": "दृश्य 1: on Monday, at five, at the coffee shop. दिन, समय, जगह: किसके साथ कौन-सा शब्द?",
+          "vi": "Cảnh 1: on Monday, at five, at the coffee shop. Một ngày, một giờ, một nơi: từ nào đi với cái nào?"
+        },
+        "a": {
+          "my": "နေ့ = [[on]]။ နာရီအချိန် = [[at]]။ တွေ့မယ့်နေရာ (အမှတ်တစ်ခု) = [[at]]။",
+          "en": "A day takes [[on]]. A clock time takes [[at]]. A meeting point takes [[at]] too.",
+          "es": "Un día lleva [[on]]. Una hora lleva [[at]]. Un punto de encuentro también lleva [[at]].",
+          "hi": "दिन के साथ [[on]]। घड़ी के समय के साथ [[at]]। मिलने की जगह के साथ भी [[at]]।",
+          "vi": "Ngày đi với [[on]]. Giờ đi với [[at]]. Điểm hẹn cũng đi với [[at]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − in June, on the third, at midnight. ပြီးတော့ last Saturday − ရှေ့မှာ ဘာမှ မပါဘူး။ ဘာကြောင့်လဲ။",
+          "en": "Scene 2: in June, on the third, at midnight. And last Saturday has no word in front of it. Why?",
+          "es": "Escena 2: in June, on the third, at midnight. Y last Saturday no lleva nada delante. ¿Por qué?",
+          "hi": "दृश्य 2: in June, on the third, at midnight. और last Saturday के आगे कोई शब्द नहीं। क्यों?",
+          "vi": "Cảnh 2: in June, on the third, at midnight. Còn last Saturday thì không có từ nào đứng trước. Tại sao?"
+        },
+        "a": {
+          "my": "လ = [[in]]၊ ရက်စွဲ = [[on]]၊ အချိန်တိတိ = [[at]]။ ကြီးရာမှ သေးရာသို့။ [[last]], [[next]], [[this]], [[every]] ရှေ့မှာ in / on / at မထည့်ရ။",
+          "en": "A month takes [[in]], a date takes [[on]], an exact time takes [[at]]: from big to small. Before [[last]], [[next]], [[this]] and [[every]] there is no in, on or at.",
+          "es": "Un mes lleva [[in]], una fecha lleva [[on]], una hora exacta lleva [[at]]: de lo grande a lo pequeño. Antes de [[last]], [[next]], [[this]] y [[every]] no se pone in, on ni at.",
+          "hi": "महीने के साथ [[in]], तारीख़ के साथ [[on]], ठीक समय के साथ [[at]]: बड़े से छोटे की ओर। [[last]], [[next]], [[this]], [[every]] से पहले in, on, at नहीं लगता।",
+          "vi": "Tháng đi với [[in]], ngày đi với [[on]], giờ chính xác đi với [[at]]: từ lớn tới nhỏ. Trước [[last]], [[next]], [[this]], [[every]] không dùng in, on, at."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − on the table, in the kitchen, at the door. နေရာသုံးမျိုး။ ဘာကွာသလဲ။",
+          "en": "Scene 3: on the table, in the kitchen, at the door. Three kinds of place. What is the difference?",
+          "es": "Escena 3: on the table, in the kitchen, at the door. Tres tipos de lugar. ¿Cuál es la diferencia?",
+          "hi": "दृश्य 3: on the table, in the kitchen, at the door. तीन तरह की जगहें। फ़र्क़ क्या है?",
+          "vi": "Cảnh 3: on the table, in the kitchen, at the door. Ba kiểu nơi chốn. Khác nhau chỗ nào?"
+        },
+        "a": {
+          "my": "[[on]] = မျက်နှာပြင်ပေါ်မှာ။ [[in]] = အထဲမှာ။ [[at]] = အမှတ်တစ်ခုမှာ၊ အနားမှာ။",
+          "en": "[[on]] = on a surface. [[in]] = inside. [[at]] = at a point, next to it.",
+          "es": "[[on]] = sobre una superficie. [[in]] = dentro. [[at]] = en un punto, junto a él.",
+          "hi": "[[on]] = सतह के ऊपर। [[in]] = अंदर। [[at]] = किसी एक बिंदु पर, उसके पास।",
+          "vi": "[[on]] = trên một bề mặt. [[in]] = bên trong. [[at]] = tại một điểm, ngay cạnh đó."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − at work, on the bus, in an hour. ဒီသုံးခုက ဘာအဓိပ္ပာယ်လဲ။",
+          "en": "Scene 4: at work, on the bus, in an hour. What do these three mean?",
+          "es": "Escena 4: at work, on the bus, in an hour. ¿Qué significan estos tres?",
+          "hi": "दृश्य 4: at work, on the bus, in an hour. इन तीनों का क्या मतलब है?",
+          "vi": "Cảnh 4: at work, on the bus, in an hour. Ba cụm này nghĩa là gì?"
+        },
+        "a": {
+          "my": "[[at]] work, [[at]] home, [[at]] school − ပုံသေသုံးစွဲပုံ။ ဘတ်စ်ကား၊ ရထား၊ လေယာဉ် = [[on]]။ [[in]] an hour = အခုကနေ တစ်နာရီအကြာမှာ။",
+          "en": "[[at]] work, [[at]] home, [[at]] school are fixed phrases. A bus, a train or a plane takes [[on]]. [[in]] an hour = one hour from now.",
+          "es": "[[at]] work, [[at]] home, [[at]] school son frases fijas. Un autobús, un tren o un avión llevan [[on]]. [[in]] an hour = dentro de una hora.",
+          "hi": "[[at]] work, [[at]] home, [[at]] school तय वाक्यांश हैं। बस, ट्रेन, हवाई जहाज़ के साथ [[on]]। [[in]] an hour = अब से एक घंटे बाद।",
+          "vi": "[[at]] work, [[at]] home, [[at]] school là cụm cố định. Xe buýt, tàu lửa, máy bay đi với [[on]]. [[in]] an hour = một tiếng nữa."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "တြိဂံတစ်ခုကို မြင်ကြည့်ပါ။ အပေါ်ဆုံး အကျယ်ဆုံးက [[in]] − ကြီးတာ၊ ယေဘုယျ။ အလယ်က [[on]] − ပိုတိကျတာ။ အောက်ဆုံး အချွန်က [[at]] − အတိအကျ အမှတ်။ အချိန်ရော နေရာပါ ဒီအတိုင်းပဲ။",
+          "အချိန် − [[in]] + လ၊ နှစ်၊ ရာသီ − [[in]] June, [[in]] 2026, [[in]] winter။ [[in]] the morning, [[in]] the afternoon, [[in]] the evening လည်း သုံးသည်။",
+          "[[on]] + နေ့၊ ရက်စွဲ − [[on]] Monday, [[on]] 3 June, [[on]] my birthday။ နေ့နှင့်တွဲလျှင် [[on]] − [[on]] Tuesday morning။",
+          "[[at]] + နာရီအချိန် − [[at]] five o'clock, [[at]] midnight, [[at]] lunchtime။ [[at]] night, [[at]] the weekend လည်း သုံးသည်။ အမေရိကန်အင်္ဂလိပ်စာတွင် [[on]] the weekend။",
+          "[[last]], [[next]], [[this]], [[every]] ရှေ့မှာ in / on / at မထည့်ရ − See you [[next]] Monday. We met [[last]] June.",
+          "[[in]] + အချိန်ကာလ = အခုကနေ အဲဒီလောက်အကြာမှာ − The bus leaves [[in]] ten minutes.",
+          "နေရာ − [[in]] = အထဲမှာ − [[in]] the kitchen, [[in]] my bag, [[in]] the queue (အမေရိကန် − in line)။ မြို့၊ နိုင်ငံ − [[in]] Yangon, [[in]] Myanmar။",
+          "[[on]] = မျက်နှာပြင်ပေါ်မှာ သို့မဟုတ် လမ်းကြောင်းပေါ်မှာ − [[on]] the table, [[on]] the wall, [[on]] the floor, [[on]] Park Street။",
+          "[[at]] = အမှတ်တစ်ခုမှာ − [[at]] the door, [[at]] the bus stop, [[at]] the corner။ တစ်ခုခုလုပ်ဖို့ သွားတဲ့နေရာ − [[at]] school, [[at]] home, [[at]] the coffee shop, [[at]] work, [[at]] a wedding။",
+          "ယာဉ် − [[on]] a train, [[on]] a bus, [[on]] a bike, [[on]] a plane။ သို့သော် [[in]] a taxi, [[in]] a car။"
+        ],
+        "en": [
+          "Picture a triangle. [[in]] is the wide top: big and general. [[on]] is the middle: more exact. [[at]] is the point at the bottom: exact. It works for time and for place.",
+          "Time: [[in]] + months, years, seasons: [[in]] June, [[in]] 2026, [[in]] winter. Also [[in]] the morning, [[in]] the afternoon, [[in]] the evening.",
+          "[[on]] + days and dates: [[on]] Monday, [[on]] 3 June, [[on]] my birthday. With a day, a part of the day takes on too: [[on]] Tuesday morning.",
+          "[[at]] + clock times: [[at]] five o'clock, [[at]] midnight, [[at]] lunchtime. Also [[at]] night and [[at]] the weekend. American English says [[on]] the weekend.",
+          "No in, on or at before [[last]], [[next]], [[this]], [[every]]: See you [[next]] Monday. We met [[last]] June.",
+          "[[in]] + a length of time = that long from now: The bus leaves [[in]] ten minutes.",
+          "Place: [[in]] = inside: [[in]] the kitchen, [[in]] my bag, [[in]] the queue (American: in line). Towns and countries too: [[in]] Yangon, [[in]] Myanmar.",
+          "[[on]] = on a surface or along a line: [[on]] the table, [[on]] the wall, [[on]] the floor, [[on]] Park Street.",
+          "[[at]] = at a point: [[at]] the door, [[at]] the bus stop, [[at]] the corner. Also the place where you go to do something: [[at]] school, [[at]] home, [[at]] the coffee shop, [[at]] work, [[at]] a wedding.",
+          "Transport: [[on]] a train, [[on]] a bus, [[on]] a bike, [[on]] a plane. But [[in]] a taxi, [[in]] a car."
+        ],
+        "es": [
+          "Imagina un triángulo. [[in]] es la parte ancha de arriba: grande y general. [[on]] es el medio: más exacto. [[at]] es la punta de abajo: exacto. Sirve para el tiempo y para el lugar.",
+          "Tiempo: [[in]] + meses, años, estaciones: [[in]] June, [[in]] 2026, [[in]] winter. También [[in]] the morning, [[in]] the afternoon, [[in]] the evening.",
+          "[[on]] + días y fechas: [[on]] Monday, [[on]] 3 June, [[on]] my birthday. Con un día, la parte del día también lleva on: [[on]] Tuesday morning.",
+          "[[at]] + horas: [[at]] five o'clock, [[at]] midnight, [[at]] lunchtime. También [[at]] night y [[at]] the weekend. En inglés americano se dice [[on]] the weekend.",
+          "Sin in, on ni at antes de [[last]], [[next]], [[this]], [[every]]: See you [[next]] Monday. We met [[last]] June.",
+          "[[in]] + un periodo de tiempo = dentro de ese tiempo: The bus leaves [[in]] ten minutes.",
+          "Lugar: [[in]] = dentro: [[in]] the kitchen, [[in]] my bag, [[in]] the queue (americano: in line). También ciudades y países: [[in]] Yangon, [[in]] Myanmar.",
+          "[[on]] = sobre una superficie o a lo largo de una línea: [[on]] the table, [[on]] the wall, [[on]] the floor, [[on]] Park Street.",
+          "[[at]] = en un punto: [[at]] the door, [[at]] the bus stop, [[at]] the corner. También el lugar adonde vas a hacer algo: [[at]] school, [[at]] home, [[at]] the coffee shop, [[at]] work, [[at]] a wedding.",
+          "Transporte: [[on]] a train, [[on]] a bus, [[on]] a bike, [[on]] a plane. Pero [[in]] a taxi, [[in]] a car."
+        ],
+        "hi": [
+          "एक त्रिकोण सोचिए। ऊपर का चौड़ा हिस्सा [[in]] है: बड़ा और सामान्य। बीच में [[on]]: ज़्यादा निश्चित। नीचे की नोक [[at]]: बिलकुल ठीक। समय और जगह, दोनों में यही चलता है।",
+          "समय: [[in]] + महीना, साल, मौसम: [[in]] June, [[in]] 2026, [[in]] winter. साथ ही [[in]] the morning, [[in]] the afternoon, [[in]] the evening.",
+          "[[on]] + दिन और तारीख़: [[on]] Monday, [[on]] 3 June, [[on]] my birthday. दिन के साथ हो तो सुबह-शाम में भी on: [[on]] Tuesday morning.",
+          "[[at]] + घड़ी का समय: [[at]] five o'clock, [[at]] midnight, [[at]] lunchtime. साथ ही [[at]] night और [[at]] the weekend. अमेरिकी अंग्रेज़ी में [[on]] the weekend.",
+          "[[last]], [[next]], [[this]], [[every]] से पहले in, on, at नहीं: See you [[next]] Monday. We met [[last]] June.",
+          "[[in]] + समय की अवधि = अब से उतनी देर बाद: The bus leaves [[in]] ten minutes.",
+          "जगह: [[in]] = अंदर: [[in]] the kitchen, [[in]] my bag, [[in]] the queue (अमेरिकी: in line). शहर और देश भी: [[in]] Yangon, [[in]] Myanmar.",
+          "[[on]] = किसी सतह पर या किसी रेखा पर: [[on]] the table, [[on]] the wall, [[on]] the floor, [[on]] Park Street.",
+          "[[at]] = किसी एक बिंदु पर: [[at]] the door, [[at]] the bus stop, [[at]] the corner. वह जगह भी जहाँ आप कुछ करने जाते हैं: [[at]] school, [[at]] home, [[at]] the coffee shop, [[at]] work, [[at]] a wedding.",
+          "सवारी: [[on]] a train, [[on]] a bus, [[on]] a bike, [[on]] a plane. लेकिन [[in]] a taxi, [[in]] a car."
+        ],
+        "vi": [
+          "Hãy hình dung một hình tam giác. [[in]] là phần rộng phía trên: lớn và chung chung. [[on]] ở giữa: cụ thể hơn. [[at]] là đỉnh nhọn phía dưới: chính xác. Dùng được cho cả thời gian lẫn nơi chốn.",
+          "Thời gian: [[in]] + tháng, năm, mùa: [[in]] June, [[in]] 2026, [[in]] winter. Cũng dùng [[in]] the morning, [[in]] the afternoon, [[in]] the evening.",
+          "[[on]] + thứ và ngày: [[on]] Monday, [[on]] 3 June, [[on]] my birthday. Khi có thứ thì buổi cũng đi với on: [[on]] Tuesday morning.",
+          "[[at]] + giờ: [[at]] five o'clock, [[at]] midnight, [[at]] lunchtime. Cũng dùng [[at]] night và [[at]] the weekend. Tiếng Anh Mỹ nói [[on]] the weekend.",
+          "Không dùng in, on, at trước [[last]], [[next]], [[this]], [[every]]: See you [[next]] Monday. We met [[last]] June.",
+          "[[in]] + một khoảng thời gian = chừng đó nữa tính từ bây giờ: The bus leaves [[in]] ten minutes.",
+          "Nơi chốn: [[in]] = bên trong: [[in]] the kitchen, [[in]] my bag, [[in]] the queue (Mỹ: in line). Thành phố và nước cũng vậy: [[in]] Yangon, [[in]] Myanmar.",
+          "[[on]] = trên một bề mặt hoặc dọc theo một đường: [[on]] the table, [[on]] the wall, [[on]] the floor, [[on]] Park Street.",
+          "[[at]] = tại một điểm: [[at]] the door, [[at]] the bus stop, [[at]] the corner. Cũng là nơi mình tới để làm gì đó: [[at]] school, [[at]] home, [[at]] the coffee shop, [[at]] work, [[at]] a wedding.",
+          "Phương tiện: [[on]] a train, [[on]] a bus, [[on]] a bike, [[on]] a plane. Nhưng [[in]] a taxi, [[in]] a car."
+        ]
+      },
+      "tables": [
+        {
+          "title": "The triangle: big → small",
+          "rows": [
+            [
+              "[[in]] · big",
+              "in 2026 · in June · in Myanmar · in Yangon · in the kitchen"
+            ],
+            [
+              "[[on]] · smaller",
+              "on Monday · on 3 June · on Park Street · on the table"
+            ],
+            [
+              "[[at]] · a point",
+              "at five o'clock · at the door · at midnight · at the bus stop"
+            ]
+          ]
+        },
+        {
+          "title": "Time",
+          "rows": [
+            ["[[in]]", "in June · in 2026 · in winter · in the morning"],
+            [
+              "[[on]]",
+              "on Monday · on 3 June · on my birthday · on Tuesday morning"
+            ],
+            [
+              "[[at]]",
+              "at five o'clock · at lunchtime · at night · at the weekend"
+            ],
+            [
+              "no in, on, at",
+              "last Saturday · next week · this morning · every day"
+            ]
+          ]
+        },
+        {
+          "title": "Place",
+          "rows": [
+            ["[[in]]", "in the kitchen · in my bag · in the queue · in Yangon"],
+            [
+              "[[on]]",
+              "on the table · on the wall · on the floor · on the bus"
+            ],
+            [
+              "[[at]]",
+              "at the door · at the bus stop · at home · at work · at school"
+            ]
+          ]
+        },
+        {
+          "title": "Parts of the day",
+          "rows": [
+            ["[[in]] the morning", "[[on]] Tuesday morning"],
+            ["[[in]] the afternoon", "[[on]] Saturday afternoon"],
+            ["[[in]] the evening", "[[on]] Thursday evening"],
+            ["[[at]] night", "[[on]] Saturday night"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "See you in Monday.",
+        "right": "See you [[on]] Monday.",
+        "note": {
+          "my": "နေ့ = on။",
+          "en": "A day takes on.",
+          "es": "Un día lleva on.",
+          "hi": "दिन के साथ on।",
+          "vi": "Thứ đi với on."
+        }
+      },
+      {
+        "wrong": "The lesson starts on five o'clock.",
+        "right": "The lesson starts [[at]] five o'clock.",
+        "note": {
+          "my": "နာရီအချိန် = at။",
+          "en": "A clock time takes at.",
+          "es": "Una hora lleva at.",
+          "hi": "घड़ी के समय के साथ at।",
+          "vi": "Giờ đi với at."
+        }
+      },
+      {
+        "wrong": "My birthday is on June.",
+        "right": "My birthday is [[in]] June.",
+        "note": {
+          "my": "လချည်းသက်သက် = in။ ရက်စွဲပါလျှင် on − on 3 June။",
+          "en": "A month alone takes in. With the date, on: on 3 June.",
+          "es": "Un mes solo lleva in. Con la fecha, on: on 3 June.",
+          "hi": "सिर्फ़ महीना हो तो in। तारीख़ के साथ on: on 3 June।",
+          "vi": "Chỉ có tháng thì dùng in. Có ngày thì dùng on: on 3 June."
+        }
+      },
+      {
+        "wrong": "I get up early at the morning.",
+        "right": "I get up early [[in]] the morning.",
+        "note": {
+          "my": "in the morning, in the afternoon, in the evening။ သို့သော် at night။",
+          "en": "in the morning, in the afternoon, in the evening. But at night.",
+          "es": "in the morning, in the afternoon, in the evening. Pero at night.",
+          "hi": "in the morning, in the afternoon, in the evening. लेकिन at night।",
+          "vi": "in the morning, in the afternoon, in the evening. Nhưng at night."
+        }
+      },
+      {
+        "wrong": "We're going to the market on next Sunday.",
+        "right": "We're going to the market [[next]] Sunday.",
+        "note": {
+          "my": "next, last, this, every ရှေ့မှာ in / on / at မထည့်ရ။",
+          "en": "No in, on or at before next, last, this, every.",
+          "es": "Sin in, on ni at antes de next, last, this, every.",
+          "hi": "next, last, this, every से पहले in, on, at नहीं।",
+          "vi": "Không dùng in, on, at trước next, last, this, every."
+        }
+      },
+      {
+        "wrong": "I'm in home.",
+        "right": "I'm [[at]] home.",
+        "note": {
+          "my": "at home, at work, at school။",
+          "en": "at home, at work, at school.",
+          "es": "at home, at work, at school.",
+          "hi": "at home, at work, at school.",
+          "vi": "at home, at work, at school."
+        }
+      },
+      {
+        "wrong": "The keys are in the table.",
+        "right": "The keys are [[on]] the table.",
+        "note": {
+          "my": "မျက်နှာပြင်ပေါ်မှာ = on။ in the table ဆိုလျှင် စားပွဲသားထဲမှာ ဖြစ်သွားမည်။",
+          "en": "On a surface: on. In the table would mean inside the wood.",
+          "es": "Sobre una superficie: on. In the table sería dentro de la madera.",
+          "hi": "सतह पर: on। in the table का मतलब होगा लकड़ी के अंदर।",
+          "vi": "Trên bề mặt: on. In the table nghĩa là nằm bên trong gỗ."
+        }
+      },
+      {
+        "wrong": "She is in the bus.",
+        "right": "She is [[on]] the bus.",
+        "note": {
+          "my": "ဘတ်စ်ကား၊ ရထား၊ လေယာဉ် = on။ ကား၊ တက္ကစီ = in။",
+          "en": "A bus, a train, a plane: on. A car, a taxi: in.",
+          "es": "Autobús, tren, avión: on. Coche, taxi: in.",
+          "hi": "बस, ट्रेन, हवाई जहाज़: on। कार, टैक्सी: in।",
+          "vi": "Xe buýt, tàu lửa, máy bay: on. Xe hơi, taxi: in."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "in လား၊ on လား၊ at လား",
+          "en": "in, on or at?",
+          "es": "¿in, on o at?",
+          "hi": "in, on या at?",
+          "vi": "in, on hay at?"
+        },
+        "labels": ["in", "on", "at"],
+        "items": [
+          {
+            "s": "___ Monday",
+            "answer": 1
+          },
+          {
+            "s": "___ six o'clock",
+            "answer": 2
+          },
+          {
+            "s": "___ July",
+            "answer": 0
+          },
+          {
+            "s": "___ the floor",
+            "answer": 1
+          },
+          {
+            "s": "___ the bus stop",
+            "answer": 2
+          },
+          {
+            "s": "___ my bag",
+            "answer": 0
+          },
+          {
+            "s": "___ 2026",
+            "answer": 0
+          },
+          {
+            "s": "___ my birthday",
+            "answer": 1
+          },
+          {
+            "s": "___ night",
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "School starts ___ eight o'clock.",
+            "options": ["in", "on", "at"],
+            "answer": 2
+          },
+          {
+            "s": "We don't have lessons ___ Sunday.",
+            "options": ["in", "on", "at"],
+            "answer": 1
+          },
+          {
+            "s": "It is very hot ___ April.",
+            "options": ["in", "on", "at"],
+            "answer": 0
+          },
+          {
+            "s": "Your shoes are ___ the floor.",
+            "options": ["in", "on", "at"],
+            "answer": 1
+          },
+          {
+            "s": "Emma is waiting ___ the bus stop.",
+            "options": ["in", "on", "at"],
+            "answer": 2
+          },
+          {
+            "s": "There is some milk ___ the fridge.",
+            "options": ["in", "on", "at"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "in, on (သို့) at ကို ရိုက်ပါ",
+          "en": "Type in, on or at",
+          "es": "Escribe in, on o at",
+          "hi": "in, on या at लिखें",
+          "vi": "Gõ in, on hoặc at"
+        },
+        "items": [
+          {
+            "s": "My father gets up ___ five o'clock.",
+            "answers": ["at"]
+          },
+          {
+            "s": "The picture is ___ the wall.",
+            "answers": ["on"]
+          },
+          {
+            "s": "My aunt lives ___ Mandalay.",
+            "answers": ["in"]
+          },
+          {
+            "s": "We play football ___ Saturday afternoon.",
+            "answers": ["on"]
+          },
+          {
+            "s": "Lucas isn't here. He's ___ work.",
+            "answers": ["at"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "See you in Monday.",
+            "answers": ["See you on Monday."]
+          },
+          {
+            "s": "I'm in home.",
+            "answers": ["I'm at home.", "I am at home."]
+          },
+          {
+            "s": "The keys are in the table.",
+            "answers": ["The keys are on the table."]
+          },
+          {
+            "s": "My birthday is on June.",
+            "answers": ["My birthday is in June."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "in the bag",
+            "options": ["in the bag", "on the bag"],
+            "answer": 0
+          },
+          {
+            "say": "on the box",
+            "options": ["in the box", "on the box"],
+            "answer": 1
+          },
+          {
+            "say": "at the door",
+            "options": ["at the door", "on the door"],
+            "answer": 0
+          },
+          {
+            "say": "in the car",
+            "options": ["in the car", "on the car"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Let's meet [[on]] Monday, [[at]] five, [[at]] the coffee shop.",
+      "[[In]] June. [[On]] the third. [[At]] midnight.",
+      "Your keys were [[in]] the door.",
+      "I'll be [[at]] work [[in]] an hour."
+    ],
+    "quiz": [
+      {
+        "s": "I'll meet you ___ Monday.",
+        "options": ["in", "on", "at"],
+        "answer": 1
+      },
+      {
+        "s": "The film starts ___ 5 p.m.",
+        "options": ["in", "on", "at"],
+        "answer": 2
+      },
+      {
+        "s": "Let's meet ___ the coffee shop.",
+        "options": ["in", "on", "at"],
+        "answer": 2
+      },
+      {
+        "s": "My sister was born ___ 2015.",
+        "options": ["in", "on", "at"],
+        "answer": 0
+      },
+      {
+        "s": "Which one is correct? ___",
+        "options": [
+          "See you next week.",
+          "See you on next week.",
+          "See you in next week."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "The cat is sleeping ___ the sofa.",
+        "options": ["in", "on", "at"],
+        "answer": 1
+      },
+      {
+        "s": "My mother is ___ work now.",
+        "options": ["in", "on", "at"],
+        "answer": 2
+      },
+      {
+        "s": "The bus leaves ___ ten minutes. Hurry!",
+        "options": ["in", "on", "at"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Let's meet on Monday, at five, at the coffee shop.",
+    "On Monday, at five. Easy.",
+    "Lucas, I'm at the coffee shop. Where are you?",
+    "I'm at the coffee shop too. I'm in the queue.",
+    "Which coffee shop?",
+    "The one on Park Street. Why? Is there another one?",
+    "When is my birthday, Lucas?",
+    "In June. … On the tenth?",
+    "On the third. It was last Saturday.",
+    "At the weekend? But I was here at the weekend!",
+    "Yes. You were on the sofa.",
+    "I'll remember next year. In June. On the third. At midnight.",
+    "Where are my keys? They're not on the table.",
+    "Are they in the kitchen?",
+    "No. Not in the kitchen, not in my bag, not on the sofa.",
+    "Lucas. Somebody is at the door.",
+    "Not now. I'm busy.",
+    "It's the neighbour. Your keys were in the door. All night.",
+    "Where are you? Are you at work?",
+    "No. I'm on the bus.",
+    "On the bus? You left at seven. It's nine o'clock.",
+    "I fell asleep. I woke up at the last stop.",
+    "So where are you now?",
+    "On the same bus, going back. I'll be at work in an hour.",
+    "in the bag",
+    "on the box",
+    "at the door",
+    "in the car",
+    "In June. On the third. At midnight.",
+    "Your keys were in the door.",
+    "I'll be at work in an hour."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
