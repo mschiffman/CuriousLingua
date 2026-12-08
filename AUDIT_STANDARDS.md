@@ -340,3 +340,67 @@ Stop after completing the authorized batch and provide a summary showing:
 - Remaining workload.
 
 The standard is educational reliability, not the number of errors discovered. Report genuine problems, not manufactured criticism.
+
+## 14. Rulings already made
+
+The project owner has reviewed the findings for G1–G25 and ruled on the classes below.
+Section 3 already says to distinguish simplification from inaccuracy; these are the
+cases where that line has been drawn.
+
+### 14.1 Do not report
+
+Do not log, test, translate or write up a finding that falls into one of these classes.
+
+1. **Exceptions from a reference grammar.** A rule stated for A1–B1 learners is not
+   an overgeneralization because advanced or rare uses exist: stative verbs in the
+   continuous ("I had been wanting"), formal or legal "shall", "Have you a ladder?",
+   passive readings ("has been painted"), "by six" including six o'clock.
+2. **Fronted or rearranged answers.** Typed answers such as "Yesterday, I saw it"
+   or "The plane had left already" need not be accepted.
+3. **Standard corrections of learner errors.** A sentence in the mistakes panel that
+   is a recognised learner error (for example Indian English "I am getting up at six
+   every day", "I had gone to the market yesterday") is not a finding because some
+   context could make it acceptable.
+4. **"Did you use to".** The chapter teaches "use to" after "did". Do not report
+   "used to" after "did" as a rejected valid answer.
+5. **American spelling and vocabulary in a lesson already written that way.**
+   Project rule 10 keeps it. Report only a British/American clash inside one chapter.
+6. **The joke.** A scene's last line often contradicts the rule on purpose
+   ("I still love it", "It could have been worse"). Do not report the punchline as
+   an inconsistency with the explanation.
+7. **Transcription of short or unusual words.** Do not report a transcription
+   mismatch on a proper name or a clip of one or two words unless the misheard
+   word is the form the lesson teaches.
+8. **Recorded lines matched by the own-words checker.** These were reviewed on
+   7 December 2026 and left as they are.
+9. **Cloudflare analytics in downloaded pages (SH-08).** Known; do not re-log it
+   for each batch.
+
+### 14.2 Report, for the owner to decide
+
+**A second form is also grammatical.** The chapter teaches the usual choice (will or
+going to, present continuous for arrangements, simple or continuous, "I don't think
+he will"). Where a quiz item, exercise or mistakes-panel entry rejects another form
+that is possible in some context, report it, so the owner can decide. Say plainly
+which case it is:
+
+- the rejected answer is what a careful learner at this level would naturally give
+  (as in "'Ben phoned.' 'I saw. ___ him back after dinner.'", where "I'll call" is
+  the natural reply); or
+- the rejected answer is possible only on a less likely reading.
+
+### 14.3 Still report, always
+
+- A note, gloss or example attached to the wrong sentence, or using a different
+  verb or noun from the sentence it explains.
+- A translation that changes the meaning, the speaker (for Burmese: Lucas using a
+  woman's form of address), or loses the point of the line.
+- An instruction that omits a word every accepted answer needs ("Type had + the verb").
+- A contradiction inside one chapter: the rule says one thing and a scene line,
+  table or answer key says another.
+- A quiz or exercise whose keyed answer is wrong, or where the natural answer is
+  marked wrong.
+- An audio clip where the spoken word differs from the written word in the form
+  the lesson teaches.
+- Any defect found by running the page: script errors, controls that do not work,
+  layout that breaks on a phone, a wrong link.
