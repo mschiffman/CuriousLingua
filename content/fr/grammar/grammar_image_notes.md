@@ -227,3 +227,41 @@ In front of the house. Lucas, a grown man, proudly holding a very small pink chi
 **4. La semaine prochaine** (4.jpg)
 
 Garage door wide open on a mountain of boxes, old skis, a broken chair and a deflated paddling pool; Emma pointing at it; Lucas with a coffee cup, looking at a wall calendar where the same note, 'garage', is crossed out week after week.
+
+## C13: La date, l'heure et le temps qu'il fait
+Folder: img\grammar\fr\c013_date_heure_meteo\
+
+**1. On est le combien ?** (1.jpg)
+
+Kitchen, morning. A wall calendar open at May with the 12th circled in red and a small heart drawn on it; Emma leaning against the counter with her coffee, looking at Lucas; Lucas at the table, spoon frozen halfway to his mouth, eyes sliding towards the calendar.
+
+**2. Le lundi** (2.jpg)
+
+Hallway. Emma in sports clothes with a gym bag on her shoulder, holding a second gym bag out to Lucas; Lucas on the sofa in the background under a blanket, a TV showing a bicycle race, a weekly planner on the wall with every day marked 'repos' in his handwriting.
+
+**3. Quelle heure il est ?** (3.jpg)
+
+Front door. Emma with a suitcase and two train tickets in her hand, looking at her watch; Lucas still in socks, calmly finishing a coffee, one shoe in his hand; a wall clock showing a quarter to eight.
+
+**4. Il fait beau** (4.jpg)
+
+Garden in winter, bare trees. Lucas in a thick coat, scarf and woolly hat, holding barbecue tongs next to a barbecue, smiling at a pale sun; the first raindrops falling; Emma at the window inside, warm, holding a mug.
+
+## C14: La durée : depuis, pendant, pour, en
+Folder: img\grammar\fr\c014_duree\
+
+**1. Depuis une heure** (1.jpg)
+
+Sofa, evening. Lucas holding the remote, scrolling through a wall of film posters on the TV; Emma beside him, chin in her hand, a bowl of popcorn already empty on her knees; a wall clock showing ten o'clock.
+
+**2. Pendant trois heures** (2.jpg)
+
+Living room, late afternoon. Lucas on the sofa, hair flattened on one side, a cushion mark on his cheek, an untouched laptop closed on the coffee table; Emma coming in with her coat still on, looking at the cushion.
+
+**3. En dix minutes** (3.jpg)
+
+Kitchen in chaos: every pan out, flour on the floor, a cookbook propped open; Lucas in an apron, reading the book with great concentration, nothing on the stove; Emma in the doorway, phone in hand, already dialling.
+
+**4. Pour trois jours** (4.jpg)
+
+Front hall. Four very large suitcases lined up inside the door, a fifth bag on top; Emma on the phone, smiling; Lucas carrying a pillow and a folded blanket towards the sofa, resigned.

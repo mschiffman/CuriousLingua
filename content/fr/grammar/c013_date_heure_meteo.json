@@ -1,0 +1,645 @@
+{
+  "code": "C13",
+  "video": "https://youtube.com/shorts/Ukls5PBnttI",
+  "title": "La date, l'heure et le temps qu'il fait",
+  "subtitle": "On est le douze, il est huit heures et il pleut: how to say the date, the time and the weather",
+  "level": "a1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 13,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Emma knows what day it is, and Lucas is about to. He does sport in July, from the sofa. The train is early, not Lucas. And it is perfect barbecue weather: five degrees, in February. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c013_date_heure_meteo/",
+  "aud_ext": "mp3?v=2612081000",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c014_duree", "fr/grammar/c009_a_de_jusqua_vers"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "On est le douze, il est huit heures et il pleut: how to say the date, the time and the weather"
+    },
+    "scenes": [
+      {
+        "title": "On est le combien ?",
+        "image_note": "Kitchen, morning. A wall calendar open at May with the 12th circled in red and a small heart drawn on it; Emma leaning against the counter with her coffee, looking at Lucas; Lucas at the table, spoon frozen halfway to his mouth, eyes sliding towards the calendar.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "On est quel jour, aujourd'hui ?",
+            "tr": {
+              "en": "What day is it today?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On est [[mardi]].",
+            "tr": {
+              "en": "It's Tuesday."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Oui. Et on est [[le]] combien ?",
+            "tr": {
+              "en": "Yes. And what's the date?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Le]] douze. [[Le]] mardi douze mai. Pourquoi ?",
+            "tr": {
+              "en": "The twelfth. Tuesday the twelfth of May. Why?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Le douze mai. Ça te dit rien ?",
+            "tr": {
+              "en": "The twelfth of May. Doesn't that ring a bell?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Bien sûr que si. Notre anniversaire de mariage. Ton cadeau arrive [[en]] juin.",
+            "tr": {
+              "en": "Of course it does. Our wedding anniversary. Your present arrives in June."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le lundi",
+        "image_note": "Hallway. Emma in sports clothes with a gym bag on her shoulder, holding a second gym bag out to Lucas; Lucas on the sofa in the background under a blanket, a TV showing a bicycle race, a weekly planner on the wall with every day marked 'repos' in his handwriting.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Lundi]], tu viens à la salle de sport avec moi ?",
+            "tr": {
+              "en": "On Monday, are you coming to the gym with me?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Impossible. [[Le lundi]], je suis fatigué.",
+            "tr": {
+              "en": "Impossible. On Mondays, I'm tired."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[le]] mardi ?",
+            "tr": {
+              "en": "And on Tuesdays?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Le]] mardi, je récupère du lundi.",
+            "tr": {
+              "en": "On Tuesdays, I recover from Monday."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu fais du sport quand, alors ? [[Au]] printemps ? [[En]] été ?",
+            "tr": {
+              "en": "So when do you do sport? In spring? In summer?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[En]] juillet. Je regarde le Tour de France [[le]] matin et [[l']]après-midi.",
+            "tr": {
+              "en": "In July. I watch the Tour de France in the morning and in the afternoon."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Quelle heure il est ?",
+        "image_note": "Front door. Emma with a suitcase and two train tickets in her hand, looking at her watch; Lucas still in socks, calmly finishing a coffee, one shoe in his hand; a wall clock showing a quarter to eight.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas ! Il est quelle heure ?",
+            "tr": {
+              "en": "Lucas! What time is it?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Il est]] huit heures [[moins le quart]]. On a le temps.",
+            "tr": {
+              "en": "It's a quarter to eight. We have time."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Le train est [[à]] huit heures [[et quart]].",
+            "tr": {
+              "en": "The train is at a quarter past eight."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Voilà. On est [[en avance]].",
+            "tr": {
+              "en": "There you go. We're early."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "La gare est à quarante minutes.",
+            "tr": {
+              "en": "The station is forty minutes away."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Alors on est pas [[en retard]]. C'est le train qui est [[en avance]].",
+            "tr": {
+              "en": "Then we're not late. It's the train that's early."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Il fait beau",
+        "image_note": "Garden in winter, bare trees. Lucas in a thick coat, scarf and woolly hat, holding barbecue tongs next to a barbecue, smiling at a pale sun; the first raindrops falling; Emma at the window inside, warm, holding a mug.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Regarde ! [[Il fait]] beau, [[il y a]] du soleil. On fait un barbecue !",
+            "tr": {
+              "en": "Look! The weather's nice, the sun's out. Let's have a barbecue!"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Il fait]] cinq degrés. On est [[en]] février.",
+            "tr": {
+              "en": "It's five degrees. It's February."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Il fait]] froid, mais [[il y a]] du soleil.",
+            "tr": {
+              "en": "It's cold, but it's sunny."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Il y a]] du vent aussi. Et des nuages.",
+            "tr": {
+              "en": "It's windy too. And there are clouds."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Trois petits nuages. … Ah. [[Il pleut]].",
+            "tr": {
+              "en": "Three little clouds. … Ah. It's raining."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Il fait]] très beau dans le salon.",
+            "tr": {
+              "en": "The weather is lovely in the living room."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: On est mardi. / On est le douze. / Le mardi douze mai. Where does le go?"
+        },
+        "a": {
+          "en": "No article with the day alone: on est [[mardi]]. With the number, always le: [[le]] douze. With both, one le, in front of the day: [[le]] mardi douze mai."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Lundi, tu viens ? / Le lundi, je suis fatigué. What does le change?"
+        },
+        "a": {
+          "en": "[[Lundi]] is this Monday, once. [[Le lundi]] is every Monday. The same le makes a habit of le matin and l'après-midi. And the seasons: [[au]] printemps, but [[en]] été."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Il est huit heures moins le quart. / à huit heures et quart. How does French count the minutes?"
+        },
+        "a": {
+          "en": "Up to the half hour you add: huit heures [[et quart]]. After it you count back from the next hour: huit heures [[moins le quart]] is 7:45. The time itself always starts with [[il est]]; 'at' a time is [[à]]."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Il fait beau. / Il y a du soleil. / Il pleut. Three ways to talk about the weather. What follows each?"
+        },
+        "a": {
+          "en": "[[il fait]] + an adjective or the temperature: il fait froid, il fait cinq degrés. [[il y a]] + du, de la, des + a noun: il y a du vent, des nuages. And some weather has its own verb: [[il pleut]], [[il neige]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "The date: On est (or Nous sommes) + [[le]] + number + month. On est [[le]] douze mai. To ask: On est le combien ? For the day: On est quel jour ? On est mardi.",
+          "Day and date together: the article goes before the day, once. [[Le]] mardi douze mai. At the top of a letter: Nantes, [[le]] 4 mars 2026.",
+          "The first of the month is [[le premier]]: le premier mai. After that, plain numbers: le deux, le trois, le trente et un.",
+          "Days and months take no capital letter. [[Lundi]] = this Monday: Lundi, je vais chez le coiffeur. [[Le lundi]] = every Monday: Le lundi, je vais à la piscine. No word for 'on'.",
+          "A part of the day takes le and nothing else, where English says 'in the': [[le]] matin, [[le]] soir, [[l']]après-midi. Je cours [[le]] matin.",
+          "Months: [[en]] mai, or [[au mois de]] mai. Without an article: début mai, mi-mai, fin mai.",
+          "Seasons: [[au]] printemps, but [[en]] été, [[en]] automne, [[en]] hiver. En goes before a vowel sound; printemps starts with a consonant.",
+          "Years take [[en]]: en 2026. Centuries take [[au]]: au vingt et unième siècle.",
+          "Around today: hier, and the day before it, avant-hier; demain, and the day after it, après-demain.",
+          "The time: [[il est]] + the hour. Always il est, never ils sont: [[Il est]] une heure. [[Il est]] dix heures. To ask: Il est quelle heure ? (everyday), Quelle heure est-il ? (careful), Vous avez l'heure ? (to a stranger).",
+          "Minutes: trois heures dix, trois heures [[et quart]], trois heures [[et demie]]. After the half hour, count back from the next hour: quatre heures [[moins]] vingt, quatre heures [[moins le quart]]. Twelve o'clock is [[midi]] or [[minuit]].",
+          "Demi: before the noun it never changes and takes a hyphen, une [[demi]]-heure. After a feminine noun it takes an e: une heure et [[demie]]. But midi et demi.",
+          "For timetables, television and appointments, French uses the 24-hour clock, with plain minutes: vingt heures quinze, dix-sept heures trente. No quart, no demie.",
+          "[[à]] + a time: Le train est [[à]] huit heures. If it is not clear: huit heures [[du matin]], trois heures [[de l'après-midi]], huit heures [[du soir]].",
+          "[[en avance]], [[à l'heure]], [[en retard]] compare you with a time that was set. [[tôt]] and [[tard]] are early and late in the day: Il est minuit, il est tard.",
+          "The weather: [[il fait]] + adjective (beau, mauvais, chaud, froid, doux) or the temperature; [[il y a]] + du, de la, des + noun (du brouillard, des nuages, de l'orage); or a verb: [[il pleut]], [[il neige]]. To ask: Il fait quel temps ? You will also hear il fait du vent, il fait du soleil.",
+          "Not être for the weather. [[Il fait]] froid: it's cold out. [[J'ai]] froid: I'm cold. [[Il est]] froid: it (my coffee) is cold.",
+          "In everyday speech the ne of the negative is dropped: Ça te dit [[rien]] ? On est [[pas]] en retard. In writing and in formal situations, keep it: Ça [[ne]] te dit rien ? On [[n']]est pas en retard."
+        ]
+      },
+      "tables": [
+        {
+          "title": "The date",
+          "rows": [
+            ["On est quel jour ?", "On est [[mardi]]."],
+            [
+              "On est le combien ?",
+              "On est [[le]] douze. · On est [[le premier]]."
+            ],
+            ["day + date", "[[le]] mardi douze mai"],
+            ["month", "[[en]] mai · [[au mois de]] mai · début mai · fin mai"],
+            ["year · century", "[[en]] 2026 · [[au]] vingt et unième siècle"]
+          ]
+        },
+        {
+          "title": "lundi · le lundi",
+          "rows": [
+            ["[[Lundi]], je vais chez le coiffeur.", "this Monday"],
+            ["[[Le lundi]], je vais à la piscine.", "every Monday"],
+            ["[[Le]] matin, je bois un café.", "in the morning, every morning"]
+          ]
+        },
+        {
+          "title": "The seasons",
+          "rows": [
+            ["[[au]] printemps", "in spring"],
+            ["[[en]] été", "in summer"],
+            ["[[en]] automne", "in autumn"],
+            ["[[en]] hiver", "in winter"]
+          ]
+        },
+        {
+          "title": "The time",
+          "rows": [
+            ["3 h 00", "trois heures"],
+            ["3 h 10", "trois heures dix"],
+            ["3 h 15", "trois heures [[et quart]]"],
+            ["3 h 30", "trois heures [[et demie]]"],
+            ["3 h 40", "quatre heures [[moins]] vingt"],
+            ["3 h 45", "quatre heures [[moins le quart]]"],
+            ["12 h 00 · 0 h 00", "[[midi]] · [[minuit]]"],
+            ["15 h 45 (timetable)", "quinze heures quarante-cinq"]
+          ]
+        },
+        {
+          "title": "Early or late?",
+          "rows": [
+            ["[[en avance]]", "before the time that was set"],
+            ["[[à l'heure]]", "on time"],
+            ["[[en retard]]", "after the time that was set"],
+            ["[[tôt]] · [[tard]]", "early · late in the day"]
+          ]
+        },
+        {
+          "title": "The weather",
+          "rows": [
+            [
+              "[[il fait]] + adjective",
+              "Il fait doux. · Il fait mauvais. · Il fait cinq degrés."
+            ],
+            [
+              "[[il y a]] + noun",
+              "Il y a du brouillard. · Il y a des nuages. · Il y a de l'orage."
+            ],
+            ["a verb", "[[Il pleut]]. · [[Il neige]]."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "On est douze mai.",
+        "right": "On est [[le]] douze mai.",
+        "note": {
+          "en": "A date always has its le."
+        }
+      },
+      {
+        "wrong": "On est le un mai.",
+        "right": "On est le [[premier]] mai.",
+        "note": {
+          "en": "The first is le premier. From the second on, plain numbers."
+        }
+      },
+      {
+        "wrong": "Sur lundi, je travaille.",
+        "right": "[[Lundi]], je travaille.",
+        "note": {
+          "en": "No word for 'on' before a day."
+        }
+      },
+      {
+        "wrong": "Dans le matin, je bois un café.",
+        "right": "[[Le]] matin, je bois un café.",
+        "note": {
+          "en": "No word for 'in' either: le matin, le soir."
+        }
+      },
+      {
+        "wrong": "En printemps, on déjeune dehors.",
+        "right": "[[Au]] printemps, on déjeune dehors.",
+        "note": {
+          "en": "Au printemps; en for the other three seasons."
+        }
+      },
+      {
+        "wrong": "Ils sont huit heures.",
+        "right": "[[Il est]] huit heures.",
+        "note": {
+          "en": "The time is always il est, whatever the hour."
+        }
+      },
+      {
+        "wrong": "Il est froid aujourd'hui.",
+        "right": "[[Il fait]] froid aujourd'hui.",
+        "note": {
+          "en": "Weather takes il fait. Il est froid is for a coffee, or a person."
+        }
+      },
+      {
+        "wrong": "Désolé, je suis tard.",
+        "right": "Désolé, je suis [[en retard]].",
+        "note": {
+          "en": "Late for something = en retard. Tard is late in the day: il est tard."
+        }
+      },
+      {
+        "wrong": "Une heure et demi.",
+        "right": "Une heure et [[demie]].",
+        "note": {
+          "en": "After heure, which is feminine, demie takes an e."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "il fait, or il y a?"
+        },
+        "labels": ["il fait", "il y a"],
+        "items": [
+          {
+            "s": "… beau",
+            "answer": 0
+          },
+          {
+            "s": "… du brouillard",
+            "answer": 1
+          },
+          {
+            "s": "… froid",
+            "answer": 0
+          },
+          {
+            "s": "… des nuages",
+            "answer": 1
+          },
+          {
+            "s": "… chaud",
+            "answer": 0
+          },
+          {
+            "s": "… de l'orage",
+            "answer": 1
+          },
+          {
+            "s": "… doux",
+            "answer": 0
+          },
+          {
+            "s": "… un arc-en-ciel",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "On est ___ quinze mars.",
+            "options": ["le", "au", "en"],
+            "answer": 0
+          },
+          {
+            "s": "Emma est née ___ avril.",
+            "options": ["au", "en", "le"],
+            "answer": 1
+          },
+          {
+            "s": "___ printemps, on déjeune dans le jardin.",
+            "options": ["En", "Au", "Le"],
+            "answer": 1
+          },
+          {
+            "s": "___ dimanche, on déjeune toujours chez les parents d'Emma.",
+            "options": ["Le", "En", "Au"],
+            "answer": 0
+          },
+          {
+            "s": "___ huit heures. Le film commence.",
+            "options": ["Il est", "Ils sont", "Il fait"],
+            "answer": 0
+          },
+          {
+            "s": "Prends un pull : ___ froid ce soir.",
+            "options": ["il est", "il fait", "il y a"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "6 h 15 : six heures et ___.",
+            "answers": ["quart"]
+          },
+          {
+            "s": "9 h 45 : dix heures ___ le quart.",
+            "answers": ["moins"]
+          },
+          {
+            "s": "Le film est à huit heures. Il est sept heures et demie : on est en ___.",
+            "answers": ["avance"]
+          },
+          {
+            "s": "En hiver, à Lille, il ___ froid.",
+            "answers": ["fait"]
+          },
+          {
+            "s": "Avril, mai, juin : on est ___ printemps.",
+            "answers": ["au"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "On est douze mai.",
+            "answers": ["On est le douze mai."]
+          },
+          {
+            "s": "Ils sont huit heures.",
+            "answers": ["Il est huit heures."]
+          },
+          {
+            "s": "Il est froid aujourd'hui.",
+            "answers": ["Il fait froid aujourd'hui."]
+          },
+          {
+            "s": "Désolé, je suis tard.",
+            "answers": ["Désolé, je suis en retard."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "On est [[le]] douze mai.",
+      "[[Le lundi]], je suis fatigué.",
+      "[[Il est]] huit heures [[moins le quart]].",
+      "[[Il fait]] froid, mais [[il y a]] du soleil."
+    ],
+    "quiz": [
+      {
+        "s": "On est ___ premier janvier.",
+        "options": ["le", "en", "au"],
+        "answer": 0
+      },
+      {
+        "s": "L'anniversaire de Lucas est ___ octobre.",
+        "options": ["au", "en", "le"],
+        "answer": 1
+      },
+      {
+        "s": "___ été, il fait chaud à Nantes.",
+        "options": ["Au", "En", "Le"],
+        "answer": 1
+      },
+      {
+        "s": "Emma fait du sport ___ : tous les lundis.",
+        "options": ["lundi", "le lundi", "en lundi"],
+        "answer": 1
+      },
+      {
+        "s": "8 h 45 : il est neuf heures ___.",
+        "options": ["et quart", "moins le quart", "et demie"],
+        "answer": 1
+      },
+      {
+        "s": "Le train part à huit heures. Lucas arrive à huit heures dix. Il est ___.",
+        "options": ["en avance", "tard", "en retard"],
+        "answer": 2
+      },
+      {
+        "s": "Regarde par la fenêtre : ___ !",
+        "options": ["il pleut", "il fait pleut", "il y a pleut"],
+        "answer": 0
+      },
+      {
+        "s": "Ce matin, ___ des nuages.",
+        "options": ["il fait", "il est", "il y a"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "On est quel jour, aujourd'hui ?",
+    "On est mardi.",
+    "Oui. Et on est le combien ?",
+    "Le douze. Le mardi douze mai. Pourquoi ?",
+    "Le douze mai. Ça te dit rien ?",
+    "Bien sûr que si. Notre anniversaire de mariage. Ton cadeau arrive en juin.",
+    "Lundi, tu viens à la salle de sport avec moi ?",
+    "Impossible. Le lundi, je suis fatigué.",
+    "Et le mardi ?",
+    "Le mardi, je récupère du lundi.",
+    "Tu fais du sport quand, alors ? Au printemps ? En été ?",
+    "En juillet. Je regarde le Tour de France le matin et l'après-midi.",
+    "Lucas ! Il est quelle heure ?",
+    "Il est huit heures moins le quart. On a le temps.",
+    "Le train est à huit heures et quart.",
+    "Voilà. On est en avance.",
+    "La gare est à quarante minutes.",
+    "Alors on est pas en retard. C'est le train qui est en avance.",
+    "Regarde ! Il fait beau, il y a du soleil. On fait un barbecue !",
+    "Il fait cinq degrés. On est en février.",
+    "Il fait froid, mais il y a du soleil.",
+    "Il y a du vent aussi. Et des nuages.",
+    "Trois petits nuages. … Ah. Il pleut.",
+    "Il fait très beau dans le salon.",
+    "On est le douze mai.",
+    "Le lundi, je suis fatigué.",
+    "Il est huit heures moins le quart.",
+    "Il fait froid, mais il y a du soleil."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

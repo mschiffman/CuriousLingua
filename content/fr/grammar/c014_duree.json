@@ -1,0 +1,610 @@
+{
+  "code": "C14",
+  "video": "https://youtube.com/shorts/IBXP3iLOA1E",
+  "title": "La durée : depuis, pendant, pour, en",
+  "subtitle": "For eight years, for an hour, for three days, in ten minutes: the small words French uses to measure time",
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 14,
+  "review": "Written by Claude. Check the French, the English explanations and the answers.",
+  "intro": "Lucas has been choosing a film for an hour, worked for three hours with his eyes closed, and is making a ten-minute dish that has taken two hours so far. Then Emma's mother arrives for three days, with four suitcases. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c014_duree/",
+  "aud_ext": "mp3?v=2612081000",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c013_date_heure_meteo",
+    "fr/grammar/c008_present_usage"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "For eight years, for an hour, for three days, in ten minutes: the small words French uses to measure time"
+    },
+    "scenes": [
+      {
+        "title": "Depuis une heure",
+        "image_note": "Sofa, evening. Lucas holding the remote, scrolling through a wall of film posters on the TV; Emma beside him, chin in her hand, a bowl of popcorn already empty on her knees; a wall clock showing ten o'clock.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu cherches un film [[depuis]] une heure.",
+            "tr": {
+              "en": "You've been looking for a film for an hour."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Depuis]] vingt minutes.",
+            "tr": {
+              "en": "For twenty minutes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Ça fait]] une heure [[que]] je regarde des bandes-annonces.",
+            "tr": {
+              "en": "I've been watching trailers for an hour."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je veux le film parfait.",
+            "tr": {
+              "en": "I want the perfect film."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On est ensemble [[depuis]] huit ans. Tu trouves jamais le film parfait.",
+            "tr": {
+              "en": "We've been together for eight years. You never find the perfect film."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Pour la femme parfaite, j'ai été plus rapide.",
+            "tr": {
+              "en": "For the perfect woman, I was quicker."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Pendant trois heures",
+        "image_note": "Living room, late afternoon. Lucas on the sofa, hair flattened on one side, a cushion mark on his cheek, an untouched laptop closed on the coffee table; Emma coming in with her coat still on, looking at the cushion.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu as fait quoi cet après-midi ?",
+            "tr": {
+              "en": "What did you do this afternoon?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai travaillé [[pendant]] trois heures.",
+            "tr": {
+              "en": "I worked for three hours."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Sur le canapé ?",
+            "tr": {
+              "en": "On the sofa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai réfléchi [[pendant]] deux heures. Les yeux fermés.",
+            "tr": {
+              "en": "I thought for two hours. With my eyes closed."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et la troisième heure ?",
+            "tr": {
+              "en": "And the third hour?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai dormi [[une heure]]. La réflexion, ça fatigue.",
+            "tr": {
+              "en": "I slept for an hour. Thinking is tiring."
+            }
+          }
+        ]
+      },
+      {
+        "title": "En dix minutes",
+        "image_note": "Kitchen in chaos: every pan out, flour on the floor, a cookbook propped open; Lucas in an apron, reading the book with great concentration, nothing on the stove; Emma in the doorway, phone in hand, already dialling.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Ce soir, je cuisine. Un plat prêt [[en]] dix minutes.",
+            "tr": {
+              "en": "Tonight, I'm cooking. A dish that's ready in ten minutes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[En]] dix minutes ? Tu es dans la cuisine [[depuis]] deux heures.",
+            "tr": {
+              "en": "In ten minutes? You've been in the kitchen for two hours."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "La recette dit « [[en]] dix minutes ».",
+            "tr": {
+              "en": "The recipe says 'in ten minutes'."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et tu as lu la recette [[pendant]] combien de temps ?",
+            "tr": {
+              "en": "And how long did you read the recipe for?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Pendant]] une heure cinquante.",
+            "tr": {
+              "en": "For an hour and fifty minutes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Je commande une pizza. Elle arrive [[dans]] vingt minutes.",
+            "tr": {
+              "en": "I'm ordering a pizza. It'll be here in twenty minutes."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Pour trois jours",
+        "image_note": "Front hall. Four very large suitcases lined up inside the door, a fifth bag on top; Emma on the phone, smiling; Lucas carrying a pillow and a folded blanket towards the sofa, resigned.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Ma mère vient [[pour]] trois jours.",
+            "tr": {
+              "en": "My mother is coming for three days."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Trois jours. D'accord.",
+            "tr": {
+              "en": "Three days. All right."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle a quatre valises.",
+            "tr": {
+              "en": "She has four suitcases."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Quatre valises [[pour]] trois jours ?",
+            "tr": {
+              "en": "Four suitcases for three days?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "La dernière fois, c'était [[pour]] un week-end.",
+            "tr": {
+              "en": "Last time, it was for a weekend."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Et elle est restée [[pendant]] un mois. Je prépare le canapé.",
+            "tr": {
+              "en": "And she stayed for a month. I'll get the sofa ready."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Tu cherches un film depuis une heure. Lucas is still looking. Which tense does French use, and which does English use?"
+        },
+        "a": {
+          "en": "French uses the present: tu [[cherches]] … depuis une heure. English says 'you have been looking'. [[depuis]] means it started in the past and is still going on. [[Ça fait]] une heure [[que]] … says the same thing, starting with the length of time."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: J'ai travaillé pendant trois heures. / J'ai dormi une heure. Is the work still going on? And where did pendant go?"
+        },
+        "a": {
+          "en": "No: it is over. [[pendant]] measures how long something lasted, from start to finish. After the verb it is often left out: j'ai dormi [[une heure]]."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: prêt en dix minutes / lu pendant une heure cinquante / elle arrive dans vingt minutes. Three little words before a length of time. What does each one measure?"
+        },
+        "a": {
+          "en": "[[en]]: the time needed to get it done. [[pendant]]: the time spent doing it. [[dans]]: the time from now until it happens."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Elle vient pour trois jours. / Elle est restée pendant un mois. Why pour, then pendant?"
+        },
+        "a": {
+          "en": "[[pour]] is the plan: three days, a weekend. [[pendant]] is what really happened: a month."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "English 'for' is three different words in French. Still going on: [[depuis]]. Over, or simply measured: [[pendant]]. Planned: [[pour]].",
+          "[[depuis]] + a starting point or a length of time: it began in the past and it is still true. French uses the present tense: On [[habite]] ici [[depuis]] 2018. On [[habite]] ici [[depuis]] huit ans.",
+          "Two questions: Depuis [[quand]] ? asks for the starting point (depuis lundi). Depuis [[combien de temps]] ? asks for the length (depuis trois jours).",
+          "To start with the length of time: [[Ça fait]] huit ans [[qu']]on habite ici. Or, a little more careful: [[Il y a]] huit ans [[qu']]on habite ici. Don't forget que.",
+          "Before a verb, it is [[depuis que]]: [[Depuis que]] Lucas cuisine, on mange à dix heures du soir.",
+          "In the negative, use the passé composé with depuis: On [[n'est pas allés]] au cinéma depuis six mois.",
+          "[[pendant]] + a length of time: how long an action lasts, in any tense. Emma court [[pendant]] une heure. Samedi, j'ai dormi [[pendant]] onze heures.",
+          "After the verb, pendant is often dropped: J'ai dormi onze heures. At the start of the sentence it stays: [[Pendant]] onze heures, j'ai rien entendu.",
+          "[[pour]] + a length of time: what is planned. Je pars [[pour]] une semaine. It does not say how long something really lasted: for that, pendant. J'ai habité à Lyon [[pendant]] deux ans.",
+          "[[en]] + a length of time: how long it takes to finish something. Emma range le garage [[en]] une heure.",
+          "Pendant or en? Pendant looks at the activity, en at the result. J'ai couru [[pendant]] une heure. J'ai couru dix kilomètres [[en]] une heure.",
+          "En or dans? English says 'in' for both. [[en]] is the time it takes: Je mange [[en]] cinq minutes. [[dans]] counts from now: Je mange [[dans]] cinq minutes.",
+          "In everyday speech the ne of the negative is dropped: Tu trouves [[jamais]] le film parfait. In writing and in formal situations, keep it: Tu [[ne]] trouves jamais le film parfait."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Five small words",
+          "rows": [
+            ["[[depuis]]", "still going on · J'attends depuis une heure."],
+            [
+              "[[pendant]]",
+              "from start to finish · J'ai attendu pendant une heure."
+            ],
+            ["[[pour]]", "the plan · Je pars pour une semaine."],
+            ["[[en]]", "the time it takes · Je mange en cinq minutes."],
+            ["[[dans]]", "from now · Je pars dans cinq minutes."]
+          ]
+        },
+        {
+          "title": "depuis, three ways",
+          "rows": [
+            ["depuis", "On habite ici [[depuis]] huit ans."],
+            ["ça fait … que", "[[Ça fait]] huit ans [[qu']]on habite ici."],
+            ["il y a … que", "[[Il y a]] huit ans [[qu']]on habite ici."],
+            [
+              "depuis que + verb",
+              "[[Depuis qu']]on habite ici, on a un jardin."
+            ]
+          ]
+        },
+        {
+          "title": "The questions",
+          "rows": [
+            ["Depuis quand ?", "Depuis lundi. · Depuis 2018."],
+            [
+              "Depuis combien de temps ?",
+              "Depuis trois jours. · Depuis huit ans."
+            ],
+            ["Pendant combien de temps ?", "Pendant deux heures."],
+            ["En combien de temps ?", "En dix minutes."]
+          ]
+        },
+        {
+          "title": "English 'for' and 'in'",
+          "rows": [
+            [
+              "I've been waiting for an hour.",
+              "J'attends [[depuis]] une heure."
+            ],
+            ["I waited for an hour.", "J'ai attendu [[pendant]] une heure."],
+            ["I'm leaving for a week.", "Je pars [[pour]] une semaine."],
+            [
+              "I eat in five minutes. (I'm fast.)",
+              "Je mange [[en]] cinq minutes."
+            ],
+            [
+              "I'm eating in five minutes. (Soon.)",
+              "Je mange [[dans]] cinq minutes."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "J'ai habité ici depuis huit ans.",
+        "right": "J'[[habite]] ici depuis huit ans.",
+        "note": {
+          "en": "Still true today: present tense with depuis."
+        }
+      },
+      {
+        "wrong": "J'attends pour une heure.",
+        "right": "J'attends [[depuis]] une heure.",
+        "note": {
+          "en": "Still waiting: depuis. Pour is for a plan."
+        }
+      },
+      {
+        "wrong": "J'ai dormi pour deux heures.",
+        "right": "J'ai dormi [[pendant]] deux heures.",
+        "note": {
+          "en": "How long it lasted: pendant, or nothing at all: j'ai dormi deux heures."
+        }
+      },
+      {
+        "wrong": "Le train part en dix minutes.",
+        "right": "Le train part [[dans]] dix minutes.",
+        "note": {
+          "en": "Ten minutes from now: dans. En is the time something takes."
+        }
+      },
+      {
+        "wrong": "Depuis je cuisine, on mange tard.",
+        "right": "[[Depuis que]] je cuisine, on mange tard.",
+        "note": {
+          "en": "Before a verb: depuis que."
+        }
+      },
+      {
+        "wrong": "Ça fait une heure j'attends.",
+        "right": "Ça fait une heure [[que]] j'attends.",
+        "note": {
+          "en": "Ça fait … que: the que is not optional."
+        }
+      },
+      {
+        "wrong": "Je vois pas Antoine depuis deux ans.",
+        "right": "J'[[ai]] pas [[vu]] Antoine depuis deux ans.",
+        "note": {
+          "en": "Negative with depuis: passé composé. In writing: Je n'ai pas vu Antoine."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "depuis, or pendant?"
+        },
+        "labels": ["depuis", "pendant"],
+        "items": [
+          {
+            "s": "J'habite à Paris … 2019.",
+            "answer": 0
+          },
+          {
+            "s": "Hier, j'ai dormi … dix heures.",
+            "answer": 1
+          },
+          {
+            "s": "On attend le bus … vingt minutes.",
+            "answer": 0
+          },
+          {
+            "s": "L'été dernier, on a voyagé … un mois.",
+            "answer": 1
+          },
+          {
+            "s": "Lucas cherche ses clés … ce matin.",
+            "answer": 0
+          },
+          {
+            "s": "Le dimanche, Emma court … une heure.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma et Lucas sont ensemble ___ huit ans.",
+            "options": ["depuis", "pendant", "pour"],
+            "answer": 0
+          },
+          {
+            "s": "Lucas a dormi ___ tout le film.",
+            "options": ["depuis", "pendant", "en"],
+            "answer": 1
+          },
+          {
+            "s": "La mère d'Emma vient ___ trois jours.",
+            "options": ["pour", "depuis", "en"],
+            "answer": 0
+          },
+          {
+            "s": "Emma fait dix kilomètres ___ une heure.",
+            "options": ["pendant", "en", "pour"],
+            "answer": 1
+          },
+          {
+            "s": "Dépêche-toi ! Le film commence ___ cinq minutes.",
+            "options": ["en", "dans", "depuis"],
+            "answer": 1
+          },
+          {
+            "s": "___ une heure que Lucas cherche un film.",
+            "options": ["Ça fait", "Depuis", "Pendant"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Ça fait deux heures ___ Lucas est dans la cuisine.",
+            "answers": ["que"]
+          },
+          {
+            "s": "___ que Lucas cuisine, on mange à dix heures du soir.",
+            "answers": ["Depuis"]
+          },
+          {
+            "s": "Depuis ___ de temps tu attends ? — Depuis une heure.",
+            "answers": ["combien"]
+          },
+          {
+            "s": "Emma a lu le roman ___ deux jours : elle lit vite.",
+            "answers": ["en"]
+          },
+          {
+            "s": "Hier, on a marché ___ trois heures.",
+            "answers": ["pendant"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "J'attends pour une heure.",
+            "answers": ["J'attends depuis une heure."]
+          },
+          {
+            "s": "J'ai dormi pour deux heures.",
+            "answers": [
+              "J'ai dormi pendant deux heures.",
+              "J'ai dormi deux heures."
+            ]
+          },
+          {
+            "s": "Le train part en dix minutes.",
+            "answers": ["Le train part dans dix minutes."]
+          },
+          {
+            "s": "Ça fait une heure j'attends.",
+            "answers": ["Ça fait une heure que j'attends."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Tu cherches un film [[depuis]] une heure.",
+      "J'ai réfléchi [[pendant]] deux heures.",
+      "Un plat prêt [[en]] dix minutes.",
+      "Ma mère vient [[pour]] trois jours."
+    ],
+    "quiz": [
+      {
+        "s": "On habite ici ___ 2018.",
+        "options": ["depuis", "pendant", "pour"],
+        "answer": 0
+      },
+      {
+        "s": "Hier soir, Lucas a regardé la télé ___ quatre heures.",
+        "options": ["depuis", "pendant", "en"],
+        "answer": 1
+      },
+      {
+        "s": "Je pars à Nantes ___ le week-end.",
+        "options": ["pour", "depuis", "en"],
+        "answer": 0
+      },
+      {
+        "s": "Emma range le garage ___ une heure. Lucas, lui, a besoin de trois ans.",
+        "options": ["en", "depuis", "pour"],
+        "answer": 0
+      },
+      {
+        "s": "___ dix minutes que j'attends devant la porte.",
+        "options": ["Depuis", "Ça fait", "Pendant"],
+        "answer": 1
+      },
+      {
+        "s": "___ qu'on a la nouvelle télé, Lucas sort plus.",
+        "options": ["Depuis", "Pendant", "Pour"],
+        "answer": 0
+      },
+      {
+        "s": "La pizza arrive ___ vingt minutes.",
+        "options": ["en", "dans", "pendant"],
+        "answer": 1
+      },
+      {
+        "s": "Lucas ___ le bus depuis une heure. Il est toujours là.",
+        "options": ["attend", "a attendu", "attendra"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Tu cherches un film depuis une heure.",
+    "Depuis vingt minutes.",
+    "Ça fait une heure que je regarde des bandes-annonces.",
+    "Je veux le film parfait.",
+    "On est ensemble depuis huit ans. Tu trouves jamais le film parfait.",
+    "Pour la femme parfaite, j'ai été plus rapide.",
+    "Tu as fait quoi cet après-midi ?",
+    "J'ai travaillé pendant trois heures.",
+    "Sur le canapé ?",
+    "J'ai réfléchi pendant deux heures. Les yeux fermés.",
+    "Et la troisième heure ?",
+    "J'ai dormi une heure. La réflexion, ça fatigue.",
+    "Ce soir, je cuisine. Un plat prêt en dix minutes.",
+    "En dix minutes ? Tu es dans la cuisine depuis deux heures.",
+    "La recette dit « en dix minutes ».",
+    "Et tu as lu la recette pendant combien de temps ?",
+    "Pendant une heure cinquante.",
+    "Je commande une pizza. Elle arrive dans vingt minutes.",
+    "Ma mère vient pour trois jours.",
+    "Trois jours. D'accord.",
+    "Elle a quatre valises.",
+    "Quatre valises pour trois jours ?",
+    "La dernière fois, c'était pour un week-end.",
+    "Et elle est restée pendant un mois. Je prépare le canapé.",
+    "J'ai réfléchi pendant deux heures.",
+    "Un plat prêt en dix minutes."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E"
+  ]
+}
