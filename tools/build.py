@@ -1257,7 +1257,7 @@ def home(all_lessons):
 </main>'''
     names = [c["name"] for c in courses.values()]
     write("index.html", frame("index.html", f"{lib.brand()}: Free {', '.join(names[:-1])} and {names[-1]} Lessons", body, cls="site home",
-                              desc=f"Learn a language by ear, by eye and out loud. Free {', '.join(names[:-1])} and {names[-1]} lessons with real audio: read, listen, speak, and check what stuck. No account."))
+                              desc=f"{total} free {', '.join(names[:-1])} and {names[-1]} lessons with real audio. Learn a language by ear, by eye and out loud. No account."))   # the count comes first: a description is cut at 158 characters (lib.brief)
 
 
 # ------------------------------------------------------------------ About, Contact, Privacy Policy

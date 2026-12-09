@@ -7,7 +7,7 @@
    What it does:
      [data-split]   page titles: the words rise out of a mask
      [data-reveal]  fades up when it scrolls into view, a few at a time
-     [data-count]   a number that counts up when it comes into view
+     [data-count]   a number that counts up when it comes into view (the number in the page's text stays as built)
      .tile          tilts toward the mouse, with a soft light under the pointer (mouse and trackpad only)
      .btn-primary   leans toward the mouse
      header         gets a shadow once the page is scrolled
@@ -62,13 +62,26 @@
   }
   html.classList.remove("motion");   // GSAP holds them hidden now
 
-  /* ---------- numbers that count up */
-  if (!slow) g.utils.toArray("[data-count]").forEach((el) => {
-    const n = +el.dataset.count, o = { v: 0 };
-    if (!n) return;
-    el.textContent = "0";
+  /* ---------- numbers that count up. The number written in the page never changes: search engines and screen readers
+     read a page without scrolling it, and Google once read "0 lessons" here. The real number only turns invisible
+     (.count-on) while the digits that move are drawn over it by CSS (.count-top::after), which nobody reads as text.
+     The few lines of CSS are here, not in site.css, so that the two halves cannot come apart. */
+  const fill = "-webkit-text-fill-color";
+  const counts = slow || !(window.CSS && CSS.supports(fill, "transparent")) ? [] : g.utils.toArray("[data-count]").filter((el) => +el.dataset.count);
+  if (counts.length) {
+    const css = document.createElement("style");
+    css.textContent = ".count-on{position:relative;display:inline-block;" + fill + ":transparent}" +
+      ".count-top{position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;" + fill + ":currentColor}" +
+      ".count-top::after{content:attr(data-v)}";
+    document.head.appendChild(css);
+  }
+  counts.forEach((el) => {
+    const n = +el.dataset.count, o = { v: 0 }, top = document.createElement("span");
+    top.className = "count-top"; top.dataset.v = "0"; top.setAttribute("aria-hidden", "true");
+    el.classList.add("count-on"); el.appendChild(top);
     g.to(o, { v: n, duration: 1.4, ease: "power2.out", scrollTrigger: { trigger: el, start: "top 96%", once: true },
-      onUpdate: () => { el.textContent = Math.round(o.v); } });
+      onUpdate: () => { top.dataset.v = Math.round(o.v); },
+      onComplete: () => { top.remove(); el.classList.remove("count-on"); } });
   });
 
   /* ---------- tiles: tilt and lift toward the pointer; the light (.tile::before) follows --mx / --my */
