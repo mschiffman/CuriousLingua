@@ -39,7 +39,7 @@
 .hs-good{background:rgb(27 117 80/.4)}.hs-good::after{background:#1B7550}
 .hs-bad{background:rgb(179 38 30/.5);animation:hs-shake .3s}
 @keyframes hs-shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.hs-dot.hs-box{margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
+.hs-dot.hs-box{min-width:2.25rem;min-height:2.25rem;margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
 .hs-dot.hs-box::after{display:none}
 .hs-dot.hs-box:hover{transform:translate(-50%,-50%);border-color:rgb(255 255 255/.8)}
 .hs-dot.hs-box.hs-on{border-color:rgb(var(--accent));background:rgb(var(--accent)/.18)}
@@ -82,6 +82,7 @@
 <button class="btn" :class="mode === 'explore' && 'btn-on'" @click="setMode('explore')">Explore</button>
 <button class="btn" :class="mode === 'quiz' && 'btn-on'" @click="setMode('quiz')">Quiz</button>
 <button class="btn" x-show="canUse" x-cloak :class="mode === 'use' && 'btn-on'" @click="setMode('use')">Use it</button>
+<button class="btn" :class="mode === 'say' && 'btn-on'" @click="setMode('say')">Say it</button>
 <span class="ml-auto"></span>
 <button class="btn px-3" :disabled="i === 0" :class="i === 0 && 'opacity-40'" @click="go(i - 1)" aria-label="Previous picture">&larr;</button>
 <span class="text-sm font-bold text-muted" x-text="(i + 1) + ' / ' + slides.length"></span>
@@ -92,7 +93,7 @@
 <div x-show="mode === 'quiz'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
 <div x-show="target" class="flex flex-wrap items-center gap-3">
 <button class="play small" @click="ask(target)" aria-label="Hear the word"><svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-<p class="text-xl"><span class="text-muted">Trouvez&nbsp;:</span> <b lang="fr" x-show="!listen" x-text="target && target.fr"></b><span x-show="listen" x-cloak class="text-muted">&bull; &bull; &bull;</span></p>
+<p class="text-xl"><span class="text-muted">Trouvez&nbsp;:</span> <b lang="fr" x-show="!listen" x-text="name(target)"></b><span x-show="listen" x-cloak class="text-muted">&bull; &bull; &bull;</span></p>
 <span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + slide.spots.length"></span>
 <button class="btn py-1.5" :class="listen && 'btn-on'" @click="listen = !listen">Listen only</button>
 </div>
@@ -102,7 +103,8 @@
 <button class="btn" @click="startQuiz()">Again</button>
 <button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
 </div>
-<p x-show="last" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold text-good">&#10003;</span> <b lang="fr" x-text="last && last.fr"></b> <span x-text="last && last.en ? ' = ' + last.en : ''"></span></p>
+<p x-show="last && !wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold text-good">&#10003;</span> <b lang="fr" x-text="name(last)"></b> <span x-text="last && last.en ? ' = ' + last.en : ''"></span></p>
+<p x-show="wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold" style="color:#B3261E">&#10007;</span> &Ccedil;a, c'est&nbsp;: <b lang="fr" x-text="name(wrong)"></b> <span x-text="wrong && wrong.en ? ' = ' + wrong.en : ''"></span></p>
 </div>
 
 <div x-show="mode === 'use'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
@@ -111,29 +113,55 @@
 <span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + total"></span>
 </div>
 <p x-show="target && !solved" class="mt-1 text-sm text-muted">Touchez dans l'image le mot qui manque.</p>
+<p x-show="target && solved && target.sentence_en" x-cloak class="mt-1 text-muted" x-text="target && target.sentence_en"></p>
 <div x-show="!target" x-cloak class="flex flex-wrap items-center gap-3">
 <p class="text-xl font-semibold" x-text="'Bravo ! ' + first + ' / ' + total + ' du premier coup'"></p>
 <span class="ml-auto"></span>
 <button class="btn" @click="startUse()">Again</button>
 <button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
 </div>
+<p x-show="wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold" style="color:#B3261E">&#10007;</span> &Ccedil;a, c'est&nbsp;: <b lang="fr" x-text="name(wrong)"></b> <span x-text="wrong && wrong.en ? ' = ' + wrong.en : ''"></span></p>
 </div>
 
-<div class="hs-stage mt-4"><img :src="src(slide.img)" :alt="slide.alt || ''">
-<template x-for="(p, k) in slide.spots" :key="i + '-' + k"><button class="hs-dot" :class="[dotClass(k), p.w ? 'hs-box' : '']" :style="'left:' + p.x + '%;top:' + p.y + '%' + (p.w ? ';width:' + p.w + '%;height:' + p.h + '%' : '')" @click="tap(k)" :aria-label="mode === 'explore' ? p.fr : 'Dot ' + (k + 1)"></button></template>
+<div class="hs-stage mt-4" x-ref="stage" @click="tap($event)"><img :src="src(slide.img)" :alt="slide.alt || ''">
+<template x-for="(p, k) in slide.spots" :key="i + '-' + k"><button class="hs-dot" :class="[dotClass(k), p.w ? 'hs-box' : '']" :style="'left:' + p.x + '%;top:' + p.y + '%' + (p.w ? ';width:' + p.w + '%;height:' + p.h + '%' : '')" @click.stop="tap($event, k)" :aria-label="mode === 'explore' ? p.fr : 'Dot ' + (k + 1)"></button></template>
 </div>
 
 <div x-show="mode === 'explore'" class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
 <div x-show="pick" x-cloak class="flex flex-wrap items-center gap-3">
 <button class="play small" @click="hear(pick)" aria-label="Hear the word"><svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-<p class="text-2xl font-bold" lang="fr" x-text="pick && pick.fr"></p><span x-show="pick && pick.g" class="wl-g" x-text="pick && pick.g"></span><span class="text-muted" x-text="pick && pick.ipa"></span>
+<p class="text-2xl font-bold" lang="fr" x-text="name(pick)"></p><span x-show="pick && pick.g" class="wl-g" x-text="pick && pick.g"></span><span class="text-muted" x-text="pick && pick.ipa"></span>
 <span class="ml-auto text-xl text-muted" x-text="pick && pick.en"></span>
 </div>
-<div x-show="pick && pick.sentence" x-cloak class="mt-3 flex items-center gap-3">
+<div x-show="pick && pick.sentence" x-cloak class="mt-3 flex items-start gap-3">
 <button class="play small" x-show="pick && pick.sentence_audio" @click="hearS(pick)" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
-<p class="text-xl" lang="fr"><span x-text="cut(pick)[0]"></span><b class="hs-word" x-text="cut(pick)[1]"></b><span x-text="cut(pick)[2]"></span></p>
+<div><p class="text-xl" lang="fr"><span x-text="cut(pick)[0]"></span><b class="hs-word" x-text="cut(pick)[1]"></b><span x-text="cut(pick)[2]"></span></p>
+<p x-show="pick && pick.sentence_en" x-cloak class="mt-1 text-muted" x-text="pick && pick.sentence_en"></p></div>
 </div>
 <p x-show="!pick" class="text-muted" x-text="boxes ? 'Tap something in the picture to see and hear the word.' : 'Tap a dot on the picture to see and hear the word.'"></p>
+</div>
+
+<div x-show="mode === 'say'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
+<div x-show="target && !shown" class="flex flex-wrap items-center gap-3">
+<p class="text-xl font-semibold" lang="fr">Qu'est-ce que c'est&nbsp;?</p>
+<span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + total"></span>
+<button class="btn btn-primary" @click="reveal()">Voir la r&eacute;ponse</button>
+</div>
+<p x-show="target && !shown" class="mt-1 text-sm text-muted">Dites le mot &agrave; voix haute, puis v&eacute;rifiez. <span x-show="arts">Avec son article&nbsp;: un, une, des&hellip;</span></p>
+<div x-show="target && shown" x-cloak class="flex flex-wrap items-center gap-3">
+<button class="play small" @click="hear(target)" aria-label="Hear the word"><svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+<p class="text-2xl font-bold" lang="fr" x-text="name(target)"></p><span x-show="target && target.g" class="wl-g" x-text="target && target.g"></span><span class="text-muted" x-text="target && target.ipa"></span>
+<span class="text-muted" x-text="target && target.en"></span>
+<span class="ml-auto"></span>
+<button class="btn" @click="rate(false)">Pas encore</button>
+<button class="btn btn-primary" @click="rate(true)">Je le savais</button>
+</div>
+<div x-show="!target" x-cloak class="flex flex-wrap items-center gap-3">
+<p class="text-xl font-semibold" x-text="'Bravo ! ' + first + ' / ' + total + ' du premier coup'"></p>
+<span class="ml-auto"></span>
+<button class="btn" @click="startSay()">Again</button>
+<button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
+</div>
 </div>
 </section>
 
@@ -147,7 +175,7 @@
 <span>Free for everyone. No account, no paywall.</span>
 <nav class="flex flex-wrap gap-x-5 gap-y-2 sm:ml-auto" aria-label="About this site"><a class="hover:text-accent" href="../../videos.html">Videos</a><a class="hover:text-accent" href="../../about.html">About</a><a class="hover:text-accent" href="../../contact.html">Contact</a><a class="hover:text-accent" href="../../privacy.html">Privacy</a></nav></div></footer>
 <script>window.ROOT="../../";window.MEDIA_BASE="https://languages.rmlives.com/";window.LESSON={"title":"La maison : images à explorer","subtitle":"Tap the dots, then take the quiz","label":"Pictures with hotspots","type":"hotspots","supplement_of":"house","intro":"Explore: tap a dot to see and hear the word. Quiz: a word is asked, tap where it is in the picture.","glossary_dir":"lessons/noun/house/","audio_ver":"2611171307","slides":[{"img":"img/house/slide1.jpg","alt":"Illustration : parterre, maison, toit, mur, Les marches du perron, fenêtre","spots":[{"x":28.0,"y":68.0,"fr":"parterre","g":"m","ipa":"/paʀtɛʀ/","en":"flower bed","audio":"parterre.mp3"},{"x":38.0,"y":12.0,"fr":"maison","g":"f","ipa":"/mɛzɔ̃/","en":"house","audio":"maison.mp3"},{"x":51.0,"y":20.0,"fr":"toit","g":"m","ipa":"/twa/","en":"roof","audio":"toit.mp3"},{"x":61.0,"y":43.0,"fr":"mur","g":"m","ipa":"/myʀ/","en":"wall","audio":"mur.mp3"},{"x":44.0,"y":59.0,"fr":"Les marches du perron","g":"m","ipa":"/le.maʀʃ.dy.peʀɔ̃/","en":"the front steps","audio":"les_marches_du_perron.mp3"},{"x":68.0,"y":49.0,"fr":"fenêtre","g":"f","ipa":"/f(ə)nɛtʀ/","en":"window","audio":"fenetre.mp3"}]},{"img":"img/house/slide2.jpg","alt":"Illustration : clôture, poteau, pelouse, portail","spots":[{"x":25.0,"y":60.0,"fr":"clôture","g":"f","ipa":"/klotyʀ/","en":"fence","audio":"cloture.mp3"},{"x":68.0,"y":63.0,"fr":"poteau","g":"m","ipa":"/pɔto/","en":"fence post","audio":"poteau.mp3"},{"x":52.0,"y":78.0,"fr":"pelouse","g":"f","ipa":"/pəluz/","en":"lawn","audio":"pelouse.mp3"},{"x":36.0,"y":65.0,"fr":"portail","g":"m","ipa":"/pɔʀtaj/","en":"gate","audio":"portail.mp3"}]},{"img":"img/house/slide3.jpg","alt":"Illustration : topiaire, treillis, pot de fleurs, serre, gloriette, garage, piscine","spots":[{"x":50.0,"y":76.0,"fr":"topiaire","g":"f","ipa":"/tɔpjɛʀ/","en":"topiary","audio":"topiaire.mp3"},{"x":69.0,"y":48.0,"fr":"treillis","g":"m","ipa":"/tʀɛji/","en":"trellis","audio":"treillis.mp3"},{"x":52.0,"y":52.0,"fr":"pot de fleurs","g":"m","ipa":"/po.də.flœʀ/","en":"flower pot","audio":"pot_de_fleurs.mp3"},{"x":83.0,"y":40.0,"fr":"serre","g":"f","ipa":"/sɛʀ/","en":"greenhouse","audio":"serre.mp3"},{"x":16.0,"y":35.0,"fr":"gloriette","g":"f","ipa":"/ɡlɔʀjɛt/","en":"gazebo","audio":"gloriette.mp3"},{"x":35.0,"y":36.0,"fr":"garage","g":"m","ipa":"/ɡaʀaʒ/","en":"garage","audio":"garage.mp3"},{"x":35.0,"y":62.0,"fr":"piscine","g":"f","ipa":"/pisin/","en":"swimming pool","audio":"piscine.mp3"}]},{"img":"img/house/slide4.jpg","alt":"Illustration : chemin, allée, boîte aux lettres, porche, balcon, porte d'entrée","spots":[{"x":37.0,"y":79.0,"fr":"chemin","g":"m","ipa":"/ʃ(ə)mɛ̃/","en":"walkway","audio":"chemin.mp3"},{"x":79.0,"y":78.0,"fr":"allée","g":"f","ipa":"/ale/","en":"driveway","audio":"allee.mp3"},{"x":54.0,"y":72.0,"fr":"boîte aux lettres","g":"f","ipa":"/bwatolɛtʀ/","en":"mailbox","audio":"boite_aux_lettres.mp3"},{"x":27.0,"y":52.0,"fr":"porche","g":"m","ipa":"/pɔʀʃ/","en":"porch","audio":"porche.mp3"},{"x":58.0,"y":35.0,"fr":"balcon","g":"m","ipa":"/balkɔ̃/","en":"balcony","audio":"balcon.mp3"},{"x":43.0,"y":57.0,"fr":"porte d'entrée","g":"f","ipa":"/pɔʀt.dɑ̃tʀe/","en":"front door","audio":"porte_d_entree.mp3"}]},{"img":"img/house/slide5.jpg","alt":"Illustration : volet, gouttière, descente pluviale, cheminée, arbuste","spots":[{"x":31.0,"y":65.0,"fr":"volet","g":"m","ipa":"/vɔlɛ/","en":"shutter","audio":"volet.mp3"},{"x":50.0,"y":48.0,"fr":"gouttière","g":"f","ipa":"/ɡutjɛʀ/","en":"gutter","audio":"gouttiere.mp3"},{"x":65.0,"y":68.0,"fr":"descente pluviale","g":"f","ipa":"/desɑ̃t.plyvjal/","en":"downspout (or just la descente)","audio":"descente_pluviale.mp3"},{"x":79.0,"y":18.0,"fr":"cheminée","g":"f","ipa":"/ʃ(ə)mine/","en":"chimney","audio":"cheminee.mp3"},{"x":73.0,"y":82.0,"fr":"arbuste","g":"m","ipa":"/aʀbyst/","en":"shrub","audio":"arbuste.mp3"}]},{"img":"img/house/slide6.jpg","alt":"Illustration : baril de pluie, terrasse en bois, terrasse en pavé, tuyau d'arrosage, pistolet d'arrosage, robinet, vignoble, arbre","spots":[{"x":25.0,"y":66.0,"fr":"baril de pluie","g":"m","ipa":"/baʀi(l).də.plɥi/","en":"rain barrel","audio":"baril_de_pluie.mp3"},{"x":58.0,"y":61.0,"fr":"terrasse en bois","g":"f","ipa":"/teʀas.ɑ̃.bwɑ/","en":"deck","audio":"terrasse_en_bois.mp3"},{"x":69.0,"y":91.0,"fr":"terrasse en pavé","g":"f","ipa":"/teʀas.ɑ̃.pave/","en":"paver patio","audio":"terrasse_en_pave.mp3"},{"x":44.0,"y":85.0,"fr":"tuyau d'arrosage","g":"m","ipa":"/tɥijo.daʀozaʒ/","en":"hose","audio":"tuyau_d_arrosage.mp3"},{"x":56.0,"y":95.0,"fr":"pistolet d'arrosage","g":"m","ipa":"/pistɔlɛ.daʀozaʒ/","en":"nozzle","audio":"pistolet_d_arrosage.mp3"},{"x":29.0,"y":82.0,"fr":"robinet","g":"m","ipa":"/ʀɔbinɛ/","en":"spigot","audio":"robinet.mp3"},{"x":83.0,"y":50.0,"fr":"vignoble","g":"m","ipa":"/viɲɔbl/","en":"vineyard","audio":"vignoble.mp3"},{"x":53.0,"y":40.0,"fr":"arbre","g":"m","ipa":"/aʀbʀ/","en":"tree","audio":"arbre.mp3"}]},{"img":"img/house/slide7.jpg","alt":"Illustration : mauvaise herbe, porte de derrière, haie, arbres palissés","spots":[{"x":5.0,"y":91.0,"fr":"mauvaise herbe","g":"f","ipa":"/movεz.εrb/","en":"weed","audio":"mauvaise_herbe.mp3"},{"x":32.0,"y":65.0,"fr":"porte de derrière","g":"f","ipa":"/pɔʀt.də.dɛʀjɛʀ/","en":"back door","audio":"porte_de_derriere.mp3"},{"x":69.0,"y":70.0,"fr":"haie","g":"f","ipa":"/ɛ/","en":"hedge","audio":"haie.mp3"},{"x":70.0,"y":43.0,"fr":"arbres palissés","g":"m","ipa":"/aʀbʀ.palise/","en":"pleached trees","audio":"arbres_palisses.mp3"}]}],"course":"fr","strand":"vocabulary","slug":"house_hotspots"};</script>
-<script src="../../assets/js/site.js?v=b6bb7f00"></script>
+<script src="../../assets/js/site.js?v=b488ee40"></script>
 <script defer src="../../assets/js/alpine.min.js"></script>
 <script defer src="../../assets/vendor/gsap.min.js"></script>
 <script defer src="../../assets/vendor/ScrollTrigger.min.js"></script>

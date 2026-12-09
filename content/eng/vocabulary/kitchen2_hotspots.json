@@ -4,8 +4,8 @@
  "level": "a2",
  "topic": "Picture words",
  "type": "hotspots",
- "review": "Written by Claude. No Burmese meanings: the pictures give the meaning. American words, as in In the Kitchen (faucet, zucchini). The boxes were placed by measuring the pictures: tap each thing once in Explore to confirm. Garlic and onion are in the picture but too small to tap on a phone, so they are not asked.",
- "intro": "Two pictures: the kitchen, then the tools. Explore: tap a thing to see its name and a sentence. Quiz: a word is asked, tap where it is. Use it: a sentence has a word missing, tap the thing that fills it.",
+ "review": "Written by Claude. No Burmese meanings: the pictures give the meaning. American words, as in In the Kitchen (faucet, zucchini). The boxes were placed by measuring the pictures: tap each thing once in Explore to confirm. Garlic and onion are in the picture but too small to tap on a phone, so they are not asked. Added by Claude on 9 December 2026, to check: \"full\" (the word with its article, shown on the page; the word clips still say the bare word), and \"use\": false on the sentences that more than one thing in the picture fits (they stay in Explore and are not asked in Use it).",
+ "intro": "Two pictures: the kitchen, then the tools. Explore: tap a thing to see its name and a sentence. Quiz: a word is asked, tap where it is. Use it: a sentence has a word missing, tap the thing that fills it. Say it: one thing lights up; say its word aloud, then check. A word you miss comes back a little later.",
  "glossary_dir": "eng/vocab/kitchen2/",
  "audio_ver": "2612040639",
  "related": [
@@ -28,6 +28,7 @@
      "w": 4.7,
      "h": 30.3,
      "fr": "apron",
+     "full": "an apron",
      "sentence": "Put on the apron before you cook.",
      "audio": "apron.mp3",
      "sentence_audio": "apron_s.mp3"
@@ -38,6 +39,7 @@
      "w": 6.1,
      "h": 3.2,
      "fr": "zucchini",
+     "full": "a zucchini",
      "sentence": "Cut the zucchini into small chunks.",
      "audio": "zucchini.mp3",
      "sentence_audio": "zucchini_s.mp3"
@@ -48,6 +50,7 @@
      "w": 6.9,
      "h": 2.2,
      "fr": "knife",
+     "full": "a knife",
      "sentence": "Be careful, the knife is sharp.",
      "audio": "knife.mp3",
      "sentence_audio": "knife_s.mp3"
@@ -58,6 +61,7 @@
      "w": 6.1,
      "h": 7.5,
      "fr": "pot",
+     "full": "a pot",
      "sentence": "The pot is boiling over!",
      "audio": "pot.mp3",
      "sentence_audio": "pot_s.mp3"
@@ -79,6 +83,7 @@
      "h": 6.1,
      "fr": "bread",
      "sentence": "Slice the bread for dinner.",
+     "use": false,
      "audio": "bread.mp3",
      "sentence_audio": "bread_s.mp3"
     },
@@ -87,8 +92,23 @@
      "y": 17.7,
      "w": 5.0,
      "h": 10.8,
+     "more": [
+      {
+       "x": 58.3,
+       "y": 22.8,
+       "w": 4.6,
+       "h": 6.2
+      },
+      {
+       "x": 56.1,
+       "y": 49.9,
+       "w": 8.2,
+       "h": 7.0
+      }
+     ],
      "fr": "plates",
      "sentence": "Put the clean plates on the shelf.",
+     "use": false,
      "audio": "plates.mp3",
      "sentence_audio": "plates_s.mp3"
     },
@@ -108,6 +128,7 @@
      "w": 13.9,
      "h": 19.9,
      "fr": "dishwasher",
+     "full": "a dishwasher",
      "sentence": "Please unload the dishwasher.",
      "audio": "dishwasher.mp3",
      "sentence_audio": "dishwasher_s.mp3"
@@ -118,7 +139,9 @@
      "w": 6.2,
      "h": 7.4,
      "fr": "faucet",
+     "full": "a faucet",
      "sentence": "Turn off the faucet.",
+     "use": false,
      "audio": "faucet.mp3",
      "sentence_audio": "faucet_s.mp3"
     },
@@ -138,6 +161,7 @@
      "w": 12.0,
      "h": 3.4,
      "fr": "drawer",
+     "full": "a drawer",
      "sentence": "The spoons are in the top drawer.",
      "audio": "drawer.mp3",
      "sentence_audio": "drawer_s.mp3"
@@ -154,6 +178,7 @@
      "w": 19.9,
      "h": 15.5,
      "fr": "colander",
+     "full": "a colander",
      "sentence": "Drain the pasta in the colander.",
      "audio": "colander.mp3",
      "sentence_audio": "colander_s.mp3"
@@ -164,6 +189,7 @@
      "w": 12.1,
      "h": 19.4,
      "fr": "grater",
+     "full": "a grater",
      "sentence": "Grate the cheese with the grater.",
      "audio": "grater.mp3",
      "sentence_audio": "grater_s.mp3"
@@ -174,6 +200,7 @@
      "w": 11.8,
      "h": 20.5,
      "fr": "kitchen towel",
+     "full": "a kitchen towel",
      "sentence": "Dry the plates with the kitchen towel.",
      "audio": "kitchen_towel.mp3",
      "sentence_audio": "kitchen_towel_s.mp3"
@@ -184,6 +211,7 @@
      "w": 16.6,
      "h": 19.4,
      "fr": "knife block",
+     "full": "a knife block",
      "sentence": "Put the knives back in the knife block.",
      "audio": "knife_block.mp3",
      "sentence_audio": "knife_block_s.mp3"
@@ -194,6 +222,7 @@
      "w": 15.3,
      "h": 13.9,
      "fr": "peeler",
+     "full": "a peeler",
      "sentence": "Peel the carrots with the peeler.",
      "audio": "peeler.mp3",
      "sentence_audio": "peeler_s.mp3"
@@ -204,6 +233,7 @@
      "w": 17.6,
      "h": 16.7,
      "fr": "whisk",
+     "full": "a whisk",
      "sentence": "Beat the eggs with the whisk.",
      "audio": "whisk.mp3",
      "sentence_audio": "whisk_s.mp3"
@@ -214,6 +244,7 @@
      "w": 15.8,
      "h": 18.3,
      "fr": "ladle",
+     "full": "a ladle",
      "sentence": "Serve the soup with the ladle.",
      "audio": "ladle.mp3",
      "sentence_audio": "ladle_s.mp3"
@@ -224,6 +255,7 @@
      "w": 18.0,
      "h": 16.1,
      "fr": "wooden spoon",
+     "full": "a wooden spoon",
      "sentence": "Stir the sauce with the wooden spoon.",
      "audio": "wooden_spoon.mp3",
      "sentence_audio": "wooden_spoon_s.mp3"
@@ -234,6 +266,7 @@
      "w": 21.8,
      "h": 15.5,
      "fr": "cutting board",
+     "full": "a cutting board",
      "sentence": "Chop the onion on the cutting board.",
      "audio": "cutting_board.mp3",
      "sentence_audio": "cutting_board_s.mp3"
@@ -244,6 +277,7 @@
      "w": 22.0,
      "h": 17.0,
      "fr": "saucepan",
+     "full": "a saucepan",
      "sentence": "Heat the milk in the saucepan.",
      "audio": "saucepan.mp3",
      "sentence_audio": "saucepan_s.mp3"
@@ -254,6 +288,7 @@
      "w": 23.3,
      "h": 15.8,
      "fr": "frying pan",
+     "full": "a frying pan",
      "sentence": "Fry the eggs in the frying pan.",
      "audio": "frying_pan.mp3",
      "sentence_audio": "frying_pan_s.mp3"
@@ -264,7 +299,9 @@
      "w": 16.0,
      "h": 18.5,
      "fr": "kettle",
+     "full": "a kettle",
      "sentence": "Boil some water in the kettle.",
+     "use": false,
      "audio": "kettle.mp3",
      "sentence_audio": "kettle_s.mp3"
     },
@@ -274,7 +311,9 @@
      "w": 17.9,
      "h": 17.3,
      "fr": "oven mitt",
+     "full": "an oven mitt",
      "sentence": "It's hot! Use the oven mitt.",
+     "use": false,
      "audio": "oven_mitt.mp3",
      "sentence_audio": "oven_mitt_s.mp3"
     },
@@ -284,6 +323,7 @@
      "w": 19.1,
      "h": 14.9,
      "fr": "mixing bowl",
+     "full": "a mixing bowl",
      "sentence": "Mix the flour and eggs in the mixing bowl.",
      "audio": "mixing_bowl.mp3",
      "sentence_audio": "mixing_bowl_s.mp3"
@@ -294,7 +334,9 @@
      "w": 16.0,
      "h": 16.0,
      "fr": "measuring cup",
+     "full": "a measuring cup",
      "sentence": "Pour the milk into the measuring cup.",
+     "use": false,
      "audio": "measuring_cup.mp3",
      "sentence_audio": "measuring_cup_s.mp3"
     },
@@ -304,6 +346,7 @@
      "w": 10.6,
      "h": 18.7,
      "fr": "corkscrew",
+     "full": "a corkscrew",
      "sentence": "Open the bottle with the corkscrew.",
      "audio": "corkscrew.mp3",
      "sentence_audio": "corkscrew_s.mp3"

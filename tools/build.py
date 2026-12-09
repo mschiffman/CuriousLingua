@@ -473,8 +473,8 @@ CARDS_BLOBS = '''<div class="pointer-events-none fixed left-0 top-0 z-0 h-full w
 <div class="absolute right-1/4 top-1/2 h-64 w-64 rounded-full" style="background:radial-gradient(circle,rgba(26,110,245,.08) 0%,transparent 70%)"></div></div>'''
 
 
-UI = {"fr": {"LISTEN": "&Eacute;coutez et choisissez.", "BRAVO": "Bravo !", "FIND": "Trouvez&nbsp;:", "FIRST": "du premier coup", "MISSING": "Touchez dans l'image le mot qui manque.", "TRUE": "Vrai", "FALSE": "Faux"},
-      "en": {"LISTEN": "Listen and choose.", "BRAVO": "Well done!", "FIND": "Find:", "FIRST": "on the first try", "MISSING": "Tap the missing word in the picture.", "TRUE": "True", "FALSE": "False"}}
+UI = {"fr": {"LISTEN": "&Eacute;coutez et choisissez.", "BRAVO": "Bravo !", "FIND": "Trouvez&nbsp;:", "FIRST": "du premier coup", "MISSING": "Touchez dans l'image le mot qui manque.", "THATIS": "&Ccedil;a, c'est&nbsp;:", "WHAT": "Qu'est-ce que c'est&nbsp;?", "SAY": "Dites le mot &agrave; voix haute, puis v&eacute;rifiez.", "ART": "Avec son article&nbsp;: un, une, des&hellip;", "SHOW": "Voir la r&eacute;ponse", "KNEW": "Je le savais", "NOTYET": "Pas encore", "TRUE": "Vrai", "FALSE": "Faux"},
+      "en": {"LISTEN": "Listen and choose.", "BRAVO": "Well done!", "FIND": "Find:", "FIRST": "on the first try", "MISSING": "Tap the missing word in the picture.", "THATIS": "That is:", "WHAT": "What is this?", "SAY": "Say the word aloud, then check.", "ART": "Say a or an too, when the word needs one.", "SHOW": "Show the answer", "KNEW": "I knew it", "NOTYET": "Not yet", "TRUE": "True", "FALSE": "False"}}
 # Courses taught through romanization: the two script buttons of a dialogue, and the language tag of the native line.
 SCRIPT = {"ja": ("Romaji", "かな", "ja"), "ko": ("Romanized", "한글", "ko")}
 
@@ -523,6 +523,7 @@ WORDS = """<section x-data="words" class="mt-6">
 </section>"""
 
 # Pictures with dots. Explore: tap a dot to see and hear the word. Quiz: a word is asked, tap where it is.
+# Say it: one thing is lit up; the learner says its word, looks at the answer and says whether they had it.
 # A spot with "w" and "h" is an unseen box over the thing itself, not a dot. Spots with a "sentence" add the Use it mode:
 # the sentence is shown with its word missing, tap the thing that fills it.
 HOTSPOTS = """<section x-data="hotspots" class="mt-6">
@@ -530,6 +531,7 @@ HOTSPOTS = """<section x-data="hotspots" class="mt-6">
 <button class="btn" :class="mode === 'explore' && 'btn-on'" @click="setMode('explore')">Explore</button>
 <button class="btn" :class="mode === 'quiz' && 'btn-on'" @click="setMode('quiz')">Quiz</button>
 <button class="btn" x-show="canUse" x-cloak :class="mode === 'use' && 'btn-on'" @click="setMode('use')">Use it</button>
+<button class="btn" :class="mode === 'say' && 'btn-on'" @click="setMode('say')">Say it</button>
 <span class="ml-auto"></span>
 <button class="btn px-3" :disabled="i === 0" :class="i === 0 && 'opacity-40'" @click="go(i - 1)" aria-label="Previous picture">&larr;</button>
 <span class="text-sm font-bold text-muted" x-text="(i + 1) + ' / ' + slides.length"></span>
@@ -540,7 +542,7 @@ HOTSPOTS = """<section x-data="hotspots" class="mt-6">
 <div x-show="mode === 'quiz'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
 <div x-show="target" class="flex flex-wrap items-center gap-3">
 <button class="play small" @click="ask(target)" aria-label="Hear the word">__PLAY__</button>
-<p class="text-xl"><span class="text-muted">__UI_FIND__</span> <b lang="__LANG__" x-show="!listen" x-text="target && target.fr"></b><span x-show="listen" x-cloak class="text-muted">&bull; &bull; &bull;</span></p>
+<p class="text-xl"><span class="text-muted">__UI_FIND__</span> <b lang="__LANG__" x-show="!listen" x-text="name(target)"></b><span x-show="listen" x-cloak class="text-muted">&bull; &bull; &bull;</span></p>
 <span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + slide.spots.length"></span>
 <button class="btn py-1.5" :class="listen && 'btn-on'" @click="listen = !listen">Listen only</button>
 </div>
@@ -550,7 +552,8 @@ HOTSPOTS = """<section x-data="hotspots" class="mt-6">
 <button class="btn" @click="startQuiz()">Again</button>
 <button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
 </div>
-<p x-show="last" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold text-good">&#10003;</span> <b lang="__LANG__" x-text="last && last.fr"></b> <span x-text="last && last.en ? ' = ' + last.en : ''"></span></p>
+<p x-show="last && !wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold text-good">&#10003;</span> <b lang="__LANG__" x-text="name(last)"></b> <span x-text="last && last.en ? ' = ' + last.en : ''"></span></p>
+<p x-show="wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold" style="color:#B3261E">&#10007;</span> __UI_THATIS__ <b lang="__LANG__" x-text="name(wrong)"></b> <span x-text="wrong && wrong.en ? ' = ' + wrong.en : ''"></span></p>
 </div>
 
 <div x-show="mode === 'use'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
@@ -559,29 +562,55 @@ HOTSPOTS = """<section x-data="hotspots" class="mt-6">
 <span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + total"></span>
 </div>
 <p x-show="target && !solved" class="mt-1 text-sm text-muted">__UI_MISSING__</p>
+<p x-show="target && solved && target.sentence_en" x-cloak class="mt-1 text-muted" x-text="target && target.sentence_en"></p>
 <div x-show="!target" x-cloak class="flex flex-wrap items-center gap-3">
 <p class="text-xl font-semibold" x-text="'__UI_BRAVO__ ' + first + ' / ' + total + ' __UI_FIRST__'"></p>
 <span class="ml-auto"></span>
 <button class="btn" @click="startUse()">Again</button>
 <button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
 </div>
+<p x-show="wrong" x-cloak class="mt-2 text-sm text-muted"><span class="font-bold" style="color:#B3261E">&#10007;</span> __UI_THATIS__ <b lang="__LANG__" x-text="name(wrong)"></b> <span x-text="wrong && wrong.en ? ' = ' + wrong.en : ''"></span></p>
 </div>
 
-<div class="hs-stage mt-4"><img :src="src(slide.img)" :alt="slide.alt || ''">
-<template x-for="(p, k) in slide.spots" :key="i + '-' + k"><button class="hs-dot" :class="[dotClass(k), p.w ? 'hs-box' : '']" :style="'left:' + p.x + '%;top:' + p.y + '%' + (p.w ? ';width:' + p.w + '%;height:' + p.h + '%' : '')" @click="tap(k)" :aria-label="mode === 'explore' ? p.fr : 'Dot ' + (k + 1)"></button></template>
+<div class="hs-stage mt-4" x-ref="stage" @click="tap($event)"><img :src="src(slide.img)" :alt="slide.alt || ''">
+<template x-for="(p, k) in slide.spots" :key="i + '-' + k"><button class="hs-dot" :class="[dotClass(k), p.w ? 'hs-box' : '']" :style="'left:' + p.x + '%;top:' + p.y + '%' + (p.w ? ';width:' + p.w + '%;height:' + p.h + '%' : '')" @click.stop="tap($event, k)" :aria-label="mode === 'explore' ? p.fr : 'Dot ' + (k + 1)"></button></template>
 </div>
 
 <div x-show="mode === 'explore'" class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
 <div x-show="pick" x-cloak class="flex flex-wrap items-center gap-3">
 <button class="play small" @click="hear(pick)" aria-label="Hear the word">__PLAY__</button>
-<p class="text-2xl font-bold" lang="__LANG__" x-text="pick && pick.fr"></p><span x-show="pick && pick.g" class="wl-g" x-text="pick && pick.g"></span><span class="text-muted" x-text="pick && pick.ipa"></span>
+<p class="text-2xl font-bold" lang="__LANG__" x-text="name(pick)"></p><span x-show="pick && pick.g" class="wl-g" x-text="pick && pick.g"></span><span class="text-muted" x-text="pick && pick.ipa"></span>
 <span class="ml-auto text-xl text-muted" x-text="pick && pick.en"></span>
 </div>
-<div x-show="pick && pick.sentence" x-cloak class="mt-3 flex items-center gap-3">
+<div x-show="pick && pick.sentence" x-cloak class="mt-3 flex items-start gap-3">
 <button class="play small" x-show="pick && pick.sentence_audio" @click="hearS(pick)" aria-label="Hear the sentence">__PLAY__</button>
-<p class="text-xl" lang="__LANG__"><span x-text="cut(pick)[0]"></span><b class="hs-word" x-text="cut(pick)[1]"></b><span x-text="cut(pick)[2]"></span></p>
+<div><p class="text-xl" lang="__LANG__"><span x-text="cut(pick)[0]"></span><b class="hs-word" x-text="cut(pick)[1]"></b><span x-text="cut(pick)[2]"></span></p>
+<p x-show="pick && pick.sentence_en" x-cloak class="mt-1 text-muted" x-text="pick && pick.sentence_en"></p></div>
 </div>
 <p x-show="!pick" class="text-muted" x-text="boxes ? 'Tap something in the picture to see and hear the word.' : 'Tap a dot on the picture to see and hear the word.'"></p>
+</div>
+
+<div x-show="mode === 'say'" x-cloak class="mt-4 rounded-2xl border border-line bg-card p-4" style="min-height:4.75rem">
+<div x-show="target && !shown" class="flex flex-wrap items-center gap-3">
+<p class="text-xl font-semibold" lang="__LANG__">__UI_WHAT__</p>
+<span class="ml-auto text-sm font-bold text-muted" x-text="done.length + ' / ' + total"></span>
+<button class="btn btn-primary" @click="reveal()">__UI_SHOW__</button>
+</div>
+<p x-show="target && !shown" class="mt-1 text-sm text-muted">__UI_SAY__ <span x-show="arts">__UI_ART__</span></p>
+<div x-show="target && shown" x-cloak class="flex flex-wrap items-center gap-3">
+<button class="play small" @click="hear(target)" aria-label="Hear the word">__PLAY__</button>
+<p class="text-2xl font-bold" lang="__LANG__" x-text="name(target)"></p><span x-show="target && target.g" class="wl-g" x-text="target && target.g"></span><span class="text-muted" x-text="target && target.ipa"></span>
+<span class="text-muted" x-text="target && target.en"></span>
+<span class="ml-auto"></span>
+<button class="btn" @click="rate(false)">__UI_NOTYET__</button>
+<button class="btn btn-primary" @click="rate(true)">__UI_KNEW__</button>
+</div>
+<div x-show="!target" x-cloak class="flex flex-wrap items-center gap-3">
+<p class="text-xl font-semibold" x-text="'__UI_BRAVO__ ' + first + ' / ' + total + ' __UI_FIRST__'"></p>
+<span class="ml-auto"></span>
+<button class="btn" @click="startSay()">Again</button>
+<button class="btn btn-primary" x-show="i < slides.length - 1" @click="go(i + 1)">Next picture &rarr;</button>
+</div>
 </div>
 </section>"""
 
@@ -608,7 +637,7 @@ PICTURE_CSS = """<style>
 .hs-good{background:rgb(27 117 80/.4)}.hs-good::after{background:#1B7550}
 .hs-bad{background:rgb(179 38 30/.5);animation:hs-shake .3s}
 @keyframes hs-shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.hs-dot.hs-box{margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
+.hs-dot.hs-box{min-width:2.25rem;min-height:2.25rem;margin:0;transform:translate(-50%,-50%);border-radius:.75rem;background:transparent;border:3px solid transparent;transition:border-color .15s,background .15s}
 .hs-dot.hs-box::after{display:none}
 .hs-dot.hs-box:hover{transform:translate(-50%,-50%);border-color:rgb(255 255 255/.8)}
 .hs-dot.hs-box.hs-on{border-color:rgb(var(--accent));background:rgb(var(--accent)/.18)}

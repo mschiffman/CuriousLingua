@@ -350,16 +350,21 @@
     }));
 
     /* ---- hotspots: pictures with dots (or unseen boxes: a spot with "w" and "h"). Explore them, or be asked a word and tap where it is.
-       Spots with a "sentence" add Use it: the sentence is shown with its word missing, tap the thing that fills it.
-       "sentence_audio" is the sentence's clip, a named file like the word's; "ask_audio" is the question the Quiz plays in place of the word; "gap" is the word as the sentence spells it, when it differs from "fr". ---- */
+       Spots with a "sentence" add Use it: the sentence is shown with its word missing, tap the thing that fills it ("use": false keeps a spot's
+       sentence out of Use it, when more than one thing in the picture fits). Say it lights one thing up: say its word, then check.
+       "sentence_audio" is the sentence's clip, a named file like the word's; "ask_audio" is the question the Quiz plays in place of the word; "gap" is the word as the sentence spells it, when it differs from "fr".
+       "full" is the word as it is said, with its article (un évier, an apron). "more" lists other boxes where the same thing is in the picture: they count as right in the Quiz and in Use it.
+       A word missed in a round comes back a few words later, and opens the round at the next visit (kept in this browser only). ---- */
     Alpine.data("hotspots", () => ({
       slides: L.slides || [], i: 0, mode: "explore", pick: null, t: -1, queue: [], done: [], bad: -1, first: 0, missed: false, wait: false, listen: false, last: null,
-      total: 0, solved: false, run: 0,
+      total: 0, solved: false, run: 0, shown: false, back: [], wrong: null, flash: -1,
       get slide() { return this.slides[this.i] || { spots: [] }; },
       get target() { return this.t >= 0 ? this.slide.spots[this.t] : null; },
-      get canUse() { return this.slide.spots.some((p) => p.sentence); },
+      get canUse() { return this.slide.spots.some((p) => p.sentence && p.use !== false); },
       get boxes() { return this.slide.spots.some((p) => p.w); },
+      get arts() { return this.slide.spots.some((p) => p.full); },
       src(img) { return media(ROOT + img); },
+      name(p) { return p ? p.full || p.fr : ""; },   // the word as it is said: with its article when the lesson gives one
       hear(p) { if (p && p.audio) playWord(p.audio); },
       hearS(p) { if (p && p.sentence_audio) playWord(p.sentence_audio); },
       ask(p) { if (p && (p.ask_audio || p.audio)) playWord(p.ask_audio || p.audio); },   // the Quiz question: its own clip ("Where's the fridge?"), or the word
@@ -369,40 +374,90 @@
         const w = p.gap || p.fr || "", k = w ? p.sentence.toLowerCase().indexOf(w.toLowerCase()) : -1;
         return k < 0 ? [p.sentence, "", ""] : [p.sentence.slice(0, k), p.sentence.slice(k, k + w.length), p.sentence.slice(k + w.length)];
       },
+      /* the words missed on this picture, kept from one visit to the next */
+      memo(p, miss) {
+        try {
+          const d = JSON.parse(localStorage.getItem("hs_miss") || "{}"), id = [L.course, L.strand, L.slug, this.i].join("/"), s = new Set(d[id] || []);
+          if (p) { if (miss) s.add(p.fr); else s.delete(p.fr); if (s.size) d[id] = [...s]; else delete d[id]; localStorage.setItem("hs_miss", JSON.stringify(d)); }
+          return s;
+        } catch (e) { return new Set(); }
+      },
       go(k) {
         this.i = Math.max(0, Math.min(this.slides.length - 1, k)); this.pick = null;
         if (this.mode === "use" && !this.canUse) this.mode = "explore";
-        if (this.mode === "quiz") this.startQuiz(); else if (this.mode === "use") this.startUse(); else this.run++;
+        this.start();
       },
-      setMode(m) { this.mode = m; this.pick = null; if (m === "quiz") this.startQuiz(); else if (m === "use") this.startUse(); else this.run++; },
+      setMode(m) { this.mode = m; this.pick = null; this.start(); },
+      start() { if (this.mode === "quiz") this.startQuiz(); else if (this.mode === "use") this.startUse(); else if (this.mode === "say") this.startSay(); else this.run++; },
       startQuiz() { this.begin(this.slide.spots.map((_, k) => k)); },
-      startUse() { this.begin(this.slide.spots.map((p, k) => (p.sentence ? k : -1)).filter((k) => k >= 0)); },
+      startUse() { this.begin(this.slide.spots.map((p, k) => (p.sentence && p.use !== false ? k : -1)).filter((k) => k >= 0)); },
+      startSay() { this.begin(this.slide.spots.map((_, k) => k)); },
       begin(q) {
         for (let a = q.length - 1; a > 0; a--) { const b = Math.floor(Math.random() * (a + 1)); [q[a], q[b]] = [q[b], q[a]]; }
-        this.run++; this.queue = q; this.total = q.length; this.done = []; this.first = 0; this.last = null; this.wait = false; this.bad = -1;
+        const old = this.memo(), was = (k) => (old.has(this.slide.spots[k].fr) ? 0 : 1);
+        q.sort((a, b) => was(a) - was(b));   // the words missed last time come first
+        this.run++; this.queue = q; this.total = q.length; this.done = []; this.back = []; this.first = 0; this.last = null; this.wait = false; this.bad = -1; this.flash = -1;
         this.next();
       },
-      next() { this.missed = false; this.solved = false; this.t = this.queue.length ? this.queue.shift() : -1; if (this.t >= 0 && this.mode === "quiz") this.ask(this.target); },
-      tap(k) {
-        const p = this.slide.spots[k];
+      next() {
+        this.missed = false; this.solved = false; this.shown = false; this.wrong = null; this.t = this.queue.length ? this.queue.shift() : -1;
+        if (this.t >= 0 && this.mode === "quiz") this.ask(this.target);
+      },
+      later(k) { this.back.push(k); this.queue.splice(Math.min(3, this.queue.length), 0, k); },   // a missed word is asked again three words later
+      /* Say it: the answer is shown and said, then the learner says whether they had it */
+      reveal() { if (this.target) { this.shown = true; this.hear(this.target); } },
+      rate(ok) {
+        const k = this.t, p = this.target;
+        if (!p) return;
+        if (ok) { if (!this.back.includes(k)) { this.first++; this.memo(p, false); } this.done.push(k); }
+        else { this.memo(p, true); this.later(k); }
+        this.next();
+      },
+      /* the spots under a tap, the nearest first. A small thing gets a box a finger can hit (36px at least), and where two
+         boxes overlap the tap goes to the one whose centre is nearer. A key press on a spot has no place: it is that spot. */
+      under(ev, k) {
+        const st = this.$refs.stage && this.$refs.stage.getBoundingClientRect();
+        if (!st || !ev || ev.detail === 0) return k >= 0 ? [k] : [];
+        const x = ev.clientX - st.left, y = ev.clientY - st.top, out = [];
+        this.slide.spots.forEach((p, n) => {
+          let best = 2;
+          [p].concat(this.mode === "explore" ? [] : p.more || []).forEach((b) => {
+            const hw = Math.max((b.w || 0) * st.width / 200, 18), hh = Math.max((b.h || 0) * st.height / 200, 18);
+            best = Math.min(best, Math.max(Math.abs(x - b.x * st.width / 100) / hw, Math.abs(y - b.y * st.height / 100) / hh));
+          });
+          if (best <= 1) out.push([best, n]);
+        });
+        return out.sort((a, b) => a[0] - b[0]).map((o) => o[1]);
+      },
+      tap(ev, k = -1) {
+        if (this.mode === "say") return;
+        const hits = this.under(ev, k);
         if (this.mode === "explore") {   // the word, then its sentence
+          const p = this.slide.spots[hits.length ? hits[0] : k];
+          if (!p) return;
           this.pick = p;
           const a = p.audio ? playWord(p.audio) : null;
           if (p.sentence_audio) { if (a) a.onended = () => { if (this.pick === p && this.mode === "explore") playWord(p.sentence_audio); }; else playWord(p.sentence_audio); }
           return;
         }
-        if (this.t < 0 || this.wait || this.done.includes(k)) return;
-        if (k === this.t) {
-          const use = this.mode === "use", r = this.run;
-          this.done.push(k); this.last = p; if (!this.missed) this.first++;
+        if (this.t < 0 || this.wait) return;
+        if (hits.includes(this.t)) {   // right, wherever in its boxes the tap fell
+          const use = this.mode === "use", r = this.run, n = this.t, p = this.target;
+          this.wrong = null; this.last = p;
+          if (!this.missed && !this.back.includes(n)) { this.first++; this.memo(p, false); }
+          if (this.missed && !this.back.includes(n)) { this.later(n); this.flash = n; } else this.done.push(n);
           if (use) { this.solved = true; this.hearS(p); }
-          this.wait = true; setTimeout(() => { if (r !== this.run) return; this.wait = false; this.next(); }, use ? 2800 : 800);
-        } else {
-          this.missed = true; this.bad = k; setTimeout(() => { if (this.bad === k) this.bad = -1; }, 600);
+          this.wait = true; setTimeout(() => { if (r !== this.run) return; this.wait = false; this.flash = -1; this.next(); }, use ? 2800 : 800);
+          return;
         }
+        const n = hits.find((h) => !this.done.includes(h));
+        if (n === undefined) return;
+        if (!this.missed) this.memo(this.target, true);
+        this.missed = true; this.bad = n; this.wrong = this.slide.spots[n]; setTimeout(() => { if (this.bad === n) this.bad = -1; }, 600);   // the name of what was tapped stays, so the slip teaches a word too
       },
       dotClass(k) {
-        if (this.mode !== "explore") return this.done.includes(k) ? "hs-good" : this.bad === k ? "hs-bad" : "";
+        if (this.mode === "say") return k === this.t ? "hs-on" : "";
+        if (this.mode !== "explore") return this.done.includes(k) || this.flash === k ? "hs-good" : this.bad === k ? "hs-bad" : "";
         return this.pick === this.slide.spots[k] ? "hs-on" : "";
       },
     }));
