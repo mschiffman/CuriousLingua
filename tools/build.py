@@ -1562,20 +1562,20 @@ def main():
             continue
         write(X["url"], lesson_page(X, None, None, X["id"] in have, parent=parent))
     by_id = {L["id"]: L for L in all_lessons}
-    groups = []   # "related": ["fr/vocabulary/marche", ...] puts lessons in one group: every lesson of a group shows all the others
+    names = {}   # "related": ["fr/vocabulary/marche", ...] links two lessons, and each shows the other. Direct links only: a link is never passed on through a third lesson
     for L in all_lessons:
         for rid in L.get("related", ()):
             X = by_id.get(rid.strip("/")) or by_id.get(f'{L["course"]}/{rid.strip("/")}')
             if X is None or X is L:
                 print(f"  {L['id']}: related names a lesson that does not exist ({rid})")
                 continue
-            hit = [g for g in groups if L in g or X in g]   # the groups this pair joins together
-            merged = [m for g in hit for m in g]
-            merged += [m for m in (L, X) if m not in merged]
-            groups = [g for g in groups if g not in hit] + [merged]
-    for g in groups:
-        for L in g:
-            L["_rel"] = [m for m in g if m is not L]
+            if not any(m is X for m in names.setdefault(L["id"], [])):
+                names[L["id"]].append(X)
+    for L in all_lessons:   # first the lessons this one names, in the order written, then the lessons that name it
+        rel = list(names.get(L["id"], ()))
+        rel += [X for X in all_lessons if X is not L and any(m is L for m in names.get(X["id"], ())) and not any(m is X for m in rel)]
+        if rel:
+            L["_rel"] = rel
     order = list(C["courses"])
     for L in all_lessons:   # "scene": 13 in a lesson: the lessons of the other courses with that number, in the same strand, teach the same thing
         if L.get("scene") is not None:
