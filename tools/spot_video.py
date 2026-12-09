@@ -24,7 +24,9 @@ with no "audio" the question is only shown. "video_hook" is the opening's questi
 sentence with its word missing, both in the same form (a "video_use" with no "text" shows only the sentence).
 A lesson with "code" gets "Code: ..." in the .md, which puts its address on the video.
 Run it again after a new take of a word or a moved box: everything it wrote is written again; the scene's files are yours
-and are left alone. Needs Pillow and ffmpeg.
+and are left alone. A bigger copy of the picture, under the same name in master in the video folder
+(G:\\My Drive\\_VIDEO\\master\\house_cutout.jpeg), is used in place of the site's: the close-ups stay sharp.
+The captions show each word with its article ("full") when the lesson gives one. Needs Pillow and ffmpeg.
 """
 import os
 import random
@@ -150,6 +152,24 @@ def scene_lines(md):
     return out
 
 
+def shown(p):
+    """a word as the captions show it: with its article ("full": une chambre) when the lesson gives one, as its clip says it"""
+    return p.get("full") or p["fr"]
+
+
+def master(img, root, home):
+    """A bigger copy of a lesson picture, kept for the videos: the site's own is made small for phones, and a close-up of a
+    small thing enlarges it. A file with the picture's name (house_cutout.png, .jpg, .jpeg or .webp) in the video's own
+    folder, or in master in the video folder (G:\\My Drive\\_VIDEO\\master), is used in place of the site's picture."""
+    stem = os.path.splitext(os.path.basename(img))[0]
+    for folder in (home, os.path.join(root, "master")):
+        for ext in (".png", ".jpg", ".jpeg", ".webp"):
+            f = os.path.join(folder, stem + ext)
+            if os.path.exists(f) and not os.path.samefile(f, img):
+                return f
+    return None
+
+
 def one(L, root, name=None, words=None, shape="wide"):
     from PIL import Image
     global W, H, PANEL
@@ -183,7 +203,16 @@ def one(L, root, name=None, words=None, shape="wide"):
 
     def picture(img):
         if img not in opened:
-            opened[img] = Image.open(img).convert("RGB")
+            pic = Image.open(img).convert("RGB")
+            big = master(img, root, home)
+            if big:   # the boxes are in percent of the picture, so a bigger copy of the same picture takes them as they are
+                m = Image.open(big).convert("RGB")
+                if abs(m.size[0] / m.size[1] - pic.size[0] / pic.size[1]) < 0.01 and m.size[0] > pic.size[0]:
+                    print(f"      picture: {big} ({m.size[0]} x {m.size[1]}), in place of the site's ({pic.size[0]} x {pic.size[1]})")
+                    pic = m
+                else:
+                    print(f"      {big} is not a bigger copy of {os.path.basename(img)}: the site's picture is used")
+            opened[img] = pic
         return opened[img]
 
     def lit(img, p):
@@ -218,7 +247,7 @@ def one(L, root, name=None, words=None, shape="wide"):
         shots[id(p)].save(os.path.join(pics, f"{k}.png"))
         sound(part(k) + ".mp3", clip)
         d = seconds(part(k) + ".mp3")
-        srt(part(k) + ".srt", [(0, d, p["fr"])])
+        srt(part(k) + ".srt", [(0, d, shown(p))])
         total += d + 1.5
     scene = k = k + 1   # this number is the scene's
     # recall: another order, the same every time the tool is run
@@ -233,7 +262,7 @@ def one(L, root, name=None, words=None, shape="wide"):
         shots[id(p)].save(os.path.join(pics, f"{k}.png"))
         sound(part(k) + ".mp3", clip, delay=THINK, before=asked)
         d = seconds(part(k) + ".mp3")
-        srt(part(k) + ".srt", [(0, wait, question or ASK), (wait, d, p["fr"][:1].upper() + p["fr"][1:] + ".")])
+        srt(part(k) + ".srt", [(0, wait, question or ASK), (wait, d, shown(p)[:1].upper() + shown(p)[1:] + ".")])
         total += d + 1.5
     # use it: the sentence with its word missing over the whole picture, then the thing lit up and the sentence said
     use = [(img, p, lib.find("media/" + gd + p["sentence_audio"])) for img, p, _ in things if p.get("sentence") and p.get("sentence_audio") and cut(p)[1]]

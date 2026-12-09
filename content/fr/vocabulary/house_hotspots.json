@@ -1,13 +1,15 @@
 {
- "title": "La maison : images à explorer",
- "subtitle": "Tap the dots, then take the quiz",
+ "title": "La maison : les mots de la leçon en images",
+ "subtitle": "Practise the lesson words: three pictures, 17 of the 19 words",
  "label": "Pictures with hotspots",
+ "group": "Practise the lesson words",
  "type": "hotspots",
  "supplement_of": "house",
  "legacy": "fr/grammar/noun/hs-house.html",
- "intro": "Explore: tap a dot to see and hear the word. Quiz: a word is asked, tap where it is in the picture.",
+ "review": "Added by Claude on 9 December 2026, to check: \"full\" (the word with its article, shown on the page and said in the clips since the new takes of 9 December 2026). The four extra pictures moved to house_hotspots_more.",
+ "intro": "Only words from the lesson's list. Explore: tap a dot to see and hear the word, with un or une. Quiz: a word is asked, tap where it is in the picture. Say it: one dot lights up; say its word aloud, with un or une, then check. A word you miss comes back a little later.",
  "glossary_dir": "lessons/noun/house/",
- "audio_ver": "2611171307",
+ "audio_ver": "2612090721",
  "slides": [
   {
    "img": "img/house/slide1.jpg",
@@ -17,6 +19,8 @@
      "x": 28.0,
      "y": 68.0,
      "fr": "parterre",
+     "full": "un parterre",
+     "say": "un parterre",
      "g": "m",
      "ipa": "/paʀtɛʀ/",
      "en": "flower bed",
@@ -26,6 +30,8 @@
      "x": 38.0,
      "y": 12.0,
      "fr": "maison",
+     "full": "une maison",
+     "say": "une maison",
      "g": "f",
      "ipa": "/mɛzɔ̃/",
      "en": "house",
@@ -35,6 +41,8 @@
      "x": 51.0,
      "y": 20.0,
      "fr": "toit",
+     "full": "un toit",
+     "say": "un toit",
      "g": "m",
      "ipa": "/twa/",
      "en": "roof",
@@ -44,6 +52,8 @@
      "x": 61.0,
      "y": 43.0,
      "fr": "mur",
+     "full": "un mur",
+     "say": "un mur",
      "g": "m",
      "ipa": "/myʀ/",
      "en": "wall",
@@ -52,8 +62,8 @@
     {
      "x": 44.0,
      "y": 59.0,
-     "fr": "Les marches du perron",
-     "g": "m",
+     "fr": "les marches du perron",
+     "g": "f pl",
      "ipa": "/le.maʀʃ.dy.peʀɔ̃/",
      "en": "the front steps",
      "audio": "les_marches_du_perron.mp3"
@@ -62,6 +72,8 @@
      "x": 68.0,
      "y": 49.0,
      "fr": "fenêtre",
+     "full": "une fenêtre",
+     "say": "une fenêtre",
      "g": "f",
      "ipa": "/f(ə)nɛtʀ/",
      "en": "window",
@@ -77,6 +89,8 @@
      "x": 25.0,
      "y": 60.0,
      "fr": "clôture",
+     "full": "une clôture",
+     "say": "une clôture",
      "g": "f",
      "ipa": "/klotyʀ/",
      "en": "fence",
@@ -86,6 +100,8 @@
      "x": 68.0,
      "y": 63.0,
      "fr": "poteau",
+     "full": "un poteau",
+     "say": "un poteau",
      "g": "m",
      "ipa": "/pɔto/",
      "en": "fence post",
@@ -95,6 +111,8 @@
      "x": 52.0,
      "y": 78.0,
      "fr": "pelouse",
+     "full": "une pelouse",
+     "say": "une pelouse",
      "g": "f",
      "ipa": "/pəluz/",
      "en": "lawn",
@@ -104,6 +122,8 @@
      "x": 36.0,
      "y": 65.0,
      "fr": "portail",
+     "full": "un portail",
+     "say": "un portail",
      "g": "m",
      "ipa": "/pɔʀtaj/",
      "en": "gate",
@@ -119,6 +139,8 @@
      "x": 50.0,
      "y": 76.0,
      "fr": "topiaire",
+     "full": "une topiaire",
+     "say": "une topiaire",
      "g": "f",
      "ipa": "/tɔpjɛʀ/",
      "en": "topiary",
@@ -128,6 +150,8 @@
      "x": 69.0,
      "y": 48.0,
      "fr": "treillis",
+     "full": "un treillis",
+     "say": "un treillis",
      "g": "m",
      "ipa": "/tʀɛji/",
      "en": "trellis",
@@ -137,6 +161,8 @@
      "x": 52.0,
      "y": 52.0,
      "fr": "pot de fleurs",
+     "full": "un pot de fleurs",
+     "say": "un pot de fleurs",
      "g": "m",
      "ipa": "/po.də.flœʀ/",
      "en": "flower pot",
@@ -146,6 +172,8 @@
      "x": 83.0,
      "y": 40.0,
      "fr": "serre",
+     "full": "une serre",
+     "say": "une serre",
      "g": "f",
      "ipa": "/sɛʀ/",
      "en": "greenhouse",
@@ -155,6 +183,8 @@
      "x": 16.0,
      "y": 35.0,
      "fr": "gloriette",
+     "full": "une gloriette",
+     "say": "une gloriette",
      "g": "f",
      "ipa": "/ɡlɔʀjɛt/",
      "en": "gazebo",
@@ -164,6 +194,8 @@
      "x": 35.0,
      "y": 36.0,
      "fr": "garage",
+     "full": "un garage",
+     "say": "un garage",
      "g": "m",
      "ipa": "/ɡaʀaʒ/",
      "en": "garage",
@@ -173,241 +205,12 @@
      "x": 35.0,
      "y": 62.0,
      "fr": "piscine",
+     "full": "une piscine",
+     "say": "une piscine",
      "g": "f",
      "ipa": "/pisin/",
      "en": "swimming pool",
      "audio": "piscine.mp3"
-    }
-   ]
-  },
-  {
-   "img": "img/house/slide4.jpg",
-   "alt": "Illustration : chemin, allée, boîte aux lettres, porche, balcon, porte d'entrée",
-   "spots": [
-    {
-     "x": 37.0,
-     "y": 79.0,
-     "fr": "chemin",
-     "g": "m",
-     "ipa": "/ʃ(ə)mɛ̃/",
-     "en": "walkway",
-     "audio": "chemin.mp3"
-    },
-    {
-     "x": 79.0,
-     "y": 78.0,
-     "fr": "allée",
-     "g": "f",
-     "ipa": "/ale/",
-     "en": "driveway",
-     "audio": "allee.mp3"
-    },
-    {
-     "x": 54.0,
-     "y": 72.0,
-     "fr": "boîte aux lettres",
-     "g": "f",
-     "ipa": "/bwatolɛtʀ/",
-     "en": "mailbox",
-     "audio": "boite_aux_lettres.mp3"
-    },
-    {
-     "x": 27.0,
-     "y": 52.0,
-     "fr": "porche",
-     "g": "m",
-     "ipa": "/pɔʀʃ/",
-     "en": "porch",
-     "audio": "porche.mp3"
-    },
-    {
-     "x": 58.0,
-     "y": 35.0,
-     "fr": "balcon",
-     "g": "m",
-     "ipa": "/balkɔ̃/",
-     "en": "balcony",
-     "audio": "balcon.mp3"
-    },
-    {
-     "x": 43.0,
-     "y": 57.0,
-     "fr": "porte d'entrée",
-     "g": "f",
-     "ipa": "/pɔʀt.dɑ̃tʀe/",
-     "en": "front door",
-     "audio": "porte_d_entree.mp3"
-    }
-   ]
-  },
-  {
-   "img": "img/house/slide5.jpg",
-   "alt": "Illustration : volet, gouttière, descente pluviale, cheminée, arbuste",
-   "spots": [
-    {
-     "x": 31.0,
-     "y": 65.0,
-     "fr": "volet",
-     "g": "m",
-     "ipa": "/vɔlɛ/",
-     "en": "shutter",
-     "audio": "volet.mp3"
-    },
-    {
-     "x": 50.0,
-     "y": 48.0,
-     "fr": "gouttière",
-     "g": "f",
-     "ipa": "/ɡutjɛʀ/",
-     "en": "gutter",
-     "audio": "gouttiere.mp3"
-    },
-    {
-     "x": 65.0,
-     "y": 68.0,
-     "fr": "descente pluviale",
-     "g": "f",
-     "ipa": "/desɑ̃t.plyvjal/",
-     "en": "downspout (or just la descente)",
-     "audio": "descente_pluviale.mp3"
-    },
-    {
-     "x": 79.0,
-     "y": 18.0,
-     "fr": "cheminée",
-     "g": "f",
-     "ipa": "/ʃ(ə)mine/",
-     "en": "chimney",
-     "audio": "cheminee.mp3"
-    },
-    {
-     "x": 73.0,
-     "y": 82.0,
-     "fr": "arbuste",
-     "g": "m",
-     "ipa": "/aʀbyst/",
-     "en": "shrub",
-     "audio": "arbuste.mp3"
-    }
-   ]
-  },
-  {
-   "img": "img/house/slide6.jpg",
-   "alt": "Illustration : baril de pluie, terrasse en bois, terrasse en pavé, tuyau d'arrosage, pistolet d'arrosage, robinet, vignoble, arbre",
-   "spots": [
-    {
-     "x": 25.0,
-     "y": 66.0,
-     "fr": "baril de pluie",
-     "g": "m",
-     "ipa": "/baʀi(l).də.plɥi/",
-     "en": "rain barrel",
-     "audio": "baril_de_pluie.mp3"
-    },
-    {
-     "x": 58.0,
-     "y": 61.0,
-     "fr": "terrasse en bois",
-     "g": "f",
-     "ipa": "/teʀas.ɑ̃.bwɑ/",
-     "en": "deck",
-     "audio": "terrasse_en_bois.mp3"
-    },
-    {
-     "x": 69.0,
-     "y": 91.0,
-     "fr": "terrasse en pavé",
-     "g": "f",
-     "ipa": "/teʀas.ɑ̃.pave/",
-     "en": "paver patio",
-     "audio": "terrasse_en_pave.mp3"
-    },
-    {
-     "x": 44.0,
-     "y": 85.0,
-     "fr": "tuyau d'arrosage",
-     "g": "m",
-     "ipa": "/tɥijo.daʀozaʒ/",
-     "en": "hose",
-     "audio": "tuyau_d_arrosage.mp3"
-    },
-    {
-     "x": 56.0,
-     "y": 95.0,
-     "fr": "pistolet d'arrosage",
-     "g": "m",
-     "ipa": "/pistɔlɛ.daʀozaʒ/",
-     "en": "nozzle",
-     "audio": "pistolet_d_arrosage.mp3"
-    },
-    {
-     "x": 29.0,
-     "y": 82.0,
-     "fr": "robinet",
-     "g": "m",
-     "ipa": "/ʀɔbinɛ/",
-     "en": "spigot",
-     "audio": "robinet.mp3"
-    },
-    {
-     "x": 83.0,
-     "y": 50.0,
-     "fr": "vignoble",
-     "g": "m",
-     "ipa": "/viɲɔbl/",
-     "en": "vineyard",
-     "audio": "vignoble.mp3"
-    },
-    {
-     "x": 53.0,
-     "y": 40.0,
-     "fr": "arbre",
-     "g": "m",
-     "ipa": "/aʀbʀ/",
-     "en": "tree",
-     "audio": "arbre.mp3"
-    }
-   ]
-  },
-  {
-   "img": "img/house/slide7.jpg",
-   "alt": "Illustration : mauvaise herbe, porte de derrière, haie, arbres palissés",
-   "spots": [
-    {
-     "x": 5.0,
-     "y": 91.0,
-     "fr": "mauvaise herbe",
-     "g": "f",
-     "ipa": "/movεz.εrb/",
-     "en": "weed",
-     "audio": "mauvaise_herbe.mp3"
-    },
-    {
-     "x": 32.0,
-     "y": 65.0,
-     "fr": "porte de derrière",
-     "g": "f",
-     "ipa": "/pɔʀt.də.dɛʀjɛʀ/",
-     "en": "back door",
-     "audio": "porte_de_derriere.mp3"
-    },
-    {
-     "x": 69.0,
-     "y": 70.0,
-     "fr": "haie",
-     "g": "f",
-     "ipa": "/ɛ/",
-     "en": "hedge",
-     "audio": "haie.mp3"
-    },
-    {
-     "x": 70.0,
-     "y": 43.0,
-     "fr": "arbres palissés",
-     "g": "m",
-     "ipa": "/aʀbʀ.palise/",
-     "en": "pleached trees",
-     "audio": "arbres_palisses.mp3"
     }
    ]
   }

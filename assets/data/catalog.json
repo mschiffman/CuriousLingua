@@ -960,6 +960,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f026_house_visit",
+  "url": "fr/speaking/f026_house_visit.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "House",
+  "type": "dialogue",
+  "title": "On visite une maison",
+  "clips": 123,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/cuisine_hotspots",
   "url": "fr/vocabulary/cuisine_hotspots.html",
   "course": "fr",
@@ -1044,6 +1059,21 @@
   "topic": "House",
   "type": "hotspots",
   "title": "Le ménage",
+  "clips": 0,
+  "images": 2,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/vocabulary/pieces_hotspots",
+  "url": "fr/vocabulary/pieces_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a1",
+  "level_provisional": false,
+  "topic": "House",
+  "type": "hotspots",
+  "title": "Les pièces de la maison",
   "clips": 0,
   "images": 2,
   "audio": "wired",

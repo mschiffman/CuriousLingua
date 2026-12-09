@@ -317,9 +317,22 @@
       };
     });
 
-    /* ---- words: a themed word list; tap a word to hear it, hide one side to test yourself ---- */
+    /* ---- words: a themed word list, in three steps. Learn: tap a word to hear it. Recall: hide one side, say the hidden
+       word, tap the row to check it (the row opens and the word is played); or the Quiz. Use: the lesson's "use" task.
+       "full" is the word as it is said, with its article (une maison): the list shows it, "fr" stays the bare word.
+       A group with "extra": true holds words beyond the lesson's own: listed and played, but never asked in the Quiz. ---- */
     Alpine.data("words", () => ({
-      ...common(), groups: L.groups || [], hideEn: false, hideFr: false, said: 0,
+      ...common(), groups: L.groups || [], hideEn: false, hideFr: false, said: 0, open: {}, use: L.use || null, shown: false,
+      get arts() { return this.groups.some((g) => g.words.some((w) => w.full)); },
+      name(w) { return w ? w.full || w.fr : ""; },
+      hide(side) { if (side === "fr") this.hideFr = !this.hideFr; else this.hideEn = !this.hideEn; this.open = {}; },
+      hint() {
+        if (this.hideFr && this.hideEn) return "Tap a row to hear the word and see both sides.";
+        if (this.hideFr) return L.recall || (this.arts ? "Look at the meaning and say the word aloud, with its article. Then tap the row to check." : "Look at the meaning and say the word aloud. Then tap the row to check.");
+        if (this.hideEn) return "Read the word and say what it means. Then tap the row to check.";
+        return "";
+      },
+      tapRow(w) { if (this.hideFr || this.hideEn) this.open[w.n] = true; this.hear(w); },
       hero: L.img ? media(ROOT + L.img) : "", alt: L.img_alt || "",   // an optional opening picture
       /* a word with its own file ("audio", in glossary_dir) plays that; the others are numbered clips */
       hear(w) { this.said = w.n; if (w.audio) { stop(); playWord(w.audio); } else this.say(w.n); },
@@ -327,7 +340,7 @@
       /* Quiz: a word is played; choose it among four. "listen_pick": "fr" shows the French spellings instead of the meanings. */
       quiz: false, q: null, asked: 0, total: 0, score: 0, picked: 0, todo: [], show: L.listen_pick === "fr" ? "fr" : "en",
       label(o) { return this.show === "fr" ? o.fr : (o.en || o.fr); },
-      pool() { const seen = {}; return this.groups.flatMap((g) => g.words).filter((w) => w.audio && !seen[this.label(w)] && (seen[this.label(w)] = 1)); },
+      pool() { const seen = {}; return this.groups.filter((g) => !g.extra).flatMap((g) => g.words).filter((w) => w.audio && !seen[this.label(w)] && (seen[this.label(w)] = 1)); },
       mix(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
       startQuiz() { this.quiz = true; this.todo = this.mix(this.pool()).slice(0, 10); this.total = this.todo.length; this.asked = 0; this.score = 0; this.nextQ(); },
       stopQuiz() { this.quiz = false; this.q = null; stop(); },

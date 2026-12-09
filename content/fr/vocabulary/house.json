@@ -6,17 +6,22 @@
  "topic": "House",
  "type": "words",
  "legacy": "fr/grammar/noun/house.html",
- "review": "Imported from the old house page. The old page had no recordings: the word clips are new ElevenLabs takes nobody has listened to yet. The level is a guess.",
+ "review": "Imported from the old house page. The old page had no recordings: the word clips are ElevenLabs takes, made again on 9 December 2026 with the article (\"une maison\"). The level is a guess. Added by Claude on 9 December 2026, to check: the articles (\"full\"), the second group (the 23 words of the extra pictures, copied from house_hotspots_more) and the Use task. One word a French speaker should look at: \"baril de pluie\" (Quebec; in France, un récupérateur d'eau de pluie). \"terrasse en pavé\" became \"terrasse en pavés\" on 9 December 2026: same sound, so the clip is unchanged.",
+ "intro": "19 words for a house and its garden, each with un or une. Learn them, test yourself, then use them to describe a home.",
+ "recall": "Look at the English and say the French word aloud, with un or une. Then tap the row to check.",
  "img": "img/house/yard.jpg",
  "img_alt": "A house with its garden",
  "glossary_dir": "lessons/noun/house/",
- "audio_ver": "2611171307",
+ "audio_ver": "2612090720",
  "groups": [
   {
-   "title": "",
+   "title": "Les mots de la leçon",
+   "sub": "The 19 words of this lesson.",
    "words": [
     {
      "fr": "maison",
+     "full": "une maison",
+     "say": "une maison",
      "g": "f",
      "ipa": "/mɛzɔ̃/",
      "en": "house",
@@ -24,6 +29,8 @@
     },
     {
      "fr": "toit",
+     "full": "un toit",
+     "say": "un toit",
      "g": "m",
      "ipa": "/twa/",
      "en": "roof",
@@ -31,6 +38,8 @@
     },
     {
      "fr": "mur",
+     "full": "un mur",
+     "say": "un mur",
      "g": "m",
      "ipa": "/myʀ/",
      "en": "wall",
@@ -38,6 +47,8 @@
     },
     {
      "fr": "fenêtre",
+     "full": "une fenêtre",
+     "say": "une fenêtre",
      "g": "f",
      "ipa": "/f(ə)nɛtʀ/",
      "en": "window",
@@ -45,6 +56,8 @@
     },
     {
      "fr": "porte",
+     "full": "une porte",
+     "say": "une porte",
      "g": "f",
      "ipa": "/pɔʀt/",
      "en": "door",
@@ -52,20 +65,24 @@
     },
     {
      "fr": "marches",
+     "full": "des marches",
+     "say": "des marches",
      "g": "f pl",
      "ipa": "/maʀʃ/",
      "en": "steps",
      "audio": "marches.mp3"
     },
     {
-     "fr": "Les marches du perron",
-     "g": "m",
+     "fr": "les marches du perron",
+     "g": "f pl",
      "ipa": "/le.maʀʃ.dy.peʀɔ̃/",
      "en": "the front steps (perron = platform or flight of steps at the top of an outdoor staircase)",
      "audio": "les_marches_du_perron.mp3"
     },
     {
      "fr": "garage",
+     "full": "un garage",
+     "say": "un garage",
      "g": "m",
      "ipa": "/ɡaʀaʒ/",
      "en": "garage",
@@ -73,6 +90,8 @@
     },
     {
      "fr": "piscine",
+     "full": "une piscine",
+     "say": "une piscine",
      "g": "f",
      "ipa": "/pisin/",
      "en": "swimming pool",
@@ -80,6 +99,8 @@
     },
     {
      "fr": "gloriette",
+     "full": "une gloriette",
+     "say": "une gloriette",
      "g": "f",
      "ipa": "/ɡlɔʀjɛt/",
      "en": "gazebo",
@@ -87,6 +108,8 @@
     },
     {
      "fr": "serre",
+     "full": "une serre",
+     "say": "une serre",
      "g": "f",
      "ipa": "/sɛʀ/",
      "en": "greenhouse",
@@ -94,6 +117,8 @@
     },
     {
      "fr": "pelouse",
+     "full": "une pelouse",
+     "say": "une pelouse",
      "g": "f",
      "ipa": "/pəluz/",
      "en": "lawn",
@@ -101,6 +126,8 @@
     },
     {
      "fr": "pot de fleurs",
+     "full": "un pot de fleurs",
+     "say": "un pot de fleurs",
      "g": "m",
      "ipa": "/po.də.flœʀ/",
      "en": "flower pot",
@@ -108,6 +135,8 @@
     },
     {
      "fr": "parterre",
+     "full": "un parterre",
+     "say": "un parterre",
      "g": "m",
      "ipa": "/paʀtɛʀ/",
      "en": "flower bed",
@@ -115,6 +144,8 @@
     },
     {
      "fr": "treillis",
+     "full": "un treillis",
+     "say": "un treillis",
      "g": "m",
      "ipa": "/tʀɛji/",
      "en": "trellis",
@@ -122,6 +153,8 @@
     },
     {
      "fr": "topiaire",
+     "full": "une topiaire",
+     "say": "une topiaire",
      "g": "f",
      "ipa": "/tɔpjɛʀ/",
      "en": "topiary",
@@ -129,6 +162,8 @@
     },
     {
      "fr": "clôture",
+     "full": "une clôture",
+     "say": "une clôture",
      "g": "f",
      "ipa": "/klotyʀ/",
      "en": "fence",
@@ -136,6 +171,8 @@
     },
     {
      "fr": "poteau",
+     "full": "un poteau",
+     "say": "un poteau",
      "g": "m",
      "ipa": "/pɔto/",
      "en": "fence post",
@@ -143,17 +180,249 @@
     },
     {
      "fr": "portail",
+     "full": "un portail",
+     "say": "un portail",
      "g": "m",
      "ipa": "/pɔʀtaj/",
      "en": "gate",
      "audio": "portail.mp3"
     }
    ]
+  },
+  {
+   "title": "Pour aller plus loin",
+   "sub": "23 more house and garden words, from the extra pictures. They are not part of the lesson: the Quiz leaves them out.",
+   "extra": true,
+   "notes": [
+    "La haie : this h is an h aspiré. It is silent, but it blocks the l': la haie, une haie, never l'haie."
+   ],
+   "words": [
+    {
+     "fr": "chemin",
+     "full": "un chemin",
+     "say": "un chemin",
+     "g": "m",
+     "ipa": "/ʃ(ə)mɛ̃/",
+     "en": "walkway",
+     "audio": "chemin.mp3"
+    },
+    {
+     "fr": "allée",
+     "full": "une allée",
+     "say": "une allée",
+     "g": "f",
+     "ipa": "/ale/",
+     "en": "driveway",
+     "audio": "allee.mp3"
+    },
+    {
+     "fr": "boîte aux lettres",
+     "full": "une boîte aux lettres",
+     "say": "une boîte aux lettres",
+     "g": "f",
+     "ipa": "/bwatolɛtʀ/",
+     "en": "mailbox",
+     "audio": "boite_aux_lettres.mp3"
+    },
+    {
+     "fr": "porche",
+     "full": "un porche",
+     "say": "un porche",
+     "g": "m",
+     "ipa": "/pɔʀʃ/",
+     "en": "porch",
+     "audio": "porche.mp3"
+    },
+    {
+     "fr": "balcon",
+     "full": "un balcon",
+     "say": "un balcon",
+     "g": "m",
+     "ipa": "/balkɔ̃/",
+     "en": "balcony",
+     "audio": "balcon.mp3"
+    },
+    {
+     "fr": "porte d'entrée",
+     "full": "une porte d'entrée",
+     "say": "une porte d'entrée",
+     "g": "f",
+     "ipa": "/pɔʀt.dɑ̃tʀe/",
+     "en": "front door",
+     "audio": "porte_d_entree.mp3"
+    },
+    {
+     "fr": "volet",
+     "full": "un volet",
+     "say": "un volet",
+     "g": "m",
+     "ipa": "/vɔlɛ/",
+     "en": "shutter",
+     "audio": "volet.mp3"
+    },
+    {
+     "fr": "gouttière",
+     "full": "une gouttière",
+     "say": "une gouttière",
+     "g": "f",
+     "ipa": "/ɡutjɛʀ/",
+     "en": "gutter",
+     "audio": "gouttiere.mp3"
+    },
+    {
+     "fr": "descente pluviale",
+     "full": "une descente pluviale",
+     "say": "une descente pluviale",
+     "g": "f",
+     "ipa": "/desɑ̃t.plyvjal/",
+     "en": "downspout (or just la descente)",
+     "audio": "descente_pluviale.mp3"
+    },
+    {
+     "fr": "cheminée",
+     "full": "une cheminée",
+     "say": "une cheminée",
+     "g": "f",
+     "ipa": "/ʃ(ə)mine/",
+     "en": "chimney",
+     "audio": "cheminee.mp3"
+    },
+    {
+     "fr": "arbuste",
+     "full": "un arbuste",
+     "say": "un arbuste",
+     "g": "m",
+     "ipa": "/aʀbyst/",
+     "en": "shrub",
+     "audio": "arbuste.mp3"
+    },
+    {
+     "fr": "baril de pluie",
+     "full": "un baril de pluie",
+     "say": "un baril de pluie",
+     "g": "m",
+     "ipa": "/baʀi(l).də.plɥi/",
+     "en": "rain barrel",
+     "audio": "baril_de_pluie.mp3"
+    },
+    {
+     "fr": "terrasse en bois",
+     "full": "une terrasse en bois",
+     "say": "une terrasse en bois",
+     "g": "f",
+     "ipa": "/teʀas.ɑ̃.bwɑ/",
+     "en": "deck",
+     "audio": "terrasse_en_bois.mp3"
+    },
+    {
+     "fr": "terrasse en pavés",
+     "full": "une terrasse en pavés",
+     "say": "une terrasse en pavés",
+     "g": "f",
+     "ipa": "/teʀas.ɑ̃.pave/",
+     "en": "paver patio",
+     "audio": "terrasse_en_pave.mp3"
+    },
+    {
+     "fr": "tuyau d'arrosage",
+     "full": "un tuyau d'arrosage",
+     "say": "un tuyau d'arrosage",
+     "g": "m",
+     "ipa": "/tɥijo.daʀozaʒ/",
+     "en": "hose",
+     "audio": "tuyau_d_arrosage.mp3"
+    },
+    {
+     "fr": "pistolet d'arrosage",
+     "full": "un pistolet d'arrosage",
+     "say": "un pistolet d'arrosage",
+     "g": "m",
+     "ipa": "/pistɔlɛ.daʀozaʒ/",
+     "en": "nozzle",
+     "audio": "pistolet_d_arrosage.mp3"
+    },
+    {
+     "fr": "robinet",
+     "full": "un robinet",
+     "say": "un robinet",
+     "g": "m",
+     "ipa": "/ʀɔbinɛ/",
+     "en": "spigot",
+     "audio": "robinet.mp3"
+    },
+    {
+     "fr": "vignoble",
+     "full": "un vignoble",
+     "say": "un vignoble",
+     "g": "m",
+     "ipa": "/viɲɔbl/",
+     "en": "vineyard",
+     "audio": "vignoble.mp3"
+    },
+    {
+     "fr": "arbre",
+     "full": "un arbre",
+     "say": "un arbre",
+     "g": "m",
+     "ipa": "/aʀbʀ/",
+     "en": "tree",
+     "audio": "arbre.mp3"
+    },
+    {
+     "fr": "mauvaise herbe",
+     "full": "une mauvaise herbe",
+     "say": "une mauvaise herbe",
+     "g": "f",
+     "ipa": "/movεz.εrb/",
+     "en": "weed",
+     "audio": "mauvaise_herbe.mp3"
+    },
+    {
+     "fr": "porte de derrière",
+     "full": "une porte de derrière",
+     "say": "une porte de derrière",
+     "g": "f",
+     "ipa": "/pɔʀt.də.dɛʀjɛʀ/",
+     "en": "back door",
+     "audio": "porte_de_derriere.mp3"
+    },
+    {
+     "fr": "haie",
+     "full": "une haie",
+     "say": "une haie",
+     "g": "f",
+     "ipa": "/ɛ/",
+     "en": "hedge",
+     "audio": "haie.mp3"
+    },
+    {
+     "fr": "arbres palissés",
+     "full": "des arbres palissés",
+     "say": "des arbres palissés",
+     "g": "m pl",
+     "ipa": "/aʀbʀ.palise/",
+     "en": "pleached trees",
+     "audio": "arbres_palisses.mp3"
+    }
+   ]
   }
  ],
+ "use": {
+  "button": "Describe a home",
+  "title": "Décrivez une maison",
+  "task": "Décrivez votre maison, ou une maison imaginaire. Dites trois choses qu'il y a, et une chose qu'il n'y a pas.",
+  "task_en": "Describe your home, or one you imagine: three things it has, and one it doesn't.",
+  "starters": [
+   "Chez moi, il y a…",
+   "Il n'y a pas de…"
+  ],
+  "tip": "After il n'y a pas, un and une become de: il y a une piscine, il n'y a pas de piscine (d' before a vowel: pas d'arbre).",
+  "example": "Chez moi, il y a un garage, une pelouse et une clôture. Il n'y a pas de piscine.",
+  "example_en": "At my place, there is a garage, a lawn and a fence. There is no swimming pool."
+ },
  "notes": [
-  "Remember: Use \"le\" for masculine nouns and \"la\" for feminine nouns.",
-  "Use \"l'\" before nouns starting with a vowel or silent 'h' (e.g., l'océan, l'île).",
-  "The (m) and (f) subscripts indicate masculine and feminine nouns."
+  "Each word is listed with un (masculine) or une (feminine), so the article shows the gender; des is the plural. The m and f tags say the same thing.",
+  "For \"the\", use le for masculine and la for feminine nouns, and l' before a vowel or a silent h: le toit, la porte, l'arbre, l'allée.",
+  "Learn each word with its article: after l' the gender no longer shows, which is why this list uses un and une."
  ]
 }
