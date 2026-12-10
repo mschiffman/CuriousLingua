@@ -191,3 +191,22 @@ Kitchen. Emi holding the fridge door open: one lonely bottle of beer on the shel
 **4. Ikura** (How much) (4.jpg)
 
 Hallway. Riku in shiny new shoes, hands behind his back; Emi holding a long receipt up to the light and counting the zeros with her finger.
+
+## P11: ni or de
+Folder: img\grammar\jap\p011_ni_de\
+
+**1. Toshokan** (The library) (1.jpg)
+
+Front hall. Riku at the door with a book bag over his shoulder and a small pillow sticking out of it; Emi watching him go, eyebrows raised, a cup of tea in her hand.
+
+**2. Sofa** (The sofa) (2.jpg)
+
+Living room, Sunday. Riku stretched out on the sofa with the remote, a bowl and chopsticks balanced on his chest; Emi in the kitchen doorway beside a tall pile of dirty dishes.
+
+**3. Sushi-ya** (The sushi bar) (3.jpg)
+
+Sushi bar counter. Emi holding her chopsticks correctly; Riku with a piece of sushi in his fingers, his other hand pulling a drinking straw out of his bag; a bowl of miso soup in front of him.
+
+**4. Shichi-ji** (Seven o'clock) (4.jpg)
+
+Bedroom, evening. Emi setting an alarm clock to 7:00 and pointing at a train ticket; Riku already under the duvet, one hand out, giving a thumbs up.

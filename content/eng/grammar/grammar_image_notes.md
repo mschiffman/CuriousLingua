@@ -607,3 +607,22 @@ Hallway. Lucas on his knees looking under the sofa cushions, his bag emptied on 
 **4. The Bus** (4.jpg)
 
 Split picture. Left: Emma at home with her phone, a wall clock showing nine o'clock. Right: Lucas alone on an empty bus, hair flattened on one side from sleeping against the window, phone at his ear; through the window, open countryside and a sign 'Last stop'.
+
+## G33: make or do?
+Folder: img\grammar\eng\g033_make_or_do\
+
+**1. The Mistake** (1.jpg)
+
+Kitchen. A shopping bag on the table with nine identical jars of mustard lined up in front of it; Emma holding one jar up between two fingers, eyebrows raised; Lucas beside her with his hands open, innocent. Through the doorway, a shopping list lying forgotten on the hall table.
+
+**2. The Dinner** (2.jpg)
+
+Kitchen in chaos: every pan out, flour on the floor, a tower of dirty dishes in the sink, a cupboard door hanging open. Lucas in an apron, proudly holding a plate with two slices of toast; Emma in the doorway, looking past the toast at the sink.
+
+**3. The Decision** (3.jpg)
+
+Living room, Saturday morning. Lucas stretched out on the sofa with a notebook on his chest and a pencil behind his ear, the page blank; Emma standing with a full laundry basket on her hip; a vacuum cleaner waiting, unplugged, beside the sofa.
+
+**4. The Favour** (4.jpg)
+
+Hallway. Lucas holding his phone out to Emma at arm's length, one hand over the microphone, pleading; on the screen, the word 'Mum' and a call timer showing 47:12. Emma walking past him without stopping, a mop in one hand and a bucket in the other.

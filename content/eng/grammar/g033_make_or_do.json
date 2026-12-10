@@ -1,0 +1,884 @@
+{
+  "code": "G33",
+  "video": "https://youtube.com/shorts/y5-tXPObSrY",
+  "title": "make or do?",
+  "subtitle": "make or do: do for work, tasks and activities (do the shopping, do your homework), make for something new (make a cake, make a list), and the fixed phrases (make a mistake, do your best)",
+  "seo_title": "Make vs. Do: Why You Make a Mistake but Do Your Homework",
+  "tr": {
+    "es": {
+      "title": "Make o do: ¿cuál se usa?"
+    },
+    "hi": {
+      "title": "Make या Do: कब कौन-सा?"
+    },
+    "vi": {
+      "title": "Make hay do: dùng khi nào?"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 33,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Not planned from a book.",
+  "intro": "Lucas does the shopping and makes a small mistake, nine times. He makes dinner, a lot of noise and a terrible mess, and cannot do everything. He makes a decision about the housework, the same one as last Saturday. Then he asks Emma to do him a favour. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g033_make_or_do/",
+  "aud_ext": "mp3?v=2612100438",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "make or do",
+    "make vs do",
+    "do or make",
+    "make and do",
+    "collocations",
+    "make a mistake",
+    "do homework"
+  ],
+  "related": [
+    "eng/speaking/e024_house_chores",
+    "eng/speaking/e023_cooking_together"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "make လား၊ do လား − အလုပ်၊ တာဝန်၊ လုပ်ဆောင်မှုအတွက် do (do the shopping, do your homework)၊ အရာသစ်တစ်ခု ပေါ်လာလျှင် make (make a cake, make a list)၊ ပုံသေသုံးစွဲပုံများ (make a mistake, do your best)",
+      "en": "make or do: do for work, tasks and activities (do the shopping, do your homework), make for something new (make a cake, make a list), and the fixed phrases (make a mistake, do your best)",
+      "es": "make o do: do para trabajo, tareas y actividades (do the shopping, do your homework), make para algo nuevo (make a cake, make a list), y las frases fijas (make a mistake, do your best)",
+      "hi": "make या do: काम, ज़िम्मेदारी और गतिविधि के लिए do (do the shopping, do your homework), किसी नई चीज़ के लिए make (make a cake, make a list), और तय वाक्यांश (make a mistake, do your best)",
+      "vi": "make hay do: do cho công việc, nhiệm vụ và hoạt động (do the shopping, do your homework), make cho một thứ mới (make a cake, make a list), và các cụm cố định (make a mistake, do your best)"
+    },
+    "scenes": [
+      {
+        "title": "The Mistake",
+        "image_note": "Kitchen. A shopping bag on the table with nine identical jars of mustard lined up in front of it; Emma holding one jar up between two fingers, eyebrows raised; Lucas beside her with his hands open, innocent. Through the doorway, a shopping list lying forgotten on the hall table.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas, did you [[do]] the shopping?",
+            "tr": {
+              "my": "လူးကပ်စ်၊ ဈေးဝယ်ပြီးပြီလား။",
+              "es": "Lucas, ¿hiciste las compras?",
+              "hi": "लुकास, क्या तुमने ख़रीदारी कर ली?",
+              "vi": "Lucas, anh đi chợ chưa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I did. I even [[made]] a list.",
+            "tr": {
+              "my": "ဝယ်ပြီးပြီ။ စာရင်းတောင် လုပ်ခဲ့သေးတယ်။",
+              "es": "Sí. Hasta hice una lista.",
+              "hi": "हाँ, कर ली। मैंने तो सूची भी बनाई थी।",
+              "vi": "Rồi. Anh còn viết danh sách nữa đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There are nine jars of mustard in this bag.",
+            "tr": {
+              "my": "ဒီအိတ်ထဲမှာ မုန်ညင်းဆော့စ် ကိုးပုလင်း ပါနေတယ်။",
+              "es": "Hay nueve frascos de mostaza en esta bolsa.",
+              "hi": "इस थैले में मस्टर्ड के नौ जार हैं।",
+              "vi": "Trong túi này có chín hũ mù tạt."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then I [[made]] a small mistake.",
+            "tr": {
+              "my": "ဒါဆို ကျွန်တော် နည်းနည်း မှားသွားတာပေါ့။",
+              "es": "Entonces cometí un pequeño error.",
+              "hi": "तो मुझसे एक छोटी-सी ग़लती हो गई।",
+              "vi": "Vậy là anh nhầm chút xíu."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Nine mistakes. And what did you [[do]] with the list?",
+            "tr": {
+              "my": "အမှား ကိုးခု။ စာရင်းကိုကော ဘာလုပ်လိုက်လဲ။",
+              "es": "Nueve errores. ¿Y qué hiciste con la lista?",
+              "hi": "नौ ग़लतियाँ। और सूची का क्या किया?",
+              "vi": "Chín lần nhầm. Còn danh sách anh làm gì rồi?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[made]] it at home. I left it at home too.",
+            "tr": {
+              "my": "အိမ်မှာ ရေးခဲ့တာ။ အိမ်မှာပဲ ကျန်ခဲ့တယ်။",
+              "es": "La hice en casa. También la dejé en casa.",
+              "hi": "घर पर बनाई थी। घर पर ही छोड़ भी आया।",
+              "vi": "Anh viết ở nhà. Rồi cũng để quên ở nhà luôn."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Dinner",
+        "image_note": "Kitchen in chaos: every pan out, flour on the floor, a tower of dirty dishes in the sink, a cupboard door hanging open. Lucas in an apron, proudly holding a plate with two slices of toast; Emma in the doorway, looking past the toast at the sink.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Don't come in. I'm [[making]] dinner.",
+            "tr": {
+              "my": "မဝင်လာနဲ့ဦး။ ညစာ ချက်နေတယ်။",
+              "es": "No entres. Estoy haciendo la cena.",
+              "hi": "अंदर मत आना। मैं खाना बना रहा हूँ।",
+              "vi": "Đừng vô. Anh đang nấu bữa tối."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You're [[making]] a lot of noise.",
+            "tr": {
+              "my": "အသံတွေ တော်တော်ဆူနေတယ်။",
+              "es": "Estás haciendo mucho ruido.",
+              "hi": "तुम बहुत शोर मचा रहे हो।",
+              "vi": "Anh làm ồn quá trời."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'm [[doing]] my best.",
+            "tr": {
+              "my": "ကျွန်တော် အတတ်နိုင်ဆုံး လုပ်နေတာပါ။",
+              "es": "Hago lo mejor que puedo.",
+              "hi": "मैं पूरी कोशिश कर रहा हूँ।",
+              "vi": "Anh đang cố hết sức mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And you've [[made]] a terrible mess. Who's going to [[do]] the washing-up?",
+            "tr": {
+              "my": "တစ်ခန်းလုံးလည်း ရှုပ်ပွနေပြီ။ ပန်းကန်တွေ ဘယ်သူ ဆေးမှာလဲ။",
+              "es": "Y dejaste un desastre terrible. ¿Quién va a lavar los platos?",
+              "hi": "और तुमने सब कुछ बुरी तरह फैला दिया है। बर्तन कौन धोएगा?",
+              "vi": "Mà anh bày bừa kinh khủng luôn. Ai rửa chén đây?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I [[made]] dinner. I can't [[do]] everything.",
+            "tr": {
+              "my": "ညစာက ကျွန်တော် ချက်တာလေ။ အကုန်လုံးတော့ မလုပ်နိုင်ဘူး။",
+              "es": "Yo hice la cena. No puedo hacer todo.",
+              "hi": "खाना मैंने बनाया। सब कुछ मैं ही तो नहीं कर सकता।",
+              "vi": "Anh nấu bữa tối rồi. Anh đâu thể làm hết mọi thứ."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[made]] toast, Lucas.",
+            "tr": {
+              "my": "ပေါင်မုန့်မီးကင်တာလေးပဲလေ၊ လူးကပ်စ်။",
+              "es": "Hiciste pan tostado, Lucas.",
+              "hi": "तुमने टोस्ट बनाया है, लुकास।",
+              "vi": "Anh nướng bánh mì thôi mà, Lucas."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Decision",
+        "image_note": "Living room, Saturday morning. Lucas stretched out on the sofa with a notebook on his chest and a pencil behind his ear, the page blank; Emma standing with a full laundry basket on her hip; a vacuum cleaner waiting, unplugged, beside the sofa.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "What are you [[doing]]?",
+            "tr": {
+              "my": "ဘာလုပ်နေတာလဲ။",
+              "es": "¿Qué estás haciendo?",
+              "hi": "क्या कर रहे हो?",
+              "vi": "Anh đang làm gì đó?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Nothing. I'm [[making]] plans for today.",
+            "tr": {
+              "my": "ဘာမှ မလုပ်ပါဘူး။ ဒီနေ့အတွက် အစီအစဉ် ဆွဲနေတာ။",
+              "es": "Nada. Estoy haciendo planes para hoy.",
+              "hi": "कुछ नहीं। आज की योजना बना रहा हूँ।",
+              "vi": "Đâu có gì. Anh đang lên kế hoạch cho hôm nay."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good. I've [[made]] the bed and [[done]] the washing. Your turn.",
+            "tr": {
+              "my": "ကောင်းတယ်။ ကျွန်မက အိပ်ရာသိမ်းပြီးပြီ၊ အဝတ်လည်း လျှော်ပြီးပြီ။ ရှင့်အလှည့်။",
+              "es": "Qué bien. Yo ya tendí la cama y lavé la ropa. Te toca.",
+              "hi": "बढ़िया। मैंने बिस्तर ठीक कर दिया और कपड़े भी धो दिए। अब तुम्हारी बारी।",
+              "vi": "Tốt. Em dọn giường rồi, giặt đồ rồi. Tới lượt anh."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I've [[made]] a decision. I'll [[do]] the housework tomorrow.",
+            "tr": {
+              "my": "ကျွန်တော် ဆုံးဖြတ်ပြီးပြီ။ အိမ်အလုပ်တွေ မနက်ဖြန်မှ လုပ်မယ်။",
+              "es": "Tomé una decisión. Mañana hago el quehacer.",
+              "hi": "मैंने एक फ़ैसला कर लिया है। घर का काम कल करूँगा।",
+              "vi": "Anh quyết định rồi. Mai anh làm việc nhà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You [[made]] the same decision last Saturday.",
+            "tr": {
+              "my": "ပြီးခဲ့တဲ့ စနေနေ့ကလည်း ဒီလိုပဲ ဆုံးဖြတ်ခဲ့တာပဲ။",
+              "es": "Tomaste la misma decisión el sábado pasado.",
+              "hi": "पिछले शनिवार को भी तुमने यही फ़ैसला किया था।",
+              "vi": "Thứ Bảy tuần rồi anh cũng quyết định y vậy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I know. It was a good decision.",
+            "tr": {
+              "my": "သိတယ်။ ဆုံးဖြတ်ချက်ကောင်း တစ်ခုပဲလေ။",
+              "es": "Ya sé. Fue una buena decisión.",
+              "hi": "पता है। फ़ैसला अच्छा था।",
+              "vi": "Anh biết. Quyết định đó hay mà."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Favour",
+        "image_note": "Hallway. Lucas holding his phone out to Emma at arm's length, one hand over the microphone, pleading; on the screen, the word 'Mum' and a call timer showing 47:12. Emma walking past him without stopping, a mop in one hand and a bucket in the other.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Emma, can you [[do]] me a favour?",
+            "tr": {
+              "my": "အမ်မာ၊ တစ်ခုလောက် ကူညီပေးပါလား။",
+              "es": "Emma, ¿me haces un favor?",
+              "hi": "एमा, मेरा एक काम कर दोगी?",
+              "vi": "Emma, em giúp anh một chuyện được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "That depends. What have you [[done]]?",
+            "tr": {
+              "my": "အခြေအနေပေါ် မူတည်တယ်။ ဘာတွေ လုပ်ထားပြန်ပြီလဲ။",
+              "es": "Depende. ¿Qué hiciste?",
+              "hi": "देखते हैं। तुमने क्या किया है?",
+              "vi": "Còn tùy. Anh làm gì rồi?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Nothing! I [[made]] a promise to my mother. A phone call every Sunday.",
+            "tr": {
+              "my": "ဘာမှ မလုပ်ပါဘူး။ အမေ့ကို ကတိပေးထားတာ။ တနင်္ဂနွေနေ့တိုင်း ဖုန်းဆက်မယ်လို့။",
+              "es": "¡Nada! Le hice una promesa a mi mamá. Una llamada cada domingo.",
+              "hi": "कुछ नहीं! मैंने माँ से एक वादा किया था। हर इतवार एक फ़ोन।",
+              "vi": "Đâu có gì! Anh hứa với má rồi. Chủ nhật nào cũng gọi điện."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "So [[make]] the phone call.",
+            "tr": {
+              "my": "ဒါဆို ဖုန်းဆက်လိုက်လေ။",
+              "es": "Pues haz la llamada.",
+              "hi": "तो फ़ोन कर लो।",
+              "vi": "Vậy thì anh gọi đi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I did. Now she wants to talk to you.",
+            "tr": {
+              "my": "ဆက်ပြီးပြီ။ အခု အမေက မင်းနဲ့ စကားပြောချင်တယ်တဲ့။",
+              "es": "Ya la hice. Ahora quiere hablar contigo.",
+              "hi": "कर लिया। अब वे तुमसे बात करना चाहती हैं।",
+              "vi": "Anh gọi rồi. Giờ má muốn nói chuyện với em."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tell her I'm busy. I'm [[doing]] your housework.",
+            "tr": {
+              "my": "မအားဘူးလို့ ပြောလိုက်။ ရှင့် အိမ်အလုပ်တွေ လုပ်ပေးနေရတယ်လို့။",
+              "es": "Dile que estoy ocupada. Estoy haciendo tu quehacer.",
+              "hi": "कह दो मैं व्यस्त हूँ। तुम्हारे हिस्से का घर का काम कर रही हूँ।",
+              "vi": "Nói với má là em bận. Em đang làm việc nhà giùm anh."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − do the shopping၊ သို့သော် make a list, make a mistake။ လုပ်ဆောင်မှုတစ်ခုအတွက် ဘယ်ကြိယာ၊ အသစ်ပေါ်လာတဲ့ အရာအတွက် ဘယ်ကြိယာလဲ။",
+          "en": "Scene 1: do the shopping, but make a list and make a mistake. Which verb goes with an activity, and which with something new?",
+          "es": "Escena 1: do the shopping, pero make a list y make a mistake. ¿Qué verbo va con una actividad y cuál con algo nuevo?",
+          "hi": "दृश्य 1: do the shopping, लेकिन make a list और make a mistake. किसी काम के साथ कौन-सी क्रिया, और किसी नई चीज़ के साथ कौन-सी?",
+          "vi": "Cảnh 1: do the shopping, nhưng make a list và make a mistake. Động từ nào đi với một hoạt động, động từ nào đi với một thứ mới?"
+        },
+        "a": {
+          "my": "ဈေးဝယ်တာက လုပ်ဆောင်မှု − [[do]]။ စာရင်းက အရင်က မရှိခဲ့တဲ့ အရာသစ် − [[make]]။ အမှားလည်း \"ထွက်လာတဲ့\" အရာပဲ − [[make]] a mistake။",
+          "en": "Shopping is an activity: [[do]]. A list is something new that was not there before: [[make]]. A mistake is \"produced\" too: [[make]] a mistake.",
+          "es": "Ir de compras es una actividad: [[do]]. Una lista es algo nuevo que antes no existía: [[make]]. Un error también se \"produce\": [[make]] a mistake.",
+          "hi": "ख़रीदारी एक काम है: [[do]]। सूची एक नई चीज़ है जो पहले नहीं थी: [[make]]। ग़लती भी \"बनती\" है: [[make]] a mistake।",
+          "vi": "Đi chợ là một hoạt động: [[do]]. Danh sách là một thứ mới, trước đó chưa có: [[make]]. Lỗi cũng là thứ được \"tạo ra\": [[make]] a mistake."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − making dinner, making a noise, made a mess။ ပြီးတော့ do the washing-up, do everything။ ဘာကွာသလဲ။",
+          "en": "Scene 2: making dinner, making a noise, made a mess. Then: do the washing-up, do everything. What is the difference?",
+          "es": "Escena 2: making dinner, making a noise, made a mess. Luego: do the washing-up, do everything. ¿Cuál es la diferencia?",
+          "hi": "दृश्य 2: making dinner, making a noise, made a mess. फिर: do the washing-up, do everything. फ़र्क़ क्या है?",
+          "vi": "Cảnh 2: making dinner, making a noise, made a mess. Rồi: do the washing-up, do everything. Khác nhau chỗ nào?"
+        },
+        "a": {
+          "my": "ညစာ၊ ဆူသံ၊ ရှုပ်ပွမှု − [[make]] ပြီးရင် အရင်က မရှိတဲ့ အရာတစ်ခု ပေါ်လာတယ် (လိုချင်သည်ဖြစ်စေ၊ မလိုချင်သည်ဖြစ်စေ)။ ပန်းကန်ဆေးတာက တာဝန်တစ်ခု၊ အသစ် ဘာမှ မပေါ်လာဘူး − [[do]]။ everything နဲ့လည်း [[do]]။",
+          "en": "Dinner, a noise, a mess: after [[make]], something is there that was not there before, wanted or not. The washing-up is a task, and at the end nothing new is there: [[do]]. With everything: [[do]].",
+          "es": "La cena, el ruido, el desorden: después de [[make]] hay algo que antes no estaba, se quiera o no. Lavar los platos es una tarea y al final no hay nada nuevo: [[do]]. Con everything: [[do]].",
+          "hi": "खाना, शोर, गंदगी: [[make]] के बाद कुछ ऐसा मौजूद है जो पहले नहीं था, चाहे अच्छा हो या बुरा। बर्तन धोना एक काम है, अंत में कुछ नया नहीं बनता: [[do]]। everything के साथ भी [[do]]।",
+          "vi": "Bữa tối, tiếng ồn, đống bừa bộn: sau [[make]] có một thứ trước đó chưa có, dù muốn hay không. Rửa chén là một việc phải làm, xong rồi không có gì mới: [[do]]. Với everything cũng dùng [[do]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − What are you doing? Nothing. ပြီးတော့ making plans, made a decision။ ဘာကြောင့် တစ်နေရာမှာ do၊ တစ်နေရာမှာ make လဲ။",
+          "en": "Scene 3: What are you doing? Nothing. And then: making plans, made a decision. Why do here and make there?",
+          "es": "Escena 3: What are you doing? Nothing. Y después: making plans, made a decision. ¿Por qué do aquí y make allá?",
+          "hi": "दृश्य 3: What are you doing? Nothing. और फिर: making plans, made a decision. यहाँ do और वहाँ make क्यों?",
+          "vi": "Cảnh 3: What are you doing? Nothing. Rồi: making plans, made a decision. Tại sao chỗ này do, chỗ kia make?"
+        },
+        "a": {
+          "my": "လုပ်ဆောင်မှုကို နာမည်မတပ်ဘဲ ပြောရင် (what, nothing, something, anything) [[do]] သုံးတယ်။ အစီအစဉ်နဲ့ ဆုံးဖြတ်ချက်က ခေါင်းထဲက ထွက်လာတာ − [[make]]။ [[make]] the bed ကတော့ ပုံသေသုံးစွဲပုံ။",
+          "en": "When the activity has no name (what, nothing, something, anything), use [[do]]. Plans and decisions come out of your head: you [[make]] them. And the bed? [[make]] the bed is a fixed phrase.",
+          "es": "Cuando la actividad no tiene nombre (what, nothing, something, anything), se usa [[do]]. Los planes y las decisiones salen de tu cabeza: van con [[make]]. ¿Y la cama? [[make]] the bed es una frase fija.",
+          "hi": "जब काम का नाम नहीं लिया जाता (what, nothing, something, anything), तब [[do]]। योजना और फ़ैसला दिमाग़ से निकलते हैं: इनके साथ [[make]]। और बिस्तर? [[make]] the bed एक तय वाक्यांश है।",
+          "vi": "Khi không gọi tên hoạt động (what, nothing, something, anything) thì dùng [[do]]. Kế hoạch và quyết định là thứ từ trong đầu mình ra: dùng [[make]]. Còn cái giường? [[make]] the bed là cụm cố định."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − do me a favour, make a promise, make the phone call။ ဘယ်ဟာတွေကို အလွတ်မှတ်ရမလဲ။",
+          "en": "Scene 4: do me a favour, make a promise, make the phone call. Which of these do you just have to learn?",
+          "es": "Escena 4: do me a favour, make a promise, make the phone call. ¿Cuáles hay que aprenderse de memoria?",
+          "hi": "दृश्य 4: do me a favour, make a promise, make the phone call. इनमें से किन्हें बस याद करना पड़ता है?",
+          "vi": "Cảnh 4: do me a favour, make a promise, make the phone call. Cụm nào phải học thuộc?"
+        },
+        "a": {
+          "my": "သုံးခုစလုံး ပုံသေသုံးစွဲပုံတွေပါ။ ပါးစပ်က ပြောတဲ့အရာတွေက များသောအားဖြင့် [[make]] − a promise, a phone call, an excuse။ favour ကတော့ မှတ်ထားရမယ့် ခြွင်းချက် − [[do]] someone a favour။",
+          "en": "All three are fixed phrases. Things you say usually take [[make]]: a promise, a phone call, an excuse. A favour is the exception to remember: [[do]] someone a favour.",
+          "es": "Las tres son frases fijas. Lo que se dice suele ir con [[make]]: a promise, a phone call, an excuse. El favor es la excepción que hay que recordar: [[do]] someone a favour.",
+          "hi": "तीनों तय वाक्यांश हैं। जो बातें कही जाती हैं, उनके साथ अक्सर [[make]] आता है: a promise, a phone call, an excuse। favour याद रखने वाला अपवाद है: [[do]] someone a favour।",
+          "vi": "Cả ba đều là cụm cố định. Những gì mình nói ra thường đi với [[make]]: a promise, a phone call, an excuse. Favour là ngoại lệ cần nhớ: [[do]] someone a favour."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "မြန်မာလို နှစ်ခုစလုံးကို \"လုပ်\" လို့ ပြောနိုင်ပေမယ့် အင်္ဂလိပ်လိုတော့ ကြိယာနှစ်လုံး ရှိတယ်။ အရိပ်အမြွက်တစ်ခု − အလုပ်၊ တာဝန်အတွက် များသောအားဖြင့် [[do]]၊ ဖန်တီးလိုက်တဲ့ အရာအတွက် [[make]]။ ဒါပေမဲ့ အရိပ်အမြွက်သာ ဖြစ်တယ် − အမ်မာက I've [[made]] the bed and [[done]] the washing လို့ ပြောတယ်။ နှစ်ခုစလုံး အိမ်အလုပ်ပဲ၊ အိပ်ရာကလည်း ရှိပြီးသား။ ဒါကြောင့် ကြိယာနဲ့ နာမ်ကို တွဲပြီး မှတ်ပါ။",
+          "[[do]] + အလုပ်၊ တာဝန်၊ လုပ်ဆောင်မှု − [[do]] the shopping, [[do]] the housework, [[do]] the washing-up, [[do]] your homework, [[do]] a job, [[do]] exercise။",
+          "အမေရိကန်အင်္ဂလိပ်စာတွင် [[do]] the dishes (= the washing-up)၊ [[do]] the laundry (= the washing) ဟု သုံးသည်။",
+          "လုပ်ဆောင်မှုကို နာမည်မတပ်ဘဲ ပြောလျှင် [[do]] − What are you [[doing]]? [[do]] something, [[do]] nothing, [[do]] anything, [[do]] everything။",
+          "[[make]] + ဖန်တီးလိုက်တဲ့အရာ − [[make]] a cake, [[make]] tea, [[make]] dinner, [[make]] a list။ ဘယ်သူမှ မလိုချင်တဲ့ အရာတွေလည်း ပါသည် − [[make]] a noise, [[make]] a mess။",
+          "[[make]] + ပြောတဲ့အရာ၊ ဆုံးဖြတ်တဲ့အရာ − [[make]] a phone call, [[make]] a promise, [[make]] an excuse, [[make]] a plan, [[make]] a decision။",
+          "make နှင့် ပုံသေသုံးစွဲပုံများ (တစ်စုလုံး အလွတ်မှတ်ပါ) − [[make]] a mistake, [[make]] the bed, [[make]] money, [[make]] friends, [[make]] an effort။",
+          "do နှင့် ပုံသေသုံးစွဲပုံများ − [[do]] your best, [[do]] someone a favour, [[do]] well, [[do]] badly။",
+          "ပုံစံများ − do, does, did, done။ make, makes, made, made။",
+          "\"Did you [[do]] the shopping?\" တွင် did က မေးခွန်းဖြစ်အောင် လုပ်ပေးပြီး ဒုတိယ do က the shopping နှင့် တွဲသည်။ did, didn't နောက်တွင် မူရင်းပုံစံ သုံးပါ − Did you [[make]] a list? I didn't [[make]] a noise."
+        ],
+        "en": [
+          "Many languages have one verb for both; English has two. A clue: we often use [[do]] for a task or an activity, and [[make]] for something we create. It is only a clue: Emma has [[made]] the bed and [[done]] the washing. Both are chores, and the bed was already there. So learn the verb and the noun together.",
+          "[[do]] + work, tasks, activities: [[do]] the shopping, [[do]] the housework, [[do]] the washing-up, [[do]] your homework, [[do]] a job, [[do]] exercise.",
+          "American English says [[do]] the dishes (the washing-up) and [[do]] the laundry (the washing).",
+          "[[do]] when the activity has no name: What are you [[doing]]? [[do]] something, [[do]] nothing, [[do]] anything, [[do]] everything.",
+          "[[make]] + something you create: [[make]] a cake, [[make]] tea, [[make]] dinner, [[make]] a list. Also things nobody asked for: [[make]] a noise, [[make]] a mess.",
+          "[[make]] + things you say or decide: [[make]] a phone call, [[make]] a promise, [[make]] an excuse, [[make]] a plan, [[make]] a decision.",
+          "Fixed phrases with make, to learn whole: [[make]] a mistake, [[make]] the bed, [[make]] money, [[make]] friends, [[make]] an effort.",
+          "Fixed phrases with do: [[do]] your best, [[do]] someone a favour, [[do]] well, [[do]] badly.",
+          "The forms: do, does, did, done. make, makes, made, made.",
+          "In \"Did you [[do]] the shopping?\", did makes the question, and the second do goes with the shopping. After did or didn't, use the base form: Did you [[make]] a list? I didn't [[make]] a noise."
+        ],
+        "es": [
+          "En español casi todo es \"hacer\"; el inglés tiene dos verbos. Una pista: solemos usar [[do]] para una tarea o actividad y [[make]] para algo que creamos. Es solo una pista: Emma dice I've [[made]] the bed and [[done]] the washing. Las dos son tareas de la casa, y la cama ya existía. Por eso conviene aprender el verbo junto con el sustantivo.",
+          "[[do]] + trabajo, tareas, actividades: [[do]] the shopping, [[do]] the housework, [[do]] the washing-up, [[do]] your homework, [[do]] a job, [[do]] exercise.",
+          "El inglés americano dice [[do]] the dishes (the washing-up) y [[do]] the laundry (the washing).",
+          "[[do]] cuando la actividad no tiene nombre: What are you [[doing]]? [[do]] something, [[do]] nothing, [[do]] anything, [[do]] everything.",
+          "[[make]] + algo que creas: [[make]] a cake, [[make]] tea, [[make]] dinner, [[make]] a list. También cosas que nadie pidió: [[make]] a noise, [[make]] a mess.",
+          "[[make]] + lo que se dice o se decide: [[make]] a phone call, [[make]] a promise, [[make]] an excuse, [[make]] a plan, [[make]] a decision.",
+          "Frases fijas con make, para aprender enteras: [[make]] a mistake, [[make]] the bed, [[make]] money, [[make]] friends, [[make]] an effort.",
+          "Frases fijas con do: [[do]] your best, [[do]] someone a favour, [[do]] well, [[do]] badly.",
+          "Las formas: do, does, did, done. make, makes, made, made.",
+          "En \"Did you [[do]] the shopping?\", did forma la pregunta y el segundo do va con the shopping. Después de did o didn't se usa la forma base: Did you [[make]] a list? I didn't [[make]] a noise."
+        ],
+        "hi": [
+          "हिंदी के \"करना\" और \"बनाना\" काफ़ी हद तक do और make जैसे हैं, पर हमेशा नहीं: ग़लती \"की\" जाती है, पर अंग्रेज़ी में make a mistake। एक संकेत: किसी काम के लिए अक्सर [[do]], और जो चीज़ हम बनाते हैं उसके लिए [[make]]। यह सिर्फ़ संकेत है: एमा कहती है I've [[made]] the bed and [[done]] the washing। दोनों घर के काम हैं, और बिस्तर तो पहले से था। इसलिए क्रिया और संज्ञा को साथ-साथ याद करें।",
+          "[[do]] + काम, ज़िम्मेदारी, गतिविधि: [[do]] the shopping, [[do]] the housework, [[do]] the washing-up, [[do]] your homework, [[do]] a job, [[do]] exercise।",
+          "अमेरिकी अंग्रेज़ी में [[do]] the dishes (the washing-up) और [[do]] the laundry (the washing) कहते हैं।",
+          "जब काम का नाम नहीं लिया जाता, तब [[do]]: What are you [[doing]]? [[do]] something, [[do]] nothing, [[do]] anything, [[do]] everything।",
+          "[[make]] + जो चीज़ आप बनाते हैं: [[make]] a cake, [[make]] tea, [[make]] dinner, [[make]] a list। वे चीज़ें भी जो किसी ने माँगी नहीं: [[make]] a noise, [[make]] a mess।",
+          "[[make]] + जो कहा या तय किया जाता है: [[make]] a phone call, [[make]] a promise, [[make]] an excuse, [[make]] a plan, [[make]] a decision।",
+          "make वाले तय वाक्यांश, पूरे-पूरे याद करें: [[make]] a mistake, [[make]] the bed, [[make]] money, [[make]] friends, [[make]] an effort।",
+          "do वाले तय वाक्यांश: [[do]] your best, [[do]] someone a favour, [[do]] well, [[do]] badly।",
+          "रूप: do, does, did, done। make, makes, made, made।",
+          "\"Did you [[do]] the shopping?\" में did सवाल बनाता है, और दूसरा do, the shopping के साथ है। did या didn't के बाद क्रिया का मूल रूप: Did you [[make]] a list? I didn't [[make]] a noise."
+        ],
+        "vi": [
+          "Tiếng Việt thường dùng \"làm\" cho cả hai; tiếng Anh có hai động từ. Một gợi ý: thường dùng [[do]] cho một công việc hay hoạt động, và [[make]] cho thứ mình tạo ra. Đó chỉ là gợi ý: Emma nói I've [[made]] the bed and [[done]] the washing. Cả hai đều là việc nhà, mà cái giường thì có sẵn rồi. Vì vậy hãy học động từ cùng với danh từ.",
+          "[[do]] + công việc, nhiệm vụ, hoạt động: [[do]] the shopping, [[do]] the housework, [[do]] the washing-up, [[do]] your homework, [[do]] a job, [[do]] exercise.",
+          "Tiếng Anh Mỹ nói [[do]] the dishes (the washing-up) và [[do]] the laundry (the washing).",
+          "[[do]] khi không gọi tên hoạt động: What are you [[doing]]? [[do]] something, [[do]] nothing, [[do]] anything, [[do]] everything.",
+          "[[make]] + thứ mình tạo ra: [[make]] a cake, [[make]] tea, [[make]] dinner, [[make]] a list. Cả những thứ không ai muốn: [[make]] a noise, [[make]] a mess.",
+          "[[make]] + điều mình nói ra hoặc quyết định: [[make]] a phone call, [[make]] a promise, [[make]] an excuse, [[make]] a plan, [[make]] a decision.",
+          "Cụm cố định với make, học nguyên cụm: [[make]] a mistake, [[make]] the bed, [[make]] money, [[make]] friends, [[make]] an effort.",
+          "Cụm cố định với do: [[do]] your best, [[do]] someone a favour, [[do]] well, [[do]] badly.",
+          "Các dạng: do, does, did, done. make, makes, made, made.",
+          "Trong \"Did you [[do]] the shopping?\", did tạo câu hỏi, còn do thứ hai đi với the shopping. Sau did hoặc didn't dùng động từ nguyên mẫu: Did you [[make]] a list? I didn't [[make]] a noise."
+        ]
+      },
+      "tables": [
+        {
+          "title": "do",
+          "rows": [
+            [
+              "work and tasks",
+              "do the shopping · do the housework · do the washing-up · do your homework"
+            ],
+            [
+              "no name",
+              "do something · do nothing · do anything · do everything"
+            ],
+            [
+              "fixed phrases",
+              "do your best · do a favour · do well · do exercise"
+            ]
+          ]
+        },
+        {
+          "title": "make",
+          "rows": [
+            [
+              "food and drink",
+              "make tea · make a cake · make breakfast · make dinner"
+            ],
+            ["something new", "make a list · make a noise · make a mess"],
+            [
+              "say and decide",
+              "make a phone call · make a promise · make a plan · make a decision"
+            ],
+            [
+              "fixed phrases",
+              "make a mistake · make the bed · make money · make friends"
+            ]
+          ]
+        },
+        {
+          "title": "The forms",
+          "rows": [
+            ["[[do]]", "does · did · done · doing"],
+            ["[[make]]", "makes · made · made · making"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I did a mistake.",
+        "right": "I [[made]] a mistake.",
+        "note": {
+          "my": "အမှားဆိုရင် အမြဲ make − do မသုံးရ။",
+          "en": "A mistake is always made, never done.",
+          "es": "Un error siempre va con make, nunca con do.",
+          "hi": "ग़लती के साथ हमेशा make, do कभी नहीं।",
+          "vi": "Lỗi thì luôn dùng make, không bao giờ dùng do."
+        }
+      },
+      {
+        "wrong": "I have to make my homework.",
+        "right": "I have to [[do]] my homework.",
+        "note": {
+          "my": "Homework က အလုပ် − do။ housework လည်း ထိုနည်းတူ။",
+          "en": "Homework is work: do. The same for housework.",
+          "es": "Homework es trabajo: do. Igual con housework.",
+          "hi": "Homework एक काम है: do। housework के साथ भी यही।",
+          "vi": "Homework là việc phải làm: do. Housework cũng vậy."
+        }
+      },
+      {
+        "wrong": "Emma is doing a cake.",
+        "right": "Emma is [[making]] a cake.",
+        "note": {
+          "my": "ပြီးသွားရင် ကိတ်မုန့်တစ်လုံး ပေါ်လာတယ် − make။",
+          "en": "At the end there is a cake: make.",
+          "es": "Al final hay un pastel: make.",
+          "hi": "अंत में एक केक तैयार है: make।",
+          "vi": "Làm xong thì có cái bánh: make."
+        }
+      },
+      {
+        "wrong": "Could you make me a big favour?",
+        "right": "Could you [[do]] me a big favour?",
+        "note": {
+          "my": "favour ဆိုရင် do − make မဟုတ်။",
+          "en": "A favour is done, not made.",
+          "es": "Un favor va con do, no con make.",
+          "hi": "favour के साथ do, make नहीं।",
+          "vi": "Favour đi với do, không đi với make."
+        }
+      },
+      {
+        "wrong": "The children are doing a lot of noise.",
+        "right": "The children are [[making]] a lot of noise.",
+        "note": {
+          "my": "ဆူသံက ထွက်လာတဲ့အရာ − make a noise။",
+          "en": "A noise is something you produce: make a noise.",
+          "es": "El ruido es algo que se produce: make a noise.",
+          "hi": "शोर पैदा होता है: make a noise।",
+          "vi": "Tiếng ồn là thứ được tạo ra: make a noise."
+        }
+      },
+      {
+        "wrong": "We made the shopping yesterday.",
+        "right": "We [[did]] the shopping yesterday.",
+        "note": {
+          "my": "ဈေးဝယ်တာက လုပ်ဆောင်မှု − do။ do ၏ အတိတ်ပုံစံ did။",
+          "en": "Shopping is an activity: do. The past of do is did.",
+          "es": "Ir de compras es una actividad: do. El pasado de do es did.",
+          "hi": "ख़रीदारी एक काम है: do। do का भूतकाल did है।",
+          "vi": "Đi chợ là một hoạt động: do. Quá khứ của do là did."
+        }
+      },
+      {
+        "wrong": "I need to do a phone call.",
+        "right": "I need to [[make]] a phone call.",
+        "note": {
+          "my": "a phone call, a promise, an excuse − make။",
+          "en": "A phone call, a promise, an excuse: make.",
+          "es": "A phone call, a promise, an excuse: make.",
+          "hi": "a phone call, a promise, an excuse: make।",
+          "vi": "A phone call, a promise, an excuse: make."
+        }
+      },
+      {
+        "wrong": "Lucas did a decision.",
+        "right": "Lucas [[made]] a decision.",
+        "note": {
+          "my": "အစီအစဉ်နှင့် ဆုံးဖြတ်ချက် − make။",
+          "en": "Plans and decisions are made.",
+          "es": "Los planes y las decisiones van con make.",
+          "hi": "योजना और फ़ैसले के साथ make।",
+          "vi": "Kế hoạch và quyết định đi với make."
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "She made me a question.",
+        "right": "She [[asked]] me a question.",
+        "note": {
+          "en": "A question is asked: ask a question, not make or do.",
+          "es": "Hacer una pregunta = ask a question. Con question no se usa ni make ni do."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "do လား၊ make လား",
+          "en": "do or make?",
+          "es": "¿do o make?",
+          "hi": "do या make?",
+          "vi": "do hay make?"
+        },
+        "labels": ["do", "make"],
+        "items": [
+          {
+            "s": "___ the shopping",
+            "answer": 0
+          },
+          {
+            "s": "___ a mistake",
+            "answer": 1
+          },
+          {
+            "s": "___ your homework",
+            "answer": 0
+          },
+          {
+            "s": "___ a cake",
+            "answer": 1
+          },
+          {
+            "s": "___ the washing-up",
+            "answer": 0
+          },
+          {
+            "s": "___ a phone call",
+            "answer": 1
+          },
+          {
+            "s": "___ nothing",
+            "answer": 0
+          },
+          {
+            "s": "___ a noise",
+            "answer": 1
+          },
+          {
+            "s": "___ your best",
+            "answer": 0
+          },
+          {
+            "s": "___ a decision",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Emma is ___ a cake for her mother.",
+            "options": ["doing", "making"],
+            "answer": 1
+          },
+          {
+            "s": "I ___ my homework before dinner.",
+            "options": ["did", "made"],
+            "answer": 0
+          },
+          {
+            "s": "Lucas ___ a promise, and then he forgot it.",
+            "options": ["did", "made"],
+            "answer": 1
+          },
+          {
+            "s": "Who ___ the washing-up in your house?",
+            "options": ["does", "makes"],
+            "answer": 0
+          },
+          {
+            "s": "Please don't ___ a mess in the kitchen.",
+            "options": ["do", "make"],
+            "answer": 1
+          },
+          {
+            "s": "It's my day off. I'm not going to ___ any housework.",
+            "options": ["do", "make"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "do (သို့) make ၏ မှန်ကန်သော ပုံစံကို ရိုက်ပါ",
+          "en": "Type the right form of do or make",
+          "es": "Escribe la forma correcta de do o make",
+          "hi": "do या make का सही रूप लिखें",
+          "vi": "Gõ dạng đúng của do hoặc make"
+        },
+        "items": [
+          {
+            "s": "I ___ my homework last night.",
+            "answers": ["did"]
+          },
+          {
+            "s": "Lucas always ___ a mess in the kitchen.",
+            "answers": ["makes"]
+          },
+          {
+            "s": "Yesterday Emma ___ a phone call to her sister.",
+            "answers": ["made"]
+          },
+          {
+            "s": "What are you ___? — I'm reading a book.",
+            "answers": ["doing"]
+          },
+          {
+            "s": "Have you ___ the washing-up yet?",
+            "answers": ["done"]
+          },
+          {
+            "s": "Please don't ___ a noise. The baby is asleep.",
+            "answers": ["make"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I did a mistake.",
+            "answers": ["I made a mistake.", "I have made a mistake."]
+          },
+          {
+            "s": "Can you make me a favour?",
+            "answers": ["Can you do me a favour?", "Can you do me a favor?"]
+          },
+          {
+            "s": "She makes the shopping on Saturdays.",
+            "answers": ["She does the shopping on Saturdays."]
+          },
+          {
+            "s": "He did a promise to his mother.",
+            "answers": ["He made a promise to his mother."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "made the bed",
+            "options": ["make the bed", "made the bed"],
+            "answer": 1
+          },
+          {
+            "say": "makes tea",
+            "options": ["makes tea", "make tea"],
+            "answer": 0
+          },
+          {
+            "say": "does the shopping",
+            "options": ["do the shopping", "does the shopping"],
+            "answer": 1
+          },
+          {
+            "say": "make a list",
+            "options": ["make a list", "made a list"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "I [[made]] a small mistake.",
+      "Who's going to [[do]] the washing-up?",
+      "I've [[made]] a decision.",
+      "Can you [[do]] me a favour?"
+    ],
+    "quiz": [
+      {
+        "s": "I'm sorry. I ___ a mistake.",
+        "options": ["did", "made", "make"],
+        "answer": 1
+      },
+      {
+        "s": "Have you ___ your homework?",
+        "options": ["done", "made", "did"],
+        "answer": 0
+      },
+      {
+        "s": "Can I ___ a phone call?",
+        "options": ["do", "doing", "make"],
+        "answer": 2
+      },
+      {
+        "s": "What are you ___ this evening? — Nothing. I'm staying at home.",
+        "options": ["making", "doing", "do"],
+        "answer": 1
+      },
+      {
+        "s": "Which one is correct? ___",
+        "options": [
+          "She made me a favour.",
+          "She does me a favour yesterday.",
+          "She did me a favour."
+        ],
+        "answer": 2
+      },
+      {
+        "s": "My father ___ tea for everyone every morning.",
+        "options": ["makes", "does", "make"],
+        "answer": 0
+      },
+      {
+        "s": "Please don't ___ a noise. I'm on the phone.",
+        "options": ["do", "make", "made"],
+        "answer": 1
+      },
+      {
+        "s": "We ___ the shopping on Saturdays.",
+        "options": ["make", "does", "do"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Lucas, did you do the shopping?",
+    "I did. I even made a list.",
+    "There are nine jars of mustard in this bag.",
+    "Then I made a small mistake.",
+    "Nine mistakes. And what did you do with the list?",
+    "I made it at home. I left it at home too.",
+    "Don't come in. I'm making dinner.",
+    "You're making a lot of noise.",
+    "I'm doing my best.",
+    "And you've made a terrible mess. Who's going to do the washing-up?",
+    "I made dinner. I can't do everything.",
+    "You made toast, Lucas.",
+    "What are you doing?",
+    "Nothing. I'm making plans for today.",
+    "Good. I've made the bed and done the washing. Your turn.",
+    "I've made a decision. I'll do the housework tomorrow.",
+    "You made the same decision last Saturday.",
+    "I know. It was a good decision.",
+    "Emma, can you do me a favour?",
+    "That depends. What have you done?",
+    "Nothing! I made a promise to my mother. A phone call every Sunday.",
+    "So make the phone call.",
+    "I did. Now she wants to talk to you.",
+    "Tell her I'm busy. I'm doing your housework.",
+    "made the bed",
+    "makes tea",
+    "does the shopping",
+    "make a list",
+    "I made a small mistake.",
+    "Who's going to do the washing-up?",
+    "I've made a decision.",
+    "Can you do me a favour?"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

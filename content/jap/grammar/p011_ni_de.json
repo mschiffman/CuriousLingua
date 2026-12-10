@@ -1,0 +1,657 @@
+{
+  "code": "P11",
+  "video": "https://youtube.com/shorts/kjcRaQEX8do",
+  "title": "ni or de",
+  "subtitle": "Where you go and where you are, or where you do it and what you do it with",
+  "level": "a1",
+  "topic": "Sentence patterns",
+  "type": "game",
+  "order": 11,
+  "review": "Script, kana, kanji (say), translations, rule, exercises and answers written by Claude. The Japanese has not been checked by a Japanese speaker. English support only: no Burmese yet. Emi and Riku speak in the polite desu/masu style here to show the pattern; in the speaking lessons they are casual with each other.",
+  "intro": "Riku goes to the library, to sleep. He lives on the sofa, where there are no dishes. He drinks his miso soup with a straw. And at seven he will be in bed, so please wait at the station. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "jap/grammar/p011_ni_de/",
+  "aud_ext": "mp3?v=2612100537",
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "L": "v91rKRL5eccBa78cK3jT"
+  },
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Where you go and where you are, or where you do it and what you do it with"
+    },
+    "scenes": [
+      {
+        "title": "Toshokan",
+        "title_en": "The library",
+        "image_note": "Front hall. Riku at the door with a book bag over his shoulder and a small pillow sticking out of it; Emi watching him go, eyebrows raised, a cup of tea in her hand.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Kyō, doko [[ni]] ikimasu ka.",
+            "kana": "きょう、どこにいきますか。",
+            "say": "今日、どこに行きますか。",
+            "tr": {
+              "en": "Where are you going today?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Toshokan [[ni]] ikimasu.",
+            "kana": "としょかんにいきます。",
+            "say": "図書館に行きます。",
+            "tr": {
+              "en": "I'm going to the library."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Erai desu ne. Toshokan [[de]] nani o shimasu ka.",
+            "kana": "えらいですね。としょかんでなにをしますか。",
+            "say": "偉いですね。図書館で何をしますか。",
+            "tr": {
+              "en": "Good for you. What do you do at the library?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Nemasu.",
+            "kana": "ねます。",
+            "say": "寝ます。",
+            "tr": {
+              "en": "I sleep."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Uchi [[de]] nete kudasai.",
+            "kana": "うちでねてください。",
+            "say": "うちで寝てください。",
+            "tr": {
+              "en": "Sleep at home."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Uchi [[ni]] Emi ga imasu. Toshokan wa shizuka desu.",
+            "kana": "うちにエミがいます。としょかんはしずかです。",
+            "say": "うちにエミがいます。図書館は静かです。",
+            "tr": {
+              "en": "You are at home. The library is quiet."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sofa",
+        "title_en": "The sofa",
+        "image_note": "Living room, Sunday. Riku stretched out on the sofa with the remote, a bowl and chopsticks balanced on his chest; Emi in the kitchen doorway beside a tall pile of dirty dishes.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Nichiyōbi, Riku wa itsumo sofa [[ni]] imasu ne.",
+            "kana": "にちようび、リクはいつもソファにいますね。",
+            "say": "日曜日、リクはいつもソファにいますね。",
+            "tr": {
+              "en": "On Sundays, you are always on the sofa, aren't you."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Sofa [[de]] terebi o mimasu.",
+            "kana": "はい。ソファでテレビをみます。",
+            "say": "はい。ソファでテレビを見ます。",
+            "tr": {
+              "en": "Yes. I watch TV on the sofa."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Gohan mo sofa [[de]] tabemasu ne.",
+            "kana": "ごはんもソファでたべますね。",
+            "say": "ご飯もソファで食べますね。",
+            "tr": {
+              "en": "You eat your meals on the sofa too."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Hai. Sofa [[de]] nemasu. Benri desu.",
+            "kana": "はい。ソファでねます。べんりです。",
+            "say": "はい。ソファで寝ます。便利です。",
+            "tr": {
+              "en": "Yes. And I sleep on the sofa. Very practical."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Daidokoro [[ni]] osara ga arimasu yo.",
+            "kana": "だいどころにおさらがありますよ。",
+            "say": "台所にお皿がありますよ。",
+            "tr": {
+              "en": "There are dishes in the kitchen, you know."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sō desu ka. Sofa [[ni]] osara wa arimasen.",
+            "kana": "そうですか。ソファにおさらはありません。",
+            "say": "そうですか。ソファにお皿はありません。",
+            "tr": {
+              "en": "Is that so. There are no dishes on the sofa."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Sushi-ya",
+        "title_en": "The sushi bar",
+        "image_note": "Sushi bar counter. Emi holding her chopsticks correctly; Riku with a piece of sushi in his fingers, his other hand pulling a drinking straw out of his bag; a bowl of miso soup in front of him.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Riku, sushi wa hashi [[de]] tabemasu yo.",
+            "kana": "リク、すしははしでたべますよ。",
+            "say": "リク、寿司は箸で食べますよ。",
+            "tr": {
+              "en": "Riku, sushi is eaten with chopsticks."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Watashi wa te [[de]] tabemasu.",
+            "kana": "わたしはてでたべます。",
+            "say": "私は手で食べます。",
+            "tr": {
+              "en": "I eat it with my hands."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Sō desu ka. Ja, misoshiru wa?",
+            "kana": "そうですか。じゃ、みそしるは？",
+            "say": "そうですか。じゃ、味噌汁は？",
+            "tr": {
+              "en": "I see. And the miso soup?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Sutorō [[de]] nomimasu.",
+            "kana": "ストローでのみます。",
+            "say": "ストローで飲みます。",
+            "tr": {
+              "en": "I drink it with a straw."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Koko wa sushi-ya desu. Sutorō wa arimasen yo.",
+            "kana": "ここはすしやです。ストローはありませんよ。",
+            "say": "ここは寿司屋です。ストローはありませんよ。",
+            "tr": {
+              "en": "This is a sushi bar. They don't have straws."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Daijōbu desu. Kaban [[ni]] arimasu.",
+            "kana": "だいじょうぶです。かばんにあります。",
+            "say": "大丈夫です。かばんにあります。",
+            "tr": {
+              "en": "That's all right. There's one in my bag."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Shichi-ji",
+        "title_en": "Seven o'clock",
+        "image_note": "Bedroom, evening. Emi setting an alarm clock to 7:00 and pointing at a train ticket; Riku already under the duvet, one hand out, giving a thumbs up.",
+        "lines": [
+          {
+            "who": "Emi",
+            "text": "Ashita, shichi-ji [[ni]] eki [[de]] aimashō.",
+            "kana": "あした、しちじにえきであいましょう。",
+            "say": "明日、七時に駅で会いましょう。",
+            "tr": {
+              "en": "Tomorrow, let's meet at the station at seven."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Asa no shichi-ji desu ka.",
+            "kana": "あさのしちじですか。",
+            "say": "朝の七時ですか。",
+            "tr": {
+              "en": "Seven in the morning?"
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Hai. Shichi-ji [[ni]] eki [[ni]] kite kudasai.",
+            "kana": "はい。しちじにえきにきてください。",
+            "say": "はい。七時に駅に来てください。",
+            "tr": {
+              "en": "Yes. Come to the station at seven."
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Wakarimashita. Shichi-ji [[ni]] okimasu.",
+            "kana": "わかりました。しちじにおきます。",
+            "say": "分かりました。七時に起きます。",
+            "tr": {
+              "en": "Understood. I'll get up at seven."
+            }
+          },
+          {
+            "who": "Emi",
+            "text": "Shichi-ji [[ni]] eki [[ni]] imasu ka.",
+            "kana": "しちじにえきにいますか。",
+            "say": "七時に駅にいますか。",
+            "tr": {
+              "en": "Will you be at the station at seven?"
+            }
+          },
+          {
+            "who": "Riku",
+            "text": "Iie. Shichi-ji wa beddo [[ni]] imasu. Eki [[de]] matte kudasai.",
+            "kana": "いいえ。しちじはベッドにいます。えきでまってください。",
+            "say": "いいえ。七時はベッドにいます。駅で待ってください。",
+            "tr": {
+              "en": "No. At seven I am in bed. Please wait at the station."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Toshokan ni ikimasu. Toshokan de nani o shimasu ka. The same library: why two different particles?"
+        },
+        "a": {
+          "en": "[[ni]] marks where he is going. [[de]] marks where something is done. Going there: ni. Doing something there: de."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: sofa ni imasu, but sofa de terebi o mimasu. The sofa has not moved. What changed?"
+        },
+        "a": {
+          "en": "[[The verb]]. imasu and arimasu only say where someone or something is: ni. mimasu, tabemasu and nemasu are things you do there: de."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: hashi de, te de, sutorō de. Are these places?"
+        },
+        "a": {
+          "en": "[[No]]. de also marks what you do it with: a tool, a hand, a straw. (Riku is right, for once: in Japan, sushi may be eaten with the fingers or with chopsticks.) And the straw is in the bag, doing nothing: kaban [[ni]] arimasu."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Shichi-ji ni eki de aimashō. Then: eki ni kite kudasai. Why is the station de the first time and ni the second?"
+        },
+        "a": {
+          "en": "Meeting is something you do at the station: eki [[de]]. Coming is movement towards it: eki [[ni]]. The clock time takes [[ni]] both times."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "[[ni]] is a point: where you end up, where something is, or when. [[de]] is a setting: where an action takes place, or what it is done with.",
+          "[[ni]] + a verb of movement (ikimasu, kimasu, kaerimasu) = to: toshokan [[ni]] ikimasu, eki [[ni]] kimasu, uchi [[ni]] kaerimasu.",
+          "[[ni]] + arimasu or imasu = in, on, at: daidokoro [[ni]] osara ga arimasu, Riku wa sofa [[ni]] imasu. Nothing is being done; it is only there.",
+          "[[ni]] + a clock time, a day or a date = at, on: shichi-ji [[ni]] okimasu, nichiyōbi [[ni]] ikimasu. With a day of the week, ni is often left out, as Emi does in scene 2: Nichiyōbi, Riku wa… No ni after kyō, ashita, kinō, mainichi, itsumo.",
+          "[[de]] + any verb of doing = in, on, at: toshokan [[de]] benkyō shimasu, sofa [[de]] nemasu, eki [[de]] aimasu.",
+          "[[de]] + a tool, a vehicle or a language = with, by, in: hashi [[de]] tabemasu, basu [[de]] ikimasu, Nihongo [[de]] hanashimasu.",
+          "The test: is something being done there? Yes: de. Only going there or being there: ni. One sentence can have both: Basu [[de]] eki [[ni]] ikimasu.",
+          "Two things to remember for later. An event takes de even with arimasu, because an event happens, it does not sit: Pātī wa uchi [[de]] arimasu. And a few verbs where you settle into a place take ni: Tōkyō [[ni]] sunde imasu (I live in Tokyo), isu [[ni]] suwarimasu (I sit on the chair).",
+          "Emi and Riku speak politely here (desu, -masu) so you hear the pattern clearly. It is the style to use with people you do not know well. At home they would use shorter, plain forms: a later chapter."
+        ]
+      },
+      "tables": [
+        {
+          "title": "ni",
+          "rows": [
+            ["toshokan [[ni]] ikimasu", "go to the library"],
+            ["uchi [[ni]] kaerimasu", "go back home"],
+            ["sofa [[ni]] imasu", "be on the sofa"],
+            ["kaban [[ni]] arimasu", "be in the bag"],
+            ["shichi-ji [[ni]] okimasu", "get up at seven"]
+          ]
+        },
+        {
+          "title": "de",
+          "rows": [
+            ["toshokan [[de]] benkyō shimasu", "study at the library"],
+            ["sofa [[de]] nemasu", "sleep on the sofa"],
+            ["eki [[de]] aimasu", "meet at the station"],
+            ["hashi [[de]] tabemasu", "eat with chopsticks"],
+            ["basu [[de]] ikimasu", "go by bus"],
+            ["Nihongo [[de]] hanashimasu", "speak in Japanese"]
+          ]
+        },
+        {
+          "title": "Same place, two particles",
+          "rows": [
+            ["Eki [[ni]] ikimasu.", "Eki [[de]] aimasu."],
+            ["Uchi [[ni]] imasu.", "Uchi [[de]] tabemasu."],
+            [
+              "Toshokan [[ni]] hon ga arimasu.",
+              "Toshokan [[de]] hon o yomimasu."
+            ],
+            ["Sofa [[ni]] neko ga imasu.", "Sofa [[de]] neko to nemasu."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Toshokan ni benkyō shimasu.",
+        "right": "Toshokan [[de]] benkyō shimasu.",
+        "note": {
+          "en": "Studying is something you do there: de."
+        }
+      },
+      {
+        "wrong": "Eki de ikimasu.",
+        "right": "Eki [[ni]] ikimasu.",
+        "note": {
+          "en": "de says where something is done. Going there takes ni."
+        }
+      },
+      {
+        "wrong": "Uchi de neko ga imasu.",
+        "right": "Uchi [[ni]] neko ga imasu.",
+        "note": {
+          "en": "imasu and arimasu say where something is: ni."
+        }
+      },
+      {
+        "wrong": "Hashi ni tabemasu.",
+        "right": "Hashi [[de]] tabemasu.",
+        "note": {
+          "en": "The tool takes de."
+        }
+      },
+      {
+        "wrong": "Shichi-ji de okimasu.",
+        "right": "Shichi-ji [[ni]] okimasu.",
+        "note": {
+          "en": "A clock time is a point: ni."
+        }
+      },
+      {
+        "wrong": "Ashita ni ikimasu.",
+        "right": "[[Ashita]] ikimasu.",
+        "note": {
+          "en": "No particle after kyō, ashita, kinō, mainichi."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "ni or de?"
+        },
+        "labels": ["ni", "de"],
+        "items": [
+          {
+            "s": "Resutoran ___ tabemasu.",
+            "answer": 1
+          },
+          {
+            "s": "Tōkyō ___ ikimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Kaban ___ kagi ga arimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Basu ___ ikimasu.",
+            "answer": 1
+          },
+          {
+            "s": "Roku-ji ___ okimasu.",
+            "answer": 0
+          },
+          {
+            "s": "Kafe ___ kōhī o nomimasu.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Uchi ___ kaerimasu.",
+            "options": ["de", "ni", "o"],
+            "answer": 1
+          },
+          {
+            "s": "Uchi ___ eiga o mimasu.",
+            "options": ["de", "ni", "to"],
+            "answer": 0
+          },
+          {
+            "s": "Niwa ___ neko ga imasu.",
+            "options": ["de", "o", "ni"],
+            "answer": 2
+          },
+          {
+            "s": "Pen ___ kakimasu.  (with a pen)",
+            "options": ["ni", "de", "to"],
+            "answer": 1
+          },
+          {
+            "s": "Ku-ji ___ nemasu.  (at nine)",
+            "options": ["ni", "de", "o"],
+            "answer": 0
+          },
+          {
+            "s": "Eki ___ aimashō.",
+            "options": ["ni", "de", "o"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing particle"
+        },
+        "items": [
+          {
+            "s": "Nihongo ___ hanashimasu.  (in Japanese)",
+            "answers": ["de"]
+          },
+          {
+            "s": "Sūpā ___ ikimasu.  (to)",
+            "answers": ["ni"]
+          },
+          {
+            "s": "Sūpā ___ pan o kaimasu.  (at)",
+            "answers": ["de"]
+          },
+          {
+            "s": "Reizōko ___ bīru ga arimasu.  (in)",
+            "answers": ["ni"]
+          },
+          {
+            "s": "Densha ___ kimasu.  (by train)",
+            "answers": ["de"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Toshokan ni benkyō shimasu.",
+            "answers": ["Toshokan de benkyō shimasu."]
+          },
+          {
+            "s": "Eki de ikimasu.",
+            "answers": ["Eki ni ikimasu."]
+          },
+          {
+            "s": "Hashi ni tabemasu.",
+            "answers": ["Hashi de tabemasu."]
+          },
+          {
+            "s": "Uchi de neko ga imasu.",
+            "answers": ["Uchi ni neko ga imasu."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "text": "Toshokan [[ni]] ikimasu.",
+        "kana": "としょかんにいきます。",
+        "say": "図書館に行きます。",
+        "tr": {
+          "en": "I'm going to the library."
+        }
+      },
+      {
+        "text": "Toshokan [[de]] benkyō shimasu.",
+        "kana": "としょかんでべんきょうします。",
+        "say": "図書館で勉強します。",
+        "tr": {
+          "en": "I study at the library."
+        }
+      },
+      {
+        "text": "Hashi [[de]] tabemasu.",
+        "kana": "はしでたべます。",
+        "say": "箸で食べます。",
+        "tr": {
+          "en": "I eat with chopsticks."
+        }
+      },
+      {
+        "text": "Shichi-ji [[ni]] eki [[de]] aimashō.",
+        "kana": "しちじにえきであいましょう。",
+        "say": "七時に駅で会いましょう。",
+        "tr": {
+          "en": "Let's meet at the station at seven."
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "s": "'I'm going to the library.' Toshokan ___ ikimasu.",
+        "options": ["ni", "de", "o"],
+        "answer": 0
+      },
+      {
+        "s": "'I read at the library.' Toshokan ___ hon o yomimasu.",
+        "options": ["ni", "de", "to"],
+        "answer": 1
+      },
+      {
+        "s": "'The cat is in the garden.' Neko wa niwa ___ imasu.",
+        "options": ["de", "ni", "o"],
+        "answer": 1
+      },
+      {
+        "s": "'I go by bus.' Basu ___ ikimasu.",
+        "options": ["ni", "o", "de"],
+        "answer": 2
+      },
+      {
+        "s": "'I get up at six.' Roku-ji ___ okimasu.",
+        "options": ["ni", "de", "o"],
+        "answer": 0
+      },
+      {
+        "s": "'Let's meet at the station.'",
+        "options": ["Eki ni aimashō.", "Eki de aimashō.", "Eki o aimashō."],
+        "answer": 1
+      },
+      {
+        "s": "'I'm going tomorrow.'",
+        "options": [
+          "Ashita ni ikimasu.",
+          "Ashita de ikimasu.",
+          "Ashita ikimasu."
+        ],
+        "answer": 2
+      },
+      {
+        "s": "'I eat at home, with chopsticks.' Uchi ___ hashi ___ tabemasu.",
+        "options": ["ni / de", "de / ni", "de / de"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "今日、どこに行きますか。",
+    "図書館に行きます。",
+    "偉いですね。図書館で何をしますか。",
+    "寝ます。",
+    "うちで寝てください。",
+    "うちにエミがいます。図書館は静かです。",
+    "日曜日、リクはいつもソファにいますね。",
+    "はい。ソファでテレビを見ます。",
+    "ご飯もソファで食べますね。",
+    "はい。ソファで寝ます。便利です。",
+    "台所にお皿がありますよ。",
+    "そうですか。ソファにお皿はありません。",
+    "リク、寿司は箸で食べますよ。",
+    "私は手で食べます。",
+    "そうですか。じゃ、味噌汁は？",
+    "ストローで飲みます。",
+    "ここは寿司屋です。ストローはありませんよ。",
+    "大丈夫です。かばんにあります。",
+    "明日、七時に駅で会いましょう。",
+    "朝の七時ですか。",
+    "はい。七時に駅に来てください。",
+    "分かりました。七時に起きます。",
+    "七時に駅にいますか。",
+    "いいえ。七時はベッドにいます。駅で待ってください。",
+    "図書館に行きます。",
+    "図書館で勉強します。",
+    "箸で食べます。",
+    "七時に駅で会いましょう。"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
