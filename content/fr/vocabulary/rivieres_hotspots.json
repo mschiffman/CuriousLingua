@@ -1,0 +1,169 @@
+{
+  "code": "F28",
+  "title": "Les rivières et les lacs",
+  "subtitle": "Rivers and lakes: one wide picture, from the waterfall to the sea",
+  "level": "a2",
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "video": "https://youtu.be/AdkgrNmzLtw",
+  "review": "Written by Claude on 10 December 2026. Check the French words, the genders and the English. The seven boxes were placed by measuring the picture: tap each once in Explore to confirm. \"lx\" and \"ly\" say where the video writes each word on the picture. The word clips say the word with its article (\"say\": une cascade): they are the usual-pace takes made for the video by record_slow_clear.bat on 10 December 2026, copied into this page's own folder, so Les reliefs keeps its old clips of the bare words. The video's questions (\"video_hook\", \"video_find\", \"video_quiz\") were written by Claude on 10 December 2026: check the French. There is no Emma and Lucas scene for this video.",
+  "intro": "One wide picture: the water's journey from the waterfall down to the sea. Each word is shown with un or une. Explore: tap a thing to see and hear its name. Quiz: a word is asked, tap where it is. Say it: one thing lights up; say its word aloud, with un or une, then check. Une rivière flows into another river; un fleuve flows into the sea.",
+  "glossary_dir": "fr/vocabulary/rivieres/",
+  "audio_ver": "2612101106",
+  "related": ["fr/vocabulary/landforms", "fr/vocabulary/montagne_hotspots"],
+  "keywords": [
+    "paysage",
+    "landscape",
+    "landforms",
+    "reliefs",
+    "rivière",
+    "fleuve",
+    "river",
+    "lac",
+    "lake",
+    "cascade",
+    "waterfall",
+    "étang",
+    "pond",
+    "ruisseau",
+    "stream",
+    "canal",
+    "eau",
+    "water",
+    "nature"
+  ],
+  "video_hook": {
+    "text": "Tu connais ces sept mots en français ?"
+  },
+  "video_find": "Où est {the} ?",
+  "video_quiz": [
+    {
+      "q": "Qu'est-ce qu'il y a entre la cascade et le lac ?",
+      "answer": "ruisseau"
+    },
+    {
+      "q": "Qu'est-ce qu'il y a devant le lac ?",
+      "answer": "étang"
+    },
+    {
+      "q": "Qu'est-ce qui va jusqu'à la mer ?",
+      "answer": "fleuve"
+    }
+  ],
+  "video_voice": {
+    "question": "q3NYiGPH7m2zMHydaJVv"
+  },
+  "slides": [
+    {
+      "img": "img/landform/rivers_lakes.jpg",
+      "alt": "Un grand paysage peint : une cascade sur une falaise, un ruisseau entre les pierres, un étang avec des nénuphars, un grand lac, une rivière qui serpente, un canal droit avec une écluse et une rangée d'arbres, et un large fleuve qui va jusqu'à la mer.",
+      "spots": [
+        {
+          "x": 10.5,
+          "y": 43.0,
+          "w": 10.0,
+          "h": 30.0,
+          "lx": 10.5,
+          "ly": 45.0,
+          "fr": "cascade",
+          "full": "une cascade",
+          "say": "une cascade",
+          "g": "f",
+          "ipa": "/kaskad/",
+          "en": "waterfall",
+          "audio": "cascade.mp3"
+        },
+        {
+          "x": 25.5,
+          "y": 66.5,
+          "w": 21.0,
+          "h": 11.0,
+          "lx": 27.0,
+          "ly": 66.0,
+          "fr": "ruisseau",
+          "full": "un ruisseau",
+          "say": "un ruisseau",
+          "g": "m",
+          "ipa": "/ʀɥiso/",
+          "en": "stream",
+          "audio": "ruisseau.mp3"
+        },
+        {
+          "x": 33.0,
+          "y": 84.0,
+          "w": 22.0,
+          "h": 18.0,
+          "lx": 33.0,
+          "ly": 84.0,
+          "fr": "étang",
+          "full": "un étang",
+          "say": "un étang",
+          "g": "m",
+          "ipa": "/etɑ̃/",
+          "en": "pond",
+          "audio": "etang.mp3"
+        },
+        {
+          "x": 43.5,
+          "y": 47.0,
+          "w": 29.0,
+          "h": 30.0,
+          "lx": 42.0,
+          "ly": 50.0,
+          "fr": "lac",
+          "full": "un lac",
+          "say": "un lac",
+          "g": "m",
+          "ipa": "/lak/",
+          "en": "lake",
+          "audio": "lac.mp3"
+        },
+        {
+          "x": 71.5,
+          "y": 52.5,
+          "w": 26.0,
+          "h": 13.0,
+          "lx": 69.0,
+          "ly": 53.0,
+          "fr": "rivière",
+          "full": "une rivière",
+          "say": "une rivière",
+          "g": "f",
+          "ipa": "/ʀivjɛʀ/",
+          "en": "river",
+          "audio": "rivière.mp3"
+        },
+        {
+          "x": 71.5,
+          "y": 79.5,
+          "w": 25.0,
+          "h": 39.0,
+          "lx": 74.0,
+          "ly": 79.0,
+          "fr": "canal",
+          "full": "un canal",
+          "say": "un canal",
+          "g": "m",
+          "ipa": "/kanal/",
+          "en": "canal",
+          "audio": "canal.mp3"
+        },
+        {
+          "x": 91.0,
+          "y": 58.0,
+          "w": 14.0,
+          "h": 44.0,
+          "lx": 90.0,
+          "ly": 62.0,
+          "fr": "fleuve",
+          "full": "un fleuve",
+          "say": "un fleuve",
+          "g": "m",
+          "ipa": "/flœv/",
+          "en": "big river (it reaches the sea)",
+          "audio": "fleuve.mp3"
+        }
+      ]
+    }
+  ]
+}
