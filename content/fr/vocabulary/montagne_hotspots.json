@@ -1,4 +1,5 @@
 {
+ "code": "F27",
  "title": "La montagne et la campagne",
  "subtitle": "Mountains and countryside: one wide picture, from the mountain to the plain",
  "level": "a2",
@@ -10,8 +11,7 @@
  "glossary_dir": "fr/vocabulary/montagne/",
  "audio_ver": "2612100814",
  "related": [
-  "fr/vocabulary/landforms",
-  "fr/speaking/f027_hike"
+  "fr/vocabulary/landforms"
  ],
  "keywords": [
   "paysage",
@@ -45,8 +45,6 @@
  "video_voice": {
   "question": "q3NYiGPH7m2zMHydaJVv"
  },
- "video_scene": "fr/speaking/f027_hike",
- "video_story": false,
  "slides": [
   {
    "img": "img/landform/mountains_countryside.jpg",

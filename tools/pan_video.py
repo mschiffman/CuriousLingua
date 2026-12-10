@@ -14,7 +14,7 @@ The video, written whole (nothing to stitch) to G:\\My Drive\\_VIDEO\\<course>-<
     2  the tour       stop by stop: the word said, a pause to repeat it, the word again. The word is written on the
                       thing itself, not at the bottom: at the middle of its box, or at "lx", "ly" (percent of the
                       picture) when the spot gives them
-    3  the story      the scenes of the speaking lesson named in "video_scene" (fr/speaking/f027_hike), line by line.
+    3  the story      the scenes of the speaking lesson named in "video_scene" (fr/speaking/<lesson>), line by line.
                       The camera goes to a thing when a line names it. Left out when that lesson has no clips yet,
                       or when the lesson says "video_story": false (the address at the end is still that lesson's)
     4  find it        when the lesson has "video_find" ("Où est {the} ?"): the whole picture and the question, a
@@ -26,7 +26,8 @@ The video, written whole (nothing to stitch) to G:\\My Drive\\_VIDEO\\<course>-<
                       the word of the answer, as in find it
     6  recall         when the lesson has "video_ask": the stops from last to first, the question at the bottom,
                       a silence, then the word on the thing
-    7  the address    the whole picture and the end card, as make_video does (the code of the "video_scene" lesson)
+    7  the address    the whole picture and the end card, as make_video does (the code of the "video_scene" lesson; with none, the lesson's own
+                      "code", or no address)
 
 Which recordings: a slow take made by record_slow_clear.bat, in the video's folder (slow\\montagne.mp3, said slowly;
 slow\\montagne_n.mp3, at the usual pace; slow\\line01.mp3 ...; hook.mp3, find_montagne.mp3, quiz01.mp3 and ask.mp3 for the
