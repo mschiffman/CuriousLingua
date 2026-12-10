@@ -626,3 +626,22 @@ Living room, Saturday morning. Lucas stretched out on the sofa with a notebook o
 **4. The Favour** (4.jpg)
 
 Hallway. Lucas holding his phone out to Emma at arm's length, one hand over the microphone, pleading; on the screen, the word 'Mum' and a call timer showing 47:12. Emma walking past him without stopping, a mop in one hand and a bucket in the other.
+
+## G34: had better and it's time
+Folder: img\grammar\eng\g034_had_better_its_time\
+
+**1. The Train** (1.jpg)
+
+Hallway by the front door. Emma in her coat with a small suitcase, holding the door open and pointing at her watch; Lucas hopping towards her on one foot, wearing one shoe and holding his jacket, a sock on the other foot. A wall clock, and through the open door a taxi-less, empty street.
+
+**2. The Cake** (2.jpg)
+
+Kitchen. A birthday cake on the table with a ring of strawberries on top and three obvious gaps in the ring; Lucas edging sideways towards the door with his hands behind his back and a little cream at the corner of his mouth; Emma leaning over the cake, counting with one finger.
+
+**3. Sunday Lunch** (3.jpg)
+
+Bedroom, bright midday sun through the curtains. Lucas in bed with the duvet up to his chin, one eye open; Emma in the doorway holding a plate stacked with pancakes; a clock showing twelve; through the window, a garden with very long grass and a lawnmower standing in it.
+
+**4. The Light** (4.jpg)
+
+Bathroom in half-darkness, lit by a candle on the edge of the basin; a dead bulb in the ceiling light. Emma holding open a drawer in which a new light bulb sits in its box, covered in dust; Lucas looking at it, one hand on the back of his neck.
