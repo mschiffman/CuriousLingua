@@ -11,7 +11,7 @@
  "slides": [
   {
    "img": "img/landform/slide1.jpg",
-   "alt": "Illustration : volcan, geyser, désert(e), dune, oasis, mesa, plateau, canyon, grotte",
+   "alt": "Illustration : volcan, geyser, désert, dune, oasis, mesa, plateau, canyon, grotte",
    "spots": [
     {
      "x": 25.0,
@@ -34,7 +34,8 @@
     {
      "x": 28.0,
      "y": 69.0,
-     "fr": "désert(e)",
+     "fr": "désert",
+     "g": "m",
      "ipa": "/dezɛʀ/",
      "en": "desert",
      "audio": "desert.mp3"
