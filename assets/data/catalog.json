@@ -105,6 +105,21 @@
   "quiz": false
  },
  {
+  "id": "fr/reading/eratosthenes",
+  "url": "fr/reading/eratosthenes.html",
+  "course": "fr",
+  "strand": "reading",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "History",
+  "type": "text",
+  "title": "Ératosthène : mesurer la Terre avec un bâton",
+  "clips": 0,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/reading/fossil",
   "url": "fr/reading/fossil.html",
   "course": "fr",
@@ -973,6 +988,21 @@
   "images": 0,
   "audio": "wired",
   "quiz": true
+ },
+ {
+  "id": "fr/vocabulary/carte_hotspots",
+  "url": "fr/vocabulary/carte_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "title": "Les mots de la carte",
+  "clips": 0,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
  },
  {
   "id": "fr/vocabulary/cote_hotspots",

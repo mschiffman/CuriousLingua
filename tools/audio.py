@@ -733,10 +733,13 @@ def upload_recording(L):
     def stamp():
         ver = datetime.datetime.now().strftime("%y%m%d%H%M")
         src = open(L["file"], encoding="utf-8").read()
+        key = "audio_file" if L.get("audio_file") else "glossary_dir"   # a new tag goes on the line after it
         if '"audio_ver"' in src:
             new = re.sub(r'"audio_ver":\s*"[^"]*"', f'"audio_ver": "{ver}"', src, count=1)
+            if new == src and f'"audio_ver": "{ver}"' in src:   # the tag is already this minute's (a second upload in the same minute, or a file written with it)
+                print(f"audio_ver is already {ver}")
+                return ver
         else:
-            key = "audio_file" if L.get("audio_file") else "glossary_dir"   # the tag goes on the line after it
             new = re.sub(r'^(\s*)("' + key + r'":\s*"[^"]*",?)[ \t]*$', lambda m: f'{m.group(1)}{m.group(2).rstrip(",")},\n{m.group(1)}"audio_ver": "{ver}",', src, count=1, flags=re.M)
         if new == src:
             sys.exit(f'could not find "{key}" in {L["file"]}: add "audio_ver": "{ver}" by hand')
