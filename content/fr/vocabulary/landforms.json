@@ -10,6 +10,7 @@
  "img": "img/landform/landforms.svg",
  "img_alt": "An illustrated map of the landforms on this page, labelled in English",
  "glossary_dir": "lessons/noun/landforms/",
+ "audio_ver": "2612110624",
  "groups": [
   {
    "title": "Mountains and countryside",
@@ -220,8 +221,9 @@
     },
     {
      "fr": "mesa",
+     "say": "méza",
      "g": "f",
-     "ipa": "/mesa/",
+     "ipa": "/meza/",
      "en": "mesa",
      "audio": "mesa.mp3"
     },

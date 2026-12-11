@@ -13,7 +13,9 @@ The lesson is the hotspot page of the picture. In G:\\My Drive\\_VIDEO\\<course>
     montagne.mp3        each word with its article ("full": une montagne), said slowly (--speed, 0.8 if not said)
     montagne_n.mp3      the same, at the usual pace: the second time the word is said in the tour, and the answer in recall
     hook.mp3            the opening question ("video_hook")
-    find_montagne.mp3   the question that sends the learner looking for each thing ("video_find": Où est la montagne ?)
+    find_montagne.mp3   the question that sends the learner looking for each thing ("video_find": Où est la montagne ?);
+                        a spot's "find_say" is what the voice reads in its place, when the question shown would be misread
+                        ("find_say": "Où est la méza ?" for la mesa)
     quiz01.mp3 ...      the questions of "video_quiz"
     ask.mp3             the recall question ("video_ask")
                         The questions are said a little slowly (--line-speed), by the voice the lesson names in
@@ -70,7 +72,7 @@ def plan(L, speed, line_speed, only):
             if not p.get("audio"):
                 continue
             stem = os.path.splitext(p["audio"])[0]
-            say = lib.spoken(p.get("full") or p.get("say") or p["fr"]).replace(" / ", ", ")
+            say = lib.spoken(p.get("say") or p.get("full") or p["fr"]).replace(" / ", ", ")   # "say" first: a spelling that steers the voice ("une méza") beats the text shown
             voice, model = p.get("voice") or v["voice"], v.get("word_model") or v["model"]
             out += [(stem + ".mp3", say, voice, model, speed), (stem + "_n.mp3", say, voice, model, 1.0)]
     if only in (None, "questions"):
@@ -81,7 +83,7 @@ def plan(L, speed, line_speed, only):
         for p in [p for s in L.get("slides", []) for p in s.get("spots", [])]:
             q = pan_video.find_question(L, p)
             if q:
-                out.append((f"find_{pan_video.clip_stem(p)}.mp3", lib.spoken(q), asker, v["model"], line_speed))
+                out.append((f"find_{pan_video.clip_stem(p)}.mp3", lib.spoken(p.get("find_say") or q), asker, v["model"], line_speed))
         for n, q in enumerate(L.get("video_quiz") or [], 1):
             out.append((f"quiz{n:02d}.mp3", lib.spoken(q["q"]), asker, v["model"], line_speed))
         if text("video_ask"):

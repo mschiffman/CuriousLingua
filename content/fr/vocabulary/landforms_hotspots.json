@@ -7,7 +7,7 @@
  "legacy": "fr/grammar/noun/hs-landform.html",
  "intro": "Explore: tap a dot to see and hear the word. Quiz: a word is asked, tap where it is in the picture.",
  "glossary_dir": "lessons/noun/landforms/",
- "audio_ver": "2611200606",
+ "audio_ver": "2612110624",
  "slides": [
   {
    "img": "img/landform/slide1.jpg",
@@ -62,8 +62,9 @@
      "x": 51.0,
      "y": 20.0,
      "fr": "mesa",
+     "say": "méza",
      "g": "f",
-     "ipa": "/mesa/",
+     "ipa": "/meza/",
      "en": "mesa",
      "audio": "mesa.mp3"
     },

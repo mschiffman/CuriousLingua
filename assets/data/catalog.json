@@ -1005,6 +1005,21 @@
   "quiz": false
  },
  {
+  "id": "fr/vocabulary/desert_hotspots",
+  "url": "fr/vocabulary/desert_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "title": "Le désert et le volcan",
+  "clips": 0,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/vocabulary/famille",
   "url": "fr/vocabulary/famille.html",
   "course": "fr",
@@ -1016,6 +1031,21 @@
   "title": "La famille",
   "clips": 0,
   "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/vocabulary/glace_hotspots",
+  "url": "fr/vocabulary/glace_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "title": "La glace et le froid",
+  "clips": 0,
+  "images": 1,
   "audio": "wired",
   "quiz": false
  },
