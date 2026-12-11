@@ -975,6 +975,21 @@
   "quiz": true
  },
  {
+  "id": "fr/vocabulary/cote_hotspots",
+  "url": "fr/vocabulary/cote_hotspots.html",
+  "course": "fr",
+  "strand": "vocabulary",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "title": "La côte",
+  "clips": 0,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/vocabulary/cuisine_hotspots",
   "url": "fr/vocabulary/cuisine_hotspots.html",
   "course": "fr",

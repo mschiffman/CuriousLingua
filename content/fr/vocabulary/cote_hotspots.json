@@ -1,0 +1,195 @@
+{
+  "code": "F29",
+  "title": "La côte",
+  "subtitle": "The coast: one wide picture, from the cliffs to the open ocean",
+  "level": "a2",
+  "topic": "Planet Earth",
+  "type": "hotspots",
+  "video": "https://youtu.be/QcvtNR8BAsk",
+  "review": "Written by Claude on 11 December 2026. Check the French words, the genders and the English. The eight boxes were placed by measuring the picture: tap each once in Explore to confirm. \"lx\" and \"ly\" say where the video writes each word on the picture. The sea and the ocean are shown with \"la\" and \"l'\" (la mer, l'océan), the way they are said of a view; the six others with un or une. The cove is \"une crique\", the everyday word; \"une anse\" is given as its second word in the English and the intro (Les reliefs has the two together). Which water is the sea and which the ocean is a convention of this picture: the calmer water off the bay is la mer, the darker open water past the cape is l'océan. The word clips are the usual-pace takes made for the video by record_slow_clear.bat on 11 December 2026, copied into this page's own folder, so Les reliefs keeps its old clips of the bare words. The video's questions (\"video_hook\", \"video_find\", \"video_quiz\") were written by Claude on 11 December 2026: check the French. There is no Emma and Lucas scene for this video.",
+  "intro": "Eight things you see from a cliff path above the sea. Explore: tap a thing to see and hear its name. Quiz: a word is asked, tap where it is. Say it: one thing lights up; say its word aloud, with its article, then check. A small cove is une crique; you will also meet une anse.",
+  "glossary_dir": "fr/vocabulary/cote/",
+  "audio_ver": "2612110524",
+  "related": [
+    "fr/vocabulary/landforms",
+    "fr/vocabulary/montagne_hotspots",
+    "fr/vocabulary/rivieres_hotspots"
+  ],
+  "keywords": [
+    "paysage",
+    "landscape",
+    "landforms",
+    "reliefs",
+    "côte",
+    "coast",
+    "seaside",
+    "bord de mer",
+    "mer",
+    "sea",
+    "océan",
+    "ocean",
+    "plage",
+    "beach",
+    "baie",
+    "bay",
+    "crique",
+    "anse",
+    "cove",
+    "falaise",
+    "cliff",
+    "cap",
+    "cape",
+    "île",
+    "island",
+    "nature"
+  ],
+  "video_hook": {
+    "text": "Tu connais ces huit mots en français ?"
+  },
+  "video_find": "Où est {the} ?",
+  "video_quiz": [
+    {
+      "q": "Qu'est-ce qu'il y a au pied de la falaise ?",
+      "answer": "crique"
+    },
+    {
+      "q": "Qu'est-ce qu'il y a au bord de la baie ?",
+      "answer": "plage"
+    },
+    {
+      "q": "Qu'est-ce qu'il y a derrière le cap ?",
+      "answer": "île"
+    }
+  ],
+  "video_voice": {
+    "question": "q3NYiGPH7m2zMHydaJVv"
+  },
+  "slides": [
+    {
+      "img": "img/landform/coast.jpg",
+      "alt": "Une grande côte peinte : une haute falaise, une petite crique à son pied, une longue plage de sable autour d'une grande baie, la mer, une île verte au large, un cap rocheux et, au loin, l'océan.",
+      "spots": [
+        {
+          "x": 13.0,
+          "y": 52.5,
+          "w": 16.0,
+          "h": 39.0,
+          "lx": 13.5,
+          "ly": 50.0,
+          "fr": "falaise",
+          "full": "une falaise",
+          "say": "une falaise",
+          "g": "f",
+          "ipa": "/falɛz/",
+          "en": "cliff",
+          "audio": "falaise.mp3"
+        },
+        {
+          "x": 23.0,
+          "y": 82.0,
+          "w": 11.0,
+          "h": 20.0,
+          "lx": 23.5,
+          "ly": 83.0,
+          "fr": "crique",
+          "full": "une crique",
+          "say": "une crique",
+          "g": "f",
+          "ipa": "/kʀik/",
+          "en": "cove (also: une anse)",
+          "audio": "crique.mp3"
+        },
+        {
+          "x": 41.0,
+          "y": 72.0,
+          "w": 24.0,
+          "h": 22.0,
+          "lx": 36.0,
+          "ly": 72.0,
+          "fr": "plage",
+          "full": "une plage",
+          "say": "une plage",
+          "g": "f",
+          "ipa": "/plaʒ/",
+          "en": "beach",
+          "audio": "plage.mp3"
+        },
+        {
+          "x": 54.0,
+          "y": 49.0,
+          "w": 24.0,
+          "h": 26.0,
+          "lx": 50.0,
+          "ly": 46.0,
+          "fr": "baie",
+          "full": "une baie",
+          "say": "une baie",
+          "g": "f",
+          "ipa": "/bɛ/",
+          "en": "bay",
+          "audio": "baie.mp3"
+        },
+        {
+          "x": 60.0,
+          "y": 28.0,
+          "w": 18.0,
+          "h": 14.0,
+          "lx": 60.0,
+          "ly": 29.0,
+          "fr": "mer",
+          "full": "la mer",
+          "say": "la mer",
+          "g": "f",
+          "ipa": "/mɛʀ/",
+          "en": "sea",
+          "audio": "mer.mp3"
+        },
+        {
+          "x": 77.5,
+          "y": 41.0,
+          "w": 20.0,
+          "h": 20.0,
+          "lx": 77.0,
+          "ly": 41.0,
+          "fr": "île",
+          "full": "une île",
+          "say": "une île",
+          "g": "f",
+          "ipa": "/il/",
+          "en": "island",
+          "audio": "île.mp3"
+        },
+        {
+          "x": 75.0,
+          "y": 78.0,
+          "w": 22.0,
+          "h": 40.0,
+          "lx": 73.0,
+          "ly": 72.0,
+          "fr": "cap",
+          "full": "un cap",
+          "say": "un cap",
+          "g": "m",
+          "ipa": "/kap/",
+          "en": "cape, headland",
+          "audio": "cap.mp3"
+        },
+        {
+          "x": 93.5,
+          "y": 42.0,
+          "w": 12.0,
+          "h": 40.0,
+          "lx": 92.0,
+          "ly": 35.0,
+          "fr": "océan",
+          "full": "l'océan",
+          "say": "l'océan",
+          "g": "m",
+          "ipa": "/ɔseɑ̃/",
+          "en": "ocean",
+          "audio": "ocean.mp3"
+        }
+      ]
+    }
+  ]
+}
