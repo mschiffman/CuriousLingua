@@ -1,0 +1,178 @@
+{
+ "title": "Ératosthène : exercices",
+ "subtitle": "Cinq exercices sur le texte",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "eratosthenes",
+ "review": "Written by Claude from the lesson text. Check the French and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. Vrai ou faux",
+   "items": [
+    {
+     "q": "Ératosthène vient de Cyrène, une ville grecque dans l’actuelle Libye.",
+     "answer": true
+    },
+    {
+     "q": "À Syène, le soleil éclaire le fond d’un puits à midi, le jour le plus court de l’année.",
+     "answer": false
+    },
+    {
+     "q": "À Alexandrie, au même moment, le bâton n’a pas d’ombre.",
+     "answer": false
+    },
+    {
+     "q": "L’angle mesuré par Ératosthène est d’environ sept degrés.",
+     "answer": true
+    },
+    {
+     "q": "À l’époque, on estimait la distance entre les deux villes à cinquante mille stades.",
+     "answer": false
+    },
+    {
+     "q": "Ératosthène dirige la grande bibliothèque d’Alexandrie.",
+     "answer": true
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Questions à choix multiples",
+   "items": [
+    {
+     "q": "Que savaient déjà les savants grecs de l’époque ?",
+     "options": [
+      "La taille de la Terre",
+      "Que la Terre est ronde",
+      "La distance jusqu’au soleil"
+     ],
+     "answer": 1,
+     "why": "« Comme les savants grecs de son époque, il sait déjà que la Terre est ronde. »"
+    },
+    {
+     "q": "Que veut dire l’absence d’ombre à Syène ?",
+     "options": [
+      "Le soleil est pile au-dessus des têtes",
+      "Le ciel est couvert",
+      "Le bâton est trop petit"
+     ],
+     "answer": 0,
+     "why": "« Ça veut dire que le soleil est pile au-dessus des têtes : pas d’ombre, rien du tout. »"
+    },
+    {
+     "q": "À quoi correspondent sept degrés ?",
+     "options": [
+      "À la moitié d’un tour",
+      "À un dixième d’un tour",
+      "À un cinquantième d’un tour complet"
+     ],
+     "answer": 2,
+     "why": "« … à peu près sept degrés, soit un cinquantième d’un tour complet. »"
+    },
+    {
+     "q": "Pourquoi les rayons du soleil arrivent-ils presque parallèles ?",
+     "options": [
+      "Parce que la Terre est ronde",
+      "Parce que le soleil est très loin",
+      "Parce qu’il est midi"
+     ],
+     "answer": 1,
+     "why": "« Le soleil est tellement loin que ses rayons arrivent presque parallèles. »"
+    },
+    {
+     "q": "Combien de stades donne le calcul d’Ératosthène ?",
+     "options": [
+      "Cinq mille",
+      "Deux cent cinquante mille",
+      "Quarante mille"
+     ],
+     "answer": 1,
+     "why": "« … cinq mille fois cinquante, ça fait deux cent cinquante mille stades. »"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complétez les phrases",
+   "items": [
+    {
+     "before": "Et pourtant, un homme va mesurer le tour de la Terre entière… avec un bâton, une",
+     "answer": "ombre",
+     "after": "et sa tête."
+    },
+    {
+     "before": "Et il dirige la grande",
+     "answer": "bibliothèque",
+     "after": "d’Alexandrie, rien que ça."
+    },
+    {
+     "before": "Le jour le plus long de l’année, à midi pile, le soleil éclaire le fond d’un",
+     "answer": "puits",
+     "after": "."
+    },
+    {
+     "before": "Le soleil est tellement loin que ses rayons arrivent presque",
+     "answer": "parallèles",
+     "after": "."
+    },
+    {
+     "before": "Il lui manque plus qu’une chose : la",
+     "answer": "distance",
+     "after": "entre les deux villes."
+    },
+    {
+     "before": "Bref, pas besoin de",
+     "answer": "fusée",
+     "after": ": une ombre, un peu de géométrie, beaucoup de curiosité, et le tour est joué."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Questions ouvertes",
+   "note": "Ces questions sont ouvertes. Discutez de vos réponses avec votre professeur ou un camarade.",
+   "items": [
+    {
+     "q": "Sans regarder le texte, résumez-le en trois phrases.",
+     "model": "Il y a plus de 2 200 ans, le savant grec Ératosthène a voulu savoir quelle est la taille de la Terre. À midi, le jour le plus long, le soleil éclairait le fond d’un puits à Syène, mais un bâton faisait une ombre à Alexandrie. Avec l’angle de cette ombre et la distance entre les deux villes, il a calculé le tour de la Terre : environ 40 000 kilomètres."
+    },
+    {
+     "q": "Pourquoi l’histoire du puits de Syène intéresse-t-elle Ératosthène ?",
+     "model": "Parce qu’elle montre que le soleil est exactement au-dessus de Syène à midi, le jour le plus long. Il se demande alors ce qui se passe au même moment à Alexandrie."
+    },
+    {
+     "q": "Pourquoi le sol doit-il être courbé entre Syène et Alexandrie ?",
+     "model": "Les rayons du soleil arrivent presque parallèles. Si l’ombre n’est pas la même dans les deux villes, c’est que le sol n’a pas la même inclinaison : il est courbé."
+    },
+    {
+     "q": "Comment Ératosthène passe-t-il de l’angle au tour de la Terre ?",
+     "model": "Sept degrés, c’est un cinquantième d’un tour complet. La distance entre les deux villes est donc un cinquantième du tour de la Terre : il la multiplie par cinquante."
+    },
+    {
+     "q": "Connaissez-vous une autre grande découverte faite avec très peu de moyens ? Laquelle ?",
+     "model": "Réponse libre."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Remettez dans l’ordre",
+   "intro": "Remettez les étapes dans l’ordre de l’histoire.",
+   "items": [
+    "Ératosthène entend parler du puits de Syène",
+    "Il se demande ce qui se passe à Alexandrie au même moment",
+    "Il regarde l’ombre d’un bâton à midi",
+    "Il trouve un angle d’environ sept degrés",
+    "Il multiplie la distance par cinquante"
+   ],
+   "start": [
+    2,
+    4,
+    0,
+    3,
+    1
+   ]
+  }
+ ]
+}

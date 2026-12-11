@@ -1,0 +1,749 @@
+{
+ "title": "Le béton romain : la pierre qui se répare toute seule",
+ "subtitle": "Pourquoi les ports romains tiennent encore debout après deux mille ans",
+ "level": "b2",
+ "topic": "History",
+ "type": "text",
+ "register": "casual, spoken (tu), fascinated; « ne » dropped in four spoken negatives, noted in the glosses",
+ "review": "Text, sentence split, English translations, glosses and IPA by Claude (Dec 2026): check them. The science: seawater reacting with the volcanic ash grows new crystals (aluminous tobermorite, phillipsite; Jackson et al., 2017); the white lime lumps refill cracks (Seymour, Masic et al., MIT, 2023); Pliny the Elder is paraphrased, not quoted.",
+ "img": "img/Fr-read/beton_romain.jpg",
+ "img_alt": "Roman workers building a harbour wall in the sea, packing concrete into wooden frames",
+ "audio_file": "lessons/read/beton_romain/audio.mp3",
+ "audio_ver": "2612110959",
+ "voice": {
+  "narrator": "fUzMXGEwYWmfjFB2ZfeA"
+ },
+ "voice_model": "eleven_v4",
+ "support": [
+  "en"
+ ],
+ "paragraphs": [
+  [
+   {
+    "text": "Tu sais combien de temps tient un quai en béton moderne, au bord de la mer ?",
+    "tr": {
+     "en": "Do you know how long a modern concrete quay lasts by the sea?"
+    },
+    "gloss": {
+     "tient": [
+      "/tjɛ̃/",
+      "lasts, holds up",
+      "tenir /təniʀ/"
+     ],
+     "un quai": [
+      "/œ̃ ke/",
+      "a quay, a wharf"
+     ],
+     "béton": [
+      "/betɔ̃/",
+      "concrete",
+      "le béton /lə betɔ̃/"
+     ]
+    },
+    "t": [
+     7.18,
+     10.81
+    ]
+   },
+   {
+    "text": "Quelques dizaines d’années, souvent.",
+    "tr": {
+     "en": "A few decades, often."
+    },
+    "gloss": {
+     "Quelques dizaines d’années": [
+      "/kɛlk(ə) dizɛn dane/",
+      "a few decades",
+      "une dizaine /yn dizɛn/"
+     ]
+    },
+    "t": [
+     11.18,
+     13.05
+    ]
+   },
+   {
+    "text": "Le sel ronge l’acier caché à l’intérieur, le béton se fissure, et il faut tout réparer.",
+    "tr": {
+     "en": "The salt eats away the steel hidden inside, the concrete cracks, and everything has to be repaired."
+    },
+    "gloss": {
+     "ronge": [
+      "/ʀɔ̃ʒ/",
+      "eats away at",
+      "ronger /ʀɔ̃ʒe/"
+     ],
+     "l’acier": [
+      "/lasje/",
+      "steel",
+      "l’acier (m.) /lasje/"
+     ],
+     "se fissure": [
+      "/sə fisyʀ/",
+      "cracks",
+      "se fissurer /sə fisyʀe/"
+     ]
+    },
+    "t": [
+     13.46,
+     18.81
+    ]
+   },
+   {
+    "text": "Maintenant, regarde les ports romains : certains sont encore là, les pieds dans l’eau, depuis deux mille ans.",
+    "tr": {
+     "en": "Now look at the Roman harbours: some are still there, standing in the water, after two thousand years."
+    },
+    "gloss": {
+     "les pieds dans l’eau": [
+      "/le pje dɑ̃ lo/",
+      "right in the water (literally ‘with their feet in the water’)"
+     ]
+    },
+    "t": [
+     19.34,
+     25.21
+    ]
+   },
+   {
+    "text": "Et le plus fou, c’est que leur béton s’est renforcé avec le temps.",
+    "tr": {
+     "en": "And the craziest part is that their concrete has got stronger over time."
+    },
+    "gloss": {
+     "le plus fou": [
+      "/lə ply fu/",
+      "the craziest thing"
+     ],
+     "s’est renforcé": [
+      "/sɛ ʀɑ̃fɔʀse/",
+      "has got stronger",
+      "se renforcer /sə ʀɑ̃fɔʀse/"
+     ]
+    },
+    "t": [
+     25.54,
+     28.89
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Alors, c’est quoi, la recette ?",
+    "tr": {
+     "en": "So what’s the recipe?"
+    },
+    "gloss": {
+     "c’est quoi": [
+      "/sɛ kwa/",
+      "what is it? (spoken word order, for « qu’est-ce que c’est ? »)"
+     ]
+    },
+    "t": [
+     29.34,
+     31.37
+    ]
+   },
+   {
+    "text": "Les Romains mélangeaient de la chaux, des morceaux de pierre et un ingrédient un peu magique : une cendre volcanique qu’on trouvait près de Naples, autour de Pouzzoles.",
+    "tr": {
+     "en": "The Romans mixed lime, chunks of stone and a slightly magical ingredient: a volcanic ash found near Naples, around Pozzuoli."
+    },
+    "gloss": {
+     "la chaux": [
+      "/la ʃo/",
+      "lime (the white powder made by heating limestone)"
+     ],
+     "une cendre volcanique": [
+      "/yn sɑ̃dʀ vɔlkanik/",
+      "a volcanic ash"
+     ],
+     "Pouzzoles": [
+      "/puzɔl/",
+      "Pozzuoli, a town on the Bay of Naples"
+     ]
+    },
+    "t": [
+     32.01,
+     40.81
+    ]
+   },
+   {
+    "text": "D’ailleurs, aujourd’hui encore, on l’appelle la pouzzolane.",
+    "tr": {
+     "en": "In fact, even today it’s called pozzolana."
+    },
+    "gloss": {
+     "D’ailleurs": [
+      "/dajœʀ/",
+      "in fact, by the way"
+     ],
+     "la pouzzolane": [
+      "/la puzɔlan/",
+      "pozzolana, volcanic ash used in cement"
+     ]
+    },
+    "t": [
+     41.3,
+     45.05
+    ]
+   },
+   {
+    "text": "Pour construire un port, ils tassaient ce mélange dans des coffrages en bois plongés directement dans la mer.",
+    "tr": {
+     "en": "To build a harbour, they packed this mixture into wooden frames lowered straight into the sea."
+    },
+    "gloss": {
+     "tassaient": [
+      "/tasɛ/",
+      "packed down",
+      "tasser /tase/"
+     ],
+     "des coffrages": [
+      "/de kɔfʀaʒ/",
+      "moulds, frames for pouring concrete",
+      "un coffrage /œ̃ kɔfʀaʒ/"
+     ]
+    },
+    "t": [
+     45.58,
+     50.97
+    ]
+   },
+   {
+    "text": "Oui, dans l’eau de mer. Exprès.",
+    "tr": {
+     "en": "Yes, in seawater. On purpose."
+    },
+    "gloss": {
+     "Exprès": [
+      "/ɛkspʀɛ/",
+      "on purpose, deliberately"
+     ]
+    },
+    "t": [
+     51.3,
+     53.93
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Pendant des siècles, personne savait vraiment pourquoi ça marchait si bien.",
+    "tr": {
+     "en": "For centuries, nobody really knew why it worked so well."
+    },
+    "gloss": {
+     "personne savait": [
+      "/pɛʀsɔn savɛ/",
+      "nobody knew (spoken: the « ne » is dropped; it stays in writing and in formal speech: personne ne savait)"
+     ]
+    },
+    "t": [
+     54.38,
+     58.09
+    ]
+   },
+   {
+    "text": "Pline l’Ancien, un savant romain, racontait déjà que ce béton devenait un seul bloc de pierre, plus solide de jour en jour.",
+    "tr": {
+     "en": "Pliny the Elder, a Roman scholar, was already saying that this concrete turned into a single block of stone, stronger by the day."
+    },
+    "gloss": {
+     "Pline l’Ancien": [
+      "/plin lɑ̃sjɛ̃/",
+      "Pliny the Elder (AD 23–79)"
+     ],
+     "de jour en jour": [
+      "/də ʒuʀ ɑ̃ ʒuʀ/",
+      "day by day, by the day"
+     ]
+    },
+    "t": [
+     58.66,
+     66.25
+    ]
+   },
+   {
+    "text": "Il y a quelques années, des chercheurs ont enfin regardé ce béton au microscope.",
+    "tr": {
+     "en": "A few years ago, researchers finally looked at this concrete under a microscope."
+    },
+    "gloss": {
+     "des chercheurs": [
+      "/de ʃɛʀʃœʀ/",
+      "researchers",
+      "un chercheur /œ̃ ʃɛʀʃœʀ/"
+     ]
+    },
+    "t": [
+     66.78,
+     71.13
+    ]
+   },
+   {
+    "text": "Et là, surprise : l’eau de mer qui s’infiltre réagit avec la cendre volcanique, et de nouveaux cristaux poussent à l’intérieur.",
+    "tr": {
+     "en": "And there, surprise: the seawater that seeps in reacts with the volcanic ash, and new crystals grow inside."
+    },
+    "gloss": {
+     "s’infiltre": [
+      "/sɛ̃filtʀ/",
+      "seeps in",
+      "s’infiltrer /sɛ̃filtʀe/"
+     ],
+     "poussent": [
+      "/pus/",
+      "grow",
+      "pousser /puse/"
+     ]
+    },
+    "t": [
+     71.34,
+     79.37
+    ]
+   },
+   {
+    "text": "Ces cristaux bouchent les petits trous et les fissures, comme si la pierre se recousait toute seule.",
+    "tr": {
+     "en": "These crystals plug the little holes and cracks, as if the stone were stitching itself back together."
+    },
+    "gloss": {
+     "bouchent": [
+      "/buʃ/",
+      "plug, fill in",
+      "boucher /buʃe/"
+     ],
+     "se recousait": [
+      "/sə ʀəkuzɛ/",
+      "was sewing itself back up",
+      "se recoudre /sə ʀəkudʀ/"
+     ]
+    },
+    "t": [
+     79.82,
+     84.89
+    ]
+   },
+   {
+    "text": "Bref, là où notre béton s’abîme, le leur se répare.",
+    "tr": {
+     "en": "In short, where our concrete gets damaged, theirs repairs itself."
+    },
+    "gloss": {
+     "Bref": [
+      "/bʀɛf/",
+      "in short, anyway"
+     ],
+     "s’abîme": [
+      "/sabim/",
+      "gets damaged, wears out",
+      "s’abîmer /sabime/"
+     ]
+    },
+    "t": [
+     85.34,
+     89.21
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Et c’est pas tout !",
+    "tr": {
+     "en": "And that’s not all!"
+    },
+    "gloss": {
+     "c’est pas tout": [
+      "/sɛ pa tu/",
+      "that’s not all (spoken: the « ne » is dropped; it stays in writing and in formal speech: ce n’est pas tout)"
+     ]
+    },
+    "t": [
+     89.5,
+     90.49
+    ]
+   },
+   {
+    "text": "Dans le béton romain, on trouve des petits grains blancs de chaux, qu’on a longtemps pris pour des erreurs de mélange.",
+    "tr": {
+     "en": "In Roman concrete you find little white lumps of lime, which were long taken for mixing mistakes."
+    },
+    "gloss": {
+     "pris pour": [
+      "/pʀi puʀ/",
+      "taken for, mistaken for",
+      "prendre pour /pʀɑ̃dʀ puʀ/"
+     ]
+    },
+    "t": [
+     90.94,
+     96.57
+    ]
+   },
+   {
+    "text": "En fait, c’est une astuce.",
+    "tr": {
+     "en": "In fact, it’s a trick."
+    },
+    "gloss": {
+     "une astuce": [
+      "/yn astys/",
+      "a clever trick"
+     ]
+    },
+    "t": [
+     96.94,
+     98.65
+    ]
+   },
+   {
+    "text": "Quand une fissure apparaît et que l’eau entre, ces grains se dissolvent un peu, et leur calcium va reboucher la fissure.",
+    "tr": {
+     "en": "When a crack appears and water gets in, these lumps dissolve a little, and their calcium goes and fills the crack back up."
+    },
+    "gloss": {
+     "une fissure": [
+      "/yn fisyʀ/",
+      "a crack"
+     ],
+     "se dissolvent": [
+      "/sə disɔlv/",
+      "dissolve",
+      "se dissoudre /sə disudʀ/"
+     ],
+     "reboucher": [
+      "/ʀ(ə)buʃe/",
+      "to fill back up, to plug again"
+     ]
+    },
+    "t": [
+     99.02,
+     105.53
+    ]
+   },
+   {
+    "text": "Un béton qui se soigne tout seul, il y a deux mille ans !",
+    "tr": {
+     "en": "A concrete that heals itself, two thousand years ago!"
+    },
+    "gloss": {
+     "se soigne": [
+      "/sə swaɲ/",
+      "heals itself, takes care of itself",
+      "se soigner /sə swaɲe/"
+     ]
+    },
+    "t": [
+     105.94,
+     109.29
+    ]
+   }
+  ],
+  [
+   {
+    "text": "La plus belle preuve de tout ça, c’est sans doute le Panthéon, à Rome.",
+    "tr": {
+     "en": "The most beautiful proof of all this is probably the Pantheon, in Rome."
+    },
+    "gloss": {
+     "sans doute": [
+      "/sɑ̃ dut/",
+      "probably, no doubt"
+     ]
+    },
+    "t": [
+     109.93,
+     113.77
+    ]
+   },
+   {
+    "text": "Sa coupole a presque deux mille ans, et c’est toujours la plus grande coupole du monde en béton non armé.",
+    "tr": {
+     "en": "Its dome is almost two thousand years old, and it’s still the largest unreinforced concrete dome in the world."
+    },
+    "gloss": {
+     "coupole": [
+      "/kupɔl/",
+      "dome",
+      "une coupole /yn kupɔl/"
+     ],
+     "béton non armé": [
+      "/betɔ̃ nɔ̃ aʀme/",
+      "unreinforced concrete (with no steel bars inside)"
+     ]
+    },
+    "t": [
+     114.14,
+     119.61
+    ]
+   },
+   {
+    "text": "Pas une seule barre d’acier à l’intérieur, et elle tient toujours.",
+    "tr": {
+     "en": "Not a single steel bar inside, and it’s still standing."
+    },
+    "gloss": {
+     "elle tient toujours": [
+      "/ɛl tjɛ̃ tuʒuʀ/",
+      "it still holds up, it’s still standing"
+     ]
+    },
+    "t": [
+     120.1,
+     123.61
+    ]
+   },
+   {
+    "text": "Pour l’alléger, les Romains ont mis des pierres de plus en plus légères vers le haut, jusqu’à de la pierre ponce.",
+    "tr": {
+     "en": "To make it lighter, the Romans used lighter and lighter stones towards the top, right up to pumice."
+    },
+    "gloss": {
+     "l’alléger": [
+      "/laleʒe/",
+      "make it lighter",
+      "alléger /aleʒe/"
+     ],
+     "de plus en plus": [
+      "/də ply(z) ɑ̃ ply/",
+      "more and more"
+     ],
+     "la pierre ponce": [
+      "/la pjɛʀ pɔ̃s/",
+      "pumice (a very light volcanic stone)"
+     ]
+    },
+    "t": [
+     124.1,
+     129.69
+    ]
+   }
+  ],
+  [
+   {
+    "text": "Aujourd’hui, des ingénieurs étudient cette vieille recette pour inventer des bétons plus durables, qui demandent moins d’énergie.",
+    "tr": {
+     "en": "Today, engineers are studying this old recipe to invent longer-lasting concretes that need less energy."
+    },
+    "gloss": {
+     "durables": [
+      "/dyʀabl/",
+      "long-lasting",
+      "durable /dyʀabl/"
+     ]
+    },
+    "t": [
+     130.26,
+     136.81
+    ]
+   },
+   {
+    "text": "Pas mal, pour des gens qui avaient ni microscope ni laboratoire.",
+    "tr": {
+     "en": "Not bad for people who had neither a microscope nor a laboratory."
+    },
+    "gloss": {
+     "ni microscope ni laboratoire": [
+      "/ni mikʀɔskɔp ni labɔʀatwaʀ/",
+      "neither a microscope nor a laboratory (spoken: the « ne » is dropped; it stays in writing and in formal speech: qui n’avaient ni… ni…)"
+     ]
+    },
+    "t": [
+     137.26,
+     141.05
+    ]
+   },
+   {
+    "text": "La prochaine fois que tu marches sur un vieux quai, pense aux Romains.",
+    "tr": {
+     "en": "Next time you walk along an old quay, think of the Romans."
+    },
+    "t": [
+     141.66,
+     145.21
+    ]
+   },
+   {
+    "text": "Leur béton a pas fini de nous étonner.",
+    "tr": {
+     "en": "Their concrete hasn’t finished amazing us."
+    },
+    "gloss": {
+     "a pas fini de nous étonner": [
+      "/a pa fini də nu(z) etɔne/",
+      "hasn’t finished amazing us (spoken: the « ne » is dropped; it stays in writing and in formal speech: n’a pas fini)",
+      "étonner /etɔne/"
+     ]
+    },
+    "t": [
+     145.54,
+     147.61
+    ]
+   }
+  ]
+ ],
+ "glossary_dir": "lessons/read/beton_romain/",
+ "glossary": [
+  {
+   "word": "le béton",
+   "en": "concrete",
+   "audio": "01.mp3"
+  },
+  {
+   "word": "un quai",
+   "en": "a quay, a wharf",
+   "audio": "02.mp3"
+  },
+  {
+   "word": "tenir",
+   "en": "to last, to hold up",
+   "audio": "03.mp3"
+  },
+  {
+   "word": "quelques dizaines d’années",
+   "en": "a few decades",
+   "audio": "04.mp3"
+  },
+  {
+   "word": "ronger",
+   "en": "to eat away at",
+   "audio": "05.mp3"
+  },
+  {
+   "word": "l’acier",
+   "en": "steel",
+   "audio": "06.mp3"
+  },
+  {
+   "word": "se fissurer",
+   "en": "to crack",
+   "audio": "07.mp3"
+  },
+  {
+   "word": "les pieds dans l’eau",
+   "en": "right in the water",
+   "audio": "08.mp3"
+  },
+  {
+   "word": "se renforcer",
+   "en": "to get stronger",
+   "audio": "09.mp3"
+  },
+  {
+   "word": "la chaux",
+   "en": "lime",
+   "audio": "10.mp3"
+  },
+  {
+   "word": "une cendre volcanique",
+   "en": "a volcanic ash",
+   "audio": "11.mp3"
+  },
+  {
+   "word": "la pouzzolane",
+   "en": "pozzolana",
+   "audio": "12.mp3"
+  },
+  {
+   "word": "tasser",
+   "en": "to pack down",
+   "audio": "13.mp3"
+  },
+  {
+   "word": "un coffrage",
+   "en": "a mould, a frame for concrete",
+   "audio": "14.mp3"
+  },
+  {
+   "word": "exprès",
+   "en": "on purpose",
+   "audio": "15.mp3"
+  },
+  {
+   "word": "de jour en jour",
+   "en": "day by day",
+   "audio": "16.mp3"
+  },
+  {
+   "word": "un chercheur",
+   "en": "a researcher",
+   "audio": "17.mp3"
+  },
+  {
+   "word": "s’infiltrer",
+   "en": "to seep in",
+   "audio": "18.mp3"
+  },
+  {
+   "word": "boucher",
+   "en": "to plug, to fill in",
+   "audio": "19.mp3"
+  },
+  {
+   "word": "se recoudre",
+   "en": "to sew itself back up",
+   "audio": "20.mp3"
+  },
+  {
+   "word": "s’abîmer",
+   "en": "to get damaged",
+   "audio": "21.mp3"
+  },
+  {
+   "word": "prendre pour",
+   "en": "to mistake for",
+   "audio": "22.mp3"
+  },
+  {
+   "word": "une astuce",
+   "en": "a clever trick",
+   "audio": "23.mp3"
+  },
+  {
+   "word": "une fissure",
+   "en": "a crack",
+   "audio": "24.mp3"
+  },
+  {
+   "word": "se dissoudre",
+   "en": "to dissolve",
+   "audio": "25.mp3"
+  },
+  {
+   "word": "se soigner",
+   "en": "to heal, to take care of oneself",
+   "audio": "26.mp3"
+  },
+  {
+   "word": "une coupole",
+   "en": "a dome",
+   "audio": "27.mp3"
+  },
+  {
+   "word": "le béton non armé",
+   "en": "unreinforced concrete",
+   "audio": "28.mp3"
+  },
+  {
+   "word": "alléger",
+   "en": "to make lighter",
+   "audio": "29.mp3"
+  },
+  {
+   "word": "la pierre ponce",
+   "en": "pumice",
+   "audio": "30.mp3"
+  },
+  {
+   "word": "durable",
+   "en": "long-lasting",
+   "audio": "31.mp3"
+  },
+  {
+   "word": "ne pas avoir fini de",
+   "en": "not to have finished (doing something)",
+   "audio": "32.mp3"
+  }
+ ]
+}

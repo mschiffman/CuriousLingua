@@ -1,0 +1,285 @@
+{
+  "code": "L15",
+  "video": "https://youtube.com/shorts/u1dc4DTErpM",
+  "title": "Eratosthenes: Emma Has Read the Article",
+  "subtitle": "Emma explains how a Greek measured the Earth with a stick. Lucas still can't find the tape measure.",
+  "level": "b2",
+  "topic": "Listen and answer",
+  "type": "dialogue",
+  "related": ["eng/reading/eratosthenes"],
+  "review": "Script, notes and questions written by Claude on 11 December 2026: check them. Rewritten for English from fr/listening/l014_eratosthenes (same four scenes, so the same four pictures serve both videos; new jokes). It reuses the words of eng/reading/eratosthenes (astonishing, all-rounder, curious, well, overhead, unmistakable, rays, parallel, curving, in other words, reckoned, stadia, child's play). Voices copied from l007. No Burmese.",
+  "intro": "Emma has read how Eratosthenes measured the whole Earth with a stick and a shadow. Lucas hasn't, and is mostly worried about the tape measure. Four short scenes, about 3 minutes. It goes with the reading text “Eratosthenes: Measuring the Earth with a Stick” and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "eng/listening/l015_eratosthenes/",
+  "aud_ext": "mp3?v=2612110921",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "Eratosthenes",
+    "circumference of the Earth",
+    "shadow",
+    "stick",
+    "Alexandria",
+    "Syene",
+    "ancient Greece"
+  ],
+  "sections": [
+    {
+      "title": "The Stick",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, how did people first measure the distance around the Earth?"
+        },
+        {
+          "who": "L",
+          "text": "Easy. Satellites."
+        },
+        {
+          "who": "E",
+          "text": "More than two thousand two hundred years ago."
+        },
+        {
+          "who": "L",
+          "text": "Very old satellites."
+        },
+        {
+          "who": "E",
+          "text": "A stick. A Greek scholar called Eratosthenes did it with a stick and a shadow. It's astonishing.",
+          "note": "astonishing = very surprising."
+        },
+        {
+          "who": "L",
+          "text": "A stick? I can't even find the tape measure."
+        },
+        {
+          "who": "E",
+          "text": "He ran the great Library of Alexandria. Maths, astronomy, poetry, geography. A true all-rounder.",
+          "note": "an all-rounder = someone who is good at many different things. Maths is British; Americans say math."
+        },
+        {
+          "who": "L",
+          "text": "Like me."
+        },
+        {
+          "who": "E",
+          "text": "You're not an all-rounder. You're all over the place.",
+          "note": "all over the place = disorganised, messy. A play on all-rounder."
+        }
+      ]
+    },
+    {
+      "title": "The Well",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Then he heard a curious report. In Syene, far to the south, on the longest day of the year, at exactly midday, the sun shone straight down a well and lit up the water at the bottom.",
+          "note": "curious = strange and interesting."
+        },
+        {
+          "who": "L",
+          "text": "Who was at the bottom of the well to see it?"
+        },
+        {
+          "who": "E",
+          "text": "Nobody, Lucas. They looked down from the top."
+        },
+        {
+          "who": "L",
+          "text": "Oh. Less dramatic."
+        },
+        {
+          "who": "E",
+          "text": "It means the sun was directly overhead. No shadows at all. So Eratosthenes wondered: what happens in Alexandria at the same moment?",
+          "note": "overhead = straight above your head."
+        },
+        {
+          "who": "L",
+          "text": "There's a shadow."
+        },
+        {
+          "who": "E",
+          "text": "How do you know?"
+        },
+        {
+          "who": "L",
+          "text": "Otherwise it's a very short story."
+        }
+      ]
+    },
+    {
+      "title": "The Shadow",
+      "lines": [
+        {
+          "who": "E",
+          "text": "So on the longest day, at noon, he looked at the shadow of a tall stick in Alexandria. Small, but unmistakable. About seven degrees.",
+          "note": "unmistakable = impossible to doubt."
+        },
+        {
+          "who": "L",
+          "text": "Seven degrees? In Egypt, in midsummer? Someone left a window open."
+        },
+        {
+          "who": "E",
+          "text": "Not that kind of degree. The angle of the sun's rays. Seven degrees is one fiftieth of a full circle."
+        },
+        {
+          "who": "L",
+          "text": "Right. And?"
+        },
+        {
+          "who": "E",
+          "text": "The sun is so far away that its rays arrive almost parallel. So if the shadows are different, the ground must be curving between the two cities. In other words, Syene to Alexandria is one fiftieth of the way round the world.",
+          "note": "parallel = side by side, always the same distance apart."
+        },
+        {
+          "who": "L",
+          "text": "So you just walk from Syene to Alexandria fifty times."
+        },
+        {
+          "who": "E",
+          "text": "Or you multiply by fifty."
+        },
+        {
+          "who": "L",
+          "text": "Fair enough. Cheaper on shoes.",
+          "note": "Fair enough = OK, that's reasonable."
+        }
+      ]
+    },
+    {
+      "title": "The Sum",
+      "lines": [
+        {
+          "who": "E",
+          "text": "The only missing piece was the distance between the cities. It was reckoned at about five thousand stadia.",
+          "note": "reckoned = calculated, judged to be."
+        },
+        {
+          "who": "L",
+          "text": "Five thousand stadiums? That's a lot of football.",
+          "note": "Football here is what Americans call soccer."
+        },
+        {
+          "who": "E",
+          "text": "Stadia, Lucas. A Greek unit of length."
+        },
+        {
+          "who": "L",
+          "text": "I knew that. I was testing you."
+        },
+        {
+          "who": "E",
+          "text": "After that it's child's play. Five thousand times fifty is two hundred and fifty thousand stadia. In kilometres, somewhere around forty thousand.",
+          "note": "child's play = something very easy."
+        },
+        {
+          "who": "L",
+          "text": "And the real figure?"
+        },
+        {
+          "who": "E",
+          "text": "About forty thousand kilometres."
+        },
+        {
+          "who": "L",
+          "text": "Not bad for a man with a stick. I've always said sticks were underrated.",
+          "note": "underrated = better than people think."
+        },
+        {
+          "who": "E",
+          "text": "When did you say that?"
+        },
+        {
+          "who": "L",
+          "text": "Just now. With great conviction.",
+          "note": "with conviction = very firmly, as if you are sure."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "all-rounder and all over the place: an all-rounder is good at everything; someone all over the place is disorganised. Lucas is the second.",
+    "Two words, two meanings: a degree of temperature or of an angle; stadia is the plural of stadium (a sports ground) and of stadion (the Greek unit of length).",
+    "Eratosthenes is said “eh-ruh-TOS-thuh-neez”; Syene, “sigh-EE-nee”; Alexandria, “al-ig-ZAHN-dree-uh”.",
+    "British and American: maths (British) = math (American); football (British) = soccer (American)."
+  ],
+  "questions": [
+    {
+      "q": "What did Eratosthenes use to measure the Earth?",
+      "options": ["A satellite", "A stick and its shadow", "A tape measure"],
+      "answer": 1,
+      "why": "“A Greek scholar called Eratosthenes did it with a stick and a shadow.”"
+    },
+    {
+      "q": "What happened in Syene at midday on the longest day of the year?",
+      "options": [
+        "It rained",
+        "The sun shone straight down a well",
+        "Every stick had two shadows"
+      ],
+      "answer": 1,
+      "why": "“The sun shone straight down a well and lit up the water at the bottom.”"
+    },
+    {
+      "q": "How does Lucas know there was a shadow in Alexandria?",
+      "options": [
+        "He read the article",
+        "He has been to Egypt",
+        "Otherwise it would be a very short story"
+      ],
+      "answer": 2,
+      "why": "“Otherwise it's a very short story.”"
+    },
+    {
+      "q": "What were the seven degrees?",
+      "options": [
+        "The temperature in Alexandria",
+        "The angle of the sun's rays",
+        "The distance between the cities"
+      ],
+      "answer": 1,
+      "why": "“Not that kind of degree. The angle of the sun's rays.”"
+    },
+    {
+      "q": "Why are the sun's rays almost parallel when they reach the Earth?",
+      "options": [
+        "Because the sun is so far away",
+        "Because the Earth is flat",
+        "Because it is midsummer"
+      ],
+      "answer": 0,
+      "why": "“The sun is so far away that its rays arrive almost parallel.”"
+    },
+    {
+      "q": "What is a stadion?",
+      "options": [
+        "A football ground",
+        "A Greek unit of length",
+        "A town in Egypt"
+      ],
+      "answer": 1,
+      "why": "“Stadia, Lucas. A Greek unit of length.”"
+    },
+    {
+      "q": "How close was Eratosthenes' answer?",
+      "options": [
+        "Very close: around forty thousand kilometres",
+        "About half the real distance",
+        "Five times too big"
+      ],
+      "answer": 0,
+      "why": "“In kilometres, somewhere around forty thousand.” The real figure is about forty thousand."
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "code": "L16",
+  "video": "https://youtube.com/shorts/ISI7qCS9c6A",
+  "video": "https://youtube.com/shorts/iyh0EfSQ6us",
+  "title": "Le béton romain : Emma a lu le texte",
+  "subtitle": "Emma explique le béton qui se répare tout seul. Lucas pense à sa purée.",
+  "level": "b2",
+  "topic": "History",
+  "type": "dialogue",
+  "register": "casual (tu) between Emma and Lucas at home: on for nous, no ne",
+  "related": ["fr/reading/beton_romain"],
+  "review": "Script, English lines, notes and questions written by Claude on 11 December 2026: check them. It reuses the words of fr/reading/beton_romain (tenir, un quai, ronger, se fissurer, les pieds dans l'eau, se renforcer, la chaux, une cendre volcanique, la pouzzolane, un coffrage, exprès, personne savait, s'infiltrer, boucher, s'abîmer, c'est pas tout, prendre pour, une astuce, se dissoudre, reboucher, se soigner). Voices copied from f026.",
+  "intro": "Emma has read why Roman harbours are still standing after two thousand years. Lucas hasn't, but he knows a lot about cracked walls, mixing mistakes and lumpy mashed potatoes. Four short scenes, about three minutes. It goes with the reading text « Le béton romain : la pierre qui se répare toute seule » and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "fr/listening/l016_roman_concrete/",
+  "aud_ext": "mp3?v=2612111007",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "support": ["en"],
+  "keywords": [
+    "béton romain",
+    "Roman concrete",
+    "pouzzolane",
+    "pozzolana",
+    "chaux",
+    "lime",
+    "port romain",
+    "Roman harbour"
+  ],
+  "sections": [
+    {
+      "title": "Deux mille ans",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, tu sais combien de temps tient un quai en béton moderne, au bord de la mer ?",
+          "tr": {
+            "en": "Lucas, do you know how long a modern concrete quay lasts by the sea?"
+          },
+          "note": "tenir: to last, to hold up. un quai: a quay."
+        },
+        {
+          "who": "L",
+          "text": "Aucune idée. Plus longtemps que mes bonnes résolutions ?",
+          "tr": {
+            "en": "No idea. Longer than my New Year's resolutions?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Quelques dizaines d'années. Le sel ronge l'acier à l'intérieur, et le béton se fissure.",
+          "tr": {
+            "en": "A few decades. The salt eats away the steel inside, and the concrete cracks."
+          },
+          "note": "ronger: to eat away at. se fissurer: to crack."
+        },
+        {
+          "who": "L",
+          "text": "Comme le mur de la salle de bains.",
+          "tr": {
+            "en": "Like the bathroom wall."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Les ports romains, eux, sont encore là, les pieds dans l'eau. Depuis deux mille ans.",
+          "tr": {
+            "en": "The Roman harbours, though, are still there, standing in the water. For two thousand years."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Deux mille ans ? Ils avaient une garantie ?",
+          "tr": {
+            "en": "Two thousand years? Did they have a warranty?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Mieux. Leur béton s'est renforcé avec le temps.",
+          "tr": {
+            "en": "Better. Their concrete got stronger over time."
+          },
+          "note": "se renforcer: to get stronger."
+        },
+        {
+          "who": "L",
+          "text": "Exactement le contraire de mon dos.",
+          "tr": {
+            "en": "The exact opposite of my back."
+          }
+        }
+      ]
+    },
+    {
+      "title": "La recette",
+      "lines": [
+        {
+          "who": "E",
+          "text": "La recette : de la chaux, des morceaux de pierre, et une cendre volcanique qu'on trouvait près de Naples. La pouzzolane.",
+          "tr": {
+            "en": "The recipe: lime, chunks of stone, and a volcanic ash found near Naples. Pozzolana."
+          },
+          "note": "la chaux: lime. une cendre volcanique: a volcanic ash."
+        },
+        {
+          "who": "L",
+          "text": "La pouzzolane ? On dirait des pâtes.",
+          "tr": {
+            "en": "Pozzolana? Sounds like a kind of pasta."
+          },
+          "note": "On dirait: it sounds like, it looks like. des pâtes: pasta."
+        },
+        {
+          "who": "E",
+          "text": "Et pour construire un port, ils versaient le mélange dans des coffrages en bois, directement dans la mer.",
+          "tr": {
+            "en": "And to build a harbour, they poured the mixture into wooden frames, straight into the sea."
+          },
+          "note": "un coffrage: a frame, a mould for concrete."
+        },
+        {
+          "who": "L",
+          "text": "Dans la mer ? Le béton et l'eau de mer, ça va pas ensemble.",
+          "tr": {
+            "en": "Into the sea? Concrete and seawater don't go together."
+          },
+          "note": "ça va pas ensemble = ça ne va pas ensemble. At home the ne is dropped; keep it in writing and in formal situations."
+        },
+        {
+          "who": "E",
+          "text": "Exprès, Lucas. C'est l'eau de mer qui fait le travail.",
+          "tr": {
+            "en": "On purpose, Lucas. The seawater does the work."
+          },
+          "note": "exprès: on purpose."
+        },
+        {
+          "who": "L",
+          "text": "Donc ils ont tout fait de travers, et ça a marché. Enfin des gens qui me ressemblent.",
+          "tr": {
+            "en": "So they did everything the wrong way round, and it worked. At last, people like me."
+          },
+          "note": "de travers: the wrong way, crooked."
+        }
+      ]
+    },
+    {
+      "title": "Les cristaux",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Pendant des siècles, personne savait pourquoi ça marchait. Et puis des chercheurs ont regardé ce béton au microscope.",
+          "tr": {
+            "en": "For centuries nobody knew why it worked. And then researchers looked at this concrete under a microscope."
+          },
+          "note": "personne savait = personne ne savait."
+        },
+        {
+          "who": "L",
+          "text": "Et ils ont vu quoi ?",
+          "tr": {
+            "en": "And what did they see?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "L'eau de mer s'infiltre, elle réagit avec la cendre, et de nouveaux cristaux poussent à l'intérieur. Ils bouchent les fissures.",
+          "tr": {
+            "en": "The seawater seeps in, it reacts with the ash, and new crystals grow inside. They plug the cracks."
+          },
+          "note": "s'infiltrer: to seep in. boucher: to plug, to fill."
+        },
+        {
+          "who": "L",
+          "text": "Attends. Le béton se répare tout seul ?",
+          "tr": {
+            "en": "Hang on. The concrete repairs itself?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Là où notre béton s'abîme, le leur se répare.",
+          "tr": {
+            "en": "Where our concrete gets damaged, theirs repairs itself."
+          },
+          "note": "s'abîmer: to get damaged."
+        },
+        {
+          "who": "L",
+          "text": "Faut qu'on montre ça au mur de la salle de bains.",
+          "tr": {
+            "en": "We need to show that to the bathroom wall."
+          },
+          "note": "Faut qu'on = il faut qu'on (spoken)."
+        }
+      ]
+    },
+    {
+      "title": "L'astuce",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Et c'est pas tout. Dans le béton romain, il y a des petits grains blancs de chaux. On les a longtemps pris pour des erreurs.",
+          "tr": {
+            "en": "And that's not all. In Roman concrete there are little white lumps of lime. For a long time people took them for mistakes."
+          },
+          "note": "prendre pour: to take for, to mistake for."
+        },
+        {
+          "who": "L",
+          "text": "Des erreurs de mélange. Je connais.",
+          "tr": {
+            "en": "Mixing mistakes. I know all about those."
+          }
+        },
+        {
+          "who": "E",
+          "text": "En fait, c'est une astuce. Quand une fissure apparaît, l'eau entre, les grains se dissolvent, et le calcium rebouche la fissure.",
+          "tr": {
+            "en": "In fact, it's a trick. When a crack appears, water gets in, the lumps dissolve, and the calcium fills the crack back up."
+          },
+          "note": "une astuce: a clever trick. se dissoudre: to dissolve. reboucher: to fill back up."
+        },
+        {
+          "who": "L",
+          "text": "Donc les grumeaux, c'est une technique.",
+          "tr": {
+            "en": "So lumps are a technique."
+          },
+          "note": "un grumeau: a lump (in a sauce, in mashed potatoes)."
+        },
+        {
+          "who": "E",
+          "text": "Chez les Romains, oui.",
+          "tr": {
+            "en": "For the Romans, yes."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Alors ma purée aussi se soigne toute seule.",
+          "tr": {
+            "en": "Then my mashed potatoes heal themselves too."
+          },
+          "note": "se soigner: to heal, to take care of oneself. la purée: mashed potatoes."
+        },
+        {
+          "who": "E",
+          "text": "Ta purée, elle a besoin d'un médecin.",
+          "tr": {
+            "en": "Your mashed potatoes need a doctor."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Emma and Lucas talk as people do at home: no ne (ça va pas ensemble, personne savait, c'est pas tout) and faut que for il faut que. Write the ne and the il, and keep them in formal situations.",
+    "Lucas's three problems: le mur de la salle de bains (a crack, se fissurer), des erreurs de mélange, des grumeaux (lumps) dans la purée. The Romans turned all three into science.",
+    "Casual words: un truc, on dirait (it sounds like), de travers (the wrong way), je connais (I know all about that)."
+  ],
+  "questions": [
+    {
+      "q": "Combien de temps tient un quai en béton moderne au bord de la mer ?",
+      "options": [
+        "Quelques dizaines d'années",
+        "Deux mille ans",
+        "Quelques mois"
+      ],
+      "answer": 0,
+      "why": "« Quelques dizaines d'années. » Deux mille ans, ce sont les ports romains."
+    },
+    {
+      "q": "Pourquoi le béton moderne se fissure au bord de la mer ?",
+      "options": [
+        "Le soleil le chauffe trop",
+        "Le sel ronge l'acier à l'intérieur",
+        "Les vagues le cassent"
+      ],
+      "answer": 1,
+      "why": "« Le sel ronge l'acier à l'intérieur, et le béton se fissure. »"
+    },
+    {
+      "q": "Qu'est-ce que la pouzzolane ?",
+      "options": [
+        "Une sorte de pâtes",
+        "Une cendre volcanique",
+        "Une pierre blanche"
+      ],
+      "answer": 1,
+      "why": "« Une cendre volcanique qu'on trouvait près de Naples. La pouzzolane. » Les pâtes, c'est Lucas."
+    },
+    {
+      "q": "Où les Romains versaient le mélange pour construire un port ?",
+      "options": [
+        "Dans des coffrages en bois, dans la mer",
+        "Sur la plage, au soleil",
+        "Dans des grands bols"
+      ],
+      "answer": 0,
+      "why": "« Ils versaient le mélange dans des coffrages en bois, directement dans la mer. »"
+    },
+    {
+      "q": "Qu'est-ce qui bouche les fissures du béton romain ?",
+      "options": ["Du sable", "De nouveaux cristaux", "Du sel"],
+      "answer": 1,
+      "why": "« De nouveaux cristaux poussent à l'intérieur. Ils bouchent les fissures. »"
+    },
+    {
+      "q": "À quoi servent les petits grains blancs de chaux ?",
+      "options": [
+        "À rien, ce sont des erreurs",
+        "À rendre le béton plus léger",
+        "À reboucher les fissures"
+      ],
+      "answer": 2,
+      "why": "« Les grains se dissolvent, et le calcium rebouche la fissure. »"
+    },
+    {
+      "q": "Selon Emma, de quoi a besoin la purée de Lucas ?",
+      "options": ["D'un médecin", "De chaux", "D'eau de mer"],
+      "answer": 0,
+      "why": "« Ta purée, elle a besoin d'un médecin. »"
+    }
+  ]
+}

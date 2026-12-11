@@ -1,0 +1,79 @@
+{
+ "title": "Eratosthenes: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "eratosthenes",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "Can you help me",
+     "answer": "work",
+     "after": "out how much we each owe for dinner?"
+    },
+    {
+     "before": "Who is in",
+     "answer": "charge",
+     "after": "of the kitchen tonight?"
+    },
+    {
+     "before": "Please keep the bottle",
+     "answer": "upright",
+     "after": "so the oil doesn’t leak."
+    },
+    {
+     "before": "In the evening, the tall trees",
+     "answer": "cast",
+     "after": "long shadows across the garden."
+    },
+    {
+     "before": "A plane flew low",
+     "answer": "overhead",
+     "after": ", and the windows shook."
+    },
+    {
+     "before": "The summer",
+     "answer": "solstice",
+     "after": "is the longest day of the year."
+    },
+    {
+     "before": "The smell of that bakery is",
+     "answer": "unmistakable",
+     "after": ": you know it from the end of the street."
+    },
+    {
+     "before": "Railway lines are",
+     "answer": "parallel",
+     "after": ": they never meet."
+    },
+    {
+     "before": "Fixing that tap was child’s",
+     "answer": "play",
+     "after": "for my dad."
+    },
+    {
+     "before": "The builder’s",
+     "answer": "estimate",
+     "after": "for the new kitchen was much higher than we expected.",
+     "also": [
+      "quote"
+     ]
+    },
+    {
+     "before": "You’ll need some quick mental",
+     "answer": "arithmetic",
+     "after": "to split the bill between seven people."
+    },
+    {
+     "before": "Lightning never",
+     "answer": "strikes",
+     "after": "twice in the same place, or so they say."
+    }
+   ]
+  }
+ ]
+}

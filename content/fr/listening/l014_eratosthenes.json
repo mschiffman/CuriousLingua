@@ -1,0 +1,400 @@
+{
+  "code": "L14",
+  "video": "https://youtube.com/shorts/r20egiW2rHE",
+  "title": "Ératosthène : Emma a lu le texte",
+  "subtitle": "Emma explique comment on a mesuré la Terre avec un bâton. Lucas cherche encore le mètre ruban.",
+  "level": "b1",
+  "topic": "History",
+  "type": "dialogue",
+  "register": "casual (tu) between Emma and Lucas at home: on for nous, no ne",
+  "related": ["fr/reading/eratosthenes"],
+  "review": "Script, English lines, notes and questions written by Claude on 11 December 2026: check them. It reuses the words of fr/reading/eratosthenes (bâton, ombre, c'est dingue, touche-à-tout, rien que ça, un truc, à midi pile, puits, pile au-dessus, se demander, le jour J, planté bien droit, un cinquantième, rayons, courbé, autrement dit, il lui manque plus qu'une chose, estimer, stade, jeu d'enfant, quelque chose comme, gars, fusée, le tour est joué). Voices copied from f026.",
+  "intro": "Emma has read how Eratosthenes measured the Earth with a stick and a shadow. Lucas has not read it, and can't find the tape measure either. Four short scenes, about three minutes. It goes with the reading text « Ératosthène : mesurer la Terre avec un bâton » and brings its words back in conversation.",
+  "start_hidden": true,
+  "steps": [
+    "Listen a first time without reading the dialogue, and try to answer the questions.",
+    "Then listen a second time with the text in front of you."
+  ],
+  "aud_dir": "fr/listening/l014_eratosthenes/",
+  "aud_ext": "mp3?v=2612110905",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "support": ["en"],
+  "keywords": [
+    "Ératosthène",
+    "Eratosthenes",
+    "tour de la Terre",
+    "circumference of the Earth",
+    "ombre",
+    "shadow",
+    "bâton",
+    "Alexandrie",
+    "Syène"
+  ],
+  "sections": [
+    {
+      "title": "Un bâton",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Lucas, tu sais comment on a mesuré le tour de la Terre la première fois ?",
+          "tr": {
+            "en": "Lucas, do you know how they first measured the distance around the Earth?"
+          },
+          "note": "le tour de la Terre: the distance around the Earth, its circumference."
+        },
+        {
+          "who": "L",
+          "text": "Facile. Avec un satellite.",
+          "tr": {
+            "en": "Easy. With a satellite."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Il y a plus de deux mille deux cents ans.",
+          "tr": {
+            "en": "More than two thousand two hundred years ago."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Avec un très vieux satellite.",
+          "tr": {
+            "en": "With a very old satellite."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Avec un bâton. C'est un savant grec qui a fait ça, Ératosthène. Franchement, c'est dingue.",
+          "tr": {
+            "en": "With a stick. A Greek scholar did it, Eratosthenes. Honestly, it's mind-blowing."
+          },
+          "note": "c'est dingue: it's crazy, it's mind-blowing (casual)."
+        },
+        {
+          "who": "L",
+          "text": "Un bâton ? Moi, je trouve même pas le mètre ruban.",
+          "tr": {
+            "en": "A stick? I can't even find the tape measure."
+          },
+          "note": "Je trouve même pas = je ne trouve même pas. At home the ne is dropped; keep it in writing and in formal situations."
+        },
+        {
+          "who": "E",
+          "text": "Il dirigeait la grande bibliothèque d'Alexandrie, rien que ça. Maths, astronomie, poésie… un vrai touche-à-tout.",
+          "tr": {
+            "en": "He ran the great Library of Alexandria, no less. Maths, astronomy, poetry… a real jack-of-all-trades."
+          },
+          "note": "un touche-à-tout: someone who does a bit of everything. toucher à tout: to fiddle with everything."
+        },
+        {
+          "who": "L",
+          "text": "Comme moi.",
+          "tr": {
+            "en": "Like me."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Toi, tu touches à tout. C'est pas pareil.",
+          "tr": {
+            "en": "You fiddle with everything. That's not the same."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Le puits",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Un jour, on lui raconte un truc bizarre. À Syène, plus au sud, le jour le plus long de l'année, à midi pile, le soleil éclaire le fond d'un puits.",
+          "tr": {
+            "en": "One day, someone tells him something weird. In Syene, further south, on the longest day of the year, at exactly noon, the sun lights up the bottom of a well."
+          },
+          "note": "à midi pile: at noon on the dot. un puits: a well."
+        },
+        {
+          "who": "L",
+          "text": "Le fond d'un puits ? Et il faisait quoi, au fond du puits, le type qui a vu ça ?",
+          "tr": {
+            "en": "The bottom of a well? And what was he doing at the bottom of the well, the guy who saw that?"
+          },
+          "note": "le type: the guy (casual)."
+        },
+        {
+          "who": "E",
+          "text": "Il regardait dedans, Lucas. D'en haut.",
+          "tr": {
+            "en": "He was looking into it, Lucas. From the top."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Ah. C'est moins dramatique.",
+          "tr": {
+            "en": "Oh. That's less dramatic."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Ça veut dire que le soleil est pile au-dessus. Pas d'ombre, rien du tout. Alors Ératosthène se demande : et à Alexandrie, au même moment ?",
+          "tr": {
+            "en": "That means the sun is right overhead. No shadow, nothing at all. So Eratosthenes wonders: and in Alexandria, at the same moment?"
+          },
+          "note": "pile au-dessus: right above. se demander: to wonder."
+        },
+        {
+          "who": "L",
+          "text": "Il y a une ombre.",
+          "tr": {
+            "en": "There's a shadow."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Comment tu sais ?",
+          "tr": {
+            "en": "How do you know?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Sinon, l'histoire s'arrête là.",
+          "tr": {
+            "en": "Otherwise the story ends there."
+          }
+        }
+      ]
+    },
+    {
+      "title": "L'ombre",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Le jour J, à midi, il regarde l'ombre d'un bâton planté bien droit dans le sol. Et il mesure l'angle : à peu près sept degrés.",
+          "tr": {
+            "en": "On the big day, at noon, he looks at the shadow of a stick standing straight up in the ground. And he measures the angle: about seven degrees."
+          },
+          "note": "le jour J: the big day."
+        },
+        {
+          "who": "L",
+          "text": "Sept degrés ? En Égypte, en plein été ? Il devait faire plus chaud que ça.",
+          "tr": {
+            "en": "Seven degrees? In Egypt, in the middle of summer? It must have been hotter than that."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Pas ces degrés-là ! Les degrés d'un angle. Sept degrés, c'est un cinquantième d'un tour complet.",
+          "tr": {
+            "en": "Not those degrees! The degrees of an angle. Seven degrees is one fiftieth of a full circle."
+          },
+          "note": "un degré: a degree, of temperature or of an angle. un cinquantième: a fiftieth."
+        },
+        {
+          "who": "L",
+          "text": "D'accord. Et alors ?",
+          "tr": {
+            "en": "OK. So what?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Le soleil est tellement loin que ses rayons arrivent presque parallèles. Donc si l'ombre change d'une ville à l'autre, c'est que le sol est courbé. Autrement dit, de Syène à Alexandrie, on a fait un cinquantième du tour de la Terre.",
+          "tr": {
+            "en": "The sun is so far away that its rays arrive almost parallel. So if the shadow changes from one city to the other, it's because the ground curves. In other words, from Syene to Alexandria, you've gone one fiftieth of the way around the Earth."
+          },
+          "note": "courbé: curved. autrement dit: in other words."
+        },
+        {
+          "who": "L",
+          "text": "Donc il suffit de marcher de Syène à Alexandrie… cinquante fois.",
+          "tr": {
+            "en": "So all you have to do is walk from Syene to Alexandria… fifty times."
+          },
+          "note": "il suffit de: all you have to do is."
+        },
+        {
+          "who": "E",
+          "text": "Ou de faire une multiplication.",
+          "tr": {
+            "en": "Or do a multiplication."
+          }
+        },
+        {
+          "who": "L",
+          "text": "C'est vrai que ça use moins de chaussures.",
+          "tr": {
+            "en": "True, it wears out fewer shoes."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Le calcul",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Il lui manque plus qu'une chose : la distance entre les deux villes. À l'époque, on l'estime à environ cinq mille stades.",
+          "tr": {
+            "en": "There's only one thing he still needs: the distance between the two cities. At the time, people put it at about five thousand stadia."
+          },
+          "note": "Il lui manque plus qu'une chose = il ne lui manque plus qu'une chose: he only needs one more thing."
+        },
+        {
+          "who": "L",
+          "text": "Cinq mille stades ? Ça fait beaucoup de matchs de foot.",
+          "tr": {
+            "en": "Five thousand stadiums? That's a lot of football matches."
+          },
+          "note": "un stade: a stadium today; for the Greeks, a unit of length (a stadion)."
+        },
+        {
+          "who": "E",
+          "text": "Le stade, c'est une unité de longueur des Grecs, Lucas.",
+          "tr": {
+            "en": "The stadion is a Greek unit of length, Lucas."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Je le savais. Je testais.",
+          "tr": {
+            "en": "I knew that. I was testing you."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Après, c'est un jeu d'enfant : cinq mille fois cinquante, ça fait deux cent cinquante mille stades. En kilomètres, ça donne quelque chose comme quarante mille.",
+          "tr": {
+            "en": "After that it's child's play: five thousand times fifty makes two hundred and fifty thousand stadia. In kilometres, that comes to something like forty thousand."
+          },
+          "note": "un jeu d'enfant: child's play. quelque chose comme: something like."
+        },
+        {
+          "who": "L",
+          "text": "Et le vrai tour de la Terre ?",
+          "tr": {
+            "en": "And the real distance around the Earth?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Environ quarante mille kilomètres.",
+          "tr": {
+            "en": "About forty thousand kilometres."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Pas mal pour un gars avec un bâton. Bref, pas besoin de fusée : une ombre, un peu de géométrie, et le tour est joué.",
+          "tr": {
+            "en": "Not bad for a guy with a stick. In short, no rocket needed: a shadow, a bit of geometry, and job done."
+          },
+          "note": "le tour est joué: job done, that's all it takes."
+        },
+        {
+          "who": "E",
+          "text": "T'as lu le texte ?",
+          "tr": {
+            "en": "Have you read the text?"
+          },
+          "note": "T'as = tu as (spoken)."
+        },
+        {
+          "who": "L",
+          "text": "Non. Mais j'écoute. Des fois.",
+          "tr": {
+            "en": "No. But I listen. Sometimes."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Emma and Lucas talk as people do at home: on for nous, and no ne (je trouve même pas, c'est pas pareil, il lui manque plus qu'une chose). Write the ne, and keep it in formal situations.",
+    "Two words, two meanings: un degré is a degree of temperature or of an angle; un stade is a stadium today, and was a unit of length for the Greeks. Lucas gets both wrong, on purpose or not.",
+    "Casual words: un truc (a thing), le type and un gars (a guy), t'as (tu as), des fois (sometimes, spoken for parfois)."
+  ],
+  "questions": [
+    {
+      "q": "Avec quoi Ératosthène a-t-il mesuré le tour de la Terre ?",
+      "options": [
+        "Avec un satellite",
+        "Avec un bâton et son ombre",
+        "Avec un mètre ruban"
+      ],
+      "answer": 1,
+      "why": "« Avec un bâton. » Le satellite, c'est l'idée de Lucas, et le mètre ruban, il le trouve même pas."
+    },
+    {
+      "q": "Qu'est-ce qu'on raconte à Ératosthène sur Syène ?",
+      "options": [
+        "Le soleil éclaire le fond d'un puits à midi, le jour le plus long",
+        "Il pleut tous les jours en été",
+        "Les bâtons ont deux ombres"
+      ],
+      "answer": 0,
+      "why": "« À midi pile, le soleil éclaire le fond d'un puits. »"
+    },
+    {
+      "q": "Pourquoi Lucas sait qu'il y a une ombre à Alexandrie ?",
+      "options": [
+        "Il a lu le texte",
+        "Il est allé en Égypte",
+        "Sinon, l'histoire s'arrête là"
+      ],
+      "answer": 2,
+      "why": "« Sinon, l'histoire s'arrête là. » Il a pas lu le texte, il l'avoue à la fin."
+    },
+    {
+      "q": "Que représentent les sept degrés ?",
+      "options": [
+        "La température à midi",
+        "Un cinquantième d'un tour complet",
+        "La moitié d'un tour"
+      ],
+      "answer": 1,
+      "why": "« Sept degrés, c'est un cinquantième d'un tour complet. » Lucas pensait à la température."
+    },
+    {
+      "q": "Selon Lucas, quel est l'avantage de la multiplication ?",
+      "options": [
+        "Elle va plus vite",
+        "Elle est plus juste",
+        "Elle use moins de chaussures"
+      ],
+      "answer": 2,
+      "why": "« C'est vrai que ça use moins de chaussures. »"
+    },
+    {
+      "q": "Qu'est-ce qu'un stade, pour les Grecs ?",
+      "options": [
+        "Une unité de longueur",
+        "Un terrain de foot",
+        "Une ville d'Égypte"
+      ],
+      "answer": 0,
+      "why": "« Le stade, c'est une unité de longueur des Grecs. » Les matchs de foot, c'est Lucas."
+    },
+    {
+      "q": "Quel résultat donne le calcul d'Ératosthène, en kilomètres ?",
+      "options": [
+        "Environ quatre mille",
+        "Quelque chose comme quarante mille",
+        "Deux cent cinquante mille"
+      ],
+      "answer": 1,
+      "why": "« En kilomètres, ça donne quelque chose comme quarante mille. » Deux cent cinquante mille, ce sont des stades."
+    }
+  ]
+}

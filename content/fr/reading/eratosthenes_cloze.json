@@ -1,0 +1,91 @@
+{
+ "title": "Ératosthène : texte à trous",
+ "subtitle": "Complétez avec le nom, le verbe ou l’adjectif qui manque",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "eratosthenes",
+ "review": "Written by Claude from the lesson text. Check the French and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences. Accents are not required to be marked right.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "Le chien rapporte le",
+     "answer": "bâton",
+     "after": "que je lance dans le parc.",
+     "tr": "The dog brings back the stick I throw in the park."
+    },
+    {
+     "before": "Marie Curie était une grande",
+     "answer": "savante",
+     "after": ": elle a reçu deux prix Nobel.",
+     "tr": "Marie Curie was a great scientist: she won two Nobel prizes."
+    },
+    {
+     "before": "Passe-moi le",
+     "answer": "truc",
+     "after": "là-bas, sur la table… oui, la télécommande !",
+     "tr": "Pass me the thing over there on the table… yes, the remote!",
+     "also": [
+      "machin"
+     ]
+    },
+    {
+     "before": "Je me",
+     "answer": "demande",
+     "after": "si on a bien fermé la porte à clé.",
+     "tr": "I wonder whether we locked the door."
+    },
+    {
+     "before": "Ce printemps, on a",
+     "answer": "planté",
+     "after": "trois tomates dans le jardin.",
+     "tr": "This spring we planted three tomatoes in the garden."
+    },
+    {
+     "before": "Avec l’âge, mon grand-père marche le dos un peu",
+     "answer": "courbé",
+     "after": ".",
+     "tr": "With age, my grandfather walks with his back a little bent."
+    },
+    {
+     "before": "Le garagiste",
+     "answer": "estime",
+     "after": "la réparation à trois cents euros.",
+     "tr": "The mechanic estimates the repair at three hundred euros."
+    },
+    {
+     "before": "Ce soir, le match de foot a lieu au",
+     "answer": "stade",
+     "after": "de la ville.",
+     "tr": "Tonight the football match is at the town stadium."
+    },
+    {
+     "before": "Le matin, un",
+     "answer": "rayon",
+     "after": "de soleil passe par la fenêtre de la cuisine.",
+     "tr": "In the morning, a ray of sunshine comes through the kitchen window."
+    },
+    {
+     "before": "Le train part à huit heures",
+     "answer": "pile",
+     "after": ": ne sois pas en retard.",
+     "tr": "The train leaves at eight o'clock sharp: don't be late."
+    },
+    {
+     "before": "Dans cette course, Paul est arrivé",
+     "answer": "cinquantième",
+     "after": "sur cent coureurs.",
+     "tr": "In this race, Paul came fiftieth out of a hundred runners."
+    },
+    {
+     "before": "Ce week-end, on fait le",
+     "answer": "tour",
+     "after": "du lac à vélo.",
+     "tr": "This weekend we're cycling round the lake."
+    }
+   ]
+  }
+ ]
+}

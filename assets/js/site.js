@@ -298,7 +298,7 @@
         tracks(b) { return [].concat(b.audio || []).map((a) => (typeof a === "string" ? { src: a } : a)); },   // "audio": a recording, or several with labels
         right(b, i) {
           if (b.kind === "order") return b.ans[i].k === i;
-          if (b.kind === "cloze") return loose(b.ans[i]) === loose(b.items[i].answer);
+          if (b.kind === "cloze") return [b.items[i].answer].concat(b.items[i].also || []).some((a) => loose(b.ans[i]) === loose(a));   // "also": other answers accepted
           return b.ans[i] === b.items[i].answer;
         },
         score(b) { return (b.items || []).filter((_, i) => this.right(b, i)).length; },

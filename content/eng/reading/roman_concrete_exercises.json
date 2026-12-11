@@ -1,0 +1,178 @@
+{
+ "title": "Roman concrete: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "roman_concrete",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "A modern concrete harbour wall may need serious repairs within a few decades.",
+     "answer": true
+    },
+    {
+     "q": "The Romans’ volcanic ash came from the area around Rome.",
+     "answer": false
+    },
+    {
+     "q": "The Romans soaked their concrete in seawater deliberately.",
+     "answer": true
+    },
+    {
+     "q": "Pliny the Elder claimed that the concrete grew weaker every day.",
+     "answer": false
+    },
+    {
+     "q": "Experts once thought the white lumps of lime were signs of careless mixing.",
+     "answer": true
+    },
+    {
+     "q": "The dome of the Pantheon is held together by steel bars.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "What happens to the steel bars inside modern concrete in the sea?",
+     "options": [
+      "They begin to rust",
+      "They get stronger",
+      "They dissolve"
+     ],
+     "answer": 0,
+     "why": "“Salt water seeps in, the steel bars inside begin to rust, and the concrete cracks and crumbles.”"
+    },
+    {
+     "q": "What is pozzolana named after?",
+     "options": [
+      "A Roman writer",
+      "A town near Naples",
+      "A kind of lime"
+     ],
+     "answer": 1,
+     "why": "“The ash is still named after the town: we call it pozzolana.”"
+    },
+    {
+     "q": "What forms when seawater trickles through Roman concrete?",
+     "options": [
+      "Rust",
+      "Holes",
+      "New minerals"
+     ],
+     "answer": 2,
+     "why": "“… it reacts with the volcanic ash, and new minerals crystallise inside the concrete.”"
+    },
+    {
+     "q": "What do the lumps of lime release when they dissolve?",
+     "options": [
+      "Calcium",
+      "Salt",
+      "Volcanic ash"
+     ],
+     "answer": 0,
+     "why": "“… the lumps partly dissolve, and the calcium they release fills the crack.”"
+    },
+    {
+     "q": "Why did the builders use pumice at the top of the Pantheon’s dome?",
+     "options": [
+      "To make it stronger",
+      "To keep it light",
+      "To keep the rain out"
+     ],
+     "answer": 1,
+     "why": "“To keep it light, the builders used lighter and lighter stone towards the top, finishing with pumice…”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "Salt water seeps in, the",
+     "answer": "steel",
+     "after": "bars inside begin to rust, and the concrete cracks and crumbles."
+    },
+    {
+     "before": "Workers packed the mixture into wooden frames that stood directly in the",
+     "answer": "sea",
+     "after": "."
+    },
+    {
+     "before": "Only recently did scientists examine it under the",
+     "answer": "microscope",
+     "after": "and find out why."
+    },
+    {
+     "before": "Roman concrete is dotted with small white",
+     "answer": "lumps",
+     "after": "of lime."
+    },
+    {
+     "before": "It is still the largest unreinforced concrete",
+     "answer": "dome",
+     "after": "in the world."
+    },
+    {
+     "before": "Today, engineers are studying this ancient",
+     "answer": "recipe",
+     "after": "."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "Modern concrete in the sea falls apart within decades, but some Roman harbours are still standing after two thousand years. The Romans mixed lime, rock and volcanic ash and put the mixture straight into the sea. Seawater makes new crystals grow inside the concrete, and lumps of lime release calcium into cracks, so the concrete repairs itself."
+    },
+    {
+     "q": "Why does modern concrete fall apart in the sea?",
+     "model": "Salt water seeps in and makes the steel bars inside rust, so the concrete cracks and crumbles."
+    },
+    {
+     "q": "What happens when seawater trickles into Roman concrete?",
+     "model": "It reacts with the volcanic ash and new minerals crystallise inside, filling holes and cracks and binding the material together."
+    },
+    {
+     "q": "What do the white lumps of lime do?",
+     "model": "When a crack forms and water gets in, they partly dissolve and release calcium, which fills the crack. They are a clever feature, not careless mixing."
+    },
+    {
+     "q": "Which old building or monument impresses you most, and why?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the ideas in the order of the text.",
+   "items": [
+    "Salt water makes the steel in modern concrete rust",
+    "Roman workers pack the mixture into wooden frames in the sea",
+    "Scientists examine the concrete under the microscope",
+    "Lumps of lime fill cracks with calcium",
+    "Engineers study the ancient recipe"
+   ],
+   "start": [
+    3,
+    0,
+    4,
+    1,
+    2
+   ]
+  }
+ ]
+}

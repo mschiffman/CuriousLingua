@@ -1,0 +1,178 @@
+{
+ "title": "Eratosthenes: exercises",
+ "subtitle": "Five exercises on the text",
+ "label": "Exercises",
+ "type": "practice",
+ "supplement_of": "eratosthenes",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "blocks": [
+  {
+   "kind": "truefalse",
+   "title": "1. True or false",
+   "items": [
+    {
+     "q": "Eratosthenes came from Cyrene, in what is now Libya.",
+     "answer": true
+    },
+    {
+     "q": "In Syene, the sun lit up the bottom of a well on the shortest day of the year.",
+     "answer": false
+    },
+    {
+     "q": "Eratosthenes was in charge of the Library of Alexandria.",
+     "answer": true
+    },
+    {
+     "q": "In Alexandria, the stick cast no shadow at noon.",
+     "answer": false
+    },
+    {
+     "q": "The angle was roughly one fiftieth of a full circle.",
+     "answer": true
+    },
+    {
+     "q": "The distance between the two cities was reckoned at about fifty thousand stadia.",
+     "answer": false
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "2. Multiple choice",
+   "items": [
+    {
+     "q": "What did educated Greeks already know?",
+     "options": [
+      "How big the Earth was",
+      "That the Earth was round",
+      "How far away the sun was"
+     ],
+     "answer": 1,
+     "why": "“Like other educated Greeks of his day, he already knew that the Earth was round.”"
+    },
+    {
+     "q": "What did it mean when upright objects in Syene cast no shadow?",
+     "options": [
+      "The sun was directly overhead",
+      "The sky was cloudy",
+      "The well was very deep"
+     ],
+     "answer": 0,
+     "why": "“For that one moment, upright objects cast no shadow at all. The sun was directly overhead.”"
+    },
+    {
+     "q": "Why do the sun’s rays reach the Earth almost parallel?",
+     "options": [
+      "Because the Earth is round",
+      "Because it is midday",
+      "Because the sun is so far away"
+     ],
+     "answer": 2,
+     "why": "“Because the sun is so far away, its rays reach the Earth almost parallel.”"
+    },
+    {
+     "q": "Why is his answer in kilometres uncertain?",
+     "options": [
+      "He made a mistake in the arithmetic",
+      "Nobody knows exactly how long his stadion was",
+      "The two cities were too far apart"
+     ],
+     "answer": 1,
+     "why": "“Nobody knows exactly how long his stadion was, so his answer in kilometres is uncertain…”"
+    },
+    {
+     "q": "According to the last paragraph, what did Eratosthenes need?",
+     "options": [
+      "A rocket and a telescope",
+      "A shadow, a little geometry and a lot of curiosity",
+      "A map of the whole world"
+     ],
+     "answer": 1,
+     "why": "“Eratosthenes needed no rocket and no telescope, just a shadow, a little geometry and a great deal of curiosity.”"
+    }
+   ]
+  },
+  {
+   "kind": "cloze",
+   "title": "3. Complete the sentences",
+   "items": [
+    {
+     "before": "One man is about to work out the size of the whole Earth, armed with nothing more than a stick, a shadow and a remarkable",
+     "answer": "mind",
+     "after": "."
+    },
+    {
+     "before": "Like other educated Greeks of his day, he already knew that the Earth was",
+     "answer": "round",
+     "after": "."
+    },
+    {
+     "before": "The sun shone straight down a deep well and lit up the water at the",
+     "answer": "bottom",
+     "after": "."
+    },
+    {
+     "before": "The sun’s rays were hitting the ground at an",
+     "answer": "angle",
+     "after": "of about seven degrees."
+    },
+    {
+     "before": "Only one piece of the",
+     "answer": "puzzle",
+     "after": "was missing: the distance between the two cities."
+    },
+    {
+     "before": "He needed just a shadow, a little geometry and a great deal of",
+     "answer": "curiosity",
+     "after": "."
+    }
+   ]
+  },
+  {
+   "kind": "open",
+   "title": "4. Open questions",
+   "note": "These questions are open. Discuss your answers with your teacher or a classmate.",
+   "items": [
+    {
+     "q": "Without looking at the text, summarise it in three sentences.",
+     "model": "More than 2,200 years ago, the Greek scholar Eratosthenes set out to measure the Earth. At midday on the longest day, the sun shone straight down a well in Syene, but a stick in Alexandria still cast a shadow. From the angle of that shadow and the distance between the cities, he worked out that the Earth was about forty thousand kilometres round."
+    },
+    {
+     "q": "Why did the report from Syene interest Eratosthenes?",
+     "model": "It showed that the sun was directly overhead in Syene at midday on the longest day, so he wondered what happened in Alexandria at the same moment."
+    },
+    {
+     "q": "Why did the ground have to be curving between the two cities?",
+     "model": "The sun’s rays arrive almost parallel, so if they hit the two cities at different angles, the ground itself must be curved."
+    },
+    {
+     "q": "How did he get from the angle to the size of the Earth?",
+     "model": "Seven degrees is one fiftieth of a full circle, so the distance from Syene to Alexandria is one fiftieth of the way round the Earth. He multiplied it by fifty."
+    },
+    {
+     "q": "Which discovery from history do you find most impressive, and why?",
+     "model": "Free answer."
+    }
+   ]
+  },
+  {
+   "kind": "order",
+   "title": "5. Put in order",
+   "intro": "Put the steps in the order of the story.",
+   "items": [
+    "He hears about the well in Syene",
+    "He wonders what happens in Alexandria at the same moment",
+    "He looks at the shadow of a tall stick at noon",
+    "He finds an angle of about seven degrees",
+    "He multiplies the distance by fifty"
+   ],
+   "start": [
+    2,
+    4,
+    0,
+    3,
+    1
+   ]
+  }
+ ]
+}

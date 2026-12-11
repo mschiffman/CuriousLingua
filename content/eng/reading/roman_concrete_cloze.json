@@ -1,0 +1,81 @@
+{
+ "title": "Roman concrete: cloze test",
+ "subtitle": "Complete with the missing noun, verb or adjective",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "roman_concrete",
+ "review": "Written by Claude from the lesson text. Check the English and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "Please reply",
+     "answer": "within",
+     "after": "seven days of receiving this letter."
+    },
+    {
+     "before": "Leave your bike out in the rain and it will start to",
+     "answer": "rust",
+     "after": "."
+    },
+    {
+     "before": "These old biscuits",
+     "answer": "crumble",
+     "after": "as soon as you touch them."
+    },
+    {
+     "before": "My shoes were completely",
+     "answer": "soaked",
+     "after": "after the walk in the rain."
+    },
+    {
+     "before": "He broke the window",
+     "answer": "deliberately",
+     "after": ", just to get attention."
+    },
+    {
+     "before": "She",
+     "answer": "claimed",
+     "after": "she had never seen the letter, but nobody believed her."
+    },
+    {
+     "before": "A thin stream of water",
+     "answer": "trickled",
+     "after": "down the rock.",
+     "also": [
+      "ran",
+      "flowed",
+      "dripped"
+     ]
+    },
+    {
+     "before": "My old jumper is falling",
+     "answer": "apart",
+     "after": "at the elbows."
+    },
+    {
+     "before": "In spring, the field is",
+     "answer": "dotted",
+     "after": "with yellow flowers."
+    },
+    {
+     "before": "Don’t be so",
+     "answer": "careless",
+     "after": "with your homework: check your spelling."
+    },
+    {
+     "before": "Stir the sugar until it",
+     "answer": "dissolves",
+     "after": "completely."
+    },
+    {
+     "before": "The band will",
+     "answer": "release",
+     "after": "their new album next month."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "title": "Le béton romain : texte à trous",
+ "subtitle": "Complétez avec le nom, le verbe ou l’adjectif qui manque",
+ "label": "Cloze test",
+ "type": "practice",
+ "supplement_of": "beton_romain",
+ "review": "Written by Claude from the lesson text. Check the French and the answers before using it with learners.",
+ "intro": "The words come from the text, used in new sentences. Accents are not required to be marked right.",
+ "blocks": [
+  {
+   "kind": "cloze",
+   "items": [
+    {
+     "before": "On attend le bateau sur le",
+     "answer": "quai",
+     "after": "depuis une heure.",
+     "tr": "We've been waiting for the boat on the quay for an hour."
+    },
+    {
+     "before": "Sous la table, le chien",
+     "answer": "ronge",
+     "after": "un vieil os.",
+     "tr": "Under the table, the dog is gnawing an old bone."
+    },
+    {
+     "before": "Après l’hiver, le mur du garage s’est",
+     "answer": "fissuré",
+     "after": ".",
+     "tr": "After the winter, the garage wall cracked."
+    },
+    {
+     "before": "Il reste de la",
+     "answer": "cendre",
+     "after": "dans la cheminée : il faut la nettoyer.",
+     "tr": "There's still ash in the fireplace: it needs cleaning."
+    },
+    {
+     "before": "",
+     "answer": "Tasse",
+     "after": "bien la terre autour du rosier avec tes mains.",
+     "tr": "Pack the soil down well around the rose bush with your hands."
+    },
+    {
+     "before": "Pardon pour ton verre, je ne l’ai pas cassé",
+     "answer": "exprès",
+     "after": "!",
+     "tr": "Sorry about your glass, I didn't break it on purpose!"
+    },
+    {
+     "before": "Ma cousine est",
+     "answer": "chercheuse",
+     "after": ": elle étudie les maladies du cœur dans un laboratoire.",
+     "tr": "My cousin is a researcher: she studies heart disease in a laboratory."
+    },
+    {
+     "before": "Quand il pleut fort, l’eau",
+     "answer": "s’infiltre",
+     "after": "sous la porte du garage.",
+     "tr": "When it rains hard, the water seeps in under the garage door."
+    },
+    {
+     "before": "Avant de peindre, il faut",
+     "answer": "boucher",
+     "after": "ce trou dans le mur.",
+     "tr": "Before painting, you have to fill this hole in the wall."
+    },
+    {
+     "before": "Ne laisse pas tes livres au soleil, ils vont s’",
+     "answer": "abîmer",
+     "after": ".",
+     "tr": "Don't leave your books in the sun, they'll get damaged."
+    },
+    {
+     "before": "Pour ouvrir ce pot, j’ai une",
+     "answer": "astuce",
+     "after": ": je le passe sous l’eau chaude.",
+     "tr": "To open this jar I have a trick: I run it under hot water."
+    },
+    {
+     "before": "Le sucre se",
+     "answer": "dissout",
+     "after": "vite dans le thé chaud.",
+     "tr": "Sugar dissolves quickly in hot tea."
+    }
+   ]
+  }
+ ]
+}
