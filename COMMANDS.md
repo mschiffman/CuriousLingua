@@ -1,6 +1,6 @@
 # Commands for the Languages site
 
-Everything is run from the site folder, `G:\My Drive\LANGSITE`. The `.bat` files are in that folder: double-click them. The Python tools are in `tools\`: run them from a terminal opened in the site folder, always as `python -E tools\<name>.py`.
+Everything is run from the site folder, `C:\LANGSITE`. The `.bat` files are in that folder: double-click them. The Python tools are in `tools\`: run them from a terminal opened in the site folder, always as `python -E tools\<name>.py`.
 
 `README.md` explains the lesson files and their formats. This file is only about what to run.
 

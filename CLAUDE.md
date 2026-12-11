@@ -24,7 +24,7 @@ A free language-learning site, curiouslingua.com, with five courses (French, Eng
 
 | Place | What it is |
 |---|---|
-| `G:\My Drive\LANGSITE` | This folder: the site, its lessons and its tools. A git repository, public on GitHub as `mschiffman/CuriousLingua` (branch `main`) |
+| `C:\LANGSITE` | This folder: the site, its lessons and its tools. A git repository, public on GitHub as `mschiffman/CuriousLingua` (branch `main`). Kept on the local disk, outside Google Drive and OneDrive, because sync damages a git repository; GitHub is its backup |
 | `content\<course>\<strand>\` | The lessons (`fr`, `eng`, `jap`, `kor`, `spa`) |
 | `tools\` | The Python tools the `.bat` files call |
 | `assets\data\voices.json` | The voice, model and loudness of each course |
