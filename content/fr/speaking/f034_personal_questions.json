@@ -1,0 +1,453 @@
+{
+  "code": "F34",
+  "video": "https://youtube.com/shorts/HooZwNn9cOM",
+  "scene": 34,
+  "title": "Les questions personnelles",
+  "subtitle": "Name, address, age, job and family: four scenes of questions and answers",
+  "level": "a2",
+  "topic": "Greetings and politeness",
+  "type": "dialogue",
+  "register": "casual (tu), a couple at home; in the last scene Emma says vous, as at a counter",
+  "review": "Script, notes, translations and questions written by Claude on 12 December 2026 for the expression page fr/expressions/personal_questions. Check the French lines, the English lines, the notes and the questions. The number is F34, used again at Marissa's say: it was first given to the merci pour / merci de lesson (now C18), whose one video showing /f34 was taken down; that lesson's clips and video folder keep f034 in their names. Scenes 1 to 3 use the tu and il forms, scene 4 the vous forms of the expression page. Listen to the takes of the spelled name (M, A, R, T, I, N), the phone number and the year 1990.",
+  "intro": "A gym form, a phone call from nobody knows who, a new neighbour and a missing box of chocolate: four short scenes between Emma and Lucas. Listen for the questions people ask about you (your name, your address, your date of birth, your job, your family) and for the short answers that go with them. At home they say tu; in the last scene Emma says vous, the form you will hear at a counter.",
+  "aud_dir": "fr/speaking/f034_personal_questions/",
+  "aud_ext": "mp3?v=2612120757",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "support": ["en"],
+  "related": ["fr/expressions/personal_questions"],
+  "keywords": [
+    "personal questions",
+    "introduce yourself",
+    "se présenter",
+    "name",
+    "nom",
+    "prénom",
+    "address",
+    "adresse",
+    "date of birth",
+    "date de naissance",
+    "age",
+    "âge",
+    "phone number",
+    "job",
+    "married",
+    "marié",
+    "célibataire",
+    "form",
+    "formulaire"
+  ],
+  "sections": [
+    {
+      "title": "Le formulaire",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Je t'inscris à la salle de sport. Ton nom de famille ?",
+          "tr": {
+            "en": "I'm signing you up for the gym. Your surname?"
+          },
+          "note": "Inscrire quelqu'un: to sign someone up. On a form, NOM is the surname and PRÉNOM the first name."
+        },
+        {
+          "who": "E",
+          "text": "Martin. Tu le connais, Lucas.",
+          "tr": {
+            "en": "Martin. You know it, Lucas."
+          },
+          "note": "Connaître: to know a person, a place or a name."
+        },
+        {
+          "who": "L",
+          "text": "Ta date de naissance ?",
+          "tr": {
+            "en": "Your date of birth?"
+          },
+          "note": "At a counter, in full: Quelle est votre date de naissance ?"
+        },
+        {
+          "who": "E",
+          "text": "Je suis née le 3 mai.",
+          "tr": {
+            "en": "I was born on 3 May."
+          },
+          "note": "Née with two e for a woman, né for a man; they sound the same. Le + number + month."
+        },
+        {
+          "who": "L",
+          "text": "Et ton numéro de téléphone ?",
+          "tr": {
+            "en": "And your phone number?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Tu connais pas mon numéro ?",
+          "tr": {
+            "en": "You don't know my number?"
+          },
+          "note": "Spoken French drops ne: tu ne connais pas → tu connais pas. Keep ne in writing and in formal situations."
+        },
+        {
+          "who": "L",
+          "text": "Il est dans mon téléphone.",
+          "tr": {
+            "en": "It's in my phone."
+          }
+        },
+        {
+          "who": "E",
+          "text": "C'est le 06 12 34 56 78.",
+          "tr": {
+            "en": "It's 06 12 34 56 78."
+          },
+          "note": "A French number is said two digits at a time: zéro six, douze, trente-quatre… C'est le + the number."
+        },
+        {
+          "who": "L",
+          "text": "Situation familiale : mariée.",
+          "tr": {
+            "en": "Marital status: married."
+          },
+          "note": "Situation familiale: the line on a form for célibataire, marié(e), pacsé(e), divorcé(e), veuf or veuve."
+        },
+        {
+          "who": "E",
+          "text": "Écris « célibataire ». On gagne du temps.",
+          "tr": {
+            "en": "Write \"single\". It saves time."
+          },
+          "note": "Célibataire: single. Gagner du temps: to save time. On = nous in everyday French."
+        }
+      ]
+    },
+    {
+      "title": "Le coup de fil",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Allô ? Oui, je m'appelle Emma Martin.",
+          "tr": {
+            "en": "Hello? Yes, my name is Emma Martin."
+          },
+          "note": "Allô is only for the phone. Je m'appelle…: my name is…"
+        },
+        {
+          "who": "L",
+          "text": "C'est qui ?",
+          "tr": {
+            "en": "Who is it?"
+          },
+          "note": "The everyday form of Qui est-ce ?"
+        },
+        {
+          "who": "E",
+          "text": "Martin. Ça s'écrit M, A, R, T, I, N.",
+          "tr": {
+            "en": "Martin. It's spelled M, A, R, T, I, N."
+          },
+          "note": "Ça s'écrit…: it is spelled… The question is Ça s'écrit comment ?"
+        },
+        {
+          "who": "L",
+          "text": "Emma, c'est qui ?",
+          "tr": {
+            "en": "Emma, who is it?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Mon adresse ? J'habite au 12, rue Victor-Hugo, à Lyon.",
+          "tr": {
+            "en": "My address? I live at 12 rue Victor-Hugo, in Lyon."
+          },
+          "note": "Au + the number, then the street. À + a city."
+        },
+        {
+          "who": "L",
+          "text": "Tu donnes notre adresse ?",
+          "tr": {
+            "en": "You're giving out our address?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Ma date de naissance ? Je suis née le 3 mai 1990.",
+          "tr": {
+            "en": "My date of birth? I was born on 3 May 1990."
+          },
+          "note": "1990: mille neuf cent quatre-vingt-dix."
+        },
+        {
+          "who": "L",
+          "text": "Emma !",
+          "tr": {
+            "en": "Emma!"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Merci, monsieur. Bonne journée !",
+          "tr": {
+            "en": "Thank you, sir. Have a nice day!"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Alors ? C'était qui ?",
+          "tr": {
+            "en": "Well? Who was it?"
+          },
+          "note": "C'était: it was."
+        },
+        {
+          "who": "E",
+          "text": "Aucune idée. Mais il était très poli.",
+          "tr": {
+            "en": "No idea. But he was very polite."
+          },
+          "note": "Aucune idée: no idea. In real life, never give these answers to a caller you don't know."
+        }
+      ]
+    },
+    {
+      "title": "Le nouveau voisin",
+      "lines": [
+        {
+          "who": "L",
+          "text": "J'ai rencontré le nouveau voisin. On a parlé une heure.",
+          "tr": {
+            "en": "I met the new neighbour. We talked for an hour."
+          },
+          "note": "Rencontrer: to meet. Un voisin, une voisine: a neighbour."
+        },
+        {
+          "who": "E",
+          "text": "Ah bon ? Il s'appelle comment ?",
+          "tr": {
+            "en": "Really? What's his name?"
+          },
+          "note": "About someone else: il s'appelle, elle s'appelle."
+        },
+        {
+          "who": "L",
+          "text": "Je sais pas.",
+          "tr": {
+            "en": "I don't know."
+          },
+          "note": "Je ne sais pas, without ne."
+        },
+        {
+          "who": "E",
+          "text": "Il vient d'où ?",
+          "tr": {
+            "en": "Where is he from?"
+          },
+          "note": "Venir de: to come from. To a person: Vous venez d'où ? Tu viens d'où ?"
+        },
+        {
+          "who": "L",
+          "text": "Du troisième étage.",
+          "tr": {
+            "en": "From the third floor."
+          },
+          "note": "Not the answer she wanted: she is asking about his town or country."
+        },
+        {
+          "who": "E",
+          "text": "Il fait quoi dans la vie ? Il est marié ? Il a des enfants ?",
+          "tr": {
+            "en": "What does he do for a living? Is he married? Does he have children?"
+          },
+          "note": "Faire quoi dans la vie: to do what for a living. At a counter: Qu'est-ce que vous faites dans la vie ?"
+        },
+        {
+          "who": "L",
+          "text": "Je sais pas. On a parlé de foot.",
+          "tr": {
+            "en": "I don't know. We talked about football."
+          },
+          "note": "Le foot: football (soccer). Parler de: to talk about."
+        },
+        {
+          "who": "E",
+          "text": "Il s'appelle Karim. Il vient de Marseille, il a quarante ans, il est infirmier et il a deux enfants.",
+          "tr": {
+            "en": "His name is Karim. He's from Marseille, he's forty, he's a nurse and he has two children."
+          },
+          "note": "Age takes avoir: il a quarante ans. A job takes no article: il est infirmier."
+        },
+        {
+          "who": "L",
+          "text": "Comment tu sais ça ?",
+          "tr": {
+            "en": "How do you know that?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "J'ai parlé à sa femme. Deux minutes.",
+          "tr": {
+            "en": "I talked to his wife. For two minutes."
+          },
+          "note": "Parler à: to talk to. Sa femme: his wife."
+        }
+      ]
+    },
+    {
+      "title": "L'interrogatoire",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Monsieur, asseyez-vous. Comment vous appelez-vous ?",
+          "tr": {
+            "en": "Sit down, sir. What is your name?"
+          },
+          "note": "Emma plays the police officer, so she says vous. This is the form you hear at a counter. To a friend: Tu t'appelles comment ?"
+        },
+        {
+          "who": "L",
+          "text": "Lucas. Emma, à quoi tu joues ?",
+          "tr": {
+            "en": "Lucas. Emma, what are you playing at?"
+          },
+          "note": "À quoi tu joues ?: what are you playing at?"
+        },
+        {
+          "who": "E",
+          "text": "Vous habitez où ?",
+          "tr": {
+            "en": "Where do you live?"
+          },
+          "note": "More formal: Où habitez-vous ?"
+        },
+        {
+          "who": "L",
+          "text": "Ici. Avec vous.",
+          "tr": {
+            "en": "Here. With you."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Vous êtes marié ?",
+          "tr": {
+            "en": "Are you married?"
+          },
+          "note": "To a woman it is written mariée; it sounds the same."
+        },
+        {
+          "who": "L",
+          "text": "Oui. Avec vous aussi.",
+          "tr": {
+            "en": "Yes. To you, as well."
+          },
+          "note": "Être marié avec quelqu'un: to be married to someone."
+        },
+        {
+          "who": "E",
+          "text": "Qu'est-ce que vous faites dans la vie ?",
+          "tr": {
+            "en": "What do you do for a living?"
+          },
+          "note": "The usual answer is a job, with no article: Je suis infirmière."
+        },
+        {
+          "who": "L",
+          "text": "En ce moment ? Je réponds à vos questions.",
+          "tr": {
+            "en": "Right now? I'm answering your questions."
+          },
+          "note": "En ce moment: right now. Répondre à: to answer."
+        },
+        {
+          "who": "E",
+          "text": "Dernière question. Qui a mangé tout mon chocolat ?",
+          "tr": {
+            "en": "Last question. Who ate all my chocolate?"
+          },
+          "note": "Qui a mangé… ?: who ate…?"
+        },
+        {
+          "who": "L",
+          "text": "Je veux parler à mon avocat.",
+          "tr": {
+            "en": "I want to speak to my lawyer."
+          },
+          "note": "Un avocat, une avocate: a lawyer."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Your name: Comment vous appelez-vous ? (formal), Tu t'appelles comment ? (to a friend). Je m'appelle Emma Martin. Ça s'écrit M, A, R, T, I, N.",
+    "About someone else: Il s'appelle comment ? Il vient d'où ? Il fait quoi dans la vie ?",
+    "Where you live: Vous habitez où ? J'habite au 12, rue Victor-Hugo, à Lyon.",
+    "Your date of birth: Je suis né / née le 3 mai 1990. Your age takes avoir: il a quarante ans.",
+    "Your job takes no article: il est infirmier, je suis infirmière.",
+    "Your family: Vous êtes marié ? Je suis célibataire. Il a deux enfants.",
+    "Your phone number: C'est le 06 12 34 56 78, two digits at a time.",
+    "At home Emma and Lucas drop ne (je sais pas, tu connais pas) and say on for nous. In writing and in formal situations, keep ne: je ne sais pas.",
+    "Tu or vous? At a counter, in an office or with a stranger, the questions come with vous, as in the last scene."
+  ],
+  "questions": [
+    {
+      "q": "A clerk asks: Comment vous appelez-vous ? What is the answer?",
+      "options": [
+        "J'habite à Lyon.",
+        "Je m'appelle Emma Martin.",
+        "J'ai trente-cinq ans."
+      ],
+      "answer": 1,
+      "why": "S'appeler: je m'appelle + your name."
+    },
+    {
+      "q": "Emma gives her date of birth. Which sentence is right?",
+      "options": [
+        "Je suis née le 3 mai.",
+        "J'ai née le 3 mai.",
+        "Je suis née en 3 mai."
+      ],
+      "answer": 0,
+      "why": "Être né(e) + le + number + month: je suis née le 3 mai."
+    },
+    {
+      "q": "Emma asks: Il vient d'où ? What does she want to know?",
+      "options": ["His age", "His job", "Where he is from"],
+      "answer": 2,
+      "why": "Venir de: to come from. Lucas answers with the floor he lives on, which is not what she means."
+    },
+    {
+      "q": "The neighbour is forty. How do you say it?",
+      "options": [
+        "Il est quarante ans.",
+        "Il a quarante ans.",
+        "Il a quarante."
+      ],
+      "answer": 1,
+      "why": "Age takes avoir, and ans is never left out: il a quarante ans."
+    },
+    {
+      "q": "Which word means single, not married?",
+      "options": ["Célibataire", "Infirmier", "Voisin"],
+      "answer": 0,
+      "why": "Célibataire: single. Un infirmier is a nurse, un voisin a neighbour."
+    },
+    {
+      "q": "Why does Emma say vous to Lucas in the last scene?",
+      "options": [
+        "Ils ne se connaissent pas.",
+        "Elle joue à la police.",
+        "Elle est en colère."
+      ],
+      "answer": 1,
+      "why": "She plays the police officer to find out who ate the chocolate. Vous is the form for a counter, an office or a stranger."
+    }
+  ]
+}

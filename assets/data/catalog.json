@@ -1035,6 +1035,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f034_personal_questions",
+  "url": "fr/speaking/f034_personal_questions.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Greetings and politeness",
+  "type": "dialogue",
+  "title": "Les questions personnelles",
+  "clips": 41,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/carte_hotspots",
   "url": "fr/vocabulary/carte_hotspots.html",
   "course": "fr",
@@ -2368,6 +2383,21 @@
   "images": 0,
   "audio": "wired",
   "quiz": false
+ },
+ {
+  "id": "fr/grammar/c018_merci_pour_de",
+  "url": "fr/grammar/c018_merci_pour_de.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Usage",
+  "type": "dialogue",
+  "title": "Merci pour ou merci de ?",
+  "clips": 25,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
  },
  {
   "id": "fr/pronunciation/shadow_greetings",
