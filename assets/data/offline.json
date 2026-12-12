@@ -296,12 +296,12 @@
   "v": "0a739732d0"
  },
  "eng/listening/l015_eratosthenes": {
-  "bytes": 2841854,
-  "v": "c289777bbc"
+  "bytes": 2841823,
+  "v": "403dfe5e61"
  },
  "eng/listening/l017_roman_concrete": {
-  "bytes": 2137030,
-  "v": "82626ad74a"
+  "bytes": 2136999,
+  "v": "a64551a979"
  },
  "eng/listening/on_the_farm": {
   "bytes": 2419842,
@@ -732,8 +732,8 @@
   "v": "0e92c575b9"
  },
  "eng/reading/eratosthenes": {
-  "bytes": 3527641,
-  "v": "8af1e8046d"
+  "bytes": 3527623,
+  "v": "db6d4a017e"
  },
  "eng/reading/eratosthenes_cloze": {
   "bytes": 401292,
@@ -840,8 +840,8 @@
   "v": "4d4330f4c7"
  },
  "eng/reading/roman_concrete": {
-  "bytes": 3385591,
-  "v": "1f9c3eb9f1"
+  "bytes": 3385573,
+  "v": "5f9e369151"
  },
  "eng/reading/roman_concrete_cloze": {
   "bytes": 401259,
@@ -1158,6 +1158,10 @@
  "eng/speaking/e024_house_chores": {
   "bytes": 1866519,
   "v": "8e87cef0b8"
+ },
+ "eng/speaking/e034_personal_questions": {
+  "bytes": 1831854,
+  "v": "e5b5ea5fdf"
  },
  "eng/vocabulary/chores_exercises": {
   "bytes": 397928,
