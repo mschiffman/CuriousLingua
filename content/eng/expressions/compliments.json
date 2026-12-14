@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 16,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -859,5 +860,670 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "You look great!",
+    "That colour really suits you.",
+    "Great job!",
+    "You're a fast learner.",
+    "What a lovely home!"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Nice haircut!",
+    "You're a great cook!",
+    "You're really funny!",
+    "You always make me smile.",
+    "I'm glad you like it."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Your English is really good!": "Thank you! I practise every day.",
+    "This is delicious!": "Thanks! It's my grandmother's recipe.",
+    "Where did you get it?": "At the market near my house.",
+    "How did you do that?": "I watched a video online.",
+    "You're so kind.": "Happy to help!"
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍲 At a friend's house · You taste the soup she made.",
+   "my": "သူငယ်ချင်းအိမ်မှာ သူချက်ထားတဲ့ ဟင်းချိုကို မြည်းကြည့်တယ်။",
+   "answer": "This is delicious!",
+   "wrong": {
+    "I'm glad you like it.": [
+     "reply",
+     "That's what the cook says when you praise the food. You are the guest."
+    ],
+    "Nice photo!": [
+     "meaning",
+     "Nice photo! is for a picture. For food, say This is delicious!"
+    ],
+    "You're too kind.": [
+     "reply",
+     "You're too kind. answers a compliment. Here, you are the one giving it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En casa de una amiga, pruebas la sopa que ella preparó.",
+     "wrong": {
+      "I'm glad you like it.": "Eso lo dice quien cocinó cuando elogian la comida. Aquí tú eres quien visita.",
+      "Nice photo!": "Nice photo! es para una foto. Para la comida, di This is delicious!",
+      "You're too kind.": "You're too kind. responde a un cumplido. Aquí eres tú quien lo hace."
+     }
+    },
+    "fr": {
+     "my": "Chez une amie, vous goûtez la soupe qu'elle a faite.",
+     "wrong": {
+      "I'm glad you like it.": "C'est ce que répond la personne qui a cuisiné quand on complimente le plat. Ici, c'est vous qui êtes en visite.",
+      "Nice photo!": "Nice photo! se dit d'une photo. Pour un plat, dites This is delicious!",
+      "You're too kind.": "You're too kind. répond à un compliment. Ici, c'est vous qui le faites."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली के घर आप उसका बनाया सूप चखते हैं।",
+     "wrong": {
+      "I'm glad you like it.": "यह खाना बनाने वाला तब कहता है जब कोई खाने की तारीफ़ करे। यहाँ आप मेहमान हैं।",
+      "Nice photo!": "Nice photo! तस्वीर के लिए है। खाने के लिए कहिए This is delicious!",
+      "You're too kind.": "You're too kind. तारीफ़ का जवाब है। यहाँ तारीफ़ आप कर रहे हैं।"
+     }
+    },
+    "vi": {
+     "my": "Ở nhà một người bạn, bạn nếm món súp bạn ấy nấu.",
+     "wrong": {
+      "I'm glad you like it.": "Câu đó là người nấu nói khi được khen món ăn. Ở đây bạn là khách.",
+      "Nice photo!": "Nice photo! là khen ảnh. Khen món ăn thì nói This is delicious!",
+      "You're too kind.": "You're too kind. là câu đáp lại lời khen. Ở đây bạn là người khen."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚪 You arrive at a colleague's new flat for dinner · Your first words.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်ရဲ့ အိမ်သစ်ကို ညစာစားဖို့ ရောက်လာတယ်။ ပထမဆုံး ပြောမယ့် စကား။",
+   "answer": "What a lovely home!",
+   "wrong": {
+    "How lovely home!": [
+     "words",
+     "With a noun, use What a: What a lovely home!"
+    ],
+    "Where did you get it?": [
+     "meaning",
+     "Where did you get it? asks about something you would like to buy too, like a bag or a watch."
+    ],
+    "Oh, it's nothing special.": [
+     "reply",
+     "That's an answer to a compliment, and not a good one. You're the guest: praise the home."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Llegas a cenar al departamento nuevo de un compañero de trabajo. ¿Qué dices primero?",
+     "wrong": {
+      "How lovely home!": "Con un sustantivo, usa What a: What a lovely home!",
+      "Where did you get it?": "Where did you get it? pregunta por algo que tú también quisieras comprar, como una bolsa o un reloj.",
+      "Oh, it's nothing special.": "Esa es una respuesta a un cumplido, y no muy buena. Tú eres quien visita: elogia la casa."
+     }
+    },
+    "fr": {
+     "my": "Vous arrivez pour dîner dans le nouvel appartement d'un collègue. Vos premiers mots ?",
+     "wrong": {
+      "How lovely home!": "Devant un nom, employez What a : What a lovely home!",
+      "Where did you get it?": "Where did you get it? porte sur une chose que vous aimeriez acheter aussi, comme un sac ou une montre.",
+      "Oh, it's nothing special.": "C'est une réponse à un compliment, et pas la meilleure. C'est vous qui êtes en visite : complimentez le logement."
+     }
+    },
+    "hi": {
+     "my": "आप एक सहकर्मी के नए फ़्लैट पर खाने के लिए पहुँचते हैं। आप सबसे पहले क्या कहेंगे?",
+     "wrong": {
+      "How lovely home!": "संज्ञा के साथ What a लगाइए: What a lovely home!",
+      "Where did you get it?": "Where did you get it? किसी ऐसी चीज़ के बारे में पूछता है जो आप भी ख़रीदना चाहें, जैसे बैग या घड़ी।",
+      "Oh, it's nothing special.": "यह तारीफ़ का जवाब है, और वह भी अच्छा नहीं। आप मेहमान हैं: घर की तारीफ़ कीजिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đến căn hộ mới của một đồng nghiệp để ăn tối. Câu đầu tiên bạn nói là gì?",
+     "wrong": {
+      "How lovely home!": "Khi có danh từ, dùng What a: What a lovely home!",
+      "Where did you get it?": "Where did you get it? là hỏi về món đồ bạn cũng muốn mua, như túi xách hay đồng hồ.",
+      "Oh, it's nothing special.": "Đó là câu đáp lại lời khen, mà cũng không hay lắm. Bạn là khách: hãy khen ngôi nhà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Your English is really good!",
+   "scene": "🛍️ You help a tourist in your shop · She says:",
+   "my": "ဆိုင်မှာ ခရီးသွားတစ်ယောက်ကို ကူညီပေးတယ်။ သူက ပြောတယ်။",
+   "answer": "Thanks, that's nice of you to say.",
+   "wrong": {
+    "No, no, my English is very bad.": [
+     "accept",
+     "Saying no to praise can sound like you're telling her she's wrong. Just say thank you."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. She didn't thank you: she praised you."
+    ],
+    "Where did you get it?": [
+     "reply",
+     "That asks where something was bought. Answer the compliment first: thank her."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ayudas a una turista en tu tienda. Ella te dice:",
+     "wrong": {
+      "No, no, my English is very bad.": "Decir que no a un elogio puede sonar como si le dijeras que se equivoca. Basta con dar las gracias.",
+      "You're welcome.": "You're welcome responde a un gracias. Ella no te dio las gracias: te hizo un cumplido.",
+      "Where did you get it?": "Eso pregunta dónde se compró algo. Primero responde al cumplido: dale las gracias."
+     }
+    },
+    "fr": {
+     "my": "Vous aidez une touriste dans votre boutique. Elle vous dit :",
+     "wrong": {
+      "No, no, my English is very bad.": "Refuser un compliment peut donner l'impression que vous la contredisez. Dites simplement merci.",
+      "You're welcome.": "You're welcome répond à un merci. Elle ne dit pas merci : elle vous fait un compliment.",
+      "Where did you get it?": "Cela demande où une chose a été achetée. Répondez d'abord au compliment : remerciez-la."
+     }
+    },
+    "hi": {
+     "my": "आप अपनी दुकान में एक पर्यटक की मदद करते हैं। वह कहती है:",
+     "wrong": {
+      "No, no, my English is very bad.": "तारीफ़ को नकारना ऐसा लग सकता है जैसे आप कह रहे हों कि वह ग़लत है। बस धन्यवाद कहिए।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। उसने धन्यवाद नहीं कहा, आपकी तारीफ़ की है।",
+      "Where did you get it?": "यह पूछता है कि कोई चीज़ कहाँ से ली। पहले तारीफ़ का जवाब दीजिए: उसे धन्यवाद कहिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn giúp một du khách trong cửa hàng của mình. Cô ấy nói:",
+     "wrong": {
+      "No, no, my English is very bad.": "Chối lời khen có thể nghe như bạn bảo cô ấy nói sai. Chỉ cần cảm ơn.",
+      "You're welcome.": "You're welcome là đáp lời cảm ơn. Cô ấy không cảm ơn mà đang khen bạn.",
+      "Where did you get it?": "Câu đó hỏi mua đồ ở đâu. Hãy đáp lại lời khen trước: cảm ơn cô ấy."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📝 Your teacher says your essay is excellent · You answer:",
+   "my": "ဆရာမက ကိုယ့်စာစီစာကုံးကို အရမ်းကောင်းတယ်လို့ ပြောတယ်။ ကိုယ်က ပြန်ဖြေတယ်။",
+   "phrase": "Oh, it's nothing special.",
+   "ok": false,
+   "tag": "accept",
+   "note": "In English, saying no to praise can sound like you're disagreeing with your teacher. Say Thank you! or Thanks, that's nice of you to say.",
+   "tr": {
+    "es": {
+     "my": "Tu maestra dice que tu redacción es excelente. Le respondes:",
+     "note": "En inglés, rechazar un elogio puede sonar como si no estuvieras de acuerdo con tu maestra. Di Thank you! o Thanks, that's nice of you to say."
+    },
+    "fr": {
+     "my": "Votre professeure dit que votre rédaction est excellente. Vous répondez :",
+     "note": "En anglais, refuser un compliment peut donner l'impression de contredire votre professeure. Dites Thank you! ou Thanks, that's nice of you to say."
+    },
+    "hi": {
+     "my": "आपकी शिक्षिका कहती हैं कि आपका निबंध बहुत अच्छा है। आप जवाब देते हैं:",
+     "note": "अंग्रेज़ी में तारीफ़ को नकारना ऐसा लग सकता है जैसे आप शिक्षिका से असहमत हों। कहिए Thank you! या Thanks, that's nice of you to say।"
+    },
+    "vi": {
+     "my": "Cô giáo nói bài luận của bạn rất hay. Bạn đáp:",
+     "note": "Trong tiếng Anh, chối lời khen có thể nghe như bạn không đồng ý với cô giáo. Hãy nói Thank you! hoặc Thanks, that's nice of you to say."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "That colour really suits you.",
+   "cue": "👗 Your friend in a new green dress",
+   "decoys": {
+    "fits": [
+     "words",
+     "Fits is about size: not too big, not too small. A colour that looks good on someone suits them."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "fits": "Fits habla de la talla: ni grande ni chico. Un color que le queda bien a alguien suits."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "fits": "Fits parle de la taille : ni trop grand ni trop petit. Une couleur qui va bien à quelqu'un, c'est suits."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "fits": "Fits नाप के बारे में है: न बड़ा, न छोटा। जो रंग किसी पर अच्छा लगे, उसके लिए suits कहते हैं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "fits": "Fits là vừa cỡ: không rộng, không chật. Màu hợp với ai thì dùng suits."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎨 Your little sister shows you the picture she drew.",
+   "my": "ညီမလေးက သူဆွဲထားတဲ့ ပုံကို ပြတယ်။",
+   "answer": "You're so good at drawing!",
+   "wrong": {
+    "You're a great cook!": [
+     "meaning",
+     "That praises someone's cooking."
+    ],
+    "I'm glad you like it.": [
+     "reply",
+     "That's what she could say after you praise her picture. You speak first."
+    ],
+    "Nice haircut!": [
+     "meaning",
+     "Nice haircut! is for someone's new hair. She is showing you a picture."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hermanita te muestra el dibujo que hizo.",
+     "wrong": {
+      "You're a great cook!": "Eso elogia cómo cocina alguien.",
+      "I'm glad you like it.": "Eso es lo que ella podría decir después de que elogies su dibujo. Tú hablas primero.",
+      "Nice haircut!": "Nice haircut! es para un corte de pelo nuevo. Ella te muestra un dibujo."
+     }
+    },
+    "fr": {
+     "my": "Votre petite sœur vous montre le dessin qu'elle a fait.",
+     "wrong": {
+      "You're a great cook!": "Cela complimente la cuisine de quelqu'un.",
+      "I'm glad you like it.": "C'est ce qu'elle pourrait répondre une fois que vous aurez complimenté son dessin. C'est vous qui parlez d'abord.",
+      "Nice haircut!": "Nice haircut! se dit d'une nouvelle coupe de cheveux. Elle vous montre un dessin."
+     }
+    },
+    "hi": {
+     "my": "आपकी छोटी बहन आपको अपनी बनाई तस्वीर दिखाती है।",
+     "wrong": {
+      "You're a great cook!": "यह किसी के खाना बनाने की तारीफ़ है।",
+      "I'm glad you like it.": "यह वह तब कह सकती है जब आप उसकी तस्वीर की तारीफ़ कर दें। पहले आप बोलिए।",
+      "Nice haircut!": "Nice haircut! नए बाल कटवाने पर कहा जाता है। वह आपको तस्वीर दिखा रही है।"
+     }
+    },
+    "vi": {
+     "my": "Em gái bạn khoe bức tranh em ấy vẽ.",
+     "wrong": {
+      "You're a great cook!": "Câu đó khen ai đó nấu ăn ngon.",
+      "I'm glad you like it.": "Đó là câu em ấy có thể nói sau khi bạn khen bức tranh. Bạn nói trước.",
+      "Nice haircut!": "Nice haircut! là khen kiểu tóc mới. Em ấy đang khoe tranh."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "This is delicious!",
+   "scene": "🍰 You baked a cake for friends · A friend tastes it and says:",
+   "my": "သူငယ်ချင်းတွေအတွက် ကိတ်မုန့် ဖုတ်ထားတယ်။ သူငယ်ချင်းတစ်ယောက်က မြည်းပြီး ပြောတယ်။",
+   "answer": "I'm glad you like it.",
+   "wrong": {
+    "Oh, it's nothing special.": [
+     "accept",
+     "That can sound like you think she's wrong about your cake. Accept it: I'm glad you like it."
+    ],
+    "You're a great cook!": [
+     "reply",
+     "You're the cook here. That's what she could say to you."
+    ],
+    "Thanks! I like yours too.": [
+     "reply",
+     "I like yours too returns a compliment about something you both have. She hasn't made a cake."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Horneaste un pastel para tus amigos. Una amiga lo prueba y dice:",
+     "wrong": {
+      "Oh, it's nothing special.": "Eso puede sonar como si ella se equivocara sobre tu pastel. Acepta el cumplido: I'm glad you like it.",
+      "You're a great cook!": "Aquí quien cocinó eres tú. Eso podría decírtelo ella a ti.",
+      "Thanks! I like yours too.": "I like yours too devuelve un cumplido sobre algo que las dos personas tienen. Ella no hizo ningún pastel."
+     }
+    },
+    "fr": {
+     "my": "Vous avez fait un gâteau pour des amis. Une amie le goûte et dit :",
+     "wrong": {
+      "Oh, it's nothing special.": "Cela peut donner l'impression qu'elle se trompe sur votre gâteau. Acceptez le compliment : I'm glad you like it.",
+      "You're a great cook!": "C'est vous qui avez cuisiné. C'est elle qui pourrait vous dire cela.",
+      "Thanks! I like yours too.": "I like yours too renvoie un compliment sur une chose que vous avez tous les deux. Elle n'a pas fait de gâteau."
+     }
+    },
+    "hi": {
+     "my": "आपने दोस्तों के लिए केक बनाया। एक सहेली उसे चखकर कहती है:",
+     "wrong": {
+      "Oh, it's nothing special.": "इससे लग सकता है कि आप मानते हैं वह आपके केक के बारे में ग़लत है। तारीफ़ स्वीकार कीजिए: I'm glad you like it।",
+      "You're a great cook!": "यहाँ खाना आपने बनाया है। यह तो वह आपसे कह सकती है।",
+      "Thanks! I like yours too.": "I like yours too उस चीज़ पर तारीफ़ लौटाना है जो दोनों के पास हो। उसने कोई केक नहीं बनाया।"
+     }
+    },
+    "vi": {
+     "my": "Bạn nướng bánh cho bạn bè. Một người bạn nếm thử và nói:",
+     "wrong": {
+      "Oh, it's nothing special.": "Câu đó có thể nghe như bạn cho rằng bạn ấy khen sai. Hãy nhận lời khen: I'm glad you like it.",
+      "You're a great cook!": "Ở đây bạn là người làm bánh. Câu đó là bạn ấy nói với bạn.",
+      "Thanks! I like yours too.": "I like yours too là khen lại thứ mà cả hai cùng có. Bạn ấy đâu có làm bánh."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏢 Your manager praises your report in a meeting · You answer:",
+   "my": "အစည်းအဝေးမှာ မန်နေဂျာက ကိုယ့်အစီရင်ခံစာကို ချီးကျူးတယ်။ ကိုယ်က ပြန်ဖြေတယ်။",
+   "phrase": "You're too kind.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "En una reunión, tu jefa elogia tu informe. Le respondes:"
+    },
+    "fr": {
+     "my": "En réunion, votre responsable fait l'éloge de votre rapport. Vous répondez :"
+    },
+    "hi": {
+     "my": "मीटिंग में आपकी मैनेजर आपकी रिपोर्ट की तारीफ़ करती हैं। आप जवाब देते हैं:"
+    },
+    "vi": {
+     "my": "Trong cuộc họp, quản lý khen bản báo cáo của bạn. Bạn đáp:"
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😂 Your friend tells jokes all evening · You can't stop laughing.",
+   "my": "သူငယ်ချင်းက တစ်ညနေလုံး ဟာသတွေ ပြောနေတယ်။ ရယ်လို့ မဆုံးဘူး။",
+   "answer": "You're really funny!",
+   "wrong": {
+    "You're really fun!": [
+     "meaning",
+     "Fun means enjoyable to be with. Someone who makes you laugh is funny."
+    ],
+    "You're a fast learner.": [
+     "meaning",
+     "That praises how quickly someone learns something new."
+    ],
+    "You're so kind.": [
+     "meaning",
+     "Kind is for someone who does nice things for others. Your friend is making you laugh."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amigo cuenta chistes toda la noche y no paras de reír.",
+     "wrong": {
+      "You're really fun!": "Fun significa que es agradable estar con esa persona. Quien te hace reír es funny.",
+      "You're a fast learner.": "Eso elogia lo rápido que alguien aprende algo nuevo.",
+      "You're so kind.": "Kind es para alguien que hace cosas buenas por los demás. Tu amigo te hace reír."
+     }
+    },
+    "fr": {
+     "my": "Votre ami raconte des blagues toute la soirée, et vous riez sans arrêt.",
+     "wrong": {
+      "You're really fun!": "Fun veut dire qu'on passe un bon moment avec la personne. Quelqu'un qui vous fait rire est funny.",
+      "You're a fast learner.": "Cela complimente la rapidité avec laquelle quelqu'un apprend.",
+      "You're so kind.": "Kind se dit de quelqu'un qui est gentil avec les autres. Votre ami vous fait rire."
+     }
+    },
+    "hi": {
+     "my": "आपका दोस्त पूरी शाम चुटकुले सुनाता है और आपकी हँसी नहीं रुकती।",
+     "wrong": {
+      "You're really fun!": "Fun का मतलब है जिसके साथ वक़्त अच्छा बीते। जो हँसाए, वह funny है।",
+      "You're a fast learner.": "यह तारीफ़ है कि कोई नई चीज़ कितनी जल्दी सीखता है।",
+      "You're so kind.": "Kind उसके लिए है जो दूसरों के लिए अच्छे काम करता है। आपका दोस्त आपको हँसा रहा है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn kể chuyện cười cả buổi tối, bạn cười mãi không thôi.",
+     "wrong": {
+      "You're really fun!": "Fun là ở cạnh người đó thấy vui. Người làm bạn cười là funny.",
+      "You're a fast learner.": "Câu đó khen ai đó học cái mới nhanh.",
+      "You're so kind.": "Kind là khen người tốt bụng, hay giúp người khác. Bạn của bạn đang làm bạn cười."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Thanks, that's nice of you to say.",
+   "cue": "🎤 After your speech, someone praises it",
+   "decoys": {
+    "for": [
+     "words",
+     "It's nice of you: of, not for."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "for": "Se dice nice of you: of, no for."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "for": "On dit nice of you : of, pas for."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "for": "nice of you कहते हैं: of, for नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "for": "Nói là nice of you: dùng of, không dùng for."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I love your dress!",
+   "scene": "💃 At a wedding · You and your friend are both in new dresses · She says:",
+   "my": "မင်္ဂလာဆောင်မှာ ကိုယ်ရော သူငယ်ချင်းရော ဝတ်စုံအသစ်တွေ ဝတ်လာကြတယ်။ သူက ပြောတယ်။",
+   "answer": "Thanks! I like yours too.",
+   "wrong": {
+    "No, it's old and cheap.": [
+     "accept",
+     "Saying no to a compliment can sound like disagreeing. Thank her, and you can return it."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. She didn't thank you: she praised you."
+    ],
+    "Where did you get it?": [
+     "reply",
+     "Thank her first. Then you can ask where she got hers."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una boda, tú y tu amiga llevan vestidos nuevos. Ella te dice:",
+     "wrong": {
+      "No, it's old and cheap.": "Rechazar un cumplido puede sonar a desacuerdo. Dale las gracias, y puedes devolvérselo.",
+      "You're welcome.": "You're welcome responde a un gracias. Ella no te dio las gracias: te hizo un cumplido.",
+      "Where did you get it?": "Primero dale las gracias. Después puedes preguntarle dónde compró el suyo."
+     }
+    },
+    "fr": {
+     "my": "À un mariage, votre amie et vous portez une robe neuve. Elle vous dit :",
+     "wrong": {
+      "No, it's old and cheap.": "Refuser un compliment peut sembler la contredire. Remerciez-la, et vous pouvez le lui retourner.",
+      "You're welcome.": "You're welcome répond à un merci. Elle ne dit pas merci : elle vous fait un compliment.",
+      "Where did you get it?": "Remerciez-la d'abord. Ensuite, vous pouvez lui demander où elle a trouvé la sienne."
+     }
+    },
+    "hi": {
+     "my": "एक शादी में आप और आपकी सहेली दोनों ने नई ड्रेस पहनी है। वह कहती है:",
+     "wrong": {
+      "No, it's old and cheap.": "तारीफ़ को नकारना असहमति जैसा लग सकता है। उसे धन्यवाद कहिए, और चाहें तो तारीफ़ लौटाइए।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। उसने धन्यवाद नहीं कहा, आपकी तारीफ़ की है।",
+      "Where did you get it?": "पहले उसे धन्यवाद कहिए। फिर पूछ सकते हैं कि उसने अपनी ड्रेस कहाँ से ली।"
+     }
+    },
+    "vi": {
+     "my": "Ở một đám cưới, bạn và bạn của bạn đều mặc váy mới. Cô ấy nói:",
+     "wrong": {
+      "No, it's old and cheap.": "Chối lời khen có thể nghe như không đồng ý. Hãy cảm ơn, rồi khen lại cô ấy.",
+      "You're welcome.": "You're welcome là đáp lời cảm ơn. Cô ấy không cảm ơn mà đang khen bạn.",
+      "Where did you get it?": "Hãy cảm ơn cô ấy trước. Rồi bạn có thể hỏi cô ấy mua váy ở đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🛒 Your neighbour carried your shopping upstairs for you.",
+   "my": "အိမ်နီးချင်းက ဈေးဝယ်ထားတဲ့ ပစ္စည်းတွေကို အပေါ်ထပ်အထိ သယ်ပေးတယ်။",
+   "phrase": "You always make me smile.",
+   "ok": false,
+   "tag": "register",
+   "note": "That's warm and personal, for family and close friends. For a neighbour who helped: You're so kind.",
+   "tr": {
+    "es": {
+     "my": "Tu vecino te subió las compras.",
+     "note": "Es cálido y personal, para la familia y los amigos cercanos. A un vecino que te ayudó: You're so kind."
+    },
+    "fr": {
+     "my": "Votre voisin a monté vos courses jusque chez vous.",
+     "note": "C'est chaleureux et intime, pour la famille et les amis proches. À un voisin qui vous a rendu service : You're so kind."
+    },
+    "hi": {
+     "my": "आपके पड़ोसी ने आपका सामान ऊपर तक पहुँचा दिया।",
+     "note": "यह गर्मजोशी भरा और निजी है, परिवार और क़रीबी दोस्तों के लिए। मदद करने वाले पड़ोसी से कहिए: You're so kind।"
+    },
+    "vi": {
+     "my": "Người hàng xóm xách giúp bạn đồ đi chợ lên lầu.",
+     "note": "Câu này ấm áp và thân mật, dành cho gia đình và bạn thân. Với người hàng xóm vừa giúp mình: You're so kind."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "⌚ A colleague has a beautiful watch · You'd like one like it.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်မှာ လက်ပတ်နာရီ လှလှလေး ရှိတယ်။ ကိုယ်လည်း အဲလို တစ်လုံး လိုချင်တယ်။",
+   "answer": "Where did you get it?",
+   "wrong": {
+    "How much did it cost?": [
+     "register",
+     "Asking the price can sound rude. Where did you get it? is a compliment, and tells you where to buy one."
+    ],
+    "Thanks! I like yours too.": [
+     "reply",
+     "That answers a compliment. Nobody has praised your watch."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una compañera tiene un reloj precioso. Te gustaría uno igual.",
+     "wrong": {
+      "How much did it cost?": "Preguntar el precio puede sonar mal educado. Where did you get it? es un cumplido y te dice dónde comprar uno.",
+      "Thanks! I like yours too.": "Eso responde a un cumplido. Nadie elogió tu reloj."
+     }
+    },
+    "fr": {
+     "my": "Une collègue a une très belle montre. Vous en voudriez une pareille.",
+     "wrong": {
+      "How much did it cost?": "Demander le prix peut paraître impoli. Where did you get it? est un compliment, et vous saurez où l'acheter.",
+      "Thanks! I like yours too.": "Cela répond à un compliment. Personne n'a complimenté votre montre."
+     }
+    },
+    "hi": {
+     "my": "एक सहकर्मी के पास बहुत सुंदर घड़ी है। आपको भी वैसी ही चाहिए।",
+     "wrong": {
+      "How much did it cost?": "क़ीमत पूछना अशिष्ट लग सकता है। Where did you get it? एक तारीफ़ है, और इससे पता चलेगा कि कहाँ मिलती है।",
+      "Thanks! I like yours too.": "यह तारीफ़ का जवाब है। किसी ने आपकी घड़ी की तारीफ़ नहीं की।"
+     }
+    },
+    "vi": {
+     "my": "Một đồng nghiệp có chiếc đồng hồ rất đẹp. Bạn cũng muốn có một chiếc như vậy.",
+     "wrong": {
+      "How much did it cost?": "Hỏi giá có thể nghe bất lịch sự. Where did you get it? vừa là lời khen vừa giúp bạn biết mua ở đâu.",
+      "Thanks! I like yours too.": "Câu đó là đáp lại lời khen. Có ai khen đồng hồ của bạn đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📱 A colleague you hardly know shows you a holiday photo on her phone.",
+   "my": "သိပ်မသိသေးတဲ့ လုပ်ဖော်ကိုင်ဖက်က ဖုန်းထဲက အားလပ်ရက် ဓာတ်ပုံကို ပြတယ်။",
+   "phrase": "Nice photo!",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Una compañera a la que apenas conoces te muestra en su teléfono una foto de sus vacaciones."
+    },
+    "fr": {
+     "my": "Une collègue que vous connaissez à peine vous montre une photo de vacances sur son téléphone."
+    },
+    "hi": {
+     "my": "एक सहकर्मी, जिसे आप ठीक से नहीं जानते, अपने फ़ोन पर छुट्टियों की एक तस्वीर दिखाती है।"
+    },
+    "vi": {
+     "my": "Một đồng nghiệp bạn chưa quen lắm cho bạn xem ảnh đi nghỉ trên điện thoại."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "You're so good at drawing!",
+   "cue": "🎨 Looking at your friend's sketchbook",
+   "decoys": {
+    "in": [
+     "words",
+     "Good at, not good in: good at drawing, good at maths."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "in": "Se dice good at, no good in: good at drawing, good at maths."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "in": "On dit good at, pas good in : good at drawing, good at maths."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "in": "good at कहते हैं, good in नहीं: good at drawing, good at maths।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "in": "Nói good at, không nói good in: good at drawing, good at maths."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "accept": {
+   "my": "Accept a compliment with a thank you. Saying no to be polite can sound like you're disagreeing.",
+   "es": "Acepta el cumplido con un gracias. Decir que no por cortesía puede sonar a desacuerdo.",
+   "fr": "Acceptez le compliment avec un merci. Le refuser par politesse peut donner l'impression de contredire.",
+   "hi": "तारीफ़ को धन्यवाद के साथ स्वीकार कीजिए। शिष्टाचार में ना कहना असहमति जैसा लग सकता है।",
+   "vi": "Hãy nhận lời khen bằng một lời cảm ơn. Chối vì phép lịch sự có thể nghe như không đồng ý."
+  }
+ }
 }
