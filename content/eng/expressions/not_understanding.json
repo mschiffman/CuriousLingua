@@ -23,6 +23,7 @@
  "level": "a1",
  "level_provisional": true,
  "order": 5,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -1151,5 +1152,643 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Sorry, I didn't catch that.",
+    "Can you speak up a little?",
+    "Can you write it down, please?",
+    "I don't get it.",
+    "Got it."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Let me think.",
+    "What's the word…?",
+    "That makes sense.",
+    "What's this called?",
+    "How do you pronounce this?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Can you spell that, please?": "Sure. It's P-A-T-E-L.",
+    "What do you mean?": "I mean, can you come at eight instead of nine?",
+    "Can you show me?": "Sure. Look, it's here on the map.",
+    "Did you say Tuesday or Thursday?": "Thursday. The day after Wednesday.",
+    "Can you speak more slowly, please?": "Of course. Sorry, I talk too fast!"
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📞 On the phone · The line is bad · You didn't hear the caller's name.",
+   "my": "ဖုန်းပြောနေတယ်။ လိုင်းက မကောင်းဘူး။ ဖုန်းဆက်တဲ့သူရဲ့ နာမည်ကို မကြားလိုက်ဘူး။",
+   "answer": "Sorry, I didn't catch that.",
+   "wrong": {
+    "What?": [
+     "register",
+     "Just What? can sound rude. Say Sorry? or Sorry, I didn't catch that."
+    ],
+    "I don't get it.": [
+     "hear",
+     "I don't get it is about an idea or a joke. You didn't hear the words."
+    ],
+    "I see.": [
+     "meaning",
+     "I see says you understand. You didn't hear the name."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Hablas por teléfono y la línea está mal. No oíste el nombre de quien llama.",
+     "wrong": {
+      "What?": "Un What? a secas puede sonar grosero. Di Sorry? o Sorry, I didn't catch that.",
+      "I don't get it.": "I don't get it es para una idea o un chiste. Tú no oíste las palabras.",
+      "I see.": "I see dice que entiendes. Tú no oíste el nombre."
+     }
+    },
+    "fr": {
+     "my": "Vous êtes au téléphone et la ligne est mauvaise. Vous n'avez pas entendu le nom de la personne.",
+     "wrong": {
+      "What?": "Un simple What? peut paraître impoli. Dites Sorry? ou Sorry, I didn't catch that.",
+      "I don't get it.": "I don't get it porte sur une idée ou une blague. Vous n'avez pas entendu les mots.",
+      "I see.": "I see veut dire que vous avez compris. Vous n'avez pas entendu le nom."
+     }
+    },
+    "hi": {
+     "my": "आप फ़ोन पर हैं और लाइन ख़राब है। आपने फ़ोन करने वाले का नाम नहीं सुना।",
+     "wrong": {
+      "What?": "सिर्फ़ What? कहना रूखा लग सकता है। कहिए Sorry? या Sorry, I didn't catch that।",
+      "I don't get it.": "I don't get it किसी बात या चुटकुले के लिए है। आपने तो शब्द ही नहीं सुने।",
+      "I see.": "I see का मतलब है कि आप समझ गए। आपने तो नाम सुना ही नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đang nghe điện thoại, sóng kém. Bạn không nghe rõ tên người gọi.",
+     "wrong": {
+      "What?": "Chỉ nói What? có thể nghe bất lịch sự. Hãy nói Sorry? hoặc Sorry, I didn't catch that.",
+      "I don't get it.": "I don't get it dùng cho ý tưởng hay câu đùa. Bạn thì không nghe rõ chữ.",
+      "I see.": "I see nghĩa là bạn hiểu rồi. Bạn đâu có nghe được tên."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🗺️ A stranger gives you directions, very fast.",
+   "my": "မသိတဲ့လူတစ်ယောက်က လမ်းကို အရမ်း မြန်မြန် ပြောပြတယ်။",
+   "answer": "Can you speak more slowly, please?",
+   "wrong": {
+    "Can you speak up a little?": [
+     "meaning",
+     "Speak up means speak louder. The problem is speed."
+    ],
+    "Speak slow!": [
+     "register",
+     "That's an order, and it sounds rude. Ask: Can you speak more slowly, please?"
+    ],
+    "Got it.": [
+     "meaning",
+     "Got it says you understood. You didn't."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una persona desconocida te explica el camino, muy rápido.",
+     "wrong": {
+      "Can you speak up a little?": "Speak up quiere decir hablar más fuerte. El problema es la velocidad.",
+      "Speak slow!": "Eso es una orden y suena grosero. Pregunta: Can you speak more slowly, please?",
+      "Got it.": "Got it dice que entendiste. Y no entendiste."
+     }
+    },
+    "fr": {
+     "my": "Un inconnu vous indique le chemin, très vite.",
+     "wrong": {
+      "Can you speak up a little?": "Speak up veut dire parler plus fort. Le problème, c'est la vitesse.",
+      "Speak slow!": "C'est un ordre, et cela paraît impoli. Demandez : Can you speak more slowly, please?",
+      "Got it.": "Got it veut dire que vous avez compris. Ce n'est pas le cas."
+     }
+    },
+    "hi": {
+     "my": "एक अजनबी आपको बहुत तेज़ी से रास्ता बताता है।",
+     "wrong": {
+      "Can you speak up a little?": "Speak up का मतलब है ज़ोर से बोलना। समस्या तो रफ़्तार की है।",
+      "Speak slow!": "यह हुक्म है, और रूखा लगता है। पूछिए: Can you speak more slowly, please?",
+      "Got it.": "Got it का मतलब है कि आप समझ गए। पर आप समझे नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người lạ chỉ đường cho bạn, nói rất nhanh.",
+     "wrong": {
+      "Can you speak up a little?": "Speak up nghĩa là nói to hơn. Vấn đề ở đây là nói nhanh.",
+      "Speak slow!": "Đó là ra lệnh, nghe bất lịch sự. Hãy hỏi: Can you speak more slowly, please?",
+      "Got it.": "Got it nghĩa là bạn hiểu rồi. Nhưng bạn chưa hiểu."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧑‍💼 Your boss explains a new task · You don't understand it, but you nod and say:",
+   "my": "သူဌေးက အလုပ်အသစ်ကို ရှင်းပြတယ်။ နားမလည်ဘူး၊ ဒါပေမဲ့ ခေါင်းညိတ်ပြီး ပြောလိုက်တယ်။",
+   "phrase": "I see.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "In English, I see means you understand. If you don't, say so: Sorry, I don't understand. Nodding now causes bigger problems later.",
+   "tr": {
+    "es": {
+     "my": "Tu jefa te explica una tarea nueva. No la entiendes, pero asientes y dices:",
+     "note": "En inglés, I see quiere decir que entiendes. Si no, dilo: Sorry, I don't understand. Asentir ahora causa problemas más grandes después."
+    },
+    "fr": {
+     "my": "Votre responsable vous explique une nouvelle tâche. Vous ne comprenez pas, mais vous hochez la tête et dites :",
+     "note": "En anglais, I see veut dire que vous avez compris. Sinon, dites-le : Sorry, I don't understand. Hocher la tête maintenant crée de plus gros problèmes ensuite."
+    },
+    "hi": {
+     "my": "आपकी बॉस एक नया काम समझाती हैं। आप समझे नहीं, पर सिर हिलाकर कहते हैं:",
+     "note": "अंग्रेज़ी में I see का मतलब है कि आप समझ गए। अगर नहीं समझे, तो कहिए: Sorry, I don't understand। अभी सिर हिला देना बाद में बड़ी मुश्किल बनता है।"
+    },
+    "vi": {
+     "my": "Sếp giải thích một việc mới. Bạn không hiểu, nhưng vẫn gật đầu và nói:",
+     "note": "Trong tiếng Anh, I see nghĩa là bạn hiểu. Nếu chưa hiểu, hãy nói: Sorry, I don't understand. Gật đầu cho qua sẽ gây rắc rối lớn hơn về sau."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can you speak up a little?",
+   "cue": "🔊 A quiet speaker in a noisy room",
+   "decoys": {
+    "loud": [
+     "words",
+     "Speak up already means speak louder: no loud needed."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "loud": "Speak up ya quiere decir hablar más fuerte: no hace falta loud."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "loud": "Speak up veut déjà dire parler plus fort : pas besoin de loud."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "loud": "Speak up का मतलब ही है ज़ोर से बोलना: loud की ज़रूरत नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "loud": "Speak up đã có nghĩa là nói to hơn: không cần loud."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏦 At the bank · The clerk explains how to fill in a form · You heard every word, but you don't understand the instructions.",
+   "my": "ဘဏ်မှာ ဝန်ထမ်းက ဖောင်ဖြည့်နည်းကို ရှင်းပြတယ်။ စကားလုံးတိုင်း ကြားတယ်၊ ဒါပေမဲ့ ညွှန်ကြားချက်ကို နားမလည်ဘူး။",
+   "answer": "Can you explain that?",
+   "wrong": {
+    "Pardon?": [
+     "hear",
+     "Pardon? asks someone to repeat. You heard the words: you need an explanation."
+    ],
+    "I don't know.": [
+     "meaning",
+     "I don't know is about facts you don't have. Here you don't understand."
+    ],
+    "Can you spell that, please?": [
+     "meaning",
+     "That asks for the letters of a word. You need the instructions explained."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En el banco, el empleado te explica cómo llenar un formulario. Oíste todo, pero no entiendes las instrucciones.",
+     "wrong": {
+      "Pardon?": "Pardon? pide que repitan. Tú oíste las palabras: necesitas una explicación.",
+      "I don't know.": "I don't know es para datos que no tienes. Aquí lo que pasa es que no entiendes.",
+      "Can you spell that, please?": "Eso pide las letras de una palabra. Tú necesitas que te expliquen las instrucciones."
+     }
+    },
+    "fr": {
+     "my": "À la banque, l'employé vous explique comment remplir un formulaire. Vous avez tout entendu, mais vous ne comprenez pas les consignes.",
+     "wrong": {
+      "Pardon?": "Pardon? demande de répéter. Vous avez entendu les mots : il vous faut une explication.",
+      "I don't know.": "I don't know porte sur une information qu'on n'a pas. Ici, vous ne comprenez pas.",
+      "Can you spell that, please?": "Cela demande les lettres d'un mot. Vous avez besoin qu'on vous explique les consignes."
+     }
+    },
+    "hi": {
+     "my": "बैंक में कर्मचारी फ़ॉर्म भरने का तरीक़ा समझाता है। आपने हर शब्द सुना, पर निर्देश समझ नहीं आए।",
+     "wrong": {
+      "Pardon?": "Pardon? दोबारा कहने को कहता है। आपने शब्द सुन लिए: आपको समझाने की ज़रूरत है।",
+      "I don't know.": "I don't know उस जानकारी के लिए है जो आपके पास नहीं। यहाँ आप समझे नहीं हैं।",
+      "Can you spell that, please?": "यह किसी शब्द के अक्षर पूछता है। आपको तो निर्देश समझने हैं।"
+     }
+    },
+    "vi": {
+     "my": "Ở ngân hàng, nhân viên giải thích cách điền đơn. Bạn nghe rõ từng chữ nhưng không hiểu phải làm thế nào.",
+     "wrong": {
+      "Pardon?": "Pardon? là nhờ nói lại. Bạn nghe rõ rồi: bạn cần được giải thích.",
+      "I don't know.": "I don't know là nói về điều bạn không biết. Ở đây là bạn không hiểu.",
+      "Can you spell that, please?": "Câu đó là hỏi đánh vần một từ. Bạn cần được giải thích cách làm."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🛍️ A customer in your shop says something · You didn't hear it.",
+   "my": "ဆိုင်ထဲမှာ ဈေးဝယ်သူက တစ်ခုခု ပြောတယ်။ ကိုယ် မကြားလိုက်ဘူး။",
+   "phrase": "What did you say?",
+   "ok": false,
+   "tag": "register",
+   "note": "Fine with friends, but to a customer it can sound sharp. Start with Sorry: Sorry, what did you say? Or just Sorry?",
+   "tr": {
+    "es": {
+     "my": "Una clienta de tu tienda dice algo. No lo oíste.",
+     "note": "Está bien con amigos, pero con una clienta puede sonar brusco. Empieza con Sorry: Sorry, what did you say? O solo Sorry?"
+    },
+    "fr": {
+     "my": "Une cliente de votre boutique dit quelque chose. Vous n'avez pas entendu.",
+     "note": "Cela passe entre amis, mais avec une cliente cela peut paraître sec. Commencez par Sorry : Sorry, what did you say? Ou simplement Sorry?"
+    },
+    "hi": {
+     "my": "आपकी दुकान में एक ग्राहक कुछ कहती है। आपने सुना नहीं।",
+     "note": "दोस्तों के साथ ठीक है, पर ग्राहक से यह रूखा लग सकता है। Sorry से शुरू कीजिए: Sorry, what did you say? या बस Sorry?"
+    },
+    "vi": {
+     "my": "Một khách hàng trong cửa hàng nói gì đó. Bạn không nghe rõ.",
+     "note": "Nói với bạn bè thì được, nhưng với khách thì có thể nghe cộc. Hãy bắt đầu bằng Sorry: Sorry, what did you say? Hoặc chỉ cần Sorry?"
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏫 Your teacher says: The deadline is Friday · You don't know the word deadline.",
+   "my": "ဆရာက The deadline is Friday လို့ ပြောတယ်။ deadline ဆိုတဲ့ စကားလုံးကို မသိဘူး။",
+   "answer": "What does it mean?",
+   "wrong": {
+    "What is it mean?": [
+     "words",
+     "Questions with mean use does: What does it mean?"
+    ],
+    "What do you mean?": [
+     "meaning",
+     "What do you mean? is for an idea you don't understand. You're asking about one word."
+    ],
+    "How do you pronounce this?": [
+     "meaning",
+     "That asks how to say a written word. You heard it: you don't know what it means."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu maestra dice: The deadline is Friday. No conoces la palabra deadline.",
+     "wrong": {
+      "What is it mean?": "Las preguntas con mean llevan does: What does it mean?",
+      "What do you mean?": "What do you mean? es para una idea que no entiendes. Tú preguntas por una sola palabra.",
+      "How do you pronounce this?": "Eso pregunta cómo se pronuncia una palabra escrita. Tú la oíste: no sabes qué significa."
+     }
+    },
+    "fr": {
+     "my": "Votre professeur dit : The deadline is Friday. Vous ne connaissez pas le mot deadline.",
+     "wrong": {
+      "What is it mean?": "Les questions avec mean prennent does : What does it mean?",
+      "What do you mean?": "What do you mean? porte sur une idée qu'on ne comprend pas. Vous, vous demandez le sens d'un mot.",
+      "How do you pronounce this?": "Cela demande comment prononcer un mot écrit. Vous l'avez entendu : vous ne savez pas ce qu'il veut dire."
+     }
+    },
+    "hi": {
+     "my": "आपकी शिक्षिका कहती हैं: The deadline is Friday। आप deadline शब्द नहीं जानते।",
+     "wrong": {
+      "What is it mean?": "mean वाले सवालों में does लगता है: What does it mean?",
+      "What do you mean?": "What do you mean? किसी ऐसी बात के लिए है जो समझ न आई हो। आप तो एक शब्द के बारे में पूछ रहे हैं।",
+      "How do you pronounce this?": "यह पूछता है कि लिखा हुआ शब्द कैसे बोलें। आपने तो सुन लिया: आपको उसका मतलब नहीं पता।"
+     }
+    },
+    "vi": {
+     "my": "Cô giáo nói: The deadline is Friday. Bạn không biết từ deadline.",
+     "wrong": {
+      "What is it mean?": "Câu hỏi với mean dùng does: What does it mean?",
+      "What do you mean?": "What do you mean? dùng khi không hiểu ý. Bạn đang hỏi nghĩa của một từ.",
+      "How do you pronounce this?": "Câu đó hỏi cách đọc một từ viết. Bạn nghe rồi, chỉ là không biết nghĩa."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "How do you pronounce this?",
+   "cue": "📖 Pointing at a word in a book",
+   "decoys": {
+    "to": [
+     "words",
+     "Ask the full question: How do you pronounce this? Not: How to pronounce this?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Haz la pregunta completa: How do you pronounce this? No: How to pronounce this?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "Posez la question entière : How do you pronounce this? Pas : How to pronounce this?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "पूरा सवाल पूछिए: How do you pronounce this? ऐसे नहीं: How to pronounce this?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Hãy hỏi đủ câu: How do you pronounce this? Không nói: How to pronounce this?"
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👩‍⚕️ The doctor tells you how to take your new medicine · You want to be sure.",
+   "my": "ဆရာဝန်က ဆေးအသစ် သောက်ပုံကို ပြောပြတယ်။ သေချာ သိချင်တယ်။",
+   "phrase": "Let me check I understand.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "La doctora te explica cómo tomar tu nuevo medicamento. Quieres estar seguro."
+    },
+    "fr": {
+     "my": "Le médecin vous explique comment prendre votre nouveau médicament. Vous voulez en être sûr."
+    },
+    "hi": {
+     "my": "डॉक्टर बताती हैं कि नई दवा कैसे लेनी है। आप पक्का समझना चाहते हैं।"
+    },
+    "vi": {
+     "my": "Bác sĩ dặn bạn cách uống thuốc mới. Bạn muốn chắc chắn."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍳 In a friend's kitchen · You point at a tool · You don't know its name in English.",
+   "my": "သူငယ်ချင်းရဲ့ မီးဖိုချောင်ထဲမှာ ပစ္စည်းတစ်ခုကို လက်ညှိုးထိုးပြတယ်။ အင်္ဂလိပ်လို နာမည် မသိဘူး။",
+   "answer": "What's this called?",
+   "wrong": {
+    "What is this name?": [
+     "literal",
+     "English asks What's this called? Not: What is this name?"
+    ],
+    "How do you pronounce this?": [
+     "meaning",
+     "That's for a written word you can't say. You don't know the name at all."
+    ],
+    "What's the word…?": [
+     "meaning",
+     "You say that to yourself when you can't remember a word you know. This one is new to you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En la cocina de una amiga, señalas un utensilio. No sabes cómo se llama en inglés.",
+     "wrong": {
+      "What is this name?": "En inglés se pregunta What's this called? No: What is this name?",
+      "How do you pronounce this?": "Eso es para una palabra escrita que no sabes pronunciar. Tú no sabes ni el nombre.",
+      "What's the word…?": "Eso te lo dices a ti mismo cuando no recuerdas una palabra que sabes. Esta es nueva para ti."
+     }
+    },
+    "fr": {
+     "my": "Dans la cuisine d'une amie, vous montrez un ustensile. Vous ne connaissez pas son nom en anglais.",
+     "wrong": {
+      "What is this name?": "L'anglais demande What's this called? Pas : What is this name?",
+      "How do you pronounce this?": "Cela sert pour un mot écrit qu'on ne sait pas prononcer. Vous, vous ne connaissez pas du tout le nom.",
+      "What's the word…?": "On dit cela quand on cherche un mot qu'on connaît. Celui-ci, vous ne l'avez jamais appris."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली की रसोई में आप एक बर्तन की ओर इशारा करते हैं। आपको उसका अंग्रेज़ी नाम नहीं पता।",
+     "wrong": {
+      "What is this name?": "अंग्रेज़ी में पूछते हैं What's this called? ऐसे नहीं: What is this name?",
+      "How do you pronounce this?": "यह लिखे हुए शब्द के लिए है जिसे आप बोल नहीं पाते। आपको तो नाम ही नहीं पता।",
+      "What's the word…?": "यह तब कहते हैं जब कोई जाना-पहचाना शब्द याद न आए। यह शब्द तो आपके लिए नया है।"
+     }
+    },
+    "vi": {
+     "my": "Trong bếp nhà bạn, bạn chỉ vào một dụng cụ. Bạn không biết tên tiếng Anh của nó.",
+     "wrong": {
+      "What is this name?": "Tiếng Anh hỏi What's this called? Không nói: What is this name?",
+      "How do you pronounce this?": "Câu đó dùng cho từ viết mà bạn không biết đọc. Bạn thì hoàn toàn không biết tên.",
+      "What's the word…?": "Câu đó dùng khi bạn quên mất một từ mình biết. Từ này thì bạn chưa từng học."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "😄 Your friends laugh at a joke · You don't understand why it's funny.",
+   "my": "သူငယ်ချင်းတွေက ဟာသတစ်ခုကို ရယ်ကြတယ်။ ဘာလို့ ရယ်စရာကောင်းလဲ ကိုယ် နားမလည်ဘူး။",
+   "phrase": "I don't get it.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Tus amigos se ríen de un chiste. Tú no entiendes por qué es gracioso."
+    },
+    "fr": {
+     "my": "Vos amis rient d'une blague. Vous ne comprenez pas ce qui est drôle."
+    },
+    "hi": {
+     "my": "आपके दोस्त एक चुटकुले पर हँसते हैं। आपको समझ नहीं आता कि इसमें मज़ेदार क्या है।"
+    },
+    "vi": {
+     "my": "Bạn bè cười vì một câu đùa. Bạn không hiểu có gì buồn cười."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🦷 The dentist's receptionist gives you an appointment · Was it Tuesday or Thursday?",
+   "my": "သွားဆရာဝန်ဆီက ဧည့်ကြိုက ချိန်းဆိုရက်ကို ပြောတယ်။ အင်္ဂါနေ့လား ကြာသပတေးနေ့လား။",
+   "answer": "Did you say Tuesday or Thursday?",
+   "wrong": {
+    "Is Tuesday or Thursday?": [
+     "words",
+     "The question needs did you say: Did you say Tuesday or Thursday?"
+    ],
+    "I don't get it.": [
+     "hear",
+     "I don't get it is for an idea or a joke. You only need to check one word."
+    ],
+    "That makes sense.": [
+     "meaning",
+     "That says you understand and agree. You're not sure which day she said."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "La recepcionista del dentista te da una cita. ¿Dijo martes o jueves?",
+     "wrong": {
+      "Is Tuesday or Thursday?": "La pregunta necesita did you say: Did you say Tuesday or Thursday?",
+      "I don't get it.": "I don't get it es para una idea o un chiste. Tú solo necesitas confirmar una palabra.",
+      "That makes sense.": "Eso dice que entiendes y te parece lógico. No estás seguro de qué día dijo."
+     }
+    },
+    "fr": {
+     "my": "La réceptionniste du dentiste vous donne un rendez-vous. Elle a dit mardi ou jeudi ?",
+     "wrong": {
+      "Is Tuesday or Thursday?": "La question a besoin de did you say : Did you say Tuesday or Thursday?",
+      "I don't get it.": "I don't get it porte sur une idée ou une blague. Vous voulez seulement vérifier un mot.",
+      "That makes sense.": "Cela veut dire que vous comprenez et que c'est logique. Vous n'êtes pas sûr du jour."
+     }
+    },
+    "hi": {
+     "my": "दाँतों के डॉक्टर की रिसेप्शनिस्ट आपको अपॉइंटमेंट देती है। मंगलवार कहा या गुरुवार?",
+     "wrong": {
+      "Is Tuesday or Thursday?": "इस सवाल में did you say चाहिए: Did you say Tuesday or Thursday?",
+      "I don't get it.": "I don't get it किसी बात या चुटकुले के लिए है। आपको तो बस एक शब्द पक्का करना है।",
+      "That makes sense.": "इसका मतलब है कि आप समझ गए और बात ठीक लगती है। आपको पक्का नहीं पता कि उसने कौन-सा दिन कहा।"
+     }
+    },
+    "vi": {
+     "my": "Lễ tân phòng nha hẹn lịch cho bạn. Cô ấy nói thứ Ba hay thứ Năm?",
+     "wrong": {
+      "Is Tuesday or Thursday?": "Câu hỏi cần có did you say: Did you say Tuesday or Thursday?",
+      "I don't get it.": "I don't get it dùng cho ý tưởng hay câu đùa. Bạn chỉ cần kiểm tra lại một từ.",
+      "That makes sense.": "Câu đó nghĩa là bạn hiểu và thấy hợp lý. Bạn còn chưa chắc cô ấy nói ngày nào."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📞 A caller from the council gives you a street name you've never heard.",
+   "my": "မြို့တော်ကောင်စီက ဖုန်းဆက်တဲ့သူက ကိုယ် တစ်ခါမှ မကြားဖူးတဲ့ လမ်းနာမည်တစ်ခုကို ပြောတယ်။",
+   "phrase": "Can you spell that, please?",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Alguien del ayuntamiento te llama y te da el nombre de una calle que nunca oíste."
+    },
+    "fr": {
+     "my": "Quelqu'un de la mairie vous appelle et vous donne un nom de rue que vous n'avez jamais entendu."
+    },
+    "hi": {
+     "my": "नगर परिषद से कोई फ़ोन करके आपको एक ऐसी गली का नाम बताता है जो आपने कभी नहीं सुना।"
+    },
+    "vi": {
+     "my": "Một người ở hội đồng thành phố gọi điện và nói tên một con đường bạn chưa nghe bao giờ."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧑‍🏫 Your teacher explains a grammar rule a second time · Now it's clear.",
+   "my": "ဆရာက သဒ္ဒါစည်းမျဉ်းကို နောက်တစ်ခေါက် ရှင်းပြတယ်။ အခု ရှင်းသွားပြီ။",
+   "answer": "Oh, now I understand.",
+   "wrong": {
+    "I'm understanding now.": [
+     "words",
+     "Understand isn't used with -ing here: Oh, now I understand."
+    ],
+    "I don't get it.": [
+     "meaning",
+     "That says you still don't understand. Now it's clear."
+    ],
+    "Pardon?": [
+     "meaning",
+     "Pardon? asks him to repeat. You don't need that now."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu maestro explica una regla de gramática por segunda vez. Ahora está claro.",
+     "wrong": {
+      "I'm understanding now.": "Understand no se usa con -ing aquí: Oh, now I understand.",
+      "I don't get it.": "Eso dice que todavía no entiendes. Ahora está claro.",
+      "Pardon?": "Pardon? le pide que repita. Ya no hace falta."
+     }
+    },
+    "fr": {
+     "my": "Votre professeur explique une règle de grammaire une deuxième fois. Maintenant, c'est clair.",
+     "wrong": {
+      "I'm understanding now.": "Understand ne se met pas à la forme en -ing ici : Oh, now I understand.",
+      "I don't get it.": "Cela veut dire que vous ne comprenez toujours pas. Or c'est clair, maintenant.",
+      "Pardon?": "Pardon? lui demande de répéter. Ce n'est plus nécessaire."
+     }
+    },
+    "hi": {
+     "my": "आपके शिक्षक व्याकरण का एक नियम दोबारा समझाते हैं। अब बात साफ़ हो गई।",
+     "wrong": {
+      "I'm understanding now.": "यहाँ understand के साथ -ing नहीं लगता: Oh, now I understand।",
+      "I don't get it.": "इसका मतलब है कि आप अब भी नहीं समझे। पर अब तो बात साफ़ है।",
+      "Pardon?": "Pardon? दोबारा कहने को कहता है। अब इसकी ज़रूरत नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Thầy giáo giải thích lại một quy tắc ngữ pháp. Giờ thì bạn đã rõ.",
+     "wrong": {
+      "I'm understanding now.": "Ở đây understand không dùng với -ing: Oh, now I understand.",
+      "I don't get it.": "Câu đó nghĩa là bạn vẫn chưa hiểu. Nhưng giờ bạn rõ rồi.",
+      "Pardon?": "Pardon? là nhờ thầy nói lại. Giờ thì không cần nữa."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I'm not sure what you mean.",
+   "cue": "💼 A colleague's message isn't clear",
+   "decoys": {
+    "do": [
+     "words",
+     "Inside a sentence, no do: I'm not sure what you mean. Not: what do you mean."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "do": "Dentro de una oración, sin do: I'm not sure what you mean. No: what do you mean."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "do": "À l'intérieur d'une phrase, pas de do : I'm not sure what you mean. Pas : what do you mean."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "do": "वाक्य के बीच में do नहीं आता: I'm not sure what you mean। ऐसे नहीं: what do you mean।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "do": "Ở giữa câu, không dùng do: I'm not sure what you mean. Không nói: what do you mean."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "hear": {
+   "my": "Didn't hear the words? Say Sorry? or Can you say that again? Heard them, but didn't get the meaning? Say What do you mean? or I don't get it.",
+   "es": "¿No oíste las palabras? Di Sorry? o Can you say that again? ¿Las oíste pero no entendiste? Di What do you mean? o I don't get it.",
+   "fr": "Vous n'avez pas entendu les mots ? Dites Sorry? ou Can you say that again? Vous les avez entendus sans comprendre ? Dites What do you mean? ou I don't get it.",
+   "hi": "शब्द सुनाई नहीं दिए? कहिए Sorry? या Can you say that again? सुन लिए पर मतलब नहीं समझे? कहिए What do you mean? या I don't get it।",
+   "vi": "Không nghe rõ chữ? Hãy nói Sorry? hoặc Can you say that again? Nghe rõ mà không hiểu ý? Hãy nói What do you mean? hoặc I don't get it."
+  }
+ }
 }
