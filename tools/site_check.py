@@ -105,7 +105,7 @@ def pages(all_lessons):
     for L in all_lessons:
         if L.get("type") != "link" and not os.path.exists(os.path.join(ROOT, *L["url"].split("/"))):
             nopage.append(f"- `{L['id']}`: no page `{L['url']}` yet ({'7_grammar.bat' if isinstance(L.get('chapter'), dict) else 'preview.bat or 5_publish.bat'})")
-        m = re.fullmatch(r"([A-Za-z])0*(\d+)", str(L.get("code") or "").strip())
+        m = re.fullmatch(r"([A-Za-z][Xx]?)0*(\d+)", str(L.get("code") or "").strip())
         if m and not os.path.exists(os.path.join(ROOT, f"{m.group(1).lower()}{m.group(2)}.html")):
             nocode.append(f"- `{L['id']}`: no short address page `{m.group(1).lower()}{m.group(2)}.html` yet (preview.bat or 5_publish.bat)")
         rel = L.get("related") or []

@@ -157,8 +157,9 @@ def fold(text, drop=False):
 
 
 def code_of(L):
-    """("f", 13) for "code": "F13"; None when the lesson has no code or it is not a letter and a number."""
-    m = re.fullmatch(r"([A-Za-z])0*(\d+)", str(L.get("code") or "").strip())
+    """("f", 13) for "code": "F13", ("fx", 1) for an expression page's "FX1"; None when the lesson has no code or it is
+    not a letter (or a letter and X) and a number."""
+    m = re.fullmatch(r"([A-Za-z][Xx]?)0*(\d+)", str(L.get("code") or "").strip())
     return (m.group(1).lower(), int(m.group(2))) if m else None
 
 
@@ -1503,9 +1504,9 @@ def forward_pages(all_lessons):
         title = f'{L.get("title", L["slug"])} | {C["site_name"]}'
         code = str(L.get("code") or "").strip()
         if code:
-            m = re.fullmatch(r"([A-Za-z])0*(\d+)", code)
+            m = re.fullmatch(r"([A-Za-z][Xx]?)0*(\d+)", code)
             if not m:
-                print(f'  {L["id"]}: "code" must be a letter and a number, like F13 (it is {code})')
+                print(f'  {L["id"]}: "code" must be a letter and a number, like F13, or FX1 for an expression page (it is {code})')
             elif m.group(0).lower() in seen or (m.group(1).lower(), int(m.group(2))) in seen:
                 print(f'  {L["id"]}: code {code} is already used by {seen[(m.group(1).lower(), int(m.group(2)))]}')
             else:
