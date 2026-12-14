@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 12,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -1174,5 +1175,685 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "It's freezing!",
+    "I'm starving!",
+    "What do you do to unwind?",
+    "Picked up any new hobbies?",
+    "That's a bit personal."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "It looks like rain.",
+    "Ready for the weekend?",
+    "Just relaxing at home.",
+    "Oh, really?",
+    "Have you tried mohinga?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Nice day, isn't it?": "It really is!",
+    "How was your weekend?": "Good, thanks. How was yours?",
+    "Have a good weekend!": "You too!",
+    "How's work treating you?": "Can't complain.",
+    "Any plans for the weekend?": "We're going to the beach."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚏 At a bus stop · A stranger is waiting next to you · You'd like to start a chat.",
+   "my": "ဘတ်စ်ကားမှတ်တိုင်မှာ မသိတဲ့လူတစ်ယောက် ဘေးနားမှာ စောင့်နေတယ်။ စကားစပြောချင်တယ်။",
+   "answer": "Are you waiting for the bus too?",
+   "wrong": {
+    "How old are you?": [
+     "personal",
+     "How old are you? is too personal for someone you've just met. Wait until you're friends."
+    ],
+    "How was your weekend?": [
+     "meaning",
+     "That's a Monday question for people you know. You've never met this person."
+    ],
+    "Have a good weekend!": [
+     "meaning",
+     "Have a good weekend! is the goodbye on Friday, at the end of a chat."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En la parada del autobús, una persona desconocida espera a tu lado. Quieres empezar a conversar.",
+     "wrong": {
+      "How old are you?": "How old are you? es demasiado personal para alguien que acabas de conocer. Espera a que sean amigos.",
+      "How was your weekend?": "Esa es una pregunta de lunes para gente que conoces. A esta persona no la conoces.",
+      "Have a good weekend!": "Have a good weekend! es la despedida del viernes, al final de una conversación."
+     }
+    },
+    "fr": {
+     "my": "À l'arrêt de bus, un inconnu attend à côté de vous. Vous aimeriez engager la conversation.",
+     "wrong": {
+      "How old are you?": "How old are you? est trop personnel avec quelqu'un qu'on vient de rencontrer. Attendez d'être amis.",
+      "How was your weekend?": "C'est une question du lundi, pour les gens qu'on connaît. Vous n'avez jamais vu cette personne.",
+      "Have a good weekend!": "Have a good weekend! est l'au revoir du vendredi, à la fin d'une conversation."
+     }
+    },
+    "hi": {
+     "my": "बस स्टॉप पर एक अजनबी आपके पास खड़ा इंतज़ार कर रहा है। आप बातचीत शुरू करना चाहते हैं।",
+     "wrong": {
+      "How old are you?": "जिससे अभी-अभी मिले हों, उससे How old are you? पूछना बहुत निजी है। दोस्ती होने तक रुकिए।",
+      "How was your weekend?": "यह सोमवार का सवाल है, जान-पहचान वालों के लिए। इस व्यक्ति से आप कभी नहीं मिले।",
+      "Have a good weekend!": "Have a good weekend! शुक्रवार की विदाई है, बातचीत के आख़िर में।"
+     }
+    },
+    "vi": {
+     "my": "Ở trạm xe buýt, một người lạ đang đứng chờ cạnh bạn. Bạn muốn bắt chuyện.",
+     "wrong": {
+      "How old are you?": "How old are you? quá riêng tư với người vừa quen. Hãy đợi đến khi thân hơn.",
+      "How was your weekend?": "Đó là câu hỏi ngày thứ Hai dành cho người quen. Bạn chưa từng gặp người này.",
+      "Have a good weekend!": "Have a good weekend! là lời chào tạm biệt ngày thứ Sáu, khi kết thúc câu chuyện."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📅 Monday morning · A colleague you know well comes in.",
+   "my": "တနင်္လာနေ့ မနက်။ ရင်းနှီးတဲ့ လုပ်ဖော်ကိုင်ဖက် ရုံးရောက်လာတယ်။",
+   "answer": "How was your weekend?",
+   "wrong": {
+    "Any plans for the weekend?": [
+     "meaning",
+     "That's the Friday question, before the weekend. On Monday it's over."
+    ],
+    "Have a good weekend!": [
+     "meaning",
+     "Have a good weekend! is the goodbye on Friday, at the end of a chat."
+    ],
+    "Have you eaten?": [
+     "literal",
+     "As a greeting, Have you eaten? sounds strange in English. On Monday, ask about the weekend."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Lunes por la mañana. Llega un compañero de trabajo al que conoces bien.",
+     "wrong": {
+      "Any plans for the weekend?": "Esa es la pregunta del viernes, antes del fin de semana. El lunes ya pasó.",
+      "Have a good weekend!": "Have a good weekend! es la despedida del viernes, al final de una conversación.",
+      "Have you eaten?": "Como saludo, Have you eaten? suena raro en inglés. El lunes, pregunta por el fin de semana."
+     }
+    },
+    "fr": {
+     "my": "Lundi matin. Un collègue que vous connaissez bien arrive.",
+     "wrong": {
+      "Any plans for the weekend?": "C'est la question du vendredi, avant le week-end. Lundi, il est terminé.",
+      "Have a good weekend!": "Have a good weekend! est l'au revoir du vendredi, à la fin d'une conversation.",
+      "Have you eaten?": "Comme salutation, Have you eaten? paraît bizarre en anglais. Le lundi, on demande comment s'est passé le week-end."
+     }
+    },
+    "hi": {
+     "my": "सोमवार की सुबह। एक सहकर्मी, जिसे आप अच्छी तरह जानते हैं, दफ़्तर आता है।",
+     "wrong": {
+      "Any plans for the weekend?": "यह शुक्रवार का सवाल है, सप्ताहांत से पहले। सोमवार तक तो वह बीत चुका।",
+      "Have a good weekend!": "Have a good weekend! शुक्रवार की विदाई है, बातचीत के आख़िर में।",
+      "Have you eaten?": "अभिवादन के तौर पर Have you eaten? अंग्रेज़ी में अजीब लगता है। सोमवार को सप्ताहांत के बारे में पूछिए।"
+     }
+    },
+    "vi": {
+     "my": "Sáng thứ Hai. Một đồng nghiệp thân quen vừa đến.",
+     "wrong": {
+      "Any plans for the weekend?": "Đó là câu hỏi ngày thứ Sáu, trước cuối tuần. Thứ Hai thì cuối tuần qua rồi.",
+      "Have a good weekend!": "Have a good weekend! là lời chào tạm biệt ngày thứ Sáu, khi kết thúc câu chuyện.",
+      "Have you eaten?": "Dùng làm câu chào, Have you eaten? nghe lạ trong tiếng Anh. Sáng thứ Hai, hãy hỏi về cuối tuần."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Any plans for the weekend?",
+   "scene": "🏢 Friday afternoon · A colleague asks · You're staying in.",
+   "my": "သောကြာနေ့ ညနေ။ လုပ်ဖော်ကိုင်ဖက်က မေးတယ်။ ကိုယ်က အိမ်မှာပဲ နေမယ်။",
+   "answer": "Just relaxing at home.",
+   "wrong": {
+    "Nothing.": [
+     "back",
+     "One word stops the conversation. A short sentence is friendlier: Just relaxing at home."
+    ],
+    "Have a good weekend!": [
+     "reply",
+     "Have a good weekend! is the goodbye on Friday, at the end of a chat."
+    ],
+    "How was your weekend?": [
+     "meaning",
+     "That asks about a weekend that's over. This one hasn't started yet."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Viernes por la tarde. Una compañera te pregunta. Te vas a quedar en casa.",
+     "wrong": {
+      "Nothing.": "Una sola palabra corta la conversación. Una frase corta es más amable: Just relaxing at home.",
+      "Have a good weekend!": "Have a good weekend! es la despedida del viernes, al final de una conversación.",
+      "How was your weekend?": "Eso pregunta por un fin de semana que ya pasó. Este todavía no empieza."
+     }
+    },
+    "fr": {
+     "my": "Vendredi après-midi. Une collègue vous pose la question. Vous restez chez vous.",
+     "wrong": {
+      "Nothing.": "Un seul mot coupe la conversation. Une petite phrase est plus aimable : Just relaxing at home.",
+      "Have a good weekend!": "Have a good weekend! est l'au revoir du vendredi, à la fin d'une conversation.",
+      "How was your weekend?": "Cela porte sur un week-end passé. Celui-ci n'a pas encore commencé."
+     }
+    },
+    "hi": {
+     "my": "शुक्रवार की दोपहर। एक सहकर्मी पूछती है। आप घर पर ही रहेंगे।",
+     "wrong": {
+      "Nothing.": "एक शब्द में जवाब बातचीत रोक देता है। छोटा-सा वाक्य ज़्यादा दोस्ताना है: Just relaxing at home।",
+      "Have a good weekend!": "Have a good weekend! शुक्रवार की विदाई है, बातचीत के आख़िर में।",
+      "How was your weekend?": "यह बीते सप्ताहांत के बारे में पूछता है। यह वाला तो अभी शुरू भी नहीं हुआ।"
+     }
+    },
+    "vi": {
+     "my": "Chiều thứ Sáu. Một đồng nghiệp hỏi. Bạn sẽ ở nhà.",
+     "wrong": {
+      "Nothing.": "Trả lời một chữ là cắt ngang câu chuyện. Một câu ngắn thân thiện hơn: Just relaxing at home.",
+      "Have a good weekend!": "Have a good weekend! là lời chào tạm biệt ngày thứ Sáu, khi kết thúc câu chuyện.",
+      "How was your weekend?": "Câu đó hỏi về cuối tuần đã qua. Cuối tuần này còn chưa bắt đầu."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🛒 The cashier at the shop you go to every week looks tired.",
+   "my": "အပတ်တိုင်း သွားနေကျ ဆိုင်က ငွေကိုင်က ပင်ပန်းနေပုံ ရတယ်။",
+   "phrase": "Busy day?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "La cajera de la tienda a la que vas cada semana se ve cansada."
+    },
+    "fr": {
+     "my": "La caissière du magasin où vous allez chaque semaine a l'air fatiguée."
+    },
+    "hi": {
+     "my": "जिस दुकान पर आप हर हफ़्ते जाते हैं, वहाँ की कैशियर थकी हुई लग रही है।"
+    },
+    "vi": {
+     "my": "Cô thu ngân ở cửa hàng bạn ghé mỗi tuần trông có vẻ mệt."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Have you tried mohinga?",
+   "cue": "🍜 Talking about Myanmar food with a visitor",
+   "decoys": {
+    "try": [
+     "words",
+     "After Have you, use tried: Have you tried mohinga?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "try": "Después de Have you, se usa tried: Have you tried mohinga?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "try": "Après Have you, on met tried : Have you tried mohinga?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "try": "Have you के बाद tried आता है: Have you tried mohinga?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "try": "Sau Have you, dùng tried: Have you tried mohinga?"
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍽️ At a colleague's home · She brings the dinner to the table · Before you start eating.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်ရဲ့ အိမ်မှာ သူက ညစာကို စားပွဲပေါ် ချပေးတယ်။ မစားခင် ပြောမယ့်စကား။",
+   "answer": "This looks delicious!",
+   "wrong": {
+    "I'm starving!": [
+     "meaning",
+     "That says you're very hungry. It isn't a compliment to the cook."
+    ],
+    "What's good here?": [
+     "meaning",
+     "That's for choosing from a menu at a restaurant."
+    ],
+    "Have you had lunch yet?": [
+     "meaning",
+     "That asks if someone has eaten, often before an invitation. She's serving you dinner."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En casa de una compañera de trabajo, ella sirve la cena. Antes de empezar a comer.",
+     "wrong": {
+      "I'm starving!": "Eso dice que tienes mucha hambre. No es un cumplido para quien cocinó.",
+      "What's good here?": "Eso sirve para elegir del menú en un restaurante.",
+      "Have you had lunch yet?": "Eso pregunta si alguien ya comió, muchas veces antes de invitarlo. Ella te está sirviendo la cena."
+     }
+    },
+    "fr": {
+     "my": "Chez une collègue, elle apporte le dîner à table. Avant de commencer à manger.",
+     "wrong": {
+      "I'm starving!": "Cela veut dire que vous mourez de faim. Ce n'est pas un compliment pour la cuisinière.",
+      "What's good here?": "Cela sert à choisir sur la carte, au restaurant.",
+      "Have you had lunch yet?": "Cela demande si quelqu'un a déjà mangé, souvent avant une invitation. Elle vous sert le dîner."
+     }
+    },
+    "hi": {
+     "my": "एक सहकर्मी के घर वह खाना मेज़ पर लाती है। खाना शुरू करने से पहले।",
+     "wrong": {
+      "I'm starving!": "इसका मतलब है कि आपको बहुत भूख लगी है। यह खाना बनाने वाली की तारीफ़ नहीं।",
+      "What's good here?": "यह रेस्तराँ में मेन्यू से चुनने के लिए है।",
+      "Have you had lunch yet?": "यह पूछता है कि किसी ने खाना खाया या नहीं, अक्सर बुलाने से पहले। वह तो आपको खाना परोस रही है।"
+     }
+    },
+    "vi": {
+     "my": "Ở nhà một đồng nghiệp, cô ấy dọn bữa tối lên bàn. Trước khi bắt đầu ăn.",
+     "wrong": {
+      "I'm starving!": "Câu đó nghĩa là bạn rất đói. Nó không phải lời khen người nấu.",
+      "What's good here?": "Câu đó dùng để chọn món trong thực đơn ở nhà hàng.",
+      "Have you had lunch yet?": "Câu đó hỏi ai đã ăn chưa, thường trước khi rủ đi ăn. Cô ấy đang dọn bữa tối cho bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "How old are you?",
+   "scene": "🥂 At a party · A man you've just met asks · You'd rather not say.",
+   "my": "ပါတီမှာ အခုမှ တွေ့ဖူးတဲ့ အမျိုးသားတစ်ယောက်က မေးတယ်။ ကိုယ်က မပြောချင်ဘူး။",
+   "answer": "That's a bit personal.",
+   "wrong": {
+    "That sounds fun!": [
+     "reply",
+     "That reacts to someone's plans or story. He asked you a question."
+    ],
+    "Oh, really?": [
+     "reply",
+     "Oh, really? shows interest in news. He asked you a question."
+    ],
+    "None of your business!": [
+     "register",
+     "That's rude. Smile and say That's a bit personal, then change the topic."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una fiesta, un hombre al que acabas de conocer te lo pregunta. Prefieres no decirlo.",
+     "wrong": {
+      "That sounds fun!": "Eso reacciona a los planes o la historia de alguien. Él te hizo una pregunta.",
+      "Oh, really?": "Oh, really? muestra interés por una noticia. Él te hizo una pregunta.",
+      "None of your business!": "Eso es grosero. Sonríe, di That's a bit personal y cambia de tema."
+     }
+    },
+    "fr": {
+     "my": "À une fête, un homme que vous venez de rencontrer vous pose la question. Vous préférez ne pas répondre.",
+     "wrong": {
+      "That sounds fun!": "Cela réagit aux projets ou au récit de quelqu'un. Il vous a posé une question.",
+      "Oh, really?": "Oh, really? montre de l'intérêt pour une nouvelle. Il vous a posé une question.",
+      "None of your business!": "C'est impoli. Souriez, dites That's a bit personal, puis changez de sujet."
+     }
+    },
+    "hi": {
+     "my": "एक पार्टी में एक आदमी, जिससे आप अभी मिले हैं, यह पूछता है। आप बताना नहीं चाहते।",
+     "wrong": {
+      "That sounds fun!": "यह किसी की योजना या क़िस्से पर प्रतिक्रिया है। उसने आपसे सवाल पूछा है।",
+      "Oh, really?": "Oh, really? किसी ख़बर में दिलचस्पी दिखाता है। उसने आपसे सवाल पूछा है।",
+      "None of your business!": "यह अशिष्ट है। मुस्कुराइए, कहिए That's a bit personal, और बात बदल दीजिए।"
+     }
+    },
+    "vi": {
+     "my": "Ở một bữa tiệc, một người đàn ông vừa quen hỏi bạn. Bạn không muốn nói.",
+     "wrong": {
+      "That sounds fun!": "Câu đó là phản ứng khi nghe kế hoạch hay câu chuyện của ai. Anh ta đang hỏi bạn.",
+      "Oh, really?": "Oh, really? là tỏ ra quan tâm khi nghe tin gì. Anh ta đang hỏi bạn.",
+      "None of your business!": "Câu đó bất lịch sự. Hãy mỉm cười, nói That's a bit personal, rồi đổi chủ đề."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📅 Monday morning · You say to a colleague as you sit down:",
+   "my": "တနင်္လာနေ့ မနက်။ ထိုင်ရင်း လုပ်ဖော်ကိုင်ဖက်ကို ပြောတယ်။",
+   "phrase": "Have a good weekend!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "That's the Friday goodbye. On Monday, ask How was your weekend?",
+   "tr": {
+    "es": {
+     "my": "Lunes por la mañana. Al sentarte, le dices a un compañero:",
+     "note": "Esa es la despedida del viernes. El lunes, pregunta How was your weekend?"
+    },
+    "fr": {
+     "my": "Lundi matin. En vous asseyant, vous dites à un collègue :",
+     "note": "C'est l'au revoir du vendredi. Le lundi, demandez How was your weekend?"
+    },
+    "hi": {
+     "my": "सोमवार की सुबह। बैठते हुए आप एक सहकर्मी से कहते हैं:",
+     "note": "यह शुक्रवार की विदाई है। सोमवार को पूछिए How was your weekend?"
+    },
+    "vi": {
+     "my": "Sáng thứ Hai. Vừa ngồi xuống, bạn nói với đồng nghiệp:",
+     "note": "Đó là lời tạm biệt ngày thứ Sáu. Sáng thứ Hai, hãy hỏi How was your weekend?"
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍜 At a restaurant for the first time · Your friend comes here often.",
+   "my": "စားသောက်ဆိုင်ကို ပထမဆုံး ရောက်ဖူးတာ။ သူငယ်ချင်းကတော့ ဒီကို ခဏခဏ လာတယ်။",
+   "answer": "What's good here?",
+   "wrong": {
+    "Have you been here before?": [
+     "meaning",
+     "You already know she comes here often. Ask what to order."
+    ],
+    "This looks delicious!": [
+     "meaning",
+     "That's for food in front of you. You haven't ordered yet."
+    ],
+    "I'm starving!": [
+     "meaning",
+     "That says you're very hungry. It doesn't ask what to order."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Es tu primera vez en un restaurante. Tu amiga viene seguido.",
+     "wrong": {
+      "Have you been here before?": "Ya sabes que ella viene seguido. Pregunta qué pedir.",
+      "This looks delicious!": "Eso es para la comida que tienes delante. Todavía no pediste.",
+      "I'm starving!": "Eso dice que tienes mucha hambre. No pregunta qué pedir."
+     }
+    },
+    "fr": {
+     "my": "C'est la première fois que vous venez dans ce restaurant. Votre amie y vient souvent.",
+     "wrong": {
+      "Have you been here before?": "Vous savez déjà qu'elle vient souvent. Demandez quoi commander.",
+      "This looks delicious!": "Cela se dit devant un plat. Vous n'avez pas encore commandé.",
+      "I'm starving!": "Cela dit que vous mourez de faim. Cela ne demande pas quoi commander."
+     }
+    },
+    "hi": {
+     "my": "आप पहली बार इस रेस्तराँ में आए हैं। आपकी सहेली यहाँ अक्सर आती है।",
+     "wrong": {
+      "Have you been here before?": "आप जानते हैं कि वह यहाँ अक्सर आती है। पूछिए कि क्या मँगाएँ।",
+      "This looks delicious!": "यह सामने रखे खाने के लिए है। आपने अभी कुछ मँगाया ही नहीं।",
+      "I'm starving!": "इसका मतलब है कि आपको बहुत भूख लगी है। यह नहीं पूछता कि क्या मँगाएँ।"
+     }
+    },
+    "vi": {
+     "my": "Lần đầu bạn đến nhà hàng này. Bạn của bạn thì hay đến đây.",
+     "wrong": {
+      "Have you been here before?": "Bạn biết bạn ấy hay đến đây rồi. Hãy hỏi nên gọi món gì.",
+      "This looks delicious!": "Câu đó dùng khi đồ ăn đã ở trước mặt. Bạn còn chưa gọi món.",
+      "I'm starving!": "Câu đó nói bạn rất đói. Nó không hỏi nên gọi món gì."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Read any good books lately?",
+   "cue": "📚 Chatting with a friend who loves reading",
+   "decoys": {
+    "late": [
+     "meaning",
+     "Lately means recently. Late means not on time."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "late": "Lately quiere decir recientemente. Late quiere decir tarde, con retraso."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "late": "Lately veut dire ces derniers temps. Late veut dire en retard."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "late": "Lately का मतलब है हाल ही में। Late का मतलब है देर से।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "late": "Lately nghĩa là gần đây. Late nghĩa là trễ, muộn."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🕛 It's noon · You and a colleague are both at your desks.",
+   "my": "နေ့လယ် ၁၂ နာရီ ရှိပြီ။ ကိုယ်ရော လုပ်ဖော်ကိုင်ဖက်ရော စားပွဲမှာ ရှိနေကြတယ်။",
+   "phrase": "Have you had lunch yet?",
+   "ok": true,
+   "tag": "literal",
+   "tr": {
+    "es": {
+     "my": "Es mediodía. Tú y un compañero están en sus escritorios."
+    },
+    "fr": {
+     "my": "Il est midi. Un collègue et vous êtes à votre bureau."
+    },
+    "hi": {
+     "my": "दोपहर के 12 बजे हैं। आप और एक सहकर्मी अपनी-अपनी डेस्क पर हैं।"
+    },
+    "vi": {
+     "my": "Đã 12 giờ trưa. Bạn và một đồng nghiệp đều đang ngồi ở bàn làm việc."
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "How long have you lived here?",
+   "scene": "🏘️ A new neighbour asks · You tell her: two years. Then you add:",
+   "my": "အိမ်နီးချင်း အသစ်က မေးတယ်။ နှစ်နှစ်ရှိပြီလို့ ဖြေတယ်။ ပြီးတော့ ဆက်ပြောတယ်။",
+   "answer": "What about you?",
+   "wrong": {
+    "Oh, nice!": [
+     "reply",
+     "Oh, nice! reacts to someone's news. Throw the question back to her instead."
+    ],
+    "That's a bit personal.": [
+     "personal",
+     "How long you've lived here is a normal, friendly question. Answer it and ask back."
+    ],
+    "How old are you?": [
+     "personal",
+     "How old are you? is too personal for someone you've just met. Wait until you're friends."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una vecina nueva te pregunta. Le dices: dos años. Y luego añades:",
+     "wrong": {
+      "Oh, nice!": "Oh, nice! reacciona a una noticia. Mejor devuélvele la pregunta.",
+      "That's a bit personal.": "Cuánto tiempo llevas aquí es una pregunta normal y amable. Respóndela y devuélvela.",
+      "How old are you?": "How old are you? es demasiado personal para alguien que acabas de conocer. Espera a que sean amigos."
+     }
+    },
+    "fr": {
+     "my": "Une nouvelle voisine vous pose la question. Vous répondez : deux ans. Puis vous ajoutez :",
+     "wrong": {
+      "Oh, nice!": "Oh, nice! réagit à une nouvelle. Renvoyez-lui plutôt la question.",
+      "That's a bit personal.": "Depuis combien de temps vous habitez ici, c'est une question normale et aimable. Répondez, puis retournez-la.",
+      "How old are you?": "How old are you? est trop personnel avec quelqu'un qu'on vient de rencontrer. Attendez d'être amis."
+     }
+    },
+    "hi": {
+     "my": "एक नई पड़ोसन पूछती है। आप बताते हैं: दो साल। फिर आप जोड़ते हैं:",
+     "wrong": {
+      "Oh, nice!": "Oh, nice! किसी की ख़बर पर प्रतिक्रिया है। इसके बजाय सवाल उसी से पूछिए।",
+      "That's a bit personal.": "आप यहाँ कितने समय से रहते हैं, यह सामान्य और दोस्ताना सवाल है। जवाब दीजिए और वही सवाल लौटाइए।",
+      "How old are you?": "जिससे अभी-अभी मिले हों, उससे How old are you? पूछना बहुत निजी है। दोस्ती होने तक रुकिए।"
+     }
+    },
+    "vi": {
+     "my": "Một người hàng xóm mới hỏi. Bạn đáp: hai năm. Rồi bạn nói thêm:",
+     "wrong": {
+      "Oh, nice!": "Oh, nice! là phản ứng khi nghe tin. Thay vào đó, hãy hỏi lại cô ấy.",
+      "That's a bit personal.": "Bạn sống ở đây bao lâu là câu hỏi bình thường, thân thiện. Hãy trả lời rồi hỏi lại.",
+      "How old are you?": "How old are you? quá riêng tư với người vừa quen. Hãy đợi đến khi thân hơn."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌤️ It's sunny and warm · Your neighbour is out in her garden.",
+   "my": "နေသာပြီး နွေးနွေးလေး ရှိတယ်။ အိမ်နီးချင်းက သူ့ပန်းခြံထဲမှာ ရှိနေတယ်။",
+   "answer": "What a lovely day!",
+   "wrong": {
+    "How lovely day!": [
+     "words",
+     "With a noun, use What a: What a lovely day!"
+    ],
+    "It's freezing!": [
+     "meaning",
+     "It's freezing! means very cold. It's sunny and warm."
+    ],
+    "It looks like rain.": [
+     "meaning",
+     "That means rain is coming. The sky is clear."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Hace sol y está templado. Tu vecina está en su jardín.",
+     "wrong": {
+      "How lovely day!": "Con un sustantivo, usa What a: What a lovely day!",
+      "It's freezing!": "It's freezing! quiere decir que hace mucho frío. Hace sol y está templado.",
+      "It looks like rain.": "Eso quiere decir que va a llover. El cielo está despejado."
+     }
+    },
+    "fr": {
+     "my": "Il fait beau et doux. Votre voisine est dans son jardin.",
+     "wrong": {
+      "How lovely day!": "Devant un nom, employez What a : What a lovely day!",
+      "It's freezing!": "It's freezing! veut dire qu'il fait très froid. Il fait beau et doux.",
+      "It looks like rain.": "Cela veut dire que la pluie arrive. Le ciel est dégagé."
+     }
+    },
+    "hi": {
+     "my": "धूप खिली है और मौसम सुहाना है। आपकी पड़ोसन अपने बगीचे में है।",
+     "wrong": {
+      "How lovely day!": "संज्ञा के साथ What a लगाइए: What a lovely day!",
+      "It's freezing!": "It's freezing! का मतलब है बहुत ठंड। धूप खिली है और मौसम सुहाना है।",
+      "It looks like rain.": "इसका मतलब है कि बारिश आने वाली है। आसमान तो साफ़ है।"
+     }
+    },
+    "vi": {
+     "my": "Trời nắng ấm. Bà hàng xóm đang ở ngoài vườn.",
+     "wrong": {
+      "How lovely day!": "Khi có danh từ, dùng What a: What a lovely day!",
+      "It's freezing!": "It's freezing! nghĩa là rất lạnh. Trời đang nắng ấm mà.",
+      "It looks like rain.": "Câu đó nghĩa là sắp mưa. Trời đang quang đãng."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧑‍💼 A new colleague's first day · You're chatting at the coffee machine.",
+   "my": "လုပ်ဖော်ကိုင်ဖက် အသစ်ရဲ့ ပထမဆုံးနေ့။ ကော်ဖီစက်နားမှာ စကားပြောနေကြတယ်။",
+   "phrase": "How old are you?",
+   "ok": false,
+   "tag": "personal",
+   "note": "In English, adults rarely ask people they've just met. Try What do you do to unwind? or Have you been here before?",
+   "tr": {
+    "es": {
+     "my": "Primer día de un compañero nuevo. Charlan junto a la máquina de café.",
+     "note": "En inglés, los adultos casi nunca lo preguntan a alguien que acaban de conocer. Prueba con What do you do to unwind? o Have you been here before?"
+    },
+    "fr": {
+     "my": "Premier jour d'un nouveau collègue. Vous bavardez près de la machine à café.",
+     "note": "En anglais, les adultes posent rarement cette question à quelqu'un qu'ils viennent de rencontrer. Essayez What do you do to unwind? ou Have you been here before?"
+    },
+    "hi": {
+     "my": "एक नए सहकर्मी का पहला दिन है। आप कॉफ़ी मशीन के पास बातें कर रहे हैं।",
+     "note": "अंग्रेज़ी में बड़े लोग अभी-अभी मिले व्यक्ति से यह शायद ही पूछते हैं। पूछिए What do you do to unwind? या Have you been here before?"
+    },
+    "vi": {
+     "my": "Ngày đầu tiên của một đồng nghiệp mới. Hai người trò chuyện cạnh máy pha cà phê.",
+     "note": "Trong tiếng Anh, người lớn hiếm khi hỏi câu này với người vừa quen. Hãy thử What do you do to unwind? hoặc Have you been here before?"
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Nice day, isn't it?",
+   "cue": "☀️ Starting a chat with a neighbour",
+   "decoys": {
+    "no": [
+     "literal",
+     "To invite someone to agree, English adds isn't it? at the end."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "no": "Para invitar a alguien a estar de acuerdo, el inglés añade isn't it? al final."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "no": "Pour inviter quelqu'un à approuver, l'anglais ajoute isn't it? à la fin."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "no": "किसी को सहमति के लिए बुलाने को अंग्रेज़ी में आख़िर में isn't it? जोड़ते हैं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "no": "Để mời người kia đồng tình, tiếng Anh thêm isn't it? ở cuối câu."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "back": {
+   "my": "Small talk is like a ball game: answer in a short sentence, then throw a question back (What about you?).",
+   "es": "La charla informal es como un juego de pelota: responde con una frase corta y devuelve una pregunta (What about you?).",
+   "fr": "Bavarder, c'est comme un jeu de balle : répondez par une petite phrase, puis renvoyez une question (What about you?).",
+   "hi": "छोटी-मोटी बातचीत गेंद के खेल जैसी है: छोटे वाक्य में जवाब दीजिए, फिर सवाल वापस फेंकिए (What about you?)।",
+   "vi": "Chuyện phiếm giống như chơi bóng: trả lời bằng một câu ngắn, rồi ném lại một câu hỏi (What about you?)."
+  },
+  "personal": {
+   "my": "With people you've just met, some questions feel too personal in English: age, money, weight. Wait until you're friends.",
+   "es": "Con alguien que acabas de conocer, en inglés algunas preguntas son demasiado personales: la edad, el dinero, el peso. Espera a que sean amigos.",
+   "fr": "Avec quelqu'un qu'on vient de rencontrer, certaines questions sont trop personnelles en anglais : l'âge, l'argent, le poids. Attendez d'être amis.",
+   "hi": "अभी-अभी मिले लोगों से अंग्रेज़ी में कुछ सवाल बहुत निजी लगते हैं: उम्र, पैसा, वज़न। दोस्ती होने तक रुकिए।",
+   "vi": "Với người vừa quen, trong tiếng Anh có những câu hỏi quá riêng tư: tuổi tác, tiền bạc, cân nặng. Hãy đợi đến khi thân hơn."
+  }
+ }
 }
