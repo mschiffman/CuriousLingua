@@ -19,7 +19,7 @@ and the English view shows it as it is. A wrong option or a decoy is a tag, or (
 
     REVIEW = "The quiz's Burmese scene lines are drafts: check them."
     QUIZ = [
-     {"type": "match", "cards": ["Sorry!", "Excuse me.", "My mistake."]},
+     {"type": "match", "cards": ["Sorry!", "Excuse me.", "My mistake."]},   # a card's text without its <span> tags
      {"type": "say", "scene": "🍽️ At a restaurant · You want the waiter to come over.",
       "my": ("စားသောက်ဆိုင်မှာ စားပွဲထိုးကို ခေါ်ချင်တယ်။", "En un restaurante, …", "Au restaurant, …", "…", "…"),
       "answer": "Excuse me.",
@@ -136,7 +136,9 @@ def check(L):
     for cat in L.get("categories", []):
         for c in cat["cards"]:
             more = c[-1] if isinstance(c[-1], dict) else {}
-            cards[c[0]] = (c[1], c[2] if len(c) > 2 and isinstance(c[2], str) else "", more)
+            # a question names a card by its text without tags, as the page does: "The bill, please." for
+            # "<span class=gray>The bill</span>, please."
+            cards[re.sub(r"<[^>]*>", "", c[0])] = (c[1], c[2] if len(c) > 2 and isinstance(c[2], str) else "", more)
     english = "en" in menu and first == "my"   # the English view of a page written for Burmese speakers
     if english:
         for p, (_, note, more) in cards.items():

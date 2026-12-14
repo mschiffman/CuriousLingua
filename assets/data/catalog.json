@@ -4557,7 +4557,7 @@
   "clips": 29,
   "images": 0,
   "audio": "wired",
-  "quiz": false
+  "quiz": true
  },
  {
   "id": "eng/expressions/offer_accept",
@@ -6372,6 +6372,21 @@
   "clips": 24,
   "images": 0,
   "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "jap/expressions/city_hall_bank_post",
+  "url": "jap/expressions/city_hall_bank_post.html",
+  "course": "jap",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "City Hall, Bank and Post Office",
+  "clips": 24,
+  "images": 0,
+  "audio": "pending",
   "quiz": false
  },
  {
