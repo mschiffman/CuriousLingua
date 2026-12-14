@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 10,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -1116,5 +1117,680 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Definitely!",
+    "Probably.",
+    "Maybe.",
+    "I guess so.",
+    "I hope not."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "It's worth it.",
+    "It's too small.",
+    "It's not warm enough.",
+    "It's a bit far.",
+    "It's hard to say."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "How was the movie?": "Great! I cried at the end.",
+    "Is it any good?": "Yes, it's the best café in town.",
+    "What do you think?": "I like it. Green is a calm colour.",
+    "Do you think it's too late?": "No, the shop is open until ten.",
+    "What do you think of this song?": "It's catchy, but the words are a bit silly."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌦️ A friend asks: Will it rain today? · You think yes, but you're not certain.",
+   "my": "သူငယ်ချင်းက ဒီနေ့ မိုးရွာမလားလို့ မေးတယ်။ ရွာမယ်ထင်တယ်၊ ဒါပေမဲ့ မသေချာဘူး။",
+   "answer": "I think so.",
+   "wrong": {
+    "I think yes.": [
+     "literal",
+     "English says I think so for a soft yes. Not: I think yes."
+    ],
+    "I hope so.": [
+     "sure",
+     "I hope so means you want it to rain. You only think it will."
+    ],
+    "Definitely!": [
+     "sure",
+     "Definitely is 100% sure. You're not certain."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo te pregunta: ¿Va a llover hoy? Crees que sí, pero no estás seguro.",
+     "wrong": {
+      "I think yes.": "En inglés, un sí suave es I think so. No: I think yes.",
+      "I hope so.": "I hope so quiere decir que quieres que llueva. Tú solo crees que va a llover.",
+      "Definitely!": "Definitely es estar seguro al 100 %. Tú no estás seguro."
+     }
+    },
+    "fr": {
+     "my": "Un ami vous demande : Est-ce qu'il va pleuvoir aujourd'hui ? Vous pensez que oui, sans en être certain.",
+     "wrong": {
+      "I think yes.": "En anglais, un oui prudent se dit I think so. Pas : I think yes.",
+      "I hope so.": "I hope so veut dire que vous souhaitez qu'il pleuve. Vous pensez seulement qu'il va pleuvoir.",
+      "Definitely!": "Definitely, c'est être sûr à 100 %. Vous, vous n'êtes pas certain."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त पूछता है: क्या आज बारिश होगी? आपको लगता है हाँ, पर पक्का नहीं पता।",
+     "wrong": {
+      "I think yes.": "अंग्रेज़ी में नरम हाँ के लिए I think so कहते हैं। I think yes नहीं।",
+      "I hope so.": "I hope so का मतलब है कि आप चाहते हैं बारिश हो। आप तो बस अंदाज़ा लगा रहे हैं।",
+      "Definitely!": "Definitely का मतलब है 100% पक्का। आपको पक्का नहीं पता।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi: Hôm nay có mưa không? Bạn nghĩ là có, nhưng không chắc.",
+     "wrong": {
+      "I think yes.": "Tiếng Anh nói I think so cho một câu có nhẹ nhàng. Không nói: I think yes.",
+      "I hope so.": "I hope so nghĩa là bạn mong trời mưa. Bạn chỉ đoán là trời sẽ mưa thôi.",
+      "Definitely!": "Definitely là chắc chắn 100%. Bạn thì không chắc."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌙 A friend wants to walk home through the park at midnight · You disagree, gently.",
+   "my": "သူငယ်ချင်းက ညသန်းခေါင် ပန်းခြံကို ဖြတ်ပြီး အိမ်ပြန်လျှောက်ချင်တယ်။ ကိုယ်က ယဉ်ယဉ်ကျေးကျေး ကန့်ကွက်ချင်တယ်။",
+   "answer": "I'm not sure that's a good idea.",
+   "wrong": {
+    "Bad idea.": [
+     "soft",
+     "That's very blunt. To disagree gently: I'm not sure that's a good idea, and give your reason."
+    ],
+    "I'm not sure.": [
+     "meaning",
+     "I'm not sure means you don't know an answer. You want to disagree with her plan."
+    ],
+    "It's worth it.": [
+     "meaning",
+     "That says something is good value. You think her plan is not safe."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga quiere volver a casa a pie por el parque a medianoche. No estás de acuerdo, y se lo dices con suavidad.",
+     "wrong": {
+      "Bad idea.": "Eso es muy directo. Para no estar de acuerdo con suavidad: I'm not sure that's a good idea, y da tu razón.",
+      "I'm not sure.": "I'm not sure quiere decir que no sabes una respuesta. Tú quieres oponerte a su plan.",
+      "It's worth it.": "Eso dice que algo vale la pena. Tú crees que su plan no es seguro."
+     }
+    },
+    "fr": {
+     "my": "Une amie veut rentrer à pied par le parc à minuit. Vous n'êtes pas d'accord, et vous le dites gentiment.",
+     "wrong": {
+      "Bad idea.": "C'est très brutal. Pour exprimer un désaccord en douceur : I'm not sure that's a good idea, puis donnez votre raison.",
+      "I'm not sure.": "I'm not sure veut dire que vous ne connaissez pas la réponse. Vous voulez contester son projet.",
+      "It's worth it.": "Cela veut dire qu'une chose en vaut la peine. Vous trouvez que son projet n'est pas sûr."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली आधी रात को पार्क से होकर पैदल घर जाना चाहती है। आप नरमी से असहमति जताते हैं।",
+     "wrong": {
+      "Bad idea.": "यह बहुत रूखा है। नरमी से असहमति के लिए: I'm not sure that's a good idea, और फिर अपनी वजह बताइए।",
+      "I'm not sure.": "I'm not sure का मतलब है कि आपको जवाब नहीं पता। आप तो उसकी योजना से असहमत हैं।",
+      "It's worth it.": "इसका मतलब है कि कोई चीज़ क़ीमत के लायक़ है। आपको तो उसकी योजना सुरक्षित नहीं लगती।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn muốn đi bộ về nhà qua công viên lúc nửa đêm. Bạn không đồng ý, và nói nhẹ nhàng.",
+     "wrong": {
+      "Bad idea.": "Câu đó quá thẳng. Muốn phản đối nhẹ nhàng: I'm not sure that's a good idea, rồi nói lý do.",
+      "I'm not sure.": "I'm not sure nghĩa là bạn không biết câu trả lời. Bạn thì muốn phản đối kế hoạch của bạn ấy.",
+      "It's worth it.": "Câu đó nghĩa là đáng đồng tiền, đáng công sức. Bạn thì thấy kế hoạch đó không an toàn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Is it any good?",
+   "scene": "☕ A friend asks about a café near your work · You don't like it much.",
+   "my": "သူငယ်ချင်းက ကိုယ့်အလုပ်နားက ကဖေးဆိုင်အကြောင်း မေးတယ်။ ကိုယ်က သိပ်မကြိုက်ဘူး။",
+   "answer": "Not really.",
+   "wrong": {
+    "I think no.": [
+     "literal",
+     "English says I don't think so for a soft no. Not: I think no."
+    ],
+    "I hope not.": [
+     "sure",
+     "I hope not says what you want. You've been there and you know it isn't good."
+    ],
+    "Definitely!": [
+     "meaning",
+     "Definitely! is a strong yes. You don't like the café."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo te pregunta por una cafetería cerca de tu trabajo. No te gusta mucho.",
+     "wrong": {
+      "I think no.": "En inglés, un no suave es I don't think so. No: I think no.",
+      "I hope not.": "I hope not dice lo que deseas. Tú ya fuiste y sabes que no es bueno.",
+      "Definitely!": "Definitely! es un sí rotundo. A ti no te gusta la cafetería."
+     }
+    },
+    "fr": {
+     "my": "Un ami vous demande ce que vaut un café près de votre travail. Vous ne l'aimez pas beaucoup.",
+     "wrong": {
+      "I think no.": "En anglais, un non prudent se dit I don't think so. Pas : I think no.",
+      "I hope not.": "I hope not exprime un souhait. Vous y êtes déjà allé, et vous savez que ce n'est pas bon.",
+      "Definitely!": "Definitely! est un oui enthousiaste. Vous n'aimez pas ce café."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त आपके दफ़्तर के पास वाले कैफ़े के बारे में पूछता है। आपको वह ज़्यादा पसंद नहीं।",
+     "wrong": {
+      "I think no.": "अंग्रेज़ी में नरम ना के लिए I don't think so कहते हैं। I think no नहीं।",
+      "I hope not.": "I hope not आपकी इच्छा बताता है। आप वहाँ जा चुके हैं और जानते हैं कि वह अच्छा नहीं।",
+      "Definitely!": "Definitely! ज़ोरदार हाँ है। आपको तो वह कैफ़े पसंद नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi về quán cà phê gần chỗ bạn làm. Bạn không thích quán đó lắm.",
+     "wrong": {
+      "I think no.": "Tiếng Anh nói I don't think so cho một câu không nhẹ nhàng. Không nói: I think no.",
+      "I hope not.": "I hope not là nói điều bạn mong. Bạn đến đó rồi và biết là quán không ngon.",
+      "Definitely!": "Definitely! là có, chắc chắn luôn. Bạn đâu có thích quán đó."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏢 Your boss asks: Where's the Henderson file? · You don't know.",
+   "my": "သူဌေးက ဟန်ဒါဆင် ဖိုင် ဘယ်မှာလဲလို့ မေးတယ်။ ကိုယ် မသိဘူး။",
+   "phrase": "I have no idea.",
+   "ok": false,
+   "tag": "register",
+   "note": "I have no idea is casual and strong. To a boss or a customer, I'm not sure is softer.",
+   "tr": {
+    "es": {
+     "my": "Tu jefe te pregunta: ¿Dónde está el expediente Henderson? No lo sabes.",
+     "note": "I have no idea es informal y fuerte. Con un jefe o un cliente, I'm not sure es más suave."
+    },
+    "fr": {
+     "my": "Votre supérieur vous demande : Où est le dossier Henderson ? Vous ne savez pas.",
+     "note": "I have no idea est familier et un peu sec. Avec un supérieur ou un client, I'm not sure est plus doux."
+    },
+    "hi": {
+     "my": "आपके बॉस पूछते हैं: हेंडरसन वाली फ़ाइल कहाँ है? आपको नहीं पता।",
+     "note": "I have no idea अनौपचारिक और तीखा है। बॉस या ग्राहक से I'm not sure कहना ज़्यादा नरम है।"
+    },
+    "vi": {
+     "my": "Sếp hỏi: Hồ sơ Henderson đâu rồi? Bạn không biết.",
+     "note": "I have no idea vừa suồng sã vừa mạnh. Với sếp hay khách hàng, I'm not sure nhẹ nhàng hơn."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I don't think he's coming.",
+   "cue": "⏰ Your friend is an hour late and not answering",
+   "decoys": {
+    "not": [
+     "words",
+     "Put the not on think: I don't think he's coming. It sounds softer than I think he's not coming."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "not": "Pon la negación en think: I don't think he's coming. Suena más suave que I think he's not coming."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "not": "Mettez la négation sur think : I don't think he's coming. C'est plus doux que I think he's not coming."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "not": "not को think के साथ लगाइए: I don't think he's coming। यह I think he's not coming से ज़्यादा नरम लगता है।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "not": "Đặt not vào think: I don't think he's coming. Nghe nhẹ nhàng hơn I think he's not coming."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎨 You've painted your room green · You want your friend's opinion.",
+   "my": "ကိုယ့်အခန်းကို အစိမ်းရောင် သုတ်ထားတယ်။ သူငယ်ချင်းရဲ့ အမြင်ကို သိချင်တယ်။",
+   "answer": "What do you think?",
+   "wrong": {
+    "How do you think?": [
+     "literal",
+     "To ask for an opinion, English uses What: What do you think?"
+    ],
+    "How was the movie?": [
+     "meaning",
+     "That asks about a film you saw. You want an opinion on your room."
+    ],
+    "Is it any good?": [
+     "meaning",
+     "Is it any good? asks about something you haven't tried yet, like a book or a restaurant."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Pintaste tu cuarto de verde. Quieres saber la opinión de tu amiga.",
+     "wrong": {
+      "How do you think?": "Para pedir una opinión, en inglés se usa What: What do you think?",
+      "How was the movie?": "Eso pregunta por una película. Tú quieres una opinión sobre tu cuarto.",
+      "Is it any good?": "Is it any good? pregunta por algo que todavía no probaste, como un libro o un restaurante."
+     }
+    },
+    "fr": {
+     "my": "Vous avez peint votre chambre en vert. Vous voulez l'avis de votre amie.",
+     "wrong": {
+      "How do you think?": "Pour demander un avis, l'anglais emploie What : What do you think?",
+      "How was the movie?": "Cela porte sur un film. Vous voulez un avis sur votre chambre.",
+      "Is it any good?": "Is it any good? porte sur une chose que vous n'avez pas encore essayée, comme un livre ou un restaurant."
+     }
+    },
+    "hi": {
+     "my": "आपने अपना कमरा हरा रंगा है। आप अपनी सहेली की राय जानना चाहते हैं।",
+     "wrong": {
+      "How do you think?": "राय पूछने के लिए अंग्रेज़ी में What लगता है: What do you think?",
+      "How was the movie?": "यह किसी फ़िल्म के बारे में पूछता है। आप अपने कमरे पर राय चाहते हैं।",
+      "Is it any good?": "Is it any good? किसी ऐसी चीज़ के बारे में पूछता है जिसे आपने अभी आज़माया नहीं, जैसे किताब या रेस्तराँ।"
+     }
+    },
+    "vi": {
+     "my": "Bạn sơn phòng mình màu xanh lá. Bạn muốn biết ý kiến của bạn mình.",
+     "wrong": {
+      "How do you think?": "Để hỏi ý kiến, tiếng Anh dùng What: What do you think?",
+      "How was the movie?": "Câu đó hỏi về một bộ phim. Bạn muốn hỏi ý kiến về căn phòng.",
+      "Is it any good?": "Is it any good? là hỏi về thứ bạn chưa thử, như một cuốn sách hay một nhà hàng."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "What do you think?",
+   "scene": "🍲 Your friend has made a new soup · You love it.",
+   "my": "သူငယ်ချင်းက ဟင်းချို အသစ် ချက်ထားတယ်။ ကိုယ်က အရမ်းကြိုက်တယ်။",
+   "answer": "It's really good.",
+   "wrong": {
+    "It's too delicious.": [
+     "words",
+     "Too means more than you want: it's a problem. For praise, use very or really."
+    ],
+    "I think so.": [
+     "reply",
+     "I think so answers a yes/no question. She asked what you think."
+    ],
+    "I have no idea.": [
+     "meaning",
+     "That means you don't know at all. You've tasted it, and you love it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amiga preparó una sopa nueva. Te encanta.",
+     "wrong": {
+      "It's too delicious.": "Too quiere decir más de lo que quieres: es un problema. Para elogiar, usa very o really.",
+      "I think so.": "I think so responde a una pregunta de sí o no. Ella te preguntó qué opinas.",
+      "I have no idea.": "Eso quiere decir que no sabes nada. Tú ya la probaste, y te encanta."
+     }
+    },
+    "fr": {
+     "my": "Votre amie a préparé une nouvelle soupe. Vous l'adorez.",
+     "wrong": {
+      "It's too delicious.": "Too veut dire plus qu'on ne voudrait : c'est un problème. Pour un compliment, employez very ou really.",
+      "I think so.": "I think so répond à une question fermée. Elle vous a demandé votre avis.",
+      "I have no idea.": "Cela veut dire que vous n'en savez rien. Vous l'avez goûtée, et vous l'adorez."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली ने नया सूप बनाया है। आपको बहुत पसंद आया।",
+     "wrong": {
+      "It's too delicious.": "Too का मतलब है ज़रूरत से ज़्यादा: यानी समस्या। तारीफ़ के लिए very या really लगाइए।",
+      "I think so.": "I think so हाँ/ना वाले सवाल का जवाब है। उसने आपकी राय पूछी है।",
+      "I have no idea.": "इसका मतलब है कि आपको कुछ नहीं पता। आपने तो चखा है, और आपको बहुत पसंद आया।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn nấu một món súp mới. Bạn rất thích.",
+     "wrong": {
+      "It's too delicious.": "Too nghĩa là quá mức, tức là có vấn đề. Để khen, dùng very hoặc really.",
+      "I think so.": "I think so dùng để đáp câu hỏi có/không. Bạn ấy hỏi ý kiến của bạn.",
+      "I have no idea.": "Câu đó nghĩa là bạn hoàn toàn không biết. Bạn nếm rồi, và rất thích."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📊 In a team meeting · You comment on a report your team wrote.",
+   "my": "အဖွဲ့ အစည်းအဝေးမှာ အဖွဲ့ရေးထားတဲ့ အစီရင်ခံစာကို မှတ်ချက်ပေးတယ်။",
+   "phrase": "In my opinion, it's too long.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "En una reunión de equipo, comentas un informe que escribió tu equipo."
+    },
+    "fr": {
+     "my": "En réunion d'équipe, vous commentez un rapport rédigé par votre équipe."
+    },
+    "hi": {
+     "my": "टीम मीटिंग में आप अपनी टीम की लिखी रिपोर्ट पर टिप्पणी करते हैं।"
+    },
+    "vi": {
+     "my": "Trong cuộc họp nhóm, bạn nhận xét bản báo cáo nhóm đã viết."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏨 A friend asks about the hotel you stayed in · The room was dirty, but you want to be polite.",
+   "my": "သူငယ်ချင်းက ကိုယ်တည်းခဲ့တဲ့ ဟိုတယ်အကြောင်း မေးတယ်။ အခန်းက ညစ်ပတ်တယ်၊ ဒါပေမဲ့ ယဉ်ယဉ်ကျေးကျေး ပြောချင်တယ်။",
+   "answer": "It's not very good.",
+   "wrong": {
+    "It's very bad.": [
+     "soft",
+     "Bad is blunt. Not very good says the same thing more politely."
+    ],
+    "It's a bit good.": [
+     "words",
+     "A bit goes with negative words: a bit dirty, a bit far. Not: a bit good."
+    ],
+    "It's too small.": [
+     "meaning",
+     "That's about size. The problem was that the room was dirty."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga te pregunta por el hotel donde te quedaste. La habitación estaba sucia, pero quieres ser educado.",
+     "wrong": {
+      "It's very bad.": "Bad es muy directo. Not very good dice lo mismo con más educación.",
+      "It's a bit good.": "A bit va con palabras negativas: a bit dirty, a bit far. No: a bit good.",
+      "It's too small.": "Eso habla del tamaño. El problema era que la habitación estaba sucia."
+     }
+    },
+    "fr": {
+     "my": "Une amie vous interroge sur l'hôtel où vous avez séjourné. La chambre était sale, mais vous voulez rester poli.",
+     "wrong": {
+      "It's very bad.": "Bad est brutal. Not very good dit la même chose plus poliment.",
+      "It's a bit good.": "A bit s'emploie avec des mots négatifs : a bit dirty, a bit far. Pas : a bit good.",
+      "It's too small.": "Cela parle de la taille. Le problème, c'est que la chambre était sale."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली उस होटल के बारे में पूछती है जहाँ आप ठहरे थे। कमरा गंदा था, पर आप शिष्टता से कहना चाहते हैं।",
+     "wrong": {
+      "It's very bad.": "Bad रूखा है। Not very good वही बात ज़्यादा शिष्टता से कहता है।",
+      "It's a bit good.": "A bit नकारात्मक शब्दों के साथ आता है: a bit dirty, a bit far। a bit good नहीं।",
+      "It's too small.": "यह आकार के बारे में है। समस्या तो यह थी कि कमरा गंदा था।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi về khách sạn bạn đã ở. Phòng bẩn, nhưng bạn muốn nói lịch sự.",
+     "wrong": {
+      "It's very bad.": "Bad nghe rất thẳng. Not very good nói cùng ý đó nhưng lịch sự hơn.",
+      "It's a bit good.": "A bit đi với từ mang nghĩa tiêu cực: a bit dirty, a bit far. Không nói: a bit good.",
+      "It's too small.": "Câu đó nói về kích thước. Vấn đề là phòng bẩn."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "It's better than before.",
+   "cue": "📱 Your phone after the update",
+   "decoys": {
+    "more": [
+     "words",
+     "Better, not more good: It's better than before."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "more": "Se dice better, no more good: It's better than before."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "more": "On dit better, pas more good : It's better than before."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "more": "better कहते हैं, more good नहीं: It's better than before।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "more": "Nói better, không nói more good: It's better than before."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Do you think it's too late?",
+   "scene": "🕘 It's 9 p.m. · Your friend wants to phone her grandmother, who usually goes to bed at 8.",
+   "my": "ည ၉ နာရီ ရှိပြီ။ သူငယ်ချင်းက အဖွားဆီ ဖုန်းဆက်ချင်တယ်။ အဖွားက ပုံမှန် ၈ နာရီ အိပ်တယ်။",
+   "answer": "Probably.",
+   "wrong": {
+    "I hope so.": [
+     "sure",
+     "I hope so would mean you want it to be too late."
+    ],
+    "Not really.": [
+     "meaning",
+     "Not really is a soft no. You think it probably is too late."
+    ],
+    "It's not worth it.": [
+     "meaning",
+     "That says something costs too much money or effort. She asked about the time."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Son las 9 de la noche. Tu amiga quiere llamar a su abuela, que suele acostarse a las 8.",
+     "wrong": {
+      "I hope so.": "I hope so querría decir que deseas que sea demasiado tarde.",
+      "Not really.": "Not really es un no suave. Tú crees que probablemente sí es tarde.",
+      "It's not worth it.": "Eso dice que algo cuesta demasiado dinero o esfuerzo. Ella preguntó por la hora."
+     }
+    },
+    "fr": {
+     "my": "Il est 21 h. Votre amie veut appeler sa grand-mère, qui se couche d'habitude à 20 h.",
+     "wrong": {
+      "I hope so.": "I hope so voudrait dire que vous souhaitez qu'il soit trop tard.",
+      "Not really.": "Not really est un non prudent. Vous pensez qu'il est sans doute trop tard.",
+      "It's not worth it.": "Cela veut dire qu'une chose coûte trop d'argent ou d'efforts. Elle vous a interrogé sur l'heure."
+     }
+    },
+    "hi": {
+     "my": "रात के 9 बजे हैं। आपकी सहेली अपनी दादी को फ़ोन करना चाहती है, जो आम तौर पर 8 बजे सो जाती हैं।",
+     "wrong": {
+      "I hope so.": "I hope so का मतलब होगा कि आप चाहते हैं कि बहुत देर हो चुकी हो।",
+      "Not really.": "Not really नरम ना है। आपको तो लगता है कि शायद देर हो चुकी है।",
+      "It's not worth it.": "इसका मतलब है कि किसी चीज़ में बहुत पैसा या मेहनत लगती है। उसने समय के बारे में पूछा है।"
+     }
+    },
+    "vi": {
+     "my": "Đã 9 giờ tối. Bạn của bạn muốn gọi cho bà, người thường đi ngủ lúc 8 giờ.",
+     "wrong": {
+      "I hope so.": "I hope so nghĩa là bạn mong là đã quá muộn.",
+      "Not really.": "Not really là một câu không nhẹ nhàng. Bạn lại nghĩ là chắc đã muộn rồi.",
+      "It's not worth it.": "Câu đó nghĩa là tốn quá nhiều tiền hay công sức. Bạn ấy hỏi về giờ giấc."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🌶️ At a restaurant · A friend asks about the curry · It's too hot for you, but she might like it.",
+   "my": "စားသောက်ဆိုင်မှာ သူငယ်ချင်းက ဟင်းအကြောင်း မေးတယ်။ ကိုယ့်အတွက် စပ်လွန်းတယ်၊ ဒါပေမဲ့ သူကတော့ ကြိုက်ချင် ကြိုက်မယ်။",
+   "phrase": "For me, it's too spicy.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "En un restaurante, una amiga te pregunta por el curry. Para ti pica demasiado, pero a ella quizá le guste."
+    },
+    "fr": {
+     "my": "Au restaurant, une amie vous demande comment est le curry. Il est trop épicé pour vous, mais elle pourrait l'aimer."
+    },
+    "hi": {
+     "my": "रेस्तराँ में एक सहेली करी के बारे में पूछती है। आपके लिए बहुत तीखी है, पर शायद उसे पसंद आए।"
+    },
+    "vi": {
+     "my": "Ở nhà hàng, một người bạn hỏi món cà ri thế nào. Với bạn thì quá cay, nhưng có thể bạn ấy lại thích."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "💍 Your best friend asks: Will you come to my wedding? · You'd love to!",
+   "my": "အရင်းနှီးဆုံး သူငယ်ချင်းက သူ့မင်္ဂလာဆောင်ကို လာမလားလို့ မေးတယ်။ ကိုယ်က အရမ်း သွားချင်တယ်။",
+   "answer": "Definitely!",
+   "wrong": {
+    "Maybe.": [
+     "sure",
+     "As an answer to an invitation, Maybe can sound like a soft no."
+    ],
+    "I guess so.": [
+     "sure",
+     "I guess so is a weak yes. It can sound like you don't really want to go."
+    ],
+    "I think so.": [
+     "sure",
+     "I think so is a soft yes: not sure, not excited. You'd love to go!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu mejor amiga te pregunta: ¿Vas a venir a mi boda? ¡Te encantaría!",
+     "wrong": {
+      "Maybe.": "Como respuesta a una invitación, Maybe puede sonar a un no suave.",
+      "I guess so.": "I guess so es un sí sin ganas. Puede sonar como si no quisieras ir.",
+      "I think so.": "I think so es un sí suave: sin seguridad ni entusiasmo. ¡A ti te encantaría ir!"
+     }
+    },
+    "fr": {
+     "my": "Votre meilleure amie vous demande : Tu viendras à mon mariage ? Vous en seriez ravi !",
+     "wrong": {
+      "Maybe.": "En réponse à une invitation, Maybe peut sonner comme un non poli.",
+      "I guess so.": "I guess so est un oui sans enthousiasme. On pourrait croire que vous n'avez pas envie d'y aller.",
+      "I think so.": "I think so est un oui prudent, sans certitude ni enthousiasme. Vous, vous seriez ravi d'y aller !"
+     }
+    },
+    "hi": {
+     "my": "आपकी सबसे अच्छी सहेली पूछती है: मेरी शादी में आओगे? आप ज़रूर जाना चाहते हैं!",
+     "wrong": {
+      "Maybe.": "निमंत्रण के जवाब में Maybe नरम ना जैसा लग सकता है।",
+      "I guess so.": "I guess so फीकी-सी हाँ है। ऐसा लग सकता है कि आप जाना नहीं चाहते।",
+      "I think so.": "I think so नरम हाँ है: न पक्की, न उत्साह भरी। आप तो ज़रूर जाना चाहते हैं!"
+     }
+    },
+    "vi": {
+     "my": "Bạn thân nhất hỏi: Cậu đến dự đám cưới mình nhé? Bạn rất muốn đi!",
+     "wrong": {
+      "Maybe.": "Khi đáp lời mời, Maybe có thể nghe như từ chối khéo.",
+      "I guess so.": "I guess so là đồng ý miễn cưỡng. Nghe như bạn không thật sự muốn đi.",
+      "I think so.": "I think so là đồng ý dè dặt: không chắc, không hào hứng. Bạn thì rất muốn đi mà!"
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🥵 It's very hot · A friend wants to walk to a restaurant 5 km away · You'd rather not.",
+   "my": "အရမ်း ပူနေတယ်။ သူငယ်ချင်းက ၅ ကီလိုမီတာ ဝေးတဲ့ စားသောက်ဆိုင်ကို လမ်းလျှောက်သွားချင်တယ်။ ကိုယ်က မလျှောက်ချင်ဘူး။",
+   "phrase": "It's a bit far.",
+   "ok": true,
+   "tag": "soft",
+   "tr": {
+    "es": {
+     "my": "Hace mucho calor. Un amigo quiere ir a pie a un restaurante a 5 km. Tú preferirías no hacerlo."
+    },
+    "fr": {
+     "my": "Il fait très chaud. Un ami veut aller à pied à un restaurant à 5 km. Vous préféreriez éviter."
+    },
+    "hi": {
+     "my": "बहुत गर्मी है। एक दोस्त 5 किलोमीटर दूर एक रेस्तराँ तक पैदल जाना चाहता है। आपका मन नहीं है।"
+    },
+    "vi": {
+     "my": "Trời rất nóng. Một người bạn muốn đi bộ đến nhà hàng cách 5 km. Bạn không muốn lắm."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "It's not warm enough.",
+   "cue": "🧥 Your jacket in winter",
+   "decoys": {
+    "too": [
+     "words",
+     "Too means more than you want. Here it's less than you need: not warm enough, with enough after warm."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "too": "Too quiere decir más de lo que quieres. Aquí es menos de lo que necesitas: not warm enough, con enough después de warm."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "too": "Too veut dire plus qu'on ne voudrait. Ici, c'est moins qu'il ne faut : not warm enough, avec enough après warm."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "too": "Too का मतलब है ज़रूरत से ज़्यादा। यहाँ ज़रूरत से कम है: not warm enough, और enough आता है warm के बाद।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "too": "Too là quá mức. Ở đây là chưa đủ: not warm enough, và enough đứng sau warm."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "sure": {
+   "my": "Check how sure you are: Definitely! is 100%, Probably. about 80%, Maybe. about 50%. I hope so and I hope not say what you want, not what you know.",
+   "es": "Fíjate en lo seguro que estás: Definitely! es 100 %, Probably. un 80 %, Maybe. un 50 %. I hope so y I hope not dicen lo que deseas, no lo que sabes.",
+   "fr": "Attention au degré de certitude : Definitely! c'est 100 %, Probably. environ 80 %, Maybe. environ 50 %. I hope so et I hope not disent ce qu'on souhaite, pas ce qu'on sait.",
+   "hi": "देखिए आप कितने पक्के हैं: Definitely! 100% है, Probably. लगभग 80%, Maybe. लगभग 50%। I hope so और I hope not आपकी इच्छा बताते हैं, आपकी जानकारी नहीं।",
+   "vi": "Xem bạn chắc đến đâu: Definitely! là 100%, Probably. khoảng 80%, Maybe. khoảng 50%. I hope so và I hope not nói điều bạn mong, không phải điều bạn biết."
+  },
+  "soft": {
+   "my": "English softens bad news: not very good instead of bad, a bit far, I'm not sure that's a good idea.",
+   "es": "El inglés suaviza las malas noticias: not very good en vez de bad, a bit far, I'm not sure that's a good idea.",
+   "fr": "L'anglais adoucit les mauvaises nouvelles : not very good plutôt que bad, a bit far, I'm not sure that's a good idea.",
+   "hi": "अंग्रेज़ी बुरी बात को नरम करके कहती है: bad की जगह not very good, a bit far, I'm not sure that's a good idea।",
+   "vi": "Tiếng Anh nói giảm nói tránh điều không hay: not very good thay cho bad, a bit far, I'm not sure that's a good idea."
+  }
+ }
 }
