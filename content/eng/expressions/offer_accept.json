@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -190,6 +191,10 @@
      "Have some more rice. There's plenty.",
      "ထမင်း ထပ်စားပါဦး။ အများကြီး ရှိတယ်။",
      {
+      "en": [
+       "",
+       "A warm, direct offer. Friendly, between people who know each other."
+      ],
       "es": [
        "Toma un poco de fruta.",
        "Un ofrecimiento cálido y directo. Amistoso, entre personas que se conocen.",
@@ -899,6 +904,10 @@
      "Don't be shy! Take as much as you like.",
      "အားမနာနဲ့။ ကြိုက်သလောက် ယူပါ။",
      {
+      "en": [
+       "",
+       "Said to guests to make them feel free to take things."
+      ],
       "es": [
        "¡No te dé pena!",
        "Se les dice a los invitados para que se sientan libres de tomar lo que quieran.",

@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -754,6 +755,10 @@
      "I want to paint the room green. What do you think?",
      "အခန်းကို အစိမ်းရောင် ဆေးသုတ်ချင်တယ်။ ဘယ်လို ထင်လဲ။",
      {
+      "en": [
+       "",
+       "Asks for someone's opinion. Not: How do you think? In English it's What."
+      ],
       "es": [
        "¿Qué opinas?",
        "Pide la opinión de alguien. No: How do you think? En inglés es What.",

@@ -67,6 +67,10 @@
       if (LANGS.includes(saved)) lang = saved;
     } catch (e) {}
   const other = () => LANGS.length > 1 && lang !== LANGS[0];   // a language other than the one the cards are written in
+  // English explanations on a page written for another language (the English course, written for Burmese speakers):
+  // the phrases and examples are already English, so there is no meaning line and no example translation unless the
+  // card gives one in "en", and the note is the card's own (written in English) unless "en" gives another.
+  const bare = () => other() && lang === "en";
   const isObj = (x) => x && typeof x === "object" && !Array.isArray(x);
 
   // Audio files are numbered 01, 02, … in reading order across all categories.
@@ -77,16 +81,17 @@
     const more = isObj(c[c.length - 1]) ? c[c.length - 1] : null;
     const [fr, en0, note0, ...ex] = more ? c.slice(0, -1) : c;
     const t = (more && other() && more[lang]) || [];   // [meaning, note, example translations…] in the chosen language
-    const en = t[0] || en0, note = t[1] != null ? t[1] : note0;
+    const en = t[0] || (bare() ? "" : en0), note = t[1] != null ? t[1] : note0;
     const examples = [];
-    for (let i = 0; i < ex.length; i += 2) examples.push(`${ex[i]}\n${t[2 + i / 2] || ex[i + 1] || ""}`);
+    for (let i = 0; i < ex.length; i += 2)
+      examples.push([ex[i], t[2 + i / 2] || (bare() ? "" : ex[i + 1] || "")].filter(Boolean).join("\n"));
     const popup = [note, ...examples].filter(Boolean).join("\n\n");
     return `
     <div class="card p-5 flex items-center gap-4 shadow-md">
       <button class="sound-btn" data-audio="${esc(`${AUD_DIR}${pad(++audioNum)}.${AUD_EXT}`)}" title="Play audio">${SPEAKER}</button>
       <div class="flex-1 min-w-0">
         <p class="phrase text-lg mb-1" lang="fr">${phrase(frSpace(fr))}</p>
-        <p class="english"${BURMESE.test(en) ? ' lang="my"' : ""}>${phrase(en)}</p>
+        ${en ? `<p class="english"${BURMESE.test(en) ? ' lang="my"' : ""}>${phrase(en)}</p>` : ""}
       </div>
       <div class="note-wrapper note-multiline" data-note="${esc(frSpace(popup))}">
         <button class="note-btn" title="Notes" aria-label="Notes">${CLIPBOARD}</button>
@@ -100,12 +105,12 @@
     const tr = (other() && cat.tr && cat.tr[lang]) || null;
     const [title, desc] = Array.isArray(tr) ? tr : [tr, null];
     const first = title && cat.fr != null ? title : cat.en;
-    const second = title && cat.fr == null ? title : (cat.fr ?? cat.my ?? "");
+    const second = title && cat.fr == null ? title : cat.fr ?? (bare() ? "" : cat.my ?? "");
     return `
     <div class="${i ? "mt-14 " : ""}mb-6">
       <h2 class="text-3xl font-bold" style="font-family: 'Playfair Display', 'Noto Sans Myanmar', serif; color: white">
         ${esc(first)}
-        <span class="text-xl" style="color: var(--cyan); opacity: 0.85; font-style: italic">· ${esc(second)}</span>
+        ${second ? `<span class="text-xl" style="color: var(--cyan); opacity: 0.85; font-style: italic">· ${esc(second)}</span>` : ""}
       </h2>
       <p class="mt-1 text-sm" style="color: rgba(255, 255, 255, 0.55); font-family: 'Roboto', 'Noto Sans Myanmar', sans-serif">${esc(desc || cat.desc)}</p>
       <div class="header-line w-48 mt-3"></div>

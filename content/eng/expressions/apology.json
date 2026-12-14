@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -497,6 +498,10 @@
      "Sorry to bother you, but do you have a pen?",
      "အနှောင့်အယှက်ပေးရတာ အားနာပါတယ်၊ ဘောပင် ပါလား။",
      {
+      "en": [
+       "",
+       "The polite start to a request, when you feel bad about troubling someone."
+      ],
       "es": [
        "Perdón por la molestia.",
        "El comienzo cortés de una petición, cuando te apena molestar a alguien.",
@@ -667,6 +672,10 @@
      "— I lost my job. — Oh, I'm sorry to hear that.",
      "— အလုပ်ပြုတ်သွားတယ်။ — အို၊ ကြားရတာ စိတ်မကောင်းပါဘူး။",
      {
+      "en": [
+       "",
+       "Sympathy, not an apology: it doesn't mean it was your fault."
+      ],
       "es": [
        "Lamento escuchar eso.",
        "Es compasión, no una disculpa: no significa que haya sido tu culpa.",

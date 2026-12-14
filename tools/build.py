@@ -941,6 +941,10 @@ def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
             sub = tr["title"]        # language being taught)
         else:
             title = tr["title"]
+    elif lang == "en" and course["lang"] == "en":   # English explanations of English: the title says it, no Burmese line
+        sub = ""
+    sub_line = (f'<p class="mb-4 text-2xl" style="color:var(--cyan);opacity:.85;font-family:\'Playfair Display\',\'Noto Sans Myanmar\',serif">'
+                f'{e(sub)}</p>') if sub else ""
     aud = L.get("aud_dir") or ""
     aud = aud if aud.startswith("http") else C["media_base"] + aud
     n = sum(len(c["cards"]) for c in L["categories"])
@@ -970,7 +974,7 @@ def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
 <div class="mb-14 text-center">
 <div class="mb-3 flex items-center justify-center gap-4"><span class="badge">{e(strand.upper())}</span><span class="badge">{lv(L.get("level")).upper()}</span></div>
 <h1 class="header-glow mb-2 text-5xl font-bold tracking-tight sm:text-7xl" style="font-family:'Playfair Display','Noto Sans Myanmar',serif;font-style:italic;color:white;letter-spacing:-.02em">{e(title)}</h1>
-<p class="mb-4 text-2xl" style="color:var(--cyan);opacity:.85;font-family:'Playfair Display','Noto Sans Myanmar',serif">{e(sub)}</p>
+{sub_line}
 <div class="header-line mx-auto w-64"></div>
 <p class="mt-4 text-sm uppercase tracking-widest" style="color:rgba(255,255,255,.4);font-family:'Roboto',sans-serif">Expression Flashcards</p>
 <div id="explain" class="mt-6"></div>

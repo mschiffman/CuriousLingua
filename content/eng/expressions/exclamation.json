@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -526,6 +527,10 @@
      "— I can't come to your party. — Oh, what a shame!",
      "— မင်းပါတီကို မလာနိုင်ဘူး။ — ဟာ၊ နှမြောစရာပဲ။",
      {
+      "en": [
+       "",
+       "Means: That's sad, that's disappointing. It is not about feeling ashamed. Also: What a pity!"
+      ],
       "es": [
        "¡Qué lástima!",
        "Significa: qué triste, qué decepción. No tiene que ver con sentir vergüenza. También: What a pity!",
@@ -1603,6 +1608,11 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Shame on you!": "What a shame! is not about feeling ashamed. Shame on you! blames the person. For sad news, say What a shame!"
+     }
+    },
     "es": {
      "my": "Está lloviendo. Tu amigo dice que se canceló el picnic.",
      "wrong": {

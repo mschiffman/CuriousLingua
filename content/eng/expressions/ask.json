@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -45,6 +46,10 @@
      "A coffee, please.",
      "ကော်ဖီတစ်ခွက် ပေးပါ။",
      {
+      "en": [
+       "",
+       "The shortest polite request: name the thing and add please. Give me ___ can sound rude in English. Use ___, please. or Can I have ___?"
+      ],
       "es": [
        "La cuenta, por favor.",
        "La petición cortés más corta: nombra la cosa y agrega please. Give me ___ puede sonar grosero en inglés. Usa ___, please. o Can I have ___?",
@@ -501,6 +506,10 @@
      "If it's not too much trouble, could you check it again?",
      "အားနာပေမယ့် ထပ်စစ်ပေးနိုင်မလား။",
      {
+      "en": [
+       "",
+       "Adds extra politeness to a request, when you feel bad about asking."
+      ],
       "es": [
        "Si no es mucha molestia…",
        "Agrega cortesía a una petición, cuando te apena pedir.",
@@ -642,6 +651,10 @@
      "— Do you mind if I open the window? — No, not at all.",
      "— ပြတင်းပေါက် ဖွင့်ရင် ကိစ္စရှိလား။ — ကိစ္စမရှိပါဘူး။",
      {
+      "en": [
+       "",
+       "Careful: the yes answer is No! No, not at all means Go ahead."
+      ],
       "es": [
        "¿Le molesta si prendo el ventilador?",
        "Cuidado: ¡la respuesta para decir que sí es No! No, not at all significa Adelante. Igual que ¿Le molesta? — No, para nada.",

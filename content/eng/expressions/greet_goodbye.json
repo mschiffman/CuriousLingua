@@ -25,6 +25,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -46,6 +47,10 @@
      "Hello? Who's calling, please?",
      "ဟယ်လို။ ဘယ်သူ ဆက်တာလဲ ခင်ဗျာ။",
      {
+      "en": [
+       "",
+       "Fine with anyone. People also answer the phone with Hello?"
+      ],
       "es": [
        "Hola.",
        "Se puede usar con todo el mundo. También se contesta el teléfono con Hello?",
@@ -75,6 +80,10 @@
      "Hi, Thida! I didn't see you there.",
      "ဟိုင်း သီတာ။ သီတာ့ကို မမြင်လိုက်ဘူး။",
      {
+      "en": [
+       "",
+       "Friendly. Used every day with friends, classmates and colleagues."
+      ],
       "es": [
        "¡Hola!",
        "Es amistoso. Se usa todos los días con amigos, compañeros de clase y de trabajo.",
@@ -104,6 +113,10 @@
      "Good morning, everyone. Please sit down.",
      "မင်္ဂလာနံနက်ခင်းပါ အားလုံးပဲ။ ထိုင်ကြပါ။",
      {
+      "en": [
+       "",
+       "Until 12 noon. More polite than hi: for teachers, bosses and customers. Between friends, just Morning!"
+      ],
       "es": [
        "Buenos días.",
        "Hasta las 12. Es más cortés que hi: se usa con profesores, jefes y clientes. Entre amigos se dice solo Morning!",
@@ -133,6 +146,10 @@
      "Good afternoon. Can I help you?",
      "မင်္ဂလာနေ့လယ်ခင်းပါ။ ဘာကူညီပေးရမလဲ ခင်ဗျာ။",
      {
+      "en": [
+       "",
+       "From 12 noon to 6. Polite; not used between friends."
+      ],
       "es": [
        "Buenas tardes.",
        "De las 12 a las 6. Es cortés; entre amigos no se usa.",
@@ -162,6 +179,10 @@
      "Good evening. A table for two, please.",
      "မင်္ဂလာညနေခင်းပါ။ နှစ်ယောက်စာ စားပွဲတစ်လုံး ပေးပါ။",
      {
+      "en": [
+       "",
+       "After 6, to say hello when you arrive. It's a hello, not a goodbye: to say goodbye at night, say Good night."
+      ],
       "es": [
        "Buenas noches. (al llegar)",
        "Después de las 6, para saludar al llegar. Es un hola, no un adiós: para despedirse de noche se dice Good night.",
@@ -191,6 +212,10 @@
      "Hey, Aung! Wait for me!",
      "ဟေး အောင်။ စောင့်ဦး။",
      {
+      "en": [
+       "",
+       "With close friends. Shouting Hey! at a stranger is rude: with strangers, say Excuse me."
+      ],
       "es": [
        "¡Oye! / ¡Hola!",
        "Con amigos muy cercanos. Gritarle Hey! a un desconocido es de mala educación: con desconocidos se dice Excuse me.",
@@ -245,6 +270,10 @@
      "Hi, Tom. How are you?",
      "ဟိုင်း တွမ်။ နေကောင်းလား။",
      {
+      "en": [
+       "",
+       "A greeting when you meet. Answer in a few words."
+      ],
       "es": [
        "¿Cómo estás?",
        "Es un saludo al encontrarse. Se responde en pocas palabras.",
@@ -274,6 +303,10 @@
      "— How are you? — Good, thanks. And you?",
      "— နေကောင်းလား။ — နေကောင်းပါတယ်၊ ကျေးဇူးပါ။ ခင်ဗျားရော။",
      {
+      "en": [
+       "",
+       "The usual answer. I'm fine, thank you. is correct, but it sounds like a textbook. Always ask back with And you? or You? Not asking sounds cold."
+      ],
       "es": [
        "Bien, gracias. ¿Y tú?",
        "Es la respuesta habitual. I'm fine, thank you. es correcto, pero suena a libro de texto. Siempre se devuelve la pregunta con And you? o You?; no hacerlo resulta frío.",
@@ -303,6 +336,10 @@
      "Hey, Sarah! How's it going?",
      "ဟေး ဆယ်ရာ။ ဘယ်လိုလဲ၊ အဆင်ပြေလား။",
      {
+      "en": [
+       "",
+       "A friendly, casual way to ask how you are. Answer Good, thanks. or Not bad."
+      ],
       "es": [
        "¿Qué tal? / ¿Cómo te va?",
        "Una manera amistosa e informal de preguntar cómo estás. Se responde Good, thanks. o Not bad.",
@@ -332,6 +369,10 @@
      "— What's up? — Not much. You?",
      "— ဘာထူးလဲ။ — ဘာမှမထူးပါဘူး။ မင်းရော။",
      {
+      "en": [
+       "",
+       "Between friends. It means What's new? Answer Not much. You?"
+      ],
       "es": [
        "¿Qué hay de nuevo?",
        "Entre amigos. Quiere decir What's new?, ¿qué hay de nuevo? Se responde Not much. You?",
@@ -361,6 +402,10 @@
      "— How was your weekend? — Not bad, thanks.",
      "— ပိတ်ရက်က ဘယ်လိုလဲ။ — မဆိုးပါဘူး၊ ကျေးဇူးပါ။",
      {
+      "en": [
+       "",
+       "It means things are good. You can also say Pretty good."
+      ],
       "es": [
        "Nada mal.",
        "Quiere decir que todo va bien. También se puede decir Pretty good.",
@@ -390,6 +435,10 @@
      "— How are you? — Not so good. I have a cold.",
      "— နေကောင်းလား။ — သိပ်မကောင်းဘူး။ အအေးမိနေတယ်။",
      {
+      "en": [
+       "",
+       "An honest answer, for friends and family. They will ask What's wrong? next. With strangers, just say Fine."
+      ],
       "es": [
        "No muy bien.",
        "Una respuesta sincera, para amigos y familia; enseguida te preguntarán What's wrong?, ¿qué te pasa? Con desconocidos se dice simplemente Fine.",
@@ -444,6 +493,10 @@
      "Hi, I'm Thida. Nice to meet you.",
      "ဟိုင်း၊ ကျွန်မ သီတာပါ။ တွေ့ရတာ ဝမ်းသာပါတယ်။",
      {
+      "en": [
+       "",
+       "Only the first time you meet someone, often while shaking hands. More formal: Pleased to meet you."
+      ],
       "es": [
        "Mucho gusto.",
        "Solo la primera vez que conoces a alguien, a menudo al dar la mano. Más formal: Pleased to meet you.",
@@ -473,6 +526,10 @@
      "— Nice to meet you. — Nice to meet you too.",
      "— တွေ့ရတာ ဝမ်းသာပါတယ်။ — ကျွန်တော်လည်း တွေ့ရတာ ဝမ်းသာပါတယ်။",
      {
+      "en": [
+       "",
+       "The answer to Nice to meet you. Shorter: You too. Stress YOU: Nice to meet YOU too."
+      ],
       "es": [
        "Igualmente. / El gusto es mío.",
        "La respuesta a Nice to meet you. Más corto: You too. Se acentúa YOU: Nice to meet YOU too.",
@@ -502,6 +559,10 @@
      "Hello, Aung! Good to see you again.",
      "မင်္ဂလာပါ အောင်။ ပြန်တွေ့ရတာ ဝမ်းသာပါတယ်။",
      {
+      "en": [
+       "",
+       "For someone you already know. English separates meeting someone for the first time (meet) from seeing them again (see): Nice to meet you to an old friend sounds as if you don't remember them."
+      ],
       "es": [
        "Qué gusto verte.",
        "Para alguien que ya conoces. El inglés distingue conocer (meet) y volver a ver (see): decirle Nice to meet you a un viejo amigo suena como si no lo recordaras.",
@@ -531,6 +592,10 @@
      "Thida! Long time no see!",
      "သီတာ။ မတွေ့တာ ကြာပြီနော်။",
      {
+      "en": [
+       "",
+       "Warm and friendly, for a friend you haven't seen for months or years. The grammar is strange, but almost everyone says it."
+      ],
       "es": [
        "¡Cuánto tiempo sin verte!",
        "Cálido y familiar, para un amigo al que no ves desde hace meses o años. La gramática es rara, pero casi todo el mundo lo dice.",
@@ -560,6 +625,10 @@
      "— How have you been? — Busy, but good. You?",
      "— အခုတလော နေကောင်းရဲ့လား။ — အလုပ်များနေတယ်၊ ဒါပေမဲ့ အဆင်ပြေပါတယ်။ မင်းရော။",
      {
+      "en": [
+       "",
+       "The How are you? for someone you haven't seen for a while. When speaking, people shorten it: How've you been? You can answer Good! Busy, but good."
+      ],
       "es": [
        "¿Cómo has estado?",
        "Es el How are you? para alguien a quien no ves desde hace tiempo. Al hablar se acorta: How've you been? Se puede responder Good! Busy, but good.",
@@ -614,6 +683,10 @@
      "Goodbye, and thank you for coming.",
      "နှုတ်ဆက်ပါတယ်၊ လာတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။",
      {
+      "en": [
+       "",
+       "Correct, but a little cold, as if you won't see each other again. Day to day, people say Bye! or See you!"
+      ],
       "es": [
        "Adiós.",
        "Es correcto, pero algo frío, como si no fueran a verse más. En el día a día se dice Bye! o See you!",
@@ -643,6 +716,10 @@
      "OK, bye! See you on Monday.",
      "အိုကေ၊ ဘိုင်ဘိုင်။ တနင်္လာနေ့ တွေ့မယ်။",
      {
+      "en": [
+       "",
+       "The everyday goodbye: leaving friends, leaving a shop, ending a phone call. Bye-bye! is softer and warmer; people also say it to children."
+      ],
       "es": [
        "¡Chao! / ¡Adiós!",
        "La despedida de todos los días: al dejar a los amigos, al salir de una tienda, al colgar el teléfono. Bye-bye! es más suave y cariñoso; también se les dice a los niños.",
@@ -672,6 +749,10 @@
      "I'm going home now. See you later!",
      "အိမ်ပြန်တော့မယ်။ နောက်မှ တွေ့မယ်နော်။",
      {
+      "en": [
+       "",
+       "A friendly goodbye, even with no plan to meet again. Shorter: See you! In messages between friends, people also write See ya!"
+      ],
       "es": [
        "Hasta luego.",
        "Una despedida amistosa, aunque no haya planes de volver a verse. Más corto: See you! En mensajes entre amigos también se escribe See ya!",
@@ -701,6 +782,10 @@
      "Thanks for today. See you tomorrow!",
      "ဒီနေ့အတွက် ကျေးဇူးပါ။ မနက်ဖြန် တွေ့မယ်။",
      {
+      "en": [
+       "",
+       "You can change the time: See you on Friday. See you next week. See you soon."
+      ],
       "es": [
        "Hasta mañana.",
        "Se puede cambiar el momento: See you on Friday. (Hasta el viernes.) See you next week. (Hasta la próxima semana.) See you soon. (Hasta pronto.)",
@@ -730,6 +815,10 @@
      "— Here's your change. Have a nice day! — Thanks, you too!",
      "— ပြန်အမ်းငွေပါ။ ကောင်းသောနေ့လေး ဖြစ်ပါစေ။ — ကျေးဇူးပါ၊ ခင်ဗျားလည်း ဒီလိုပဲ ဖြစ်ပါစေ။",
      {
+      "en": [
+       "",
+       "Shop assistants and waiters often say it. Answer Thanks, you too! Also: Have a good weekend."
+      ],
       "es": [
        "Que tenga un buen día.",
        "Lo dicen a menudo los empleados de las tiendas y los meseros. Se responde Thanks, you too! (Gracias, igualmente.) También: Have a good weekend. (Buen fin de semana.)",
@@ -759,6 +848,10 @@
      "Have a safe trip. Take care!",
      "ခရီးသွားတာ ချောချောမောမော ဖြစ်ပါစေ။ ဂရုစိုက်နော်။",
      {
+      "en": [
+       "",
+       "A warm goodbye for family, friends, someone who is ill or someone going on a trip. Answer You too!"
+      ],
       "es": [
        "Cuídate.",
        "Una despedida cálida para la familia, los amigos, alguien que está enfermo o que sale de viaje. Se responde You too! (Tú también.)",
@@ -788,6 +881,10 @@
      "It's late. Good night, everyone!",
      "နောက်ကျပြီ။ အားလုံးပဲ ကောင်းသောညပါ။",
      {
+      "en": [
+       "",
+       "Only for saying goodbye at night or before going to bed, never for hello. When you meet someone in the evening, say Good evening."
+      ],
       "es": [
        "Buenas noches. (al despedirse)",
        "Solo para despedirse de noche o al irse a dormir; no sirve para saludar. Al encontrarte con alguien por la noche se dice Good evening.",
@@ -842,6 +939,10 @@
      "Oh, it's three o'clock! I have to go.",
      "အိုး၊ သုံးနာရီ ထိုးပြီ။ သွားရတော့မယ်။",
      {
+      "en": [
+       "",
+       "Ends the conversation. More polite: Sorry, I have to go. or I'd better go."
+      ],
       "es": [
        "Me tengo que ir.",
        "Pone fin a la conversación. Más cortés: Sorry, I have to go. o I'd better go.",
@@ -871,6 +972,10 @@
      "Well, it was nice meeting you. Bye!",
      "ကဲ၊ တွေ့ရတာ ဝမ်းသာပါတယ်။ ဘိုင်ဘိုင်။",
      {
+      "en": [
+       "",
+       "Said when you leave someone you have just met. When you first meet, say Nice to meet you."
+      ],
       "es": [
        "Fue un gusto conocerte.",
        "Se dice al despedirse de alguien que acabas de conocer. Al principio del encuentro se dice Nice to meet you.",
@@ -900,6 +1005,10 @@
      "It was nice talking to you. Take care!",
      "စကားပြောရတာ ဝမ်းသာပါတယ်။ ဂရုစိုက်နော်။",
      {
+      "en": [
+       "",
+       "Said before you leave, to a friend or to someone you have just met."
+      ],
       "es": [
        "Fue un gusto hablar contigo.",
        "Se dice antes de irse, entre amigos o a alguien que acabas de conocer.",
@@ -929,6 +1038,10 @@
      "My bus is here. Talk to you later!",
      "ဘတ်စ်ကား ရောက်လာပြီ။ နောက်မှ ပြောမယ်နော်။",
      {
+      "en": [
+       "",
+       "At the end of a chat or a phone call. In messages it's shortened to TTYL."
+      ],
       "es": [
        "Hablamos luego.",
        "Al terminar una conversación o una llamada. En los mensajes se abrevia TTYL.",
@@ -958,6 +1071,10 @@
      "Say hello to your parents for me.",
      "မိဘတွေကို ကျွန်တော့်ကိုယ်စား နှုတ်ဆက်ပေးပါ။",
      {
+      "en": [
+       "",
+       "Asks someone to greet their family or friends for you. Also: Say hi to ___ for me."
+      ],
       "es": [
        "Salúdame a Aung.",
        "Para pedirle a alguien que salude de tu parte a su familia o a sus amigos. También: Say hi to ___ for me.",
@@ -1052,6 +1169,13 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "What's up?": "Too casual. Use it only between friends, not with teachers.",
+      "Good evening.": "Good evening is for after 6 pm. Before noon, say Good morning.",
+      "Good night.": "Good night is a goodbye, at night or before bed. You have only just arrived."
+     }
+    },
     "es": {
      "my": "9 de la mañana. Llegas al salón y saludas a tu maestra.",
      "wrong": {
@@ -1125,6 +1249,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Good afternoon.": "Good afternoon is from noon to 6 pm. At 8, say Good evening.",
+      "Hey!": "Too casual for a waiter. Hey! is only for close friends."
+     }
+    },
     "es": {
      "my": "8 de la noche. Entras a un restaurante.",
      "wrong": {
@@ -1174,6 +1304,13 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Good to see you.": "Good to see you is for people you know. This is a stranger: you have only just met.",
+      "Long time no see!": "This is for friends you haven't seen for a long time. You have only just met this person.",
+      "Good, thanks. And you?": "This is the answer to How are you?"
+     }
+    },
     "es": {
      "wrong": {
       "Good to see you.": "Good to see you es para gente que ya conoces. Esta persona es un desconocido: la acabas de conocer.",
@@ -1215,6 +1352,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "cue": "👫 You haven't seen your friend for months.",
+     "decoys": {
+      "are": "For people you haven't seen for a long time: How have you been? (How are you been? is wrong.)"
+     }
+    },
     "es": {
      "cue": "👫 Hace meses que no ves a tu amigo.",
      "decoys": {
@@ -1257,6 +1400,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Nice to meet you.": "Said the first time you meet. Not for old friends.",
+      "Have a nice day.": "This is a goodbye. You have only just met."
+     }
+    },
     "es": {
      "my": "Te encuentras en la calle con un viejo amigo. Hace 3 años que no se ven.",
      "wrong": {
@@ -1324,6 +1473,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Nice to meet you.": "This is for someone you are meeting for the first time.",
+      "Not much. You?": "Not much answers What's up? To How are you?, answer Good, thanks. And you?"
+     }
+    },
     "es": {
      "wrong": {
       "Nice to meet you.": "Eso se le dice a alguien que conoces por primera vez.",
@@ -1366,6 +1521,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Have you eaten?": "In some languages, asking if someone has eaten is a greeting. In English, Have you eaten? really asks whether you have eaten. Say How are you?",
+      "Where are you going?": "In some languages, people greet you by asking where you are going. In English, this question sounds nosy. Say How are you?"
+     }
+    },
     "es": {
      "my": "En el trabajo, por la mañana, te encuentras con una compañera. Quieres preguntarle cómo está.",
      "wrong": {
@@ -1407,6 +1568,12 @@
     ]
    },
    "tr": {
+    "en": {
+     "cue": "🛍️ A customer is leaving.",
+     "decoys": {
+      "be": "In English, this goodbye uses have: Have a nice day."
+     }
+    },
     "es": {
      "cue": "🛍️ El cliente ya se va.",
      "decoys": {
@@ -1442,6 +1609,9 @@
    "tag": "moment",
    "note": "Good evening ကရောက်ရောက်ချင်းနှုတ်ဆက်စကားပါ။ ည(နေ)ပိုင်း ပြန်တော့မယ်ဆိုရင် Good night ဒါမှမဟုတ် Have a nice evening ကိုသုံးပါ။",
    "tr": {
+    "en": {
+     "note": "Good evening is a hello when you arrive. When you leave in the evening, say Good night or Have a nice evening."
+    },
     "es": {
      "my": "7 de la noche. Te vas de la oficina y te despides de tu jefe.",
      "note": "Good evening es un saludo de llegada. Si te vas por la tarde o la noche, di Good night o Have a nice evening."
@@ -1480,6 +1650,13 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "Nice to meet you.": "Said when you first meet. It was nice meeting you is said when you leave.",
+      "Long time no see!": "This greets friends you haven't seen for a long time.",
+      "Talk to you later.": "Said at the end of a call or a chat with a friend."
+     }
+    },
     "es": {
      "my": "En casa de una amiga conociste hoy a su papá. Ahora ya te vas.",
      "wrong": {
@@ -1533,6 +1710,13 @@
     ]
    },
    "tr": {
+    "en": {
+     "wrong": {
+      "I'm going to the market.": "How's it going? doesn't ask where you are going. It asks how you are. Answer: Not bad. or Good, thanks.",
+      "Nice to meet you too.": "This is the answer to Nice to meet you.",
+      "Goodbye.": "This is a goodbye. How's it going? asks how you are."
+     }
+    },
     "es": {
      "wrong": {
       "I'm going to the market.": "How's it going? no pregunta a dónde vas. Pregunta cómo estás. Respuesta: Not bad. o Good, thanks.",
@@ -1574,6 +1758,11 @@
     ]
    },
    "tr": {
+    "en": {
+     "decoys": {
+      "talk": "After nice, the verb takes -ing: It was nice talking to you."
+     }
+    },
     "es": {
      "decoys": {
       "talk": "Después de nice, el verbo lleva -ing. Ejemplo: It was nice talking to you."
@@ -1605,6 +1794,9 @@
    "tag": "register",
    "note": "Hey! ကိုသူငယ်ချင်းတွေအတွက်သုံးပါ။ ဆရာ(မ) တွေကိုတော့ Hello ဒါမှမဟုတ် Good morning ကိုသုံးပါ။",
    "tr": {
+    "en": {
+     "note": "Hey! is for friends. With teachers, say Hello or Good morning."
+    },
     "es": {
      "my": "Ves a tu maestra en la calle.",
      "note": "Hey! es para los amigos. Con los maestros, usa Hello o Good morning."

@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -45,6 +46,10 @@
      "— Nice day, isn't it? — It really is!",
      "— ရာသီဥတု သာယာတယ်နော်။ — ဟုတ်တယ်နော်။",
      {
+      "en": [
+       "",
+       "Isn't it? at the end invites the other person to agree. Just answer: Yes, it is! or It really is!"
+      ],
       "es": [
        "Qué bonito día, ¿verdad?",
        "Isn't it? al final funciona como ¿verdad?: invita a la otra persona a estar de acuerdo. Solo responde: Yes, it is! o It really is!",
@@ -1094,6 +1099,10 @@
      "— How old are you? — Ha, that's a secret!",
      "— အသက် ဘယ်လောက်လဲ။ — ဟား၊ လျှို့ဝှက်ချက်ပါ။",
      {
+      "en": [
+       "",
+       "In English, adults rarely ask people they've just met. Wait until you're friends."
+      ],
       "es": [
        "¿Cuántos años tienes?",
        "En inglés, los adultos casi nunca se lo preguntan a alguien que acaban de conocer. Espera a que sean amigos.",

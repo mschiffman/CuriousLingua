@@ -104,6 +104,9 @@
   }
   readLang();
   const other = () => LANGS.length > 1 && lang !== LANGS[0]; // a language other than the one the page is written in
+  /* English explanations on a page written for another language (expression-flash.js): no meanings, so the
+     "match the meaning" questions are left out, and a scene has no second line unless tr.en gives one */
+  const bare = () => other() && lang === "en";
   /* a text given once, or once per language */
   const pick = (v) => (isObj(v) ? (v[lang] ?? v[LANGS[0]] ?? Object.values(v)[0] ?? "") : v);
 
@@ -144,6 +147,9 @@
       reply: "Répondez à ce que la personne a dit.",
       meaning: "Apprenez le sens de chaque phrase : reprenez les cartes.",
       words: "Vérifiez l'ordre des mots et la forme de chacun.",
+    },
+    en: {
+      literal: "Don't translate word for word from your own language: English says it in its own way.",
     },
     hi: {
       time: "दिन के समय पर ध्यान दीजिए।",
@@ -234,6 +240,7 @@
       no: "Không nên nói",
       name: "Vietnamese",
     },
+    en: { say: "", reply: "", build: "", judge: "", match: "", matchReply: "", launch: "", ok: "", no: "", name: "English" }, // the first line says it
   };
   const sub = () => SUB[lang] || SUB.my;
   function asks() {
@@ -273,7 +280,7 @@
         const text = strip(en);
         CARDS.set(text, {
           en: text,
-          my: strip(t[0] || my),
+          my: strip(t[0] || (bare() ? "" : my)),
           note: t[1] != null ? t[1] : typeof note === "string" ? note : "",
           url: media(`${AUD_DIR}${pad(num)}.${AUD_EXT}`),
         });
@@ -305,8 +312,9 @@
   problems.length = 0;
   quiz.forEach((q0, i) => {
     const where = `quiz[${i}]`;
+    if (bare() && q0.type === "match" && !q0.pairs) return; // English with English: nothing to match
     const T = (other() && q0.tr && q0.tr[lang]) || {}; // this question's own texts in the chosen language
-    const q = Object.assign({}, q0, T.my ? { my: T.my } : null, T.note ? { note: T.note } : null, T.cue && !q0.scene ? { cue: T.cue } : null);
+    const q = Object.assign({}, q0, bare() ? { my: "" } : null, T.my ? { my: T.my } : null, T.note ? { note: T.note } : null, T.cue && !q0.scene ? { cue: T.cue } : null);
     const said = (kind, key, note) => (T[kind] && T[kind][key]) || note;
     const chips = (q.scene || q.cue || "")
       .split("·")
@@ -497,7 +505,7 @@
           </template>
 
           <h2 class="xq-ask" x-text="ASK[q.ask || q.type][0]"></h2>
-          <p class="xq-ask-my" :lang="lang" x-text="ASK[q.ask || q.type][1]"></p>
+          <p class="xq-ask-my" :lang="lang" x-show="ASK[q.ask || q.type][1]" x-text="ASK[q.ask || q.type][1]"></p>
 
           <!-- match: tap one on the left, then its partner on the right -->
           <template x-if="q.type === 'match'">

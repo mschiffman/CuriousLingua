@@ -25,6 +25,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -75,6 +76,10 @@
      "I love mohinga. I eat it every Sunday.",
      "မုန့်ဟင်းခါး အရမ်းကြိုက်တယ်။ တနင်္ဂနွေတိုင်း စားတယ်။",
      {
+      "en": [
+       "",
+       "Stronger than like. English uses love for food, music, places and hobbies, not only people."
+      ],
       "es": [
        "Me encantan los fideos.",
        "Más fuerte que like. El inglés usa love para comida, música, lugares y pasatiempos, no solo para personas. Aquí es me encanta, no amo.",
@@ -838,6 +843,10 @@
      "I prefer tea to coffee.",
      "ကော်ဖီထက် လက်ဖက်ရည်ကို ပိုကြိုက်တယ်။",
      {
+      "en": [
+       "",
+       "Prefer A to B, not than. With than, say: I like A more than B."
+      ],
       "es": [
        "Prefiero el arroz al pan.",
        "Prefer A to B, no than. Con than, se dice: I like A more than B.",

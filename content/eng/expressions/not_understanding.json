@@ -28,6 +28,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -1017,6 +1018,10 @@
      "— Turn left after the bank. — I see. Thank you.",
      "— ဘဏ်ကို ကျော်ရင် ဘယ်ဘက်ကွေ့ပါ။ — ဪ၊ ဟုတ်ကဲ့။ ကျေးဇူးပါ။",
      {
+      "en": [
+       "",
+       "Shows you understand and are listening. In English, Yes can sound like I understand or I agree, so only say it if it's true."
+      ],
       "es": [
        "Ya veo.",
        "Muestra que entiendes y que estás escuchando. En inglés, Yes puede sonar a Entiendo o a Estoy de acuerdo, así que dilo solo si es verdad.",

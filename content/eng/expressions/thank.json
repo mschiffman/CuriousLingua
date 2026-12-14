@@ -24,6 +24,7 @@
  "type": "cards",
  "langs": [
   "my",
+  "en",
   "es",
   "fr",
   "hi",
@@ -74,6 +75,10 @@
      "Thanks, Grandma! The soup is delicious.",
      "ကျေးဇူးပါ အဖွား။ ဟင်းချို အရမ်းစားကောင်းတယ်။",
      {
+      "en": [
+       "",
+       "Short and friendly. In English, people thank family and friends all the time. It sounds warm, not distant."
+      ],
       "es": [
        "¡Gracias!",
        "Corto y amistoso. En inglés se le dan las gracias a la familia y a los amigos todo el tiempo. Suena cálido, no distante.",
@@ -414,6 +419,10 @@
      "A present for me? Oh, you shouldn't have! Thank you!",
      "ကျွန်မအတွက် လက်ဆောင်လား။ အို၊ အားနာလိုက်တာ။ ကျေးဇူးပါ။",
      {
+      "en": [
+       "",
+       "What you say when you get a gift, to show you feel bad that they went to the trouble. It sounds like a complaint, but it means Thank you, that's so kind. Then accept the gift and say thank you."
+      ],
       "es": [
        "¡No te hubieras molestado!",
        "Lo que se dice al recibir un regalo, para mostrar que te apena que se hayan molestado. Suena a queja, pero significa Gracias, qué amable. Después acepta el regalo y da las gracias.",
@@ -725,6 +734,10 @@
      "— More rice? — No, thank you. I'm full.",
      "— ထမင်း ထပ်ထည့်ဦးမလား။ — မလိုပါဘူး၊ ကျေးဇူးပါ။ ဗိုက်ပြည့်ပြီ။",
      {
+      "en": [
+       "",
+       "A polite no. Important: English speakers believe your first no and won't ask again. If you want it, say Yes, please!"
+      ],
       "es": [
        "No, gracias.",
        "Un no cortés. Importante: los angloparlantes creen tu primer no y no vuelven a ofrecer. Si lo quieres, di Yes, please!",
