@@ -19,6 +19,7 @@
  "level": "a1",
  "level_provisional": true,
  "order": 3,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -975,5 +976,685 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Sorry!",
+    "Excuse me.",
+    "My mistake.",
+    "It won't happen again.",
+    "That's too bad."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "I'm really sorry.",
+    "Sorry I'm late.",
+    "I'm sorry to hear that.",
+    "Don't worry about it.",
+    "Sorry to interrupt."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Sorry I'm late.": "That's OK. We haven't started yet.",
+    "Excuse me, can I get past?": "Oh, sorry! Go ahead.",
+    "Sorry to bother you.": "Not at all. How can I help?",
+    "Sorry for the late reply.": "That's fine. Thanks for getting back to me.",
+    "I'm sorry to hear that.": "Thanks. It's been a hard week."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚌 On a crowded bus · You step on someone's foot.",
+   "my": "ဘတ်စ်ကားပေါ်မှာ လူကြပ်နေတယ်။ တစ်ယောက်ယောက်ရဲ့ ခြေထောက်ကို နင်းမိသွားတယ်။",
+   "answer": "Sorry!",
+   "wrong": {
+    "Excuse me.": [
+     "moment",
+     "Excuse me comes before: to get attention or to get past. After you step on a foot, say Sorry!"
+    ],
+    "Please forgive me.": [
+     "size",
+     "Far too strong for a small accident. Just say Sorry!"
+    ],
+    "I'm sorry to hear that.": [
+     "meaning",
+     "That's sympathy for someone's bad news, not an apology."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En un autobús lleno, pisas a alguien.",
+     "wrong": {
+      "Excuse me.": "Excuse me va antes: para llamar la atención o para pasar. Después de pisar a alguien, se dice Sorry!",
+      "Please forgive me.": "Demasiado fuerte para un pequeño accidente. Basta con Sorry!",
+      "I'm sorry to hear that.": "Eso es para compadecerse de una mala noticia, no para disculparse."
+     }
+    },
+    "fr": {
+     "my": "Dans un bus bondé, vous marchez sur le pied de quelqu'un.",
+     "wrong": {
+      "Excuse me.": "Excuse me vient avant : pour attirer l'attention ou pour passer. Après avoir marché sur un pied, dites Sorry!",
+      "Please forgive me.": "Bien trop fort pour un petit accident. Dites simplement Sorry!",
+      "I'm sorry to hear that.": "Cela exprime de la compassion pour une mauvaise nouvelle, ce n'est pas une excuse."
+     }
+    },
+    "hi": {
+     "my": "भरी हुई बस में आपका पैर किसी के पैर पर पड़ जाता है।",
+     "wrong": {
+      "Excuse me.": "Excuse me पहले कहा जाता है: ध्यान खींचने या रास्ता माँगने के लिए। किसी के पैर पर पैर पड़ जाए, तो कहिए Sorry!",
+      "Please forgive me.": "छोटी-सी चूक के लिए यह बहुत भारी है। बस Sorry! कहिए।",
+      "I'm sorry to hear that.": "यह किसी की बुरी ख़बर पर सहानुभूति है, माफ़ी नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Trên xe buýt đông người, bạn giẫm phải chân ai đó.",
+     "wrong": {
+      "Excuse me.": "Excuse me dùng trước: để gây chú ý hoặc xin đi qua. Sau khi giẫm phải chân ai, hãy nói Sorry!",
+      "Please forgive me.": "Quá nặng cho một sơ suất nhỏ. Chỉ cần nói Sorry!",
+      "I'm sorry to hear that.": "Câu đó là chia buồn khi nghe tin xấu, không phải lời xin lỗi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍽️ At a restaurant · You want the waiter to come over.",
+   "my": "စားသောက်ဆိုင်မှာ စားပွဲထိုးကို ခေါ်ချင်တယ်။",
+   "answer": "Excuse me.",
+   "wrong": {
+    "Sorry!": [
+     "moment",
+     "Sorry is for after a mistake. To get attention, say Excuse me!"
+    ],
+    "Waiter!": [
+     "register",
+     "Calling Waiter! is rude. Say Excuse me! and raise your hand."
+    ],
+    "Sorry to keep you waiting.": [
+     "meaning",
+     "That's what staff say to you when you have had to wait."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En un restaurante, quieres que venga el mesero.",
+     "wrong": {
+      "Sorry!": "Sorry es para después de un error. Para llamar la atención, di Excuse me!",
+      "Waiter!": "Gritar Waiter! es de mala educación. Di Excuse me! y levanta la mano.",
+      "Sorry to keep you waiting.": "Eso lo dicen los empleados cuando te hicieron esperar."
+     }
+    },
+    "fr": {
+     "my": "Au restaurant, vous voulez que le serveur vienne.",
+     "wrong": {
+      "Sorry!": "Sorry se dit après une erreur. Pour attirer l'attention, dites Excuse me!",
+      "Waiter!": "Appeler Waiter! est impoli. Dites Excuse me! en levant la main.",
+      "Sorry to keep you waiting.": "C'est ce que dit le personnel quand on vous a fait attendre."
+     }
+    },
+    "hi": {
+     "my": "रेस्तराँ में आप वेटर को बुलाना चाहते हैं।",
+     "wrong": {
+      "Sorry!": "Sorry ग़लती के बाद कहा जाता है। ध्यान खींचने के लिए कहिए Excuse me!",
+      "Waiter!": "Waiter! पुकारना अशिष्ट है। Excuse me! कहिए और हाथ उठाइए।",
+      "Sorry to keep you waiting.": "यह कर्मचारी तब कहते हैं जब उन्होंने आपको इंतज़ार कराया हो।"
+     }
+    },
+    "vi": {
+     "my": "Ở nhà hàng, bạn muốn gọi người phục vụ lại.",
+     "wrong": {
+      "Sorry!": "Sorry dùng sau khi mắc lỗi. Để gây chú ý, hãy nói Excuse me!",
+      "Waiter!": "Gọi Waiter! là bất lịch sự. Hãy nói Excuse me! và giơ tay.",
+      "Sorry to keep you waiting.": "Câu đó là nhân viên nói với bạn khi đã để bạn chờ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚆 On a busy train · Your stop is next · People are standing by the door.",
+   "my": "ရထားပေါ်မှာ လူများနေတယ်။ နောက်ဘူတာမှာ ဆင်းရမယ်။ တံခါးနားမှာ လူတွေ ရပ်နေကြတယ်။",
+   "answer": "Excuse me, can I get past?",
+   "wrong": {
+    "Move!": [
+     "register",
+     "Move! is an order: very rude to strangers."
+    ],
+    "Sorry to interrupt.": [
+     "meaning",
+     "That's for when people are talking and you need to speak."
+    ],
+    "My bad.": [
+     "meaning",
+     "My bad says you made a mistake. You haven't done anything wrong."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En un tren lleno. Te bajas en la próxima estación y hay gente parada junto a la puerta.",
+     "wrong": {
+      "Move!": "Move! es una orden: muy grosero con desconocidos.",
+      "Sorry to interrupt.": "Eso es para cuando otros están hablando y necesitas decir algo.",
+      "My bad.": "My bad dice que cometiste un error. No has hecho nada malo."
+     }
+    },
+    "fr": {
+     "my": "Dans un train bondé. Vous descendez au prochain arrêt, et des gens sont debout devant la porte.",
+     "wrong": {
+      "Move!": "Move! est un ordre : très impoli avec des inconnus.",
+      "Sorry to interrupt.": "Cela se dit quand d'autres parlent et que vous devez prendre la parole.",
+      "My bad.": "My bad signifie que vous avez fait une erreur. Vous n'avez rien fait de mal."
+     }
+    },
+    "hi": {
+     "my": "भरी हुई ट्रेन में आपका स्टेशन अगला है। दरवाज़े के पास लोग खड़े हैं।",
+     "wrong": {
+      "Move!": "Move! एक हुक्म है: अजनबियों से ऐसे कहना बहुत अशिष्ट है।",
+      "Sorry to interrupt.": "यह तब कहते हैं जब लोग बात कर रहे हों और आपको कुछ कहना हो।",
+      "My bad.": "My bad का मतलब है कि आपसे ग़लती हुई। आपने कुछ ग़लत नहीं किया है।"
+     }
+    },
+    "vi": {
+     "my": "Trên chuyến tàu đông người, ga tới là ga bạn xuống. Mọi người đang đứng chắn cửa.",
+     "wrong": {
+      "Move!": "Move! là ra lệnh: rất bất lịch sự với người lạ.",
+      "Sorry to interrupt.": "Câu đó dùng khi người khác đang nói chuyện và bạn cần lên tiếng.",
+      "My bad.": "My bad là nhận mình đã sai. Bạn chưa làm gì sai cả."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌧️ Your friend says: It's raining, so the beach trip is off.",
+   "my": "သူငယ်ချင်းက မိုးရွာနေလို့ ကမ်းခြေ သွားဖို့ ပျက်သွားပြီလို့ ပြောတယ်။",
+   "answer": "That's too bad.",
+   "wrong": {
+    "I'm sorry for your loss.": [
+     "size",
+     "That's only for when someone has died."
+    ],
+    "It's my fault.": [
+     "meaning",
+     "The rain isn't anyone's fault."
+    ],
+    "Apology accepted.": [
+     "reply",
+     "Your friend didn't apologize: she gave you bad news."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amiga dice que está lloviendo y que se canceló el paseo a la playa.",
+     "wrong": {
+      "I'm sorry for your loss.": "Eso es solo para cuando alguien murió.",
+      "It's my fault.": "La lluvia no es culpa de nadie.",
+      "Apology accepted.": "Tu amiga no se disculpó: te dio una mala noticia."
+     }
+    },
+    "fr": {
+     "my": "Votre amie dit qu'il pleut et que la sortie à la plage est annulée.",
+     "wrong": {
+      "I'm sorry for your loss.": "Cela se dit seulement quand quelqu'un est mort.",
+      "It's my fault.": "La pluie n'est la faute de personne.",
+      "Apology accepted.": "Votre amie ne s'est pas excusée : elle vous a annoncé une mauvaise nouvelle."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली कहती है कि बारिश हो रही है, इसलिए समुद्र-तट जाना रद्द हो गया।",
+     "wrong": {
+      "I'm sorry for your loss.": "यह सिर्फ़ किसी की मृत्यु पर कहा जाता है।",
+      "It's my fault.": "बारिश किसी की ग़लती नहीं है।",
+      "Apology accepted.": "आपकी सहेली ने माफ़ी नहीं माँगी: उसने एक बुरी ख़बर दी है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn nói trời mưa nên chuyến đi biển bị hủy.",
+     "wrong": {
+      "I'm sorry for your loss.": "Câu đó chỉ dùng khi có người qua đời.",
+      "It's my fault.": "Trời mưa đâu phải lỗi của ai.",
+      "Apology accepted.": "Bạn của bạn đâu có xin lỗi: bạn ấy báo một tin không vui."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🕯️ A colleague tells you her father died last week.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က သူ့အဖေ ပြီးခဲ့တဲ့အပတ်က ဆုံးသွားပြီလို့ ပြောတယ်။",
+   "answer": "I'm sorry for your loss.",
+   "wrong": {
+    "That's too bad.": [
+     "size",
+     "Far too light for a death. It's for small disappointments, like rain on your day off."
+    ],
+    "It happens.": [
+     "reply",
+     "It happens answers an apology for a small mistake. Here it sounds cold."
+    ],
+    "Don't worry about it.": [
+     "reply",
+     "Don't worry about it answers an apology. She is telling you sad news."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una compañera de trabajo te cuenta que su padre murió la semana pasada.",
+     "wrong": {
+      "That's too bad.": "Demasiado ligero para una muerte. Es para pequeñas decepciones, como la lluvia en tu día libre.",
+      "It happens.": "It happens responde a una disculpa por un error pequeño. Aquí suena frío.",
+      "Don't worry about it.": "Don't worry about it responde a una disculpa. Ella te está contando una noticia triste."
+     }
+    },
+    "fr": {
+     "my": "Une collègue vous dit que son père est mort la semaine dernière.",
+     "wrong": {
+      "That's too bad.": "Bien trop léger pour un décès. C'est pour les petites déceptions, comme la pluie un jour de congé.",
+      "It happens.": "It happens répond à des excuses pour une petite erreur. Ici, cela paraît froid.",
+      "Don't worry about it.": "Don't worry about it répond à des excuses. Elle vous annonce une triste nouvelle."
+     }
+    },
+    "hi": {
+     "my": "एक सहकर्मी बताती हैं कि पिछले हफ़्ते उनके पिता का देहांत हो गया।",
+     "wrong": {
+      "That's too bad.": "किसी की मृत्यु के लिए यह बहुत हल्का है। यह छोटी निराशाओं के लिए है, जैसे छुट्टी के दिन बारिश।",
+      "It happens.": "It happens छोटी ग़लती की माफ़ी का जवाब है। यहाँ यह रूखा लगता है।",
+      "Don't worry about it.": "Don't worry about it माफ़ी का जवाब है। वह आपको एक दुखद ख़बर बता रही हैं।"
+     }
+    },
+    "vi": {
+     "my": "Một đồng nghiệp kể rằng bố chị ấy mất tuần trước.",
+     "wrong": {
+      "That's too bad.": "Quá nhẹ khi có người mất. Câu đó dành cho chuyện không may nhỏ, như mưa vào ngày nghỉ.",
+      "It happens.": "It happens là đáp lại lời xin lỗi về lỗi nhỏ. Ở đây nghe rất lạnh lùng.",
+      "Don't worry about it.": "Don't worry about it là đáp lại lời xin lỗi. Chị ấy đang kể một tin buồn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Sorry I'm late.",
+   "scene": "☕ You're waiting for a friend at a café · She arrives ten minutes late.",
+   "my": "ကဖေးဆိုင်မှာ သူငယ်ချင်းကို စောင့်နေတယ်။ သူ ဆယ်မိနစ် နောက်ကျပြီး ရောက်လာတယ်။",
+   "answer": "That's OK.",
+   "wrong": {
+    "I'm sorry to hear that.": [
+     "reply",
+     "That's for someone's bad news. Your friend is apologizing."
+    ],
+    "Sorry!": [
+     "reply",
+     "She is the one apologizing: you don't need to say sorry."
+    ],
+    "Apology accepted.": [
+     "register",
+     "Correct, but cold: it sounds like you are still angry. With a friend, That's OK is warmer."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Esperas a una amiga en una cafetería. Llega diez minutos tarde.",
+     "wrong": {
+      "I'm sorry to hear that.": "Eso es para una mala noticia. Tu amiga se está disculpando.",
+      "Sorry!": "Ella es quien se disculpa: tú no tienes que pedir perdón.",
+      "Apology accepted.": "Es correcto, pero frío: suena a que sigues enojado. Con una amiga, That's OK es más cálido."
+     }
+    },
+    "fr": {
+     "my": "Vous attendez une amie dans un café. Elle arrive avec dix minutes de retard.",
+     "wrong": {
+      "I'm sorry to hear that.": "Cela répond à une mauvaise nouvelle. Votre amie s'excuse.",
+      "Sorry!": "C'est elle qui s'excuse : vous n'avez pas à dire pardon.",
+      "Apology accepted.": "Correct, mais froid : on dirait que vous êtes encore fâché. Avec une amie, That's OK est plus chaleureux."
+     }
+    },
+    "hi": {
+     "my": "आप कैफ़े में एक सहेली का इंतज़ार कर रहे हैं। वह दस मिनट देर से आती है।",
+     "wrong": {
+      "I'm sorry to hear that.": "यह बुरी ख़बर पर कहा जाता है। आपकी सहेली माफ़ी माँग रही है।",
+      "Sorry!": "माफ़ी वह माँग रही है: आपको sorry कहने की ज़रूरत नहीं।",
+      "Apology accepted.": "सही है, पर रूखा: लगता है आप अब भी नाराज़ हैं। सहेली से That's OK ज़्यादा अपनापन भरा है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đang đợi một người bạn ở quán cà phê. Bạn ấy đến trễ mười phút.",
+     "wrong": {
+      "I'm sorry to hear that.": "Câu đó dùng khi nghe tin xấu. Bạn của bạn đang xin lỗi.",
+      "Sorry!": "Bạn ấy mới là người xin lỗi: bạn không cần nói sorry.",
+      "Apology accepted.": "Đúng, nhưng lạnh lùng: nghe như bạn vẫn còn giận. Với bạn bè, That's OK ấm áp hơn."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 You sent your boss the wrong file.",
+   "my": "သူဌေးကို ဖိုင် မှားပို့မိသွားတယ်။",
+   "phrase": "My bad.",
+   "ok": false,
+   "tag": "register",
+   "note": "Too casual for a boss. Say I'm sorry, my mistake. or I apologize.",
+   "tr": {
+    "es": {
+     "my": "Le mandaste a tu jefe el archivo equivocado.",
+     "note": "Demasiado informal para un jefe. Di I'm sorry, my mistake. o I apologize."
+    },
+    "fr": {
+     "my": "Vous avez envoyé le mauvais fichier à votre supérieur.",
+     "note": "Trop familier avec un supérieur. Dites I'm sorry, my mistake. ou I apologize."
+    },
+    "hi": {
+     "my": "आपने अपने बॉस को ग़लत फ़ाइल भेज दी।",
+     "note": "बॉस से यह बहुत अनौपचारिक है। कहिए I'm sorry, my mistake. या I apologize."
+    },
+    "vi": {
+     "my": "Bạn gửi nhầm tập tin cho sếp.",
+     "note": "Quá suồng sã với sếp. Hãy nói I'm sorry, my mistake. hoặc I apologize."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I didn't mean to.",
+   "cue": "💥 An accident · You broke your friend's cup",
+   "decoys": {
+    "meant": [
+     "words",
+     "After didn't, use the base form: mean, not meant."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "meant": "Después de didn't, el verbo va en su forma base: mean, no meant."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "meant": "Après didn't, le verbe reste à la forme de base : mean, pas meant."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "meant": "didn't के बाद क्रिया का मूल रूप आता है: mean, meant नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "meant": "Sau didn't, động từ ở dạng nguyên mẫu: mean, không phải meant."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Sorry!",
+   "scene": "🛒 In a shop · Someone bumps into you · Nobody is hurt.",
+   "my": "ဆိုင်ထဲမှာ တစ်ယောက်က ဝင်တိုက်မိတယ်။ ဘယ်သူမှ မထိခိုက်ဘူး။",
+   "answer": "No harm done.",
+   "wrong": {
+    "It's my fault.": [
+     "reply",
+     "They bumped into you: it isn't your fault."
+    ],
+    "I'm sorry to hear that.": [
+     "reply",
+     "That's for someone's bad news, not for a bump."
+    ],
+    "Please forgive me.": [
+     "reply",
+     "They are the one apologizing, and it's far too strong for a bump."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una tienda, alguien choca contigo. Nadie se lastima.",
+     "wrong": {
+      "It's my fault.": "Esa persona chocó contigo: no es tu culpa.",
+      "I'm sorry to hear that.": "Eso es para una mala noticia, no para un choque.",
+      "Please forgive me.": "Es la otra persona quien se disculpa, y es demasiado fuerte para un choque."
+     }
+    },
+    "fr": {
+     "my": "Dans un magasin, quelqu'un vous bouscule. Personne n'est blessé.",
+     "wrong": {
+      "It's my fault.": "C'est l'autre qui vous a bousculé : ce n'est pas votre faute.",
+      "I'm sorry to hear that.": "Cela répond à une mauvaise nouvelle, pas à une bousculade.",
+      "Please forgive me.": "C'est l'autre qui s'excuse, et c'est bien trop fort pour une bousculade."
+     }
+    },
+    "hi": {
+     "my": "दुकान में कोई आपसे टकरा जाता है। किसी को चोट नहीं लगी।",
+     "wrong": {
+      "It's my fault.": "वह व्यक्ति आपसे टकराया है: ग़लती आपकी नहीं है।",
+      "I'm sorry to hear that.": "यह बुरी ख़बर पर कहा जाता है, टक्कर पर नहीं।",
+      "Please forgive me.": "माफ़ी दूसरा व्यक्ति माँग रहा है, और टक्कर के लिए यह बहुत भारी है।"
+     }
+    },
+    "vi": {
+     "my": "Trong cửa hàng, có người va phải bạn. Không ai bị sao cả.",
+     "wrong": {
+      "It's my fault.": "Người đó va vào bạn: đâu phải lỗi của bạn.",
+      "I'm sorry to hear that.": "Câu đó dùng khi nghe tin xấu, không phải khi bị va.",
+      "Please forgive me.": "Người kia mới là người xin lỗi, mà câu này quá nặng cho một cú va."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🙋 In the street · You want to ask a stranger the time.",
+   "my": "လမ်းမှာ မသိတဲ့သူတစ်ယောက်ကို အချိန် မေးချင်တယ်။",
+   "phrase": "Excuse me.",
+   "ok": true,
+   "tag": "moment",
+   "tr": {
+    "es": {
+     "my": "En la calle, quieres preguntarle la hora a un desconocido."
+    },
+    "fr": {
+     "my": "Dans la rue, vous voulez demander l'heure à un inconnu."
+    },
+    "hi": {
+     "my": "सड़क पर आप किसी अजनबी से समय पूछना चाहते हैं।"
+    },
+    "vi": {
+     "my": "Trên đường, bạn muốn hỏi giờ một người lạ."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "It won't happen again.",
+   "cue": "⏰ Late for work again · A promise to your boss",
+   "decoys": {
+    "happens": [
+     "words",
+     "After won't, the verb has no -s: It won't happen again."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "happens": "Después de won't, el verbo va sin -s: It won't happen again."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "happens": "Après won't, le verbe ne prend pas de -s : It won't happen again."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "happens": "won't के बाद क्रिया में -s नहीं लगता: It won't happen again."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "happens": "Sau won't, động từ không thêm -s: It won't happen again."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📚 You forgot to bring back your friend's book · It's a small thing.",
+   "my": "သူငယ်ချင်းရဲ့ စာအုပ်ကို ပြန်ယူလာဖို့ မေ့သွားတယ်။ ကိစ္စသေးသေးလေးပါ။",
+   "phrase": "Please forgive me.",
+   "ok": false,
+   "tag": "size",
+   "note": "Too dramatic for a small thing. Just say Sorry, I forgot!",
+   "tr": {
+    "es": {
+     "my": "Olvidaste devolverle el libro a tu amiga. Es algo sin importancia.",
+     "note": "Demasiado dramático para algo pequeño. Basta con Sorry, I forgot!"
+    },
+    "fr": {
+     "my": "Vous avez oublié de rendre son livre à votre amie. Ce n'est pas grave.",
+     "note": "Bien trop dramatique pour une petite chose. Dites simplement Sorry, I forgot!"
+    },
+    "hi": {
+     "my": "आप सहेली की किताब लौटाना भूल गए। छोटी-सी बात है।",
+     "note": "छोटी बात के लिए यह बहुत नाटकीय है। बस कहिए Sorry, I forgot!"
+    },
+    "vi": {
+     "my": "Bạn quên mang trả sách cho bạn mình. Chuyện nhỏ thôi.",
+     "note": "Quá kịch tính cho một chuyện nhỏ. Chỉ cần nói Sorry, I forgot!"
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I'm really sorry.",
+   "scene": "🚆 Your friend planned the trip · The train is cancelled · She says sorry.",
+   "my": "သူငယ်ချင်းက ခရီးစဉ်ကို စီစဉ်ထားတာ။ ရထား ပျက်သွားလို့ သူက တောင်းပန်တယ်။",
+   "answer": "It's not your fault.",
+   "wrong": {
+    "My bad.": [
+     "reply",
+     "My bad says the mistake was yours. Nobody made a mistake here."
+    ],
+    "Apology accepted.": [
+     "meaning",
+     "That says she did something wrong. A cancelled train isn't her fault."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you, not a sorry."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amiga organizó el viaje. Cancelaron el tren y ella se disculpa.",
+     "wrong": {
+      "My bad.": "My bad dice que el error fue tuyo. Aquí nadie se equivocó.",
+      "Apology accepted.": "Eso da a entender que ella hizo algo mal. Que cancelen un tren no es su culpa.",
+      "You're welcome.": "You're welcome responde a un gracias, no a una disculpa."
+     }
+    },
+    "fr": {
+     "my": "Votre amie a organisé le voyage. Le train est annulé, et elle s'excuse.",
+     "wrong": {
+      "My bad.": "My bad dit que l'erreur vient de vous. Ici, personne ne s'est trompé.",
+      "Apology accepted.": "Cela laisse entendre qu'elle a mal agi. Un train annulé, ce n'est pas sa faute.",
+      "You're welcome.": "You're welcome répond à un merci, pas à des excuses."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली ने यात्रा की योजना बनाई थी। ट्रेन रद्द हो गई और वह माफ़ी माँगती है।",
+     "wrong": {
+      "My bad.": "My bad का मतलब है कि ग़लती आपकी थी। यहाँ किसी ने ग़लती नहीं की।",
+      "Apology accepted.": "इससे लगता है कि उसने कुछ ग़लत किया। ट्रेन रद्द होना उसकी ग़लती नहीं है।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है, माफ़ी का नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn lên kế hoạch cho chuyến đi. Chuyến tàu bị hủy và bạn ấy xin lỗi.",
+     "wrong": {
+      "My bad.": "My bad là nhận lỗi về mình. Ở đây không ai làm sai cả.",
+      "Apology accepted.": "Câu đó ngụ ý bạn ấy đã làm sai. Tàu bị hủy đâu phải lỗi của bạn ấy.",
+      "You're welcome.": "You're welcome là đáp lại lời cảm ơn, không phải lời xin lỗi."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 Colleagues are talking in the office · You have an urgent message for them.",
+   "my": "ရုံးမှာ လုပ်ဖော်ကိုင်ဖက်တွေ စကားပြောနေကြတယ်။ သူတို့ကို ပြောစရာ အရေးကြီးတဲ့ သတင်း ရှိတယ်။",
+   "phrase": "Sorry to interrupt.",
+   "ok": true,
+   "tag": "moment",
+   "tr": {
+    "es": {
+     "my": "En la oficina, unos compañeros están conversando. Tienes un mensaje urgente para ellos."
+    },
+    "fr": {
+     "my": "Au bureau, des collègues discutent. Vous avez un message urgent pour eux."
+    },
+    "hi": {
+     "my": "दफ़्तर में सहकर्मी बात कर रहे हैं। आपके पास उनके लिए एक ज़रूरी संदेश है।"
+    },
+    "vi": {
+     "my": "Ở văn phòng, các đồng nghiệp đang nói chuyện. Bạn có tin gấp cần báo cho họ."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Sorry to keep you waiting.",
+   "cue": "🏪 A customer has waited a long time at the counter",
+   "decoys": {
+    "wait": [
+     "words",
+     "After keep you, the verb takes -ing: Sorry to keep you waiting."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "wait": "Después de keep you, el verbo va con -ing: Sorry to keep you waiting."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "wait": "Après keep you, le verbe prend -ing : Sorry to keep you waiting."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "wait": "keep you के बाद क्रिया में -ing लगता है: Sorry to keep you waiting."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "wait": "Sau keep you, động từ thêm -ing: Sorry to keep you waiting."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: Excuse me comes before (to get attention, to get past, to interrupt); Sorry comes after a mistake.",
+   "es": "Revisa el momento: Excuse me va antes (para llamar la atención, pasar o interrumpir); Sorry va después de un error.",
+   "fr": "Vérifiez le moment : Excuse me vient avant (pour attirer l'attention, passer ou interrompre) ; Sorry vient après une erreur.",
+   "hi": "मौक़ा देखिए: Excuse me पहले आता है (ध्यान खींचने, रास्ता माँगने या बीच में बोलने के लिए); Sorry ग़लती के बाद।",
+   "vi": "Xem lại thời điểm: Excuse me dùng trước (để gây chú ý, xin đi qua hay xen ngang); Sorry dùng sau khi mắc lỗi."
+  },
+  "size": {
+   "my": "Match the size: Sorry! for small things, I'm really sorry for serious ones, I'm sorry for your loss only when someone has died.",
+   "es": "Ajusta el tamaño: Sorry! para cosas pequeñas, I'm really sorry para las serias, I'm sorry for your loss solo cuando alguien murió.",
+   "fr": "Adaptez à la gravité : Sorry! pour les petites choses, I'm really sorry pour les choses sérieuses, I'm sorry for your loss seulement après un décès.",
+   "hi": "बात के वज़न के हिसाब से चुनिए: छोटी बातों पर Sorry!, गंभीर बातों पर I'm really sorry, और I'm sorry for your loss सिर्फ़ किसी की मृत्यु पर।",
+   "vi": "Chọn cho đúng mức: Sorry! cho chuyện nhỏ, I'm really sorry cho chuyện nghiêm trọng, I'm sorry for your loss chỉ khi có người qua đời."
+  }
+ }
 }

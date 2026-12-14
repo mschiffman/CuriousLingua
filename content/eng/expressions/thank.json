@@ -19,6 +19,7 @@
  "level": "a1",
  "level_provisional": true,
  "order": 2,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -979,5 +980,685 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Thank you.",
+    "Thanks for your help.",
+    "Thank you for coming.",
+    "Thanks anyway.",
+    "I owe you one."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "You're welcome.",
+    "Yes, please.",
+    "No, thank you.",
+    "Thanks for waiting.",
+    "Thanks in advance."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Thanks for waiting.": "That's OK, I just got here.",
+    "Thanks for the gift.": "I'm glad you like it.",
+    "Thank you for coming.": "Thanks for having me!",
+    "Thanks anyway.": "Sorry I couldn't help.",
+    "You're a lifesaver!": "Happy to help!"
+   }
+  },
+  {
+   "type": "say",
+   "scene": "☕ At a café · The waiter brings your coffee.",
+   "my": "ကဖေးဆိုင်မှာ စားပွဲထိုးက ကော်ဖီ ယူလာပေးတယ်။",
+   "answer": "Thank you.",
+   "wrong": {
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. Here, you are the one who says thank you."
+    ],
+    "I owe you one.": [
+     "register",
+     "I owe you one promises to help back, for a favour from a friend. The waiter is doing his job: just say Thank you."
+    ],
+    "Thanks in advance.": [
+     "moment",
+     "Thanks in advance is for before someone does something. Your coffee is already here."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una cafetería, el mesero te trae el café.",
+     "wrong": {
+      "You're welcome.": "You're welcome responde a un gracias. Aquí eres tú quien da las gracias.",
+      "I owe you one.": "I owe you one promete devolver el favor, cuando un amigo te ayuda. El mesero hace su trabajo: basta con Thank you.",
+      "Thanks in advance.": "Thanks in advance es para antes de que alguien haga algo. Tu café ya llegó."
+     }
+    },
+    "fr": {
+     "my": "Au café, le serveur vous apporte votre café.",
+     "wrong": {
+      "You're welcome.": "You're welcome répond à un merci. Ici, c'est vous qui remerciez.",
+      "I owe you one.": "I owe you one promet de rendre la pareille, pour un service d'un ami. Le serveur fait son travail : dites simplement Thank you.",
+      "Thanks in advance.": "Thanks in advance se dit avant qu'on fasse quelque chose. Votre café est déjà là."
+     }
+    },
+    "hi": {
+     "my": "कैफ़े में वेटर आपकी कॉफ़ी लाता है।",
+     "wrong": {
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। यहाँ धन्यवाद आपको कहना है।",
+      "I owe you one.": "I owe you one का मतलब है कि आप भी बदले में मदद करेंगे; यह दोस्त के एहसान के लिए है। वेटर अपना काम कर रहा है: बस Thank you कहिए।",
+      "Thanks in advance.": "Thanks in advance किसी काम के होने से पहले कहा जाता है। आपकी कॉफ़ी तो आ चुकी है।"
+     }
+    },
+    "vi": {
+     "my": "Ở quán cà phê, người phục vụ mang cà phê ra cho bạn.",
+     "wrong": {
+      "You're welcome.": "You're welcome là câu đáp lại lời cảm ơn. Ở đây, bạn mới là người cảm ơn.",
+      "I owe you one.": "I owe you one là hứa sẽ giúp lại, khi bạn bè giúp mình. Người phục vụ chỉ làm công việc của mình: chỉ cần nói Thank you.",
+      "Thanks in advance.": "Thanks in advance dùng trước khi người ta làm gì đó. Cà phê của bạn đã có rồi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧳 At the station · A stranger offers to carry your heavy suitcase up the stairs.",
+   "my": "ဘူတာမှာ မသိတဲ့သူတစ်ယောက်က လေးတဲ့ ခရီးဆောင်အိတ်ကို လှေကားပေါ် သယ်ပေးမယ်လို့ ပြောတယ်။",
+   "answer": "That's very kind of you.",
+   "wrong": {
+    "I owe you one.": [
+     "register",
+     "I owe you one promises to help back, between friends and colleagues. You won't see this stranger again."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. Here, the stranger is helping you."
+    ],
+    "Thanks anyway.": [
+     "moment",
+     "Thanks anyway is for when someone tried to help but couldn't. This person is helping you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En la estación, un desconocido se ofrece a subirte la maleta pesada por las escaleras.",
+     "wrong": {
+      "I owe you one.": "I owe you one promete devolver el favor; es para amigos y compañeros de trabajo. A este desconocido no lo vas a volver a ver.",
+      "You're welcome.": "You're welcome responde a un gracias. Aquí es el desconocido quien te ayuda.",
+      "Thanks anyway.": "Thanks anyway es para cuando alguien intentó ayudarte y no pudo. Esta persona sí te está ayudando."
+     }
+    },
+    "fr": {
+     "my": "À la gare, un inconnu propose de porter votre lourde valise dans l'escalier.",
+     "wrong": {
+      "I owe you one.": "I owe you one promet de rendre la pareille ; c'est pour les amis et les collègues. Vous ne reverrez pas cet inconnu.",
+      "You're welcome.": "You're welcome répond à un merci. Ici, c'est l'inconnu qui vous aide.",
+      "Thanks anyway.": "Thanks anyway se dit quand quelqu'un a essayé d'aider sans y arriver. Cette personne, elle, vous aide."
+     }
+    },
+    "hi": {
+     "my": "स्टेशन पर एक अजनबी आपका भारी सूटकेस सीढ़ियों से ऊपर ले जाने की पेशकश करता है।",
+     "wrong": {
+      "I owe you one.": "I owe you one का मतलब है कि आप बदले में मदद करेंगे; यह दोस्तों और साथ काम करने वालों के लिए है। इस अजनबी से आप फिर नहीं मिलेंगे।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। यहाँ मदद अजनबी कर रहा है।",
+      "Thanks anyway.": "Thanks anyway तब कहते हैं जब किसी ने मदद की कोशिश की पर कर नहीं पाया। यह व्यक्ति तो आपकी मदद कर रहा है।"
+     }
+    },
+    "vi": {
+     "my": "Ở nhà ga, một người lạ ngỏ ý xách giúp chiếc va li nặng của bạn lên cầu thang.",
+     "wrong": {
+      "I owe you one.": "I owe you one là hứa sẽ giúp lại; dùng giữa bạn bè và đồng nghiệp. Bạn sẽ không gặp lại người lạ này.",
+      "You're welcome.": "You're welcome là câu đáp lại lời cảm ơn. Ở đây, người lạ đang giúp bạn.",
+      "Thanks anyway.": "Thanks anyway dùng khi ai đó đã cố giúp mà không được. Người này thì đang giúp bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Thank you so much.",
+   "scene": "📚 You helped a classmate with her homework.",
+   "my": "အတန်းဖော်ကို အိမ်စာ ကူလုပ်ပေးခဲ့တယ်။",
+   "answer": "You're welcome.",
+   "wrong": {
+    "Welcome!": [
+     "literal",
+     "Welcome! alone means I'm happy you're here, as at the door of a home or a shop. Say the whole phrase: You're welcome."
+    ],
+    "Thank you.": [
+     "reply",
+     "She is thanking you: answer her, don't thank her back."
+    ],
+    "Yes, please.": [
+     "reply",
+     "Yes, please. accepts an offer. Nobody is offering you anything."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ayudaste a una compañera de clase con su tarea.",
+     "wrong": {
+      "Welcome!": "Welcome! solo quiere decir bienvenido, como en la puerta de una casa o una tienda. Di la frase completa: You're welcome.",
+      "Thank you.": "Ella te está dando las gracias: respóndele, no le devuelvas las gracias.",
+      "Yes, please.": "Yes, please. acepta un ofrecimiento. Nadie te está ofreciendo nada."
+     }
+    },
+    "fr": {
+     "my": "Vous avez aidé une camarade de classe à faire ses devoirs.",
+     "wrong": {
+      "Welcome!": "Welcome! seul veut dire bienvenue, comme à la porte d'une maison ou d'un magasin. Dites la phrase entière : You're welcome.",
+      "Thank you.": "C'est elle qui vous remercie : répondez-lui, ne la remerciez pas à votre tour.",
+      "Yes, please.": "Yes, please. accepte une offre. Personne ne vous offre rien."
+     }
+    },
+    "hi": {
+     "my": "आपने एक सहपाठी की होमवर्क में मदद की।",
+     "wrong": {
+      "Welcome!": "अकेले Welcome! का मतलब है स्वागत है, जैसे घर या दुकान के दरवाज़े पर। पूरा वाक्य कहिए: You're welcome.",
+      "Thank you.": "वह आपको धन्यवाद दे रही है: जवाब दीजिए, बदले में धन्यवाद मत कहिए।",
+      "Yes, please.": "Yes, please. किसी पेशकश को स्वीकार करना है। यहाँ कोई आपको कुछ नहीं दे रहा।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đã giúp một bạn cùng lớp làm bài tập về nhà.",
+     "wrong": {
+      "Welcome!": "Chỉ nói Welcome! nghĩa là chào mừng, như ở cửa nhà hay cửa hàng. Hãy nói cả câu: You're welcome.",
+      "Thank you.": "Bạn ấy đang cảm ơn bạn: hãy đáp lại, đừng cảm ơn ngược lại.",
+      "Yes, please.": "Yes, please. là nhận lời mời. Không ai mời bạn gì cả."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🍚 Dinner at a friend's home · Her mother asks: More rice? · You'd like some more.",
+   "my": "သူငယ်ချင်းအိမ်မှာ ညစာ စားနေတယ်။ သူ့အမေက ထမင်း ထပ်ထည့်ဦးမလားလို့ မေးတယ်။ ထပ်စားချင်သေးတယ်။",
+   "phrase": "No, thank you.",
+   "ok": false,
+   "tag": "offer",
+   "note": "English speakers believe your first no: she won't ask again. If you want more, say Yes, please!",
+   "tr": {
+    "es": {
+     "my": "Cenas en casa de una amiga. Su madre te pregunta si quieres más arroz. Sí quieres más.",
+     "note": "Los angloparlantes creen tu primer no: no te lo va a volver a ofrecer. Si quieres más, di Yes, please!"
+    },
+    "fr": {
+     "my": "Vous dînez chez une amie. Sa mère vous demande si vous voulez encore du riz. Vous en voulez bien.",
+     "note": "Les anglophones croient votre premier non : elle ne vous le proposera pas une deuxième fois. Si vous en voulez, dites Yes, please!"
+    },
+    "hi": {
+     "my": "आप एक सहेली के घर खाना खा रहे हैं। उसकी माँ पूछती हैं: और चावल लेंगे? आपको और चाहिए।",
+     "note": "अंग्रेज़ी बोलने वाले आपकी पहली 'ना' को सच मान लेते हैं: वे दोबारा नहीं पूछेंगी। और चाहिए तो कहिए Yes, please!"
+    },
+    "vi": {
+     "my": "Bạn ăn tối ở nhà một người bạn. Mẹ bạn ấy hỏi bạn có muốn thêm cơm không. Bạn muốn ăn thêm.",
+     "note": "Người nói tiếng Anh tin ngay lời từ chối đầu tiên: bác ấy sẽ không mời lại đâu. Nếu muốn ăn thêm, hãy nói Yes, please!"
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🛍️ At a shop · The shop assistant asks: Do you need a bag? · You do.",
+   "my": "ဆိုင်မှာ အရောင်းဝန်ထမ်းက အိတ် လိုချင်လားလို့ မေးတယ်။ အိတ် လိုချင်တယ်။",
+   "answer": "Yes, please.",
+   "wrong": {
+    "Yes.": [
+     "literal",
+     "Yes alone can sound a little rude. Add please: Yes, please."
+    ],
+    "No, thank you.": [
+     "offer",
+     "That's a no: you won't get a bag. If you want one, say Yes, please."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. Here, the assistant is offering you something."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una tienda, el empleado te pregunta si necesitas una bolsa. Sí la necesitas.",
+     "wrong": {
+      "Yes.": "Yes solo puede sonar un poco brusco. Agrega please: Yes, please.",
+      "No, thank you.": "Eso es un no: no te van a dar bolsa. Si la quieres, di Yes, please.",
+      "You're welcome.": "You're welcome responde a un gracias. Aquí el empleado te está ofreciendo algo."
+     }
+    },
+    "fr": {
+     "my": "Dans un magasin, le vendeur vous demande si vous voulez un sac. Vous en voulez un.",
+     "wrong": {
+      "Yes.": "Yes tout seul peut paraître un peu sec. Ajoutez please : Yes, please.",
+      "No, thank you.": "C'est un non : vous n'aurez pas de sac. Si vous en voulez un, dites Yes, please.",
+      "You're welcome.": "You're welcome répond à un merci. Ici, le vendeur vous propose quelque chose."
+     }
+    },
+    "hi": {
+     "my": "एक दुकान में दुकानदार पूछता है कि क्या आपको थैला चाहिए। आपको चाहिए।",
+     "wrong": {
+      "Yes.": "अकेला Yes थोड़ा रूखा लग सकता है। please जोड़िए: Yes, please.",
+      "No, thank you.": "यह तो 'ना' है: आपको थैला नहीं मिलेगा। चाहिए तो कहिए Yes, please.",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। यहाँ दुकानदार आपको कुछ दे रहा है।"
+     }
+    },
+    "vi": {
+     "my": "Ở cửa hàng, nhân viên hỏi bạn có cần túi không. Bạn có cần.",
+     "wrong": {
+      "Yes.": "Chỉ nói Yes có thể nghe hơi cộc. Hãy thêm please: Yes, please.",
+      "No, thank you.": "Đó là lời từ chối: bạn sẽ không có túi. Nếu muốn, hãy nói Yes, please.",
+      "You're welcome.": "You're welcome là câu đáp lại lời cảm ơn. Ở đây, nhân viên đang mời bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Thanks for waiting.",
+   "cue": "⏰ You're late · Your friend is still there",
+   "decoys": {
+    "wait": [
+     "words",
+     "After for, a verb takes -ing: Thanks for waiting."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "wait": "Después de for, el verbo va con -ing: Thanks for waiting."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "wait": "Après for, le verbe prend -ing : Thanks for waiting."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "wait": "for के बाद क्रिया में -ing लगता है: Thanks for waiting."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "wait": "Sau for, động từ thêm -ing: Thanks for waiting."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I owe you one.",
+   "scene": "🚗 You drove a friend to the station.",
+   "my": "သူငယ်ချင်းကို ဘူတာအထိ ကားနဲ့ လိုက်ပို့ပေးခဲ့တယ်။",
+   "answer": "No problem.",
+   "wrong": {
+    "Thank you.": [
+     "reply",
+     "Your friend is thanking you: answer, don't thank back."
+    ],
+    "No, thank you.": [
+     "reply",
+     "No, thank you. says no to an offer. Your friend is thanking you."
+    ],
+    "I'm fine, thanks.": [
+     "reply",
+     "That answers an offer of help, or How are you?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Llevaste a un amigo en coche hasta la estación.",
+     "wrong": {
+      "Thank you.": "Tu amigo te está dando las gracias: respóndele, no le devuelvas las gracias.",
+      "No, thank you.": "No, thank you. rechaza un ofrecimiento. Tu amigo te está dando las gracias.",
+      "I'm fine, thanks.": "Eso responde a un ofrecimiento de ayuda, o a How are you?"
+     }
+    },
+    "fr": {
+     "my": "Vous avez conduit un ami à la gare.",
+     "wrong": {
+      "Thank you.": "Votre ami vous remercie : répondez-lui, ne le remerciez pas à votre tour.",
+      "No, thank you.": "No, thank you. refuse une offre. Votre ami vous remercie.",
+      "I'm fine, thanks.": "Cela répond à une offre d'aide, ou à How are you?"
+     }
+    },
+    "hi": {
+     "my": "आपने एक दोस्त को कार से स्टेशन छोड़ा।",
+     "wrong": {
+      "Thank you.": "आपका दोस्त आपको धन्यवाद दे रहा है: जवाब दीजिए, बदले में धन्यवाद मत कहिए।",
+      "No, thank you.": "No, thank you. किसी पेशकश को मना करना है। आपका दोस्त तो आपको धन्यवाद दे रहा है।",
+      "I'm fine, thanks.": "यह मदद की पेशकश का, या How are you? का जवाब है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn chở một người bạn ra ga.",
+     "wrong": {
+      "Thank you.": "Bạn ấy đang cảm ơn bạn: hãy đáp lại, đừng cảm ơn ngược lại.",
+      "No, thank you.": "No, thank you. là từ chối lời mời. Bạn ấy đang cảm ơn bạn.",
+      "I'm fine, thanks.": "Câu đó dùng để đáp lời đề nghị giúp đỡ, hoặc How are you?"
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎁 Your aunt gives you a birthday present.",
+   "my": "အဒေါ်က မွေးနေ့လက်ဆောင် ပေးတယ်။",
+   "phrase": "You shouldn't have!",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Tu tía te da un regalo de cumpleaños."
+    },
+    "fr": {
+     "my": "Votre tante vous offre un cadeau d'anniversaire."
+    },
+    "hi": {
+     "my": "आपकी मौसी आपको जन्मदिन का तोहफ़ा देती हैं।"
+    },
+    "vi": {
+     "my": "Cô của bạn tặng bạn quà sinh nhật."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🗺️ In the street · You ask a man the way to the bank · He doesn't know.",
+   "my": "လမ်းမှာ အမျိုးသားတစ်ယောက်ကို ဘဏ်ကို ဘယ်လိုသွားရလဲ မေးတယ်။ သူ မသိဘူး။",
+   "answer": "Thanks anyway.",
+   "wrong": {
+    "You're a lifesaver!": [
+     "meaning",
+     "You're a lifesaver! is for help that came at the perfect time. He couldn't help you."
+    ],
+    "I owe you one.": [
+     "meaning",
+     "I owe you one promises to pay back a favour. He couldn't help you."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. You are the one who thanks him."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En la calle, le preguntas a un señor cómo llegar al banco. No lo sabe.",
+     "wrong": {
+      "You're a lifesaver!": "You're a lifesaver! es para una ayuda que llegó justo a tiempo. Él no pudo ayudarte.",
+      "I owe you one.": "I owe you one promete devolver un favor. Él no pudo ayudarte.",
+      "You're welcome.": "You're welcome responde a un gracias. Eres tú quien le da las gracias."
+     }
+    },
+    "fr": {
+     "my": "Dans la rue, vous demandez à un homme le chemin de la banque. Il ne le connaît pas.",
+     "wrong": {
+      "You're a lifesaver!": "You're a lifesaver! est pour une aide arrivée au bon moment. Il n'a pas pu vous aider.",
+      "I owe you one.": "I owe you one promet de rendre un service. Il n'a pas pu vous aider.",
+      "You're welcome.": "You're welcome répond à un merci. C'est vous qui le remerciez."
+     }
+    },
+    "hi": {
+     "my": "सड़क पर आप एक आदमी से बैंक का रास्ता पूछते हैं। उसे नहीं पता।",
+     "wrong": {
+      "You're a lifesaver!": "You're a lifesaver! उस मदद के लिए है जो ठीक समय पर मिली। वह आपकी मदद नहीं कर पाया।",
+      "I owe you one.": "I owe you one का मतलब है कि आप एहसान चुकाएँगे। वह आपकी मदद नहीं कर पाया।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। धन्यवाद आपको कहना है।"
+     }
+    },
+    "vi": {
+     "my": "Trên đường, bạn hỏi một người đàn ông đường đến ngân hàng. Ông ấy không biết.",
+     "wrong": {
+      "You're a lifesaver!": "You're a lifesaver! dùng khi được giúp đúng lúc. Ông ấy đã không giúp được bạn.",
+      "I owe you one.": "I owe you one là hứa sẽ trả ơn. Ông ấy đã không giúp được bạn.",
+      "You're welcome.": "You're welcome là câu đáp lại lời cảm ơn. Bạn mới là người cảm ơn ông ấy."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 The end of a job interview · You stand up to leave.",
+   "my": "အလုပ်အင်တာဗျူး ပြီးသွားပြီ။ ထပြီး ပြန်တော့မယ်။",
+   "phrase": "Thank you for your time.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Termina una entrevista de trabajo. Te levantas para irte."
+    },
+    "fr": {
+     "my": "Fin d'un entretien d'embauche. Vous vous levez pour partir."
+    },
+    "hi": {
+     "my": "नौकरी का इंटरव्यू ख़त्म हो गया है। आप जाने के लिए उठते हैं।"
+    },
+    "vi": {
+     "my": "Buổi phỏng vấn xin việc kết thúc. Bạn đứng dậy ra về."
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎉 Your party is over · Your guests are leaving.",
+   "my": "ပါတီ ပြီးသွားပြီ။ ဧည့်သည်တွေ ပြန်ကြတော့မယ်။",
+   "answer": "Thank you for coming.",
+   "wrong": {
+    "Thanks for waiting.": [
+     "meaning",
+     "Thanks for waiting is for when you kept someone waiting."
+    ],
+    "Thanks in advance.": [
+     "moment",
+     "Thanks in advance is for before someone does something. The party is over."
+    ],
+    "You're welcome.": [
+     "reply",
+     "You're welcome answers a thank you. Here, you thank your guests first."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu fiesta terminó. Los invitados se van.",
+     "wrong": {
+      "Thanks for waiting.": "Thanks for waiting es para cuando hiciste esperar a alguien.",
+      "Thanks in advance.": "Thanks in advance es para antes de que alguien haga algo. La fiesta ya terminó.",
+      "You're welcome.": "You're welcome responde a un gracias. Aquí eres tú quien agradece primero a los invitados."
+     }
+    },
+    "fr": {
+     "my": "Votre fête est finie. Les invités s'en vont.",
+     "wrong": {
+      "Thanks for waiting.": "Thanks for waiting se dit quand on a fait attendre quelqu'un.",
+      "Thanks in advance.": "Thanks in advance se dit avant qu'on fasse quelque chose. La fête est finie.",
+      "You're welcome.": "You're welcome répond à un merci. Ici, c'est vous qui remerciez d'abord vos invités."
+     }
+    },
+    "hi": {
+     "my": "आपकी पार्टी ख़त्म हो गई है। मेहमान जा रहे हैं।",
+     "wrong": {
+      "Thanks for waiting.": "Thanks for waiting तब कहते हैं जब आपने किसी को इंतज़ार कराया हो।",
+      "Thanks in advance.": "Thanks in advance किसी काम से पहले कहा जाता है। पार्टी तो ख़त्म हो चुकी है।",
+      "You're welcome.": "You're welcome धन्यवाद का जवाब है। यहाँ पहले आप अपने मेहमानों को धन्यवाद देते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bữa tiệc của bạn đã xong. Khách đang ra về.",
+     "wrong": {
+      "Thanks for waiting.": "Thanks for waiting dùng khi bạn đã để ai đó phải chờ.",
+      "Thanks in advance.": "Thanks in advance dùng trước khi người ta làm gì đó. Bữa tiệc đã xong rồi.",
+      "You're welcome.": "You're welcome là câu đáp lại lời cảm ơn. Ở đây, bạn là người cảm ơn khách trước."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📎 At work · A colleague has just sent you the file you asked for.",
+   "my": "အလုပ်မှာ လုပ်ဖော်ကိုင်ဖက်က တောင်းထားတဲ့ ဖိုင်ကို အခုပဲ ပို့ပေးလိုက်တယ်။",
+   "phrase": "Thanks in advance.",
+   "ok": false,
+   "tag": "moment",
+   "note": "Thanks in advance is for before someone does something. The file is already here: say Thanks! or Thanks for sending it.",
+   "tr": {
+    "es": {
+     "my": "En el trabajo, un compañero te acaba de enviar el archivo que le pediste.",
+     "note": "Thanks in advance es para antes de que alguien haga algo. El archivo ya llegó: di Thanks! o Thanks for sending it."
+    },
+    "fr": {
+     "my": "Au travail, un collègue vient de vous envoyer le fichier que vous lui aviez demandé.",
+     "note": "Thanks in advance se dit avant qu'on fasse quelque chose. Le fichier est déjà là : dites Thanks! ou Thanks for sending it."
+    },
+    "hi": {
+     "my": "दफ़्तर में एक सहकर्मी ने अभी-अभी वह फ़ाइल भेजी है जो आपने माँगी थी।",
+     "note": "Thanks in advance किसी काम से पहले कहा जाता है। फ़ाइल आ चुकी है: कहिए Thanks! या Thanks for sending it."
+    },
+    "vi": {
+     "my": "Ở chỗ làm, một đồng nghiệp vừa gửi cho bạn tập tin bạn nhờ.",
+     "note": "Thanks in advance dùng trước khi người ta làm gì đó. Tập tin đã đến rồi: hãy nói Thanks! hoặc Thanks for sending it."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I really appreciate it.",
+   "cue": "🚗 A friend drove you to the airport at 5 am",
+   "decoys": {
+    "am": [
+     "words",
+     "Appreciate is a verb: I really appreciate it. Not: I am appreciate it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "am": "Appreciate es un verbo: I really appreciate it. No: I am appreciate it."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "am": "Appreciate est un verbe : I really appreciate it. Pas : I am appreciate it."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "am": "Appreciate एक क्रिया है: I really appreciate it. यह नहीं: I am appreciate it."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "am": "Appreciate là động từ: I really appreciate it. Không nói: I am appreciate it."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "You're a lifesaver!",
+   "scene": "📱 You found your friend's lost phone.",
+   "my": "သူငယ်ချင်း ပျောက်နေတဲ့ ဖုန်းကို ရှာတွေ့ပေးခဲ့တယ်။",
+   "answer": "Anytime!",
+   "wrong": {
+    "Thanks!": [
+     "reply",
+     "Your friend is thanking you: answer, don't thank back."
+    ],
+    "I'm fine, thanks.": [
+     "reply",
+     "That answers How are you? or an offer of help."
+    ],
+    "You shouldn't have!": [
+     "reply",
+     "You shouldn't have! is what you say when you get a gift."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Encontraste el teléfono que tu amigo había perdido.",
+     "wrong": {
+      "Thanks!": "Tu amigo te está dando las gracias: respóndele, no le devuelvas las gracias.",
+      "I'm fine, thanks.": "Eso responde a How are you? o a un ofrecimiento de ayuda.",
+      "You shouldn't have!": "You shouldn't have! es lo que se dice al recibir un regalo."
+     }
+    },
+    "fr": {
+     "my": "Vous avez retrouvé le téléphone que votre ami avait perdu.",
+     "wrong": {
+      "Thanks!": "Votre ami vous remercie : répondez-lui, ne le remerciez pas à votre tour.",
+      "I'm fine, thanks.": "Cela répond à How are you? ou à une offre d'aide.",
+      "You shouldn't have!": "You shouldn't have! se dit quand on reçoit un cadeau."
+     }
+    },
+    "hi": {
+     "my": "आपने अपने दोस्त का खोया हुआ फ़ोन ढूँढ दिया।",
+     "wrong": {
+      "Thanks!": "आपका दोस्त आपको धन्यवाद दे रहा है: जवाब दीजिए, बदले में धन्यवाद मत कहिए।",
+      "I'm fine, thanks.": "यह How are you? का, या मदद की पेशकश का जवाब है।",
+      "You shouldn't have!": "You shouldn't have! तोहफ़ा मिलने पर कहा जाता है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đã tìm thấy chiếc điện thoại bạn mình làm mất.",
+     "wrong": {
+      "Thanks!": "Bạn ấy đang cảm ơn bạn: hãy đáp lại, đừng cảm ơn ngược lại.",
+      "I'm fine, thanks.": "Câu đó dùng để đáp How are you? hoặc lời đề nghị giúp đỡ.",
+      "You shouldn't have!": "You shouldn't have! là câu nói khi nhận quà."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Thanks for letting me know.",
+   "cue": "📅 A classmate tells you the class is cancelled",
+   "decoys": {
+    "to": [
+     "words",
+     "Let has no to after it: Thanks for letting me know. Not: letting me to know."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Después de let no va to: Thanks for letting me know. No: letting me to know."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "Après let, pas de to : Thanks for letting me know. Pas : letting me to know."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "let के बाद to नहीं आता: Thanks for letting me know. यह नहीं: letting me to know."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Sau let không có to: Thanks for letting me know. Không nói: letting me to know."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: before the help (Thanks in advance), after it (Thank you for…), or when someone only tried (Thanks anyway).",
+   "es": "Revisa el momento: antes de la ayuda (Thanks in advance), después (Thank you for…) o cuando alguien solo lo intentó (Thanks anyway).",
+   "fr": "Vérifiez le moment : avant l'aide (Thanks in advance), après (Thank you for…) ou quand quelqu'un a seulement essayé (Thanks anyway).",
+   "hi": "मौक़ा देखिए: मदद से पहले (Thanks in advance), मदद के बाद (Thank you for…), या जब किसी ने सिर्फ़ कोशिश की (Thanks anyway)।",
+   "vi": "Xem lại thời điểm: trước khi được giúp (Thanks in advance), sau khi được giúp (Thank you for…), hay khi người ta chỉ cố giúp (Thanks anyway)."
+  },
+  "offer": {
+   "my": "Answering an offer: if you want it, say Yes, please. English speakers believe your first No, thank you.",
+   "es": "Al responder a un ofrecimiento: si lo quieres, di Yes, please. Los angloparlantes creen tu primer No, thank you.",
+   "fr": "Pour répondre à une offre : si vous la voulez, dites Yes, please. Les anglophones croient votre premier No, thank you.",
+   "hi": "किसी पेशकश का जवाब: चाहिए तो कहिए Yes, please. अंग्रेज़ी बोलने वाले आपके पहले No, thank you को सच मान लेते हैं।",
+   "vi": "Khi đáp lời mời: nếu muốn, hãy nói Yes, please. Người nói tiếng Anh tin ngay câu No, thank you đầu tiên."
+  }
+ }
 }

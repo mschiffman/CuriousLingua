@@ -81,6 +81,15 @@ python -E tools\from_md.py make chien_sans_maison --force
 
 `--force` replaces the text of a lesson that exists and keeps its level, topic and audio tag. A `.md` can be a story, a reading text, a conversation (speaking or listening), a word list (vocabulary or fundamentals), expression flashcards or a shadowing lesson; `strand: grammar` in its header puts any of them in Grammar. The formats are described at the top of `tools\from_md.py` (button **The .md formats** in the app).
 
+### Write or check the quiz of an expression page
+
+```
+python -E tools\expression_quiz.py make eng/expressions/apology C:\Users\mschi\Downloads\apology_quiz.py
+python -E tools\expression_quiz.py check eng
+```
+
+`make` writes the quiz ("Test yourself") into the lesson file from a draft in which each text is written once with all its languages side by side; `--replace` writes over a quiz the page already has. It checks the quiz first and writes nothing if anything is wrong. Keep the draft outside this folder and throw it away afterwards: the lesson file is the quiz from then on. How to write a draft is at the top of `tools\expression_quiz.py`. `check` lists what would go wrong on the page in each language of its menu: a phrase that is not a card, an unknown tag, a note with no translation, Burmese left in the English view. No audio is needed: the quiz plays the cards' clips. Then rebuild (`preview.bat`) and try the page at `#quiz`.
+
 ### Check what is missing
 
 ```

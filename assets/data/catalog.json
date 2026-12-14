@@ -4497,7 +4497,7 @@
   "clips": 27,
   "images": 0,
   "audio": "wired",
-  "quiz": false
+  "quiz": true
  },
  {
   "id": "eng/expressions/apology",
@@ -4512,7 +4512,7 @@
   "clips": 27,
   "images": 0,
   "audio": "wired",
-  "quiz": false
+  "quiz": true
  },
  {
   "id": "eng/expressions/exclamation",
@@ -6339,6 +6339,36 @@
   "topic": "Everyday expressions",
   "type": "cards",
   "title": "Serving Customers",
+  "clips": 24,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "jap/expressions/phone",
+  "url": "jap/expressions/phone.html",
+  "course": "jap",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "On the Phone",
+  "clips": 24,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "jap/expressions/first_day",
+  "url": "jap/expressions/first_day.html",
+  "course": "jap",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "First Day and Self-Introduction",
   "clips": 24,
   "images": 0,
   "audio": "wired",
