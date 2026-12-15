@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 11,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -1141,5 +1142,688 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "I agree.",
+    "Good point.",
+    "I'm not so sure.",
+    "Fair enough.",
+    "Let's agree to disagree."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "I couldn't agree more.",
+    "I see what you mean, but…",
+    "I see it differently.",
+    "I hadn't thought of that.",
+    "Of course not!"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Do you really think so?": "Yes, I do. Here's why…",
+    "OK, you win!": "Ha! I told you so.",
+    "Let's talk about it later.": "OK. Let's both calm down first.",
+    "I'm afraid I disagree.": "Oh? Why is that?",
+    "Let's agree to disagree.": "Sure. We can still be friends!"
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍕 A friend says: I love pizza · You love it too.",
+   "my": "သူငယ်ချင်းက I love pizza လို့ ပြောတယ်။ ကိုယ်လည်း ပီဇာ အရမ်းကြိုက်တယ်။",
+   "answer": "So do I.",
+   "wrong": {
+    "Neither do I.": [
+     "neither",
+     "Neither do I. answers a negative sentence, like I don't like pizza."
+    ],
+    "I am agree.": [
+     "literal",
+     "Agree is a verb, so there's no am. And to say you love it too: So do I."
+    ],
+    "Tell me about it!": [
+     "meaning",
+     "That's for a problem you share, not for something you like."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo dice: I love pizza. A ti también te encanta.",
+     "wrong": {
+      "Neither do I.": "Neither do I. responde a una frase negativa, como I don't like pizza.",
+      "I am agree.": "Agree es un verbo, así que no lleva am. Y para decir que a ti también te encanta: So do I.",
+      "Tell me about it!": "Eso es para un problema que compartes, no para algo que te gusta."
+     }
+    },
+    "fr": {
+     "my": "Un ami dit : I love pizza. Vous aussi, vous adorez ça.",
+     "wrong": {
+      "Neither do I.": "Neither do I. répond à une phrase négative, comme I don't like pizza.",
+      "I am agree.": "Agree est un verbe : pas de am. Et pour dire que vous aussi : So do I.",
+      "Tell me about it!": "C'est pour un problème que vous partagez, pas pour une chose que vous aimez."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त कहता है: I love pizza. आपको भी पिज़्ज़ा बहुत पसंद है।",
+     "wrong": {
+      "Neither do I.": "Neither do I. नकारात्मक वाक्य का जवाब है, जैसे I don't like pizza.",
+      "I am agree.": "Agree क्रिया है, इसलिए am नहीं लगता। और यह कहने के लिए कि आपको भी पसंद है: So do I.",
+      "Tell me about it!": "यह साझा परेशानी के लिए है, किसी पसंद की चीज़ के लिए नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn nói: I love pizza. Bạn cũng rất thích pizza.",
+     "wrong": {
+      "Neither do I.": "Neither do I. dùng để đáp câu phủ định, như I don't like pizza.",
+      "I am agree.": "Agree là động từ, nên không có am. Còn để nói mình cũng thích: So do I.",
+      "Tell me about it!": "Câu đó dùng cho rắc rối chung, không phải cho thứ bạn thích."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🥶 A friend says: I don't like cold weather · You don't either.",
+   "my": "သူငယ်ချင်းက I don't like cold weather လို့ ပြောတယ်။ ကိုယ်လည်း မကြိုက်ဘူး။",
+   "answer": "Neither do I.",
+   "wrong": {
+    "So do I.": [
+     "neither",
+     "So do I. answers a positive sentence. After a negative one: Neither do I."
+    ],
+    "Me too.": [
+     "neither",
+     "After a no, Me too sounds like the opposite. Say Neither do I, or casually Me neither."
+    ],
+    "That's not true.": [
+     "meaning",
+     "That says she's wrong. You feel the same as she does."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga dice: I don't like cold weather. A ti tampoco te gusta.",
+     "wrong": {
+      "So do I.": "So do I. responde a una frase afirmativa. Después de una negativa: Neither do I.",
+      "Me too.": "Después de un no, Me too suena a lo contrario. Di Neither do I, o de modo informal Me neither.",
+      "That's not true.": "Eso dice que está equivocada. Tú piensas igual que ella."
+     }
+    },
+    "fr": {
+     "my": "Une amie dit : I don't like cold weather. Vous non plus, vous n'aimez pas ça.",
+     "wrong": {
+      "So do I.": "So do I. répond à une phrase affirmative. Après une phrase négative : Neither do I.",
+      "Me too.": "Après une phrase négative, Me too semble dire le contraire. Dites Neither do I, ou familièrement Me neither.",
+      "That's not true.": "Cela dit qu'elle se trompe. Or vous pensez comme elle."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली कहती है: I don't like cold weather. आपको भी पसंद नहीं।",
+     "wrong": {
+      "So do I.": "So do I. सकारात्मक वाक्य का जवाब है। नकारात्मक वाक्य के बाद: Neither do I.",
+      "Me too.": "ना वाले वाक्य के बाद Me too उल्टा मतलब देता लगता है। कहिए Neither do I, या अनौपचारिक रूप से Me neither.",
+      "That's not true.": "यह कहता है कि वह ग़लत है। आप तो उसी की तरह सोचते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn nói: I don't like cold weather. Bạn cũng không thích.",
+     "wrong": {
+      "So do I.": "So do I. dùng để đáp câu khẳng định. Sau câu phủ định: Neither do I.",
+      "Me too.": "Sau câu phủ định, Me too nghe như ngược nghĩa. Hãy nói Neither do I, hoặc thân mật hơn: Me neither.",
+      "That's not true.": "Câu đó là nói bạn ấy sai. Bạn lại nghĩ giống bạn ấy."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏢 A meeting · Your manager suggests a plan · You think it won't work.",
+   "my": "အစည်းအဝေးမှာ မန်နေဂျာက အစီအစဉ်တစ်ခု အကြံပြုတယ်။ အဲဒါ အဆင်မပြေဘူးလို့ ထင်တယ်။",
+   "answer": "I'm afraid I disagree.",
+   "wrong": {
+    "You're wrong.": [
+     "register",
+     "Very direct: it sounds rude to a manager. I'm afraid I disagree. is polite and clear."
+    ],
+    "OK, you win!": [
+     "meaning",
+     "That gives in with a smile, and it's for friends. You still disagree."
+    ],
+    "I couldn't agree more.": [
+     "literal",
+     "It sounds negative, but it's the strongest yes: I agree completely."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una reunión, tu gerente propone un plan. Crees que no va a funcionar.",
+     "wrong": {
+      "You're wrong.": "Muy directo: suena grosero con un gerente. I'm afraid I disagree. es cortés y claro.",
+      "OK, you win!": "Eso es ceder con una sonrisa, y es para amigos. Tú sigues sin estar de acuerdo.",
+      "I couldn't agree more.": "Suena negativo, pero es el sí más fuerte: estoy totalmente de acuerdo."
+     }
+    },
+    "fr": {
+     "my": "En réunion, votre responsable propose un plan. Vous pensez qu'il ne marchera pas.",
+     "wrong": {
+      "You're wrong.": "Très direct : c'est impoli avec un responsable. I'm afraid I disagree. est poli et clair.",
+      "OK, you win!": "Cela veut dire qu'on cède en souriant, entre amis. Vous, vous n'êtes toujours pas d'accord.",
+      "I couldn't agree more.": "Cela semble négatif, mais c'est le oui le plus fort : je suis entièrement d'accord."
+     }
+    },
+    "hi": {
+     "my": "मीटिंग में आपके मैनेजर एक योजना सुझाते हैं। आपको लगता है कि यह काम नहीं करेगी।",
+     "wrong": {
+      "You're wrong.": "बहुत सीधा: मैनेजर से यह रूखा लगता है। I'm afraid I disagree. विनम्र भी है और साफ़ भी।",
+      "OK, you win!": "यह मुस्कुराकर हार मान लेना है, और दोस्तों के लिए है। आप तो अब भी असहमत हैं।",
+      "I couldn't agree more.": "यह नकारात्मक लगता है, पर यह सबसे पक्की हाँ है: मैं पूरी तरह सहमत हूँ।"
+     }
+    },
+    "vi": {
+     "my": "Trong cuộc họp, quản lý đưa ra một kế hoạch. Bạn nghĩ nó sẽ không hiệu quả.",
+     "wrong": {
+      "You're wrong.": "Quá thẳng: nói với quản lý nghe vô lễ. I'm afraid I disagree. vừa lịch sự vừa rõ ràng.",
+      "OK, you win!": "Câu đó là vui vẻ chịu thua, dùng với bạn bè. Bạn thì vẫn không đồng ý.",
+      "I couldn't agree more.": "Nghe như phủ định, nhưng đây là đồng ý mạnh nhất: tôi hoàn toàn đồng ý."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚌 A friend complains: The buses are always late! · You have the same problem.",
+   "my": "သူငယ်ချင်းက ဘတ်စ်ကားတွေ အမြဲ နောက်ကျတယ်လို့ ညည်းတယ်။ ကိုယ်လည်း အဲဒီပြဿနာ ကြုံနေရတယ်။",
+   "answer": "Tell me about it!",
+   "wrong": {
+    "Do you really think so?": [
+     "meaning",
+     "That shows you doubt it. But you know the problem well."
+    ],
+    "I hadn't thought of that.": [
+     "meaning",
+     "That's for a new idea. This problem isn't new to you."
+    ],
+    "Of course not!": [
+     "meaning",
+     "That's a strong no to a question. Your friend didn't ask anything."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo se queja: The buses are always late! A ti te pasa lo mismo.",
+     "wrong": {
+      "Do you really think so?": "Eso muestra que lo dudas. Pero tú conoces bien el problema.",
+      "I hadn't thought of that.": "Eso es para una idea nueva. Este problema no es nuevo para ti.",
+      "Of course not!": "Eso es un no rotundo a una pregunta. Tu amigo no preguntó nada."
+     }
+    },
+    "fr": {
+     "my": "Un ami se plaint : The buses are always late! Vous avez le même problème.",
+     "wrong": {
+      "Do you really think so?": "Cela montre que vous en doutez. Or vous connaissez bien le problème.",
+      "I hadn't thought of that.": "C'est pour une idée nouvelle. Ce problème n'a rien de nouveau pour vous.",
+      "Of course not!": "C'est un non ferme à une question. Votre ami n'a rien demandé."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त शिकायत करता है: The buses are always late! आपके साथ भी यही होता है।",
+     "wrong": {
+      "Do you really think so?": "इससे लगता है कि आपको शक है। पर आप तो यह परेशानी अच्छी तरह जानते हैं।",
+      "I hadn't thought of that.": "यह नए विचार के लिए है। यह परेशानी आपके लिए नई नहीं है।",
+      "Of course not!": "यह किसी सवाल का पक्का ना है। आपके दोस्त ने कुछ पूछा ही नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn than: The buses are always late! Bạn cũng gặp chuyện y như vậy.",
+     "wrong": {
+      "Do you really think so?": "Câu đó cho thấy bạn nghi ngờ. Nhưng bạn biết rõ chuyện này mà.",
+      "I hadn't thought of that.": "Câu đó dùng cho ý mới. Chuyện này đâu có mới với bạn.",
+      "Of course not!": "Câu đó là từ chối mạnh một câu hỏi. Bạn của bạn có hỏi gì đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📚 In class · A classmate has a useful idea you hadn't thought of.",
+   "my": "အတန်းထဲမှာ အတန်းဖော်က ကိုယ် မစဉ်းစားမိခဲ့တဲ့ အသုံးဝင်တဲ့ အကြံတစ်ခု ပြောတယ်။",
+   "answer": "Good point.",
+   "wrong": {
+    "Exactly!": [
+     "meaning",
+     "Exactly! means that's just what I was thinking. This idea is new to you."
+    ],
+    "Tell me about it!": [
+     "meaning",
+     "That's for a problem you both have, not for a good idea."
+    ],
+    "Fair enough.": [
+     "meaning",
+     "Fair enough. accepts a reason after you disagreed. You didn't disagree."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En clase, una compañera tiene una idea útil que no se te había ocurrido.",
+     "wrong": {
+      "Exactly!": "Exactly! quiere decir eso es justo lo que pensaba. Esta idea es nueva para ti.",
+      "Tell me about it!": "Eso es para un problema que tienen los dos, no para una buena idea.",
+      "Fair enough.": "Fair enough. acepta una razón cuando no estabas de acuerdo. Aquí no hubo desacuerdo."
+     }
+    },
+    "fr": {
+     "my": "En classe, une camarade a une idée utile à laquelle vous n'aviez pas pensé.",
+     "wrong": {
+      "Exactly!": "Exactly! veut dire c'est exactement ce que je pensais. Or cette idée est nouvelle pour vous.",
+      "Tell me about it!": "C'est pour un problème que vous partagez, pas pour une bonne idée.",
+      "Fair enough.": "Fair enough. accepte une raison après un désaccord. Ici, il n'y a pas eu de désaccord."
+     }
+    },
+    "hi": {
+     "my": "कक्षा में एक सहपाठी एक काम का विचार देती है, जो आपके दिमाग़ में नहीं आया था।",
+     "wrong": {
+      "Exactly!": "Exactly! का मतलब है बिल्कुल यही बात मेरे मन में थी। यह विचार तो आपके लिए नया है।",
+      "Tell me about it!": "यह साझा परेशानी के लिए है, अच्छे विचार के लिए नहीं।",
+      "Fair enough.": "Fair enough. असहमति के बाद कोई कारण मान लेना है। यहाँ कोई असहमति थी ही नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Trong lớp, một bạn cùng lớp đưa ra một ý hay mà bạn chưa nghĩ tới.",
+     "wrong": {
+      "Exactly!": "Exactly! nghĩa là đúng y điều tôi đang nghĩ. Ý này thì mới với bạn.",
+      "Tell me about it!": "Câu đó dùng cho rắc rối chung, không phải cho một ý hay.",
+      "Fair enough.": "Fair enough. là chấp nhận lý do sau khi đã không đồng ý. Ở đây đâu có bất đồng gì."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍜 You and a friend argue about the best noodle shop · You want to stop, and stay friends.",
+   "my": "သူငယ်ချင်းနဲ့ ဘယ်ခေါက်ဆွဲဆိုင် အကောင်းဆုံးလဲ ငြင်းနေကြတယ်။ ငြင်းတာ ရပ်ပြီး သူငယ်ချင်းအဖြစ် ဆက်ရှိချင်တယ်။",
+   "answer": "Let's agree to disagree.",
+   "wrong": {
+    "You're wrong.": [
+     "register",
+     "That makes the argument worse. You want to end it."
+    ],
+    "I couldn't agree more.": [
+     "literal",
+     "It sounds negative, but it's the strongest yes: I agree completely."
+    ],
+    "I see it differently.": [
+     "moment",
+     "That starts a disagreement. You want to end one."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tú y un amigo discuten sobre cuál es el mejor lugar de fideos. Quieres dejarlo ahí y seguir siendo amigos.",
+     "wrong": {
+      "You're wrong.": "Eso empeora la discusión. Tú quieres terminarla.",
+      "I couldn't agree more.": "Suena negativo, pero es el sí más fuerte: estoy totalmente de acuerdo.",
+      "I see it differently.": "Eso empieza un desacuerdo. Tú quieres terminarlo."
+     }
+    },
+    "fr": {
+     "my": "Un ami et vous, vous vous disputez sur le meilleur restaurant de nouilles. Vous voulez arrêter et rester amis.",
+     "wrong": {
+      "You're wrong.": "Cela envenime la dispute. Vous voulez y mettre fin.",
+      "I couldn't agree more.": "Cela semble négatif, mais c'est le oui le plus fort : je suis entièrement d'accord.",
+      "I see it differently.": "Cela ouvre un désaccord. Vous voulez en finir."
+     }
+    },
+    "hi": {
+     "my": "आप और एक दोस्त बहस कर रहे हैं कि नूडल्स की सबसे अच्छी दुकान कौन-सी है। आप बहस ख़त्म करके दोस्त बने रहना चाहते हैं।",
+     "wrong": {
+      "You're wrong.": "इससे बहस और बढ़ेगी। आप तो इसे ख़त्म करना चाहते हैं।",
+      "I couldn't agree more.": "यह नकारात्मक लगता है, पर यह सबसे पक्की हाँ है: मैं पूरी तरह सहमत हूँ।",
+      "I see it differently.": "इससे असहमति शुरू होती है। आप तो इसे ख़त्म करना चाहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn và một người bạn tranh luận quán mì nào ngon nhất. Bạn muốn dừng lại mà vẫn giữ tình bạn.",
+     "wrong": {
+      "You're wrong.": "Câu đó làm cuộc tranh luận căng hơn. Bạn thì muốn dừng lại.",
+      "I couldn't agree more.": "Nghe như phủ định, nhưng đây là đồng ý mạnh nhất: tôi hoàn toàn đồng ý.",
+      "I see it differently.": "Câu đó mở đầu sự bất đồng. Bạn thì muốn kết thúc nó."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I don't agree at all.",
+   "scene": "☕ You said coffee is bad for you · Your friend explains that a cup a day is fine · Her reason sounds good.",
+   "my": "ကော်ဖီ ကျန်းမာရေးအတွက် မကောင်းဘူးလို့ ပြောခဲ့တယ်။ သူငယ်ချင်းက တစ်နေ့ တစ်ခွက်ဆို ရပါတယ်လို့ ရှင်းပြတယ်။ သူ့အကြောင်းပြချက်က ဟုတ်သလိုပဲ။",
+   "answer": "Fair enough.",
+   "wrong": {
+    "You're wrong.": [
+     "register",
+     "Her reason sounds good to you. And You're wrong. can sound rude."
+    ],
+    "Of course not!": [
+     "meaning",
+     "That's a strong no to a question. Your friend gave you a reason, and you accept it."
+    ],
+    "Exactly!": [
+     "meaning",
+     "Exactly! means that's just what I think. But you thought the opposite."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Dijiste que el café hace daño. Tu amiga explica que una taza al día está bien. Su razón te convence.",
+     "wrong": {
+      "You're wrong.": "Su razón te parece buena. Y You're wrong. puede sonar grosero.",
+      "Of course not!": "Eso es un no rotundo a una pregunta. Tu amiga te dio una razón, y la aceptas.",
+      "Exactly!": "Exactly! quiere decir eso es justo lo que pienso. Pero tú pensabas lo contrario."
+     }
+    },
+    "fr": {
+     "my": "Vous avez dit que le café est mauvais pour la santé. Votre amie explique qu'une tasse par jour, ça va. Son argument vous paraît juste.",
+     "wrong": {
+      "You're wrong.": "Son argument vous paraît juste. Et You're wrong. peut paraître impoli.",
+      "Of course not!": "C'est un non ferme à une question. Votre amie vous a donné une raison, et vous l'acceptez.",
+      "Exactly!": "Exactly! veut dire c'est exactement ce que je pense. Or vous pensiez le contraire."
+     }
+    },
+    "hi": {
+     "my": "आपने कहा कि कॉफ़ी सेहत के लिए बुरी है। आपकी सहेली समझाती है कि दिन में एक कप ठीक है। उसकी बात सही लगती है।",
+     "wrong": {
+      "You're wrong.": "उसकी बात आपको सही लगती है। और You're wrong. रूखा लग सकता है।",
+      "Of course not!": "यह किसी सवाल का पक्का ना है। आपकी सहेली ने कारण बताया है, और आप उसे मानते हैं।",
+      "Exactly!": "Exactly! का मतलब है बिल्कुल यही मेरी राय है। पर आप तो उल्टा सोचते थे।"
+     }
+    },
+    "vi": {
+     "my": "Bạn nói cà phê có hại. Bạn của bạn giải thích rằng mỗi ngày một ly thì không sao. Lý do đó nghe hợp lý.",
+     "wrong": {
+      "You're wrong.": "Bạn thấy lý do đó hợp lý. Mà You're wrong. nghe có thể vô lễ.",
+      "Of course not!": "Câu đó là từ chối mạnh một câu hỏi. Bạn của bạn đưa ra lý do, và bạn chấp nhận.",
+      "Exactly!": "Exactly! nghĩa là đúng y điều tôi nghĩ. Nhưng bạn đã nghĩ ngược lại."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Let's talk about it later.",
+   "scene": "😠 An argument with your brother is getting loud · You agree to stop.",
+   "my": "အစ်ကိုနဲ့ ငြင်းနေတာ အသံ ကျယ်လာတယ်။ ရပ်ဖို့ သဘောတူတယ်။",
+   "answer": "You're right.",
+   "wrong": {
+    "I see it differently.": [
+     "moment",
+     "That keeps the argument going. You want to stop."
+    ],
+    "That's not true.": [
+     "reply",
+     "That says a fact is wrong. He only suggested a break."
+    ],
+    "So do I.": [
+     "reply",
+     "So do I. answers a sentence about someone, like I like it. Your brother made a suggestion."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una discusión con tu hermano se está poniendo fuerte. Estás de acuerdo en parar.",
+     "wrong": {
+      "I see it differently.": "Eso sigue la discusión. Tú quieres parar.",
+      "That's not true.": "Eso dice que un dato es falso. Él solo propuso una pausa.",
+      "So do I.": "So do I. responde a una frase sobre alguien, como I like it. Tu hermano hizo una propuesta."
+     }
+    },
+    "fr": {
+     "my": "Une dispute avec votre frère devient bruyante. Vous êtes d'accord pour arrêter.",
+     "wrong": {
+      "I see it differently.": "Cela relance la dispute. Vous voulez arrêter.",
+      "That's not true.": "Cela dit qu'un fait est faux. Il a seulement proposé une pause.",
+      "So do I.": "So do I. répond à une phrase sur quelqu'un, comme I like it. Votre frère a fait une proposition."
+     }
+    },
+    "hi": {
+     "my": "आपके भाई के साथ बहस ज़ोर पकड़ रही है। आप रुकने के लिए राज़ी हैं।",
+     "wrong": {
+      "I see it differently.": "इससे बहस जारी रहती है। आप तो रुकना चाहते हैं।",
+      "That's not true.": "यह किसी तथ्य को ग़लत बताना है। उसने तो बस रुकने को कहा है।",
+      "So do I.": "So do I. किसी के बारे में कहे वाक्य का जवाब है, जैसे I like it. आपके भाई ने तो एक सुझाव दिया है।"
+     }
+    },
+    "vi": {
+     "my": "Cuộc cãi nhau với anh trai bạn ngày càng to tiếng. Bạn đồng ý dừng lại.",
+     "wrong": {
+      "I see it differently.": "Câu đó làm cuộc cãi nhau tiếp tục. Bạn thì muốn dừng lại.",
+      "That's not true.": "Câu đó là nói một điều sai sự thật. Anh ấy chỉ đề nghị tạm dừng.",
+      "So do I.": "So do I. dùng đáp câu nói về bản thân người kia, như I like it. Anh bạn chỉ đưa ra đề nghị."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👵 Your grandmother says: Phones are bad for children · You don't agree.",
+   "my": "အဖွားက ဖုန်းတွေက ကလေးတွေအတွက် မကောင်းဘူးလို့ ပြောတယ်။ ကိုယ်က သဘောမတူဘူး။",
+   "phrase": "You're wrong.",
+   "ok": false,
+   "tag": "register",
+   "note": "Very direct: it can sound rude, especially to an older person. Try I see it differently, or I'm not so sure.",
+   "tr": {
+    "es": {
+     "my": "Tu abuela dice: Phones are bad for children. No estás de acuerdo.",
+     "note": "Muy directo: puede sonar grosero, sobre todo con una persona mayor. Prueba I see it differently o I'm not so sure."
+    },
+    "fr": {
+     "my": "Votre grand-mère dit : Phones are bad for children. Vous n'êtes pas d'accord.",
+     "note": "Très direct : cela peut paraître impoli, surtout avec une personne âgée. Essayez I see it differently ou I'm not so sure."
+    },
+    "hi": {
+     "my": "आपकी दादी कहती हैं: Phones are bad for children. आप सहमत नहीं हैं।",
+     "note": "बहुत सीधा: यह रूखा लग सकता है, ख़ासकर किसी बुज़ुर्ग से। कहिए I see it differently या I'm not so sure."
+    },
+    "vi": {
+     "my": "Bà bạn nói: Phones are bad for children. Bạn không đồng ý.",
+     "note": "Quá thẳng: nghe có thể vô lễ, nhất là với người lớn tuổi. Hãy thử I see it differently hoặc I'm not so sure."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧍 In a long queue · A stranger sighs: This queue is so slow! · You agree completely.",
+   "my": "တန်းစီ ရှည်ကြီးထဲမှာ သူစိမ်းတစ်ယောက်က This queue is so slow! လို့ သက်ပြင်းချပြီး ပြောတယ်။ ကိုယ်လည်း လုံးဝ သဘောတူတယ်။",
+   "phrase": "You can say that again!",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "En una fila larga, un desconocido suspira: This queue is so slow! Estás totalmente de acuerdo."
+    },
+    "fr": {
+     "my": "Dans une longue file d'attente, un inconnu soupire : This queue is so slow! Vous êtes entièrement d'accord."
+    },
+    "hi": {
+     "my": "एक लंबी लाइन में एक अजनबी आह भरकर कहता है: This queue is so slow! आप पूरी तरह सहमत हैं।"
+    },
+    "vi": {
+     "my": "Trong một hàng dài, một người lạ thở dài: This queue is so slow! Bạn hoàn toàn đồng ý."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 A colleague says: We need more time for this project · You strongly agree.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က ဒီပရောဂျက်အတွက် အချိန် ပိုလိုတယ်လို့ ပြောတယ်။ ကိုယ်က အပြည့်အဝ သဘောတူတယ်။",
+   "phrase": "I couldn't agree more.",
+   "ok": true,
+   "tag": "literal",
+   "tr": {
+    "es": {
+     "my": "Una compañera dice: We need more time for this project. Estás muy de acuerdo."
+    },
+    "fr": {
+     "my": "Une collègue dit : We need more time for this project. Vous êtes tout à fait d'accord."
+    },
+    "hi": {
+     "my": "एक सहकर्मी कहती है: We need more time for this project. आप पूरी तरह सहमत हैं।"
+    },
+    "vi": {
+     "my": "Một đồng nghiệp nói: We need more time for this project. Bạn rất đồng ý."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "😟 Your friend asks: Are you angry with me? · You aren't angry at all.",
+   "my": "သူငယ်ချင်းက Are you angry with me? လို့ မေးတယ်။ ကိုယ်က လုံးဝ စိတ်မဆိုးဘူး။",
+   "phrase": "Of course not!",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Tu amigo pregunta: Are you angry with me? No te has enojado para nada."
+    },
+    "fr": {
+     "my": "Votre ami demande : Are you angry with me? Vous ne lui en voulez pas du tout."
+    },
+    "hi": {
+     "my": "आपका दोस्त पूछता है: Are you angry with me? आप बिल्कुल नाराज़ नहीं हैं।"
+    },
+    "vi": {
+     "my": "Bạn của bạn hỏi: Are you angry with me? Bạn không giận chút nào."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🍳 A friend says: I can't cook · You can't either.",
+   "my": "သူငယ်ချင်းက I can't cook လို့ ပြောတယ်။ ကိုယ်လည်း ချက်မတတ်ဘူး။",
+   "phrase": "Neither do I.",
+   "ok": false,
+   "tag": "neither",
+   "note": "Copy the helping verb: I can't cook → Neither can I.",
+   "tr": {
+    "es": {
+     "my": "Una amiga dice: I can't cook. Tú tampoco sabes cocinar.",
+     "note": "Copia el verbo auxiliar: I can't cook → Neither can I."
+    },
+    "fr": {
+     "my": "Une amie dit : I can't cook. Vous non plus, vous ne savez pas cuisiner.",
+     "note": "Reprenez l'auxiliaire : I can't cook → Neither can I."
+    },
+    "hi": {
+     "my": "एक सहेली कहती है: I can't cook. आपको भी खाना बनाना नहीं आता।",
+     "note": "सहायक क्रिया दोहराइए: I can't cook → Neither can I."
+    },
+    "vi": {
+     "my": "Một người bạn nói: I can't cook. Bạn cũng không biết nấu ăn.",
+     "note": "Lặp lại trợ động từ: I can't cook → Neither can I."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏢 A meeting · A colleague is getting angry · You want to stop before it gets worse.",
+   "my": "အစည်းအဝေးမှာ လုပ်ဖော်ကိုင်ဖက်က စိတ်ဆိုးလာတယ်။ ပိုဆိုးမလာခင် ရပ်ချင်တယ်။",
+   "phrase": "Let's talk about it later.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "En una reunión, un compañero se está enojando. Quieres parar antes de que empeore."
+    },
+    "fr": {
+     "my": "En réunion, un collègue s'énerve. Vous voulez arrêter avant que ça s'aggrave."
+    },
+    "hi": {
+     "my": "मीटिंग में एक सहकर्मी को ग़ुस्सा आ रहा है। आप बात बिगड़ने से पहले रुकना चाहते हैं।"
+    },
+    "vi": {
+     "my": "Trong cuộc họp, một đồng nghiệp đang nổi nóng. Bạn muốn dừng lại trước khi mọi chuyện tệ hơn."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I don't really agree.",
+   "cue": "🎓 A classmate says homework is useless",
+   "decoys": {
+    "am": [
+     "literal",
+     "Agree is a verb, so there's no am: I don't really agree."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "am": "Agree es un verbo, así que no lleva am: I don't really agree."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "am": "Agree est un verbe : pas de am. I don't really agree."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "am": "Agree क्रिया है, इसलिए am नहीं लगता: I don't really agree."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "am": "Agree là động từ, nên không có am: I don't really agree."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "That's exactly what I think.",
+   "cue": "💭 Your friend says just what you were thinking",
+   "decoys": {
+    "thinks": [
+     "words",
+     "After I, the verb has no -s: I think."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "thinks": "Después de I, el verbo no lleva -s: I think."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "thinks": "Après I, le verbe ne prend pas de -s : I think."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "thinks": "I के बाद क्रिया में -s नहीं लगता: I think."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "thinks": "Sau I, động từ không thêm -s: I think."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "neither": {
+   "my": "After a positive sentence, agree with So: So do I, So can I. After a negative one, use Neither: Neither do I, Neither can I.",
+   "es": "Después de una frase afirmativa, se responde con So: So do I, So can I. Después de una negativa, con Neither: Neither do I, Neither can I.",
+   "fr": "Après une phrase affirmative, on répond avec So : So do I, So can I. Après une phrase négative, avec Neither : Neither do I, Neither can I.",
+   "hi": "सकारात्मक वाक्य के बाद So से सहमति जताइए: So do I, So can I। नकारात्मक वाक्य के बाद Neither: Neither do I, Neither can I।",
+   "vi": "Sau câu khẳng định, đồng ý bằng So: So do I, So can I. Sau câu phủ định, dùng Neither: Neither do I, Neither can I."
+  }
+ }
 }
