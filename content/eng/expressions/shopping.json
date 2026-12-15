@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 19,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -884,5 +885,676 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "I'm just looking, thanks.",
+    "Can I try it on?",
+    "It fits perfectly.",
+    "I'll leave it, thanks.",
+    "Keep the change."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "How much is this?",
+    "Is there a discount?",
+    "Do you take cards?",
+    "Can I have the receipt?",
+    "Here's your change."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Would you like a bag?": "No, thanks. I have one.",
+    "Cash or card?": "Card, please.",
+    "Anything else?": "No, that's all, thanks.",
+    "Where can I find rice?": "At the back, next to the oil.",
+    "Do you have this in blue?": "Sorry, only in black or white."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🛍️ You walk into a shop · The assistant asks: Can I help you? · You don't need help yet.",
+   "my": "ဆိုင်ထဲ ဝင်လာတယ်။ အရောင်းဝန်ထမ်းက Can I help you? လို့ မေးတယ်။ အကူအညီ မလိုသေးဘူး။",
+   "answer": "I'm just looking, thanks.",
+   "wrong": {
+    "No.": [
+     "register",
+     "A bare No sounds cold. Say I'm just looking, thanks."
+    ],
+    "I'll leave it, thanks.": [
+     "moment",
+     "That's for later, when you decide not to buy something."
+    ],
+    "Anything else?": [
+     "role",
+     "The assistant says that at the till."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Entras a una tienda. La vendedora pregunta: Can I help you? Todavía no necesitas ayuda.",
+     "wrong": {
+      "No.": "Un No a secas suena frío. Di I'm just looking, thanks.",
+      "I'll leave it, thanks.": "Eso es para después, cuando decides no comprar algo.",
+      "Anything else?": "Eso lo dice quien atiende, en la caja."
+     }
+    },
+    "fr": {
+     "my": "Vous entrez dans un magasin. La vendeuse demande : Can I help you? Vous n'avez pas encore besoin d'aide.",
+     "wrong": {
+      "No.": "Un simple No est froid. Dites I'm just looking, thanks.",
+      "I'll leave it, thanks.": "C'est pour plus tard, quand vous décidez de ne pas acheter.",
+      "Anything else?": "C'est le vendeur qui le dit, à la caisse."
+     }
+    },
+    "hi": {
+     "my": "आप दुकान में आते हैं। विक्रेता पूछती है: Can I help you? अभी आपको मदद नहीं चाहिए।",
+     "wrong": {
+      "No.": "बस No कहना रूखा लगता है। कहिए I'm just looking, thanks.",
+      "I'll leave it, thanks.": "यह बाद में कहते हैं, जब आप कोई चीज़ न लेने का फ़ैसला करें।",
+      "Anything else?": "यह तो विक्रेता काउंटर पर पूछता है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn bước vào cửa hàng. Cô bán hàng hỏi: Can I help you? Bạn chưa cần giúp.",
+     "wrong": {
+      "No.": "Chỉ nói No thì nghe lạnh lùng. Hãy nói I'm just looking, thanks.",
+      "I'll leave it, thanks.": "Câu đó nói sau, khi bạn quyết định không mua.",
+      "Anything else?": "Đó là câu người bán hỏi ở quầy."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👖 You like these jeans · You want to see if they fit.",
+   "my": "ဒီဂျင်းဘောင်းဘီကို ကြိုက်တယ်။ တော်မတော် သိချင်တယ်။",
+   "answer": "Can I try it on?",
+   "wrong": {
+    "Can I prove it?": [
+     "literal",
+     "Prove means show that something is true. For clothes: try on."
+    ],
+    "It fits perfectly.": [
+     "moment",
+     "You say that after trying it on."
+    ],
+    "Can I have the receipt?": [
+     "moment",
+     "That's for after you pay."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te gusta este pantalón. Quieres ver si te queda.",
+     "wrong": {
+      "Can I prove it?": "Prove es demostrar que algo es cierto. Para la ropa: try on.",
+      "It fits perfectly.": "Eso se dice después de probárselo.",
+      "Can I have the receipt?": "Eso es para después de pagar."
+     }
+    },
+    "fr": {
+     "my": "Ce pantalon vous plaît. Vous voulez voir s'il vous va.",
+     "wrong": {
+      "Can I prove it?": "Prove veut dire démontrer. Pour un vêtement : try on.",
+      "It fits perfectly.": "On le dit après l'essayage.",
+      "Can I have the receipt?": "C'est pour après le paiement."
+     }
+    },
+    "hi": {
+     "my": "आपको यह पैंट पसंद है। आप देखना चाहते हैं कि यह आपको ठीक आती है या नहीं।",
+     "wrong": {
+      "Can I prove it?": "Prove का मतलब है साबित करना। कपड़ों के लिए: try on.",
+      "It fits perfectly.": "यह पहनकर देखने के बाद कहते हैं।",
+      "Can I have the receipt?": "यह पैसे देने के बाद कहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn thích cái quần này. Bạn muốn xem có vừa không.",
+     "wrong": {
+      "Can I prove it?": "Prove là chứng minh. Với quần áo thì dùng try on.",
+      "It fits perfectly.": "Câu đó nói sau khi đã mặc thử.",
+      "Can I have the receipt?": "Câu đó nói sau khi trả tiền."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🥭 At the market · You point to a pile of mangoes.",
+   "my": "ဈေးထဲမှာ သရက်သီးပုံကို လက်ညှိုးထိုးပြီး မေးတယ်။",
+   "answer": "How much are these?",
+   "wrong": {
+    "How much is this?": [
+     "words",
+     "That's for one thing. For several mangoes: How much are these?"
+    ],
+    "How many are these?": [
+     "words",
+     "How many asks for a number of things. For a price: How much."
+    ],
+    "That's five thousand kyats.": [
+     "role",
+     "That's the seller's answer."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En el mercado. Señalas un montón de mangos.",
+     "wrong": {
+      "How much is this?": "Eso es para una sola cosa. Para varios mangos: How much are these?",
+      "How many are these?": "How many pregunta cuántas cosas hay. Para el precio: How much.",
+      "That's five thousand kyats.": "Esa es la respuesta del vendedor."
+     }
+    },
+    "fr": {
+     "my": "Au marché. Vous montrez un tas de mangues.",
+     "wrong": {
+      "How much is this?": "C'est pour une seule chose. Pour plusieurs mangues : How much are these?",
+      "How many are these?": "How many demande un nombre de choses. Pour un prix : How much.",
+      "That's five thousand kyats.": "C'est la réponse du vendeur."
+     }
+    },
+    "hi": {
+     "my": "बाज़ार में आप आमों के ढेर की ओर इशारा करते हैं।",
+     "wrong": {
+      "How much is this?": "यह एक चीज़ के लिए है। कई आमों के लिए: How much are these?",
+      "How many are these?": "How many गिनती पूछता है। दाम के लिए: How much.",
+      "That's five thousand kyats.": "यह तो बेचने वाले का जवाब है।"
+     }
+    },
+    "vi": {
+     "my": "Ở chợ. Bạn chỉ vào đống xoài.",
+     "wrong": {
+      "How much is this?": "Câu đó dùng cho một thứ. Nhiều quả xoài thì nói: How much are these?",
+      "How many are these?": "How many hỏi số lượng. Hỏi giá thì dùng How much.",
+      "That's five thousand kyats.": "Đó là câu trả lời của người bán."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👗 The dress is the right size and the right price · You decide to buy it.",
+   "my": "ဂါဝန်က ဆိုဒ်ရော ဈေးရော အဆင်ပြေတယ်။ ဝယ်ဖို့ ဆုံးဖြတ်လိုက်တယ်။",
+   "answer": "I'll take it.",
+   "wrong": {
+    "I'll leave it, thanks.": [
+     "meaning",
+     "That's the opposite: you won't buy it."
+    ],
+    "I take it.": [
+     "words",
+     "You're deciding now, so use I'll: I'll take it."
+    ],
+    "I'm just looking, thanks.": [
+     "moment",
+     "That's for when you've just come in. You've made up your mind."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El vestido es de tu talla y el precio está bien. Decides comprarlo.",
+     "wrong": {
+      "I'll leave it, thanks.": "Es lo contrario: no lo compras.",
+      "I take it.": "Lo decides en este momento, así que usa I'll: I'll take it.",
+      "I'm just looking, thanks.": "Eso es para cuando acabas de entrar. Tú ya decidiste."
+     }
+    },
+    "fr": {
+     "my": "La robe est à votre taille et à bon prix. Vous décidez de l'acheter.",
+     "wrong": {
+      "I'll leave it, thanks.": "C'est le contraire : vous ne l'achetez pas.",
+      "I take it.": "Vous décidez maintenant : il faut I'll. I'll take it.",
+      "I'm just looking, thanks.": "C'est pour quand on vient d'entrer. Vous avez déjà décidé."
+     }
+    },
+    "hi": {
+     "my": "ड्रेस का साइज़ और दाम दोनों ठीक हैं। आप उसे ख़रीदने का फ़ैसला करते हैं।",
+     "wrong": {
+      "I'll leave it, thanks.": "यह उल्टा है: आप नहीं ख़रीदेंगे।",
+      "I take it.": "आप अभी फ़ैसला कर रहे हैं, इसलिए I'll: I'll take it.",
+      "I'm just looking, thanks.": "यह अभी-अभी आने पर कहते हैं। आपने तो तय कर लिया है।"
+     }
+    },
+    "vi": {
+     "my": "Cái váy vừa cỡ, vừa giá. Bạn quyết định mua.",
+     "wrong": {
+      "I'll leave it, thanks.": "Ngược lại: bạn không mua.",
+      "I take it.": "Bạn quyết định ngay lúc này nên dùng I'll: I'll take it.",
+      "I'm just looking, thanks.": "Câu đó nói lúc mới vào. Bạn đã quyết định rồi mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👟 You're trying on some shoes · They're much too big.",
+   "my": "ဖိနပ် စီးကြည့်နေတယ်။ အရမ်း ကြီးနေတယ်။",
+   "answer": "Do you have a smaller size?",
+   "wrong": {
+    "Do you have a more small size?": [
+     "words",
+     "Short adjectives take -er: smaller, bigger."
+    ],
+    "It fits perfectly.": [
+     "meaning",
+     "That means the size is just right."
+    ],
+    "Do you have this in blue?": [
+     "meaning",
+     "That asks for another colour. The problem is the size."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te pruebas unos zapatos. Te quedan muy grandes.",
+     "wrong": {
+      "Do you have a more small size?": "Los adjetivos cortos llevan -er: smaller, bigger.",
+      "It fits perfectly.": "Eso quiere decir que la talla es perfecta.",
+      "Do you have this in blue?": "Eso pide otro color. El problema es la talla."
+     }
+    },
+    "fr": {
+     "my": "Vous essayez des chaussures. Elles sont beaucoup trop grandes.",
+     "wrong": {
+      "Do you have a more small size?": "Les adjectifs courts prennent -er : smaller, bigger.",
+      "It fits perfectly.": "Cela veut dire que la taille est parfaite.",
+      "Do you have this in blue?": "Cela demande une autre couleur. Le problème, c'est la taille."
+     }
+    },
+    "hi": {
+     "my": "आप जूते पहनकर देख रहे हैं। वे बहुत बड़े हैं।",
+     "wrong": {
+      "Do you have a more small size?": "छोटे विशेषणों में -er लगता है: smaller, bigger.",
+      "It fits perfectly.": "इसका मतलब है कि साइज़ बिल्कुल ठीक है।",
+      "Do you have this in blue?": "यह दूसरा रंग माँगना है। समस्या तो साइज़ की है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đang thử giày. Giày quá rộng.",
+     "wrong": {
+      "Do you have a more small size?": "Tính từ ngắn thêm -er: smaller, bigger.",
+      "It fits perfectly.": "Câu đó nghĩa là vừa như in.",
+      "Do you have this in blue?": "Câu đó hỏi màu khác. Vấn đề là cỡ giày mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "💳 At the till · You have a bank card, but no cash.",
+   "my": "ငွေရှင်းကောင်တာမှာ။ ဘဏ်ကတ် ပါတယ်၊ ငွေသား မပါဘူး။",
+   "answer": "Do you take cards?",
+   "wrong": {
+    "Can I pay in cash?": [
+     "meaning",
+     "Cash means notes and coins. You don't have any."
+    ],
+    "Do you sell cards?": [
+     "meaning",
+     "That asks to buy cards. To pay with one: Do you take cards?"
+    ],
+    "Cash or card?": [
+     "role",
+     "That's the assistant's question."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En la caja. Tienes tarjeta, pero no efectivo.",
+     "wrong": {
+      "Can I pay in cash?": "Cash es dinero en efectivo. Tú no traes.",
+      "Do you sell cards?": "Eso es para comprar tarjetas. Para pagar con una: Do you take cards?",
+      "Cash or card?": "Esa es la pregunta de quien atiende."
+     }
+    },
+    "fr": {
+     "my": "À la caisse. Vous avez une carte bancaire, mais pas d'argent liquide.",
+     "wrong": {
+      "Can I pay in cash?": "Cash veut dire argent liquide. Vous n'en avez pas.",
+      "Do you sell cards?": "C'est pour acheter des cartes. Pour payer avec : Do you take cards?",
+      "Cash or card?": "C'est la question du vendeur."
+     }
+    },
+    "hi": {
+     "my": "काउंटर पर। आपके पास बैंक कार्ड है, पर नक़द नहीं।",
+     "wrong": {
+      "Can I pay in cash?": "Cash का मतलब है नक़द पैसे। वे आपके पास नहीं हैं।",
+      "Do you sell cards?": "यह कार्ड ख़रीदने के लिए है। कार्ड से भुगतान के लिए: Do you take cards?",
+      "Cash or card?": "यह तो विक्रेता का सवाल है।"
+     }
+    },
+    "vi": {
+     "my": "Ở quầy tính tiền. Bạn có thẻ ngân hàng nhưng không có tiền mặt.",
+     "wrong": {
+      "Can I pay in cash?": "Cash là tiền mặt. Bạn không có.",
+      "Do you sell cards?": "Câu đó là hỏi mua thẻ. Muốn trả bằng thẻ: Do you take cards?",
+      "Cash or card?": "Đó là câu hỏi của người bán."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "That's five thousand kyats.",
+   "scene": "🚕 In a taxi · You give the driver six thousand · You don't want any money back.",
+   "my": "တက္ကစီပေါ်မှာ။ ဒရိုင်ဘာကို ခြောက်ထောင် ပေးတယ်။ ပိုက်ဆံ ပြန်မလိုချင်ဘူး။",
+   "answer": "Keep the change.",
+   "wrong": {
+    "Here's your change.": [
+     "role",
+     "The driver says that when he gives money back."
+    ],
+    "I'll leave it, thanks.": [
+     "meaning",
+     "That means you won't buy something. You mean the money."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En un taxi. Le das seis mil al chofer. No quieres que te devuelva nada.",
+     "wrong": {
+      "Here's your change.": "Eso lo dice el chofer al devolver el dinero.",
+      "I'll leave it, thanks.": "Eso quiere decir que no vas a comprar algo. Tú hablas del dinero."
+     }
+    },
+    "fr": {
+     "my": "Dans un taxi. Vous donnez six mille au chauffeur. Vous ne voulez pas la monnaie.",
+     "wrong": {
+      "Here's your change.": "C'est le chauffeur qui le dit en rendant la monnaie.",
+      "I'll leave it, thanks.": "Cela veut dire que vous n'achetez pas. Vous parlez de la monnaie."
+     }
+    },
+    "hi": {
+     "my": "टैक्सी में आप ड्राइवर को छह हज़ार देते हैं। आपको पैसे वापस नहीं चाहिए।",
+     "wrong": {
+      "Here's your change.": "यह तो ड्राइवर पैसे लौटाते हुए कहता है।",
+      "I'll leave it, thanks.": "इसका मतलब है कि आप कुछ नहीं ख़रीदेंगे। आप तो पैसों की बात कर रहे हैं।"
+     }
+    },
+    "vi": {
+     "my": "Trên taxi. Bạn đưa tài xế sáu nghìn. Bạn không cần tiền thối.",
+     "wrong": {
+      "Here's your change.": "Đó là câu tài xế nói khi thối tiền.",
+      "I'll leave it, thanks.": "Câu đó nghĩa là bạn không mua. Bạn đang nói về tiền mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "How much is this?",
+   "scene": "🧵 Now you're the seller · A tourist holds up a scarf.",
+   "my": "အခု ကိုယ်က ဈေးသည်။ ခရီးသွားဧည့်သည်က ပုဝါတစ်ထည်ကို ကိုင်ပြတယ်။",
+   "answer": "That's five thousand kyats.",
+   "wrong": {
+    "Here's your change.": [
+     "moment",
+     "That's for after he pays."
+    ],
+    "Can you give me a better price?": [
+     "role",
+     "The customer says that, to pay less."
+    ],
+    "That's too expensive.": [
+     "role",
+     "That's the customer's reaction to a price."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ahora vendes tú. Un turista te muestra una bufanda.",
+     "wrong": {
+      "Here's your change.": "Eso es para después de que pague.",
+      "Can you give me a better price?": "Eso lo dice el cliente, para pagar menos.",
+      "That's too expensive.": "Esa es la reacción del cliente al precio."
+     }
+    },
+    "fr": {
+     "my": "Cette fois, c'est vous qui vendez. Un touriste vous montre une écharpe.",
+     "wrong": {
+      "Here's your change.": "C'est pour après le paiement.",
+      "Can you give me a better price?": "C'est le client qui le dit, pour payer moins.",
+      "That's too expensive.": "C'est la réaction du client au prix."
+     }
+    },
+    "hi": {
+     "my": "अब बेचने वाले आप हैं। एक पर्यटक स्कार्फ़ उठाकर दिखाता है।",
+     "wrong": {
+      "Here's your change.": "यह उसके पैसे देने के बाद कहते हैं।",
+      "Can you give me a better price?": "यह तो ग्राहक कम दाम देने के लिए कहता है।",
+      "That's too expensive.": "यह दाम सुनकर ग्राहक कहता है।"
+     }
+    },
+    "vi": {
+     "my": "Giờ bạn là người bán. Một khách du lịch giơ cái khăn lên.",
+     "wrong": {
+      "Here's your change.": "Câu đó nói sau khi khách trả tiền.",
+      "Can you give me a better price?": "Đó là câu khách nói để trả ít hơn.",
+      "That's too expensive.": "Đó là phản ứng của khách khi nghe giá."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏬 In a big supermarket in London · You're paying for some milk.",
+   "my": "လန်ဒန်က စူပါမားကက်ကြီးမှာ နို့ဖိုး ရှင်းနေတယ်။",
+   "phrase": "Can you give me a better price?",
+   "ok": false,
+   "tag": "register",
+   "note": "Prices in shops there are fixed. Bargain at a market, not in a supermarket.",
+   "tr": {
+    "es": {
+     "my": "En un supermercado grande de Londres. Pagas una leche.",
+     "note": "Ahí los precios de las tiendas son fijos. Se regatea en el mercado, no en el supermercado."
+    },
+    "fr": {
+     "my": "Dans un grand supermarché à Londres. Vous payez du lait.",
+     "note": "Là-bas, les prix des magasins sont fixes. On marchande au marché, pas au supermarché."
+    },
+    "hi": {
+     "my": "लंदन के एक बड़े सुपरमार्केट में आप दूध के पैसे दे रहे हैं।",
+     "note": "वहाँ दुकानों में दाम तय होते हैं। मोलभाव बाज़ार में कीजिए, सुपरमार्केट में नहीं।"
+    },
+    "vi": {
+     "my": "Trong siêu thị lớn ở London. Bạn đang trả tiền sữa.",
+     "note": "Giá trong cửa hàng ở đó là cố định. Chỉ trả giá ở chợ, không phải trong siêu thị."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👗 Your friend tries on a dress · The colour is lovely on her, but it's much too long.",
+   "my": "သူငယ်ချင်းက ဂါဝန် ဝတ်ကြည့်တယ်။ အရောင်က လိုက်တယ်၊ ဒါပေမဲ့ အရမ်း ရှည်နေတယ်။",
+   "phrase": "It fits perfectly.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Fit is about size, and this one is too long. For the colour, say The colour suits you.",
+   "tr": {
+    "es": {
+     "my": "Tu amiga se prueba un vestido. El color se le ve precioso, pero es demasiado largo.",
+     "note": "Fit habla de la talla, y este es demasiado largo. Para el color, di The colour suits you."
+    },
+    "fr": {
+     "my": "Votre amie essaie une robe. La couleur lui va bien, mais elle est beaucoup trop longue.",
+     "note": "Fit concerne la taille, et celle-ci est trop longue. Pour la couleur, dites The colour suits you."
+    },
+    "hi": {
+     "my": "आपकी सहेली एक ड्रेस पहनकर देखती है। रंग उस पर खिलता है, पर वह बहुत लंबी है।",
+     "note": "Fit साइज़ के बारे में है, और यह बहुत लंबी है। रंग के लिए कहिए The colour suits you."
+    },
+    "vi": {
+     "my": "Bạn của bạn thử một cái váy. Màu rất hợp, nhưng váy dài quá.",
+     "note": "Fit nói về cỡ, mà váy này dài quá. Nói về màu thì dùng The colour suits you."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎁 You're buying a jumper for your dad · Perhaps it won't fit him.",
+   "my": "အဖေ့အတွက် ဆွယ်တာ ဝယ်နေတယ်။ မတော်ဘဲ ဖြစ်နိုင်တယ်။",
+   "phrase": "Can I have the receipt?",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Compras un suéter para tu papá. Quizá no le quede."
+    },
+    "fr": {
+     "my": "Vous achetez un pull pour votre père. Il ne lui ira peut-être pas."
+    },
+    "hi": {
+     "my": "आप पापा के लिए स्वेटर ख़रीद रहे हैं। शायद वह उन्हें ठीक न आए।"
+    },
+    "vi": {
+     "my": "Bạn mua áo len cho bố. Có thể bố mặc không vừa."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🔦 In a small village shop · You can't see any batteries.",
+   "my": "ရွာဆိုင်လေးထဲမှာ ဓာတ်ခဲတွေကို မတွေ့ဘူး။",
+   "phrase": "Do you sell batteries?",
+   "ok": true,
+   "tag": "words",
+   "tr": {
+    "es": {
+     "my": "En una tiendita de pueblo. No ves pilas."
+    },
+    "fr": {
+     "my": "Dans une petite épicerie de village. Vous ne voyez pas de piles."
+    },
+    "hi": {
+     "my": "गाँव की छोटी दुकान में आपको बैटरियाँ नहीं दिखतीं।"
+    },
+    "vi": {
+     "my": "Trong tiệm nhỏ ở làng. Bạn không thấy pin đâu."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Do you have this in blue?",
+   "cue": "👕 You like the shirt, but not the colour",
+   "decoys": {
+    "of": [
+     "words",
+     "Colours and sizes take in: in blue, in a small."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "of": "Con colores y tallas se usa in: in blue, in a small."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "of": "Avec les couleurs et les tailles, on emploie in : in blue, in a small."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "of": "रंग और साइज़ के साथ in आता है: in blue, in a small."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "of": "Màu và cỡ đi với in: in blue, in a small."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Where can I find rice?",
+   "cue": "🛒 In a huge supermarket",
+   "decoys": {
+    "do": [
+     "words",
+     "Can makes the question by itself: Where can I find…?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "do": "Can ya forma la pregunta: Where can I find…?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "do": "Can suffit pour la question : Where can I find…?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "do": "can से ही सवाल बन जाता है: Where can I find…?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "do": "Chỉ cần can là thành câu hỏi: Where can I find…?"
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can I have a bag, please?",
+   "cue": "🍎 You bought a lot of fruit",
+   "decoys": {
+    "me": [
+     "words",
+     "Can I have already means give me, so there's no me."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "me": "Can I have ya quiere decir dame, así que no lleva me."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "me": "Can I have veut déjà dire donnez-moi : pas de me."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "me": "Can I have में मुझे दीजिए का अर्थ पहले से है, इसलिए me नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "me": "Can I have đã có nghĩa là cho tôi, nên không cần me."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "role": {
+   "my": "Who is speaking: the customer or the shop assistant?",
+   "es": "¿Quién habla: el cliente o la persona que atiende?",
+   "fr": "Qui parle : le client ou le vendeur ?",
+   "hi": "कौन बोल रहा है: ग्राहक या दुकानदार?",
+   "vi": "Ai đang nói: khách hàng hay người bán?"
+  },
+  "moment": {
+   "my": "Check the moment: looking, trying on, deciding or paying?",
+   "es": "Revisa el momento: ¿miras, te pruebas algo, decides o pagas?",
+   "fr": "Vérifiez le moment : on regarde, on essaie, on décide ou on paie ?",
+   "hi": "मौक़ा देखिए: देख रहे हैं, पहनकर देख रहे हैं, तय कर रहे हैं या पैसे दे रहे हैं?",
+   "vi": "Xem đúng lúc chưa: đang xem, đang thử, đang quyết định hay đang trả tiền?"
+  }
+ }
 }

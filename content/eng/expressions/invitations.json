@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 14,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -1083,5 +1084,726 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "I'd love to!",
+    "Count me in!",
+    "I'll get back to you.",
+    "Something's come up.",
+    "I'm running a bit late."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Are you free on Saturday?",
+    "Why don't you come over?",
+    "Where shall we meet?",
+    "Does Friday work for you?",
+    "I need to ask my parents."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Does Friday work for you?": "Saturday is better for me.",
+    "Where shall we meet?": "In front of the cinema.",
+    "Are we still on for tonight?": "Yes! See you at seven.",
+    "Shall I pick you up?": "Yes, please. I don't have a car.",
+    "Let's go to the market!": "Good idea. We need some fruit."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎉 You're having a party · You invite your teacher.",
+   "my": "ပါတီ လုပ်မယ်။ ဆရာမကို ဖိတ်ချင်တယ်။",
+   "answer": "Would you like to come to my party?",
+   "wrong": {
+    "Do you like to come to my party?": [
+     "words",
+     "Do you like asks about someone's tastes. To invite: Would you like to…?"
+    ],
+    "Don't be late!": [
+     "register",
+     "To a teacher, that sounds bossy. And you haven't invited her yet."
+    ],
+    "Count me in!": [
+     "meaning",
+     "That says yes to someone else's plan. Here, you're the one inviting."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Vas a hacer una fiesta. Invitas a tu maestra.",
+     "wrong": {
+      "Do you like to come to my party?": "Do you like pregunta por los gustos. Para invitar: Would you like to…?",
+      "Don't be late!": "A una maestra le suena mandón. Y todavía no la has invitado.",
+      "Count me in!": "Eso es decir que sí al plan de otra persona. Aquí, quien invita eres tú."
+     }
+    },
+    "fr": {
+     "my": "Vous faites une fête. Vous invitez votre professeure.",
+     "wrong": {
+      "Do you like to come to my party?": "Do you like interroge sur les goûts. Pour inviter : Would you like to…?",
+      "Don't be late!": "Avec une professeure, cela sonne comme un ordre. Et vous ne l'avez pas encore invitée.",
+      "Count me in!": "C'est dire oui au projet de quelqu'un d'autre. Ici, c'est vous qui invitez."
+     }
+    },
+    "hi": {
+     "my": "आप पार्टी दे रहे हैं। आप अपनी अध्यापिका को बुलाते हैं।",
+     "wrong": {
+      "Do you like to come to my party?": "Do you like पसंद के बारे में पूछता है। बुलाने के लिए: Would you like to…?",
+      "Don't be late!": "अध्यापिका से यह हुक्म जैसा लगता है। और आपने अभी उन्हें बुलाया भी नहीं।",
+      "Count me in!": "यह किसी और की योजना को हाँ कहना है। यहाँ बुला तो आप रहे हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn sắp tổ chức tiệc. Bạn mời cô giáo.",
+     "wrong": {
+      "Do you like to come to my party?": "Do you like là hỏi về sở thích. Muốn mời thì nói: Would you like to…?",
+      "Don't be late!": "Nói với cô giáo nghe như ra lệnh. Mà bạn còn chưa mời cô.",
+      "Count me in!": "Câu đó là nhận lời kế hoạch của người khác. Ở đây bạn là người mời."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚌 Your friend is waiting at the café · You're stuck in traffic and you'll be ten minutes late.",
+   "my": "သူငယ်ချင်းက ကဖေးဆိုင်မှာ စောင့်နေတယ်။ ကိုယ်က ကားပိတ်နေလို့ ဆယ်မိနစ် နောက်ကျမယ်။",
+   "answer": "I'm running a bit late.",
+   "wrong": {
+    "Something's come up.": [
+     "meaning",
+     "That means you can't come at all. You're on your way."
+    ],
+    "Don't be late!": [
+     "meaning",
+     "That tells your friend to be on time. The late one is you!"
+    ],
+    "I had a great time!": [
+     "moment",
+     "That's for the end, or the next day. You haven't arrived yet."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amigo te espera en el café. Hay mucho tráfico y vas a llegar diez minutos tarde.",
+     "wrong": {
+      "Something's come up.": "Eso quiere decir que ya no puedes ir. Pero tú vas en camino.",
+      "Don't be late!": "Eso le pide a tu amigo que sea puntual. ¡El que va tarde eres tú!",
+      "I had a great time!": "Eso es para el final, o para el día siguiente. Todavía no has llegado."
+     }
+    },
+    "fr": {
+     "my": "Votre ami vous attend au café. Vous êtes dans les embouteillages et vous aurez dix minutes de retard.",
+     "wrong": {
+      "Something's come up.": "Cela veut dire que vous ne pouvez plus venir. Or vous êtes en route.",
+      "Don't be late!": "Cela demande à votre ami d'être à l'heure. C'est vous qui êtes en retard !",
+      "I had a great time!": "C'est pour la fin, ou le lendemain. Vous n'êtes pas encore arrivé."
+     }
+    },
+    "hi": {
+     "my": "आपका दोस्त कैफ़े में इंतज़ार कर रहा है। आप ट्रैफ़िक में फँसे हैं और दस मिनट देर से पहुँचेंगे।",
+     "wrong": {
+      "Something's come up.": "इसका मतलब है कि आप आ ही नहीं सकते। पर आप तो रास्ते में हैं।",
+      "Don't be late!": "यह दोस्त को समय पर आने को कहता है। देर तो आपको हो रही है!",
+      "I had a great time!": "यह आख़िर में या अगले दिन कहते हैं। आप तो अभी पहुँचे भी नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn đang đợi ở quán cà phê. Bạn bị kẹt xe và sẽ đến muộn mười phút.",
+     "wrong": {
+      "Something's come up.": "Câu đó nghĩa là bạn không đến được nữa. Nhưng bạn đang trên đường mà.",
+      "Don't be late!": "Câu đó nhắc bạn kia đến đúng giờ. Người đến muộn là bạn mà!",
+      "I had a great time!": "Câu đó nói lúc ra về hoặc hôm sau. Bạn còn chưa đến mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🤒 You're meeting a friend for dinner tonight · Your son has a fever, so you can't go.",
+   "my": "ဒီည သူငယ်ချင်းနဲ့ ညစာစားဖို့ ချိန်းထားတယ်။ သားက ဖျားနေလို့ မသွားနိုင်တော့ဘူး။",
+   "answer": "Sorry, I have to cancel.",
+   "wrong": {
+    "I'm running a bit late.": [
+     "meaning",
+     "That says you're still coming, only later. You can't go tonight."
+    ],
+    "Are we still on for tonight?": [
+     "meaning",
+     "That asks if the plan is the same. You already know you can't go."
+    ],
+    "Count me out of it!": [
+     "register",
+     "Count me out says you don't want to take part. To cancel a dinner, say sorry and give a reason."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Hoy en la noche vas a cenar con una amiga. Tu hijo tiene fiebre y no puedes ir.",
+     "wrong": {
+      "I'm running a bit late.": "Eso dice que sí vas, pero más tarde. Hoy no puedes ir.",
+      "Are we still on for tonight?": "Eso pregunta si el plan sigue en pie. Tú ya sabes que no puedes ir.",
+      "Count me out of it!": "Count me out dice que no quieres participar. Para cancelar una cena, discúlpate y da una razón."
+     }
+    },
+    "fr": {
+     "my": "Ce soir, vous dînez avec une amie. Votre fils a de la fièvre : vous ne pouvez pas y aller.",
+     "wrong": {
+      "I'm running a bit late.": "Cela dit que vous venez, mais plus tard. Ce soir, vous ne pouvez pas.",
+      "Are we still on for tonight?": "Cela demande si le rendez-vous tient toujours. Or vous savez que vous ne pouvez pas y aller.",
+      "Count me out of it!": "Count me out dit que vous ne voulez pas participer. Pour annuler un dîner, excusez-vous et donnez une raison."
+     }
+    },
+    "hi": {
+     "my": "आज रात आपको सहेली के साथ खाना खाने जाना है। आपके बेटे को बुख़ार है, इसलिए आप नहीं जा सकते।",
+     "wrong": {
+      "I'm running a bit late.": "यह कहता है कि आप आ रहे हैं, बस देर से। पर आज आप जा नहीं सकते।",
+      "Are we still on for tonight?": "यह पूछता है कि योजना वैसी ही है या नहीं। आपको तो पता है कि आप नहीं जा सकते।",
+      "Count me out of it!": "Count me out कहता है कि आप शामिल होना ही नहीं चाहते। डिनर रद्द करने के लिए माफ़ी माँगिए और कारण बताइए।"
+     }
+    },
+    "vi": {
+     "my": "Tối nay bạn hẹn ăn tối với một người bạn. Con trai bạn bị sốt nên bạn không đi được.",
+     "wrong": {
+      "I'm running a bit late.": "Câu đó nghĩa là bạn vẫn đến, chỉ muộn hơn. Tối nay bạn không đi được.",
+      "Are we still on for tonight?": "Câu đó hỏi cuộc hẹn còn không. Bạn đã biết mình không đi được rồi.",
+      "Count me out of it!": "Count me out nghĩa là bạn không muốn tham gia. Muốn hủy bữa tối, hãy xin lỗi và nói lý do."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🕕 Dinner tomorrow is at six · You finish work at six, but you want to go.",
+   "my": "မနက်ဖြန် ညစာက ခြောက်နာရီ။ ကိုယ်က ခြောက်နာရီမှ အလုပ်ဆင်းတယ်၊ ဒါပေမဲ့ သွားချင်တယ်။",
+   "answer": "Can we make it a bit later?",
+   "wrong": {
+    "I'm running a bit late.": [
+     "moment",
+     "You say that on the way, when you're already late. Dinner is tomorrow."
+    ],
+    "Sorry, I have to cancel.": [
+     "meaning",
+     "That ends the plan. You still want to go, only later."
+    ],
+    "See you there!": [
+     "meaning",
+     "That agrees to the plan as it is. Six o'clock is too early for you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "La cena de mañana es a las seis. Tú sales del trabajo a las seis, pero quieres ir.",
+     "wrong": {
+      "I'm running a bit late.": "Eso se dice en camino, cuando ya vas tarde. La cena es mañana.",
+      "Sorry, I have to cancel.": "Eso cancela el plan. Tú sí quieres ir, solo que más tarde.",
+      "See you there!": "Eso acepta el plan como está. Las seis es muy temprano para ti."
+     }
+    },
+    "fr": {
+     "my": "Le dîner de demain est à six heures. Vous finissez le travail à six heures, mais vous voulez y aller.",
+     "wrong": {
+      "I'm running a bit late.": "On le dit en route, quand on est déjà en retard. Le dîner est demain.",
+      "Sorry, I have to cancel.": "Cela annule le dîner. Vous voulez y aller, mais plus tard.",
+      "See you there!": "Cela accepte le rendez-vous tel quel. Six heures, c'est trop tôt pour vous."
+     }
+    },
+    "hi": {
+     "my": "कल का डिनर छह बजे है। आपका काम छह बजे ख़त्म होता है, पर आप जाना चाहते हैं।",
+     "wrong": {
+      "I'm running a bit late.": "यह रास्ते में कहते हैं, जब देर हो चुकी हो। डिनर तो कल है।",
+      "Sorry, I have to cancel.": "इससे योजना ही रद्द हो जाती है। आप जाना चाहते हैं, बस थोड़ी देर से।",
+      "See you there!": "यह योजना को वैसे ही मान लेना है। छह बजे आपके लिए बहुत जल्दी है।"
+     }
+    },
+    "vi": {
+     "my": "Bữa tối ngày mai lúc sáu giờ. Sáu giờ bạn mới tan làm, nhưng bạn muốn đi.",
+     "wrong": {
+      "I'm running a bit late.": "Câu đó nói khi đang trên đường và đã muộn. Bữa tối là ngày mai mà.",
+      "Sorry, I have to cancel.": "Câu đó hủy luôn cuộc hẹn. Bạn vẫn muốn đi, chỉ muộn hơn thôi.",
+      "See you there!": "Câu đó là đồng ý giờ hẹn. Sáu giờ thì quá sớm với bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍱 Your group is going to lunch · A new colleague is alone at her desk · You don't want to put pressure on her.",
+   "my": "ကိုယ်တို့အဖွဲ့ နေ့လယ်စာ သွားစားမယ်။ လုပ်ဖော်ကိုင်ဖက် အသစ်က တစ်ယောက်တည်း ထိုင်နေတယ်။ သူ့ကို အားမနာစေချင်ဘူး။",
+   "answer": "You're welcome to join us.",
+   "wrong": {
+    "You have to come with us.": [
+     "register",
+     "Have to leaves no choice. An invitation should let her say no."
+    ],
+    "Thanks for inviting me.": [
+     "meaning",
+     "That's what the guest says. You're the one inviting."
+    ],
+    "I need to ask my parents.": [
+     "meaning",
+     "Children say that before they agree to a plan. Nobody has asked you anything."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu grupo va a comer. Una colega nueva está sola en su escritorio. No quieres presionarla.",
+     "wrong": {
+      "You have to come with us.": "Have to no deja opción. Una invitación debe dejarla decir que no.",
+      "Thanks for inviting me.": "Eso lo dice la persona invitada. Quien invita eres tú.",
+      "I need to ask my parents.": "Eso lo dicen los niños antes de aceptar un plan. Nadie te preguntó nada."
+     }
+    },
+    "fr": {
+     "my": "Votre groupe va déjeuner. Une nouvelle collègue est seule à son bureau. Vous ne voulez pas insister.",
+     "wrong": {
+      "You have to come with us.": "Have to ne laisse pas le choix. Une invitation doit permettre de dire non.",
+      "Thanks for inviting me.": "C'est l'invité qui dit cela. Ici, c'est vous qui invitez.",
+      "I need to ask my parents.": "Les enfants le disent avant d'accepter. Personne ne vous a rien demandé."
+     }
+    },
+    "hi": {
+     "my": "आपका ग्रुप लंच पर जा रहा है। एक नई सहकर्मी अकेली बैठी है। आप उस पर दबाव नहीं डालना चाहते।",
+     "wrong": {
+      "You have to come with us.": "Have to कोई चुनाव नहीं छोड़ता। न्योते में मना करने की जगह होनी चाहिए।",
+      "Thanks for inviting me.": "यह तो मेहमान कहता है। बुला तो आप रहे हैं।",
+      "I need to ask my parents.": "यह बच्चे हाँ कहने से पहले कहते हैं। आपसे तो किसी ने कुछ पूछा नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Nhóm bạn đi ăn trưa. Một đồng nghiệp mới ngồi một mình ở bàn. Bạn không muốn ép cô ấy.",
+     "wrong": {
+      "You have to come with us.": "Have to không cho lựa chọn. Lời mời nên để cô ấy có thể từ chối.",
+      "Thanks for inviting me.": "Đó là lời của người được mời. Bạn là người mời mà.",
+      "I need to ask my parents.": "Trẻ em nói câu đó trước khi nhận lời. Có ai hỏi bạn gì đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📱 The day after a party · You write to the host.",
+   "my": "ပါတီပြီးတဲ့ နောက်တစ်နေ့။ အိမ်ရှင်ဆီ စာပို့တယ်။",
+   "answer": "I had a great time!",
+   "wrong": {
+    "I have a great time!": [
+     "words",
+     "The party is finished, so use had."
+    ],
+    "See you there!": [
+     "moment",
+     "That's for before you meet. The party was yesterday."
+    ],
+    "I'd love to!": [
+     "moment",
+     "That says yes to an invitation. You've already been to the party."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El día después de una fiesta. Le escribes a quien te invitó.",
+     "wrong": {
+      "I have a great time!": "La fiesta ya terminó, así que se usa had.",
+      "See you there!": "Eso es para antes de verse. La fiesta fue ayer.",
+      "I'd love to!": "Eso acepta una invitación. Tú ya fuiste a la fiesta."
+     }
+    },
+    "fr": {
+     "my": "Le lendemain d'une fête. Vous écrivez à votre hôte.",
+     "wrong": {
+      "I have a great time!": "La fête est finie : il faut had.",
+      "See you there!": "C'est pour avant la rencontre. La fête, c'était hier.",
+      "I'd love to!": "C'est pour accepter une invitation. Vous êtes déjà allé à la fête."
+     }
+    },
+    "hi": {
+     "my": "पार्टी के अगले दिन आप मेज़बान को संदेश लिखते हैं।",
+     "wrong": {
+      "I have a great time!": "पार्टी ख़त्म हो चुकी है, इसलिए had लगेगा।",
+      "See you there!": "यह मिलने से पहले कहते हैं। पार्टी तो कल हो चुकी।",
+      "I'd love to!": "यह न्योते को हाँ कहना है। आप तो पार्टी में जा चुके हैं।"
+     }
+    },
+    "vi": {
+     "my": "Hôm sau bữa tiệc. Bạn nhắn tin cho chủ nhà.",
+     "wrong": {
+      "I have a great time!": "Bữa tiệc đã xong nên phải dùng had.",
+      "See you there!": "Câu đó nói trước khi gặp. Bữa tiệc là hôm qua rồi.",
+      "I'd love to!": "Câu đó là nhận lời mời. Bạn đã dự tiệc rồi mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Would you like to come to my party?",
+   "answer": "I'd love to!",
+   "wrong": {
+    "I'd love!": [
+     "words",
+     "Keep the to: I'd love to!"
+    ],
+    "Yes, I like.": [
+     "literal",
+     "Would you like is an invitation, so say yes to it: I'd love to! or Yes, please."
+    ],
+    "I had a great time!": [
+     "moment",
+     "That's for after the party."
+    ]
+   },
+   "tr": {
+    "es": {
+     "wrong": {
+      "I'd love!": "No quites el to: I'd love to!",
+      "Yes, I like.": "Would you like es una invitación; acéptala así: I'd love to! o Yes, please.",
+      "I had a great time!": "Eso es para después de la fiesta."
+     }
+    },
+    "fr": {
+     "wrong": {
+      "I'd love!": "Gardez le to : I'd love to!",
+      "Yes, I like.": "Would you like est une invitation ; on l'accepte avec I'd love to! ou Yes, please.",
+      "I had a great time!": "C'est pour après la fête."
+     }
+    },
+    "hi": {
+     "wrong": {
+      "I'd love!": "to मत छोड़िए: I'd love to!",
+      "Yes, I like.": "Would you like एक न्योता है, उसे ऐसे मानिए: I'd love to! या Yes, please.",
+      "I had a great time!": "यह पार्टी के बाद कहते हैं।"
+     }
+    },
+    "vi": {
+     "wrong": {
+      "I'd love!": "Đừng bỏ to: I'd love to!",
+      "Yes, I like.": "Would you like là lời mời, hãy nhận lời bằng: I'd love to! hoặc Yes, please.",
+      "I had a great time!": "Câu đó nói sau bữa tiệc."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Does Friday work for you?",
+   "scene": "📅 A friend asks · You don't know yet if you're free.",
+   "my": "သူငယ်ချင်းက မေးတယ်။ ကိုယ် အားမအား မသိသေးဘူး။",
+   "answer": "Let me check my calendar.",
+   "wrong": {
+    "Count me in!": [
+     "meaning",
+     "That's a sure yes. You don't know yet if you're free."
+    ],
+    "I work on Friday.": [
+     "literal",
+     "Work for you doesn't mean a job here. She asks if Friday suits you."
+    ],
+    "I'll be there.": [
+     "meaning",
+     "That's a promise to come. Check first that you're free."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga te pregunta. Todavía no sabes si estás libre.",
+     "wrong": {
+      "Count me in!": "Eso es un sí seguro. Todavía no sabes si estás libre.",
+      "I work on Friday.": "Aquí work for you no habla de trabajo. Pregunta si el viernes te queda bien.",
+      "I'll be there.": "Eso es prometer que irás. Primero revisa si estás libre."
+     }
+    },
+    "fr": {
+     "my": "Une amie vous demande. Vous ne savez pas encore si vous êtes libre.",
+     "wrong": {
+      "Count me in!": "C'est un oui certain. Vous ne savez pas encore si vous êtes libre.",
+      "I work on Friday.": "Ici, work for you ne parle pas d'un emploi. Elle demande si vendredi vous convient.",
+      "I'll be there.": "C'est promettre de venir. Vérifiez d'abord que vous êtes libre."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली पूछती है। आपको अभी पता नहीं कि आप ख़ाली हैं या नहीं।",
+     "wrong": {
+      "Count me in!": "यह पक्की हाँ है। आपको अभी पता नहीं कि आप ख़ाली हैं या नहीं।",
+      "I work on Friday.": "यहाँ work for you का मतलब नौकरी नहीं है। वह पूछ रही है कि शुक्रवार ठीक रहेगा या नहीं।",
+      "I'll be there.": "यह आने का वादा है। पहले देख लीजिए कि आप ख़ाली हैं या नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi. Bạn chưa biết mình có rảnh không.",
+     "wrong": {
+      "Count me in!": "Đó là lời nhận chắc chắn. Bạn chưa biết mình có rảnh không.",
+      "I work on Friday.": "Work for you ở đây không nói về công việc. Bạn ấy hỏi thứ Sáu có tiện không.",
+      "I'll be there.": "Đó là lời hứa sẽ đến. Hãy xem mình có rảnh không đã."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Let's meet at the bus stop.",
+   "scene": "📞 On the phone with a friend · The place is fine for you.",
+   "my": "သူငယ်ချင်းနဲ့ ဖုန်းပြောနေတယ်။ အဲဒီနေရာ ကိုယ့်အတွက် အဆင်ပြေတယ်။",
+   "answer": "See you there!",
+   "wrong": {
+    "Shall I pick you up?": [
+     "reply",
+     "That offers to fetch him by car. He has just chosen the bus stop."
+    ],
+    "We should do this again!": [
+     "moment",
+     "That's for the end, after a nice time together."
+    ],
+    "Where shall we meet?": [
+     "reply",
+     "He has just told you where: at the bus stop."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Hablas por teléfono con un amigo. El lugar te queda bien.",
+     "wrong": {
+      "Shall I pick you up?": "Eso ofrece pasar por él. Él acaba de elegir la parada.",
+      "We should do this again!": "Eso es para el final, después de pasarla bien juntos.",
+      "Where shall we meet?": "Ya te lo dijo: en la parada del autobús."
+     }
+    },
+    "fr": {
+     "my": "Au téléphone avec un ami. Le lieu vous convient.",
+     "wrong": {
+      "Shall I pick you up?": "C'est proposer d'aller le chercher. Il vient de choisir l'arrêt de bus.",
+      "We should do this again!": "C'est pour la fin, après un bon moment ensemble.",
+      "Where shall we meet?": "Il vient de vous le dire : à l'arrêt de bus."
+     }
+    },
+    "hi": {
+     "my": "आप दोस्त से फ़ोन पर बात कर रहे हैं। जगह आपको ठीक लगती है।",
+     "wrong": {
+      "Shall I pick you up?": "यह उसे लेने आने की पेशकश है। उसने तो बस स्टॉप चुन लिया है।",
+      "We should do this again!": "यह आख़िर में कहते हैं, साथ में अच्छा समय बिताने के बाद।",
+      "Where shall we meet?": "उसने अभी बताया: बस स्टॉप पर।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đang nói chuyện điện thoại với bạn. Chỗ đó tiện cho bạn.",
+     "wrong": {
+      "Shall I pick you up?": "Câu đó là đề nghị đến đón. Bạn ấy vừa chọn trạm xe buýt rồi.",
+      "We should do this again!": "Câu đó nói lúc chia tay, sau khi đã vui cùng nhau.",
+      "Where shall we meet?": "Bạn ấy vừa nói rồi: ở trạm xe buýt."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 Your manager asks if you can come to a dinner next month · You need a day to answer.",
+   "my": "မန်နေဂျာက လာမယ့်လ ညစာစားပွဲကို လာနိုင်မလား မေးတယ်။ ဖြေဖို့ တစ်ရက် အချိန်လိုတယ်။",
+   "phrase": "I'll get back to you.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Tu gerente pregunta si puedes ir a una cena el mes que viene. Necesitas un día para responder."
+    },
+    "fr": {
+     "my": "Votre responsable demande si vous pouvez venir à un dîner le mois prochain. Il vous faut un jour pour répondre."
+    },
+    "hi": {
+     "my": "आपके मैनेजर पूछते हैं कि क्या आप अगले महीने के डिनर में आ सकते हैं। जवाब के लिए आपको एक दिन चाहिए।"
+    },
+    "vi": {
+     "my": "Quản lý hỏi bạn có dự được bữa tối tháng sau không. Bạn cần một ngày để trả lời."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👔 You've arranged a meeting with a customer for ten o'clock · You end the call.",
+   "my": "ဖောက်သည်နဲ့ ဆယ်နာရီမှာ တွေ့ဖို့ ချိန်းပြီးပြီ။ ဖုန်းချတော့မယ်။",
+   "phrase": "Don't be late!",
+   "ok": false,
+   "tag": "register",
+   "note": "It's friendly with friends, but bossy with a customer. Say See you at ten.",
+   "tr": {
+    "es": {
+     "my": "Quedaste con un cliente a las diez. Vas a terminar la llamada.",
+     "note": "Con amigos es simpático, pero con un cliente suena mandón. Di See you at ten."
+    },
+    "fr": {
+     "my": "Vous avez fixé un rendez-vous à dix heures avec un client. Vous terminez l'appel.",
+     "note": "C'est amical entre amis, mais autoritaire avec un client. Dites See you at ten."
+    },
+    "hi": {
+     "my": "आपने एक ग्राहक से दस बजे की मुलाक़ात तय की है। अब आप फ़ोन रख रहे हैं।",
+     "note": "दोस्तों से चलता है, पर ग्राहक से हुक्म जैसा लगता है। कहिए See you at ten."
+    },
+    "vi": {
+     "my": "Bạn đã hẹn gặp khách hàng lúc mười giờ. Bạn sắp cúp máy.",
+     "note": "Với bạn bè thì thân mật, nhưng với khách hàng nghe như ra lệnh. Hãy nói See you at ten."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🛋️ You're staying at home to rest · Your sister needs some vegetables · You want her to go without you.",
+   "my": "ကိုယ်က အိမ်မှာ နားနေမယ်။ ညီမက ဟင်းသီးဟင်းရွက် လိုနေတယ်။ သူ့ကို တစ်ယောက်တည်း သွားစေချင်တယ်။",
+   "phrase": "Let's go to the market!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Let's means you and me together. If you're staying at home, say Why don't you go to the market?",
+   "tr": {
+    "es": {
+     "my": "Te quedas en casa a descansar. Tu hermana necesita verduras. Quieres que vaya sin ti.",
+     "note": "Let's quiere decir tú y yo juntos. Si te quedas en casa, di Why don't you go to the market?"
+    },
+    "fr": {
+     "my": "Vous restez à la maison pour vous reposer. Votre sœur a besoin de légumes. Vous voulez qu'elle y aille sans vous.",
+     "note": "Let's veut dire vous et moi ensemble. Si vous restez à la maison, dites Why don't you go to the market?"
+    },
+    "hi": {
+     "my": "आप घर पर आराम करेंगे। आपकी बहन को सब्ज़ियाँ चाहिए। आप चाहते हैं कि वह अकेली जाए।",
+     "note": "Let's का मतलब है हम दोनों साथ। अगर आप घर पर रहेंगे, तो कहिए Why don't you go to the market?"
+    },
+    "vi": {
+     "my": "Bạn ở nhà nghỉ ngơi. Em gái bạn cần mua rau. Bạn muốn em đi một mình.",
+     "note": "Let's nghĩa là bạn và tôi cùng làm. Nếu bạn ở nhà, hãy nói Why don't you go to the market?"
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📞 Sunday afternoon · A friend is bored at home · You'd like to see her at your place.",
+   "my": "တနင်္ဂနွေနေ့ နေ့လယ်။ သူငယ်ချင်းက အိမ်မှာ ပျင်းနေတယ်။ ကိုယ့်အိမ်ကို လာစေချင်တယ်။",
+   "phrase": "Why don't you come over?",
+   "ok": true,
+   "tag": "literal",
+   "tr": {
+    "es": {
+     "my": "Domingo por la tarde. Una amiga está aburrida en su casa. Te gustaría verla en la tuya."
+    },
+    "fr": {
+     "my": "Dimanche après-midi. Une amie s'ennuie chez elle. Vous aimeriez la voir chez vous."
+    },
+    "hi": {
+     "my": "रविवार की दोपहर। एक सहेली घर पर बोर हो रही है। आप उसे अपने घर बुलाना चाहते हैं।"
+    },
+    "vi": {
+     "my": "Chiều Chủ nhật. Một người bạn đang chán ở nhà. Bạn muốn bạn ấy sang nhà mình."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "What time is good for you?",
+   "cue": "🕐 Planning lunch with a friend",
+   "decoys": {
+    "hour": [
+     "literal",
+     "English asks What time?, not What hour?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "hour": "En inglés se pregunta What time?, no What hour?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "hour": "On demande What time?, pas What hour?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "hour": "अंग्रेज़ी में What time? पूछते हैं, What hour? नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "hour": "Tiếng Anh hỏi What time?, không hỏi What hour?"
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Are we still on for tonight?",
+   "cue": "📱 Checking that the plan hasn't changed",
+   "decoys": {
+    "yet": [
+     "words",
+     "Still means nothing has changed. Yet is for something that hasn't happened."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "yet": "Still quiere decir que nada cambió. Yet es para algo que todavía no pasa."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "yet": "Still veut dire que rien n'a changé. Yet s'emploie pour ce qui n'est pas encore arrivé."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "yet": "Still का मतलब है कि कुछ बदला नहीं। Yet उसके लिए है जो अभी हुआ नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "yet": "Still nghĩa là chưa có gì thay đổi. Yet dùng cho việc chưa xảy ra."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Thanks for inviting me.",
+   "cue": "👋 Leaving a friend's party",
+   "decoys": {
+    "invite": [
+     "words",
+     "After for, the verb takes -ing: for inviting me."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "invite": "Después de for, el verbo lleva -ing: for inviting me."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "invite": "Après for, le verbe prend -ing : for inviting me."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "invite": "for के बाद क्रिया में -ing लगता है: for inviting me."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "invite": "Sau for, động từ thêm -ing: for inviting me."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: inviting, planning, running late, or after it's over?",
+   "es": "Revisa el momento: ¿invitas, haces el plan, vas tarde o ya terminó?",
+   "fr": "Vérifiez le moment : on invite, on s'organise, on est en retard, ou c'est déjà fini ?",
+   "hi": "मौक़ा देखिए: न्योता दे रहे हैं, योजना बना रहे हैं, देर हो रही है, या सब हो चुका है?",
+   "vi": "Xem đúng lúc chưa: đang mời, đang hẹn, đến muộn, hay đã xong rồi?"
+  }
+ }
 }

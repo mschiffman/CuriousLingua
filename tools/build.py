@@ -38,6 +38,7 @@ TYPE = {"cards": "Flashcards", "reader": "Picture reader", "dialogue": "Dialogue
 ICON_PLAY = '<svg viewBox="0 0 24 24" class="h-5 w-5" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>'
 ICON_LOOP = '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg>'
 ICON_TR = '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="11" height="11" rx="2"/><path d="M6.5 11l2-5 2 5M7.2 9.5h2.6"/><rect x="10" y="10" width="11" height="11" rx="2" fill="currentColor" stroke="none"/><path d="M13 14h5M15.5 13v1c0 2-1 3.500-2.500 4.200M14.200 16c.8 1.200 2 2 3.300 2.200" stroke="#fff" stroke-width="1.300"/></svg>'
+ICON_MORE = '<svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>'
 ICON_IMG = '<svg viewBox="0 0 24 24" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg>'
 
 
@@ -273,10 +274,15 @@ LINES = '''<section x-data="lines" class="mt-6">
 <div x-show="pending" x-cloak class="inline-flex h-10 items-center gap-3 rounded-full bg-white/70 px-4 text-sm text-muted">__PLAY__<span class="tabular-nums">0:00</span><span>audio not recorded yet</span></div>
 <template x-if="!veiled(l)"><div class="mt-2">
 <p class="text-lg leading-relaxed" lang="__LANG__"><span x-text="main(l)"></span>
-<button x-show="hasTr(l)" class="ml-1 inline-flex h-7 w-7 items-center justify-center rounded-md align-middle text-ink/70 hover:bg-white/70 hover:text-accent" :class="trOpen[l.n] && 'bg-white/80 text-accent'" @click="trOpen[l.n] = !trOpen[l.n]" aria-label="Translation" title="Translation">__TR__</button></p>
+<button x-show="hasTr(l)" class="ml-1 inline-flex h-7 w-7 items-center justify-center rounded-md align-middle text-ink/70 hover:bg-white/70 hover:text-accent" :class="trOpen[l.n] && 'bg-white/80 text-accent'" @click="trOpen[l.n] = !trOpen[l.n]" aria-label="Translation" title="Translation">__TR__</button>
+<button x-show="l.more" class="ml-1 inline-flex h-7 w-7 items-center justify-center rounded-md align-middle text-ink/70 hover:bg-white/70 hover:text-accent" :class="moreOpen[l.n] && 'bg-white/80 text-accent'" @click="moreOpen[l.n] = !moreOpen[l.n]" aria-label="More about this expression" title="More about this expression">__MORE__</button></p>
 <p x-show="sub(l)" class="text-base" lang="__SLANG__" x-text="sub(l)"></p>
 <template x-for="k in langs" :key="k"><p x-show="(trLang === k || trOpen[l.n]) && l.tr && l.tr[k]" :lang="k" class="mt-1 text-base text-ink/70" x-text="l.tr ? l.tr[k] : ''"></p></template>
 <p x-show="l.note" class="mt-1 text-sm italic text-ink/60" x-text="l.note"></p>
+<template x-if="l.more && moreOpen[l.n]"><div class="mt-2 space-y-1 rounded-r-xl border-l-4 border-accent/50 bg-accent/5 px-4 py-2 text-sm">
+<template x-for="m in more(l)" :key="m[0]"><div><p class="font-bold" x-text="m[0]"></p>
+<template x-for="(t, ti) in m[1]" :key="ti"><p class="text-ink/70" x-text="t"></p></template></div></template>
+</div></template>
 </div></template>
 <template x-if="veiled(l)"><button class="mt-2 block text-left text-base text-ink/60 underline decoration-dotted" @click="shown[l.n] = true" x-text="role === l.who ? 'Your turn. Tap to see the line.' : 'Tap to show the text'"></button></template>
 </li></template>
@@ -1070,7 +1076,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
         shell = shell.replace("__PICTURES__", f'<a class="btn py-1.5" data-nav href="{r}{pics["url"]}">Explore the pictures &rarr;</a>' if pics else "")
     if L.get("type") == "words" and lib.pending(L):   # no clips yet: do not promise sound
         shell = shell.replace("Tap a word to hear it.", "The audio for this lesson is not recorded yet.")
-    shell = shell.replace("__PLAY__", ICON_PLAY).replace("__LOOP__", ICON_LOOP).replace("__IMG__", ICON_IMG).replace("__LANG__", course["lang"]).replace("__TR__", ICON_TR)
+    shell = shell.replace("__PLAY__", ICON_PLAY).replace("__LOOP__", ICON_LOOP).replace("__IMG__", ICON_IMG).replace("__LANG__", course["lang"]).replace("__TR__", ICON_TR).replace("__MORE__", ICON_MORE)
     chips = f'<span class="chip chip-accent">{lv(L.get("level") or (parent or {}).get("level"))}</span>'
     if code_of(L):
         chips = f'<span class="chip">{e(str(L["code"]).strip().upper())}</span>' + chips

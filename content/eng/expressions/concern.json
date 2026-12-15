@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 22,
+ "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording. The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -30,7 +31,6 @@
   "hi",
   "vi"
  ],
- "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording.",
  "aud_dir": "eng/expressions/concern/",
  "aud_ext": "mp3?v=2611251024",
  "related": [
@@ -859,5 +859,684 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "What happened?",
+    "You look tired.",
+    "Does it hurt?",
+    "That's a relief!",
+    "Poor thing!"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "I'm worried about you.",
+    "Is something bothering you?",
+    "Can I do anything?",
+    "It's nothing.",
+    "Thanks for asking."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "What happened?": "I fell off my bike.",
+    "Does it hurt?": "Only when I walk.",
+    "Can I do anything?": "Could you call my sister?",
+    "You look tired.": "I only slept three hours.",
+    "I was so worried!": "Sorry! My phone was dead."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🩹 Your friend arrives · Her knee is bleeding.",
+   "my": "သူငယ်ချင်း ရောက်လာတယ်။ သူ့ဒူးက သွေးထွက်နေတယ်။",
+   "answer": "What happened?",
+   "wrong": {
+    "What happens?": [
+     "words",
+     "The fall is finished, so use the past: What happened?"
+    ],
+    "It's nothing.": [
+     "role",
+     "She could say that about her knee. From you, it sounds cold."
+    ],
+    "That's a relief!": [
+     "meaning",
+     "That's for good news, when the worry is over."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Llega tu amiga. Le sangra la rodilla.",
+     "wrong": {
+      "What happens?": "La caída ya pasó, así que va en pasado: What happened?",
+      "It's nothing.": "Eso lo podría decir ella de su rodilla. Dicho por ti, suena frío.",
+      "That's a relief!": "Eso es para una buena noticia, cuando la preocupación terminó."
+     }
+    },
+    "fr": {
+     "my": "Votre amie arrive. Son genou saigne.",
+     "wrong": {
+      "What happens?": "La chute est finie : il faut le passé. What happened?",
+      "It's nothing.": "Elle pourrait le dire de son genou. Venant de vous, c'est froid.",
+      "That's a relief!": "C'est pour une bonne nouvelle, quand l'inquiétude est finie."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली आती है। उसके घुटने से ख़ून निकल रहा है।",
+     "wrong": {
+      "What happens?": "गिरना हो चुका है, इसलिए भूतकाल: What happened?",
+      "It's nothing.": "यह वह अपने घुटने के बारे में कह सकती है। आपके मुँह से यह बेरुख़ा लगता है।",
+      "That's a relief!": "यह अच्छी ख़बर पर कहते हैं, जब चिंता ख़त्म हो जाए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn đến. Đầu gối bạn ấy chảy máu.",
+     "wrong": {
+      "What happens?": "Chuyện ngã đã xảy ra rồi nên dùng quá khứ: What happened?",
+      "It's nothing.": "Bạn ấy có thể nói vậy về đầu gối mình. Bạn nói thì nghe lạnh lùng.",
+      "That's a relief!": "Câu đó dành cho tin tốt, khi hết lo."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🕛 Your son comes home three hours late · He's safe.",
+   "my": "သားက သုံးနာရီ နောက်ကျမှ အိမ်ပြန်ရောက်တယ်။ ဘေးကင်းတယ်။",
+   "answer": "I was so worried!",
+   "wrong": {
+    "I'm so worried!": [
+     "moment",
+     "He's home now, so the worry is in the past: I was so worried!"
+    ],
+    "What if he's sick?": [
+     "moment",
+     "That's while you're waiting and imagining the worst."
+    ],
+    "Poor thing!": [
+     "meaning",
+     "That's pity for someone who is suffering. He's only late."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hijo llega a casa tres horas tarde. Está bien.",
+     "wrong": {
+      "I'm so worried!": "Ya está en casa, así que la preocupación quedó en el pasado: I was so worried!",
+      "What if he's sick?": "Eso es mientras esperas e imaginas lo peor.",
+      "Poor thing!": "Eso es compasión por alguien que sufre. Él solo llegó tarde."
+     }
+    },
+    "fr": {
+     "my": "Votre fils rentre avec trois heures de retard. Il est sain et sauf.",
+     "wrong": {
+      "I'm so worried!": "Il est rentré, l'inquiétude est passée : I was so worried!",
+      "What if he's sick?": "C'est pendant l'attente, quand on imagine le pire.",
+      "Poor thing!": "C'est pour plaindre quelqu'un qui souffre. Il est seulement en retard."
+     }
+    },
+    "hi": {
+     "my": "आपका बेटा तीन घंटे देर से घर आता है। वह सही-सलामत है।",
+     "wrong": {
+      "I'm so worried!": "वह घर आ गया है, चिंता बीत चुकी: I was so worried!",
+      "What if he's sick?": "यह इंतज़ार करते हुए कहते हैं, जब बुरे ख़याल आते हैं।",
+      "Poor thing!": "यह दुखी व्यक्ति के लिए सहानुभूति है। वह तो बस देर से आया है।"
+     }
+    },
+    "vi": {
+     "my": "Con trai bạn về nhà muộn ba tiếng. Con vẫn an toàn.",
+     "wrong": {
+      "I'm so worried!": "Con đã về rồi, nỗi lo là chuyện vừa qua: I was so worried!",
+      "What if he's sick?": "Câu đó nói khi còn đang chờ và tưởng tượng chuyện xấu.",
+      "Poor thing!": "Câu đó tỏ lòng thương người đang khổ. Con chỉ về muộn thôi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏥 Your brother phones from the hospital: The doctor says it's nothing.",
+   "my": "အစ်ကိုက ဆေးရုံကနေ ဖုန်းဆက်ပြီး ဆရာဝန်က ဘာမှမဖြစ်ဘူးလို့ ပြောတယ်တဲ့။",
+   "answer": "That's a relief!",
+   "wrong": {
+    "Oh no!": [
+     "meaning",
+     "That's for bad news. This is good news!"
+    ],
+    "That's terrible.": [
+     "meaning",
+     "That's for serious bad news. Your brother is fine."
+    ],
+    "Does it hurt?": [
+     "moment",
+     "That's for a fresh cut or a fall. He already has the doctor's answer."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hermano llama desde el hospital: The doctor says it's nothing.",
+     "wrong": {
+      "Oh no!": "Eso es para una mala noticia. ¡Esta es buena!",
+      "That's terrible.": "Eso es para una noticia grave. Tu hermano está bien.",
+      "Does it hurt?": "Eso es para una herida o una caída reciente. Él ya tiene la respuesta del médico."
+     }
+    },
+    "fr": {
+     "my": "Votre frère appelle de l'hôpital : The doctor says it's nothing.",
+     "wrong": {
+      "Oh no!": "C'est pour une mauvaise nouvelle. Celle-ci est bonne !",
+      "That's terrible.": "C'est pour une nouvelle grave. Votre frère va bien.",
+      "Does it hurt?": "C'est pour une blessure ou une chute récente. Il a déjà la réponse du médecin."
+     }
+    },
+    "hi": {
+     "my": "आपका भाई अस्पताल से फ़ोन करता है: The doctor says it's nothing.",
+     "wrong": {
+      "Oh no!": "यह बुरी ख़बर पर कहते हैं। यह तो अच्छी ख़बर है!",
+      "That's terrible.": "यह गंभीर बुरी ख़बर के लिए है। आपका भाई ठीक है।",
+      "Does it hurt?": "यह ताज़ी चोट पर पूछते हैं। उसे तो डॉक्टर का जवाब मिल चुका है।"
+     }
+    },
+    "vi": {
+     "my": "Anh trai bạn gọi từ bệnh viện: The doctor says it's nothing.",
+     "wrong": {
+      "Oh no!": "Câu đó dành cho tin xấu. Đây là tin tốt mà!",
+      "That's terrible.": "Câu đó dành cho tin xấu nghiêm trọng. Anh bạn khỏe mà.",
+      "Does it hurt?": "Câu đó hỏi khi vừa bị thương hay ngã. Anh ấy đã có kết quả của bác sĩ rồi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚑 An ambulance was outside your neighbour's house · You don't know her well.",
+   "my": "အိမ်နီးချင်းရဲ့ အိမ်ရှေ့မှာ လူနာတင်ကား ရပ်ထားတယ်။ သူ့ကို သိပ်မရင်းနှီးဘူး။",
+   "answer": "Is everything all right?",
+   "wrong": {
+    "What's your problem?": [
+     "register",
+     "That sounds like the start of a fight. Is everything all right? is polite."
+    ],
+    "Poor thing!": [
+     "register",
+     "Too familiar for someone you don't know well. And you don't know yet what happened."
+    ],
+    "I'm fine.": [
+     "role",
+     "That's an answer about you. You want to ask about her."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Había una ambulancia frente a la casa de tu vecina. No la conoces bien.",
+     "wrong": {
+      "What's your problem?": "Suena a que buscas pelea. Is everything all right? es cortés.",
+      "Poor thing!": "Demasiada confianza con alguien que no conoces bien. Y todavía no sabes qué pasó.",
+      "I'm fine.": "Esa es una respuesta sobre ti. Tú quieres preguntar por ella."
+     }
+    },
+    "fr": {
+     "my": "Une ambulance était devant chez votre voisine. Vous ne la connaissez pas bien.",
+     "wrong": {
+      "What's your problem?": "On croirait que vous cherchez la bagarre. Is everything all right? est poli.",
+      "Poor thing!": "Trop familier avec quelqu'un que l'on connaît peu. Et vous ne savez pas encore ce qui s'est passé.",
+      "I'm fine.": "C'est une réponse sur vous. Vous voulez prendre de ses nouvelles."
+     }
+    },
+    "hi": {
+     "my": "पड़ोसन के घर के बाहर एंबुलेंस खड़ी थी। आप उन्हें ठीक से नहीं जानते।",
+     "wrong": {
+      "What's your problem?": "यह झगड़े की शुरुआत जैसा लगता है। Is everything all right? विनम्र है।",
+      "Poor thing!": "कम जान-पहचान वाले से यह ज़्यादा अपनापन है। और आपको पता भी नहीं कि हुआ क्या।",
+      "I'm fine.": "यह आपके बारे में जवाब है। आप तो उनके बारे में पूछना चाहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Có xe cấp cứu trước nhà hàng xóm. Bạn không thân với cô ấy.",
+     "wrong": {
+      "What's your problem?": "Nghe như muốn gây sự. Is everything all right? thì lịch sự.",
+      "Poor thing!": "Quá thân mật với người bạn không quen rõ. Mà bạn cũng chưa biết có chuyện gì.",
+      "I'm fine.": "Đó là câu trả lời về bạn. Bạn muốn hỏi thăm cô ấy mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😶 Your colleague says: I'm fine · But she's pale and very quiet.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က အဆင်ပြေပါတယ်လို့ ပြောတယ်။ ဒါပေမဲ့ မျက်နှာဖြူဖျော့ပြီး တိတ်နေတယ်။",
+   "answer": "Are you sure?",
+   "wrong": {
+    "You're lying!": [
+     "register",
+     "That accuses her. Are you sure? shows you care."
+    ],
+    "That's a relief!": [
+     "meaning",
+     "That says the worry is over. She still doesn't look fine."
+    ],
+    "Thanks for asking.": [
+     "role",
+     "That's her line: you're the one who asked."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu colega dice: I'm fine. Pero está pálida y muy callada.",
+     "wrong": {
+      "You're lying!": "Eso la acusa. Are you sure? muestra que te importa.",
+      "That's a relief!": "Eso dice que ya no hay de qué preocuparse. Ella sigue sin verse bien.",
+      "Thanks for asking.": "Eso le toca a ella: quien preguntó fuiste tú."
+     }
+    },
+    "fr": {
+     "my": "Votre collègue dit : I'm fine. Mais elle est pâle et très silencieuse.",
+     "wrong": {
+      "You're lying!": "Cela l'accuse. Are you sure? montre que vous vous souciez d'elle.",
+      "That's a relief!": "Cela dit que l'inquiétude est finie. Or elle n'a pas l'air d'aller bien.",
+      "Thanks for asking.": "C'est à elle de le dire : c'est vous qui avez demandé."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहकर्मी कहती है: I'm fine. पर वह पीली पड़ी है और बहुत चुप है।",
+     "wrong": {
+      "You're lying!": "यह उस पर इल्ज़ाम है। Are you sure? से परवाह झलकती है।",
+      "That's a relief!": "इसका मतलब है कि चिंता ख़त्म। पर वह तो ठीक नहीं लग रही।",
+      "Thanks for asking.": "यह तो वह कहेगी: पूछा आपने है।"
+     }
+    },
+    "vi": {
+     "my": "Đồng nghiệp của bạn nói: I'm fine. Nhưng cô ấy tái nhợt và rất im lặng.",
+     "wrong": {
+      "You're lying!": "Câu đó như buộc tội. Are you sure? thể hiện bạn quan tâm.",
+      "That's a relief!": "Câu đó nghĩa là hết lo rồi. Nhưng trông cô ấy vẫn không ổn.",
+      "Thanks for asking.": "Đó là câu của cô ấy: người hỏi là bạn mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📱 Your friend keeps looking at his phone and sighing.",
+   "my": "သူငယ်ချင်းက ဖုန်းကို ခဏခဏ ကြည့်ပြီး သက်ပြင်းချနေတယ်။",
+   "answer": "Is something bothering you?",
+   "wrong": {
+    "Is something boring you?": [
+     "words",
+     "Boring means not interesting. Bothering means worrying or upsetting."
+    ],
+    "Does it hurt?": [
+     "meaning",
+     "That's for the body: a cut, a fall, a headache."
+    ],
+    "Don't worry.": [
+     "moment",
+     "You don't know the problem yet. Ask first."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amigo mira el teléfono a cada rato y suspira.",
+     "wrong": {
+      "Is something boring you?": "Boring es aburrido. Bothering es que algo te preocupa o molesta.",
+      "Does it hurt?": "Eso es para el cuerpo: una herida, una caída, un dolor de cabeza.",
+      "Don't worry.": "Todavía no sabes cuál es el problema. Primero pregunta."
+     }
+    },
+    "fr": {
+     "my": "Votre ami n'arrête pas de regarder son téléphone en soupirant.",
+     "wrong": {
+      "Is something boring you?": "Boring veut dire ennuyeux. Bothering, c'est tracasser.",
+      "Does it hurt?": "C'est pour le corps : une coupure, une chute, un mal de tête.",
+      "Don't worry.": "Vous ne connaissez pas encore le problème. Demandez d'abord."
+     }
+    },
+    "hi": {
+     "my": "आपका दोस्त बार-बार फ़ोन देखता है और आह भरता है।",
+     "wrong": {
+      "Is something boring you?": "Boring का मतलब है उबाऊ। Bothering का मतलब है परेशान करना।",
+      "Does it hurt?": "यह शरीर के दर्द के लिए है: चोट, गिरना, सिरदर्द।",
+      "Don't worry.": "आपको अभी परेशानी पता नहीं। पहले पूछिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn cứ nhìn điện thoại rồi thở dài.",
+     "wrong": {
+      "Is something boring you?": "Boring là chán. Bothering là làm phiền lòng, lo lắng.",
+      "Does it hurt?": "Câu đó hỏi về cơ thể: vết cắt, cú ngã, đau đầu.",
+      "Don't worry.": "Bạn chưa biết chuyện gì. Hãy hỏi trước đã."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Are you okay?",
+   "scene": "🪜 You slipped on the stairs · You aren't hurt.",
+   "my": "လှေကားမှာ ချော်သွားတယ်။ ဘာမှ မဖြစ်ဘူး။",
+   "answer": "I'm fine.",
+   "wrong": {
+    "Fine, and you?": [
+     "reply",
+     "This isn't a greeting. The person saw you fall and is worried."
+    ],
+    "You don't look well.": [
+     "role",
+     "That's what the worried person says to you."
+    ],
+    "What's the matter?": [
+     "role",
+     "You're the one who slipped. Answer the question."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te resbalaste en la escalera. No te lastimaste.",
+     "wrong": {
+      "Fine, and you?": "No es un saludo. La persona te vio caer y está preocupada.",
+      "You don't look well.": "Eso te lo diría la persona preocupada.",
+      "What's the matter?": "Quien se resbaló fuiste tú. Responde la pregunta."
+     }
+    },
+    "fr": {
+     "my": "Vous avez glissé dans l'escalier. Vous n'avez rien.",
+     "wrong": {
+      "Fine, and you?": "Ce n'est pas une salutation. La personne vous a vu tomber et s'inquiète.",
+      "You don't look well.": "C'est la personne inquiète qui le dirait.",
+      "What's the matter?": "C'est vous qui avez glissé. Répondez à la question."
+     }
+    },
+    "hi": {
+     "my": "आप सीढ़ियों पर फिसल गए। आपको चोट नहीं लगी।",
+     "wrong": {
+      "Fine, and you?": "यह हालचाल पूछना नहीं है। उस व्यक्ति ने आपको गिरते देखा और उसे चिंता है।",
+      "You don't look well.": "यह तो चिंता करने वाला आपसे कहेगा।",
+      "What's the matter?": "फिसले तो आप हैं। सवाल का जवाब दीजिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn trượt chân ở cầu thang. Bạn không bị đau.",
+     "wrong": {
+      "Fine, and you?": "Đây không phải lời chào. Người ta thấy bạn ngã và lo cho bạn.",
+      "You don't look well.": "Đó là câu người lo lắng nói với bạn.",
+      "What's the matter?": "Người bị trượt là bạn. Hãy trả lời câu hỏi."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I'm worried about you.",
+   "scene": "✈️ Your mother says this before your trip · You want to calm her.",
+   "my": "ခရီးမထွက်ခင် အမေက ပြောတယ်။ အမေ့ကို စိတ်အေးစေချင်တယ်။",
+   "answer": "Don't worry.",
+   "wrong": {
+    "Don't be worry.": [
+     "words",
+     "Worry is a verb: Don't worry. With be, say Don't be worried."
+    ],
+    "Poor thing!": [
+     "reply",
+     "That pities her. She needs to hear that you'll be all right."
+    ],
+    "What happened?": [
+     "reply",
+     "Nothing has happened: she's thinking about your trip."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu mamá te lo dice antes de tu viaje. Quieres tranquilizarla.",
+     "wrong": {
+      "Don't be worry.": "Worry es un verbo: Don't worry. Con be se dice Don't be worried.",
+      "Poor thing!": "Eso es compadecerla. Necesita oír que vas a estar bien.",
+      "What happened?": "No ha pasado nada: ella piensa en tu viaje."
+     }
+    },
+    "fr": {
+     "my": "Votre mère vous le dit avant votre voyage. Vous voulez la rassurer.",
+     "wrong": {
+      "Don't be worry.": "Worry est un verbe : Don't worry. Avec be : Don't be worried.",
+      "Poor thing!": "C'est la plaindre. Elle a besoin d'entendre que tout ira bien.",
+      "What happened?": "Il ne s'est rien passé : elle pense à votre voyage."
+     }
+    },
+    "hi": {
+     "my": "सफ़र से पहले आपकी माँ यह कहती हैं। आप उन्हें तसल्ली देना चाहते हैं।",
+     "wrong": {
+      "Don't be worry.": "Worry क्रिया है: Don't worry. be के साथ: Don't be worried.",
+      "Poor thing!": "यह उन पर तरस खाना है। उन्हें सुनना है कि आप ठीक रहेंगे।",
+      "What happened?": "कुछ हुआ नहीं है: वे आपके सफ़र के बारे में सोच रही हैं।"
+     }
+    },
+    "vi": {
+     "my": "Mẹ nói vậy trước chuyến đi của bạn. Bạn muốn mẹ yên tâm.",
+     "wrong": {
+      "Don't be worry.": "Worry là động từ: Don't worry. Với be thì nói Don't be worried.",
+      "Poor thing!": "Câu đó là thương hại mẹ. Mẹ cần nghe rằng bạn sẽ ổn.",
+      "What happened?": "Có chuyện gì đâu: mẹ đang nghĩ đến chuyến đi của bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🤧 Your boss sneezes and says: I have a terrible cold.",
+   "my": "သူဌေးက နှာချေပြီး အအေးမိနေတယ်လို့ ပြောတယ်။",
+   "phrase": "Poor thing!",
+   "ok": false,
+   "tag": "register",
+   "note": "It's for friends, children and animals. To your boss, say Oh no! I hope you feel better soon.",
+   "tr": {
+    "es": {
+     "my": "Tu jefe estornuda y dice: I have a terrible cold.",
+     "note": "Es para amigos, niños y animales. A tu jefe dile Oh no! I hope you feel better soon."
+    },
+    "fr": {
+     "my": "Votre patron éternue et dit : I have a terrible cold.",
+     "note": "C'est pour les amis, les enfants et les animaux. À votre patron, dites Oh no! I hope you feel better soon."
+    },
+    "hi": {
+     "my": "आपके बॉस छींककर कहते हैं: I have a terrible cold.",
+     "note": "यह दोस्तों, बच्चों और जानवरों के लिए है। बॉस से कहिए Oh no! I hope you feel better soon."
+    },
+    "vi": {
+     "my": "Sếp bạn hắt hơi rồi nói: I have a terrible cold.",
+     "note": "Câu đó dành cho bạn bè, trẻ em và con vật. Với sếp, hãy nói Oh no! I hope you feel better soon."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🚲 A colleague tells you: Someone stole my new bike.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က စက်ဘီးအသစ် အခိုးခံရတယ်လို့ ပြောတယ်။",
+   "phrase": "That's terrible.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Una colega te cuenta: Someone stole my new bike."
+    },
+    "fr": {
+     "my": "Une collègue vous dit : Someone stole my new bike."
+    },
+    "hi": {
+     "my": "एक सहकर्मी बताती है: Someone stole my new bike."
+    },
+    "vi": {
+     "my": "Một đồng nghiệp kể: Someone stole my new bike."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👛 Your friend says: I've found my wallet!",
+   "my": "သူငယ်ချင်းက ပိုက်ဆံအိတ် ပြန်တွေ့ပြီလို့ ပြောတယ်။",
+   "phrase": "Oh no!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Oh no! is for bad news. She found it, so say That's a relief!",
+   "tr": {
+    "es": {
+     "my": "Tu amiga dice: I've found my wallet!",
+     "note": "Oh no! es para malas noticias. Ya la encontró, así que di That's a relief!"
+    },
+    "fr": {
+     "my": "Votre amie dit : I've found my wallet!",
+     "note": "Oh no! est pour les mauvaises nouvelles. Elle l'a retrouvé : dites That's a relief!"
+    },
+    "hi": {
+     "my": "आपकी सहेली कहती है: I've found my wallet!",
+     "note": "Oh no! बुरी ख़बर के लिए है। उसे बटुआ मिल गया, तो कहिए That's a relief!"
+    },
+    "vi": {
+     "my": "Bạn của bạn nói: I've found my wallet!",
+     "note": "Oh no! dành cho tin xấu. Bạn ấy tìm thấy rồi, hãy nói That's a relief!"
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🤒 You visited a friend who is ill · You're saying goodbye.",
+   "my": "နေမကောင်းတဲ့ သူငယ်ချင်းဆီ သွားလည်တယ်။ အခု နှုတ်ဆက်ပြီး ပြန်တော့မယ်။",
+   "phrase": "Take care of yourself.",
+   "ok": true,
+   "tag": "moment",
+   "tr": {
+    "es": {
+     "my": "Visitaste a un amigo enfermo. Te estás despidiendo."
+    },
+    "fr": {
+     "my": "Vous avez rendu visite à un ami malade. Vous lui dites au revoir."
+    },
+    "hi": {
+     "my": "आप एक बीमार दोस्त से मिलने गए थे। अब आप विदा ले रहे हैं।"
+    },
+    "vi": {
+     "my": "Bạn đến thăm một người bạn ốm. Giờ bạn chào ra về."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I'm worried about you.",
+   "cue": "😟 Your friend never rests",
+   "decoys": {
+    "for": [
+     "literal",
+     "English says worried about someone."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "for": "En inglés se dice worried about someone, no for."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "for": "En anglais, on dit worried about someone, pas for."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "for": "अंग्रेज़ी में worried about someone कहते हैं, for नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "for": "Tiếng Anh nói worried about someone, không dùng for."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "What if he's sick?",
+   "cue": "📵 Your friend isn't answering his phone",
+   "decoys": {
+    "will": [
+     "words",
+     "After What if, use the present: What if he's sick?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "will": "Después de What if va el presente: What if he's sick?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "will": "Après What if, il faut le présent : What if he's sick?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "will": "What if के बाद वर्तमान काल आता है: What if he's sick?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "will": "Sau What if dùng thì hiện tại: What if he's sick?"
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "You don't look well.",
+   "cue": "🤢 Your classmate is very pale",
+   "decoys": {
+    "aren't": [
+     "words",
+     "Look is a normal verb here, so it takes don't."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "aren't": "Aquí look es un verbo normal, así que lleva don't."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "aren't": "Ici, look est un verbe ordinaire : il prend don't."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "aren't": "यहाँ look एक आम क्रिया है, इसलिए don't आता है।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "aren't": "Ở đây look là động từ thường nên dùng don't."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: is the problem happening now, still unknown, or already over?",
+   "es": "Revisa el momento: ¿el problema está pasando, todavía no se sabe o ya terminó?",
+   "fr": "Vérifiez le moment : le problème est-il en cours, encore inconnu ou déjà fini ?",
+   "hi": "मौक़ा देखिए: परेशानी अभी चल रही है, अभी पता नहीं, या ख़त्म हो चुकी है?",
+   "vi": "Xem đúng lúc chưa: chuyện đang xảy ra, chưa rõ, hay đã qua rồi?"
+  },
+  "role": {
+   "my": "Who is speaking: the person who worries, or the person with the problem?",
+   "es": "¿Quién habla: la persona que se preocupa o la que tiene el problema?",
+   "fr": "Qui parle : la personne qui s'inquiète ou celle qui a le problème ?",
+   "hi": "कौन बोल रहा है: चिंता करने वाला या परेशानी वाला?",
+   "vi": "Ai đang nói: người lo lắng hay người gặp chuyện?"
+  }
+ }
 }

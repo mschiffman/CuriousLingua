@@ -19,6 +19,7 @@
  "level": "b1",
  "level_provisional": true,
  "order": 21,
+ "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording. The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -30,7 +31,6 @@
   "hi",
   "vi"
  ],
- "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording.",
  "aud_dir": "eng/expressions/i_mean/",
  "aud_ext": "mp3?v=2611241433",
  "categories": [
@@ -768,5 +768,675 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Or rather…",
+    "In other words…",
+    "Sort of.",
+    "Mind you…",
+    "Does that make sense?"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Sorry, I meant Tuesday.",
+    "Let me put it another way.",
+    "How can I put it…",
+    "That said…",
+    "You know what I mean?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Does that make sense?": "Not really. Can you explain it again?",
+    "Meaning?": "Meaning I'm leaving my job.",
+    "Sorry, I meant Tuesday.": "Ah, good! I'm busy on Monday.",
+    "I don't know how to say this.": "Just tell me. I won't be angry.",
+    "You know what I mean?": "Yes, I feel the same about him."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📅 You told a friend: See you on Monday · A moment later you remember: it's Tuesday.",
+   "my": "သူငယ်ချင်းကို တနင်္လာနေ့ တွေ့မယ်လို့ ပြောလိုက်တယ်။ ခဏနေတော့ အင်္ဂါနေ့မှန်း သတိရတယ်။",
+   "answer": "Sorry, I meant Tuesday.",
+   "wrong": {
+    "Sorry, I was meaning Tuesday.": [
+     "words",
+     "Mean isn't used in the -ing form here. The past is meant."
+    ],
+    "Meaning?": [
+     "job",
+     "That asks the other person to explain. The mistake is yours."
+    ],
+    "That said…": [
+     "job",
+     "That adds a point on the other side. You need to correct a word."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Le dijiste a una amiga: See you on Monday. Un momento después te acuerdas: es el martes.",
+     "wrong": {
+      "Sorry, I was meaning Tuesday.": "Aquí mean no se usa con -ing. El pasado es meant.",
+      "Meaning?": "Eso le pide a la otra persona que explique. El error es tuyo.",
+      "That said…": "Eso agrega un punto en sentido contrario. Tú necesitas corregir una palabra."
+     }
+    },
+    "fr": {
+     "my": "Vous avez dit à une amie : See you on Monday. Un instant après, vous vous rappelez : c'est mardi.",
+     "wrong": {
+      "Sorry, I was meaning Tuesday.": "Ici, mean ne s'emploie pas avec -ing. Le passé est meant.",
+      "Meaning?": "Cela demande à l'autre de s'expliquer. L'erreur vient de vous.",
+      "That said…": "Cela ajoute un argument contraire. Vous devez corriger un mot."
+     }
+    },
+    "hi": {
+     "my": "आपने सहेली से कहा: See you on Monday. थोड़ी देर बाद याद आता है: मंगलवार को मिलना है।",
+     "wrong": {
+      "Sorry, I was meaning Tuesday.": "यहाँ mean के साथ -ing नहीं आता। भूतकाल meant है।",
+      "Meaning?": "यह सामने वाले से समझाने को कहता है। ग़लती तो आपकी है।",
+      "That said…": "यह दूसरा पहलू जोड़ता है। आपको तो एक शब्द सुधारना है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn nói với bạn mình: See you on Monday. Một lát sau bạn nhớ ra là thứ Ba.",
+     "wrong": {
+      "Sorry, I was meaning Tuesday.": "Ở đây mean không dùng dạng -ing. Quá khứ là meant.",
+      "Meaning?": "Câu đó yêu cầu người kia giải thích. Người nói nhầm là bạn.",
+      "That said…": "Cụm đó thêm một ý ngược lại. Bạn cần sửa một từ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🕕 You're speaking: The film starts at six… · Quick! It's seven.",
+   "my": "ရုပ်ရှင်က ခြောက်နာရီ စတယ်လို့ ပြောမိတယ်။ တကယ်က ခုနစ်နာရီ။ ချက်ချင်း ပြင်ပြောမယ်။",
+   "answer": "I mean…",
+   "wrong": {
+    "I am meaning…": [
+     "words",
+     "It's always I mean, never I am meaning."
+    ],
+    "In other words…": [
+     "job",
+     "That says the same thing again. Seven isn't the same as six!"
+    ],
+    "Sort of.": [
+     "job",
+     "That says something is only roughly right. The time was wrong."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Estás hablando: The film starts at six… ¡Rápido! Es a las siete.",
+     "wrong": {
+      "I am meaning…": "Siempre es I mean, nunca I am meaning.",
+      "In other words…": "Eso repite lo mismo con otras palabras. ¡Las siete no son las seis!",
+      "Sort of.": "Eso dice que algo es más o menos cierto. La hora estaba mal."
+     }
+    },
+    "fr": {
+     "my": "Vous parlez : The film starts at six… Vite ! C'est à sept heures.",
+     "wrong": {
+      "I am meaning…": "On dit toujours I mean, jamais I am meaning.",
+      "In other words…": "Cela redit la même chose autrement. Sept heures, ce n'est pas six heures !",
+      "Sort of.": "Cela dit que c'est à peu près juste. L'heure était fausse."
+     }
+    },
+    "hi": {
+     "my": "आप बोल रहे हैं: The film starts at six… जल्दी सुधारिए! वह सात बजे है।",
+     "wrong": {
+      "I am meaning…": "हमेशा I mean, कभी I am meaning नहीं।",
+      "In other words…": "यह वही बात दूसरे शब्दों में कहता है। सात और छह एक नहीं हैं!",
+      "Sort of.": "यह कहता है कि बात लगभग सही है। समय तो ग़लत था।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đang nói: The film starts at six… Sửa nhanh! Là bảy giờ.",
+     "wrong": {
+      "I am meaning…": "Luôn là I mean, không bao giờ là I am meaning.",
+      "In other words…": "Cụm đó nói lại cùng một ý. Bảy giờ đâu phải sáu giờ!",
+      "Sort of.": "Câu đó nghĩa là gần đúng. Giờ bạn nói là sai mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🗺️ You've explained the way to a visitor · You want to check, politely, that it's clear.",
+   "my": "ဧည့်သည်ကို လမ်းပြောပြပြီးပြီ။ ရှင်းမရှင်း ယဉ်ယဉ်ကျေးကျေး မေးချင်တယ်။",
+   "answer": "Does that make sense?",
+   "wrong": {
+    "Do you understand?": [
+     "register",
+     "It can sound like a strict teacher. Does that make sense? is kinder."
+    ],
+    "Meaning?": [
+     "job",
+     "That asks her to explain. You did the explaining."
+    ],
+    "Well, not exactly.": [
+     "job",
+     "That takes back part of what you said. Your directions were right."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Le explicaste el camino a una visitante. Quieres comprobar, con cortesía, que quedó claro.",
+     "wrong": {
+      "Do you understand?": "Puede sonar a maestro estricto. Does that make sense? es más amable.",
+      "Meaning?": "Eso le pide a ella que explique. Quien explicó fuiste tú.",
+      "Well, not exactly.": "Eso retira parte de lo que dijiste. Tus indicaciones estaban bien."
+     }
+    },
+    "fr": {
+     "my": "Vous avez expliqué le chemin à une visiteuse. Vous voulez vérifier poliment que c'est clair.",
+     "wrong": {
+      "Do you understand?": "On croirait un professeur sévère. Does that make sense? est plus aimable.",
+      "Meaning?": "Cela lui demande de s'expliquer. C'est vous qui avez expliqué.",
+      "Well, not exactly.": "Cela corrige en partie ce que vous avez dit. Vos indications étaient bonnes."
+     }
+    },
+    "hi": {
+     "my": "आपने एक मेहमान को रास्ता समझाया है। आप विनम्रता से जाँचना चाहते हैं कि बात साफ़ है।",
+     "wrong": {
+      "Do you understand?": "यह सख़्त अध्यापक जैसा लग सकता है। Does that make sense? ज़्यादा नरम है।",
+      "Meaning?": "यह उससे समझाने को कहता है। समझाया तो आपने है।",
+      "Well, not exactly.": "यह अपनी कही बात का कुछ हिस्सा वापस लेना है। आपका बताया रास्ता तो सही था।"
+     }
+    },
+    "vi": {
+     "my": "Bạn vừa chỉ đường cho khách. Bạn muốn hỏi lịch sự xem đã rõ chưa.",
+     "wrong": {
+      "Do you understand?": "Nghe như thầy giáo nghiêm khắc. Does that make sense? nhẹ nhàng hơn.",
+      "Meaning?": "Câu đó bảo cô ấy giải thích. Người giải thích là bạn mà.",
+      "Well, not exactly.": "Câu đó rút lại một phần điều đã nói. Bạn chỉ đường đúng rồi mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😕 You explained your plan, but your friend looks confused · You try again with other words.",
+   "my": "အစီအစဉ်ကို ရှင်းပြပေမဲ့ သူငယ်ချင်းက နားမလည်ဘူး။ တခြားစကားလုံးတွေနဲ့ ထပ်ရှင်းပြမယ်။",
+   "answer": "Let me put it another way.",
+   "wrong": {
+    "Let me say you another way.": [
+     "words",
+     "You say something, but you tell someone. The set phrase is put it another way."
+    ],
+    "Mind you…": [
+     "job",
+     "That adds a but to what you said. It doesn't explain it again."
+    ],
+    "You know what I mean?": [
+     "job",
+     "You can see he doesn't. He needs a new explanation."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Explicaste tu plan, pero tu amigo se ve confundido. Lo intentas con otras palabras.",
+     "wrong": {
+      "Let me say you another way.": "Se dice say something, pero tell someone. La frase hecha es put it another way.",
+      "Mind you…": "Eso agrega un pero a lo que dijiste. No lo explica otra vez.",
+      "You know what I mean?": "Ya se ve que no. Necesita otra explicación."
+     }
+    },
+    "fr": {
+     "my": "Vous avez expliqué votre projet, mais votre ami a l'air perdu. Vous recommencez avec d'autres mots.",
+     "wrong": {
+      "Let me say you another way.": "On dit say something, mais tell someone. L'expression figée est put it another way.",
+      "Mind you…": "Cela ajoute un mais à ce que vous avez dit, sans le réexpliquer.",
+      "You know what I mean?": "On voit bien que non. Il lui faut une autre explication."
+     }
+    },
+    "hi": {
+     "my": "आपने अपनी योजना समझाई, पर दोस्त उलझन में है। आप दूसरे शब्दों में फिर कोशिश करते हैं।",
+     "wrong": {
+      "Let me say you another way.": "say something, पर tell someone. तय वाक्यांश है put it another way.",
+      "Mind you…": "यह आपकी बात में एक लेकिन जोड़ता है, उसे दोबारा नहीं समझाता।",
+      "You know what I mean?": "साफ़ दिख रहा है कि वह नहीं समझा। उसे नए ढंग से समझाना होगा।"
+     }
+    },
+    "vi": {
+     "my": "Bạn giải thích kế hoạch nhưng bạn kia vẫn chưa hiểu. Bạn thử lại bằng cách nói khác.",
+     "wrong": {
+      "Let me say you another way.": "Nói say something, nhưng tell someone. Cụm cố định là put it another way.",
+      "Mind you…": "Cụm đó thêm một ý nhưng mà, chứ không giải thích lại.",
+      "You know what I mean?": "Rõ ràng là bạn ấy chưa hiểu. Bạn ấy cần một cách giải thích khác."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📷 You broke your friend's camera · You have to tell him now.",
+   "my": "သူငယ်ချင်းရဲ့ ကင်မရာကို ဖျက်ဆီးမိတယ်။ အခု သူ့ကို ပြောပြရတော့မယ်။",
+   "answer": "I don't know how to say this.",
+   "wrong": {
+    "Let's say…": [
+     "job",
+     "That softens an opinion. He needs the facts about his camera."
+    ],
+    "Does that make sense?": [
+     "moment",
+     "That's for after an explanation. You haven't said anything yet."
+    ],
+    "I don't know how to speak this.": [
+     "words",
+     "You speak a language, but you say something."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Rompiste la cámara de tu amigo. Ahora tienes que decírselo.",
+     "wrong": {
+      "Let's say…": "Eso suaviza una opinión. Él necesita saber qué pasó con su cámara.",
+      "Does that make sense?": "Eso es para después de explicar. Todavía no has dicho nada.",
+      "I don't know how to speak this.": "Se habla un idioma con speak, pero algo se dice con say."
+     }
+    },
+    "fr": {
+     "my": "Vous avez cassé l'appareil photo de votre ami. Il faut le lui dire maintenant.",
+     "wrong": {
+      "Let's say…": "Cela adoucit une opinion. Il doit savoir ce qui est arrivé à son appareil.",
+      "Does that make sense?": "C'est pour après une explication. Vous n'avez encore rien dit.",
+      "I don't know how to speak this.": "On speak une langue, mais on say quelque chose."
+     }
+    },
+    "hi": {
+     "my": "आपसे दोस्त का कैमरा टूट गया। अब आपको उसे बताना है।",
+     "wrong": {
+      "Let's say…": "यह किसी राय को नरम करता है। उसे तो कैमरे की सच्चाई जाननी है।",
+      "Does that make sense?": "यह समझाने के बाद पूछते हैं। आपने तो अभी कुछ कहा ही नहीं।",
+      "I don't know how to speak this.": "भाषा के लिए speak, पर कोई बात कहने के लिए say."
+     }
+    },
+    "vi": {
+     "my": "Bạn làm hỏng máy ảnh của bạn mình. Giờ bạn phải nói cho bạn ấy biết.",
+     "wrong": {
+      "Let's say…": "Cụm đó làm nhẹ một ý kiến. Bạn ấy cần biết chuyện gì xảy ra với máy ảnh.",
+      "Does that make sense?": "Câu đó hỏi sau khi giải thích. Bạn còn chưa nói gì.",
+      "I don't know how to speak this.": "Speak dùng cho ngôn ngữ, còn nói điều gì thì dùng say."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🤨 A friend says only: I've made a decision · You want to know more.",
+   "my": "သူငယ်ချင်းက ဆုံးဖြတ်ပြီးပြီလို့ပဲ ပြောတယ်။ ကိုယ်က ပိုသိချင်တယ်။",
+   "answer": "Meaning?",
+   "wrong": {
+    "What is mean?": [
+     "words",
+     "Say Meaning? or What do you mean?"
+    ],
+    "That is…": [
+     "job",
+     "You use that to explain your own words, not to ask about hers."
+    ],
+    "Sort of.": [
+     "reply",
+     "That's a careful yes. She didn't ask you anything."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga solo dice: I've made a decision. Quieres saber más.",
+     "wrong": {
+      "What is mean?": "Di Meaning? o What do you mean?",
+      "That is…": "Eso sirve para explicar tus propias palabras, no para preguntar por las de ella.",
+      "Sort of.": "Eso es un sí a medias. Ella no te preguntó nada."
+     }
+    },
+    "fr": {
+     "my": "Une amie dit seulement : I've made a decision. Vous voulez en savoir plus.",
+     "wrong": {
+      "What is mean?": "Dites Meaning? ou What do you mean?",
+      "That is…": "Cela sert à préciser vos propres mots, pas à l'interroger sur les siens.",
+      "Sort of.": "C'est un oui prudent. Elle ne vous a rien demandé."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली बस इतना कहती है: I've made a decision. आप और जानना चाहते हैं।",
+     "wrong": {
+      "What is mean?": "कहिए Meaning? या What do you mean?",
+      "That is…": "यह अपनी बात समझाने के लिए है, उसकी बात पूछने के लिए नहीं।",
+      "Sort of.": "यह आधी-अधूरी हाँ है। उसने तो कुछ पूछा ही नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn chỉ nói: I've made a decision. Bạn muốn biết thêm.",
+     "wrong": {
+      "What is mean?": "Hãy nói Meaning? hoặc What do you mean?",
+      "That is…": "Cụm đó để giải thích lời của mình, không phải để hỏi lời của bạn ấy.",
+      "Sort of.": "Đó là lời đồng ý dè dặt. Bạn ấy có hỏi gì đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👔 A friend asks: Is he your boss? · He's your team leader, so it's only roughly true.",
+   "my": "သူငယ်ချင်းက သူက မင်းသူဌေးလားလို့ မေးတယ်။ တကယ်က အဖွဲ့ခေါင်းဆောင်၊ ဒါကြောင့် နီးစပ်ရုံပဲ မှန်တယ်။",
+   "answer": "Sort of.",
+   "wrong": {
+    "That said…": [
+     "job",
+     "That balances something you've just said. You haven't answered yet."
+    ],
+    "It's a sort.": [
+     "words",
+     "The phrase is Sort of. or Kind of."
+    ],
+    "You know…": [
+     "job",
+     "That fills a pause. Your friend still has no answer."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo pregunta: Is he your boss? Es tu líder de equipo, así que es cierto solo a medias.",
+     "wrong": {
+      "That said…": "Eso matiza algo que acabas de decir. Todavía no has respondido.",
+      "It's a sort.": "La frase es Sort of. o Kind of.",
+      "You know…": "Eso llena una pausa. Tu amigo sigue sin respuesta."
+     }
+    },
+    "fr": {
+     "my": "Un ami demande : Is he your boss? C'est votre chef d'équipe, donc c'est à peu près vrai.",
+     "wrong": {
+      "That said…": "Cela nuance ce qu'on vient de dire. Vous n'avez pas encore répondu.",
+      "It's a sort.": "L'expression est Sort of. ou Kind of.",
+      "You know…": "Cela remplit un silence. Votre ami n'a toujours pas de réponse."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त पूछता है: Is he your boss? वह आपका टीम लीडर है, यानी बात लगभग सही है।",
+     "wrong": {
+      "That said…": "यह अभी कही बात का दूसरा पहलू बताता है। आपने तो अभी जवाब ही नहीं दिया।",
+      "It's a sort.": "वाक्यांश है Sort of. या Kind of.",
+      "You know…": "यह बस ख़ामोशी भरता है। दोस्त को जवाब अब भी नहीं मिला।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi: Is he your boss? Anh ấy là trưởng nhóm, nên chỉ gần đúng thôi.",
+     "wrong": {
+      "That said…": "Cụm đó cân bằng điều vừa nói. Bạn còn chưa trả lời mà.",
+      "It's a sort.": "Cụm đúng là Sort of. hoặc Kind of.",
+      "You know…": "Cụm đó chỉ lấp chỗ ngập ngừng. Bạn kia vẫn chưa có câu trả lời."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📱 A friend asks: Is this app free? · Only the first month is.",
+   "my": "သူငယ်ချင်းက ဒီအက်ပ် အခမဲ့လားလို့ မေးတယ်။ ပထမလပဲ အခမဲ့။",
+   "answer": "Well, not exactly.",
+   "wrong": {
+    "Well, exactly not.": [
+     "words",
+     "Not comes first: not exactly."
+    ],
+    "In other words…": [
+     "job",
+     "That repeats an idea more simply. Answer her question first."
+    ],
+    "Meaning?": [
+     "reply",
+     "Her question is clear. She's waiting for your answer."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga pregunta: Is this app free? Solo el primer mes.",
+     "wrong": {
+      "Well, exactly not.": "Not va primero: not exactly.",
+      "In other words…": "Eso repite una idea de forma más simple. Primero responde su pregunta.",
+      "Meaning?": "Su pregunta es clara. Espera tu respuesta."
+     }
+    },
+    "fr": {
+     "my": "Une amie demande : Is this app free? Seulement le premier mois.",
+     "wrong": {
+      "Well, exactly not.": "Not vient d'abord : not exactly.",
+      "In other words…": "Cela redit une idée plus simplement. Répondez d'abord à sa question.",
+      "Meaning?": "Sa question est claire. Elle attend votre réponse."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली पूछती है: Is this app free? सिर्फ़ पहला महीना मुफ़्त है।",
+     "wrong": {
+      "Well, exactly not.": "not पहले आता है: not exactly.",
+      "In other words…": "यह किसी बात को सरल करके दोहराता है। पहले उसके सवाल का जवाब दीजिए।",
+      "Meaning?": "उसका सवाल साफ़ है। उसे आपके जवाब का इंतज़ार है।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn hỏi: Is this app free? Chỉ tháng đầu thôi.",
+     "wrong": {
+      "Well, exactly not.": "Not đứng trước: not exactly.",
+      "In other words…": "Cụm đó nhắc lại một ý cho dễ hiểu. Hãy trả lời câu hỏi đã.",
+      "Meaning?": "Câu hỏi rõ rồi. Bạn ấy đang chờ bạn trả lời."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📝 You're writing an essay in an English exam.",
+   "my": "အင်္ဂလိပ်စာ စာမေးပွဲမှာ စာစီစာကုံး ရေးနေတယ်။",
+   "phrase": "Like…",
+   "ok": false,
+   "tag": "register",
+   "note": "This filler is only for informal speech. In writing, use for example or about.",
+   "tr": {
+    "es": {
+     "my": "Escribes una redacción en un examen de inglés.",
+     "note": "Esta muletilla es solo para hablar de manera informal. Al escribir, usa for example o about."
+    },
+    "fr": {
+     "my": "Vous écrivez une rédaction à un examen d'anglais.",
+     "note": "Ce mot de remplissage est réservé à l'oral familier. À l'écrit, employez for example ou about."
+    },
+    "hi": {
+     "my": "आप अंग्रेज़ी की परीक्षा में निबंध लिख रहे हैं।",
+     "note": "यह भराव-शब्द सिर्फ़ अनौपचारिक बोलचाल के लिए है। लिखने में for example या about लिखिए।"
+    },
+    "vi": {
+     "my": "Bạn đang viết bài luận trong kỳ thi tiếng Anh.",
+     "note": "Từ đệm này chỉ dùng khi nói thân mật. Khi viết, hãy dùng for example hoặc about."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏠 You want to say where you live at the moment · You begin:",
+   "my": "လောလောဆယ် ဘယ်မှာ နေလဲ ပြောချင်တယ်။ ဒီလို စပြောတယ်။",
+   "phrase": "Actually…",
+   "ok": false,
+   "tag": "literal",
+   "note": "Actually means in fact, not now. For now, say Currently or At the moment.",
+   "tr": {
+    "es": {
+     "my": "Quieres decir dónde vives en este momento. Empiezas así:",
+     "note": "Actually quiere decir en realidad, no actualmente. Para actualmente, di Currently o At the moment."
+    },
+    "fr": {
+     "my": "Vous voulez dire où vous habitez en ce moment. Vous commencez :",
+     "note": "Actually veut dire en fait, pas actuellement. Pour actuellement, dites Currently ou At the moment."
+    },
+    "hi": {
+     "my": "आप बताना चाहते हैं कि आजकल कहाँ रहते हैं। आप शुरू करते हैं:",
+     "note": "Actually का मतलब है असल में, अभी नहीं। अभी के लिए कहिए Currently या At the moment."
+    },
+    "vi": {
+     "my": "Bạn muốn nói hiện nay mình sống ở đâu. Bạn mở đầu:",
+     "note": "Actually nghĩa là thật ra, không phải hiện nay. Muốn nói hiện nay, dùng Currently hoặc At the moment."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "⏰ You said a colleague is often late · Now you add that he works very hard.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က ခဏခဏ နောက်ကျတယ်လို့ ပြောပြီးပြီ။ အခု သူ အလုပ်ကြိုးစားတယ်လို့ ထပ်ပြောမယ်။",
+   "phrase": "That said…",
+   "ok": true,
+   "tag": "job",
+   "tr": {
+    "es": {
+     "my": "Dijiste que un colega llega tarde muchas veces. Ahora agregas que trabaja muchísimo."
+    },
+    "fr": {
+     "my": "Vous avez dit qu'un collègue est souvent en retard. Vous ajoutez qu'il travaille beaucoup."
+    },
+    "hi": {
+     "my": "आपने कहा कि एक सहकर्मी अक्सर देर से आता है। अब आप जोड़ते हैं कि वह बहुत मेहनती है।"
+    },
+    "vi": {
+     "my": "Bạn nói một đồng nghiệp hay đến muộn. Giờ bạn nói thêm là anh ấy rất chăm chỉ."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎤 A friend sings badly and asks what you think · You look for kind words.",
+   "my": "သူငယ်ချင်းက သီချင်းဆိုတာ မကောင်းဘူး။ ဘယ်လိုထင်လဲလို့ မေးတယ်။ နူးညံ့တဲ့ စကားလုံး ရှာနေတယ်။",
+   "phrase": "How can I put it…",
+   "ok": true,
+   "tag": "job",
+   "tr": {
+    "es": {
+     "my": "Una amiga canta mal y te pregunta qué piensas. Buscas palabras amables."
+    },
+    "fr": {
+     "my": "Une amie chante mal et vous demande votre avis. Vous cherchez des mots gentils."
+    },
+    "hi": {
+     "my": "एक सहेली बुरा गाती है और आपकी राय पूछती है। आप नरम शब्द ढूँढते हैं।"
+    },
+    "vi": {
+     "my": "Một người bạn hát dở và hỏi ý kiến bạn. Bạn tìm lời nhẹ nhàng."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "What I mean is…",
+   "cue": "🗣️ Someone misunderstood you · You make your point clearly",
+   "decoys": {
+    "meaning": [
+     "words",
+     "After I, use the verb: I mean."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "meaning": "Después de I va el verbo: I mean."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "meaning": "Après I, il faut le verbe : I mean."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "meaning": "I के बाद क्रिया आती है: I mean."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "meaning": "Sau I là động từ: I mean."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "You know what I mean?",
+   "cue": "😏 You don't want to say it out loud",
+   "decoys": {
+    "means": [
+     "words",
+     "I mean, you mean, he means: no s after I."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "means": "I mean, you mean, he means: sin s después de I."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "means": "I mean, you mean, he means : pas de s après I."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "means": "I mean, you mean, he means: I के बाद s नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "means": "I mean, you mean, he means: sau I không có s."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Does that make sense?",
+   "cue": "👩‍🏫 After a long explanation",
+   "decoys": {
+    "have": [
+     "literal",
+     "In English, an idea makes sense. It doesn't have sense."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "have": "En inglés una idea makes sense; no se dice have sense."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "have": "En anglais, une idée makes sense ; on ne dit pas have sense."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "have": "अंग्रेज़ी में कोई बात makes sense करती है, have sense नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "have": "Trong tiếng Anh, một ý makes sense, không nói have sense."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "job": {
+   "my": "Ask what the phrase does: correct, explain again, soften, balance, or check that the listener follows?",
+   "es": "Pregúntate para qué sirve la frase: ¿corregir, explicar otra vez, suavizar, matizar o comprobar que te siguen?",
+   "fr": "Demandez-vous à quoi sert l'expression : corriger, réexpliquer, adoucir, nuancer ou vérifier qu'on vous suit ?",
+   "hi": "सोचिए कि वाक्यांश क्या काम करता है: सुधारना, फिर से समझाना, नरम करना, दूसरा पहलू बताना, या जाँचना कि सामने वाला समझ रहा है?",
+   "vi": "Hãy hỏi cụm từ dùng để làm gì: sửa lại, giải thích lại, nói giảm, nêu mặt khác, hay kiểm tra người nghe có hiểu không?"
+  }
+ }
 }

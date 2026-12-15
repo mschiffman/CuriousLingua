@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 21,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -855,5 +856,732 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Who's calling, please?",
+    "Hold on, please.",
+    "You're breaking up.",
+    "Sorry, wrong number.",
+    "I'll text you."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Can I take a message?",
+    "He's not here right now.",
+    "You're on mute.",
+    "My battery is low.",
+    "Is this a good time?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Can I speak to Aung, please?": "Yes, one moment. Aung! Phone!",
+    "Who's calling, please?": "It's Min, from the bank.",
+    "Is this a good time?": "Sorry, I'm driving. Can you call later?",
+    "Did you get my message?": "Yes, I read it this morning.",
+    "Can you see me?": "No, your camera is off."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📞 Your name is May · You call your grandmother · She answers: Hello?",
+   "my": "ကိုယ့်နာမည်က မေ။ အဖွားဆီ ဖုန်းဆက်တယ်။ အဖွားက Hello? လို့ ထူးတယ်။",
+   "answer": "Hi, it's May.",
+   "wrong": {
+    "Hi, I'm May.": [
+     "literal",
+     "That's for meeting someone for the first time. On the phone: it's May."
+    ],
+    "Who's calling, please?": [
+     "role",
+     "The person who answers asks that. You're the caller."
+    ],
+    "Here is May.": [
+     "literal",
+     "English doesn't say Here is on the phone. Say It's May. or This is May."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te llamas May. Llamas a tu abuela. Ella contesta: Hello?",
+     "wrong": {
+      "Hi, I'm May.": "Eso es para presentarte por primera vez. Por teléfono: it's May.",
+      "Who's calling, please?": "Eso lo pregunta quien contesta. Tú eres quien llama.",
+      "Here is May.": "Por teléfono no se dice Here is. Di It's May. o This is May."
+     }
+    },
+    "fr": {
+     "my": "Vous vous appelez May. Vous téléphonez à votre grand-mère. Elle répond : Hello?",
+     "wrong": {
+      "Hi, I'm May.": "C'est pour se présenter la première fois. Au téléphone : it's May.",
+      "Who's calling, please?": "C'est la personne qui répond qui le demande. Vous, vous appelez.",
+      "Here is May.": "Au téléphone, on ne dit pas Here is. Dites It's May. ou This is May."
+     }
+    },
+    "hi": {
+     "my": "आपका नाम May है। आप दादी को फ़ोन करती हैं। वे कहती हैं: Hello?",
+     "wrong": {
+      "Hi, I'm May.": "यह पहली बार मिलने पर कहते हैं। फ़ोन पर: it's May.",
+      "Who's calling, please?": "यह फ़ोन उठाने वाला पूछता है। फ़ोन तो आपने किया है।",
+      "Here is May.": "फ़ोन पर Here is नहीं कहते। कहिए It's May. या This is May."
+     }
+    },
+    "vi": {
+     "my": "Bạn tên là May. Bạn gọi cho bà. Bà nghe máy: Hello?",
+     "wrong": {
+      "Hi, I'm May.": "Câu đó dùng khi gặp lần đầu. Trên điện thoại thì nói: it's May.",
+      "Who's calling, please?": "Người nghe máy mới hỏi câu đó. Bạn là người gọi.",
+      "Here is May.": "Trên điện thoại không nói Here is. Hãy nói It's May. hoặc This is May."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏢 A customer asks for your manager · She's in a meeting · You offer to help.",
+   "my": "ဖောက်သည်က မန်နေဂျာနဲ့ ပြောချင်တယ်။ မန်နေဂျာက အစည်းအဝေး တက်နေတယ်။ ကိုယ်က ကူညီပေးချင်တယ်။",
+   "answer": "Can I take a message?",
+   "wrong": {
+    "Can I leave a message?": [
+     "role",
+     "The caller leaves a message. You take it."
+    ],
+    "Sorry, wrong number.": [
+     "meaning",
+     "The number is right. Your manager is only busy."
+    ],
+    "Who is this?": [
+     "register",
+     "Too direct for a customer. To ask for a name: Who's calling, please?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un cliente pregunta por tu gerente. Ella está en una junta. Ofreces ayudar.",
+     "wrong": {
+      "Can I leave a message?": "Quien llama deja el mensaje (leave). Tú lo tomas (take).",
+      "Sorry, wrong number.": "El número es correcto. Tu gerente solo está ocupada.",
+      "Who is this?": "Muy directo para un cliente. Para pedir el nombre: Who's calling, please?"
+     }
+    },
+    "fr": {
+     "my": "Un client demande votre responsable. Elle est en réunion. Vous proposez votre aide.",
+     "wrong": {
+      "Can I leave a message?": "La personne qui appelle laisse un message (leave). Vous le prenez (take).",
+      "Sorry, wrong number.": "Le numéro est bon. Votre responsable est seulement occupée.",
+      "Who is this?": "Trop direct avec un client. Pour demander le nom : Who's calling, please?"
+     }
+    },
+    "hi": {
+     "my": "एक ग्राहक आपकी मैनेजर को पूछता है। वे मीटिंग में हैं। आप मदद की पेशकश करते हैं।",
+     "wrong": {
+      "Can I leave a message?": "फ़ोन करने वाला संदेश छोड़ता है (leave)। आप उसे लेते हैं (take)।",
+      "Sorry, wrong number.": "नंबर सही है। मैनेजर बस व्यस्त हैं।",
+      "Who is this?": "ग्राहक से यह बहुत सीधा है। नाम पूछने के लिए: Who's calling, please?"
+     }
+    },
+    "vi": {
+     "my": "Khách hàng muốn gặp quản lý của bạn. Cô ấy đang họp. Bạn ngỏ ý giúp.",
+     "wrong": {
+      "Can I leave a message?": "Người gọi để lại lời nhắn (leave). Bạn là người ghi lại (take).",
+      "Sorry, wrong number.": "Số đúng mà. Quản lý của bạn chỉ đang bận.",
+      "Who is this?": "Quá cộc với khách hàng. Muốn hỏi tên: Who's calling, please?"
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍕 Someone asks: Is this the pizza shop? · It's your home phone.",
+   "my": "တစ်ယောက်က ပီဇာဆိုင်လားလို့ မေးတယ်။ ဒါက ကိုယ့်အိမ်ဖုန်း။",
+   "answer": "Sorry, wrong number.",
+   "wrong": {
+    "You're wrong!": [
+     "register",
+     "That sounds angry. Blame the number, not the person: Sorry, wrong number."
+    ],
+    "He's not here right now.": [
+     "meaning",
+     "That says the person is out. The caller wanted a shop, not a person."
+    ],
+    "Hold on, please.": [
+     "meaning",
+     "That asks the caller to wait. There's no pizza at your house!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Alguien pregunta: Is this the pizza shop? Es el teléfono de tu casa.",
+     "wrong": {
+      "You're wrong!": "Eso suena enojado. El error es del número, no de la persona: Sorry, wrong number.",
+      "He's not here right now.": "Eso dice que la persona salió. Quien llama buscaba una tienda.",
+      "Hold on, please.": "Eso le pide que espere. ¡En tu casa no hay pizza!"
+     }
+    },
+    "fr": {
+     "my": "Quelqu'un demande : Is this the pizza shop? C'est votre téléphone, à la maison.",
+     "wrong": {
+      "You're wrong!": "Cela sonne fâché. C'est le numéro qui est faux, pas la personne : Sorry, wrong number.",
+      "He's not here right now.": "Cela dit que la personne est absente. On cherchait une pizzeria.",
+      "Hold on, please.": "Cela lui demande d'attendre. Il n'y a pas de pizza chez vous !"
+     }
+    },
+    "hi": {
+     "my": "कोई पूछता है: Is this the pizza shop? यह तो आपके घर का फ़ोन है।",
+     "wrong": {
+      "You're wrong!": "यह ग़ुस्से वाला लगता है। ग़लती नंबर की है, व्यक्ति की नहीं: Sorry, wrong number.",
+      "He's not here right now.": "इसका मतलब है कि व्यक्ति बाहर है। फ़ोन करने वाले को तो दुकान चाहिए थी।",
+      "Hold on, please.": "यह उसे रुकने को कहता है। आपके घर में तो पिज़्ज़ा नहीं है!"
+     }
+    },
+    "vi": {
+     "my": "Có người hỏi: Is this the pizza shop? Đây là điện thoại nhà bạn.",
+     "wrong": {
+      "You're wrong!": "Câu đó nghe bực bội. Sai là sai số, không phải trách người: Sorry, wrong number.",
+      "He's not here right now.": "Câu đó nghĩa là người ấy đi vắng. Người gọi cần tìm tiệm pizza mà.",
+      "Hold on, please.": "Câu đó bảo người ta chờ. Nhà bạn đâu có bán pizza!"
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "💻 On a video call · Your colleague's lips are moving, but there's no sound.",
+   "my": "ဗီဒီယိုကော ပြောနေတယ်။ လုပ်ဖော်ကိုင်ဖက်ရဲ့ ပါးစပ် လှုပ်နေပေမဲ့ အသံ မကြားရဘူး။",
+   "answer": "You're on mute.",
+   "wrong": {
+    "You're mute.": [
+     "words",
+     "That says she can't speak at all, and it's offensive. Keep the on: You're on mute."
+    ],
+    "You're breaking up.": [
+     "meaning",
+     "That's when the voice cuts in and out. Here you hear nothing."
+    ],
+    "Can you see me?": [
+     "meaning",
+     "That's about the picture. The problem is the sound."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una videollamada. Tu colega mueve los labios, pero no se oye nada.",
+     "wrong": {
+      "You're mute.": "Eso dice que ella no puede hablar, y es ofensivo. No quites on: You're on mute.",
+      "You're breaking up.": "Eso es cuando la voz se corta. Aquí no se oye nada.",
+      "Can you see me?": "Eso es sobre la imagen. El problema es el sonido."
+     }
+    },
+    "fr": {
+     "my": "En appel vidéo. Les lèvres de votre collègue bougent, mais il n'y a pas de son.",
+     "wrong": {
+      "You're mute.": "Cela dit qu'elle est muette, et c'est blessant. Gardez on : You're on mute.",
+      "You're breaking up.": "C'est quand la voix est hachée. Ici, vous n'entendez rien.",
+      "Can you see me?": "Cela concerne l'image. Le problème, c'est le son."
+     }
+    },
+    "hi": {
+     "my": "वीडियो कॉल पर आपकी सहकर्मी के होंठ हिल रहे हैं, पर आवाज़ नहीं आ रही।",
+     "wrong": {
+      "You're mute.": "इसका मतलब है कि वह बोल ही नहीं सकती, और यह अपमानजनक है। on ज़रूरी है: You're on mute.",
+      "You're breaking up.": "यह तब कहते हैं जब आवाज़ कट-कटकर आए। यहाँ तो कुछ सुनाई नहीं देता।",
+      "Can you see me?": "यह तस्वीर के बारे में है। समस्या तो आवाज़ की है।"
+     }
+    },
+    "vi": {
+     "my": "Đang gọi video. Môi đồng nghiệp mấp máy mà không có tiếng.",
+     "wrong": {
+      "You're mute.": "Câu đó nghĩa là cô ấy bị câm, nghe xúc phạm. Phải có on: You're on mute.",
+      "You're breaking up.": "Câu đó dùng khi tiếng bị ngắt quãng. Ở đây không nghe thấy gì cả.",
+      "Can you see me?": "Câu đó nói về hình. Vấn đề là âm thanh."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚆 Your friend is calling from a train · Every second word disappears.",
+   "my": "သူငယ်ချင်းက ရထားပေါ်ကနေ ဖုန်းဆက်တယ်။ စကားလုံးတွေ ပြတ်ပြတ်နေတယ်။",
+   "answer": "You're breaking up.",
+   "wrong": {
+    "We're breaking up.": [
+     "meaning",
+     "With we, it means the end of a love story! The bad signal is You're breaking up."
+    ],
+    "My battery is low.": [
+     "meaning",
+     "That's about your phone's power. The problem is the signal."
+    ],
+    "You're on mute.": [
+     "meaning",
+     "On mute, you would hear nothing at all. You hear some words."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amiga te llama desde un tren. Se pierde una palabra de cada dos.",
+     "wrong": {
+      "We're breaking up.": "Con we quiere decir que una pareja termina. La mala señal es You're breaking up.",
+      "My battery is low.": "Eso es sobre la pila de tu teléfono. El problema es la señal.",
+      "You're on mute.": "En mute no se oye nada. Tú oyes algunas palabras."
+     }
+    },
+    "fr": {
+     "my": "Votre amie vous appelle d'un train. Un mot sur deux disparaît.",
+     "wrong": {
+      "We're breaking up.": "Avec we, cela annonce une rupture amoureuse ! Pour le réseau : You're breaking up.",
+      "My battery is low.": "Cela concerne la batterie. Le problème, c'est le réseau.",
+      "You're on mute.": "Micro coupé, on n'entend rien du tout. Vous entendez quelques mots."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली ट्रेन से फ़ोन कर रही है। हर दूसरा शब्द ग़ायब हो जाता है।",
+     "wrong": {
+      "We're breaking up.": "we के साथ इसका मतलब है रिश्ता टूटना! ख़राब सिग्नल के लिए: You're breaking up.",
+      "My battery is low.": "यह बैटरी के बारे में है। समस्या सिग्नल की है।",
+      "You're on mute.": "म्यूट पर कुछ भी सुनाई नहीं देता। आपको कुछ शब्द तो सुनाई दे रहे हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn gọi từ trên tàu. Cứ hai chữ lại mất một chữ.",
+     "wrong": {
+      "We're breaking up.": "Với we thì nghĩa là hai người chia tay! Sóng yếu thì nói You're breaking up.",
+      "My battery is low.": "Câu đó nói về pin. Vấn đề là sóng.",
+      "You're on mute.": "Tắt tiếng thì không nghe gì cả. Bạn vẫn nghe được vài chữ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌙 Your friend is leaving your house late at night · You want to know she's safe.",
+   "my": "သူငယ်ချင်းက ညနက်မှ ကိုယ့်အိမ်က ပြန်မယ်။ ဘေးကင်းကင်း ရောက်မရောက် သိချင်တယ်။",
+   "answer": "Call me when you get home.",
+   "wrong": {
+    "Call me when you will get home.": [
+     "words",
+     "After when, there's no will: when you get home."
+    ],
+    "Can I call you back?": [
+     "meaning",
+     "That's for when you can't talk now. Nobody is on the phone."
+    ],
+    "I'll send you the address.": [
+     "meaning",
+     "She's going to her own home. She knows the address!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu amiga se va de tu casa muy noche. Quieres saber que llegó bien.",
+     "wrong": {
+      "Call me when you will get home.": "Después de when no va will: when you get home.",
+      "Can I call you back?": "Eso es para cuando no puedes hablar ahora. Nadie está al teléfono.",
+      "I'll send you the address.": "Va a su propia casa. ¡Ya sabe la dirección!"
+     }
+    },
+    "fr": {
+     "my": "Votre amie quitte votre maison tard le soir. Vous voulez savoir si elle est bien rentrée.",
+     "wrong": {
+      "Call me when you will get home.": "Après when, pas de will : when you get home.",
+      "Can I call you back?": "C'est pour quand vous ne pouvez pas parler. Personne n'est au téléphone.",
+      "I'll send you the address.": "Elle rentre chez elle. Elle connaît l'adresse !"
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली देर रात आपके घर से जा रही है। आप जानना चाहते हैं कि वह ठीक से पहुँच गई।",
+     "wrong": {
+      "Call me when you will get home.": "when के बाद will नहीं आता: when you get home.",
+      "Can I call you back?": "यह तब कहते हैं जब आप अभी बात न कर सकें। यहाँ तो कोई फ़ोन पर नहीं है।",
+      "I'll send you the address.": "वह अपने घर जा रही है। पता तो उसे मालूम है!"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn rời nhà bạn lúc khuya. Bạn muốn biết bạn ấy về an toàn.",
+     "wrong": {
+      "Call me when you will get home.": "Sau when không dùng will: when you get home.",
+      "Can I call you back?": "Câu đó dùng khi bạn chưa nói chuyện được. Có ai đang gọi đâu.",
+      "I'll send you the address.": "Bạn ấy về nhà mình. Bạn ấy biết địa chỉ mà!"
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Can I speak to Aung, please?",
+   "scene": "🏠 Aung is your brother · He's in the kitchen.",
+   "my": "အောင်က ကိုယ့်အစ်ကို။ သူ မီးဖိုချောင်ထဲမှာ ရှိတယ်။",
+   "answer": "I'll get him for you.",
+   "wrong": {
+    "He's not here right now.": [
+     "meaning",
+     "But he is: he's in the kitchen. Go and get him."
+    ],
+    "I'll catch him for you.": [
+     "literal",
+     "Catch is for a ball or a thief! To go and find someone: get him."
+    ],
+    "Sorry, wrong number.": [
+     "meaning",
+     "The number is right: Aung lives here."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Aung es tu hermano. Está en la cocina.",
+     "wrong": {
+      "He's not here right now.": "Sí está: está en la cocina. Ve por él.",
+      "I'll catch him for you.": "Catch es para una pelota o un ladrón. Para ir por alguien: get him.",
+      "Sorry, wrong number.": "El número es correcto: Aung vive aquí."
+     }
+    },
+    "fr": {
+     "my": "Aung est votre frère. Il est dans la cuisine.",
+     "wrong": {
+      "He's not here right now.": "Mais si, il est dans la cuisine. Allez le chercher.",
+      "I'll catch him for you.": "Catch, c'est attraper une balle ou un voleur ! Aller chercher quelqu'un : get him.",
+      "Sorry, wrong number.": "Le numéro est bon : Aung habite ici."
+     }
+    },
+    "hi": {
+     "my": "Aung आपका भाई है। वह रसोई में है।",
+     "wrong": {
+      "He's not here right now.": "वह तो है, रसोई में। जाकर बुला लाइए।",
+      "I'll catch him for you.": "Catch गेंद या चोर पकड़ने के लिए है! किसी को बुलाने के लिए: get him.",
+      "Sorry, wrong number.": "नंबर सही है: Aung यहीं रहता है।"
+     }
+    },
+    "vi": {
+     "my": "Aung là anh trai bạn. Anh ấy đang ở trong bếp.",
+     "wrong": {
+      "He's not here right now.": "Có mà: anh ấy trong bếp. Hãy đi gọi anh ấy.",
+      "I'll catch him for you.": "Catch là bắt bóng hay bắt trộm! Đi gọi ai đó thì nói get him.",
+      "Sorry, wrong number.": "Số đúng mà: Aung sống ở đây."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Is this a good time?",
+   "scene": "🍳 A friend calls · You're cooking and you can't talk.",
+   "my": "သူငယ်ချင်းက ဖုန်းဆက်တယ်။ ကိုယ်က ဟင်းချက်နေလို့ စကားမပြောနိုင်ဘူး။",
+   "answer": "Can I call you back?",
+   "wrong": {
+    "It's six o'clock.": [
+     "literal",
+     "Your friend isn't asking for the hour, but whether you can talk now."
+    ],
+    "Who's calling, please?": [
+     "reply",
+     "It's your friend, and he asked if you're free."
+    ],
+    "Can you see me?": [
+     "meaning",
+     "That's for the start of a video call."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te llama un amigo. Estás cocinando y no puedes hablar.",
+     "wrong": {
+      "It's six o'clock.": "Tu amigo no pregunta la hora, sino si puedes hablar ahora.",
+      "Who's calling, please?": "Es tu amigo, y te preguntó si puedes hablar.",
+      "Can you see me?": "Eso es para el inicio de una videollamada."
+     }
+    },
+    "fr": {
+     "my": "Un ami vous appelle. Vous cuisinez et vous ne pouvez pas parler.",
+     "wrong": {
+      "It's six o'clock.": "Votre ami ne demande pas l'heure, mais si vous pouvez parler.",
+      "Who's calling, please?": "C'est votre ami, et il demande si vous êtes disponible.",
+      "Can you see me?": "C'est pour le début d'un appel vidéo."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त फ़ोन करता है। आप खाना बना रहे हैं और बात नहीं कर सकते।",
+     "wrong": {
+      "It's six o'clock.": "दोस्त समय नहीं पूछ रहा, बल्कि यह कि आप अभी बात कर सकते हैं या नहीं।",
+      "Who's calling, please?": "यह आपका दोस्त है, और उसने पूछा है कि आप ख़ाली हैं या नहीं।",
+      "Can you see me?": "यह वीडियो कॉल की शुरुआत में पूछते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn gọi. Bạn đang nấu ăn, không nói chuyện được.",
+     "wrong": {
+      "It's six o'clock.": "Bạn ấy không hỏi giờ, mà hỏi bạn có nói chuyện được không.",
+      "Who's calling, please?": "Đó là bạn của bạn, và bạn ấy hỏi bạn có rảnh không.",
+      "Can you see me?": "Câu đó hỏi khi bắt đầu gọi video."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Can I take a message?",
+   "scene": "📱 You called Mia · Her father says she's out.",
+   "my": "မီယာဆီ ဖုန်းဆက်တယ်။ သူ့အဖေက သူ အပြင်သွားတယ်လို့ ပြောတယ်။",
+   "answer": "Can you ask her to call me back?",
+   "wrong": {
+    "Can you ask to her to call me back?": [
+     "words",
+     "Ask takes the person directly: ask her."
+    ],
+    "I'll get him for you.": [
+     "role",
+     "The person who answers says that. And Mia is a her."
+    ],
+    "Thanks for calling.": [
+     "role",
+     "You made the call. Her father could say that to you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Llamaste a Mia. Su papá dice que salió.",
+     "wrong": {
+      "Can you ask to her to call me back?": "Ask va directo con la persona: ask her, sin to.",
+      "I'll get him for you.": "Eso lo dice quien contesta. Y Mia es her.",
+      "Thanks for calling.": "La llamada la hiciste tú. Eso te lo podría decir su papá."
+     }
+    },
+    "fr": {
+     "my": "Vous avez appelé Mia. Son père dit qu'elle est sortie.",
+     "wrong": {
+      "Can you ask to her to call me back?": "Ask se construit sans to devant la personne : ask her.",
+      "I'll get him for you.": "C'est la personne qui répond qui le dit. Et Mia, c'est her.",
+      "Thanks for calling.": "C'est vous qui avez appelé. Son père pourrait vous le dire."
+     }
+    },
+    "hi": {
+     "my": "आपने Mia को फ़ोन किया। उसके पिता कहते हैं कि वह बाहर गई है।",
+     "wrong": {
+      "Can you ask to her to call me back?": "Ask के बाद सीधे व्यक्ति आता है: ask her.",
+      "I'll get him for you.": "यह फ़ोन उठाने वाला कहता है। और Mia के लिए her आता है।",
+      "Thanks for calling.": "फ़ोन तो आपने किया है। यह उसके पिता आपसे कह सकते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn gọi cho Mia. Bố bạn ấy nói bạn ấy đi vắng.",
+     "wrong": {
+      "Can you ask to her to call me back?": "Ask đi thẳng với người: ask her, không có to.",
+      "I'll get him for you.": "Người nghe máy mới nói câu đó. Mà Mia là her.",
+      "Thanks for calling.": "Bạn là người gọi. Bố bạn ấy mới có thể nói câu đó."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👨 Your friend Aung's father answers the phone.",
+   "my": "သူငယ်ချင်း အောင်ရဲ့ အဖေက ဖုန်းကိုင်တယ်။",
+   "phrase": "Can I speak to Aung, please?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Contesta el papá de tu amigo Aung."
+    },
+    "fr": {
+     "my": "C'est le père de votre ami Aung qui répond."
+    },
+    "hi": {
+     "my": "आपके दोस्त Aung के पिता फ़ोन उठाते हैं।"
+    },
+    "vi": {
+     "my": "Bố của bạn bạn, Aung, nghe máy."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📞 You call a hotel to book a room · The receptionist answers.",
+   "my": "အခန်းကြိုတင်မှာဖို့ ဟိုတယ်ကို ဖုန်းဆက်တယ်။ ဧည့်ကြိုက ဖုန်းကိုင်တယ်။",
+   "phrase": "Who's calling, please?",
+   "ok": false,
+   "tag": "role",
+   "note": "You're the one calling. The person who answers asks that. Say Hello, I'd like to book a room.",
+   "tr": {
+    "es": {
+     "my": "Llamas a un hotel para reservar. Contesta la recepcionista.",
+     "note": "Quien llama eres tú. Eso lo pregunta quien contesta. Di Hello, I'd like to book a room."
+    },
+    "fr": {
+     "my": "Vous appelez un hôtel pour réserver. La réceptionniste répond.",
+     "note": "C'est vous qui appelez. La personne qui répond pose cette question. Dites Hello, I'd like to book a room."
+    },
+    "hi": {
+     "my": "आप कमरा बुक करने के लिए होटल में फ़ोन करते हैं। रिसेप्शनिस्ट फ़ोन उठाती है।",
+     "note": "फ़ोन तो आपने किया है। यह उठाने वाला पूछता है। कहिए Hello, I'd like to book a room."
+    },
+    "vi": {
+     "my": "Bạn gọi khách sạn để đặt phòng. Lễ tân nghe máy.",
+     "note": "Bạn là người gọi. Người nghe máy mới hỏi câu đó. Hãy nói Hello, I'd like to book a room."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👩 Someone asks for your sister · She's at work.",
+   "my": "တစ်ယောက်က ညီမနဲ့ ပြောချင်တယ်။ ညီမက အလုပ်မှာ။",
+   "phrase": "He's not here right now.",
+   "ok": false,
+   "tag": "words",
+   "note": "For a woman, use she: She's not here right now.",
+   "tr": {
+    "es": {
+     "my": "Alguien pregunta por tu hermana. Ella está en el trabajo.",
+     "note": "Para una mujer se usa she: She's not here right now."
+    },
+    "fr": {
+     "my": "Quelqu'un demande votre sœur. Elle est au travail.",
+     "note": "Pour une femme, on dit she : She's not here right now."
+    },
+    "hi": {
+     "my": "कोई आपकी बहन को पूछता है। वह काम पर है।",
+     "note": "महिला के लिए she आता है: She's not here right now."
+    },
+    "vi": {
+     "my": "Có người muốn gặp chị gái bạn. Chị ấy đang đi làm.",
+     "note": "Với phụ nữ thì dùng she: She's not here right now."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "☎️ You work in a shop · A customer has finished asking questions on the phone.",
+   "my": "ကိုယ်က ဆိုင်မှာ အလုပ်လုပ်တယ်။ ဖောက်သည်က ဖုန်းနဲ့ မေးစရာတွေ မေးပြီးသွားပြီ။",
+   "phrase": "Thanks for calling.",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Trabajas en una tienda. Un cliente terminó de hacer preguntas por teléfono."
+    },
+    "fr": {
+     "my": "Vous travaillez dans un magasin. Un client a fini de poser ses questions au téléphone."
+    },
+    "hi": {
+     "my": "आप एक दुकान में काम करते हैं। एक ग्राहक ने फ़ोन पर अपने सवाल पूछ लिए हैं।"
+    },
+    "vi": {
+     "my": "Bạn làm ở cửa hàng. Khách đã hỏi xong qua điện thoại."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Did you get my message?",
+   "cue": "💬 You wrote yesterday · No answer yet",
+   "decoys": {
+    "got": [
+     "words",
+     "After did, the verb stays simple: Did you get…?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "got": "Después de did, el verbo va en forma simple: Did you get…?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "got": "Après did, le verbe reste simple : Did you get…?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "got": "did के बाद क्रिया मूल रूप में रहती है: Did you get…?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "got": "Sau did, động từ giữ nguyên: Did you get…?"
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I can't hear you very well.",
+   "cue": "🚌 You're on a noisy bus",
+   "decoys": {
+    "good": [
+     "words",
+     "With a verb like hear, use well, not good."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "good": "Con un verbo como hear se usa well, no good."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "good": "Avec un verbe comme hear, on emploie well, pas good."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "good": "hear जैसी क्रिया के साथ well आता है, good नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "good": "Với động từ như hear thì dùng well, không dùng good."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Send me a voice message.",
+   "cue": "🚗 You're driving, so you can't read",
+   "decoys": {
+    "to": [
+     "words",
+     "Send me something: no to before me."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Se dice send me something, sin to antes de me."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "On dit send me something, sans to devant me."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "send me something कहते हैं, me से पहले to नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Nói send me something, không có to trước me."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "role": {
+   "my": "Who is speaking: the person who calls, or the person who answers?",
+   "es": "¿Quién habla: la persona que llama o la que contesta?",
+   "fr": "Qui parle : la personne qui appelle ou celle qui répond ?",
+   "hi": "कौन बोल रहा है: फ़ोन करने वाला या उठाने वाला?",
+   "vi": "Ai đang nói: người gọi hay người nghe máy?"
+  }
+ }
 }

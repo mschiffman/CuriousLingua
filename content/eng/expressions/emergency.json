@@ -20,6 +20,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 24,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -856,5 +857,676 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Someone is hurt.",
+    "She fainted.",
+    "He can't breathe.",
+    "Stay calm.",
+    "Help is on the way."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "There's a fire!",
+    "There's been an accident.",
+    "I've lost my passport.",
+    "Don't move.",
+    "Do you need help?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "What's your address?": "12 Bogyoke Road, Mandalay.",
+    "Are you hurt?": "Yes, my arm. I can't move it.",
+    "I can't find my little brother.": "What is he wearing?",
+    "Do you need help?": "Yes, please. I'm lost.",
+    "Where's the police station?": "Go straight on. It's next to the bank."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🔥 In a hotel at night · You see flames in the corridor · You warn everyone.",
+   "my": "ညဘက် ဟိုတယ်မှာ။ စင်္ကြံမှာ မီးလျှံတွေ မြင်တယ်။ အားလုံးကို သတိပေးတယ်။",
+   "answer": "There's a fire!",
+   "wrong": {
+    "It has a fire!": [
+     "literal",
+     "To say that something exists, use There's: There's a fire!"
+    ],
+    "Someone stole my bag.": [
+     "meaning",
+     "That's for the police, and it can wait. Warn people about the fire first."
+    ],
+    "Help is on the way.": [
+     "moment",
+     "That calms people after you've called for help. Nobody knows yet."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En un hotel, de noche. Ves llamas en el pasillo. Avisas a todos.",
+     "wrong": {
+      "It has a fire!": "Para decir que hay algo, usa There's: There's a fire!",
+      "Someone stole my bag.": "Eso es para la policía y puede esperar. Primero avisa del fuego.",
+      "Help is on the way.": "Eso calma a la gente cuando ya pediste ayuda. Todavía nadie sabe nada."
+     }
+    },
+    "fr": {
+     "my": "À l'hôtel, la nuit. Vous voyez des flammes dans le couloir. Vous prévenez tout le monde.",
+     "wrong": {
+      "It has a fire!": "Pour dire il y a, on emploie There's : There's a fire!",
+      "Someone stole my bag.": "C'est pour la police, et cela peut attendre. Prévenez d'abord du feu.",
+      "Help is on the way.": "Cela rassure une fois les secours appelés. Personne n'est encore au courant."
+     }
+    },
+    "hi": {
+     "my": "रात को होटल में। गलियारे में आग की लपटें दिखती हैं। आप सबको चेताते हैं।",
+     "wrong": {
+      "It has a fire!": "कोई चीज़ है, यह कहने के लिए There's: There's a fire!",
+      "Someone stole my bag.": "यह पुलिस के लिए है और रुक सकता है। पहले आग के बारे में बताइए।",
+      "Help is on the way.": "यह मदद बुलाने के बाद तसल्ली के लिए है। अभी तो किसी को पता ही नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Ban đêm ở khách sạn. Bạn thấy lửa ở hành lang. Bạn báo cho mọi người.",
+     "wrong": {
+      "It has a fire!": "Muốn nói có cái gì, dùng There's: There's a fire!",
+      "Someone stole my bag.": "Câu đó để báo công an, có thể để sau. Trước hết hãy báo cháy.",
+      "Help is on the way.": "Câu đó trấn an sau khi đã gọi cứu hộ. Chưa ai biết gì cả."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚶 A man has collapsed in the street · He isn't moving · You point at someone with a phone.",
+   "my": "လမ်းပေါ်မှာ လူတစ်ယောက် လဲကျသွားတယ်။ မလှုပ်ဘူး။ ဖုန်းရှိတဲ့လူကို လက်ညှိုးထိုးပြီး ပြောတယ်။",
+   "answer": "Call an ambulance!",
+   "wrong": {
+    "Call the police!": [
+     "meaning",
+     "The police are for a crime or a fight. This man needs a doctor."
+    ],
+    "Call to an ambulance!": [
+     "words",
+     "You call someone, with no to: Call an ambulance!"
+    ],
+    "Go to a safe place.": [
+     "meaning",
+     "That's for a flood or a fire. He can't move."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un hombre se desplomó en la calle. No se mueve. Señalas a alguien con teléfono.",
+     "wrong": {
+      "Call the police!": "La policía es para un delito o una pelea. Este hombre necesita un médico.",
+      "Call to an ambulance!": "Se dice call someone, sin to: Call an ambulance!",
+      "Go to a safe place.": "Eso es para una inundación o un incendio. Él no se puede mover."
+     }
+    },
+    "fr": {
+     "my": "Un homme s'est effondré dans la rue. Il ne bouge plus. Vous montrez quelqu'un qui a un téléphone.",
+     "wrong": {
+      "Call the police!": "La police, c'est pour un délit ou une bagarre. Cet homme a besoin d'un médecin.",
+      "Call to an ambulance!": "On dit call someone, sans to : Call an ambulance!",
+      "Go to a safe place.": "C'est pour une inondation ou un incendie. Il ne peut pas bouger."
+     }
+    },
+    "hi": {
+     "my": "सड़क पर एक आदमी गिर पड़ा है। वह हिल नहीं रहा। आप फ़ोन वाले किसी व्यक्ति की ओर इशारा करते हैं।",
+     "wrong": {
+      "Call the police!": "पुलिस अपराध या झगड़े के लिए है। इस आदमी को डॉक्टर चाहिए।",
+      "Call to an ambulance!": "call के बाद to नहीं आता: Call an ambulance!",
+      "Go to a safe place.": "यह बाढ़ या आग के समय के लिए है। वह तो हिल भी नहीं सकता।"
+     }
+    },
+    "vi": {
+     "my": "Một người đàn ông gục ngã trên phố. Ông ấy không cử động. Bạn chỉ vào một người có điện thoại.",
+     "wrong": {
+      "Call the police!": "Gọi công an khi có tội phạm hay đánh nhau. Người này cần bác sĩ.",
+      "Call to an ambulance!": "Sau call không có to: Call an ambulance!",
+      "Go to a safe place.": "Câu đó dùng khi lũ lụt hay cháy. Ông ấy có cử động được đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👮 A man pulled your bag off your shoulder and ran · You tell a police officer.",
+   "my": "လူတစ်ယောက်က ပခုံးက အိတ်ကို ဆွဲယူပြီး ထွက်ပြေးသွားတယ်။ ရဲကို ပြောပြတယ်။",
+   "answer": "Someone stole my bag.",
+   "wrong": {
+    "Someone robbed my bag.": [
+     "words",
+     "You rob a person or a bank. You steal a thing: stole my bag."
+    ],
+    "I've lost my passport.": [
+     "meaning",
+     "Lost means you don't know where it is. A man took your bag."
+    ],
+    "Someone is hurt.": [
+     "meaning",
+     "That sends for a doctor. Nobody is injured."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un hombre te arrancó la bolsa del hombro y corrió. Se lo dices a una policía.",
+     "wrong": {
+      "Someone robbed my bag.": "Se usa rob con una persona o un banco. Una cosa se roba con steal: stole my bag.",
+      "I've lost my passport.": "Lost quiere decir que no sabes dónde está. Un hombre se llevó tu bolsa.",
+      "Someone is hurt.": "Eso es para pedir un médico. Nadie está herido."
+     }
+    },
+    "fr": {
+     "my": "Un homme a arraché votre sac et s'est enfui. Vous le dites à une policière.",
+     "wrong": {
+      "Someone robbed my bag.": "On rob une personne ou une banque. Un objet, on le steal : stole my bag.",
+      "I've lost my passport.": "Lost veut dire que vous ne savez pas où il est. Ici, un homme a pris votre sac.",
+      "Someone is hurt.": "C'est pour faire venir un médecin. Personne n'est blessé."
+     }
+    },
+    "hi": {
+     "my": "एक आदमी आपके कंधे से बैग छीनकर भाग गया। आप पुलिस को बताते हैं।",
+     "wrong": {
+      "Someone robbed my bag.": "व्यक्ति या बैंक को rob करते हैं। चीज़ को steal: stole my bag.",
+      "I've lost my passport.": "Lost का मतलब है कि आपको पता नहीं वह कहाँ है। यहाँ तो कोई बैग ले गया है।",
+      "Someone is hurt.": "यह डॉक्टर बुलाने के लिए है। किसी को चोट नहीं लगी।"
+     }
+    },
+    "vi": {
+     "my": "Một người giật túi trên vai bạn rồi chạy. Bạn báo với công an.",
+     "wrong": {
+      "Someone robbed my bag.": "Cướp người hay ngân hàng là rob. Lấy cắp đồ là steal: stole my bag.",
+      "I've lost my passport.": "Lost nghĩa là bạn không biết nó ở đâu. Ở đây có người lấy túi của bạn.",
+      "Someone is hurt.": "Câu đó để gọi bác sĩ. Không ai bị thương cả."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🪜 Your neighbour fell from a ladder · His neck hurts · He tries to get up.",
+   "my": "အိမ်နီးချင်းက လှေကားပေါ်က ပြုတ်ကျတယ်။ လည်ပင်း နာနေတယ်။ ထဖို့ ကြိုးစားနေတယ်။",
+   "answer": "Don't move.",
+   "wrong": {
+    "Stand up!": [
+     "meaning",
+     "That's dangerous with a neck injury. He must stay still."
+    ],
+    "Get out of the building!": [
+     "meaning",
+     "That's for a fire or an earthquake."
+    ],
+    "Don't moving.": [
+     "words",
+     "After don't, the verb is simple: Don't move."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu vecino se cayó de una escalera. Le duele el cuello. Intenta levantarse.",
+     "wrong": {
+      "Stand up!": "Es peligroso con una lesión en el cuello. Debe quedarse quieto.",
+      "Get out of the building!": "Eso es para un incendio o un terremoto.",
+      "Don't moving.": "Después de don't va el verbo simple: Don't move."
+     }
+    },
+    "fr": {
+     "my": "Votre voisin est tombé d'une échelle. Il a mal au cou. Il essaie de se lever.",
+     "wrong": {
+      "Stand up!": "C'est dangereux avec une blessure au cou. Il doit rester immobile.",
+      "Get out of the building!": "C'est pour un incendie ou un tremblement de terre.",
+      "Don't moving.": "Après don't, le verbe reste simple : Don't move."
+     }
+    },
+    "hi": {
+     "my": "आपका पड़ोसी सीढ़ी से गिर गया। उसकी गर्दन में दर्द है। वह उठने की कोशिश कर रहा है।",
+     "wrong": {
+      "Stand up!": "गर्दन की चोट में यह ख़तरनाक है। उसे हिलना नहीं चाहिए।",
+      "Get out of the building!": "यह आग या भूकंप के समय के लिए है।",
+      "Don't moving.": "don't के बाद क्रिया मूल रूप में आती है: Don't move."
+     }
+    },
+    "vi": {
+     "my": "Hàng xóm ngã từ trên thang. Ông ấy đau cổ và đang cố đứng dậy.",
+     "wrong": {
+      "Stand up!": "Nguy hiểm khi bị thương ở cổ. Ông ấy phải nằm yên.",
+      "Get out of the building!": "Câu đó dùng khi cháy hoặc động đất.",
+      "Don't moving.": "Sau don't, động từ giữ nguyên: Don't move."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📞 You've called the ambulance · The injured woman is frightened.",
+   "my": "လူနာတင်ကား ခေါ်ပြီးပြီ။ ဒဏ်ရာရတဲ့ အမျိုးသမီးက ကြောက်နေတယ်။",
+   "answer": "Help is on the way.",
+   "wrong": {
+    "Help is in the way.": [
+     "words",
+     "In the way means blocking the road! Coming soon is on the way."
+    ],
+    "Somebody help me!": [
+     "role",
+     "The person in trouble shouts that. You're the helper."
+    ],
+    "It's an emergency.": [
+     "meaning",
+     "That would frighten her more. Tell her that someone is coming."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ya llamaste a la ambulancia. La mujer herida está asustada.",
+     "wrong": {
+      "Help is in the way.": "In the way quiere decir que estorba. Que viene en camino es on the way.",
+      "Somebody help me!": "Eso lo grita quien está en apuros. Tú eres quien ayuda.",
+      "It's an emergency.": "Eso la asustaría más. Dile que ya viene alguien."
+     }
+    },
+    "fr": {
+     "my": "Vous avez appelé l'ambulance. La femme blessée a peur.",
+     "wrong": {
+      "Help is in the way.": "In the way veut dire qui gêne le passage ! En route, c'est on the way.",
+      "Somebody help me!": "C'est la personne en danger qui le crie. Vous, vous aidez.",
+      "It's an emergency.": "Cela l'effraierait encore plus. Dites-lui que quelqu'un arrive."
+     }
+    },
+    "hi": {
+     "my": "आपने एंबुलेंस बुला ली है। घायल महिला डरी हुई है।",
+     "wrong": {
+      "Help is in the way.": "In the way का मतलब है रास्ता रोकना! आ रहा है: on the way.",
+      "Somebody help me!": "यह मुसीबत में पड़ा व्यक्ति चिल्लाता है। आप तो मदद कर रहे हैं।",
+      "It's an emergency.": "इससे वह और डर जाएगी। बताइए कि कोई आ रहा है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đã gọi xe cấp cứu. Người phụ nữ bị thương đang sợ.",
+     "wrong": {
+      "Help is in the way.": "In the way là cản đường! Đang đến là on the way.",
+      "Somebody help me!": "Người gặp nạn mới kêu câu đó. Bạn là người giúp mà.",
+      "It's an emergency.": "Câu đó làm cô ấy sợ thêm. Hãy nói có người đang đến."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🗺️ An old man looks lost and worried in the street.",
+   "my": "လမ်းပေါ်မှာ အဘိုးတစ်ယောက်က လမ်းပျောက်ပြီး စိတ်ပူနေပုံ ရတယ်။",
+   "answer": "Do you need help?",
+   "wrong": {
+    "What do you want?": [
+     "register",
+     "That sounds unfriendly. Do you need help? is kind."
+    ],
+    "Somebody help me!": [
+     "role",
+     "That's a cry for yourself. He's the one who needs help."
+    ],
+    "Keep away from the fire.": [
+     "meaning",
+     "There's no danger here. He only needs directions."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un señor mayor se ve perdido y preocupado en la calle.",
+     "wrong": {
+      "What do you want?": "Eso suena poco amable. Do you need help? es cordial.",
+      "Somebody help me!": "Eso es pedir ayuda para ti. Quien la necesita es él.",
+      "Keep away from the fire.": "Aquí no hay peligro. Él solo necesita indicaciones."
+     }
+    },
+    "fr": {
+     "my": "Un vieux monsieur a l'air perdu et inquiet dans la rue.",
+     "wrong": {
+      "What do you want?": "Cela sonne désagréable. Do you need help? est aimable.",
+      "Somebody help me!": "C'est appeler à l'aide pour vous. C'est lui qui a besoin d'aide.",
+      "Keep away from the fire.": "Il n'y a pas de danger. Il a seulement besoin d'indications."
+     }
+    },
+    "hi": {
+     "my": "सड़क पर एक बुज़ुर्ग खोए हुए और परेशान लग रहे हैं।",
+     "wrong": {
+      "What do you want?": "यह रूखा लगता है। Do you need help? में अपनापन है।",
+      "Somebody help me!": "यह अपने लिए मदद माँगना है। मदद तो उन्हें चाहिए।",
+      "Keep away from the fire.": "यहाँ कोई ख़तरा नहीं है। उन्हें बस रास्ता चाहिए।"
+     }
+    },
+    "vi": {
+     "my": "Một ông cụ trên phố trông có vẻ lạc đường và lo lắng.",
+     "wrong": {
+      "What do you want?": "Câu đó nghe khó chịu. Do you need help? thì tử tế.",
+      "Somebody help me!": "Đó là kêu cứu cho mình. Người cần giúp là ông cụ.",
+      "Keep away from the fire.": "Ở đây không có gì nguy hiểm. Ông cụ chỉ cần chỉ đường."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏢 You smell smoke in the office · The alarm is ringing · Your colleague is packing her bag slowly.",
+   "my": "ရုံးထဲမှာ မီးခိုးနံ့ ရတယ်။ အချက်ပေးသံ မြည်နေတယ်။ လုပ်ဖော်ကိုင်ဖက်က အိတ်ကို ဖြည်းဖြည်း ထုပ်နေတယ်။",
+   "answer": "Get out of the building!",
+   "wrong": {
+    "Get off the building!": [
+     "words",
+     "Get off is for a bus or a bike. From inside a place: get out of."
+    ],
+    "Don't move.": [
+     "meaning",
+     "That's for someone who may be badly hurt. She must leave now!"
+    ],
+    "Are you hurt?": [
+     "meaning",
+     "She isn't hurt: she's only too slow. Tell her to leave."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Huele a humo en la oficina. Suena la alarma. Tu colega guarda sus cosas despacio.",
+     "wrong": {
+      "Get off the building!": "Get off es para un autobús o una bici. De un lugar cerrado: get out of.",
+      "Don't move.": "Eso es para alguien que puede estar malherido. ¡Ella tiene que salir ya!",
+      "Are you hurt?": "No está herida: solo va muy lento. Dile que salga."
+     }
+    },
+    "fr": {
+     "my": "Cela sent la fumée au bureau. L'alarme sonne. Votre collègue range lentement son sac.",
+     "wrong": {
+      "Get off the building!": "Get off, c'est pour un bus ou un vélo. D'un lieu fermé : get out of.",
+      "Don't move.": "C'est pour quelqu'un qui est peut-être gravement blessé. Elle doit sortir tout de suite !",
+      "Are you hurt?": "Elle n'est pas blessée, seulement trop lente. Dites-lui de sortir."
+     }
+    },
+    "hi": {
+     "my": "दफ़्तर में धुएँ की गंध है। अलार्म बज रहा है। आपकी सहकर्मी धीरे-धीरे बैग समेट रही है।",
+     "wrong": {
+      "Get off the building!": "Get off बस या साइकिल के लिए है। इमारत के अंदर से: get out of.",
+      "Don't move.": "यह गंभीर चोट वाले व्यक्ति से कहते हैं। उसे तो तुरंत निकलना है!",
+      "Are you hurt?": "उसे चोट नहीं लगी, वह बस सुस्त है। उसे निकलने को कहिए।"
+     }
+    },
+    "vi": {
+     "my": "Văn phòng có mùi khói. Chuông báo động đang reo. Đồng nghiệp của bạn thong thả xếp túi.",
+     "wrong": {
+      "Get off the building!": "Get off dùng cho xe buýt, xe đạp. Ra khỏi bên trong một nơi: get out of.",
+      "Don't move.": "Câu đó dành cho người có thể bị thương nặng. Cô ấy phải ra ngay!",
+      "Are you hurt?": "Cô ấy không bị thương, chỉ quá chậm. Hãy bảo cô ấy ra ngoài."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I can't find my little brother.",
+   "scene": "🎡 At a crowded festival · A little girl tells you this, crying.",
+   "my": "လူစည်တဲ့ ပွဲတော်မှာ ကလေးမလေးတစ်ယောက်က ငိုပြီး ပြောတယ်။",
+   "answer": "I'll call for help.",
+   "wrong": {
+    "Never mind.": [
+     "register",
+     "That means it doesn't matter. A lost child matters very much!"
+    ],
+    "I've lost my passport.": [
+     "reply",
+     "That's about your own problem. Help her first."
+    ],
+    "He's bleeding.": [
+     "reply",
+     "Nobody has seen the boy, so you can't know that."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En una feria llena de gente. Una niña te lo dice llorando.",
+     "wrong": {
+      "Never mind.": "Eso quiere decir que no importa. ¡Un niño perdido importa muchísimo!",
+      "I've lost my passport.": "Eso es un problema tuyo. Primero ayúdala a ella.",
+      "He's bleeding.": "Nadie ha visto al niño, así que no puedes saberlo."
+     }
+    },
+    "fr": {
+     "my": "Dans une fête bondée, une petite fille vous le dit en pleurant.",
+     "wrong": {
+      "Never mind.": "Cela veut dire que ce n'est pas grave. Un enfant perdu, c'est très grave !",
+      "I've lost my passport.": "C'est votre problème à vous. Aidez-la d'abord.",
+      "He's bleeding.": "Personne n'a vu le garçon : vous ne pouvez pas le savoir."
+     }
+    },
+    "hi": {
+     "my": "भीड़ भरे मेले में एक छोटी लड़की रोते हुए आपसे कहती है।",
+     "wrong": {
+      "Never mind.": "इसका मतलब है कोई बात नहीं। बच्चे का खो जाना तो बहुत बड़ी बात है!",
+      "I've lost my passport.": "यह आपकी अपनी परेशानी है। पहले उसकी मदद कीजिए।",
+      "He's bleeding.": "लड़के को किसी ने देखा ही नहीं, तो आपको यह कैसे पता?"
+     }
+    },
+    "vi": {
+     "my": "Ở lễ hội đông người. Một bé gái vừa khóc vừa nói với bạn.",
+     "wrong": {
+      "Never mind.": "Câu đó nghĩa là không sao. Trẻ bị lạc là chuyện lớn mà!",
+      "I've lost my passport.": "Đó là chuyện của bạn. Hãy giúp bé trước.",
+      "He's bleeding.": "Chưa ai thấy cậu bé, nên bạn không thể biết điều đó."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🛒 There's a long queue at the shop · You only want to buy some milk quickly.",
+   "my": "ဆိုင်မှာ တန်းစီရှည်နေတယ်။ နို့ကို မြန်မြန် ဝယ်ချင်ရုံပဲ။",
+   "phrase": "It's an emergency.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Keep it for real danger. In a queue, ask Do you mind if I go first? I only have one thing.",
+   "tr": {
+    "es": {
+     "my": "Hay una fila larga en la tienda. Solo quieres comprar leche rápido.",
+     "note": "Guárdalo para un peligro real. En la fila, pregunta Do you mind if I go first? I only have one thing."
+    },
+    "fr": {
+     "my": "Il y a une longue file au magasin. Vous voulez juste acheter du lait rapidement.",
+     "note": "Gardez-le pour un vrai danger. Dans une file, demandez Do you mind if I go first? I only have one thing."
+    },
+    "hi": {
+     "my": "दुकान पर लंबी लाइन है। आप बस जल्दी से दूध लेना चाहते हैं।",
+     "note": "इसे असली ख़तरे के लिए रखिए। लाइन में पूछिए Do you mind if I go first? I only have one thing."
+    },
+    "vi": {
+     "my": "Cửa hàng xếp hàng dài. Bạn chỉ muốn mua nhanh hộp sữa.",
+     "note": "Chỉ dùng khi thật sự nguy cấp. Khi xếp hàng, hãy hỏi Do you mind if I go first? I only have one thing."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "☎️ Two cars have hit each other near the bridge · You phone for help.",
+   "my": "တံတားနားမှာ ကားနှစ်စီး တိုက်မိတယ်။ အကူအညီတောင်းဖို့ ဖုန်းဆက်တယ်။",
+   "phrase": "There's been an accident.",
+   "ok": true,
+   "tag": "words",
+   "tr": {
+    "es": {
+     "my": "Dos coches chocaron cerca del puente. Llamas para pedir ayuda."
+    },
+    "fr": {
+     "my": "Deux voitures se sont percutées près du pont. Vous appelez les secours."
+    },
+    "hi": {
+     "my": "पुल के पास दो गाड़ियाँ टकरा गईं। आप मदद के लिए फ़ोन करते हैं।"
+    },
+    "vi": {
+     "my": "Hai ô tô đâm nhau gần cầu. Bạn gọi điện cầu cứu."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📄 Your friend has a tiny cut from a sheet of paper.",
+   "my": "သူငယ်ချင်းက စက္ကူရှပြီး ဒဏ်ရာ သေးသေးလေး ရတယ်။",
+   "phrase": "Call an ambulance!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "An ambulance is for someone badly hurt. For a small cut, ask Do you need a plaster?",
+   "tr": {
+    "es": {
+     "my": "Tu amiga se hizo un cortecito con una hoja de papel.",
+     "note": "La ambulancia es para alguien muy grave. Para un cortecito, pregunta Do you need a plaster?"
+    },
+    "fr": {
+     "my": "Votre amie s'est fait une toute petite coupure avec une feuille de papier.",
+     "note": "L'ambulance, c'est pour un blessé grave. Pour une petite coupure, demandez Do you need a plaster?"
+    },
+    "hi": {
+     "my": "आपकी सहेली को काग़ज़ से ज़रा-सा कट लग गया।",
+     "note": "एंबुलेंस गंभीर चोट के लिए है। छोटे कट पर पूछिए Do you need a plaster?"
+    },
+    "vi": {
+     "my": "Bạn của bạn bị giấy cứa một vết nhỏ xíu.",
+     "note": "Xe cấp cứu dành cho người bị thương nặng. Vết cắt nhỏ thì hỏi Do you need a plaster?"
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🌊 After days of rain, the river is rising · Your neighbours are still at home.",
+   "my": "ရက်ဆက် မိုးရွာပြီး မြစ်ရေ တက်လာနေတယ်။ အိမ်နီးချင်းတွေ အိမ်မှာ ရှိနေတုန်းပဲ။",
+   "phrase": "Go to a safe place.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Después de días de lluvia, el río está subiendo. Tus vecinos siguen en casa."
+    },
+    "fr": {
+     "my": "Après des jours de pluie, la rivière monte. Vos voisins sont encore chez eux."
+    },
+    "hi": {
+     "my": "कई दिन की बारिश के बाद नदी चढ़ रही है। आपके पड़ोसी अब भी घर में हैं।"
+    },
+    "vi": {
+     "my": "Mưa nhiều ngày, nước sông đang dâng. Hàng xóm vẫn còn ở nhà."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I've lost my passport.",
+   "cue": "🛂 At the embassy",
+   "decoys": {
+    "missed": [
+     "words",
+     "You miss a bus or a person. You lose a thing: lost."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "missed": "Miss es para un autobús o una persona. Una cosa se pierde con lose: lost."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "missed": "On miss un bus ou une personne. Un objet, on le perd : lose, lost."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "missed": "बस या व्यक्ति के लिए miss. चीज़ खोने के लिए lose: lost."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "missed": "Lỡ xe hay nhớ người là miss. Mất đồ là lose: lost."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I can't find my little brother.",
+   "cue": "😰 In a busy market",
+   "decoys": {
+    "to": [
+     "words",
+     "After can't, there's no to: can't find."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Después de can't no va to: can't find."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "Après can't, pas de to : can't find."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "can't के बाद to नहीं आता: can't find."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Sau can't không có to: can't find."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Keep away from the fire.",
+   "cue": "🧒 A child is going too near",
+   "decoys": {
+    "of": [
+     "words",
+     "Away goes with from: away from the fire."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "of": "Away va con from: away from the fire."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "of": "Away se construit avec from : away from the fire."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "of": "away के साथ from आता है: away from the fire."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "of": "Away đi với from: away from the fire."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "role": {
+   "my": "Who is speaking: the person in trouble, or the person who helps?",
+   "es": "¿Quién habla: la persona en apuros o la que ayuda?",
+   "fr": "Qui parle : la personne en difficulté ou celle qui aide ?",
+   "hi": "कौन बोल रहा है: मुसीबत में पड़ा व्यक्ति या मदद करने वाला?",
+   "vi": "Ai đang nói: người gặp nạn hay người giúp đỡ?"
+  }
+ }
 }

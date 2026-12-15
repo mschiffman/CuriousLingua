@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 23,
+ "review": "Written by Claude. British English, like the Health page (blocked nose, diarrhoea, I've been sick), with the American forms in the notes. The Burmese, Spanish, French, Hindi and Vietnamese are drafts by Claude and have not been checked by a native speaker: check them, the Burmese first. Order 23 puts it after Health (22): change it if another page has that number. The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -30,7 +31,6 @@
   "hi",
   "vi"
  ],
- "review": "Written by Claude. British English, like the Health page (blocked nose, diarrhoea, I've been sick), with the American forms in the notes. The Burmese, Spanish, French, Hindi and Vietnamese are drafts by Claude and have not been checked by a native speaker: check them, the Burmese first. Order 23 puts it after Health (22): change it if another page has that number.",
  "related": [
   "eng/expressions/health",
   "eng/speaking/e011_not_feeling_well",
@@ -755,6 +755,668 @@
      }
     ]
    ]
+  }
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "I'm shivering.",
+    "I've lost my voice.",
+    "It itches.",
+    "I've been sick.",
+    "Is it contagious?"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "I have the flu.",
+    "I have a blocked nose.",
+    "I have a toothache.",
+    "I have a rash.",
+    "I'm diabetic."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "I have a toothache.": "You should see a dentist.",
+    "Is it contagious?": "Yes, so wash your hands often.",
+    "I've been bitten by a mosquito.": "Put some cream on it, and don't scratch.",
+    "I'm shivering.": "Here's a warm blanket.",
+    "I've lost my voice.": "Don't speak. Write it down for me."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🌼 Every spring, the flowers make you sneeze · You don't have a temperature.",
+   "my": "နွေဦးတိုင်း ပန်းတွေကြောင့် နှာချေတယ်။ ကိုယ်မပူဘူး။",
+   "answer": "I have hay fever.",
+   "wrong": {
+    "I have a fever.": [
+     "meaning",
+     "A fever means your body is hot. Hay fever is an allergy, with no fever."
+    ],
+    "I have the flu.": [
+     "meaning",
+     "The flu puts you in bed for days, with a fever."
+    ],
+    "I have a stomach bug.": [
+     "meaning",
+     "That's an illness of the stomach. Your problem is your nose."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Cada primavera las flores te hacen estornudar. No tienes calentura.",
+     "wrong": {
+      "I have a fever.": "A fever es calentura. Hay fever es una alergia, sin calentura.",
+      "I have the flu.": "The flu te tiene en cama varios días, con fiebre.",
+      "I have a stomach bug.": "Esa es una enfermedad del estómago. Tu problema es la nariz."
+     }
+    },
+    "fr": {
+     "my": "Chaque printemps, les fleurs vous font éternuer. Vous n'avez pas de température.",
+     "wrong": {
+      "I have a fever.": "A fever, c'est de la fièvre. Hay fever, c'est une allergie, sans fièvre.",
+      "I have the flu.": "The flu vous cloue au lit plusieurs jours, avec de la fièvre.",
+      "I have a stomach bug.": "C'est une maladie du ventre. Votre problème, c'est le nez."
+     }
+    },
+    "hi": {
+     "my": "हर वसंत में फूलों से आपको छींकें आती हैं। बुख़ार नहीं है।",
+     "wrong": {
+      "I have a fever.": "A fever यानी बुख़ार। Hay fever तो एलर्जी है, उसमें बुख़ार नहीं होता।",
+      "I have the flu.": "The flu में बुख़ार के साथ कई दिन बिस्तर पर रहना पड़ता है।",
+      "I have a stomach bug.": "यह पेट की बीमारी है। आपकी परेशानी तो नाक की है।"
+     }
+    },
+    "vi": {
+     "my": "Cứ mùa xuân là hoa làm bạn hắt hơi. Bạn không sốt.",
+     "wrong": {
+      "I have a fever.": "A fever là sốt. Hay fever là dị ứng phấn hoa, không sốt.",
+      "I have the flu.": "The flu làm bạn sốt và nằm giường mấy ngày.",
+      "I have a stomach bug.": "Đó là bệnh đường ruột. Vấn đề của bạn là ở mũi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😴 You feel tired and strange · Perhaps you're getting ill, but you don't know with what.",
+   "my": "ပင်ပန်းပြီး တစ်မျိုးကြီး ဖြစ်နေတယ်။ ဖျားတော့မလား မသိဘူး။",
+   "answer": "I think I'm coming down with something.",
+   "wrong": {
+    "I think I'm falling down.": [
+     "words",
+     "Fall down means drop to the ground. To start to be ill: come down with."
+    ],
+    "I have high blood pressure.": [
+     "meaning",
+     "That's a long-term condition that a doctor measures."
+    ],
+    "I think it's food poisoning.": [
+     "meaning",
+     "That's after eating bad food, with stomach pain. You're only tired."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te sientes cansado y raro. Quizá te estás enfermando, pero no sabes de qué.",
+     "wrong": {
+      "I think I'm falling down.": "Fall down es caerse al suelo. Empezar a enfermarse: come down with.",
+      "I have high blood pressure.": "Esa es una condición de largo plazo que mide el médico.",
+      "I think it's food poisoning.": "Eso es por comer algo en mal estado, con dolor de estómago. Tú solo estás cansado."
+     }
+    },
+    "fr": {
+     "my": "Vous vous sentez fatigué et bizarre. Vous tombez peut-être malade, sans savoir de quoi.",
+     "wrong": {
+      "I think I'm falling down.": "Fall down, c'est tomber par terre. Tomber malade : come down with.",
+      "I have high blood pressure.": "C'est une maladie durable, que le médecin mesure.",
+      "I think it's food poisoning.": "C'est après un aliment avarié, avec mal au ventre. Vous êtes seulement fatigué."
+     }
+    },
+    "hi": {
+     "my": "आपको थकान और अजीब-सा लग रहा है। शायद आप बीमार पड़ रहे हैं, पर पता नहीं किससे।",
+     "wrong": {
+      "I think I'm falling down.": "Fall down का मतलब है गिर पड़ना। बीमार पड़ना: come down with.",
+      "I have high blood pressure.": "यह लंबे समय की बीमारी है, जिसे डॉक्टर नापते हैं।",
+      "I think it's food poisoning.": "यह ख़राब खाना खाने पर होता है, पेट दर्द के साथ। आपको तो बस थकान है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn thấy mệt và khó chịu. Có lẽ bạn sắp ốm mà chưa biết bệnh gì.",
+     "wrong": {
+      "I think I'm falling down.": "Fall down là ngã xuống đất. Sắp ốm là come down with.",
+      "I have high blood pressure.": "Đó là bệnh mạn tính, bác sĩ phải đo mới biết.",
+      "I think it's food poisoning.": "Đó là khi ăn phải đồ hỏng, có đau bụng. Bạn chỉ mệt thôi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍰 Your host offers you some cake · You can't have much sugar because of your illness.",
+   "my": "အိမ်ရှင်က ကိတ်မုန့် ကျွေးတယ်။ ရောဂါကြောင့် သကြား များများ မစားရဘူး။",
+   "answer": "I'm diabetic.",
+   "wrong": {
+    "I have sugar.": [
+     "literal",
+     "In English, that means there's sugar in your kitchen. The illness is diabetes."
+    ],
+    "I have asthma.": [
+     "meaning",
+     "Asthma makes it hard to breathe. It has nothing to do with sugar."
+    ],
+    "I've been sick.": [
+     "meaning",
+     "That means you vomited. It would worry your host!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu anfitriona te ofrece pastel. Por tu enfermedad no puedes comer mucha azúcar.",
+     "wrong": {
+      "I have sugar.": "En inglés eso quiere decir que tienes azúcar en la cocina. La enfermedad es diabetes.",
+      "I have asthma.": "El asma dificulta respirar. No tiene que ver con el azúcar.",
+      "I've been sick.": "Eso quiere decir que vomitaste. ¡Preocuparías a tu anfitriona!"
+     }
+    },
+    "fr": {
+     "my": "Votre hôtesse vous propose du gâteau. À cause de votre maladie, vous devez limiter le sucre.",
+     "wrong": {
+      "I have sugar.": "En anglais, cela veut dire que vous avez du sucre chez vous. La maladie, c'est diabetes.",
+      "I have asthma.": "L'asthme gêne la respiration. Rien à voir avec le sucre.",
+      "I've been sick.": "Cela veut dire que vous avez vomi. Votre hôtesse s'inquiéterait !"
+     }
+    },
+    "hi": {
+     "my": "मेज़बान आपको केक देती हैं। बीमारी की वजह से आप ज़्यादा चीनी नहीं खा सकते।",
+     "wrong": {
+      "I have sugar.": "अंग्रेज़ी में इसका मतलब है कि आपके पास चीनी रखी है। बीमारी का नाम diabetes है।",
+      "I have asthma.": "दमे में साँस लेना मुश्किल होता है। इसका चीनी से संबंध नहीं।",
+      "I've been sick.": "इसका मतलब है कि आपको उल्टी हुई। मेज़बान घबरा जाएँगी!"
+     }
+    },
+    "vi": {
+     "my": "Chủ nhà mời bạn bánh ngọt. Vì bệnh, bạn không được ăn nhiều đường.",
+     "wrong": {
+      "I have sugar.": "Trong tiếng Anh, câu đó nghĩa là nhà bạn có đường. Bệnh là diabetes.",
+      "I have asthma.": "Hen suyễn làm khó thở, không liên quan đến đường.",
+      "I've been sick.": "Câu đó nghĩa là bạn bị nôn. Chủ nhà sẽ lo đấy!"
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🐟 You all ate the same old fish · Now you all feel terrible.",
+   "my": "အားလုံး မလတ်တဲ့ ငါးကို စားခဲ့ကြတယ်။ အခု အားလုံး နေမကောင်းဖြစ်နေတယ်။",
+   "answer": "I think it's food poisoning.",
+   "wrong": {
+    "I think it's food poison.": [
+     "words",
+     "Poison is a substance that kills. The illness is poisoning."
+    ],
+    "I have hay fever.": [
+     "meaning",
+     "That comes from plants, not from fish."
+    ],
+    "I have an ear infection.": [
+     "meaning",
+     "That's in your ear. Bad fish hurts your stomach."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Todos comieron el mismo pescado viejo. Ahora todos se sienten muy mal.",
+     "wrong": {
+      "I think it's food poison.": "Poison es el veneno. La enfermedad es poisoning.",
+      "I have hay fever.": "Eso viene de las plantas, no del pescado.",
+      "I have an ear infection.": "Eso es en el oído. El pescado malo cae al estómago."
+     }
+    },
+    "fr": {
+     "my": "Vous avez tous mangé le même poisson pas frais. Vous êtes tous malades.",
+     "wrong": {
+      "I think it's food poison.": "Poison, c'est le poison lui-même. La maladie, c'est poisoning.",
+      "I have hay fever.": "Cela vient des plantes, pas du poisson.",
+      "I have an ear infection.": "C'est l'oreille. Le mauvais poisson fait mal au ventre."
+     }
+    },
+    "hi": {
+     "my": "सबने वही बासी मछली खाई थी। अब सबकी हालत ख़राब है।",
+     "wrong": {
+      "I think it's food poison.": "Poison ज़हर है। बीमारी का नाम poisoning है।",
+      "I have hay fever.": "वह पौधों से होता है, मछली से नहीं।",
+      "I have an ear infection.": "वह कान में होता है। ख़राब मछली से पेट ख़राब होता है।"
+     }
+    },
+    "vi": {
+     "my": "Cả nhóm ăn cùng món cá ươn. Giờ ai cũng khó chịu.",
+     "wrong": {
+      "I think it's food poison.": "Poison là chất độc. Bị ngộ độc là poisoning.",
+      "I have hay fever.": "Bệnh đó do phấn hoa, không phải do cá.",
+      "I have an ear infection.": "Đó là bệnh ở tai. Cá ươn thì đau bụng."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "⚽ You shouted all through the match · This morning you can only whisper.",
+   "my": "ဘောလုံးပွဲတစ်လျှောက်လုံး အော်ခဲ့တယ်။ ဒီမနက် တီးတိုးပဲ ပြောလို့ရတယ်။",
+   "answer": "I've lost my voice.",
+   "wrong": {
+    "I've missed my voice.": [
+     "words",
+     "You miss a bus. You lose your voice: I've lost my voice."
+    ],
+    "I have a toothache.": [
+     "meaning",
+     "That's pain in a tooth."
+    ],
+    "I have a blocked nose.": [
+     "meaning",
+     "Then you can't breathe through your nose. Your problem is your voice."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Gritaste todo el partido. Esta mañana solo puedes susurrar.",
+     "wrong": {
+      "I've missed my voice.": "Con un autobús se usa miss. La voz se pierde con lose: I've lost my voice.",
+      "I have a toothache.": "Eso es dolor de muelas.",
+      "I have a blocked nose.": "Eso es no poder respirar por la nariz. Tu problema es la voz."
+     }
+    },
+    "fr": {
+     "my": "Vous avez crié pendant tout le match. Ce matin, vous ne pouvez que chuchoter.",
+     "wrong": {
+      "I've missed my voice.": "On miss un bus. La voix, on la perd : lose. I've lost my voice.",
+      "I have a toothache.": "C'est un mal de dents.",
+      "I have a blocked nose.": "C'est ne plus respirer par le nez. Votre problème, c'est la voix."
+     }
+    },
+    "hi": {
+     "my": "आप पूरे मैच में चिल्लाते रहे। आज सुबह आप बस फुसफुसा पा रहे हैं।",
+     "wrong": {
+      "I've missed my voice.": "बस छूटने के लिए miss है। आवाज़ के लिए lose: I've lost my voice.",
+      "I have a toothache.": "यह दाँत का दर्द है।",
+      "I have a blocked nose.": "इसमें नाक से साँस नहीं आती। आपकी परेशानी तो आवाज़ की है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn hò hét suốt trận đấu. Sáng nay bạn chỉ thì thào được.",
+     "wrong": {
+      "I've missed my voice.": "Lỡ xe buýt là miss. Mất tiếng là lose: I've lost my voice.",
+      "I have a toothache.": "Đó là đau răng.",
+      "I have a blocked nose.": "Đó là nghẹt mũi. Vấn đề của bạn là giọng nói."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏃 You're joining a running group · You tell them why you carry an inhaler.",
+   "my": "အပြေးအဖွဲ့ထဲ ဝင်တော့မယ်။ ရှူဆေးဘူး ဘာလို့ ဆောင်ထားလဲ ပြောပြတယ်။",
+   "answer": "I have asthma.",
+   "wrong": {
+    "I'm asthma.": [
+     "words",
+     "You have an illness: I have asthma."
+    ],
+    "I have a rash.": [
+     "meaning",
+     "A rash is red spots on your skin. An inhaler is for breathing."
+    ],
+    "I'm shivering.": [
+     "meaning",
+     "That's when your body shakes from cold or fever."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Entras a un grupo para correr. Les dices por qué llevas un inhalador.",
+     "wrong": {
+      "I'm asthma.": "Las enfermedades van con have: I have asthma.",
+      "I have a rash.": "A rash son ronchas en la piel. El inhalador es para respirar.",
+      "I'm shivering.": "Eso es cuando tiemblas de frío o de fiebre."
+     }
+    },
+    "fr": {
+     "my": "Vous rejoignez un groupe de course. Vous expliquez pourquoi vous avez un inhalateur.",
+     "wrong": {
+      "I'm asthma.": "On a une maladie : I have asthma.",
+      "I have a rash.": "A rash, ce sont des plaques rouges sur la peau. L'inhalateur sert à respirer.",
+      "I'm shivering.": "C'est trembler de froid ou de fièvre."
+     }
+    },
+    "hi": {
+     "my": "आप दौड़ने वाले समूह में शामिल हो रहे हैं। आप बताते हैं कि इन्हेलर क्यों रखते हैं।",
+     "wrong": {
+      "I'm asthma.": "बीमारी के साथ have आता है: I have asthma.",
+      "I have a rash.": "A rash त्वचा पर लाल दाने हैं। इन्हेलर साँस के लिए होता है।",
+      "I'm shivering.": "यह ठंड या बुख़ार से काँपना है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn tham gia nhóm chạy bộ. Bạn giải thích vì sao mang theo ống hít.",
+     "wrong": {
+      "I'm asthma.": "Nói về bệnh thì dùng have: I have asthma.",
+      "I have a rash.": "A rash là nổi mẩn trên da. Ống hít là để thở.",
+      "I'm shivering.": "Đó là run vì lạnh hoặc sốt."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🦟 After a night near the river · There's a big red spot on your arm, and it itches.",
+   "my": "မြစ်ကမ်းနားမှာ တစ်ည အိပ်ပြီးတော့ လက်မောင်းမှာ အနီဖုကြီး ထပြီး ယားနေတယ်။",
+   "answer": "I've been bitten by a mosquito.",
+   "wrong": {
+    "I've been stung by a mosquito.": [
+     "words",
+     "Bees and wasps sting. Mosquitoes bite: bite, bit, bitten."
+    ],
+    "A mosquito ate me.": [
+     "literal",
+     "Only a very big one could! In English, a mosquito bites."
+    ],
+    "I have pink eye.": [
+     "meaning",
+     "That's an illness of the eye. The spot is on your arm."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Después de una noche junto al río tienes una roncha roja en el brazo, y te pica.",
+     "wrong": {
+      "I've been stung by a mosquito.": "Las abejas y avispas pican con sting. Los mosquitos, con bite: bite, bit, bitten.",
+      "A mosquito ate me.": "¡Tendría que ser enorme! En inglés, el mosquito te muerde: bite.",
+      "I have pink eye.": "Esa es una enfermedad del ojo. La roncha está en el brazo."
+     }
+    },
+    "fr": {
+     "my": "Après une nuit près de la rivière, vous avez un gros bouton rouge au bras, et il gratte.",
+     "wrong": {
+      "I've been stung by a mosquito.": "Pour les abeilles et les guêpes, c'est sting. Pour les moustiques, bite : bite, bit, bitten.",
+      "A mosquito ate me.": "Il faudrait qu'il soit énorme ! En anglais, le moustique mord : bite.",
+      "I have pink eye.": "C'est une maladie de l'œil. Le bouton est au bras."
+     }
+    },
+    "hi": {
+     "my": "नदी किनारे रात बिताने के बाद बाँह पर बड़ा लाल दाना है और खुजली हो रही है।",
+     "wrong": {
+      "I've been stung by a mosquito.": "मधुमक्खी और ततैया के लिए sting. मच्छर के लिए bite: bite, bit, bitten.",
+      "A mosquito ate me.": "इसके लिए तो बहुत बड़ा मच्छर चाहिए! अंग्रेज़ी में मच्छर bite करता है।",
+      "I have pink eye.": "यह आँख की बीमारी है। दाना तो बाँह पर है।"
+     }
+    },
+    "vi": {
+     "my": "Sau một đêm ngủ bên sông, tay bạn nổi nốt đỏ to và ngứa.",
+     "wrong": {
+      "I've been stung by a mosquito.": "Ong thì sting. Muỗi thì bite: bite, bit, bitten.",
+      "A mosquito ate me.": "Phải là con muỗi khổng lồ! Tiếng Anh nói muỗi bite.",
+      "I have pink eye.": "Đó là bệnh đau mắt. Nốt đỏ ở tay mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "I have pink eye.",
+   "scene": "👁️ Your friend tells you · You're sharing a room with her.",
+   "my": "သူငယ်ချင်းက ပြောတယ်။ ကိုယ်က သူနဲ့ တစ်ခန်းတည်း နေတယ်။",
+   "answer": "Is it contagious?",
+   "wrong": {
+    "What a pretty colour!": [
+     "literal",
+     "Pink eye is an illness: the eye is red and sticky. It isn't a compliment!"
+    ],
+    "Is it a contagion?": [
+     "words",
+     "Use the adjective: Is it contagious? or Is it catching?"
+    ],
+    "I have the flu.": [
+     "reply",
+     "That's a different illness, and yours. Ask about hers."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te lo dice tu amiga. Compartes cuarto con ella.",
+     "wrong": {
+      "What a pretty colour!": "Pink eye es una enfermedad: conjuntivitis. ¡No es para un cumplido!",
+      "Is it a contagion?": "Usa el adjetivo: Is it contagious? o Is it catching?",
+      "I have the flu.": "Esa es otra enfermedad, y tuya. Pregunta por la de ella."
+     }
+    },
+    "fr": {
+     "my": "Votre amie vous le dit. Vous partagez une chambre avec elle.",
+     "wrong": {
+      "What a pretty colour!": "Pink eye est une maladie : la conjonctivite. Pas de quoi faire un compliment !",
+      "Is it a contagion?": "Employez l'adjectif : Is it contagious? ou Is it catching?",
+      "I have the flu.": "C'est une autre maladie, et la vôtre. Demandez des précisions sur la sienne."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली बताती है। आप उसके साथ एक ही कमरे में रहते हैं।",
+     "wrong": {
+      "What a pretty colour!": "Pink eye एक बीमारी है: आँख आना। तारीफ़ की बात नहीं!",
+      "Is it a contagion?": "विशेषण कहिए: Is it contagious? या Is it catching?",
+      "I have the flu.": "यह दूसरी बीमारी है, और आपकी। उसकी बीमारी के बारे में पूछिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn của bạn nói vậy. Bạn ở chung phòng với bạn ấy.",
+     "wrong": {
+      "What a pretty colour!": "Pink eye là bệnh đau mắt đỏ. Không phải để khen!",
+      "Is it a contagion?": "Hãy dùng tính từ: Is it contagious? hoặc Is it catching?",
+      "I have the flu.": "Đó là bệnh khác, của bạn. Hãy hỏi về bệnh của bạn ấy."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🇬🇧 At a doctor's in London · You vomited twice this morning.",
+   "my": "လန်ဒန်က ဆေးခန်းမှာ။ ဒီမနက် နှစ်ခါ အန်ခဲ့တယ်။",
+   "phrase": "I've been sick.",
+   "ok": true,
+   "tag": "words",
+   "tr": {
+    "es": {
+     "my": "Con un médico en Londres. Vomitaste dos veces esta mañana."
+    },
+    "fr": {
+     "my": "Chez un médecin à Londres. Vous avez vomi deux fois ce matin."
+    },
+    "hi": {
+     "my": "लंदन में डॉक्टर के यहाँ। आज सुबह आपको दो बार उल्टी हुई।"
+    },
+    "vi": {
+     "my": "Ở phòng khám tại London. Sáng nay bạn nôn hai lần."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🤧 You're sneezing a little · You have no fever, and you went to work as usual.",
+   "my": "နည်းနည်း နှာချေနေတယ်။ မဖျားဘူး၊ ပုံမှန်အတိုင်း အလုပ်သွားတယ်။",
+   "phrase": "I have the flu.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "The flu is much worse: fever, aches and days in bed. Say I have a cold.",
+   "tr": {
+    "es": {
+     "my": "Estornudas un poco. No tienes fiebre y fuiste a trabajar como siempre.",
+     "note": "The flu es mucho peor: fiebre, dolores y días en cama. Di I have a cold."
+    },
+    "fr": {
+     "my": "Vous éternuez un peu. Pas de fièvre, et vous êtes allé travailler comme d'habitude.",
+     "note": "The flu, c'est bien pire : fièvre, courbatures, plusieurs jours au lit. Dites I have a cold."
+    },
+    "hi": {
+     "my": "आपको हल्की छींकें आ रही हैं। बुख़ार नहीं है और आप रोज़ की तरह काम पर गए।",
+     "note": "The flu इससे कहीं बुरा है: बुख़ार, बदन दर्द और कई दिन बिस्तर पर। कहिए I have a cold."
+    },
+    "vi": {
+     "my": "Bạn hắt hơi chút ít. Không sốt, và bạn vẫn đi làm như thường.",
+     "note": "The flu nặng hơn nhiều: sốt, đau người, nằm giường mấy ngày. Hãy nói I have a cold."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🍽️ At dinner with people you don't know well · You can't eat tonight.",
+   "my": "သိပ်မရင်းနှီးတဲ့ လူတွေနဲ့ ညစာစားပွဲမှာ။ ဒီည မစားနိုင်ဘူး။",
+   "phrase": "I have diarrhoea.",
+   "ok": false,
+   "tag": "register",
+   "note": "That's for the doctor or the pharmacist. At the table, say I have an upset stomach.",
+   "tr": {
+    "es": {
+     "my": "En una cena con gente que no conoces bien. Hoy no puedes comer.",
+     "note": "Eso es para el médico o la farmacia. En la mesa, di I have an upset stomach."
+    },
+    "fr": {
+     "my": "À un dîner avec des gens que vous connaissez peu. Vous ne pouvez rien manger ce soir.",
+     "note": "C'est pour le médecin ou le pharmacien. À table, dites I have an upset stomach."
+    },
+    "hi": {
+     "my": "कम जान-पहचान वाले लोगों के साथ डिनर पर। आज आप खा नहीं सकते।",
+     "note": "यह डॉक्टर या दवा वाले के लिए है। खाने की मेज़ पर कहिए I have an upset stomach."
+    },
+    "vi": {
+     "my": "Ăn tối với những người bạn không thân. Tối nay bạn không ăn được.",
+     "note": "Câu đó nói với bác sĩ hay dược sĩ. Ở bàn ăn, hãy nói I have an upset stomach."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧼 You used a new soap · Now there are red spots on both your arms.",
+   "my": "ဆပ်ပြာအသစ် သုံးလိုက်တယ်။ အခု လက်နှစ်ဖက်လုံးမှာ အနီကွက်တွေ ထွက်နေတယ်။",
+   "phrase": "I have a rash.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Usaste un jabón nuevo. Ahora tienes manchas rojas en los dos brazos."
+    },
+    "fr": {
+     "my": "Vous avez utilisé un nouveau savon. Vous avez maintenant des plaques rouges sur les deux bras."
+    },
+    "hi": {
+     "my": "आपने नया साबुन लगाया। अब दोनों बाँहों पर लाल दाने हैं।"
+    },
+    "vi": {
+     "my": "Bạn dùng xà phòng mới. Giờ hai cánh tay nổi nốt đỏ."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I have a blocked nose.",
+   "cue": "👃 You can't smell your dinner",
+   "decoys": {
+    "closed": [
+     "literal",
+     "A door or a shop is closed. A nose is blocked."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "closed": "Una puerta o una tienda está closed. La nariz está blocked."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "closed": "Une porte ou un magasin est closed. Un nez est blocked."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "closed": "दरवाज़ा या दुकान closed होती है। नाक blocked होती है।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "closed": "Cửa hay cửa hàng thì closed. Mũi thì blocked."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I have high blood pressure.",
+   "cue": "🩺 The doctor has measured it",
+   "decoys": {
+    "tall": [
+     "words",
+     "People and trees are tall. Pressure, prices and temperatures are high."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "tall": "Las personas y los árboles son tall. La presión, los precios y la temperatura son high."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "tall": "Les gens et les arbres sont tall. La tension, les prix et la température sont high."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "tall": "लोग और पेड़ tall होते हैं। दबाव, दाम और तापमान high होते हैं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "tall": "Người và cây thì tall. Huyết áp, giá cả, nhiệt độ thì high."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I have an ear infection.",
+   "cue": "👂 Your ear hurts, and the doctor has looked at it",
+   "decoys": {
+    "a": [
+     "words",
+     "Before a vowel sound, use an: an ear, an infection."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "a": "Antes de un sonido vocálico se usa an: an ear, an infection."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "a": "Devant un son de voyelle, on emploie an : an ear, an infection."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "a": "स्वर ध्वनि से पहले an आता है: an ear, an infection."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "a": "Trước nguyên âm dùng an: an ear, an infection."
+     }
+    }
+   }
   }
  ]
 }

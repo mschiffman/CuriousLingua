@@ -82,6 +82,9 @@ def page(L):
                      + (f'<div class="tr" lang="{tr}">{e((l.get("tr") or {}).get(tr, ""))}</div>' if tr else "") + "</div>")
         body += (f'<h2>{e(sec["title"])}</h2>' if sec.get("title") else '<div class="gap"></div>') + rows
     notes = "".join(f"<li>{e(n)}</li>" for n in L.get("notes", ()))
+    keys = "".join(f'<p><b>{e(l.get("text") or l.get("romaji") or l.get("rom") or "")}</b></p><ul>'
+                   + "".join(f"<li><b>{e(k)}:</b> " + "<br>".join(e(x) for x in ([v] if isinstance(v, str) else v)) + "</li>" for k, v in l["more"].items())
+                   + "</ul>" for l in lines if l.get("more"))   # a line's "more": the breakdown of its key expression
     fonts = Path(ROOT, "assets", "fonts").as_uri() + "/"
     qr = qr_svg("https://" + url)
     chips = (f'<span class="code">{e(code)}</span>' if code else "") + f'<span>{e(build.lv(L.get("level")))}</span>' + (f'<span>{e(L["topic"])}</span>' if L.get("topic") else "")
@@ -111,7 +114,7 @@ h2{{font:600 14pt/1.2 Fraunces,"Noto Sans Myanmar","Yu Gothic","Malgun Gothic",s
 .row{{display:grid;grid-template-columns:15mm 1fr{" 1fr" if tr else ""};column-gap:5mm;padding:.8mm 0 .8mm 3mm;border-left:2.2pt solid var(--tone);margin-bottom:.8mm;break-inside:avoid}}
 .who{{font-size:7.5pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tone);padding-top:.7mm}}
 .say{{font-size:11pt}} .native{{display:block;font-size:10pt;color:#374151;margin-top:.3mm}} .tr{{color:#4B5563;font-size:9.5pt;padding-top:.4mm}}
-.notes{{margin-top:5mm;padding:3mm 5mm;border:.8pt solid #C9C0B0;border-radius:3mm;break-inside:avoid}} .notes h2{{margin:0 0 2mm;font-size:13pt}} .notes ul{{margin:0;padding-left:4.5mm;font-size:9pt;color:#374151}} .notes li{{margin-bottom:.8mm}}
+.notes{{margin-top:5mm;padding:3mm 5mm;border:.8pt solid #C9C0B0;border-radius:3mm;break-inside:avoid}} .notes h2{{margin:0 0 2mm;font-size:13pt}} .notes ul{{margin:0;padding-left:4.5mm;font-size:9pt;color:#374151}} .notes li{{margin-bottom:.8mm}} .keys{{break-inside:auto}} .keys p{{margin:2mm 0 1mm;font-size:10pt}}
 </style></head><body>
 <header><div><div class="kicker">{e(c["name"])} &middot; {e(C["strands"][L["strand"]][0])} &middot; Transcript{f" with {LANGS.get(tr, tr)}" if tr else ""}</div>
 <h1 lang="{c["lang"]}">{e(L.get("title", L["slug"]))}</h1>{f'<p class="sub">{e(L["subtitle"])}</p>' if L.get("subtitle") else ""}
@@ -119,6 +122,7 @@ h2{{font:600 14pt/1.2 Fraunces,"Noto Sans Myanmar","Yu Gothic","Malgun Gothic",s
 <div class="qr">{qr}<b>{e(url) if build.code_of(L) else e(DOMAIN)}</b><span>Listen to every line and take the quiz. Free, no account.</span></div></header>
 {body}
 {f'<div class="notes"><h2>Notes</h2><ul>{notes}</ul></div>' if notes else ""}
+{f'<div class="notes keys"><h2>Key expressions</h2>{keys}</div>' if keys else ""}
 </body></html>'''
 
 

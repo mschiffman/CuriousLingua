@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 17,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -826,5 +827,677 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "What should I do?",
+    "If I were you, I'd wait.",
+    "It's worth a try.",
+    "You'd better hurry.",
+    "I'll think about it."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Do you have any tips?",
+    "You should see a doctor.",
+    "Make sure you lock the door.",
+    "You have to wear a helmet.",
+    "I'm not sure that would work."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "You should see a doctor.": "You're right. I'll call the clinic.",
+    "You'd better hurry.": "Oh no! What time is it?",
+    "Do you have any tips?": "Yes. Practise a little every day.",
+    "Don't forget to bring your book.": "It's already in my bag.",
+    "Is it a good idea to buy this phone?": "No, the battery is terrible."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🤧 A friend has had a cough for two weeks.",
+   "my": "သူငယ်ချင်း ချောင်းဆိုးနေတာ နှစ်ပတ် ရှိပြီ။",
+   "answer": "You should see a doctor.",
+   "wrong": {
+    "You should to see a doctor.": [
+     "words",
+     "After should there's no to: should see."
+    ],
+    "You should look a doctor.": [
+     "literal",
+     "English says see a doctor."
+    ],
+    "I'll try that.": [
+     "reply",
+     "That's what your friend says after your advice."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga lleva dos semanas con tos.",
+     "wrong": {
+      "You should to see a doctor.": "Después de should no va to: should see.",
+      "You should look a doctor.": "En inglés se dice see a doctor.",
+      "I'll try that.": "Eso lo dice tu amiga después de tu consejo."
+     }
+    },
+    "fr": {
+     "my": "Une amie tousse depuis deux semaines.",
+     "wrong": {
+      "You should to see a doctor.": "Après should, pas de to : should see.",
+      "You should look a doctor.": "En anglais, on dit see a doctor.",
+      "I'll try that.": "C'est ce que votre amie répond à votre conseil."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली को दो हफ़्ते से खाँसी है।",
+     "wrong": {
+      "You should to see a doctor.": "should के बाद to नहीं आता: should see.",
+      "You should look a doctor.": "अंग्रेज़ी में see a doctor कहते हैं।",
+      "I'll try that.": "यह आपकी सलाह के बाद आपकी सहेली कहेगी।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn bị ho hai tuần nay.",
+     "wrong": {
+      "You should to see a doctor.": "Sau should không có to: should see.",
+      "You should look a doctor.": "Tiếng Anh nói see a doctor.",
+      "I'll try that.": "Đó là câu bạn ấy nói sau lời khuyên của bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🛂 You can't find your passport · Your flight is tomorrow · You ask a friend.",
+   "my": "ပတ်စ်ပို့ ရှာမတွေ့ဘူး။ လေယာဉ်က မနက်ဖြန်။ သူငယ်ချင်းကို မေးတယ်။",
+   "answer": "What should I do?",
+   "wrong": {
+    "What I should do?": [
+     "words",
+     "In a question, should comes before I: What should I do?"
+    ],
+    "Thanks for the advice.": [
+     "moment",
+     "Your friend hasn't said anything yet. Ask first."
+    ],
+    "I'll think about it.": [
+     "meaning",
+     "That answers someone's suggestion. You need help now."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "No encuentras tu pasaporte. Tu vuelo es mañana. Le preguntas a un amigo.",
+     "wrong": {
+      "What I should do?": "En una pregunta, should va antes de I: What should I do?",
+      "Thanks for the advice.": "Tu amigo todavía no te ha dicho nada. Primero pregunta.",
+      "I'll think about it.": "Eso responde a una sugerencia. Tú necesitas ayuda ahora."
+     }
+    },
+    "fr": {
+     "my": "Vous ne trouvez pas votre passeport. Votre vol est demain. Vous demandez à un ami.",
+     "wrong": {
+      "What I should do?": "Dans une question, should passe avant I : What should I do?",
+      "Thanks for the advice.": "Votre ami n'a encore rien dit. Demandez d'abord.",
+      "I'll think about it.": "Cela répond à une suggestion. Vous avez besoin d'aide maintenant."
+     }
+    },
+    "hi": {
+     "my": "आपको पासपोर्ट नहीं मिल रहा। उड़ान कल है। आप एक दोस्त से पूछते हैं।",
+     "wrong": {
+      "What I should do?": "सवाल में should, I से पहले आता है: What should I do?",
+      "Thanks for the advice.": "दोस्त ने अभी कुछ कहा ही नहीं। पहले पूछिए।",
+      "I'll think about it.": "यह किसी सुझाव का जवाब है। आपको तो अभी मदद चाहिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn không tìm thấy hộ chiếu. Mai bạn bay. Bạn hỏi một người bạn.",
+     "wrong": {
+      "What I should do?": "Trong câu hỏi, should đứng trước I: What should I do?",
+      "Thanks for the advice.": "Bạn ấy chưa nói gì. Hãy hỏi trước đã.",
+      "I'll think about it.": "Câu đó đáp lại một gợi ý. Bạn cần giúp ngay bây giờ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "👴 An older colleague is driving home · The roads are busy · You want to be polite.",
+   "my": "အသက်ကြီးတဲ့ လုပ်ဖော်ကိုင်ဖက်က ကားမောင်း ပြန်မယ်။ လမ်းတွေ ကားများနေတယ်။ ယဉ်ယဉ်ကျေးကျေး ပြောချင်တယ်။",
+   "answer": "It might be a good idea to leave early.",
+   "wrong": {
+    "You'd better hurry.": [
+     "strength",
+     "That's a strong warning: something bad will happen if he doesn't."
+    ],
+    "You must leave now!": [
+     "strength",
+     "That's an order. To an older colleague, make it soft."
+    ],
+    "You shouldn't stay up so late.": [
+     "meaning",
+     "That's about going to bed late, not about the traffic."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un colega mayor regresa a casa en coche. Hay mucho tráfico. Quieres ser cortés.",
+     "wrong": {
+      "You'd better hurry.": "Es una advertencia fuerte: si no lo hace, pasará algo malo.",
+      "You must leave now!": "Eso es una orden. Con un colega mayor, dilo con suavidad.",
+      "You shouldn't stay up so late.": "Eso habla de acostarse tarde, no del tráfico."
+     }
+    },
+    "fr": {
+     "my": "Un collègue plus âgé rentre en voiture. Les routes sont chargées. Vous voulez être poli.",
+     "wrong": {
+      "You'd better hurry.": "C'est un avertissement : sinon, il arrivera quelque chose de fâcheux.",
+      "You must leave now!": "C'est un ordre. Avec un collègue plus âgé, adoucissez.",
+      "You shouldn't stay up so late.": "Cela parle de se coucher tard, pas de la circulation."
+     }
+    },
+    "hi": {
+     "my": "एक बुज़ुर्ग सहकर्मी गाड़ी से घर जा रहे हैं। सड़कों पर भीड़ है। आप विनम्रता से कहना चाहते हैं।",
+     "wrong": {
+      "You'd better hurry.": "यह कड़ी चेतावनी है: न किया तो कुछ बुरा होगा।",
+      "You must leave now!": "यह हुक्म है। बुज़ुर्ग सहकर्मी से नरमी से कहिए।",
+      "You shouldn't stay up so late.": "यह देर रात तक जागने के बारे में है, ट्रैफ़िक के बारे में नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Một đồng nghiệp lớn tuổi sắp lái xe về. Đường đông. Bạn muốn nói lịch sự.",
+     "wrong": {
+      "You'd better hurry.": "Đó là lời cảnh báo mạnh: nếu không thì sẽ có chuyện không hay.",
+      "You must leave now!": "Đó là mệnh lệnh. Với đồng nghiệp lớn tuổi, hãy nói nhẹ hơn.",
+      "You shouldn't stay up so late.": "Câu đó nói về việc thức khuya, không phải giao thông."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚌 The school bus leaves in three minutes · Your brother is still eating.",
+   "my": "ကျောင်းကားက သုံးမိနစ်အတွင်း ထွက်မယ်။ မောင်လေးက စားလို့ မပြီးသေးဘူး။",
+   "answer": "You'd better hurry.",
+   "wrong": {
+    "You'd better to hurry.": [
+     "words",
+     "After you'd better there's no to: You'd better hurry."
+    ],
+    "If I were you, I'd wait.": [
+     "meaning",
+     "That tells him to wait. He'll miss the bus!"
+    ],
+    "It might be a good idea to leave early.": [
+     "strength",
+     "Too soft and too late. With three minutes left, give a strong warning."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El autobús escolar sale en tres minutos. Tu hermano sigue comiendo.",
+     "wrong": {
+      "You'd better to hurry.": "Después de you'd better no va to: You'd better hurry.",
+      "If I were you, I'd wait.": "Eso le dice que espere. ¡Va a perder el autobús!",
+      "It might be a good idea to leave early.": "Muy suave y ya es tarde para eso. Con tres minutos, da una advertencia fuerte."
+     }
+    },
+    "fr": {
+     "my": "Le car scolaire part dans trois minutes. Votre frère mange encore.",
+     "wrong": {
+      "You'd better to hurry.": "Après you'd better, pas de to : You'd better hurry.",
+      "If I were you, I'd wait.": "Cela lui dit d'attendre. Il va rater le car !",
+      "It might be a good idea to leave early.": "Trop doux, et trop tard. À trois minutes du départ, avertissez clairement."
+     }
+    },
+    "hi": {
+     "my": "स्कूल बस तीन मिनट में निकलेगी। आपका भाई अभी खा ही रहा है।",
+     "wrong": {
+      "You'd better to hurry.": "you'd better के बाद to नहीं आता: You'd better hurry.",
+      "If I were you, I'd wait.": "यह उसे रुकने को कहता है। उसकी बस छूट जाएगी!",
+      "It might be a good idea to leave early.": "बहुत नरम, और अब देर हो चुकी। तीन मिनट बचे हैं, कड़ी चेतावनी दीजिए।"
+     }
+    },
+    "vi": {
+     "my": "Ba phút nữa xe buýt trường chạy. Em trai bạn vẫn đang ăn.",
+     "wrong": {
+      "You'd better to hurry.": "Sau you'd better không có to: You'd better hurry.",
+      "If I were you, I'd wait.": "Câu đó khuyên em ấy đợi. Em ấy sẽ lỡ xe mất!",
+      "It might be a good idea to leave early.": "Quá nhẹ và cũng quá muộn. Còn ba phút thì phải cảnh báo mạnh."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🛵 You rent out motorbikes · You explain the law to a tourist.",
+   "my": "ကိုယ်က မော်တော်ဆိုင်ကယ် ငှားပေးတယ်။ ခရီးသွားဧည့်သည်ကို ဥပဒေအကြောင်း ရှင်းပြတယ်။",
+   "answer": "You have to wear a helmet.",
+   "wrong": {
+    "You could wear a helmet.": [
+     "strength",
+     "Could is only an idea. The law gives no choice: have to."
+    ],
+    "You don't have to wear a helmet.": [
+     "meaning",
+     "Don't have to means it isn't necessary. That's the opposite!"
+    ],
+    "Make sure you lock the door.": [
+     "meaning",
+     "That's about a door. You're talking about safety on the road."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Rentas motos. Le explicas la ley a un turista.",
+     "wrong": {
+      "You could wear a helmet.": "Could es solo una idea. La ley no da opción: have to.",
+      "You don't have to wear a helmet.": "Don't have to quiere decir que no es necesario. ¡Es lo contrario!",
+      "Make sure you lock the door.": "Eso habla de una puerta. Tú hablas de seguridad en la calle."
+     }
+    },
+    "fr": {
+     "my": "Vous louez des motos. Vous expliquez la loi à un touriste.",
+     "wrong": {
+      "You could wear a helmet.": "Could n'est qu'une idée. La loi ne laisse pas le choix : have to.",
+      "You don't have to wear a helmet.": "Don't have to veut dire que ce n'est pas obligatoire. C'est le contraire !",
+      "Make sure you lock the door.": "Cela parle d'une porte. Vous parlez de sécurité routière."
+     }
+    },
+    "hi": {
+     "my": "आप मोटरबाइक किराए पर देते हैं। आप एक पर्यटक को क़ानून समझा रहे हैं।",
+     "wrong": {
+      "You could wear a helmet.": "Could बस एक सुझाव है। क़ानून में चुनाव नहीं होता: have to.",
+      "You don't have to wear a helmet.": "Don't have to का मतलब है ज़रूरी नहीं। यह तो उल्टा है!",
+      "Make sure you lock the door.": "यह दरवाज़े के बारे में है। आप तो सड़क सुरक्षा की बात कर रहे हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn cho thuê xe máy. Bạn giải thích luật cho khách du lịch.",
+     "wrong": {
+      "You could wear a helmet.": "Could chỉ là gợi ý. Luật không cho lựa chọn: have to.",
+      "You don't have to wear a helmet.": "Don't have to nghĩa là không cần. Ngược hẳn rồi!",
+      "Make sure you lock the door.": "Câu đó nói về cái cửa. Bạn đang nói về an toàn khi đi xe."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "💻 Your aunt's computer is frozen · You suggest a first step.",
+   "my": "အဒေါ်ရဲ့ ကွန်ပျူတာ ဟန်းနေတယ်။ အရင်ဆုံး လုပ်သင့်တာကို အကြံပေးတယ်။",
+   "answer": "Have you tried turning it off and on?",
+   "wrong": {
+    "Have you tried turn it off and on?": [
+     "words",
+     "After tried, the suggestion takes -ing: tried turning."
+    ],
+    "Is it a good idea to buy this phone?": [
+     "meaning",
+     "That asks for her opinion about a phone. She needs help with her computer."
+    ],
+    "You'd better hurry.": [
+     "meaning",
+     "That's for someone who may be late. A frozen computer won't go faster!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "La computadora de tu tía se trabó. Le sugieres un primer paso.",
+     "wrong": {
+      "Have you tried turn it off and on?": "Después de tried, la sugerencia lleva -ing: tried turning.",
+      "Is it a good idea to buy this phone?": "Eso le pide su opinión sobre un teléfono. Ella necesita ayuda con la computadora.",
+      "You'd better hurry.": "Eso es para alguien que puede llegar tarde. ¡Una computadora trabada no se apura!"
+     }
+    },
+    "fr": {
+     "my": "L'ordinateur de votre tante est bloqué. Vous lui suggérez une première chose à faire.",
+     "wrong": {
+      "Have you tried turn it off and on?": "Après tried, la suggestion prend -ing : tried turning.",
+      "Is it a good idea to buy this phone?": "Cela lui demande son avis sur un téléphone. Elle a besoin d'aide pour son ordinateur.",
+      "You'd better hurry.": "C'est pour quelqu'un qui risque d'être en retard. Un ordinateur bloqué n'ira pas plus vite !"
+     }
+    },
+    "hi": {
+     "my": "आपकी मौसी का कंप्यूटर अटक गया है। आप पहला क़दम सुझाते हैं।",
+     "wrong": {
+      "Have you tried turn it off and on?": "सुझाव में tried के बाद -ing लगता है: tried turning.",
+      "Is it a good idea to buy this phone?": "यह फ़ोन के बारे में उनकी राय पूछना है। उन्हें तो कंप्यूटर में मदद चाहिए।",
+      "You'd better hurry.": "यह उसके लिए है जिसे देर हो सकती है। अटका कंप्यूटर इससे तेज़ नहीं होगा!"
+     }
+    },
+    "vi": {
+     "my": "Máy tính của dì bạn bị treo. Bạn gợi ý bước đầu tiên.",
+     "wrong": {
+      "Have you tried turn it off and on?": "Sau tried, lời gợi ý dùng -ing: tried turning.",
+      "Is it a good idea to buy this phone?": "Câu đó hỏi ý kiến dì về điện thoại. Dì đang cần giúp về máy tính.",
+      "You'd better hurry.": "Câu đó dành cho người sắp trễ. Máy bị treo đâu có nhanh hơn!"
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Why don't you ask your teacher?",
+   "scene": "📘 You don't understand the homework · You like this idea.",
+   "my": "အိမ်စာ နားမလည်ဘူး။ ဒီအကြံကို ကြိုက်တယ်။",
+   "answer": "That's a good idea.",
+   "wrong": {
+    "Because I don't want.": [
+     "literal",
+     "Why don't you…? is a friendly suggestion here, not a question about your reasons."
+    ],
+    "I'm not sure that would work.": [
+     "meaning",
+     "That politely doubts the advice. You like it."
+    ],
+    "What should I do?": [
+     "reply",
+     "You've just been told: ask your teacher."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "No entiendes la tarea. Te gusta la idea.",
+     "wrong": {
+      "Because I don't want.": "Aquí Why don't you…? es una sugerencia amable, no una pregunta sobre tus razones.",
+      "I'm not sure that would work.": "Eso pone en duda el consejo con cortesía. A ti sí te gusta.",
+      "What should I do?": "Te lo acaban de decir: pregúntale a tu maestro."
+     }
+    },
+    "fr": {
+     "my": "Vous ne comprenez pas les devoirs. L'idée vous plaît.",
+     "wrong": {
+      "Because I don't want.": "Ici, Why don't you…? est une suggestion amicale, pas une question sur vos raisons.",
+      "I'm not sure that would work.": "Cela met poliment le conseil en doute. Or il vous plaît.",
+      "What should I do?": "On vient de vous le dire : demandez à votre professeur."
+     }
+    },
+    "hi": {
+     "my": "आपको गृहकार्य समझ नहीं आ रहा। यह सुझाव आपको पसंद है।",
+     "wrong": {
+      "Because I don't want.": "यहाँ Why don't you…? एक दोस्ताना सुझाव है, कारण पूछना नहीं।",
+      "I'm not sure that would work.": "यह विनम्रता से सलाह पर शक जताना है। आपको तो वह पसंद है।",
+      "What should I do?": "अभी तो बताया गया: अध्यापक से पूछिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn không hiểu bài tập. Bạn thích ý này.",
+     "wrong": {
+      "Because I don't want.": "Why don't you…? ở đây là gợi ý thân thiện, không phải hỏi lý do.",
+      "I'm not sure that would work.": "Câu đó là lịch sự tỏ ý nghi ngờ. Bạn thì thích ý này mà.",
+      "What should I do?": "Người ta vừa khuyên rồi: hỏi thầy cô."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "If I were you, I'd wait.",
+   "scene": "🏠 You want to buy a house · You haven't decided yet.",
+   "my": "အိမ်ဝယ်ချင်တယ်။ မဆုံးဖြတ်ရသေးဘူး။",
+   "answer": "I'll think about it.",
+   "wrong": {
+    "You're not me.": [
+     "register",
+     "That sounds rude. The speaker is only imagining being in your place."
+    ],
+    "You'd better hurry.": [
+     "reply",
+     "That pushes the other person. You're the one with the decision."
+    ],
+    "Do you have any tips?": [
+     "reply",
+     "You've just been given some advice. Answer it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Quieres comprar una casa. Todavía no has decidido.",
+     "wrong": {
+      "You're not me.": "Eso suena grosero. La persona solo se imagina en tu lugar.",
+      "You'd better hurry.": "Eso apura a la otra persona. Quien tiene que decidir eres tú.",
+      "Do you have any tips?": "Te acaban de dar un consejo. Responde a eso."
+     }
+    },
+    "fr": {
+     "my": "Vous voulez acheter une maison. Vous n'avez pas encore décidé.",
+     "wrong": {
+      "You're not me.": "C'est impoli. La personne s'imagine seulement à votre place.",
+      "You'd better hurry.": "Cela presse l'autre personne. C'est vous qui devez décider.",
+      "Do you have any tips?": "On vient de vous donner un conseil. Répondez-y."
+     }
+    },
+    "hi": {
+     "my": "आप घर ख़रीदना चाहते हैं। आपने अभी फ़ैसला नहीं किया।",
+     "wrong": {
+      "You're not me.": "यह रूखा लगता है। बोलने वाला तो बस ख़ुद को आपकी जगह सोच रहा है।",
+      "You'd better hurry.": "यह सामने वाले से जल्दी करने को कहता है। फ़ैसला तो आपको करना है।",
+      "Do you have any tips?": "अभी तो आपको सलाह मिली है। उसका जवाब दीजिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn muốn mua nhà. Bạn chưa quyết định.",
+     "wrong": {
+      "You're not me.": "Câu đó nghe vô lễ. Người nói chỉ đang đặt mình vào vị trí của bạn.",
+      "You'd better hurry.": "Câu đó giục người kia. Người phải quyết định là bạn.",
+      "Do you have any tips?": "Bạn vừa được khuyên rồi. Hãy đáp lại lời khuyên đó."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 You have a problem at work · You go to a kind, experienced colleague.",
+   "my": "အလုပ်မှာ ပြဿနာ ရှိတယ်။ သဘောကောင်းပြီး အတွေ့အကြုံရှိတဲ့ လုပ်ဖော်ကိုင်ဖက်ဆီ သွားတယ်။",
+   "phrase": "Can I ask your advice?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Tienes un problema en el trabajo. Vas con una colega amable y con experiencia."
+    },
+    "fr": {
+     "my": "Vous avez un problème au travail. Vous allez voir une collègue gentille et expérimentée."
+    },
+    "hi": {
+     "my": "दफ़्तर में आपको एक समस्या है। आप एक भली और अनुभवी सहकर्मी के पास जाते हैं।"
+    },
+    "vi": {
+     "my": "Bạn gặp khó khăn ở chỗ làm. Bạn đến gặp một đồng nghiệp tốt bụng và nhiều kinh nghiệm."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🚗 After four beers, a friend says: I'll drive home.",
+   "my": "ဘီယာ လေးခွက် သောက်ပြီး သူငယ်ချင်းက ကားမောင်း ပြန်မယ်လို့ ပြောတယ်။",
+   "phrase": "That's a good idea.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "That agrees with him, and it's dangerous. Say You shouldn't drive. Let's get a taxi.",
+   "tr": {
+    "es": {
+     "my": "Después de cuatro cervezas, un amigo dice: I'll drive home.",
+     "note": "Eso es darle la razón, y es peligroso. Di You shouldn't drive. Let's get a taxi."
+    },
+    "fr": {
+     "my": "Après quatre bières, un ami dit : I'll drive home.",
+     "note": "C'est l'approuver, et c'est dangereux. Dites You shouldn't drive. Let's get a taxi."
+    },
+    "hi": {
+     "my": "चार बीयर पीने के बाद एक दोस्त कहता है: I'll drive home.",
+     "note": "यह उसकी बात मान लेना है, और यह ख़तरनाक है। कहिए You shouldn't drive. Let's get a taxi."
+    },
+    "vi": {
+     "my": "Uống bốn cốc bia xong, một người bạn nói: I'll drive home.",
+     "note": "Câu đó là đồng ý, mà như vậy thì nguy hiểm. Hãy nói You shouldn't drive. Let's get a taxi."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🥱 Your boss yawns in the morning meeting.",
+   "my": "မနက်ပိုင်း အစည်းအဝေးမှာ သူဌေးက သမ်းနေတယ်။",
+   "phrase": "You shouldn't stay up so late.",
+   "ok": false,
+   "tag": "register",
+   "note": "It sounds like a parent speaking to a child. Use it with family and close friends, not with your boss.",
+   "tr": {
+    "es": {
+     "my": "Tu jefe bosteza en la junta de la mañana.",
+     "note": "Suena a un padre hablando con su hijo. Úsalo con la familia y amigos cercanos, no con tu jefe."
+    },
+    "fr": {
+     "my": "Votre patron bâille pendant la réunion du matin.",
+     "note": "On croirait un parent qui parle à son enfant. À employer en famille ou entre amis proches, pas avec un patron."
+    },
+    "hi": {
+     "my": "सुबह की मीटिंग में आपके बॉस जम्हाई लेते हैं।",
+     "note": "यह माता-पिता का बच्चे को टोकना लगता है। इसे परिवार और क़रीबी दोस्तों से कहिए, बॉस से नहीं।"
+    },
+    "vi": {
+     "my": "Sếp bạn ngáp trong cuộc họp buổi sáng.",
+     "note": "Nghe như cha mẹ nói với con. Hãy dùng với gia đình và bạn thân, đừng nói với sếp."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📦 Your neighbour is trying to move a heavy table alone · You speak gently.",
+   "my": "အိမ်နီးချင်းက လေးလံတဲ့ စားပွဲကို တစ်ယောက်တည်း ရွှေ့နေတယ်။ ညင်ညင်သာသာ ပြောတယ်။",
+   "phrase": "You could always ask for help.",
+   "ok": true,
+   "tag": "strength",
+   "tr": {
+    "es": {
+     "my": "Tu vecino intenta mover solo una mesa pesada. Le hablas con suavidad."
+    },
+    "fr": {
+     "my": "Votre voisin essaie de déplacer seul une table lourde. Vous lui parlez gentiment."
+    },
+    "hi": {
+     "my": "आपका पड़ोसी अकेले भारी मेज़ हटाने की कोशिश कर रहा है। आप नरमी से कहते हैं।"
+    },
+    "vi": {
+     "my": "Hàng xóm đang cố một mình dời cái bàn nặng. Bạn nói nhẹ nhàng."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can I ask your advice?",
+   "cue": "🙏 Before you explain your problem",
+   "decoys": {
+    "advices": [
+     "words",
+     "Advice never takes an s: some advice, a piece of advice."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "advices": "Advice nunca lleva s: some advice, a piece of advice."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "advices": "Advice ne prend jamais de s : some advice, a piece of advice."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "advices": "Advice में कभी s नहीं लगता: some advice, a piece of advice."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "advices": "Advice không bao giờ thêm s: some advice, a piece of advice."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "If I were you, I'd wait.",
+   "cue": "🌧️ Your friend wants to go out in heavy rain",
+   "decoys": {
+    "am": [
+     "words",
+     "You're only imagining it, so it's If I were you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "am": "Solo lo imaginas, por eso se dice If I were you."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "am": "Ce n'est qu'imaginé : on dit If I were you."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "am": "यह बस कल्पना है, इसलिए If I were you."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "am": "Chỉ là tưởng tượng, nên nói If I were you."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "It's worth a try.",
+   "cue": "🤞 It might not work, but why not?",
+   "decoys": {
+    "to": [
+     "words",
+     "Not worth to try. Say worth a try, or worth trying."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "No se dice worth to try. Di worth a try o worth trying."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "On ne dit pas worth to try, mais worth a try ou worth trying."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "worth to try नहीं कहते। कहिए worth a try या worth trying."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Không nói worth to try. Hãy nói worth a try hoặc worth trying."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "strength": {
+   "my": "Match the strength: a soft idea (could), normal advice (should), a warning (you'd better) or a rule (have to).",
+   "es": "Ajusta la fuerza: una idea suave (could), un consejo normal (should), una advertencia (you'd better) o una regla (have to).",
+   "fr": "Dosez la force : une idée douce (could), un conseil normal (should), un avertissement (you'd better) ou une règle (have to).",
+   "hi": "ज़ोर का ध्यान रखिए: हल्का सुझाव (could), आम सलाह (should), चेतावनी (you'd better) या नियम (have to)।",
+   "vi": "Chọn đúng mức độ: gợi ý nhẹ (could), lời khuyên thường (should), cảnh báo (you'd better) hay quy định (have to)."
+  }
+ }
 }

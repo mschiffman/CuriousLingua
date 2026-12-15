@@ -23,6 +23,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 23,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -888,5 +889,691 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Which page?",
+    "Is this right?",
+    "Whose turn is it?",
+    "I've finished.",
+    "Put up your hand."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "May I come in?",
+    "Can I borrow an eraser?",
+    "I need more time.",
+    "Work in pairs.",
+    "When is the test?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Whose turn is it?": "It's mine. Give me the dice.",
+    "What's the homework?": "Exercise four, on page twenty.",
+    "Is it break time?": "Not yet. Ten more minutes.",
+    "Can I go to the toilet?": "Yes, but be quick.",
+    "When is the test?": "Next Friday."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚪 You're late · The lesson has started · You stand at the door.",
+   "my": "နောက်ကျသွားတယ်။ အတန်း စနေပြီ။ တံခါးဝမှာ ရပ်နေတယ်။",
+   "answer": "May I come in?",
+   "wrong": {
+    "I can come in?": [
+     "words",
+     "In a question, can or may comes first: May I come in?"
+    ],
+    "Here!": [
+     "moment",
+     "That's for when the teacher reads your name from the list."
+    ],
+    "Can I go to the toilet?": [
+     "meaning",
+     "That asks to leave the room. You want to enter."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Llegas tarde. La clase ya empezó. Estás en la puerta.",
+     "wrong": {
+      "I can come in?": "En una pregunta, can o may va primero: May I come in?",
+      "Here!": "Eso es para cuando el maestro lee tu nombre de la lista.",
+      "Can I go to the toilet?": "Eso es para salir del salón. Tú quieres entrar."
+     }
+    },
+    "fr": {
+     "my": "Vous êtes en retard. Le cours a commencé. Vous êtes à la porte.",
+     "wrong": {
+      "I can come in?": "Dans une question, can ou may vient en premier : May I come in?",
+      "Here!": "C'est pour quand le professeur fait l'appel.",
+      "Can I go to the toilet?": "C'est pour sortir. Vous voulez entrer."
+     }
+    },
+    "hi": {
+     "my": "आपको देर हो गई। कक्षा शुरू हो चुकी है। आप दरवाज़े पर खड़े हैं।",
+     "wrong": {
+      "I can come in?": "सवाल में can या may पहले आता है: May I come in?",
+      "Here!": "यह तब कहते हैं जब अध्यापक हाज़िरी में आपका नाम पुकारें।",
+      "Can I go to the toilet?": "यह बाहर जाने के लिए है। आप तो अंदर आना चाहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đến muộn. Giờ học đã bắt đầu. Bạn đứng ở cửa.",
+     "wrong": {
+      "I can come in?": "Trong câu hỏi, can hoặc may đứng đầu: May I come in?",
+      "Here!": "Câu đó dùng khi thầy cô điểm danh tên bạn.",
+      "Can I go to the toilet?": "Câu đó là xin ra ngoài. Bạn muốn vào mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📋 The teacher is reading the names · She reads yours.",
+   "my": "ဆရာမက နာမည်တွေ ခေါ်နေတယ်။ ကိုယ့်နာမည်ကို ခေါ်လိုက်တယ်။",
+   "answer": "Here!",
+   "wrong": {
+    "I have!": [
+     "literal",
+     "Have doesn't say that you're in the room. The answer is Here! or Present!"
+    ],
+    "It's my turn.": [
+     "meaning",
+     "That's for a game or a line."
+    ],
+    "Which page?": [
+     "meaning",
+     "That's about the book. She only wants to know if you're here."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "La maestra pasa lista. Lee tu nombre.",
+     "wrong": {
+      "I have!": "Have no dice que estás en el salón. Se contesta Here! o Present!",
+      "It's my turn.": "Eso es para un juego o una fila.",
+      "Which page?": "Eso es sobre el libro. Ella solo quiere saber si estás."
+     }
+    },
+    "fr": {
+     "my": "La professeure fait l'appel. Elle lit votre nom.",
+     "wrong": {
+      "I have!": "Have ne dit pas que vous êtes là. On répond Here! ou Present!",
+      "It's my turn.": "C'est pour un jeu ou une file d'attente.",
+      "Which page?": "Cela concerne le livre. Elle veut seulement savoir si vous êtes là."
+     }
+    },
+    "hi": {
+     "my": "अध्यापिका हाज़िरी ले रही हैं। वे आपका नाम पुकारती हैं।",
+     "wrong": {
+      "I have!": "Have से यह पता नहीं चलता कि आप कक्षा में हैं। जवाब है Here! या Present!",
+      "It's my turn.": "यह खेल या लाइन के लिए है।",
+      "Which page?": "यह किताब के बारे में है। वे तो बस जानना चाहती हैं कि आप आए हैं या नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Cô giáo đang điểm danh. Cô đọc tên bạn.",
+     "wrong": {
+      "I have!": "Have không nói rằng bạn có mặt. Câu trả lời là Here! hoặc Present!",
+      "It's my turn.": "Câu đó dùng trong trò chơi hay khi xếp hàng.",
+      "Which page?": "Câu đó hỏi về sách. Cô chỉ muốn biết bạn có mặt không."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "✏️ You wrote a word wrong · Your classmate has an eraser.",
+   "my": "စကားလုံးတစ်လုံး မှားရေးမိတယ်။ အတန်းဖော်မှာ ခဲဖျက် ရှိတယ်။",
+   "answer": "Can I borrow an eraser?",
+   "wrong": {
+    "Can you borrow me an eraser?": [
+     "words",
+     "I borrow, you lend: Can I borrow…? or Can you lend me…?"
+    ],
+    "Give me your eraser!": [
+     "register",
+     "That's an order. Ask politely: Can I borrow an eraser?"
+    ],
+    "I don't have a pencil.": [
+     "meaning",
+     "You have a pencil. You need to rub out a word."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Escribiste mal una palabra. Tu compañera tiene un borrador.",
+     "wrong": {
+      "Can you borrow me an eraser?": "Yo pido prestado (borrow), tú prestas (lend): Can I borrow…? o Can you lend me…?",
+      "Give me your eraser!": "Eso es una orden. Pídelo con cortesía: Can I borrow an eraser?",
+      "I don't have a pencil.": "Lápiz sí tienes. Necesitas borrar una palabra."
+     }
+    },
+    "fr": {
+     "my": "Vous avez mal écrit un mot. Votre camarade a une gomme.",
+     "wrong": {
+      "Can you borrow me an eraser?": "J'emprunte (borrow), vous prêtez (lend) : Can I borrow…? ou Can you lend me…?",
+      "Give me your eraser!": "C'est un ordre. Demandez poliment : Can I borrow an eraser?",
+      "I don't have a pencil.": "Vous avez un crayon. Vous devez effacer un mot."
+     }
+    },
+    "hi": {
+     "my": "आपने एक शब्द ग़लत लिखा। आपकी सहपाठी के पास रबर है।",
+     "wrong": {
+      "Can you borrow me an eraser?": "लेने वाला borrow करता है, देने वाला lend: Can I borrow…? या Can you lend me…?",
+      "Give me your eraser!": "यह हुक्म है। विनम्रता से माँगिए: Can I borrow an eraser?",
+      "I don't have a pencil.": "पेंसिल तो आपके पास है। आपको एक शब्द मिटाना है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn viết sai một chữ. Bạn cùng lớp có cục tẩy.",
+     "wrong": {
+      "Can you borrow me an eraser?": "Người mượn thì borrow, người cho mượn thì lend: Can I borrow…? hoặc Can you lend me…?",
+      "Give me your eraser!": "Đó là ra lệnh. Hãy hỏi lịch sự: Can I borrow an eraser?",
+      "I don't have a pencil.": "Bạn có bút chì rồi. Bạn cần tẩy một chữ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "⏱️ The teacher says: Time's up! · You have two questions left.",
+   "my": "ဆရာက အချိန်ပြည့်ပြီလို့ ပြောတယ်။ မေးခွန်း နှစ်ခု ကျန်သေးတယ်။",
+   "answer": "I need more time.",
+   "wrong": {
+    "I need more times.": [
+     "words",
+     "Minutes and hours are time, with no s. Times means occasions: three times."
+    ],
+    "I've finished.": [
+     "meaning",
+     "You haven't: two questions are left."
+    ],
+    "Is it break time?": [
+     "meaning",
+     "That asks about the rest between lessons."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El maestro dice: Time's up! Te faltan dos preguntas.",
+     "wrong": {
+      "I need more times.": "Los minutos y las horas son time, sin s. Times son veces: three times.",
+      "I've finished.": "Todavía no: te faltan dos preguntas.",
+      "Is it break time?": "Eso pregunta por el recreo."
+     }
+    },
+    "fr": {
+     "my": "Le professeur dit : Time's up! Il vous reste deux questions.",
+     "wrong": {
+      "I need more times.": "Les minutes et les heures, c'est time, sans s. Times, ce sont des fois : three times.",
+      "I've finished.": "Pas encore : il reste deux questions.",
+      "Is it break time?": "Cela demande si c'est la récréation."
+     }
+    },
+    "hi": {
+     "my": "अध्यापक कहते हैं: Time's up! आपके दो सवाल बाक़ी हैं।",
+     "wrong": {
+      "I need more times.": "मिनट और घंटों के लिए time, बिना s के। Times का मतलब है बार: three times.",
+      "I've finished.": "अभी नहीं: दो सवाल बाक़ी हैं।",
+      "Is it break time?": "यह छुट्टी के बारे में पूछता है।"
+     }
+    },
+    "vi": {
+     "my": "Thầy nói: Time's up! Bạn còn hai câu chưa làm.",
+     "wrong": {
+      "I need more times.": "Thời gian là time, không có s. Times là số lần: three times.",
+      "I've finished.": "Chưa xong mà: còn hai câu.",
+      "Is it break time?": "Câu đó hỏi giờ ra chơi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🤒 You were absent yesterday · You ask a classmate about the exercises to do at home.",
+   "my": "မနေ့က ကျောင်းပျက်တယ်။ အိမ်မှာ လုပ်ရမယ့် လေ့ကျင့်ခန်းတွေအကြောင်း အတန်းဖော်ကို မေးတယ်။",
+   "answer": "What's the homework?",
+   "wrong": {
+    "What are the homeworks?": [
+     "words",
+     "Homework never takes an s."
+    ],
+    "I forgot my homework.": [
+     "meaning",
+     "That means you don't have it with you. You don't even know what it is yet."
+    ],
+    "Can I check my answers?": [
+     "moment",
+     "That's for later, when you've done the exercises."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ayer faltaste. Le preguntas a un compañero por los ejercicios para la casa.",
+     "wrong": {
+      "What are the homeworks?": "Homework nunca lleva s.",
+      "I forgot my homework.": "Eso quiere decir que no la traes. Tú ni siquiera sabes cuál es.",
+      "Can I check my answers?": "Eso es para después, cuando ya hiciste los ejercicios."
+     }
+    },
+    "fr": {
+     "my": "Vous étiez absent hier. Vous demandez à un camarade les exercices à faire à la maison.",
+     "wrong": {
+      "What are the homeworks?": "Homework ne prend jamais de s.",
+      "I forgot my homework.": "Cela veut dire que vous ne l'avez pas apporté. Vous ne savez même pas ce que c'est.",
+      "Can I check my answers?": "C'est pour plus tard, une fois les exercices faits."
+     }
+    },
+    "hi": {
+     "my": "कल आप नहीं आए थे। आप सहपाठी से घर के काम के बारे में पूछते हैं।",
+     "wrong": {
+      "What are the homeworks?": "Homework में कभी s नहीं लगता।",
+      "I forgot my homework.": "इसका मतलब है कि आप गृहकार्य लाना भूल गए। आपको तो पता ही नहीं कि वह क्या है।",
+      "Can I check my answers?": "यह बाद में पूछते हैं, जब सवाल हल कर लिए हों।"
+     }
+    },
+    "vi": {
+     "my": "Hôm qua bạn nghỉ học. Bạn hỏi bạn cùng lớp về bài tập về nhà.",
+     "wrong": {
+      "What are the homeworks?": "Homework không bao giờ thêm s.",
+      "I forgot my homework.": "Câu đó nghĩa là bạn quên mang bài. Bạn còn chưa biết bài là gì mà.",
+      "Can I check my answers?": "Câu đó để sau, khi bạn đã làm bài xong."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📣 You're the teacher · Everyone is talking at the same time.",
+   "my": "ကိုယ်က ဆရာ။ အားလုံး တစ်ပြိုင်တည်း စကားပြောနေကြတယ်။",
+   "answer": "Be quiet, please.",
+   "wrong": {
+    "Shut up!": [
+     "register",
+     "That's very rude. Teachers say Be quiet, please."
+    ],
+    "Good work, everyone!": [
+     "meaning",
+     "That's praise for the class. They're not working!"
+    ],
+    "Work in pairs.": [
+     "meaning",
+     "That gives them a task for two, with more talking."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Eres el maestro. Todos hablan al mismo tiempo.",
+     "wrong": {
+      "Shut up!": "Eso es muy grosero. Los maestros dicen Be quiet, please.",
+      "Good work, everyone!": "Eso es felicitar al grupo. ¡No están trabajando!",
+      "Work in pairs.": "Eso les da una tarea en parejas: hablarían más."
+     }
+    },
+    "fr": {
+     "my": "Vous êtes le professeur. Tout le monde parle en même temps.",
+     "wrong": {
+      "Shut up!": "C'est très impoli. Un professeur dit Be quiet, please.",
+      "Good work, everyone!": "C'est féliciter la classe. Or personne ne travaille !",
+      "Work in pairs.": "Cela leur donne un travail à deux : ils parleraient encore plus."
+     }
+    },
+    "hi": {
+     "my": "आप अध्यापक हैं। सब एक साथ बोल रहे हैं।",
+     "wrong": {
+      "Shut up!": "यह बहुत रूखा है। अध्यापक कहते हैं Be quiet, please.",
+      "Good work, everyone!": "यह कक्षा की तारीफ़ है। वे तो काम ही नहीं कर रहे!",
+      "Work in pairs.": "यह जोड़ी में काम देना है: वे और बातें करेंगे।"
+     }
+    },
+    "vi": {
+     "my": "Bạn là giáo viên. Cả lớp nói chuyện cùng lúc.",
+     "wrong": {
+      "Shut up!": "Câu đó rất thô lỗ. Giáo viên nói Be quiet, please.",
+      "Good work, everyone!": "Câu đó là khen cả lớp. Có ai làm bài đâu!",
+      "Work in pairs.": "Câu đó giao việc theo cặp: lớp sẽ còn nói nhiều hơn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Open your books.",
+   "scene": "📖 The teacher says this · You didn't hear the number.",
+   "my": "ဆရာက ပြောတယ်။ စာမျက်နှာ နံပါတ်ကို မကြားလိုက်ဘူး။",
+   "answer": "Which page?",
+   "wrong": {
+    "Whose turn is it?": [
+     "reply",
+     "That's for a game. You need a page number."
+    ],
+    "I've finished.": [
+     "moment",
+     "The lesson is only starting."
+    ],
+    "Listen carefully.": [
+     "role",
+     "That's another instruction from the teacher."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Lo dice la maestra. No oíste el número.",
+     "wrong": {
+      "Whose turn is it?": "Eso es para un juego. Tú necesitas el número de página.",
+      "I've finished.": "La clase apenas empieza.",
+      "Listen carefully.": "Esa es otra instrucción de la maestra."
+     }
+    },
+    "fr": {
+     "my": "La professeure le dit. Vous n'avez pas entendu le numéro.",
+     "wrong": {
+      "Whose turn is it?": "C'est pour un jeu. Il vous faut le numéro de page.",
+      "I've finished.": "Le cours commence à peine.",
+      "Listen carefully.": "C'est une autre consigne de la professeure."
+     }
+    },
+    "hi": {
+     "my": "अध्यापिका यह कहती हैं। आपने नंबर नहीं सुना।",
+     "wrong": {
+      "Whose turn is it?": "यह खेल के लिए है। आपको तो पेज नंबर चाहिए।",
+      "I've finished.": "पाठ तो अभी शुरू हो रहा है।",
+      "Listen carefully.": "यह भी अध्यापिका का ही निर्देश है।"
+     }
+    },
+    "vi": {
+     "my": "Cô giáo nói vậy. Bạn không nghe được số trang.",
+     "wrong": {
+      "Whose turn is it?": "Câu đó dùng khi chơi. Bạn cần số trang mà.",
+      "I've finished.": "Giờ học mới bắt đầu mà.",
+      "Listen carefully.": "Đó cũng là lời dặn của cô giáo."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Work in pairs.",
+   "scene": "👥 The teacher says this · You turn to the classmate next to you.",
+   "my": "ဆရာက ပြောတယ်။ ဘေးက အတန်းဖော်ဘက်ကို လှည့်လိုက်တယ်။",
+   "answer": "Can we work together?",
+   "wrong": {
+    "Be quiet, please.": [
+     "role",
+     "The teacher says that. And in pairs, you have to talk."
+    ],
+    "Is this right?": [
+     "moment",
+     "That's for after you write an answer."
+    ],
+    "Can I go to the toilet?": [
+     "meaning",
+     "That asks the teacher if you can leave the room."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Lo dice el maestro. Volteas hacia tu compañera de al lado.",
+     "wrong": {
+      "Be quiet, please.": "Eso lo dice el maestro. Y en parejas hay que hablar.",
+      "Is this right?": "Eso es para después de escribir una respuesta.",
+      "Can I go to the toilet?": "Eso es pedirle al maestro permiso para salir."
+     }
+    },
+    "fr": {
+     "my": "Le professeur le dit. Vous vous tournez vers votre voisine.",
+     "wrong": {
+      "Be quiet, please.": "C'est le professeur qui le dit. Et à deux, il faut parler.",
+      "Is this right?": "C'est pour après avoir écrit une réponse.",
+      "Can I go to the toilet?": "C'est demander au professeur la permission de sortir."
+     }
+    },
+    "hi": {
+     "my": "अध्यापक यह कहते हैं। आप पास बैठी सहपाठी की ओर मुड़ते हैं।",
+     "wrong": {
+      "Be quiet, please.": "यह अध्यापक कहते हैं। और जोड़ी में तो बात करनी ही है।",
+      "Is this right?": "यह जवाब लिखने के बाद पूछते हैं।",
+      "Can I go to the toilet?": "यह अध्यापक से बाहर जाने की अनुमति माँगना है।"
+     }
+    },
+    "vi": {
+     "my": "Thầy giáo nói vậy. Bạn quay sang bạn ngồi cạnh.",
+     "wrong": {
+      "Be quiet, please.": "Đó là lời của thầy. Mà làm theo cặp thì phải nói chứ.",
+      "Is this right?": "Câu đó hỏi sau khi viết câu trả lời.",
+      "Can I go to the toilet?": "Câu đó là xin thầy ra ngoài."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎲 In a game · Your classmate wants to play twice in a row.",
+   "my": "ကစားနေတုန်း အတန်းဖော်က နှစ်ခါဆက် ကစားချင်နေတယ်။",
+   "phrase": "It's my turn.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "En un juego. Tu compañero quiere jugar dos veces seguidas."
+    },
+    "fr": {
+     "my": "Pendant un jeu. Votre camarade veut jouer deux fois de suite."
+    },
+    "hi": {
+     "my": "खेल में आपका साथी लगातार दो बार खेलना चाहता है।"
+    },
+    "vi": {
+     "my": "Trong trò chơi. Bạn cùng lớp muốn chơi hai lượt liền."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👨‍👩‍👧‍👦 You're the teacher · You want groups of four.",
+   "my": "ကိုယ်က ဆရာ။ လေးယောက်တစ်ဖွဲ့ ဖွဲ့စေချင်တယ်။",
+   "phrase": "Work in pairs.",
+   "ok": false,
+   "tag": "words",
+   "note": "A pair is two people. For four, say Work in groups of four.",
+   "tr": {
+    "es": {
+     "my": "Eres el maestro. Quieres grupos de cuatro.",
+     "note": "A pair son dos personas. Para cuatro, di Work in groups of four."
+    },
+    "fr": {
+     "my": "Vous êtes le professeur. Vous voulez des groupes de quatre.",
+     "note": "A pair, ce sont deux personnes. Pour quatre, dites Work in groups of four."
+    },
+    "hi": {
+     "my": "आप अध्यापक हैं। आप चार-चार के समूह चाहते हैं।",
+     "note": "A pair यानी दो लोग। चार के लिए कहिए Work in groups of four."
+    },
+    "vi": {
+     "my": "Bạn là giáo viên. Bạn muốn chia nhóm bốn người.",
+     "note": "A pair là hai người. Bốn người thì nói Work in groups of four."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧑‍🎓 You're a student · The lesson is over · You thank your teacher.",
+   "my": "ကိုယ်က ကျောင်းသား။ အတန်း ပြီးသွားပြီ။ ဆရာ့ကို ကျေးဇူးတင်ချင်တယ်။",
+   "phrase": "Good work, everyone!",
+   "ok": false,
+   "tag": "role",
+   "note": "That's the teacher praising the class. Say Thank you, teacher. See you tomorrow.",
+   "tr": {
+    "es": {
+     "my": "Eres alumno. La clase terminó. Le das las gracias al maestro.",
+     "note": "Así felicita el maestro al grupo. Di Thank you, teacher. See you tomorrow."
+    },
+    "fr": {
+     "my": "Vous êtes élève. Le cours est fini. Vous remerciez votre professeur.",
+     "note": "C'est le professeur qui félicite la classe. Dites Thank you, teacher. See you tomorrow."
+    },
+    "hi": {
+     "my": "आप छात्र हैं। कक्षा ख़त्म हो गई है। आप अध्यापक का धन्यवाद करते हैं।",
+     "note": "यह अध्यापक कक्षा की तारीफ़ में कहते हैं। कहिए Thank you, teacher. See you tomorrow."
+    },
+    "vi": {
+     "my": "Bạn là học sinh. Giờ học đã xong. Bạn cảm ơn thầy.",
+     "note": "Đó là lời thầy khen cả lớp. Hãy nói Thank you, teacher. See you tomorrow."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🙋 You can't do exercise three · You put up your hand.",
+   "my": "လေ့ကျင့်ခန်း သုံးကို မလုပ်တတ်ဘူး။ လက်ထောင်လိုက်တယ်။",
+   "phrase": "Can you help me, please?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "No puedes hacer el ejercicio tres. Levantas la mano."
+    },
+    "fr": {
+     "my": "Vous n'arrivez pas à faire l'exercice trois. Vous levez la main."
+    },
+    "hi": {
+     "my": "आपसे अभ्यास तीन नहीं हो रहा। आप हाथ उठाते हैं।"
+    },
+    "vi": {
+     "my": "Bạn không làm được bài ba. Bạn giơ tay."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can I sit next to May?",
+   "cue": "🪑 There's a free chair beside your friend",
+   "decoys": {
+    "of": [
+     "words",
+     "It's next to, with no of."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "of": "Se dice next to, sin of."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "of": "On dit next to, sans of."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "of": "next to कहते हैं, of नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "of": "Nói next to, không có of."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Whose turn is it?",
+   "cue": "🎲 Nobody knows who plays next",
+   "decoys": {
+    "Who's": [
+     "words",
+     "Who's is who is. For belonging to who: whose."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "Who's": "Who's es who is. Para preguntar de quién: whose."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "Who's": "Who's, c'est who is. Pour demander à qui : whose."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "Who's": "Who's यानी who is. किसका पूछने के लिए whose."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "Who's": "Who's là who is. Hỏi của ai thì dùng whose."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can I check my answers?",
+   "cue": "📄 Before you give your test to the teacher",
+   "decoys": {
+    "to": [
+     "words",
+     "After can, there's no to: Can I check…?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Después de can no va to: Can I check…?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "Après can, pas de to : Can I check…?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "can के बाद to नहीं आता: Can I check…?"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Sau can không có to: Can I check…?"
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment in the lesson: arriving, starting an exercise, or finishing it?",
+   "es": "Revisa el momento de la clase: ¿llegas, empiezas un ejercicio o lo terminas?",
+   "fr": "Vérifiez le moment du cours : on arrive, on commence un exercice ou on le finit ?",
+   "hi": "कक्षा का मौक़ा देखिए: आ रहे हैं, अभ्यास शुरू कर रहे हैं या ख़त्म?",
+   "vi": "Xem đúng lúc trong giờ học chưa: mới đến, bắt đầu làm bài hay đã làm xong?"
+  },
+  "role": {
+   "my": "Who is speaking: the teacher or the student?",
+   "es": "¿Quién habla: el maestro o el alumno?",
+   "fr": "Qui parle : le professeur ou l'élève ?",
+   "hi": "कौन बोल रहा है: अध्यापक या छात्र?",
+   "vi": "Ai đang nói: giáo viên hay học sinh?"
+  },
+  "register": {
+   "my": "Be polite in class, with the teacher and with your classmates.",
+   "es": "Sé cortés en clase, con el maestro y con tus compañeros.",
+   "fr": "Restez poli en classe, avec le professeur comme avec vos camarades.",
+   "hi": "कक्षा में विनम्र रहिए, अध्यापक से भी और साथियों से भी।",
+   "vi": "Hãy lịch sự trong lớp, với thầy cô và với bạn bè."
+  }
+ }
 }

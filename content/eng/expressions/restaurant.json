@@ -23,6 +23,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 20,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -801,5 +802,733 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Is this seat free?",
+    "What do you recommend?",
+    "Is it spicy?",
+    "This isn't what I ordered.",
+    "Could we have the bill, please?"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "A table for two, please.",
+    "Without ice, please.",
+    "I'm vegetarian.",
+    "Can I take this home?",
+    "It's a bit cold."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Are you ready to order?": "Not yet. Can we have a few more minutes?",
+    "Anything to drink?": "Just water, please.",
+    "For here or to go?": "To go, please.",
+    "Is everything OK?": "Yes, it's delicious, thanks!",
+    "Is this seat free?": "Yes, please sit down."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚪 You and a friend walk into a restaurant · A waiter says hello.",
+   "my": "သူငယ်ချင်းနဲ့ စားသောက်ဆိုင်ထဲ ဝင်လာတယ်။ စားပွဲထိုးက နှုတ်ဆက်တယ်။",
+   "answer": "A table for two, please.",
+   "wrong": {
+    "We are two.": [
+     "literal",
+     "It's understood, but English says A table for two, please."
+    ],
+    "Could we have the bill, please?": [
+     "moment",
+     "That's for the end of the meal."
+    ],
+    "For here or to go?": [
+     "role",
+     "The person at the counter asks you that."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Entras con un amigo a un restaurante. Un mesero los saluda.",
+     "wrong": {
+      "We are two.": "Se entiende, pero en inglés se dice A table for two, please.",
+      "Could we have the bill, please?": "Eso es para el final de la comida.",
+      "For here or to go?": "Eso te lo pregunta quien atiende en la barra."
+     }
+    },
+    "fr": {
+     "my": "Vous entrez au restaurant avec un ami. Un serveur vous salue.",
+     "wrong": {
+      "We are two.": "On vous comprendra, mais on dit A table for two, please.",
+      "Could we have the bill, please?": "C'est pour la fin du repas.",
+      "For here or to go?": "C'est la personne au comptoir qui vous le demande."
+     }
+    },
+    "hi": {
+     "my": "आप एक दोस्त के साथ रेस्तराँ में आते हैं। वेटर नमस्ते कहता है।",
+     "wrong": {
+      "We are two.": "बात समझ आ जाएगी, पर अंग्रेज़ी में कहते हैं A table for two, please.",
+      "Could we have the bill, please?": "यह खाने के अंत में कहते हैं।",
+      "For here or to go?": "यह तो काउंटर वाला आपसे पूछता है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn và một người bạn vào nhà hàng. Người phục vụ chào.",
+     "wrong": {
+      "We are two.": "Người ta vẫn hiểu, nhưng tiếng Anh nói A table for two, please.",
+      "Could we have the bill, please?": "Câu đó nói khi ăn xong.",
+      "For here or to go?": "Đó là câu người ở quầy hỏi bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "☕ The café is full · There's an empty chair next to a stranger.",
+   "my": "ကဖေးဆိုင် လူပြည့်နေတယ်။ မသိတဲ့လူဘေးမှာ ခုံအလွတ်တစ်လုံး ရှိတယ်။",
+   "answer": "Is this seat free?",
+   "wrong": {
+    "How much is this seat?": [
+     "meaning",
+     "Free here means nobody is sitting there, not without paying."
+    ],
+    "Do you have a table by the window?": [
+     "role",
+     "That's a question for the waiter, not for another customer."
+    ],
+    "Are you ready to order?": [
+     "role",
+     "The waiter asks that."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El café está lleno. Hay una silla vacía junto a una desconocida.",
+     "wrong": {
+      "How much is this seat?": "Aquí free quiere decir que nadie está sentado ahí, no que sea gratis.",
+      "Do you have a table by the window?": "Esa pregunta es para el mesero, no para otra clienta.",
+      "Are you ready to order?": "Eso lo pregunta el mesero."
+     }
+    },
+    "fr": {
+     "my": "Le café est plein. Il y a une chaise vide à côté d'une inconnue.",
+     "wrong": {
+      "How much is this seat?": "Ici, free veut dire que personne n'est assis là, pas gratuit.",
+      "Do you have a table by the window?": "Cette question est pour le serveur, pas pour une autre cliente.",
+      "Are you ready to order?": "C'est le serveur qui le demande."
+     }
+    },
+    "hi": {
+     "my": "कैफ़े भरा हुआ है। एक अजनबी के पास एक कुर्सी ख़ाली है।",
+     "wrong": {
+      "How much is this seat?": "यहाँ free का मतलब है कि वहाँ कोई नहीं बैठा, मुफ़्त नहीं।",
+      "Do you have a table by the window?": "यह सवाल वेटर के लिए है, दूसरे ग्राहक के लिए नहीं।",
+      "Are you ready to order?": "यह तो वेटर पूछता है।"
+     }
+    },
+    "vi": {
+     "my": "Quán cà phê đông kín. Có một ghế trống cạnh người lạ.",
+     "wrong": {
+      "How much is this seat?": "Free ở đây nghĩa là chưa có ai ngồi, không phải miễn phí.",
+      "Do you have a table by the window?": "Câu đó để hỏi người phục vụ, không phải hỏi khách khác.",
+      "Are you ready to order?": "Đó là câu người phục vụ hỏi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📝 The waiter is ready to write · You've chosen the fried rice.",
+   "my": "စားပွဲထိုးက မှတ်ဖို့ အဆင်သင့် ဖြစ်နေပြီ။ ထမင်းကြော်ကို ရွေးလိုက်တယ်။",
+   "answer": "I'll have the fried rice.",
+   "wrong": {
+    "I want the fried rice!": [
+     "register",
+     "I want can sound rude. The usual way to order is I'll have…"
+    ],
+    "I eat the fried rice.": [
+     "literal",
+     "To order, English uses have: I'll have…"
+    ],
+    "Can we have some more rice?": [
+     "moment",
+     "More is for later, when you've finished the first bowl."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El mesero está listo para anotar. Elegiste el arroz frito.",
+     "wrong": {
+      "I want the fried rice!": "I want puede sonar grosero. Lo normal para pedir es I'll have…",
+      "I eat the fried rice.": "Para pedir, el inglés usa have: I'll have…",
+      "Can we have some more rice?": "More es para después, cuando ya te acabaste el primer plato."
+     }
+    },
+    "fr": {
+     "my": "Le serveur est prêt à noter. Vous avez choisi le riz frit.",
+     "wrong": {
+      "I want the fried rice!": "I want peut paraître impoli. Pour commander, on dit I'll have…",
+      "I eat the fried rice.": "Pour commander, l'anglais emploie have : I'll have…",
+      "Can we have some more rice?": "More, c'est pour plus tard, quand le premier bol est fini."
+     }
+    },
+    "hi": {
+     "my": "वेटर लिखने के लिए तैयार है। आपने फ़्राइड राइस चुना है।",
+     "wrong": {
+      "I want the fried rice!": "I want रूखा लग सकता है। ऑर्डर देने का आम तरीक़ा है I'll have…",
+      "I eat the fried rice.": "ऑर्डर देने के लिए have आता है: I'll have…",
+      "Can we have some more rice?": "more बाद के लिए है, जब पहली प्लेट ख़त्म हो जाए।"
+     }
+    },
+    "vi": {
+     "my": "Người phục vụ sẵn sàng ghi. Bạn đã chọn cơm chiên.",
+     "wrong": {
+      "I want the fried rice!": "I want nghe có thể vô lễ. Gọi món thường nói I'll have…",
+      "I eat the fried rice.": "Gọi món thì tiếng Anh dùng have: I'll have…",
+      "Can we have some more rice?": "More để sau, khi đã ăn hết bát đầu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🥤 You're ordering a lemon juice · You don't like very cold drinks.",
+   "my": "သံပရာရည် မှာနေတယ်။ အရမ်းအေးတဲ့ အဖျော်ကို မကြိုက်ဘူး။",
+   "answer": "Without ice, please.",
+   "wrong": {
+    "Without ice cream, please.": [
+     "meaning",
+     "Ice cream is a sweet dessert. In a drink, it's ice."
+    ],
+    "It's a bit cold.": [
+     "moment",
+     "That's a complaint after the food or drink arrives. You're still ordering."
+    ],
+    "Not ice, please.": [
+     "words",
+     "Say Without ice, please. or No ice, please."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Pides un jugo de limón. No te gustan las bebidas muy frías.",
+     "wrong": {
+      "Without ice cream, please.": "Ice cream es helado. En una bebida es ice.",
+      "It's a bit cold.": "Esa es una queja cuando ya llegó la comida. Todavía estás pidiendo.",
+      "Not ice, please.": "Di Without ice, please. o No ice, please."
+     }
+    },
+    "fr": {
+     "my": "Vous commandez un jus de citron. Vous n'aimez pas les boissons très froides.",
+     "wrong": {
+      "Without ice cream, please.": "Ice cream, c'est de la glace en dessert. Dans une boisson, c'est ice.",
+      "It's a bit cold.": "C'est une remarque une fois servi. Vous êtes encore en train de commander.",
+      "Not ice, please.": "Dites Without ice, please. ou No ice, please."
+     }
+    },
+    "hi": {
+     "my": "आप नींबू का रस मँगा रहे हैं। आपको बहुत ठंडी चीज़ें पसंद नहीं।",
+     "wrong": {
+      "Without ice cream, please.": "Ice cream तो आइसक्रीम है। पेय में डलने वाली बर्फ़ ice है।",
+      "It's a bit cold.": "यह शिकायत खाना आने के बाद की जाती है। आप तो अभी ऑर्डर दे रहे हैं।",
+      "Not ice, please.": "कहिए Without ice, please. या No ice, please."
+     }
+    },
+    "vi": {
+     "my": "Bạn gọi nước chanh. Bạn không thích đồ uống quá lạnh.",
+     "wrong": {
+      "Without ice cream, please.": "Ice cream là kem. Đá trong đồ uống là ice.",
+      "It's a bit cold.": "Đó là lời phàn nàn khi món đã ra. Bạn vẫn đang gọi mà.",
+      "Not ice, please.": "Hãy nói Without ice, please. hoặc No ice, please."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🐟 You asked for chicken · The waiter brings you fish.",
+   "my": "ကြက်သား မှာထားတာ။ စားပွဲထိုးက ငါး လာချပေးတယ်။",
+   "answer": "This isn't what I ordered.",
+   "wrong": {
+    "You're wrong!": [
+     "register",
+     "That attacks the waiter. Say calmly: Sorry, this isn't what I ordered."
+    ],
+    "It's a bit cold.": [
+     "meaning",
+     "That's about the temperature. The problem is that it's the wrong dish."
+    ],
+    "Can I take this home?": [
+     "moment",
+     "That's for food you couldn't finish."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Pediste pollo. El mesero te trae pescado.",
+     "wrong": {
+      "You're wrong!": "Eso ataca al mesero. Di con calma: Sorry, this isn't what I ordered.",
+      "It's a bit cold.": "Eso habla de la temperatura. El problema es que es otro plato.",
+      "Can I take this home?": "Eso es para la comida que no te acabaste."
+     }
+    },
+    "fr": {
+     "my": "Vous avez demandé du poulet. Le serveur vous apporte du poisson.",
+     "wrong": {
+      "You're wrong!": "Cela accuse le serveur. Dites calmement : Sorry, this isn't what I ordered.",
+      "It's a bit cold.": "Cela concerne la température. Le problème, c'est que ce n'est pas le bon plat.",
+      "Can I take this home?": "C'est pour ce que vous n'avez pas fini."
+     }
+    },
+    "hi": {
+     "my": "आपने चिकन मँगाया था। वेटर मछली ले आता है।",
+     "wrong": {
+      "You're wrong!": "यह वेटर पर हमला है। शांति से कहिए: Sorry, this isn't what I ordered.",
+      "It's a bit cold.": "यह तापमान के बारे में है। समस्या यह है कि यह दूसरा व्यंजन है।",
+      "Can I take this home?": "यह बचे हुए खाने के लिए है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn gọi gà. Người phục vụ mang cá ra.",
+     "wrong": {
+      "You're wrong!": "Câu đó như trách người phục vụ. Hãy nói nhẹ nhàng: Sorry, this isn't what I ordered.",
+      "It's a bit cold.": "Câu đó nói về độ nóng lạnh. Vấn đề là nhầm món.",
+      "Can I take this home?": "Câu đó dành cho đồ ăn còn thừa."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍜 You're full · Half of your noodles are still in the bowl.",
+   "my": "ဗိုက်ပြည့်နေပြီ။ ခေါက်ဆွဲ တစ်ဝက် ကျန်သေးတယ်။",
+   "answer": "Can I take this home?",
+   "wrong": {
+    "Can we have some more rice?": [
+     "meaning",
+     "Some more means an extra amount. You're already full!"
+    ],
+    "For here or to go?": [
+     "role",
+     "The staff ask that when you order."
+    ],
+    "Can I pay at the counter?": [
+     "meaning",
+     "That's about paying. You want to keep your noodles."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Ya te llenaste. Todavía queda la mitad de tus fideos.",
+     "wrong": {
+      "Can we have some more rice?": "Some more es una cantidad extra. ¡Ya estás lleno!",
+      "For here or to go?": "Eso lo pregunta el personal cuando pides.",
+      "Can I pay at the counter?": "Eso es sobre pagar. Tú quieres llevarte los fideos."
+     }
+    },
+    "fr": {
+     "my": "Vous n'avez plus faim. Il reste la moitié de vos nouilles.",
+     "wrong": {
+      "Can we have some more rice?": "Some more, c'est en redemander. Vous n'avez plus faim !",
+      "For here or to go?": "C'est le personnel qui le demande à la commande.",
+      "Can I pay at the counter?": "Cela concerne le paiement. Vous voulez emporter vos nouilles."
+     }
+    },
+    "hi": {
+     "my": "आपका पेट भर गया है। आधे नूडल्स अभी बचे हैं।",
+     "wrong": {
+      "Can we have some more rice?": "some more का मतलब है और ज़्यादा। आपका तो पेट भर गया है!",
+      "For here or to go?": "यह तो ऑर्डर लेते समय कर्मचारी पूछते हैं।",
+      "Can I pay at the counter?": "यह पैसे देने के बारे में है। आप तो नूडल्स ले जाना चाहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn no rồi. Vẫn còn nửa bát mì.",
+     "wrong": {
+      "Can we have some more rice?": "Some more là thêm nữa. Bạn no rồi mà!",
+      "For here or to go?": "Đó là câu nhân viên hỏi khi bạn gọi món.",
+      "Can I pay at the counter?": "Câu đó nói về trả tiền. Bạn muốn mang mì về mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Are you ready to order?",
+   "scene": "🤔 Everything looks good · You can't decide.",
+   "my": "အားလုံး စားချင်စရာချည်းပဲ။ မဆုံးဖြတ်နိုင်ဘူး။",
+   "answer": "What do you recommend?",
+   "wrong": {
+    "Is everything OK?": [
+     "role",
+     "The waiter asks that during the meal."
+    ],
+    "That was lovely, thank you.": [
+     "moment",
+     "That's for when you leave. You haven't eaten yet."
+    ],
+    "Can I pay at the counter?": [
+     "moment",
+     "That's for the end. First, choose something to eat."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Todo se ve rico. No te decides.",
+     "wrong": {
+      "Is everything OK?": "Eso lo pregunta el mesero durante la comida.",
+      "That was lovely, thank you.": "Eso es para cuando te vas. Todavía no has comido.",
+      "Can I pay at the counter?": "Eso es para el final. Primero elige qué comer."
+     }
+    },
+    "fr": {
+     "my": "Tout a l'air bon. Vous n'arrivez pas à choisir.",
+     "wrong": {
+      "Is everything OK?": "C'est le serveur qui le demande pendant le repas.",
+      "That was lovely, thank you.": "C'est pour le départ. Vous n'avez pas encore mangé.",
+      "Can I pay at the counter?": "C'est pour la fin. Choisissez d'abord un plat."
+     }
+    },
+    "hi": {
+     "my": "सब कुछ अच्छा लग रहा है। आप तय नहीं कर पा रहे।",
+     "wrong": {
+      "Is everything OK?": "यह तो वेटर खाने के दौरान पूछता है।",
+      "That was lovely, thank you.": "यह जाते समय कहते हैं। आपने तो अभी खाया ही नहीं।",
+      "Can I pay at the counter?": "यह अंत में पूछते हैं। पहले कुछ खाने को चुनिए।"
+     }
+    },
+    "vi": {
+     "my": "Món nào trông cũng ngon. Bạn không chọn được.",
+     "wrong": {
+      "Is everything OK?": "Đó là câu người phục vụ hỏi trong bữa ăn.",
+      "That was lovely, thank you.": "Câu đó nói lúc ra về. Bạn còn chưa ăn mà.",
+      "Can I pay at the counter?": "Câu đó để cuối bữa. Hãy chọn món đã."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Is everything OK?",
+   "scene": "🍲 The waiter asks · Your soup should be hotter.",
+   "my": "စားပွဲထိုးက မေးတယ်။ ဟင်းချိုက ပိုပူသင့်တယ်။",
+   "answer": "It's a bit cold.",
+   "wrong": {
+    "I'm fine, thanks.": [
+     "reply",
+     "He's asking about the food, not about your health."
+    ],
+    "This soup is terrible!": [
+     "register",
+     "Too strong. A bit makes a complaint polite: It's a bit cold."
+    ],
+    "Is it spicy?": [
+     "moment",
+     "You ask that before you order."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te pregunta el mesero. Tu sopa debería estar más caliente.",
+     "wrong": {
+      "I'm fine, thanks.": "Pregunta por la comida, no por tu salud.",
+      "This soup is terrible!": "Demasiado fuerte. A bit suaviza la queja: It's a bit cold.",
+      "Is it spicy?": "Eso se pregunta antes de pedir."
+     }
+    },
+    "fr": {
+     "my": "Le serveur vous demande. Votre soupe devrait être plus chaude.",
+     "wrong": {
+      "I'm fine, thanks.": "Il parle du repas, pas de votre santé.",
+      "This soup is terrible!": "Trop fort. A bit adoucit la remarque : It's a bit cold.",
+      "Is it spicy?": "On le demande avant de commander."
+     }
+    },
+    "hi": {
+     "my": "वेटर पूछता है। आपका सूप और गरम होना चाहिए था।",
+     "wrong": {
+      "I'm fine, thanks.": "वह खाने के बारे में पूछ रहा है, आपके हालचाल के बारे में नहीं।",
+      "This soup is terrible!": "बहुत कड़ा। a bit शिकायत को नरम बनाता है: It's a bit cold.",
+      "Is it spicy?": "यह ऑर्डर देने से पहले पूछते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Người phục vụ hỏi. Món canh đáng lẽ phải nóng hơn.",
+     "wrong": {
+      "I'm fine, thanks.": "Anh ấy hỏi về món ăn, không phải hỏi sức khỏe bạn.",
+      "This soup is terrible!": "Quá nặng lời. A bit làm lời phàn nàn nhẹ đi: It's a bit cold.",
+      "Is it spicy?": "Câu đó hỏi trước khi gọi món."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Anything to drink?",
+   "answer": "Can I get a mango juice?",
+   "wrong": {
+    "I'll have the fried rice.": [
+     "reply",
+     "That's food. The waiter asked about drinks."
+    ],
+    "I'm vegetarian.": [
+     "reply",
+     "That's about meat and fish. The waiter asked about drinks."
+    ],
+    "Yes, I drink.": [
+     "literal",
+     "The waiter wants to know which drink. Name one, or say Just water, please."
+    ]
+   },
+   "tr": {
+    "es": {
+     "wrong": {
+      "I'll have the fried rice.": "Eso es comida. El mesero preguntó por las bebidas.",
+      "I'm vegetarian.": "Eso es sobre la carne y el pescado. El mesero preguntó por las bebidas.",
+      "Yes, I drink.": "El mesero quiere saber qué bebida. Di cuál, o Just water, please."
+     }
+    },
+    "fr": {
+     "wrong": {
+      "I'll have the fried rice.": "C'est un plat. Le serveur parle des boissons.",
+      "I'm vegetarian.": "Cela concerne la viande et le poisson. Le serveur parle des boissons.",
+      "Yes, I drink.": "Le serveur veut savoir quelle boisson. Dites laquelle, ou Just water, please."
+     }
+    },
+    "hi": {
+     "wrong": {
+      "I'll have the fried rice.": "यह तो खाना है। वेटर ने पेय के बारे में पूछा है।",
+      "I'm vegetarian.": "यह मांस-मछली के बारे में है। वेटर ने पेय के बारे में पूछा है।",
+      "Yes, I drink.": "वेटर जानना चाहता है कि कौन-सा पेय। नाम बताइए, या कहिए Just water, please."
+     }
+    },
+    "vi": {
+     "wrong": {
+      "I'll have the fried rice.": "Đó là đồ ăn. Người phục vụ hỏi đồ uống.",
+      "I'm vegetarian.": "Câu đó nói về thịt cá. Người phục vụ hỏi đồ uống.",
+      "Yes, I drink.": "Người phục vụ muốn biết bạn uống gì. Hãy nói tên món, hoặc Just water, please."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🙋 You're thirsty · You look at the waiter and say Excuse me, then:",
+   "my": "ရေဆာနေတယ်။ စားပွဲထိုးကို ကြည့်ပြီး Excuse me လို့ ပြောတယ်။ ပြီးတော့ ဆက်ပြောတယ်။",
+   "phrase": "Could we have some water?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Tienes sed. Miras al mesero, dices Excuse me y luego:"
+    },
+    "fr": {
+     "my": "Vous avez soif. Vous regardez le serveur, dites Excuse me, puis :"
+    },
+    "hi": {
+     "my": "आपको प्यास लगी है। आप वेटर की ओर देखकर Excuse me कहते हैं, फिर:"
+    },
+    "vi": {
+     "my": "Bạn khát nước. Bạn nhìn người phục vụ, nói Excuse me, rồi:"
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🍗 You eat chicken and fish, but no beef · The waiter asks if there's anything you don't eat.",
+   "my": "ကြက်သားနဲ့ ငါး စားတယ်၊ အမဲသား မစားဘူး။ စားပွဲထိုးက မစားတာ ရှိလားလို့ မေးတယ်။",
+   "phrase": "I'm vegetarian.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Vegetarians eat no meat or fish at all. Say I don't eat beef.",
+   "tr": {
+    "es": {
+     "my": "Comes pollo y pescado, pero no carne de res. El mesero pregunta si hay algo que no comes.",
+     "note": "Los vegetarianos no comen nada de carne ni pescado. Di I don't eat beef."
+    },
+    "fr": {
+     "my": "Vous mangez du poulet et du poisson, mais pas de bœuf. Le serveur demande s'il y a quelque chose que vous ne mangez pas.",
+     "note": "Les végétariens ne mangent ni viande ni poisson. Dites I don't eat beef."
+    },
+    "hi": {
+     "my": "आप चिकन और मछली खाते हैं, पर बीफ़ नहीं। वेटर पूछता है कि आप क्या नहीं खाते।",
+     "note": "शाकाहारी मांस-मछली बिल्कुल नहीं खाते। कहिए I don't eat beef."
+    },
+    "vi": {
+     "my": "Bạn ăn gà và cá, nhưng không ăn thịt bò. Người phục vụ hỏi bạn có kiêng món gì không.",
+     "note": "Người ăn chay không ăn thịt cá. Hãy nói I don't eat beef."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👋 You've paid, and you're leaving · The cook is at the door.",
+   "my": "ငွေရှင်းပြီးလို့ ပြန်တော့မယ်။ စားဖိုမှူးက တံခါးနားမှာ ရှိတယ်။",
+   "phrase": "That was lovely, thank you.",
+   "ok": true,
+   "tag": "moment",
+   "tr": {
+    "es": {
+     "my": "Ya pagaste y te vas. La cocinera está en la puerta."
+    },
+    "fr": {
+     "my": "Vous avez payé et vous partez. La cuisinière est à la porte."
+    },
+    "hi": {
+     "my": "आपने पैसे दे दिए हैं और जा रहे हैं। रसोइया दरवाज़े पर खड़ी है।"
+    },
+    "vi": {
+     "my": "Bạn đã trả tiền và ra về. Người đầu bếp đứng ở cửa."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🪑 You've just sat down · Nobody has taken your order yet.",
+   "my": "အခုမှ ထိုင်တာ။ ဘယ်သူမှ အော်ဒါ လာမမှတ်ရသေးဘူး။",
+   "phrase": "Can we have some more rice?",
+   "ok": false,
+   "tag": "moment",
+   "note": "Some more is for when you've already had some. Start with Can we see the menu, please?",
+   "tr": {
+    "es": {
+     "my": "Te acabas de sentar. Nadie ha tomado tu orden todavía.",
+     "note": "Some more es para cuando ya te sirvieron. Empieza con Can we see the menu, please?"
+    },
+    "fr": {
+     "my": "Vous venez de vous asseoir. Personne n'a encore pris votre commande.",
+     "note": "Some more, c'est quand on en a déjà eu. Commencez par Can we see the menu, please?"
+    },
+    "hi": {
+     "my": "आप अभी बैठे हैं। किसी ने अभी ऑर्डर नहीं लिया।",
+     "note": "some more तब कहते हैं जब आप पहले ले चुके हों। शुरुआत कीजिए: Can we see the menu, please?"
+    },
+    "vi": {
+     "my": "Bạn vừa ngồi xuống. Chưa ai ghi món cho bạn.",
+     "note": "Some more dùng khi đã ăn rồi và muốn thêm. Hãy bắt đầu bằng Can we see the menu, please?"
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Do you have a table by the window?",
+   "cue": "🪟 You'd like to see the street",
+   "decoys": {
+    "of": [
+     "words",
+     "By means next to, with no of: by the window, near the window."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "of": "By quiere decir junto a. No lleva of: by the window, near the window."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "of": "By veut dire à côté de. Pas de of : by the window, near the window."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "of": "by का मतलब है पास में। of नहीं लगता: by the window, near the window."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "of": "By nghĩa là cạnh. Không có of: by the window, near the window."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Could we have some water?",
+   "cue": "💧 You and your friends are thirsty",
+   "decoys": {
+    "a": [
+     "words",
+     "You can't count water: some water, or a glass of water."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "a": "Water no se cuenta: some water o a glass of water."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "a": "Water ne se compte pas : some water, ou a glass of water."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "a": "water गिना नहीं जाता: some water, या a glass of water."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "a": "Water không đếm được: some water, hoặc a glass of water."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Can I pay at the counter?",
+   "cue": "💵 You've finished your coffee",
+   "decoys": {
+    "to": [
+     "words",
+     "For a place where you do something: at the counter."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Para el lugar donde haces algo: at the counter."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "Pour le lieu où l'on fait quelque chose : at the counter."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "जिस जगह कुछ करते हैं, उसके लिए at: at the counter."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Nơi làm việc gì thì dùng at: at the counter."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "role": {
+   "my": "Who is speaking: the customer or the waiter?",
+   "es": "¿Quién habla: el cliente o el mesero?",
+   "fr": "Qui parle : le client ou le serveur ?",
+   "hi": "कौन बोल रहा है: ग्राहक या वेटर?",
+   "vi": "Ai đang nói: khách hay người phục vụ?"
+  },
+  "moment": {
+   "my": "Check the moment: arriving, ordering, eating or paying?",
+   "es": "Revisa el momento: ¿llegas, pides, comes o pagas?",
+   "fr": "Vérifiez le moment : on arrive, on commande, on mange ou on paie ?",
+   "hi": "मौक़ा देखिए: आ रहे हैं, ऑर्डर दे रहे हैं, खा रहे हैं या पैसे दे रहे हैं?",
+   "vi": "Xem đúng lúc chưa: mới đến, đang gọi món, đang ăn hay đang trả tiền?"
+  }
+ }
 }

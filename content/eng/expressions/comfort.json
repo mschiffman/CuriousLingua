@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 15,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -913,5 +914,675 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "What's wrong?",
+    "It could be worse.",
+    "Don't give up!",
+    "Never mind.",
+    "Keep it up!"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "You look worried.",
+    "I'm here for you.",
+    "Take a deep breath.",
+    "Everyone makes mistakes.",
+    "I'm proud of you."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Are you OK?": "Yes, thanks. I'm just tired.",
+    "What's wrong?": "I can't find my passport.",
+    "Do you want to talk about it?": "Not now, but thanks for asking.",
+    "You can do it!": "Thanks! I'll try.",
+    "You're getting better!": "Really? I practise every day."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😢 You find your friend crying · You don't know why.",
+   "my": "သူငယ်ချင်း ငိုနေတာ တွေ့တယ်။ ဘာကြောင့်လဲ မသိဘူး။",
+   "answer": "What's wrong?",
+   "wrong": {
+    "What's your problem?": [
+     "register",
+     "That sounds angry, as if she's annoying you. What's wrong? is gentle."
+    ],
+    "It could be worse.": [
+     "moment",
+     "You don't know the problem yet. If it's serious, that hurts."
+    ],
+    "Keep it up!": [
+     "meaning",
+     "That means: continue doing this well. It isn't for someone who is crying!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Encuentras a tu amiga llorando. No sabes por qué.",
+     "wrong": {
+      "What's your problem?": "Eso suena enojado, como si te molestara. What's wrong? es amable.",
+      "It could be worse.": "Todavía no sabes cuál es el problema. Si es grave, eso duele.",
+      "Keep it up!": "Eso quiere decir: sigue haciéndolo así de bien. ¡No es para alguien que llora!"
+     }
+    },
+    "fr": {
+     "my": "Vous trouvez votre amie en larmes. Vous ne savez pas pourquoi.",
+     "wrong": {
+      "What's your problem?": "Cela sonne agressif, comme si elle vous agaçait. What's wrong? est doux.",
+      "It could be worse.": "Vous ne connaissez pas encore le problème. S'il est grave, cela blesse.",
+      "Keep it up!": "Cela veut dire : continuez comme ça, c'est bien. Pas à quelqu'un qui pleure !"
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली रो रही है। आपको पता नहीं क्यों।",
+     "wrong": {
+      "What's your problem?": "यह ग़ुस्से वाला लगता है, जैसे वह आपको परेशान कर रही हो। What's wrong? नरम है।",
+      "It could be worse.": "आपको अभी परेशानी पता नहीं। अगर वह गंभीर है, तो यह चुभेगा।",
+      "Keep it up!": "इसका मतलब है: ऐसे ही अच्छा करते रहो। रोते हुए व्यक्ति से यह नहीं कहते!"
+     }
+    },
+    "vi": {
+     "my": "Bạn thấy bạn mình đang khóc. Bạn không biết vì sao.",
+     "wrong": {
+      "What's your problem?": "Câu đó nghe bực bội, như thể bạn ấy làm phiền bạn. What's wrong? thì nhẹ nhàng.",
+      "It could be worse.": "Bạn chưa biết chuyện gì. Nếu chuyện nặng, câu đó làm bạn ấy đau lòng.",
+      "Keep it up!": "Câu đó nghĩa là: cứ tiếp tục làm tốt như thế. Đừng nói với người đang khóc!"
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎤 A friend is about to go on stage · Her hands are shaking.",
+   "my": "သူငယ်ချင်း စင်ပေါ် တက်တော့မယ်။ သူ့လက်တွေ တုန်နေတယ်။",
+   "answer": "Take a deep breath.",
+   "wrong": {
+    "That was a good try.": [
+     "moment",
+     "That's for after, when the result wasn't right. She hasn't started."
+    ],
+    "You'll do better next time.": [
+     "moment",
+     "That's for after a bad result. It sounds as if she has already failed."
+    ],
+    "Take a deep breathe.": [
+     "words",
+     "Breathe is the verb. The noun is breath: a deep breath."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga está a punto de subir al escenario. Le tiemblan las manos.",
+     "wrong": {
+      "That was a good try.": "Eso es para después, cuando algo no salió bien. Ella todavía no empieza.",
+      "You'll do better next time.": "Eso es para después de un mal resultado. Suena a que ya fracasó.",
+      "Take a deep breathe.": "Breathe es el verbo. El sustantivo es breath: a deep breath."
+     }
+    },
+    "fr": {
+     "my": "Une amie va monter sur scène. Ses mains tremblent.",
+     "wrong": {
+      "That was a good try.": "C'est pour après, quand ce n'était pas réussi. Elle n'a pas commencé.",
+      "You'll do better next time.": "C'est pour après un mauvais résultat. On dirait qu'elle a déjà échoué.",
+      "Take a deep breathe.": "Breathe est le verbe. Le nom est breath : a deep breath."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली मंच पर जाने वाली है। उसके हाथ काँप रहे हैं।",
+     "wrong": {
+      "That was a good try.": "यह बाद में कहते हैं, जब नतीजा ठीक न हो। उसने तो अभी शुरू ही नहीं किया।",
+      "You'll do better next time.": "यह ख़राब नतीजे के बाद कहते हैं। लगेगा कि वह पहले ही असफल हो गई।",
+      "Take a deep breathe.": "Breathe क्रिया है। संज्ञा breath है: a deep breath."
+     }
+    },
+    "vi": {
+     "my": "Một người bạn sắp lên sân khấu. Tay bạn ấy đang run.",
+     "wrong": {
+      "That was a good try.": "Câu đó nói sau khi làm chưa đạt. Bạn ấy còn chưa bắt đầu.",
+      "You'll do better next time.": "Câu đó nói sau kết quả kém. Nghe như bạn ấy đã thất bại rồi.",
+      "Take a deep breathe.": "Breathe là động từ. Danh từ là breath: a deep breath."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "☕ A little boy drops a cup at your house · He's very sorry.",
+   "my": "ကိုယ့်အိမ်မှာ ကလေးလေးတစ်ယောက်က ခွက်ကို လွှတ်ချမိတယ်။ သူ အရမ်း စိတ်မကောင်း ဖြစ်နေတယ်။",
+   "answer": "Never mind.",
+   "wrong": {
+    "Keep it up!": [
+     "meaning",
+     "That means continue! He would drop another cup."
+    ],
+    "Don't mind.": [
+     "literal",
+     "The fixed phrase is Never mind."
+    ],
+    "I'm proud of you.": [
+     "meaning",
+     "That's for something done well. He broke a cup."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un niño deja caer una taza en tu casa. Está muy apenado.",
+     "wrong": {
+      "Keep it up!": "Eso quiere decir ¡sigue así! Dejaría caer otra taza.",
+      "Don't mind.": "La frase hecha es Never mind.",
+      "I'm proud of you.": "Eso es para algo bien hecho. Él rompió una taza."
+     }
+    },
+    "fr": {
+     "my": "Un petit garçon fait tomber une tasse chez vous. Il est désolé.",
+     "wrong": {
+      "Keep it up!": "Cela veut dire continue ! Il ferait tomber une autre tasse.",
+      "Don't mind.": "L'expression figée est Never mind.",
+      "I'm proud of you.": "C'est pour quelque chose de réussi. Il a cassé une tasse."
+     }
+    },
+    "hi": {
+     "my": "आपके घर में एक छोटे लड़के से कप गिर जाता है। उसे बहुत बुरा लग रहा है।",
+     "wrong": {
+      "Keep it up!": "इसका मतलब है ऐसे ही करते रहो! वह एक और कप गिरा देगा।",
+      "Don't mind.": "तय वाक्यांश है Never mind.",
+      "I'm proud of you.": "यह किसी अच्छे काम के लिए है। उसने तो कप तोड़ा है।"
+     }
+    },
+    "vi": {
+     "my": "Một cậu bé làm rơi cái cốc ở nhà bạn. Cậu bé rất áy náy.",
+     "wrong": {
+      "Keep it up!": "Câu đó nghĩa là cứ tiếp tục thế! Cậu bé sẽ làm rơi cái nữa mất.",
+      "Don't mind.": "Cụm cố định là Never mind.",
+      "I'm proud of you.": "Câu đó dành cho việc làm tốt. Cậu bé làm vỡ cốc mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧮 A classmate wants to stop: Maths is too hard!",
+   "my": "အတန်းဖော်က သင်္ချာ ခက်လွန်းတယ်ဆိုပြီး ရပ်ချင်နေတယ်။",
+   "answer": "Don't give up!",
+   "wrong": {
+    "Never mind.": [
+     "meaning",
+     "That means it doesn't matter, forget it. He would stop!"
+    ],
+    "Don't give it!": [
+     "words",
+     "Give up is the verb for stopping: Don't give up!"
+    ],
+    "Look how far you've come!": [
+     "moment",
+     "That's for someone who can see big progress. He's stuck and wants to stop."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un compañero quiere dejarlo: Maths is too hard!",
+     "wrong": {
+      "Never mind.": "Eso quiere decir no importa, olvídalo. ¡Lo dejaría!",
+      "Don't give it!": "El verbo para rendirse es give up: Don't give up!",
+      "Look how far you've come!": "Eso es para alguien que ya avanzó mucho. Él está atorado y quiere dejarlo."
+     }
+    },
+    "fr": {
+     "my": "Un camarade veut abandonner : Maths is too hard!",
+     "wrong": {
+      "Never mind.": "Cela veut dire ce n'est pas grave, oublie. Il abandonnerait !",
+      "Don't give it!": "Le verbe pour abandonner est give up : Don't give up!",
+      "Look how far you've come!": "C'est pour quelqu'un qui a fait de gros progrès. Lui, il est bloqué et veut arrêter."
+     }
+    },
+    "hi": {
+     "my": "एक सहपाठी छोड़ देना चाहता है: Maths is too hard!",
+     "wrong": {
+      "Never mind.": "इसका मतलब है कोई बात नहीं, छोड़ो। वह तो छोड़ ही देगा!",
+      "Don't give it!": "हार मानने के लिए क्रिया give up है: Don't give up!",
+      "Look how far you've come!": "यह उसके लिए है जिसने काफ़ी तरक़्क़ी की हो। वह तो अटका है और छोड़ना चाहता है।"
+     }
+    },
+    "vi": {
+     "my": "Một bạn cùng lớp muốn bỏ: Maths is too hard!",
+     "wrong": {
+      "Never mind.": "Câu đó nghĩa là không sao, bỏ qua đi. Bạn ấy sẽ bỏ thật!",
+      "Don't give it!": "Động từ bỏ cuộc là give up: Don't give up!",
+      "Look how far you've come!": "Câu đó dành cho người đã tiến bộ nhiều. Bạn ấy đang bí và muốn bỏ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "✍️ You're a teacher · A pupil's writing gets better every week.",
+   "my": "ကိုယ်က ဆရာ။ ကျောင်းသားတစ်ယောက်ရဲ့ စာရေးတာ အပတ်တိုင်း ပိုကောင်းလာတယ်။",
+   "answer": "Keep it up!",
+   "wrong": {
+    "Give it up!": [
+     "words",
+     "Give it up means stop! Keep it up means continue."
+    ],
+    "Try again!": [
+     "moment",
+     "That's for a wrong answer. This pupil is doing well."
+    ],
+    "Don't be sad.": [
+     "meaning",
+     "That comforts someone who is unhappy. This is good news."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Eres maestro. Un alumno escribe mejor cada semana.",
+     "wrong": {
+      "Give it up!": "Give it up quiere decir déjalo. Keep it up quiere decir sigue así.",
+      "Try again!": "Eso es para una respuesta equivocada. A este alumno le va bien.",
+      "Don't be sad.": "Eso consuela a alguien triste. Esta es una buena noticia."
+     }
+    },
+    "fr": {
+     "my": "Vous êtes professeur. Un élève écrit mieux chaque semaine.",
+     "wrong": {
+      "Give it up!": "Give it up veut dire arrête ! Keep it up veut dire continue.",
+      "Try again!": "C'est pour une réponse fausse. Cet élève réussit bien.",
+      "Don't be sad.": "C'est pour consoler quelqu'un de triste. Ici, c'est une bonne nouvelle."
+     }
+    },
+    "hi": {
+     "my": "आप अध्यापक हैं। एक छात्र हर हफ़्ते पहले से अच्छा लिखता है।",
+     "wrong": {
+      "Give it up!": "Give it up का मतलब है छोड़ दो! Keep it up का मतलब है जारी रखो।",
+      "Try again!": "यह ग़लत जवाब पर कहते हैं। यह छात्र तो अच्छा कर रहा है।",
+      "Don't be sad.": "यह दुखी व्यक्ति को दिलासा देना है। यह तो अच्छी बात है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn là giáo viên. Một học sinh viết tốt hơn mỗi tuần.",
+     "wrong": {
+      "Give it up!": "Give it up nghĩa là bỏ đi! Keep it up nghĩa là cứ tiếp tục.",
+      "Try again!": "Câu đó dùng khi trả lời sai. Em này đang làm tốt mà.",
+      "Don't be sad.": "Câu đó an ủi người buồn. Đây là tin vui mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📞 Your friend's grandfather has died · You want to help and listen.",
+   "my": "သူငယ်ချင်းရဲ့ အဖိုး ဆုံးသွားတယ်။ သူ့ကို ကူညီပြီး နားထောင်ပေးချင်တယ်။",
+   "answer": "I'm here for you.",
+   "wrong": {
+    "It could be worse.": [
+     "register",
+     "Never for serious bad news: it sounds cold. Keep it for small problems."
+    ],
+    "You've got this!": [
+     "moment",
+     "That's for before a challenge, like a test or a race."
+    ],
+    "Practice makes perfect.": [
+     "meaning",
+     "That's about learning a skill, not about losing someone."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Murió el abuelo de tu amigo. Quieres ayudarlo y escucharlo.",
+     "wrong": {
+      "It could be worse.": "Nunca con una noticia grave: suena frío. Déjalo para problemas pequeños.",
+      "You've got this!": "Eso es para antes de un reto, como un examen o una carrera.",
+      "Practice makes perfect.": "Eso habla de aprender algo, no de perder a alguien."
+     }
+    },
+    "fr": {
+     "my": "Le grand-père de votre ami est mort. Vous voulez l'aider et l'écouter.",
+     "wrong": {
+      "It could be worse.": "Jamais pour une nouvelle grave : c'est froid. Gardez-le pour les petits soucis.",
+      "You've got this!": "C'est pour avant un défi, comme un examen ou une course.",
+      "Practice makes perfect.": "Cela parle d'apprendre, pas de perdre quelqu'un."
+     }
+    },
+    "hi": {
+     "my": "आपके दोस्त के दादाजी गुज़र गए हैं। आप उसका साथ देना और उसकी बात सुनना चाहते हैं।",
+     "wrong": {
+      "It could be worse.": "गंभीर दुख में कभी नहीं: यह बेरुख़ा लगता है। इसे छोटी परेशानियों के लिए रखिए।",
+      "You've got this!": "यह किसी चुनौती से पहले कहते हैं, जैसे परीक्षा या दौड़।",
+      "Practice makes perfect.": "यह कुछ सीखने के बारे में है, किसी को खोने के बारे में नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Ông của bạn bạn vừa mất. Bạn muốn giúp đỡ và lắng nghe bạn ấy.",
+     "wrong": {
+      "It could be worse.": "Đừng bao giờ nói khi có tin buồn nặng: nghe lạnh lùng. Chỉ dùng cho chuyện nhỏ.",
+      "You've got this!": "Câu đó nói trước thử thách, như bài thi hay cuộc đua.",
+      "Practice makes perfect.": "Câu đó nói về việc luyện tập, không phải về mất mát."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📝 Your brother got a low score in his test · He feels bad.",
+   "my": "မောင်လေးက စာမေးပွဲမှာ အမှတ်နည်းတယ်။ သူ စိတ်မကောင်း ဖြစ်နေတယ်။",
+   "answer": "You'll do better next time.",
+   "wrong": {
+    "Keep it up!": [
+     "meaning",
+     "That tells him to continue like this: more low scores!"
+    ],
+    "You'll do more better next time.": [
+     "words",
+     "Better is already more good, so there's no more."
+    ],
+    "Just do your best.": [
+     "moment",
+     "That's for before a test. This one is finished."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hermano sacó una mala nota en su examen. Se siente mal.",
+     "wrong": {
+      "Keep it up!": "Eso le dice que siga así: ¡más malas notas!",
+      "You'll do more better next time.": "Better ya significa más bien, así que no lleva more.",
+      "Just do your best.": "Eso es para antes de un examen. Este ya terminó."
+     }
+    },
+    "fr": {
+     "my": "Votre frère a eu une mauvaise note. Il est déçu.",
+     "wrong": {
+      "Keep it up!": "Cela lui dit de continuer comme ça : encore de mauvaises notes !",
+      "You'll do more better next time.": "Better contient déjà l'idée de plus : pas de more.",
+      "Just do your best.": "C'est pour avant un examen. Celui-ci est fini."
+     }
+    },
+    "hi": {
+     "my": "आपके भाई को परीक्षा में कम अंक मिले हैं। उसे बुरा लग रहा है।",
+     "wrong": {
+      "Keep it up!": "यह उसे ऐसे ही जारी रखने को कहता है: और कम अंक!",
+      "You'll do more better next time.": "Better में ज़्यादा का अर्थ पहले से है, इसलिए more नहीं लगता।",
+      "Just do your best.": "यह परीक्षा से पहले कहते हैं। यह तो हो चुकी।"
+     }
+    },
+    "vi": {
+     "my": "Em trai bạn bị điểm thấp. Em ấy đang buồn.",
+     "wrong": {
+      "Keep it up!": "Câu đó bảo em ấy cứ tiếp tục như thế: thêm điểm thấp nữa!",
+      "You'll do more better next time.": "Better đã có nghĩa là hơn rồi, nên không thêm more.",
+      "Just do your best.": "Câu đó nói trước bài thi. Bài này đã thi xong rồi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏃 Your daughter is about to run a race · She's afraid she won't win.",
+   "my": "သမီးက ပြေးပွဲ ပြိုင်တော့မယ်။ မနိုင်မှာကို ကြောက်နေတယ်။",
+   "answer": "Just do your best.",
+   "wrong": {
+    "Just make your best.": [
+     "words",
+     "It's do your best, not make."
+    ],
+    "You have to win!": [
+     "register",
+     "That puts more pressure on her. Just do your best takes it away."
+    ],
+    "That was a good try.": [
+     "moment",
+     "That's for after the race, if it didn't go well."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hija está a punto de correr una carrera. Le da miedo no ganar.",
+     "wrong": {
+      "Just make your best.": "Se dice do your best, no make.",
+      "You have to win!": "Eso la presiona más. Just do your best le quita la presión.",
+      "That was a good try.": "Eso es para después de la carrera, si no le fue bien."
+     }
+    },
+    "fr": {
+     "my": "Votre fille va participer à une course. Elle a peur de ne pas gagner.",
+     "wrong": {
+      "Just make your best.": "On dit do your best, pas make.",
+      "You have to win!": "Cela met plus de pression. Just do your best l'enlève.",
+      "That was a good try.": "C'est pour après la course, si elle s'est mal passée."
+     }
+    },
+    "hi": {
+     "my": "आपकी बेटी दौड़ में भाग लेने वाली है। उसे डर है कि वह जीतेगी नहीं।",
+     "wrong": {
+      "Just make your best.": "सही रूप do your best है, make नहीं।",
+      "You have to win!": "इससे उस पर दबाव बढ़ेगा। Just do your best दबाव हटाता है।",
+      "That was a good try.": "यह दौड़ के बाद कहते हैं, अगर वह ठीक न रही हो।"
+     }
+    },
+    "vi": {
+     "my": "Con gái bạn sắp chạy đua. Con sợ không thắng.",
+     "wrong": {
+      "Just make your best.": "Phải nói do your best, không phải make.",
+      "You have to win!": "Câu đó tạo thêm áp lực. Just do your best làm nhẹ áp lực đi.",
+      "That was a good try.": "Câu đó nói sau cuộc đua, nếu kết quả chưa tốt."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "☂️ A friend left his old umbrella on the bus · He isn't very upset.",
+   "my": "သူငယ်ချင်းက ထီးအဟောင်းကို ဘတ်စ်ကားပေါ်မှာ မေ့ကျန်ခဲ့တယ်။ သိပ်တော့ စိတ်မညစ်ဘူး။",
+   "phrase": "It could be worse.",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Un amigo olvidó su paraguas viejo en el autobús. No está muy triste."
+    },
+    "fr": {
+     "my": "Un ami a oublié son vieux parapluie dans le bus. Il n'est pas très contrarié."
+    },
+    "hi": {
+     "my": "एक दोस्त अपना पुराना छाता बस में भूल आया। वह ज़्यादा परेशान नहीं है।"
+    },
+    "vi": {
+     "my": "Một người bạn để quên cái ô cũ trên xe buýt. Bạn ấy không buồn lắm."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "📊 Your boss has just given a good presentation.",
+   "my": "သူဌေးက ကောင်းကောင်း တင်ပြပြီးသွားတယ်။",
+   "phrase": "I'm proud of you.",
+   "ok": false,
+   "tag": "register",
+   "note": "It sounds like a parent or a teacher speaking to a child. To a boss, say That was a great presentation.",
+   "tr": {
+    "es": {
+     "my": "Tu jefa acaba de dar una buena presentación.",
+     "note": "Suena a padre o maestro hablando con un niño. A una jefa dile That was a great presentation."
+    },
+    "fr": {
+     "my": "Votre patronne vient de faire une bonne présentation.",
+     "note": "On croirait un parent ou un professeur qui parle à un enfant. À une patronne, dites That was a great presentation."
+    },
+    "hi": {
+     "my": "आपकी बॉस ने अभी एक अच्छी प्रस्तुति दी है।",
+     "note": "यह माता-पिता या अध्यापक का बच्चे से बोलना लगता है। बॉस से कहिए That was a great presentation."
+    },
+    "vi": {
+     "my": "Sếp của bạn vừa thuyết trình rất tốt.",
+     "note": "Nghe như cha mẹ hay thầy cô nói với trẻ con. Với sếp, hãy nói That was a great presentation."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🚗 Your friend is about to take his driving test · He's ready, but nervous.",
+   "my": "သူငယ်ချင်းက ကားမောင်းစာမေးပွဲ ဖြေတော့မယ်။ အဆင်သင့် ဖြစ်နေပေမဲ့ စိတ်လှုပ်ရှားနေတယ်။",
+   "phrase": "You've got this!",
+   "ok": true,
+   "tag": "moment",
+   "tr": {
+    "es": {
+     "my": "Tu amigo está a punto de hacer el examen de manejo. Está listo, pero nervioso."
+    },
+    "fr": {
+     "my": "Votre ami va passer son permis de conduire. Il est prêt, mais nerveux."
+    },
+    "hi": {
+     "my": "आपका दोस्त ड्राइविंग टेस्ट देने वाला है। वह तैयार है, पर घबराया हुआ है।"
+    },
+    "vi": {
+     "my": "Bạn của bạn sắp thi lái xe. Bạn ấy đã sẵn sàng nhưng hồi hộp."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🙋 In class · A pupil gives the right answer.",
+   "my": "အတန်းထဲမှာ ကျောင်းသားတစ်ယောက်က အဖြေမှန် ဖြေတယ်။",
+   "phrase": "That was a good try.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "That praises the effort when the answer was wrong. For a right answer, say Well done!",
+   "tr": {
+    "es": {
+     "my": "En clase, un alumno da la respuesta correcta.",
+     "note": "Eso elogia el esfuerzo cuando la respuesta fue incorrecta. Si es correcta, di Well done!"
+    },
+    "fr": {
+     "my": "En classe, un élève donne la bonne réponse.",
+     "note": "Cela félicite l'effort quand la réponse est fausse. Pour une bonne réponse, dites Well done!"
+    },
+    "hi": {
+     "my": "कक्षा में एक छात्र सही जवाब देता है।",
+     "note": "यह ग़लत जवाब पर कोशिश की तारीफ़ है। सही जवाब पर कहिए Well done!"
+    },
+    "vi": {
+     "my": "Trong lớp, một học sinh trả lời đúng.",
+     "note": "Câu đó khen sự cố gắng khi trả lời sai. Trả lời đúng thì nói Well done!"
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Do you want to talk about it?",
+   "cue": "🫖 Your friend looks sad · You have time to listen",
+   "decoys": {
+    "tell": [
+     "words",
+     "You talk about something. Tell needs a person: tell me about it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "tell": "Se dice talk about something. Tell necesita una persona: tell me about it."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "tell": "On dit talk about something. Tell demande une personne : tell me about it."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "tell": "talk about something कहते हैं। Tell के साथ व्यक्ति चाहिए: tell me about it."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "tell": "Nói talk about something. Tell phải có người nghe: tell me about it."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Everyone makes mistakes.",
+   "cue": "😳 A colleague sent the wrong file",
+   "decoys": {
+    "does": [
+     "words",
+     "You make a mistake, you don't do one."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "does": "En inglés los errores se hacen con make, no con do."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "does": "On dit make a mistake, pas do."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "does": "ग़लती के साथ make आता है, do नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "does": "Nói make a mistake, không phải do."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Look how far you've come!",
+   "cue": "📖 A year ago, your student couldn't read",
+   "decoys": {
+    "long": [
+     "words",
+     "Progress is like a road here: how far you've come."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "long": "Aquí el progreso es como un camino: how far you've come."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "long": "Ici, le progrès est comme un chemin : how far you've come."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "long": "यहाँ तरक़्क़ी एक रास्ते जैसी है: how far you've come."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "long": "Ở đây tiến bộ giống như quãng đường: how far you've come."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: before something hard, in the middle of it, or after it?",
+   "es": "Revisa el momento: ¿antes de algo difícil, en pleno esfuerzo o después?",
+   "fr": "Vérifiez le moment : avant l'épreuve, pendant ou après ?",
+   "hi": "मौक़ा देखिए: मुश्किल काम से पहले, बीच में या बाद में?",
+   "vi": "Xem đúng lúc chưa: trước việc khó, đang làm, hay đã xong?"
+  }
+ }
 }

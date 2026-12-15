@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 18,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -855,5 +856,732 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Go straight on.",
+    "Cross the road.",
+    "Is it far?",
+    "You can't miss it.",
+    "I'm lost."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "It's opposite the market.",
+    "It's next to the post office.",
+    "Go past the school.",
+    "It's just around the corner.",
+    "It's a long way."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Is it far?": "No, about ten minutes on foot.",
+    "Is there a pharmacy near here?": "Yes, there's one next to the bank.",
+    "How do I get to the station?": "Take the number 5 bus.",
+    "Can you show me on the map?": "Of course. Look, we're here.",
+    "I'm lost.": "Don't worry. Where do you want to go?"
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏦 You need the bank · You stop a stranger in the street.",
+   "my": "ဘဏ်ကို သွားချင်တယ်။ လမ်းပေါ်မှာ မသိတဲ့လူတစ်ယောက်ကို မေးတယ်။",
+   "answer": "Excuse me, where's the bank?",
+   "wrong": {
+    "Hey you, where's the bank?": [
+     "register",
+     "Hey you is rude to a stranger. Start with Excuse me."
+    ],
+    "Excuse me, where the bank is?": [
+     "words",
+     "In a question, is comes before the bank: where's the bank?"
+    ],
+    "I'm not from around here.": [
+     "meaning",
+     "That explains why you don't know the way. It doesn't ask for anything."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Buscas el banco. Detienes a un desconocido en la calle.",
+     "wrong": {
+      "Hey you, where's the bank?": "Hey you es grosero con un desconocido. Empieza con Excuse me.",
+      "Excuse me, where the bank is?": "En una pregunta, is va antes de the bank: where's the bank?",
+      "I'm not from around here.": "Eso explica por qué no conoces el camino, pero no pregunta nada."
+     }
+    },
+    "fr": {
+     "my": "Vous cherchez la banque. Vous arrêtez un inconnu dans la rue.",
+     "wrong": {
+      "Hey you, where's the bank?": "Hey you est impoli avec un inconnu. Commencez par Excuse me.",
+      "Excuse me, where the bank is?": "Dans une question, is passe avant the bank : where's the bank?",
+      "I'm not from around here.": "Cela explique pourquoi vous ne connaissez pas le chemin, mais ne demande rien."
+     }
+    },
+    "hi": {
+     "my": "आपको बैंक जाना है। आप सड़क पर एक अजनबी को रोकते हैं।",
+     "wrong": {
+      "Hey you, where's the bank?": "अजनबी से Hey you कहना रूखा है। Excuse me से शुरू कीजिए।",
+      "Excuse me, where the bank is?": "सवाल में is, the bank से पहले आता है: where's the bank?",
+      "I'm not from around here.": "यह बताता है कि आपको रास्ता क्यों नहीं पता। इसमें कोई सवाल नहीं है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn cần tìm ngân hàng. Bạn hỏi một người lạ trên đường.",
+     "wrong": {
+      "Hey you, where's the bank?": "Hey you là vô lễ với người lạ. Hãy mở đầu bằng Excuse me.",
+      "Excuse me, where the bank is?": "Trong câu hỏi, is đứng trước the bank: where's the bank?",
+      "I'm not from around here.": "Câu đó giải thích vì sao bạn không biết đường, chứ không hỏi gì."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🤕 You have a headache in a new town · Any pharmacy will do.",
+   "my": "မြို့သစ်မှာ ခေါင်းကိုက်နေတယ်။ ဘယ်ဆေးဆိုင်ဖြစ်ဖြစ် ရတယ်။",
+   "answer": "Is there a pharmacy near here?",
+   "wrong": {
+    "Is it a pharmacy near here?": [
+     "words",
+     "To ask if something exists, use Is there…?"
+    ],
+    "How do I get to the station?": [
+     "meaning",
+     "That's the way to the trains. You need some medicine."
+    ],
+    "It's just around the corner.": [
+     "reply",
+     "That's an answer. First, ask the question."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te duele la cabeza en una ciudad nueva. Cualquier farmacia te sirve.",
+     "wrong": {
+      "Is it a pharmacy near here?": "Para preguntar si algo existe, usa Is there…?",
+      "How do I get to the station?": "Eso te lleva a los trenes. Tú necesitas una medicina.",
+      "It's just around the corner.": "Eso es una respuesta. Primero haz la pregunta."
+     }
+    },
+    "fr": {
+     "my": "Vous avez mal à la tête dans une ville inconnue. N'importe quelle pharmacie fera l'affaire.",
+     "wrong": {
+      "Is it a pharmacy near here?": "Pour demander si quelque chose existe, dites Is there…?",
+      "How do I get to the station?": "Cela vous mène aux trains. Il vous faut un médicament.",
+      "It's just around the corner.": "C'est une réponse. Posez d'abord la question."
+     }
+    },
+    "hi": {
+     "my": "एक नए शहर में आपको सिरदर्द है। कोई भी दवा की दुकान चलेगी।",
+     "wrong": {
+      "Is it a pharmacy near here?": "कोई चीज़ है या नहीं, यह पूछने के लिए Is there…? कहिए।",
+      "How do I get to the station?": "यह तो स्टेशन का रास्ता है। आपको दवा चाहिए।",
+      "It's just around the corner.": "यह तो जवाब है। पहले सवाल पूछिए।"
+     }
+    },
+    "vi": {
+     "my": "Bạn bị đau đầu ở một thị trấn lạ. Hiệu thuốc nào cũng được.",
+     "wrong": {
+      "Is it a pharmacy near here?": "Muốn hỏi có cái gì không, dùng Is there…?",
+      "How do I get to the station?": "Câu đó hỏi đường ra ga. Bạn cần thuốc mà.",
+      "It's just around the corner.": "Đó là câu trả lời. Hãy hỏi trước đã."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧳 You're a visitor here · Someone asks you the way.",
+   "my": "ကိုယ်က ဒီမြို့ကို အလည်လာတာ။ တစ်ယောက်က လမ်းမေးတယ်။",
+   "answer": "I'm not from around here.",
+   "wrong": {
+    "I'm lost.": [
+     "meaning",
+     "That says you need help. You only want to explain that you don't live here."
+    ],
+    "You can't miss it.": [
+     "meaning",
+     "That promises the place is easy to find. You don't know where it is!"
+    ],
+    "I'm not from around there.": [
+     "words",
+     "You're standing here, so it's around here."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Estás de visita. Alguien te pregunta por el camino.",
+     "wrong": {
+      "I'm lost.": "Eso dice que tú necesitas ayuda. Solo quieres explicar que no vives aquí.",
+      "You can't miss it.": "Eso promete que el lugar es fácil de ver. ¡Y tú no sabes dónde está!",
+      "I'm not from around there.": "Estás aquí, así que se dice around here."
+     }
+    },
+    "fr": {
+     "my": "Vous êtes de passage ici. Quelqu'un vous demande son chemin.",
+     "wrong": {
+      "I'm lost.": "Cela dit que c'est vous qui avez besoin d'aide. Vous voulez juste expliquer que vous n'êtes pas d'ici.",
+      "You can't miss it.": "Cela promet que l'endroit est facile à trouver. Or vous ne savez pas où il est !",
+      "I'm not from around there.": "Vous êtes ici : on dit around here."
+     }
+    },
+    "hi": {
+     "my": "आप यहाँ घूमने आए हैं। कोई आपसे रास्ता पूछता है।",
+     "wrong": {
+      "I'm lost.": "इसका मतलब है कि मदद आपको चाहिए। आप तो बस बताना चाहते हैं कि आप यहाँ के नहीं हैं।",
+      "You can't miss it.": "इसका मतलब है कि जगह आसानी से दिख जाएगी। आपको तो पता ही नहीं कि वह कहाँ है!",
+      "I'm not from around there.": "आप यहीं खड़े हैं, इसलिए around here."
+     }
+    },
+    "vi": {
+     "my": "Bạn là khách đến chơi. Có người hỏi đường bạn.",
+     "wrong": {
+      "I'm lost.": "Câu đó nghĩa là bạn cần giúp. Bạn chỉ muốn nói mình không sống ở đây.",
+      "You can't miss it.": "Câu đó hứa là chỗ ấy dễ thấy. Bạn đâu có biết nó ở đâu!",
+      "I'm not from around there.": "Bạn đang đứng ở đây, nên nói around here."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "☕ The café faces the market, on the other side of the road · You tell a tourist.",
+   "my": "ကဖေးဆိုင်က လမ်းတစ်ဖက်မှာ ဈေးကို မျက်နှာမူထားတယ်။ ခရီးသွားဧည့်သည်ကို ပြောပြတယ်။",
+   "answer": "It's opposite the market.",
+   "wrong": {
+    "It's in front of the market.": [
+     "place",
+     "In front of means just before it, on the same side. Across the road is opposite."
+    ],
+    "It's next to the market.": [
+     "place",
+     "Next to means beside it, on the same side of the road."
+    ],
+    "Go past the school.": [
+     "meaning",
+     "That tells him to walk by the school. It doesn't say where the café is."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El café da al mercado, del otro lado de la calle. Se lo dices a un turista.",
+     "wrong": {
+      "It's in front of the market.": "In front of es justo delante, del mismo lado. Al otro lado de la calle es opposite.",
+      "It's next to the market.": "Next to es al lado, del mismo lado de la calle.",
+      "Go past the school.": "Eso le dice que pase la escuela. No dice dónde está el café."
+     }
+    },
+    "fr": {
+     "my": "Le café fait face au marché, de l'autre côté de la rue. Vous le dites à un touriste.",
+     "wrong": {
+      "It's in front of the market.": "In front of veut dire juste devant, du même côté. En face, de l'autre côté de la rue, c'est opposite.",
+      "It's next to the market.": "Next to veut dire à côté, du même côté de la rue.",
+      "Go past the school.": "Cela lui dit de passer devant l'école, pas où se trouve le café."
+     }
+    },
+    "hi": {
+     "my": "कैफ़े सड़क के उस पार है, बाज़ार की ओर मुँह किए हुए। आप एक पर्यटक को बताते हैं।",
+     "wrong": {
+      "It's in front of the market.": "In front of का मतलब है ठीक आगे, उसी तरफ़। सड़क के उस पार सामने के लिए opposite है।",
+      "It's next to the market.": "Next to का मतलब है बग़ल में, सड़क की उसी तरफ़।",
+      "Go past the school.": "यह स्कूल से आगे जाने को कहता है। यह नहीं बताता कि कैफ़े कहाँ है।"
+     }
+    },
+    "vi": {
+     "my": "Quán cà phê nhìn sang chợ, ở bên kia đường. Bạn chỉ cho khách du lịch.",
+     "wrong": {
+      "It's in front of the market.": "In front of là ngay phía trước, cùng bên đường. Bên kia đường là opposite.",
+      "It's next to the market.": "Next to là ngay bên cạnh, cùng bên đường.",
+      "Go past the school.": "Câu đó bảo đi qua trường học. Nó không cho biết quán ở đâu."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🛕 You explain the way to a huge golden temple · You finish with a friendly line.",
+   "my": "ရွှေရောင် ဘုရားကြီးကို သွားတဲ့လမ်း ပြောပြပြီးပြီ။ ဖော်ဖော်ရွေရွေ စကားတစ်ခွန်းနဲ့ အဆုံးသတ်တယ်။",
+   "answer": "You can't miss it.",
+   "wrong": {
+    "You can't lose it.": [
+     "literal",
+     "The phrase uses miss: not see. Lose is for keys or money."
+    ],
+    "I'm lost.": [
+     "meaning",
+     "That means you don't know where you are. You're the guide here!"
+    ],
+    "It's a long way.": [
+     "meaning",
+     "That warns him about the distance. It doesn't say the temple is easy to see."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Explicas cómo llegar a un enorme templo dorado. Terminas con una frase amable.",
+     "wrong": {
+      "You can't lose it.": "La frase usa miss: no ver algo. Lose es para llaves o dinero.",
+      "I'm lost.": "Eso quiere decir que no sabes dónde estás. ¡Aquí el guía eres tú!",
+      "It's a long way.": "Eso le advierte de la distancia. No dice que el templo sea fácil de ver."
+     }
+    },
+    "fr": {
+     "my": "Vous indiquez le chemin d'un immense temple doré. Vous finissez par une phrase sympathique.",
+     "wrong": {
+      "You can't lose it.": "L'expression emploie miss : ne pas voir. Lose, c'est perdre ses clés ou son argent.",
+      "I'm lost.": "Cela veut dire que vous ne savez pas où vous êtes. Ici, c'est vous le guide !",
+      "It's a long way.": "Cela prévient de la distance, pas que le temple est facile à voir."
+     }
+    },
+    "hi": {
+     "my": "आप एक विशाल सुनहरे मंदिर का रास्ता बताते हैं। अंत में एक दोस्ताना वाक्य कहते हैं।",
+     "wrong": {
+      "You can't lose it.": "इसमें miss आता है: न देख पाना। Lose चाबी या पैसे खोने के लिए है।",
+      "I'm lost.": "इसका मतलब है कि आपको नहीं पता आप कहाँ हैं। रास्ता तो आप बता रहे हैं!",
+      "It's a long way.": "यह दूरी के बारे में चेताता है। यह नहीं कहता कि मंदिर आसानी से दिख जाएगा।"
+     }
+    },
+    "vi": {
+     "my": "Bạn chỉ đường đến một ngôi chùa vàng khổng lồ. Bạn kết thúc bằng một câu thân thiện.",
+     "wrong": {
+      "You can't lose it.": "Cụm này dùng miss: không nhìn thấy. Lose là làm mất chìa khóa hay tiền.",
+      "I'm lost.": "Câu đó nghĩa là bạn không biết mình ở đâu. Bạn đang chỉ đường mà!",
+      "It's a long way.": "Câu đó báo đường xa, chứ không nói ngôi chùa dễ thấy."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧳 A tourist with two heavy bags wants to walk to the station · It's six kilometres away.",
+   "my": "အိတ်လေးကြီး နှစ်လုံးနဲ့ ခရီးသွားဧည့်သည်က ဘူတာကို လမ်းလျှောက်ချင်တယ်။ ခြောက်ကီလိုမီတာ ဝေးတယ်။",
+   "answer": "It's a long way.",
+   "wrong": {
+    "It's just around the corner.": [
+     "meaning",
+     "That means very close. The station is six kilometres away."
+    ],
+    "You can walk there.": [
+     "meaning",
+     "That says it's close enough to walk. With two heavy bags, she needs a taxi!"
+    ],
+    "It's a long street.": [
+     "words",
+     "That describes a street. For distance, say a long way."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una turista con dos maletas pesadas quiere ir a pie a la estación. Está a seis kilómetros.",
+     "wrong": {
+      "It's just around the corner.": "Eso quiere decir muy cerca. La estación está a seis kilómetros.",
+      "You can walk there.": "Eso dice que está cerca para ir a pie. ¡Con dos maletas necesita un taxi!",
+      "It's a long street.": "Eso describe una calle. Para la distancia, di a long way."
+     }
+    },
+    "fr": {
+     "my": "Une touriste avec deux valises lourdes veut aller à la gare à pied. C'est à six kilomètres.",
+     "wrong": {
+      "It's just around the corner.": "Cela veut dire tout près. La gare est à six kilomètres.",
+      "You can walk there.": "Cela dit que c'est assez près pour marcher. Avec deux valises, il lui faut un taxi !",
+      "It's a long street.": "Cela décrit une rue. Pour la distance, dites a long way."
+     }
+    },
+    "hi": {
+     "my": "दो भारी बैग लिए एक पर्यटक स्टेशन पैदल जाना चाहती है। वह छह किलोमीटर दूर है।",
+     "wrong": {
+      "It's just around the corner.": "इसका मतलब है बहुत पास। स्टेशन तो छह किलोमीटर दूर है।",
+      "You can walk there.": "इसका मतलब है कि पैदल जा सकते हैं। दो भारी बैग के साथ तो उसे टैक्सी चाहिए!",
+      "It's a long street.": "यह सड़क का वर्णन है। दूरी के लिए a long way कहिए।"
+     }
+    },
+    "vi": {
+     "my": "Một khách du lịch xách hai túi nặng muốn đi bộ ra ga. Ga cách sáu cây số.",
+     "wrong": {
+      "It's just around the corner.": "Câu đó nghĩa là rất gần. Ga cách sáu cây số mà.",
+      "You can walk there.": "Câu đó nói là đi bộ được. Xách hai túi nặng thì phải đi taxi chứ!",
+      "It's a long street.": "Câu đó tả con đường. Nói về khoảng cách thì dùng a long way."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Is it far?",
+   "scene": "🥖 Someone is looking for the bakery · It's one minute away.",
+   "my": "တစ်ယောက်က မုန့်ဆိုင်ကို ရှာနေတယ်။ တစ်မိနစ်ပဲ လျှောက်ရတယ်။",
+   "answer": "It's just around the corner.",
+   "wrong": {
+    "It's a long way.": [
+     "meaning",
+     "That means far. The bakery is one minute away."
+    ],
+    "Turn left.": [
+     "reply",
+     "The question is about the distance, not the way."
+    ],
+    "You can't miss it.": [
+     "reply",
+     "That says it's easy to see. It doesn't say how far it is."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Alguien busca la panadería. Está a un minuto.",
+     "wrong": {
+      "It's a long way.": "Eso quiere decir lejos. La panadería está a un minuto.",
+      "Turn left.": "La pregunta es sobre la distancia, no sobre el camino.",
+      "You can't miss it.": "Eso dice que es fácil de ver, no qué tan lejos está."
+     }
+    },
+    "fr": {
+     "my": "Quelqu'un cherche la boulangerie. Elle est à une minute.",
+     "wrong": {
+      "It's a long way.": "Cela veut dire loin. La boulangerie est à une minute.",
+      "Turn left.": "La question porte sur la distance, pas sur le chemin.",
+      "You can't miss it.": "Cela dit qu'on la voit facilement, pas à quelle distance elle est."
+     }
+    },
+    "hi": {
+     "my": "कोई बेकरी ढूँढ रहा है। वह एक मिनट की दूरी पर है।",
+     "wrong": {
+      "It's a long way.": "इसका मतलब है दूर। बेकरी तो एक मिनट की दूरी पर है।",
+      "Turn left.": "सवाल दूरी का है, रास्ते का नहीं।",
+      "You can't miss it.": "यह कहता है कि वह आसानी से दिखेगी, यह नहीं कि कितनी दूर है।"
+     }
+    },
+    "vi": {
+     "my": "Có người tìm tiệm bánh mì. Tiệm cách đó một phút.",
+     "wrong": {
+      "It's a long way.": "Câu đó nghĩa là xa. Tiệm bánh chỉ cách một phút.",
+      "Turn left.": "Câu hỏi là về khoảng cách, không phải đường đi.",
+      "You can't miss it.": "Câu đó nói là dễ thấy, không cho biết bao xa."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Excuse me, where's the bank?",
+   "scene": "🚶 A stranger asks you · You have no idea.",
+   "my": "မသိတဲ့လူတစ်ယောက်က မေးတယ်။ ကိုယ် လုံးဝ မသိဘူး။",
+   "answer": "Sorry, I don't know.",
+   "wrong": {
+    "I don't care.": [
+     "register",
+     "That's rude: it means it isn't important to you. You only don't know."
+    ],
+    "It's on your right.": [
+     "meaning",
+     "Don't guess: you'd send him the wrong way."
+    ],
+    "Is it far?": [
+     "reply",
+     "He asked you the question. He doesn't know either!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te pregunta un desconocido. No tienes idea.",
+     "wrong": {
+      "I don't care.": "Es grosero: quiere decir que no te importa. Tú solo no lo sabes.",
+      "It's on your right.": "No adivines: lo mandarías por el camino equivocado.",
+      "Is it far?": "Él te preguntó a ti. ¡Él tampoco sabe!"
+     }
+    },
+    "fr": {
+     "my": "Un inconnu vous demande. Vous n'en avez aucune idée.",
+     "wrong": {
+      "I don't care.": "C'est impoli : cela veut dire que cela vous est égal. Vous ne savez pas, c'est tout.",
+      "It's on your right.": "Ne devinez pas : vous l'enverriez dans la mauvaise direction.",
+      "Is it far?": "C'est lui qui vous pose la question. Il n'en sait rien non plus !"
+     }
+    },
+    "hi": {
+     "my": "एक अजनबी आपसे पूछता है। आपको बिल्कुल पता नहीं।",
+     "wrong": {
+      "I don't care.": "यह रूखा है: मतलब आपको परवाह नहीं। आपको तो बस पता नहीं है।",
+      "It's on your right.": "अंदाज़ा मत लगाइए: वह ग़लत रास्ते चला जाएगा।",
+      "Is it far?": "सवाल तो उसने पूछा है। उसे भी पता नहीं!"
+     }
+    },
+    "vi": {
+     "my": "Một người lạ hỏi bạn. Bạn hoàn toàn không biết.",
+     "wrong": {
+      "I don't care.": "Câu đó vô lễ: nghĩa là bạn không quan tâm. Bạn chỉ không biết thôi.",
+      "It's on your right.": "Đừng đoán: anh ấy sẽ đi nhầm đường.",
+      "Is it far?": "Anh ấy đang hỏi bạn. Anh ấy cũng có biết đâu!"
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "How do I get to the station?",
+   "scene": "🚉 The station is at the end of this street · There are no turns.",
+   "my": "ဘူတာက ဒီလမ်းအဆုံးမှာ ရှိတယ်။ ကွေ့စရာ မလိုဘူး။",
+   "answer": "Go straight on.",
+   "wrong": {
+    "Turn left.": [
+     "place",
+     "There are no turns. Keep going forward: Go straight on."
+    ],
+    "You can walk there.": [
+     "reply",
+     "That says it's close. She asked which way to go."
+    ],
+    "Go direct.": [
+     "literal",
+     "English says Go straight on (or Go straight ahead)."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "La estación está al final de esta calle. No hay que dar vuelta.",
+     "wrong": {
+      "Turn left.": "No hay que dar vuelta. Siempre adelante: Go straight on.",
+      "You can walk there.": "Eso dice que está cerca. Ella preguntó por dónde ir.",
+      "Go direct.": "En inglés se dice Go straight on (o Go straight ahead)."
+     }
+    },
+    "fr": {
+     "my": "La gare est au bout de cette rue. Il ne faut pas tourner.",
+     "wrong": {
+      "Turn left.": "Il n'y a pas à tourner. Tout droit : Go straight on.",
+      "You can walk there.": "Cela dit que c'est près. Elle demande par où aller.",
+      "Go direct.": "En anglais, on dit Go straight on (ou Go straight ahead)."
+     }
+    },
+    "hi": {
+     "my": "स्टेशन इसी सड़क के आख़िर में है। कहीं मुड़ना नहीं है।",
+     "wrong": {
+      "Turn left.": "कहीं मुड़ना नहीं है। सीधे चलते जाइए: Go straight on.",
+      "You can walk there.": "यह कहता है कि वह पास है। उसने रास्ता पूछा है।",
+      "Go direct.": "अंग्रेज़ी में Go straight on (या Go straight ahead) कहते हैं।"
+     }
+    },
+    "vi": {
+     "my": "Nhà ga ở cuối con đường này. Không phải rẽ.",
+     "wrong": {
+      "Turn left.": "Không phải rẽ. Cứ đi tới: Go straight on.",
+      "You can walk there.": "Câu đó nói là gần. Cô ấy hỏi đi đường nào.",
+      "Go direct.": "Tiếng Anh nói Go straight on (hoặc Go straight ahead)."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🧭 A tourist is facing you · The museum is on your left, so it's on her right.",
+   "my": "ခရီးသွားဧည့်သည်က ကိုယ့်ကို မျက်နှာချင်းဆိုင် ရပ်နေတယ်။ ပြတိုက်က ကိုယ့်ဘယ်ဘက်မှာ၊ ဒါကြောင့် သူ့ညာဘက်မှာ။",
+   "phrase": "It's on your right.",
+   "ok": true,
+   "tag": "place",
+   "tr": {
+    "es": {
+     "my": "Una turista está frente a ti. El museo está a tu izquierda, o sea, a la derecha de ella."
+    },
+    "fr": {
+     "my": "Une touriste est en face de vous. Le musée est à votre gauche, donc à sa droite."
+    },
+    "hi": {
+     "my": "एक पर्यटक आपके सामने खड़ी है। संग्रहालय आपके बाईं ओर है, यानी उसके दाईं ओर।"
+    },
+    "vi": {
+     "my": "Một khách du lịch đứng đối mặt với bạn. Bảo tàng ở bên trái bạn, tức là bên phải cô ấy."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🗺️ A stranger explains the way · It's hard to follow · You hold out your phone.",
+   "my": "မသိတဲ့လူတစ်ယောက်က လမ်းပြောပြတယ်။ လိုက်မှတ်ရ ခက်တယ်။ ဖုန်းကို ထုတ်ပြတယ်။",
+   "phrase": "Can you show me on the map?",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "Un desconocido te explica el camino. Es difícil de seguir. Le muestras tu teléfono."
+    },
+    "fr": {
+     "my": "Un inconnu vous explique le chemin. C'est difficile à suivre. Vous lui tendez votre téléphone."
+    },
+    "hi": {
+     "my": "एक अजनबी रास्ता समझा रहा है। समझना मुश्किल है। आप अपना फ़ोन आगे करते हैं।"
+    },
+    "vi": {
+     "my": "Một người lạ chỉ đường. Khó hiểu quá. Bạn đưa điện thoại ra."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "✈️ A visitor asks about the airport · It's thirty kilometres from here.",
+   "my": "ဧည့်သည်တစ်ယောက်က လေဆိပ်အကြောင်း မေးတယ်။ ဒီကနေ ကီလိုမီတာ သုံးဆယ် ဝေးတယ်။",
+   "phrase": "You can walk there.",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Say that only when a place is near. Here: It's a long way. You should take a taxi.",
+   "tr": {
+    "es": {
+     "my": "Un visitante pregunta por el aeropuerto. Está a treinta kilómetros de aquí.",
+     "note": "Dilo solo cuando el lugar está cerca. Aquí: It's a long way. You should take a taxi."
+    },
+    "fr": {
+     "my": "Un visiteur demande où est l'aéroport. C'est à trente kilomètres d'ici.",
+     "note": "Dites-le seulement quand c'est près. Ici : It's a long way. You should take a taxi."
+    },
+    "hi": {
+     "my": "एक मेहमान हवाई अड्डे के बारे में पूछता है। वह यहाँ से तीस किलोमीटर दूर है।",
+     "note": "यह तभी कहिए जब जगह पास हो। यहाँ: It's a long way. You should take a taxi."
+    },
+    "vi": {
+     "my": "Một vị khách hỏi về sân bay. Sân bay cách đây ba mươi cây số.",
+     "note": "Chỉ nói câu đó khi chỗ ấy gần. Ở đây: It's a long way. You should take a taxi."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏪 The shop is on this side of the road, next door · Someone asks where it is.",
+   "my": "ဆိုင်က လမ်းဒီဘက်ခြမ်း ဘေးကပ်ရက်မှာ ရှိတယ်။ တစ်ယောက်က ဘယ်မှာလဲလို့ မေးတယ်။",
+   "phrase": "Cross the road.",
+   "ok": false,
+   "tag": "place",
+   "note": "Cross the road sends the person to the other side. Say It's next door.",
+   "tr": {
+    "es": {
+     "my": "La tienda está de este lado de la calle, junto a ti. Alguien pregunta dónde está.",
+     "note": "Cross the road manda a la persona al otro lado. Di It's next door."
+    },
+    "fr": {
+     "my": "Le magasin est de ce côté de la rue, juste à côté. Quelqu'un demande où il est.",
+     "note": "Cross the road envoie la personne de l'autre côté. Dites It's next door."
+    },
+    "hi": {
+     "my": "दुकान सड़क की इसी तरफ़, बग़ल में है। कोई पूछता है कि वह कहाँ है।",
+     "note": "Cross the road व्यक्ति को उस पार भेज देगा। कहिए It's next door."
+    },
+    "vi": {
+     "my": "Cửa hàng ở bên này đường, ngay bên cạnh. Có người hỏi nó ở đâu.",
+     "note": "Cross the road là bảo sang bên kia đường. Hãy nói It's next door."
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Take the second street on the left.",
+   "cue": "👉 The café is in a side street",
+   "decoys": {
+    "two": [
+     "words",
+     "Count streets with first, second, third."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "two": "Las calles se cuentan con first, second, third."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "two": "On compte les rues avec first, second, third."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "two": "सड़कें first, second, third से गिनते हैं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "two": "Đếm đường bằng first, second, third."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "How do I get to the station?",
+   "cue": "🚆 Your train leaves soon · You don't know the way",
+   "decoys": {
+    "arrive": [
+     "words",
+     "Arrive goes with at. With to, use get: get to the station."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "arrive": "Arrive va con at. Con to se usa get: get to the station."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "arrive": "Arrive se construit avec at. Avec to, on emploie get : get to the station."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "arrive": "Arrive के साथ at आता है। to के साथ get: get to the station."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "arrive": "Arrive đi với at. Với to thì dùng get: get to the station."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "It's about five minutes on foot.",
+   "cue": "👟 The beach is close · No need for a car",
+   "decoys": {
+    "by": [
+     "words",
+     "By car, by bus, by bike, but on foot."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "by": "By car, by bus, by bike, pero on foot."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "by": "By car, by bus, by bike, mais on foot."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "by": "By car, by bus, by bike, लेकिन on foot."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "by": "By car, by bus, by bike, nhưng on foot."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "place": {
+   "my": "Picture the street: next to, opposite or between? Left and right are from the walker's side.",
+   "es": "Imagina la calle: ¿al lado, enfrente o entre dos lugares? Izquierda y derecha son las de quien camina.",
+   "fr": "Imaginez la rue : à côté, en face ou entre deux lieux ? La gauche et la droite sont celles de la personne qui marche.",
+   "hi": "सड़क की कल्पना कीजिए: बग़ल में, सामने या बीच में? बायाँ-दायाँ चलने वाले की तरफ़ से होता है।",
+   "vi": "Hãy hình dung con đường: bên cạnh, đối diện hay ở giữa? Trái phải là tính theo người đi đường."
+  }
+ }
 }

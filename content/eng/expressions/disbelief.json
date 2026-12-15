@@ -23,6 +23,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 23,
+ "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording. The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -34,7 +35,6 @@
   "hi",
   "vi"
  ],
- "review": "Written by Claude. The Burmese lines are drafts: check every one before publishing or recording.",
  "aud_dir": "eng/expressions/disbelief/",
  "aud_ext": "mp3?v=2611251637",
  "related": [
@@ -946,5 +946,684 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "No kidding?",
+    "That's impossible.",
+    "I doubt it.",
+    "I swear!",
+    "Give me a break."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "You can't be serious.",
+    "You're not going to believe this.",
+    "Yeah, right.",
+    "I'm not lying.",
+    "He said what?"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "You're joking, right?": "No, it really is today!",
+    "You're not going to believe this.": "What? Tell me!",
+    "I doubt it.": "Why? Look at those dark clouds.",
+    "I can't believe it.": "Well done! I knew you'd pass!",
+    "He said what?": "He said the Earth is flat."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📺 You saw your teacher on TV last night · You're about to tell your friend.",
+   "my": "မနေ့ညက တီဗွီမှာ ဆရာ့ကို တွေ့တယ်။ သူငယ်ချင်းကို ပြောပြတော့မယ်။",
+   "answer": "You're not going to believe this.",
+   "wrong": {
+    "I don't believe it!": [
+     "role",
+     "That's what your friend says when she hears the news."
+    ],
+    "Yeah, right.": [
+     "role",
+     "That's for news you don't believe. This is your own story!"
+    ],
+    "You not believe this.": [
+     "words",
+     "The set phrase is You're not going to believe this. Not needs a helping verb."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Anoche viste a tu maestro en la tele. Estás a punto de contárselo a tu amiga.",
+     "wrong": {
+      "I don't believe it!": "Eso lo dice tu amiga al oír la noticia.",
+      "Yeah, right.": "Eso es para una noticia que no crees. ¡Esta es tu propia historia!",
+      "You not believe this.": "La frase hecha es You're not going to believe this. Not necesita un verbo auxiliar."
+     }
+    },
+    "fr": {
+     "my": "Hier soir, vous avez vu votre professeur à la télé. Vous allez le raconter à votre amie.",
+     "wrong": {
+      "I don't believe it!": "C'est ce que votre amie dira en entendant la nouvelle.",
+      "Yeah, right.": "C'est pour une nouvelle à laquelle on ne croit pas. Ici, c'est votre histoire !",
+      "You not believe this.": "L'expression est You're not going to believe this. Not a besoin d'un auxiliaire."
+     }
+    },
+    "hi": {
+     "my": "कल रात आपने अपने अध्यापक को टीवी पर देखा। आप सहेली को बताने वाले हैं।",
+     "wrong": {
+      "I don't believe it!": "यह तो आपकी सहेली ख़बर सुनकर कहेगी।",
+      "Yeah, right.": "यह उस ख़बर पर कहते हैं जिस पर यक़ीन न हो। यह तो आपकी अपनी बात है!",
+      "You not believe this.": "तय वाक्यांश है You're not going to believe this. not के साथ सहायक क्रिया चाहिए।"
+     }
+    },
+    "vi": {
+     "my": "Tối qua bạn thấy thầy giáo trên tivi. Bạn sắp kể cho bạn mình.",
+     "wrong": {
+      "I don't believe it!": "Đó là câu bạn ấy nói khi nghe tin.",
+      "Yeah, right.": "Câu đó dùng khi không tin. Đây là chuyện của chính bạn mà!",
+      "You not believe this.": "Cụm cố định là You're not going to believe this. Not cần trợ động từ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😏 Your brother says he'll wash all the dishes · He never does · You joke.",
+   "my": "မောင်လေးက ပန်းကန်တွေ အကုန်ဆေးမယ်လို့ ပြောတယ်။ သူ တစ်ခါမှ မဆေးဖူးဘူး။ ကိုယ်က နောက်ပြောင်ပြောတယ်။",
+   "answer": "Yeah, right.",
+   "wrong": {
+    "Yes, you're right.": [
+     "literal",
+     "That really agrees with him. Yeah, right. says yes but means no."
+    ],
+    "I swear!": [
+     "role",
+     "He could say that, to make you believe him."
+    ],
+    "It's true!": [
+     "role",
+     "That's for the person who promised, not for the one who doubts."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hermano dice que va a lavar todos los platos. Nunca lo hace. Le haces una broma.",
+     "wrong": {
+      "Yes, you're right.": "Eso sí le da la razón. Yeah, right. dice sí, pero quiere decir no.",
+      "I swear!": "Eso lo podría decir él, para que le creas.",
+      "It's true!": "Eso es para quien hizo la promesa, no para quien duda."
+     }
+    },
+    "fr": {
+     "my": "Votre frère dit qu'il fera toute la vaisselle. Il ne la fait jamais. Vous plaisantez.",
+     "wrong": {
+      "Yes, you're right.": "Cela lui donne vraiment raison. Yeah, right. dit oui mais veut dire non.",
+      "I swear!": "C'est lui qui pourrait le dire, pour vous convaincre.",
+      "It's true!": "C'est pour celui qui promet, pas pour celui qui doute."
+     }
+    },
+    "hi": {
+     "my": "आपका भाई कहता है कि वह सारे बर्तन धो देगा। वह कभी नहीं धोता। आप मज़ाक़ में कहते हैं।",
+     "wrong": {
+      "Yes, you're right.": "यह सच में सहमति है। Yeah, right. में हाँ कहकर ना का मतलब होता है।",
+      "I swear!": "यह वह कह सकता है, ताकि आप यक़ीन करें।",
+      "It's true!": "यह वादा करने वाला कहेगा, शक करने वाला नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Em trai bạn bảo sẽ rửa hết bát đĩa. Nó chẳng bao giờ làm. Bạn nói đùa.",
+     "wrong": {
+      "Yes, you're right.": "Câu đó là đồng ý thật. Yeah, right. nói có mà nghĩa là không.",
+      "I swear!": "Đó là câu nó nói để bạn tin.",
+      "It's true!": "Câu đó dành cho người hứa, không phải người nghi ngờ."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📦 At work · A customer asks if the parcel will come today · You think it probably won't.",
+   "my": "အလုပ်မှာ ဖောက်သည်က ပါဆယ် ဒီနေ့ ရောက်မလားလို့ မေးတယ်။ မရောက်လောက်ဘူးလို့ ထင်တယ်။",
+   "answer": "I doubt it.",
+   "wrong": {
+    "As if!": [
+     "register",
+     "That laughs at the idea. It's only for friends."
+    ],
+    "Nonsense!": [
+     "register",
+     "That says the question is silly. It's rude to a customer."
+    ],
+    "I doubt.": [
+     "words",
+     "Keep the it: I doubt it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "En el trabajo, un cliente pregunta si el paquete llega hoy. Crees que probablemente no.",
+     "wrong": {
+      "As if!": "Eso se burla de la idea. Es solo para amigos.",
+      "Nonsense!": "Eso dice que la pregunta es tonta. Es grosero con un cliente.",
+      "I doubt.": "No quites it: I doubt it."
+     }
+    },
+    "fr": {
+     "my": "Au travail, un client demande si le colis arrivera aujourd'hui. Vous pensez que non.",
+     "wrong": {
+      "As if!": "C'est se moquer de l'idée. Seulement entre amis.",
+      "Nonsense!": "C'est dire que la question est idiote. C'est impoli avec un client.",
+      "I doubt.": "Gardez it : I doubt it."
+     }
+    },
+    "hi": {
+     "my": "काम पर एक ग्राहक पूछता है कि पार्सल आज आएगा या नहीं। आपको लगता है कि शायद नहीं।",
+     "wrong": {
+      "As if!": "यह बात का मज़ाक़ उड़ाना है। सिर्फ़ दोस्तों से कहिए।",
+      "Nonsense!": "यह सवाल को बेवक़ूफ़ी बताना है। ग्राहक से यह रूखा है।",
+      "I doubt.": "it मत छोड़िए: I doubt it."
+     }
+    },
+    "vi": {
+     "my": "Ở chỗ làm, khách hỏi hôm nay bưu kiện có đến không. Bạn nghĩ chắc là không.",
+     "wrong": {
+      "As if!": "Câu đó như chế giễu. Chỉ dùng với bạn bè.",
+      "Nonsense!": "Câu đó là chê câu hỏi ngớ ngẩn. Nói với khách thì vô lễ.",
+      "I doubt.": "Đừng bỏ it: I doubt it."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎓 You open a letter · You've passed the exam!",
+   "my": "စာကို ဖွင့်ဖတ်လိုက်တယ်။ စာမေးပွဲ အောင်ပြီ!",
+   "answer": "I can't believe it.",
+   "wrong": {
+    "I can't believe.": [
+     "words",
+     "Believe needs it here: I can't believe it."
+    ],
+    "Give me a break.": [
+     "meaning",
+     "That's for a story you think is false. Your letter is real."
+    ],
+    "I'm not lying.": [
+     "moment",
+     "That's for when someone doubts you. Nobody has said anything yet."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Abres una carta. ¡Aprobaste el examen!",
+     "wrong": {
+      "I can't believe.": "Aquí believe necesita it: I can't believe it.",
+      "Give me a break.": "Eso es para una historia que te parece falsa. Tu carta es de verdad.",
+      "I'm not lying.": "Eso es para cuando alguien duda de ti. Nadie ha dicho nada todavía."
+     }
+    },
+    "fr": {
+     "my": "Vous ouvrez une lettre. Vous avez réussi l'examen !",
+     "wrong": {
+      "I can't believe.": "Ici, believe demande it : I can't believe it.",
+      "Give me a break.": "C'est pour une histoire que l'on croit fausse. Votre lettre est bien réelle.",
+      "I'm not lying.": "C'est pour quand on doute de vous. Personne n'a encore rien dit."
+     }
+    },
+    "hi": {
+     "my": "आप चिट्ठी खोलते हैं। आप परीक्षा में पास हो गए हैं!",
+     "wrong": {
+      "I can't believe.": "यहाँ believe के साथ it चाहिए: I can't believe it.",
+      "Give me a break.": "यह झूठी लगने वाली कहानी पर कहते हैं। आपकी चिट्ठी तो सच्ची है।",
+      "I'm not lying.": "यह तब कहते हैं जब कोई आप पर शक करे। अभी तो किसी ने कुछ कहा नहीं।"
+     }
+    },
+    "vi": {
+     "my": "Bạn mở thư. Bạn đã thi đỗ!",
+     "wrong": {
+      "I can't believe.": "Ở đây believe cần có it: I can't believe it.",
+      "Give me a break.": "Câu đó dùng khi nghe chuyện bịa. Thư của bạn là thật mà.",
+      "I'm not lying.": "Câu đó nói khi có người nghi ngờ bạn. Chưa ai nói gì mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🐊 A friend says: I'm going to swim across the river · There are crocodiles in it.",
+   "my": "သူငယ်ချင်းက မြစ်ကို ကူးခတ်မယ်လို့ ပြောတယ်။ မြစ်ထဲမှာ မိကျောင်းတွေ ရှိတယ်။",
+   "answer": "You can't be serious.",
+   "wrong": {
+    "I can't be serious.": [
+     "words",
+     "That's about you. The strange idea is his: You can't be serious."
+    ],
+    "Believe me.": [
+     "role",
+     "That asks him to trust you. You want to stop him."
+    ],
+    "I can't believe it.": [
+     "meaning",
+     "That's often for news that has already happened. He's only planning it."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo dice: I'm going to swim across the river. Hay cocodrilos.",
+     "wrong": {
+      "I can't be serious.": "Eso habla de ti. La idea rara es de él: You can't be serious.",
+      "Believe me.": "Eso le pide que confíe en ti. Tú quieres detenerlo.",
+      "I can't believe it.": "Eso suele ser para algo que ya pasó. Él apenas lo está planeando."
+     }
+    },
+    "fr": {
+     "my": "Un ami dit : I'm going to swim across the river. Il y a des crocodiles.",
+     "wrong": {
+      "I can't be serious.": "Cela parle de vous. L'idée folle est la sienne : You can't be serious.",
+      "Believe me.": "C'est lui demander de vous croire. Vous voulez l'arrêter.",
+      "I can't believe it.": "C'est souvent pour une chose déjà arrivée. Lui, il n'en est qu'au projet."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त कहता है: I'm going to swim across the river. उसमें मगरमच्छ हैं।",
+     "wrong": {
+      "I can't be serious.": "यह आपके बारे में है। अजीब विचार तो उसका है: You can't be serious.",
+      "Believe me.": "यह उससे भरोसा करने को कहता है। आप तो उसे रोकना चाहते हैं।",
+      "I can't believe it.": "यह अक्सर हो चुकी बात पर कहते हैं। वह तो अभी सोच ही रहा है।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn nói: I'm going to swim across the river. Dưới sông có cá sấu.",
+     "wrong": {
+      "I can't be serious.": "Câu đó nói về bạn. Ý điên rồ là của bạn ấy: You can't be serious.",
+      "Believe me.": "Câu đó bảo bạn ấy tin bạn. Bạn muốn ngăn bạn ấy mà.",
+      "I can't believe it.": "Câu đó thường dùng cho chuyện đã xảy ra. Bạn ấy mới chỉ định làm thôi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🧊 You say your dog opened the fridge · Your friend laughs · You were there.",
+   "my": "ခွေးက ရေခဲသေတ္တာကို ဖွင့်တယ်လို့ ပြောတော့ သူငယ်ချင်းက ရယ်တယ်။ ကိုယ်တိုင် မြင်ခဲ့တာ။",
+   "answer": "I saw it with my own eyes.",
+   "wrong": {
+    "I saw it with my proper eyes.": [
+     "literal",
+     "Proper means correct. For yourself: my own eyes."
+    ],
+    "I doubt it.": [
+     "role",
+     "That's for the person who doubts. You're sure."
+    ],
+    "You're joking, right?": [
+     "role",
+     "Your friend could say that. The story is yours."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Dices que tu perro abrió el refrigerador. Tu amigo se ríe. Tú estabas ahí.",
+     "wrong": {
+      "I saw it with my proper eyes.": "Proper quiere decir correcto. Para decir propios: my own eyes.",
+      "I doubt it.": "Eso es para quien duda. Tú estás seguro.",
+      "You're joking, right?": "Eso lo podría decir tu amigo. La historia es tuya."
+     }
+    },
+    "fr": {
+     "my": "Vous dites que votre chien a ouvert le frigo. Votre ami rit. Vous étiez là.",
+     "wrong": {
+      "I saw it with my proper eyes.": "Proper veut dire correct. Pour dire mes propres yeux : my own eyes.",
+      "I doubt it.": "C'est pour celui qui doute. Vous, vous êtes sûr.",
+      "You're joking, right?": "C'est votre ami qui pourrait le dire. L'histoire est la vôtre."
+     }
+    },
+    "hi": {
+     "my": "आप कहते हैं कि आपके कुत्ते ने फ़्रिज खोला। दोस्त हँसता है। आप वहीं थे।",
+     "wrong": {
+      "I saw it with my proper eyes.": "Proper का मतलब है सही। अपनी के लिए own: my own eyes.",
+      "I doubt it.": "यह शक करने वाला कहता है। आपको तो पक्का पता है।",
+      "You're joking, right?": "यह दोस्त कह सकता है। कहानी तो आपकी है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn kể con chó nhà bạn mở tủ lạnh. Bạn kia cười. Chính bạn chứng kiến.",
+     "wrong": {
+      "I saw it with my proper eyes.": "Proper nghĩa là đúng đắn. Của chính mình là own: my own eyes.",
+      "I doubt it.": "Câu đó của người nghi ngờ. Bạn thì chắc chắn mà.",
+      "You're joking, right?": "Đó là câu bạn kia có thể nói. Chuyện là của bạn mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Seriously?",
+   "scene": "💼 You told a friend you quit your job · He's very surprised.",
+   "my": "အလုပ်ထွက်လိုက်ပြီလို့ သူငယ်ချင်းကို ပြောတယ်။ သူ အရမ်း အံ့သြနေတယ်။",
+   "answer": "It's true!",
+   "wrong": {
+    "Yeah, right.": [
+     "reply",
+     "That would mean you don't believe your own news!"
+    ],
+    "He said what?": [
+     "reply",
+     "That's for strange words from another person. Your friend only asked if it's true."
+    ],
+    "You can't be serious.": [
+     "role",
+     "That's your friend's line. You gave the news."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Le dijiste a un amigo que dejaste el trabajo. Está muy sorprendido.",
+     "wrong": {
+      "Yeah, right.": "¡Eso querría decir que no crees tu propia noticia!",
+      "He said what?": "Eso es para las palabras raras de otra persona. Tu amigo solo preguntó si es cierto.",
+      "You can't be serious.": "Eso le toca a tu amigo. La noticia la diste tú."
+     }
+    },
+    "fr": {
+     "my": "Vous avez dit à un ami que vous avez démissionné. Il est très surpris.",
+     "wrong": {
+      "Yeah, right.": "Cela voudrait dire que vous ne croyez pas votre propre nouvelle !",
+      "He said what?": "C'est pour les propos étranges de quelqu'un d'autre. Votre ami demande seulement si c'est vrai.",
+      "You can't be serious.": "C'est à votre ami de le dire. La nouvelle vient de vous."
+     }
+    },
+    "hi": {
+     "my": "आपने दोस्त को बताया कि आपने नौकरी छोड़ दी। वह बहुत हैरान है।",
+     "wrong": {
+      "Yeah, right.": "इसका मतलब होगा कि आपको अपनी ही ख़बर पर यक़ीन नहीं!",
+      "He said what?": "यह किसी और की अजीब बात पर कहते हैं। दोस्त ने तो बस पूछा कि क्या यह सच है।",
+      "You can't be serious.": "यह दोस्त कहेगा। ख़बर तो आपने दी है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn kể với bạn mình là bạn đã nghỉ việc. Bạn ấy rất ngạc nhiên.",
+     "wrong": {
+      "Yeah, right.": "Vậy hóa ra bạn không tin chính tin của mình!",
+      "He said what?": "Câu đó dùng khi ai khác nói điều lạ. Bạn ấy chỉ hỏi có thật không.",
+      "You can't be serious.": "Đó là câu của bạn kia. Người báo tin là bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Yeah, right.",
+   "scene": "🍰 You told your sister you didn't eat her cake · It's the truth.",
+   "my": "ညီမရဲ့ ကိတ်မုန့်ကို မစားဘူးလို့ ပြောတယ်။ တကယ် မစားတာပါ။",
+   "answer": "I swear!",
+   "wrong": {
+    "Thank you!": [
+     "literal",
+     "She isn't agreeing with you. Yeah, right. means she doesn't believe you."
+    ],
+    "I doubt it.": [
+     "reply",
+     "That makes you sound unsure about your own words."
+    ],
+    "Holy cow!": [
+     "reply",
+     "That's surprise at something big. You need her to believe you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Le dijiste a tu hermana que no te comiste su pastel. Es la verdad.",
+     "wrong": {
+      "Thank you!": "No te está dando la razón. Yeah, right. quiere decir que no te cree.",
+      "I doubt it.": "Suena a que dudas de tus propias palabras.",
+      "Holy cow!": "Eso expresa sorpresa por algo grande. Tú necesitas que te crea."
+     }
+    },
+    "fr": {
+     "my": "Vous avez dit à votre sœur que vous n'avez pas mangé son gâteau. C'est la vérité.",
+     "wrong": {
+      "Thank you!": "Elle ne vous donne pas raison. Yeah, right. veut dire qu'elle ne vous croit pas.",
+      "I doubt it.": "On dirait que vous doutez de vos propres paroles.",
+      "Holy cow!": "C'est la surprise devant une chose énorme. Vous voulez qu'elle vous croie."
+     }
+    },
+    "hi": {
+     "my": "आपने बहन से कहा कि आपने उसका केक नहीं खाया। यह सच है।",
+     "wrong": {
+      "Thank you!": "वह सहमत नहीं हो रही। Yeah, right. का मतलब है कि उसे यक़ीन नहीं।",
+      "I doubt it.": "इससे लगता है कि आपको अपनी ही बात पर शक है।",
+      "Holy cow!": "यह किसी बड़ी चीज़ पर हैरानी है। आपको तो उसे यक़ीन दिलाना है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn nói với em gái là bạn không ăn bánh của em. Đó là sự thật.",
+     "wrong": {
+      "Thank you!": "Em ấy không đồng ý đâu. Yeah, right. nghĩa là em ấy không tin.",
+      "I doubt it.": "Nghe như bạn nghi ngờ chính lời mình.",
+      "Holy cow!": "Câu đó tỏ ý ngạc nhiên. Bạn cần em ấy tin mình mà."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🏢 In a meeting · Your manager gives a number that seems too high.",
+   "my": "အစည်းအဝေးမှာ မန်နေဂျာက သိပ်များလွန်းတယ်လို့ ထင်ရတဲ့ ဂဏန်းတစ်ခု ပြောတယ်။",
+   "phrase": "Nonsense!",
+   "ok": false,
+   "tag": "register",
+   "note": "It says the idea is silly, so it's rude at work. Try Are you sure? It seems high.",
+   "tr": {
+    "es": {
+     "my": "En una junta. Tu gerente da una cifra que parece demasiado alta.",
+     "note": "Dice que la idea es tonta; en el trabajo es grosero. Prueba Are you sure? It seems high."
+    },
+    "fr": {
+     "my": "En réunion, votre responsable donne un chiffre qui paraît trop élevé.",
+     "note": "C'est dire que l'idée est idiote : impoli au travail. Essayez Are you sure? It seems high."
+    },
+    "hi": {
+     "my": "मीटिंग में मैनेजर एक ऐसी संख्या बताते हैं जो बहुत ज़्यादा लगती है।",
+     "note": "यह बात को बेवक़ूफ़ी बताना है, दफ़्तर में रूखा है। कहिए Are you sure? It seems high."
+    },
+    "vi": {
+     "my": "Trong cuộc họp, quản lý đưa ra một con số có vẻ quá cao.",
+     "note": "Câu đó chê ý kiến ngớ ngẩn, vô lễ ở chỗ làm. Hãy thử Are you sure? It seems high."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎂 A friend says your young-looking teacher is fifty · You believe her, but you're surprised.",
+   "my": "နုပျိုတဲ့ပုံရှိတဲ့ ဆရာမက အသက် ၅၀ ရှိပြီလို့ သူငယ်ချင်းက ပြောတယ်။ ယုံတယ်၊ ဒါပေမဲ့ အံ့သြတယ်။",
+   "phrase": "No kidding?",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Una amiga dice que tu maestra, que se ve joven, tiene cincuenta años. Le crees, pero te sorprende."
+    },
+    "fr": {
+     "my": "Une amie dit que votre professeure, qui fait jeune, a cinquante ans. Vous la croyez, mais vous êtes surpris."
+    },
+    "hi": {
+     "my": "सहेली कहती है कि जवान दिखने वाली आपकी अध्यापिका पचास की हैं। आपको यक़ीन है, पर हैरानी भी।"
+    },
+    "vi": {
+     "my": "Một người bạn nói cô giáo trông trẻ của bạn đã năm mươi. Bạn tin, nhưng ngạc nhiên."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "⏰ Your colleague is late for the fifth time this week · You're annoyed, and you tell a friend.",
+   "my": "လုပ်ဖော်ကိုင်ဖက်က ဒီအပတ်ထဲ ငါးကြိမ်မြောက် နောက်ကျတယ်။ စိတ်တိုပြီး သူငယ်ချင်းကို ပြောပြတယ်။",
+   "phrase": "Unbelievable!",
+   "ok": true,
+   "tag": "meaning",
+   "tr": {
+    "es": {
+     "my": "Tu colega llega tarde por quinta vez esta semana. Estás molesto y se lo cuentas a un amigo."
+    },
+    "fr": {
+     "my": "Votre collègue est en retard pour la cinquième fois de la semaine. Agacé, vous le racontez à un ami."
+    },
+    "hi": {
+     "my": "आपका सहकर्मी इस हफ़्ते पाँचवीं बार देर से आया। आप चिढ़कर दोस्त को बताते हैं।"
+    },
+    "vi": {
+     "my": "Đồng nghiệp đến muộn lần thứ năm trong tuần. Bạn bực mình kể với bạn."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 At a job interview · The manager says: You can start on Monday.",
+   "my": "အလုပ်အင်တာဗျူးမှာ မန်နေဂျာက တနင်္လာနေ့ စလို့ရပြီလို့ ပြောတယ်။",
+   "phrase": "For real?",
+   "ok": false,
+   "tag": "register",
+   "note": "It's very informal, for friends. At an interview, say Really? Thank you so much!",
+   "tr": {
+    "es": {
+     "my": "En una entrevista de trabajo. La gerente dice: You can start on Monday.",
+     "note": "Es muy informal, para amigos. En una entrevista, di Really? Thank you so much!"
+    },
+    "fr": {
+     "my": "À un entretien d'embauche, la responsable dit : You can start on Monday.",
+     "note": "C'est très familier, entre amis. À un entretien, dites Really? Thank you so much!"
+    },
+    "hi": {
+     "my": "नौकरी के इंटरव्यू में मैनेजर कहती हैं: You can start on Monday.",
+     "note": "यह बहुत अनौपचारिक है, दोस्तों के लिए। इंटरव्यू में कहिए Really? Thank you so much!"
+    },
+    "vi": {
+     "my": "Trong buổi phỏng vấn, quản lý nói: You can start on Monday.",
+     "note": "Câu đó rất suồng sã, dùng với bạn bè. Khi phỏng vấn, hãy nói Really? Thank you so much!"
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "You're joking, right?",
+   "cue": "📅 A friend says the exam is today",
+   "decoys": {
+    "true": [
+     "words",
+     "To ask the other person to say yes, English ends with right?"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "true": "Para que la otra persona lo confirme, el inglés termina con right?"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "true": "Pour demander confirmation, l'anglais finit par right?"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "true": "सामने वाले से हाँ सुनने के लिए अंत में right? लगाते हैं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "true": "Muốn người kia xác nhận, tiếng Anh thêm right? ở cuối."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I'm not lying.",
+   "cue": "🙄 Your friend doesn't believe your story",
+   "decoys": {
+    "lie": [
+     "words",
+     "After I'm, the verb takes -ing: lie, lying."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "lie": "Después de I'm el verbo lleva -ing: lie, lying."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "lie": "Après I'm, le verbe prend -ing : lie, lying."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "lie": "I'm के बाद क्रिया में -ing लगता है: lie, lying."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "lie": "Sau I'm, động từ thêm -ing: lie, lying."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I don't believe it!",
+   "cue": "🥚 Your friend ate ten eggs",
+   "decoys": {
+    "in": [
+     "words",
+     "Believe in is for things like ghosts or luck. For news: I don't believe it!"
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "in": "Believe in es para cosas como los fantasmas o la suerte. Para una noticia: I don't believe it!"
+     }
+    },
+    "fr": {
+     "decoys": {
+      "in": "Believe in, c'est croire aux fantômes ou à la chance. Pour une nouvelle : I don't believe it!"
+     }
+    },
+    "hi": {
+     "decoys": {
+      "in": "Believe in भूत या क़िस्मत जैसी चीज़ों के लिए है। ख़बर के लिए: I don't believe it!"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "in": "Believe in dùng cho ma quỷ hay vận may. Với tin tức: I don't believe it!"
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "role": {
+   "my": "Who is speaking: the person with the news, or the person who can't believe it?",
+   "es": "¿Quién habla: la persona que da la noticia o la que no la puede creer?",
+   "fr": "Qui parle : la personne qui annonce la nouvelle ou celle qui n'y croit pas ?",
+   "hi": "कौन बोल रहा है: ख़बर देने वाला या जिसे यक़ीन नहीं हो रहा?",
+   "vi": "Ai đang nói: người báo tin hay người không tin?"
+  },
+  "register": {
+   "my": "Most of these are for friends. With a boss or a stranger, doubt politely: I doubt it.",
+   "es": "Casi todas son para amigos. Con un jefe o un desconocido, duda con cortesía: I doubt it.",
+   "fr": "La plupart sont pour les amis. Avec un patron ou un inconnu, doutez poliment : I doubt it.",
+   "hi": "इनमें से ज़्यादातर दोस्तों के लिए हैं। बॉस या अजनबी से विनम्रता से शक जताइए: I doubt it.",
+   "vi": "Phần lớn câu này dùng với bạn bè. Với sếp hay người lạ, hãy nghi ngờ lịch sự: I doubt it."
+  }
+ }
 }

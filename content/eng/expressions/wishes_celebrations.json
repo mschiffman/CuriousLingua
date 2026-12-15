@@ -19,6 +19,7 @@
  "level": "a2",
  "level_provisional": true,
  "order": 13,
+ "review": "The quiz was written by Claude. Its Burmese scene lines (\"my\"), and its Hindi and Vietnamese, are drafts: check them.",
  "strand": "expressions",
  "topic": "Everyday expressions",
  "type": "cards",
@@ -996,5 +997,648 @@
     ]
    }
   }
- ]
+ ],
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Make a wish!",
+    "Many happy returns!",
+    "You deserve it!",
+    "Take it easy.",
+    "Fingers crossed!"
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Have a safe trip!",
+    "Enjoy your meal!",
+    "Sleep well!",
+    "Get well soon!",
+    "Same to you!"
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Happy New Year!": "Thanks, same to you!",
+    "Have fun!": "Thanks, I will!",
+    "Happy birthday!": "Thank you! I'm thirty today!",
+    "Get well soon!": "Thanks. I feel a bit better today.",
+    "Congratulations on your new job!": "Thanks! I start on Monday."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🎂 Your friend's birthday was last week · You forgot.",
+   "my": "သူငယ်ချင်းရဲ့ မွေးနေ့က ပြီးခဲ့တဲ့အပတ်က။ ကိုယ် မေ့သွားတယ်။",
+   "answer": "Happy belated birthday!",
+   "wrong": {
+    "Happy birthday!": [
+     "moment",
+     "That's for the day itself. A week later, add belated: Happy belated birthday!"
+    ],
+    "Happy anniversary!": [
+     "meaning",
+     "An anniversary is for a wedding, a job or a business, not for the day someone was born."
+    ],
+    "Happy late birthday!": [
+     "literal",
+     "The fixed phrase uses belated, a word for wishes that come late."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "El cumpleaños de tu amiga fue la semana pasada. Se te olvidó.",
+     "wrong": {
+      "Happy birthday!": "Eso es para el mismo día. Una semana después, agrega belated: Happy belated birthday!",
+      "Happy anniversary!": "Anniversary es para una boda, un trabajo o un negocio, no para el día en que alguien nació.",
+      "Happy late birthday!": "La frase hecha usa belated, una palabra para felicitaciones que llegan tarde."
+     }
+    },
+    "fr": {
+     "my": "L'anniversaire de votre amie, c'était la semaine dernière. Vous avez oublié.",
+     "wrong": {
+      "Happy birthday!": "C'est pour le jour même. Une semaine plus tard, ajoutez belated : Happy belated birthday!",
+      "Happy anniversary!": "Anniversary se dit pour un mariage, un emploi ou une entreprise, pas pour le jour de la naissance : c'est un faux ami.",
+      "Happy late birthday!": "L'expression figée emploie belated, un mot pour les vœux qui arrivent en retard."
+     }
+    },
+    "hi": {
+     "my": "आपकी सहेली का जन्मदिन पिछले हफ़्ते था। आप भूल गए।",
+     "wrong": {
+      "Happy birthday!": "यह उसी दिन के लिए है। एक हफ़्ते बाद belated जोड़िए: Happy belated birthday!",
+      "Happy anniversary!": "Anniversary शादी, नौकरी या कारोबार की सालगिरह है, जन्मदिन नहीं।",
+      "Happy late birthday!": "तय वाक्यांश में belated आता है, जो देर से दी गई शुभकामनाओं के लिए है।"
+     }
+    },
+    "vi": {
+     "my": "Sinh nhật của bạn bạn là tuần trước. Bạn đã quên mất.",
+     "wrong": {
+      "Happy birthday!": "Câu đó dùng đúng ngày sinh nhật. Một tuần sau thì thêm belated: Happy belated birthday!",
+      "Happy anniversary!": "Anniversary là ngày kỷ niệm cưới, đi làm hay mở cửa hàng, không phải ngày sinh.",
+      "Happy late birthday!": "Cụm cố định dùng belated, từ dành cho lời chúc đến muộn."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "💼 A friend says: I got the job!",
+   "my": "သူငယ်ချင်းက အလုပ်ရပြီလို့ ပြောတယ်။",
+   "answer": "Congratulations on your new job!",
+   "wrong": {
+    "Congratulations for your new job!": [
+     "words",
+     "It's congratulations on + the good news."
+    ],
+    "Fingers crossed!": [
+     "moment",
+     "That's for before the result, when you're still hoping. She already has the job."
+    ],
+    "Happy anniversary!": [
+     "moment",
+     "That's for the day someone started a job years ago. Hers is new."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Una amiga dice: I got the job!",
+     "wrong": {
+      "Congratulations for your new job!": "Se dice congratulations on + la buena noticia, no for.",
+      "Fingers crossed!": "Eso es para antes del resultado, cuando todavía hay que esperar. Ella ya tiene el trabajo.",
+      "Happy anniversary!": "Eso es para cuando se cumplen años de empezar un trabajo. El de ella es nuevo."
+     }
+    },
+    "fr": {
+     "my": "Une amie dit : I got the job!",
+     "wrong": {
+      "Congratulations for your new job!": "On dit congratulations on + la bonne nouvelle, pas for.",
+      "Fingers crossed!": "C'est pour avant le résultat, quand on espère encore. Elle a déjà le poste.",
+      "Happy anniversary!": "C'est pour les années écoulées depuis le début d'un emploi. Le sien est tout nouveau."
+     }
+    },
+    "hi": {
+     "my": "एक सहेली कहती है: I got the job!",
+     "wrong": {
+      "Congratulations for your new job!": "सही रूप है congratulations on + ख़ुशख़बरी, for नहीं।",
+      "Fingers crossed!": "यह नतीजे से पहले के लिए है, जब उम्मीद ही होती है। उसे नौकरी मिल चुकी है।",
+      "Happy anniversary!": "यह नौकरी को सालों पूरे होने पर कहते हैं। उसकी नौकरी तो नई है।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn nói: I got the job!",
+     "wrong": {
+      "Congratulations for your new job!": "Phải nói congratulations on + tin vui, không dùng for.",
+      "Fingers crossed!": "Câu đó dùng trước khi có kết quả, khi còn hy vọng. Cô ấy đã được nhận rồi.",
+      "Happy anniversary!": "Câu đó dùng khi kỷ niệm nhiều năm đi làm. Việc của cô ấy là việc mới."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🏥 A colleague is in hospital · You're writing in a card for him.",
+   "my": "လုပ်ဖော်ကိုင်ဖက် ဆေးရုံတက်နေတယ်။ သူ့အတွက် ကတ်ပြားထဲမှာ ရေးပေးမယ်။",
+   "answer": "Get well soon!",
+   "wrong": {
+    "Many happy returns!": [
+     "meaning",
+     "That's a birthday wish. To a man in hospital, it sounds as if he should come back!"
+    ],
+    "You deserve it!": [
+     "meaning",
+     "That's for good news, like a prize. About an illness, it sounds cruel."
+    ],
+    "Have fun!": [
+     "moment",
+     "That's for a party, a trip or a game."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un colega está en el hospital. Le escribes una tarjeta.",
+     "wrong": {
+      "Many happy returns!": "Es una felicitación de cumpleaños. A alguien en el hospital le suena a que ojalá regrese ahí.",
+      "You deserve it!": "Eso es para una buena noticia, como un premio. Con una enfermedad suena cruel.",
+      "Have fun!": "Eso es para una fiesta, un viaje o un juego."
+     }
+    },
+    "fr": {
+     "my": "Un collègue est à l'hôpital. Vous lui écrivez une carte.",
+     "wrong": {
+      "Many happy returns!": "C'est un vœu d'anniversaire. À l'hôpital, on croirait que vous lui souhaitez d'y revenir !",
+      "You deserve it!": "C'est pour une bonne nouvelle, un prix par exemple. Pour une maladie, c'est cruel.",
+      "Have fun!": "C'est pour une fête, un voyage ou un jeu."
+     }
+    },
+    "hi": {
+     "my": "एक सहकर्मी अस्पताल में है। आप उसके लिए कार्ड लिख रहे हैं।",
+     "wrong": {
+      "Many happy returns!": "यह जन्मदिन की शुभकामना है। अस्पताल में पड़े व्यक्ति को लगेगा कि वह यहाँ फिर लौटे!",
+      "You deserve it!": "यह ख़ुशख़बरी के लिए है, जैसे कोई इनाम। बीमारी पर यह बेरहम लगता है।",
+      "Have fun!": "यह पार्टी, सैर या खेल के लिए है।"
+     }
+    },
+    "vi": {
+     "my": "Một đồng nghiệp đang nằm viện. Bạn viết thiệp cho anh ấy.",
+     "wrong": {
+      "Many happy returns!": "Đó là lời chúc sinh nhật. Nói với người nằm viện, nghe như chúc anh ấy quay lại đó!",
+      "You deserve it!": "Câu đó dùng cho tin vui, như được giải. Nói về bệnh thì nghe thật ác.",
+      "Have fun!": "Câu đó dùng cho bữa tiệc, chuyến đi hay trò chơi."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "📄 A friend says: My exam results come out tomorrow.",
+   "my": "သူငယ်ချင်းက မနက်ဖြန် စာမေးပွဲအောင်စာရင်း ထွက်မယ်လို့ ပြောတယ်။",
+   "answer": "Fingers crossed!",
+   "wrong": {
+    "You deserve it!": [
+     "moment",
+     "That's for after the good news. He doesn't know his results yet."
+    ],
+    "Make a wish!": [
+     "meaning",
+     "That's for birthday candles, before someone blows them out."
+    ],
+    "Happy holidays!": [
+     "meaning",
+     "That's a December greeting for the festivals."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Un amigo dice: My exam results come out tomorrow.",
+     "wrong": {
+      "You deserve it!": "Eso es para después de la buena noticia. Él todavía no sabe sus resultados.",
+      "Make a wish!": "Eso es para las velas del pastel, antes de apagarlas.",
+      "Happy holidays!": "Es un saludo de diciembre para las fiestas."
+     }
+    },
+    "fr": {
+     "my": "Un ami dit : My exam results come out tomorrow.",
+     "wrong": {
+      "You deserve it!": "C'est pour après la bonne nouvelle. Il ne connaît pas encore ses résultats.",
+      "Make a wish!": "C'est pour les bougies d'anniversaire, avant de les souffler.",
+      "Happy holidays!": "C'est une formule de décembre, pour les fêtes."
+     }
+    },
+    "hi": {
+     "my": "एक दोस्त कहता है: My exam results come out tomorrow.",
+     "wrong": {
+      "You deserve it!": "यह ख़ुशख़बरी के बाद कहते हैं। उसे अभी नतीजा पता नहीं।",
+      "Make a wish!": "यह जन्मदिन की मोमबत्तियाँ बुझाने से पहले कहते हैं।",
+      "Happy holidays!": "यह दिसंबर के त्योहारों की शुभकामना है।"
+     }
+    },
+    "vi": {
+     "my": "Một người bạn nói: My exam results come out tomorrow.",
+     "wrong": {
+      "You deserve it!": "Câu đó dùng sau khi có tin vui. Bạn ấy chưa biết kết quả.",
+      "Make a wish!": "Câu đó dùng trước khi thổi nến sinh nhật.",
+      "Happy holidays!": "Đó là lời chúc mùa lễ tháng Mười Hai."
+     }
+    }
+   }
+  },
+  {
+   "type": "say",
+   "scene": "✈️ Your sister is leaving on a long journey · You say goodbye at the airport.",
+   "my": "ညီမက ခရီးဝေး ထွက်တော့မယ်။ လေဆိပ်မှာ နှုတ်ဆက်တယ်။",
+   "answer": "Have a safe trip!",
+   "wrong": {
+    "Good travel!": [
+     "literal",
+     "English doesn't say Good travel! Say Have a safe trip! or Safe travels!"
+    ],
+    "Thanks, I will!": [
+     "reply",
+     "That's what she answers when you wish her a good trip."
+    ],
+    "Get well soon!": [
+     "meaning",
+     "That's for someone who is ill."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Tu hermana sale a un viaje largo. Te despides en el aeropuerto.",
+     "wrong": {
+      "Good travel!": "En inglés no se dice Good travel! Di Have a safe trip! o Safe travels!",
+      "Thanks, I will!": "Eso es lo que contesta ella cuando le deseas buen viaje.",
+      "Get well soon!": "Eso es para alguien que está enfermo."
+     }
+    },
+    "fr": {
+     "my": "Votre sœur part pour un long voyage. Vous lui dites au revoir à l'aéroport.",
+     "wrong": {
+      "Good travel!": "On ne dit pas Good travel! Dites Have a safe trip! ou Safe travels!",
+      "Thanks, I will!": "C'est ce qu'elle répond quand vous lui souhaitez un bon voyage.",
+      "Get well soon!": "C'est pour quelqu'un qui est malade."
+     }
+    },
+    "hi": {
+     "my": "आपकी बहन लंबे सफ़र पर जा रही है। आप हवाई अड्डे पर उसे विदा कर रहे हैं।",
+     "wrong": {
+      "Good travel!": "अंग्रेज़ी में Good travel! नहीं कहते। कहिए Have a safe trip! या Safe travels!",
+      "Thanks, I will!": "यह तो वह जवाब में कहेगी, जब आप शुभ यात्रा कहेंगे।",
+      "Get well soon!": "यह बीमार व्यक्ति के लिए है।"
+     }
+    },
+    "vi": {
+     "my": "Em gái bạn sắp đi xa. Bạn tiễn em ở sân bay.",
+     "wrong": {
+      "Good travel!": "Tiếng Anh không nói Good travel! Hãy nói Have a safe trip! hoặc Safe travels!",
+      "Thanks, I will!": "Đó là câu em ấy đáp lại khi bạn chúc đi vui.",
+      "Get well soon!": "Câu đó dành cho người đang ốm."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Merry Christmas!",
+   "answer": "Same to you!",
+   "wrong": {
+    "Thanks, I will!": [
+     "reply",
+     "That answers Have fun! or Enjoy your holiday!"
+    ],
+    "You deserve it!": [
+     "reply",
+     "That's for someone who worked hard for something good. Here, return the wish."
+    ]
+   },
+   "tr": {
+    "es": {
+     "wrong": {
+      "Thanks, I will!": "Eso responde a Have fun! o a Enjoy your holiday!",
+      "You deserve it!": "Eso es para alguien que se esforzó por algo bueno. Aquí, devuelve el deseo."
+     }
+    },
+    "fr": {
+     "wrong": {
+      "Thanks, I will!": "Cela répond à Have fun! ou à Enjoy your holiday!",
+      "You deserve it!": "C'est pour quelqu'un qui a travaillé dur pour une bonne chose. Ici, retournez le vœu."
+     }
+    },
+    "hi": {
+     "wrong": {
+      "Thanks, I will!": "यह Have fun! या Enjoy your holiday! का जवाब है।",
+      "You deserve it!": "यह उसके लिए है जिसने मेहनत से कुछ अच्छा पाया। यहाँ वही शुभकामना लौटाइए।"
+     }
+    },
+    "vi": {
+     "wrong": {
+      "Thanks, I will!": "Câu đó đáp lại Have fun! hoặc Enjoy your holiday!",
+      "You deserve it!": "Câu đó dành cho người đã cố gắng để có điều tốt. Ở đây hãy chúc lại."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Happy birthday!",
+   "scene": "🎂 It's your birthday · Your whole class says together:",
+   "my": "ဒီနေ့ ကိုယ့်မွေးနေ့။ တစ်တန်းလုံးက အတူတူ ပြောတယ်။",
+   "answer": "Thanks for the birthday wishes!",
+   "wrong": {
+    "Same to you!": [
+     "reply",
+     "It's your birthday, not theirs. Same to you! works for Happy New Year!"
+    ],
+    "Happy belated birthday!": [
+     "moment",
+     "That's a wish for someone else, after the day has passed."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Es tu cumpleaños. Toda la clase te dice a la vez:",
+     "wrong": {
+      "Same to you!": "Es tu cumpleaños, no el de ellos. Same to you! sirve para Happy New Year!",
+      "Happy belated birthday!": "Es una felicitación para otra persona, cuando el día ya pasó."
+     }
+    },
+    "fr": {
+     "my": "C'est votre anniversaire. Toute la classe vous dit en chœur :",
+     "wrong": {
+      "Same to you!": "C'est votre anniversaire, pas le leur. Same to you! va avec Happy New Year!",
+      "Happy belated birthday!": "C'est un vœu pour quelqu'un d'autre, une fois le jour passé."
+     }
+    },
+    "hi": {
+     "my": "आज आपका जन्मदिन है। पूरी कक्षा एक साथ कहती है:",
+     "wrong": {
+      "Same to you!": "जन्मदिन आपका है, उनका नहीं। Same to you! Happy New Year! के जवाब में चलता है।",
+      "Happy belated birthday!": "यह किसी और के लिए शुभकामना है, जब दिन निकल चुका हो।"
+     }
+    },
+    "vi": {
+     "my": "Hôm nay là sinh nhật bạn. Cả lớp cùng nói:",
+     "wrong": {
+      "Same to you!": "Đây là sinh nhật bạn, không phải của họ. Same to you! dùng để đáp Happy New Year!",
+      "Happy belated birthday!": "Đó là lời chúc người khác, khi ngày sinh nhật đã qua."
+     }
+    }
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Enjoy your holiday!",
+   "scene": "🏖️ You're going to the beach for a week · Your colleague has to stay at work.",
+   "my": "ကိုယ်က ပင်လယ်ကမ်းခြေကို တစ်ပတ် သွားမယ်။ လုပ်ဖော်ကိုင်ဖက်ကတော့ ရုံးမှာ ကျန်ခဲ့ရမယ်။",
+   "answer": "Thanks, I will!",
+   "wrong": {
+    "You too!": [
+     "reply",
+     "She isn't going on holiday: she's staying at work."
+    ],
+    "I'm so happy for you!": [
+     "reply",
+     "That answers someone's good news. Here, you're the one with the holiday."
+    ]
+   },
+   "tr": {
+    "es": {
+     "my": "Te vas una semana a la playa. Tu colega tiene que quedarse a trabajar.",
+     "wrong": {
+      "You too!": "Ella no se va de vacaciones: se queda a trabajar.",
+      "I'm so happy for you!": "Eso responde a la buena noticia de otra persona. Aquí, quien tiene vacaciones eres tú."
+     }
+    },
+    "fr": {
+     "my": "Vous partez une semaine à la plage. Votre collègue doit rester au travail.",
+     "wrong": {
+      "You too!": "Elle ne part pas en vacances : elle reste au travail.",
+      "I'm so happy for you!": "Cela répond à la bonne nouvelle de quelqu'un. Ici, c'est vous qui partez."
+     }
+    },
+    "hi": {
+     "my": "आप एक हफ़्ते के लिए समुद्र किनारे जा रहे हैं। आपकी सहकर्मी को काम पर रहना है।",
+     "wrong": {
+      "You too!": "वह छुट्टी पर नहीं जा रही, उसे तो काम करना है।",
+      "I'm so happy for you!": "यह किसी और की ख़ुशख़बरी का जवाब है। यहाँ छुट्टी तो आपकी है।"
+     }
+    },
+    "vi": {
+     "my": "Bạn đi biển một tuần. Đồng nghiệp của bạn phải ở lại làm việc.",
+     "wrong": {
+      "You too!": "Cô ấy có đi nghỉ đâu: cô ấy ở lại làm việc.",
+      "I'm so happy for you!": "Câu đó đáp lại tin vui của người khác. Ở đây người đi nghỉ là bạn."
+     }
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💦 April in Yangon · You greet a visitor in English.",
+   "my": "ဧပြီလ၊ ရန်ကုန်မှာ။ နိုင်ငံခြား ဧည့်သည်ကို အင်္ဂလိပ်လို နှုတ်ဆက်တယ်။",
+   "phrase": "Happy Thingyan!",
+   "ok": true,
+   "tag": "literal",
+   "tr": {
+    "es": {
+     "my": "Abril en Yangón. Saludas a un visitante en inglés."
+    },
+    "fr": {
+     "my": "Avril, à Rangoun. Vous saluez un visiteur en anglais."
+    },
+    "hi": {
+     "my": "अप्रैल का महीना, यांगून। आप एक मेहमान को अंग्रेज़ी में शुभकामना देते हैं।"
+    },
+    "vi": {
+     "my": "Tháng Tư ở Yangon. Bạn chào một vị khách bằng tiếng Anh."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "👵 Your grandmother is eighty today · You give her some flowers.",
+   "my": "အဖွား ဒီနေ့ အသက် ၈၀ ပြည့်တယ်။ ပန်းစည်း ပေးတယ်။",
+   "phrase": "Happy anniversary!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Happy anniversary! is for a wedding, a job or a business. Say Happy birthday! or Many happy returns!",
+   "tr": {
+    "es": {
+     "my": "Tu abuela cumple ochenta años hoy. Le das flores.",
+     "note": "Happy anniversary! es para una boda, un trabajo o un negocio. Di Happy birthday! o Many happy returns!"
+    },
+    "fr": {
+     "my": "Votre grand-mère a quatre-vingts ans aujourd'hui. Vous lui offrez des fleurs.",
+     "note": "Happy anniversary! se dit pour un mariage, un emploi ou une entreprise. Dites Happy birthday! ou Many happy returns!"
+    },
+    "hi": {
+     "my": "आज आपकी दादी अस्सी साल की हुई हैं। आप उन्हें फूल देते हैं।",
+     "note": "Happy anniversary! शादी, नौकरी या कारोबार की सालगिरह के लिए है। कहिए Happy birthday! या Many happy returns!"
+    },
+    "vi": {
+     "my": "Hôm nay bà bạn tròn tám mươi tuổi. Bạn tặng bà hoa.",
+     "note": "Happy anniversary! dùng cho ngày cưới, công việc hay cửa hàng. Hãy nói Happy birthday! hoặc Many happy returns!"
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "🎄 20 December · You're leaving work · You don't know which festivals your colleagues celebrate.",
+   "my": "ဒီဇင်ဘာ ၂၀ ရက်။ ရုံးက ပြန်တော့မယ်။ လုပ်ဖော်ကိုင်ဖက်တွေ ဘယ်ပွဲတော် ကျင်းပလဲ မသိဘူး။",
+   "phrase": "Happy holidays!",
+   "ok": true,
+   "tag": "register",
+   "tr": {
+    "es": {
+     "my": "20 de diciembre. Sales del trabajo. No sabes qué fiestas celebran tus colegas."
+    },
+    "fr": {
+     "my": "Le 20 décembre. Vous quittez le travail. Vous ne savez pas quelles fêtes célèbrent vos collègues."
+    },
+    "hi": {
+     "my": "20 दिसंबर। आप दफ़्तर से निकल रहे हैं। आपको नहीं पता कि सहकर्मी कौन-से त्योहार मनाते हैं।"
+    },
+    "vi": {
+     "my": "Ngày 20 tháng 12. Bạn tan làm. Bạn không biết đồng nghiệp mừng lễ nào."
+    }
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💒 At a wedding · You greet the bride and groom.",
+   "my": "မင်္ဂလာဆောင်မှာ သတို့သားနဲ့ သတို့သမီးကို နှုတ်ဆက်တယ်။",
+   "phrase": "Many happy returns!",
+   "ok": false,
+   "tag": "meaning",
+   "note": "Many happy returns! is for birthdays. At a wedding, it sounds as if they should marry again! Say Congratulations!",
+   "tr": {
+    "es": {
+     "my": "En una boda. Saludas a los novios.",
+     "note": "Many happy returns! es para cumpleaños. En una boda suena a que ojalá se casen otra vez. Di Congratulations!"
+    },
+    "fr": {
+     "my": "À un mariage. Vous saluez les mariés.",
+     "note": "Many happy returns! est pour les anniversaires. À un mariage, on croirait que vous leur souhaitez de se remarier ! Dites Congratulations!"
+    },
+    "hi": {
+     "my": "एक शादी में आप दूल्हा-दुल्हन से मिलते हैं।",
+     "note": "Many happy returns! जन्मदिन के लिए है। शादी में लगेगा कि वे फिर से शादी करें! कहिए Congratulations!"
+    },
+    "vi": {
+     "my": "Ở một đám cưới. Bạn chào cô dâu chú rể.",
+     "note": "Many happy returns! dùng cho sinh nhật. Ở đám cưới, nghe như chúc họ cưới lần nữa! Hãy nói Congratulations!"
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I'm so happy for you!",
+   "cue": "🎓 Your friend got into university",
+   "decoys": {
+    "to": [
+     "words",
+     "You share someone's joy: happy for you, not happy to you."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "to": "Compartes la alegría de alguien: happy for you, no happy to you."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "to": "On partage la joie de quelqu'un : happy for you, pas happy to you."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "to": "किसी की ख़ुशी में ख़ुश होना: happy for you, happy to you नहीं।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "to": "Vui cùng niềm vui của ai: happy for you, không phải happy to you."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "I hope you feel better soon.",
+   "cue": "🤧 Your neighbour has a bad cold",
+   "decoys": {
+    "good": [
+     "words",
+     "For someone who is ill, it's feel better: less ill than now."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "good": "A alguien enfermo se le dice feel better: menos mal que ahora."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "good": "À un malade, on dit feel better : aller mieux que maintenant."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "good": "बीमार व्यक्ति के लिए feel better कहते हैं: अभी से बेहतर।"
+     }
+    },
+    "vi": {
+     "decoys": {
+      "good": "Với người ốm thì nói feel better: đỡ hơn bây giờ."
+     }
+    }
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Thanks, it means a lot.",
+   "cue": "🥹 Your teacher says she's proud of you",
+   "decoys": {
+    "mean": [
+     "words",
+     "After it, the verb takes -s: it means a lot."
+    ]
+   },
+   "tr": {
+    "es": {
+     "decoys": {
+      "mean": "Después de it, el verbo lleva -s: it means a lot."
+     }
+    },
+    "fr": {
+     "decoys": {
+      "mean": "Après it, le verbe prend un -s : it means a lot."
+     }
+    },
+    "hi": {
+     "decoys": {
+      "mean": "it के बाद क्रिया में -s लगता है: it means a lot."
+     }
+    },
+    "vi": {
+     "decoys": {
+      "mean": "Sau it, động từ thêm -s: it means a lot."
+     }
+    }
+   }
+  }
+ ],
+ "quizTags": {
+  "moment": {
+   "my": "Check the moment: before, on the day or after? Is it good news, a trip or an illness?",
+   "es": "Revisa el momento: ¿antes, ese mismo día o después? ¿Es una buena noticia, un viaje o una enfermedad?",
+   "fr": "Vérifiez le moment : avant, le jour même ou après ? Est-ce une bonne nouvelle, un voyage ou une maladie ?",
+   "hi": "मौक़ा देखिए: पहले, उसी दिन या बाद में? ख़ुशख़बरी है, सफ़र है या बीमारी?",
+   "vi": "Xem đúng lúc chưa: trước, đúng ngày hay sau đó? Là tin vui, chuyến đi hay lúc ốm?"
+  }
+ }
 }

@@ -162,6 +162,9 @@
         clip(n) { return media(clipUrl(n)); },
         tone(l) { const i = Object.keys(this.speakers).indexOf(l.who); return i < 0 ? "spk-none" : "spk-" + (i % 4); },
         hasTr(l) { return !!l.tr && langs.some((k) => l.tr[k]); },
+        /* "more" on a line: a breakdown of its key expression, closed until asked for. { "Forms": [...], "Careful": "..." } */
+        moreOpen: {},
+        more(l) { return Object.entries(l.more || {}).map(([k, v]) => [k, [].concat(v)]); },
         /* the learner used a line's own player: stop whatever else is playing and follow that line */
         init() {
           const others = (el) => document.querySelectorAll("audio[data-clip]").forEach((x) => { if (x !== el && !x.paused) x.pause(); });
