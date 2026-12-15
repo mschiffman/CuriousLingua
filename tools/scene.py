@@ -11,7 +11,7 @@ two voices play it together, and it sends back the time at which every line star
   1. leveled as a whole, once, to the course loudness (so a whisper stays quieter than a shout),
   2. cut into the lesson's clips, 01.mp3, 02.mp3 ... (the clips it replaces are moved aside, not deleted). The times
      ElevenLabs sends are rough: one moment per change of speaker, in steps of 0.08 s, often a little inside the next
-     line. So each cut is moved into the real pause nearest to that moment, found in the sound itself: a clip ends
+     line. So each cut is moved into a real pause near that moment, found in the sound itself (see breaks): a clip ends
      just after its line and the next begins just before its own. A change of speaker with no pause to be found is
      cut at the reported moment and listed, to listen to,
   3. checked with Whisper,
@@ -42,12 +42,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import audio
 import lib
 
+NOTED = []   # the note about praat-parselmouth is printed once
 API = "https://api.elevenlabs.io/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_192"
 REELS = r"G:\My Drive\_VIDEO"   # the scene recordings for videos go in a folder here (else beside the raw takes)
 LEAD, TAIL = 0.05, 0.15      # seconds kept before and after a line when it is cut out
 MAX_CHARS = 2000             # ElevenLabs: at most this many characters in one dialogue request
 PAUSE_DB, PAUSE_MIN = 35, 0.08   # a pause: at least this long, this many dB under the loudest part of the scene
-CLOSE, REACH = 0.25, 0.9     # a pause this near the reported moment is trusted (the longest wins); none: look this far
+REACH, LONG, NONE = 1.5, 0.6, 0.6   # a pause may be this far from the reported moment; its length counts up to this much; what finding none costs
+VOICE, SLACK, VOICED, EMPTY = 4.0, 0.1, 30, 2.0   # what a stretch in the wrong voice costs, the doubt allowed, the voiced moments (1/100 s) that make a stretch count in full; what a line with no sound costs
 
 
 def scenes(L):
@@ -128,25 +130,123 @@ def pauses(path):
     return out
 
 
-def breaks(times, gaps):
-    """The real pause between each line and the next: [(pause start, pause end) or None], one per change of speaker.
-    A pause must lie after the middle of the line before and before the middle of the line after, and not before the
-    pause already taken."""
-    out, used = [], 0.0
-    for i in range(len(times) - 1):
-        lo, hi = sorted((times[i][1], times[i + 1][0]))
-        after = max(used, (times[i][0] + times[i][1]) / 2)
-        before = (times[i + 1][0] + times[i + 1][1]) / 2
-        near = [(max(0.0, lo - g[1], g[0] - hi), g) for g in gaps if g[0] >= after and g[1] <= before]
-        close = [g for d, g in near if d <= CLOSE]
-        if close:
-            pick = max(close, key=lambda g: g[1] - g[0])
-        else:
-            far = [(d, g) for d, g in near if d <= REACH]
-            pick = min(far)[1] if far else None
-        out.append(pick)
-        used = pick[1] if pick else max(used, hi)
-    return out
+def voiceprint(path):
+    """What tells one voice from another, 100 times a second: (seconds, the colour of the sound as 12 numbers, voiced or
+    not), or None when praat-parselmouth is not installed. The colour (MFCC) names the speaker far more surely than
+    the pitch does: a man's voice goes as high as a woman's when he is indignant."""
+    try:
+        import numpy
+        import parselmouth
+    except ImportError:
+        return None
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    wave = numpy.frombuffer(pcm[:len(pcm) // 2 * 2], dtype=numpy.int16).astype(numpy.float64) / 32768
+    if len(wave) < 3200:
+        return None
+    snd = parselmouth.Sound(wave, sampling_frequency=16000)
+    m, p = snd.to_mfcc(number_of_coefficients=12, time_step=0.01), snd.to_pitch_ac(time_step=0.01, pitch_floor=60, pitch_ceiling=500)
+    t = m.xs()
+    return t, m.to_array()[1:].T, numpy.interp(t, p.xs(), (p.selected_array["frequency"] > 0).astype(float)) > 0.99
+
+
+def breaks(times, gaps, who=None, voice=None, length=None):
+    """The real pause between each line and the next: [(pause start, pause end) or None], one per change of speaker,
+    and the breaks to listen to: {index: why}.
+    The pauses are chosen for the whole scene at once, in order. Three things count: how near a pause is to the moment
+    ElevenLabs gave (those moments are off by up to half a second), how long it is (the nearest pause is often a small
+    one inside a word, as in mittsu, or after a comma), and, when `who` (the voice of each line) and `voice` (see
+    voiceprint) are given, whose voice is heard on each side of it: every stretch of sound between two pauses should
+    sound like the speaker of the line it falls in. So a pause between two sentences of one speaker is not
+    taken for a change of speaker, even when it is the nearest. A pause never serves twice."""
+    n, G, INF = len(times) - 1, len(gaps), float("inf")
+    if n < 1:
+        return [], {}
+    length = length or max(times[-1][1], gaps[-1][1] if gaps else 0.0)
+    # the stretches of sound between the pauses, each with its pitch and how much voice it has
+    edges = [0.0] + [x for g in gaps for x in g] + [length]
+    sounds = [(a, b) for a, b in zip(edges[::2], edges[1::2]) if b - a >= 0.03]
+    weight, mean, usual, spread = [0.0] * len(sounds), [None] * len(sounds), {}, None
+    if who and voice:
+        t, colour, voiced = voice
+        spread = colour[voiced].std(0) + 1e-6 if voiced.sum() > 20 else None
+        for k, (a, b) in enumerate(sounds):
+            m = (t >= a) & (t < b) & voiced
+            if m.sum() >= 5:
+                mean[k], weight[k] = colour[m].mean(0), min(int(m.sum()), VOICED) / VOICED
+        for v in set(who):   # a speaker's usual voice: what is heard in the middle half of that speaker's lines
+            m = voiced & False
+            for w, (a, b) in zip(who, times):
+                if w == v:
+                    m |= (t >= a + (b - a) / 4) & (t <= b - (b - a) / 4)
+            if (m & voiced).sum() >= 20:
+                usual[v] = colour[m & voiced].mean(0)
+
+    def far(k, v):
+        return float(((((mean[k] - usual[v]) / spread) ** 2).mean()) ** 0.5)
+
+    def wrong(k, v):
+        """How much more stretch k sounds like another speaker of the scene than like v: 0 when it sounds like v"""
+        if mean[k] is None or spread is None or v not in usual or len(usual) < 2:
+            return 0.0
+        return max(0.0, far(k, v) - min(far(k, o) for o in usual if o != v) - SLACK) * weight[k]
+
+    mid = [(a + b) / 2 for a, b in sounds]
+    def within(lo, hi, v):
+        """What it costs to give the line of speaker v everything heard between two moments"""
+        ks = [k for k, m in enumerate(mid) if lo <= m < hi]
+        return EMPTY if not ks else VOICE * sum(wrong(k, v) for k in ks) if who else 0.0
+
+    moment = [(times[i][1] + times[i + 1][0]) / 2 for i in range(n)]
+    def place(i, j):
+        """Where break i is cut when it takes candidate j: the middle of pause j, or the reported moment (j == G)"""
+        return moment[i] if j == G else (gaps[j][0] + gaps[j][1]) / 2
+
+    def cost(i, j):
+        if j == G:
+            return NONE
+        g, m = gaps[j], moment[i]
+        d = 0.0 if g[0] <= m <= g[1] else min(abs(m - g[0]), abs(m - g[1]))
+        return INF if d > REACH else d - min(g[1] - g[0], LONG)
+
+    v = who or [None] * (n + 1)
+    best, back = [[INF] * (G + 1) for _ in range(n)], [[0] * (G + 1) for _ in range(n)]
+    for i in range(n):
+        for j in range(G + 1):
+            c = cost(i, j)
+            if c == INF:
+                continue
+            here = place(i, j)
+            if i == 0:
+                best[i][j] = c + within(-1.0, here, v[0])
+                continue
+            for p in range(G + 1):
+                if best[i - 1][p] == INF or (p < G and j < G and p >= j):
+                    continue
+                before = place(i - 1, p)
+                if before >= here:
+                    continue
+                x = best[i - 1][p] + c + within(before, here, v[i])
+                if x < best[i][j]:
+                    best[i][j], back[i][j] = x, p
+    ends = [best[n - 1][j] + within(place(n - 1, j), length + 1.0, v[n]) if best[n - 1][j] < INF else INF for j in range(G + 1)]
+    j, picks = min(range(G + 1), key=lambda x: ends[x]), []
+    for i in range(n - 1, -1, -1):
+        picks.append(j)
+        j = back[i][j]
+    picks = picks[::-1]
+    out, doubt = [gaps[j] if j < G else None for j in picks], {}
+    for i, j in enumerate(picks):
+        here = place(i, j)
+        left = [k for k, m in enumerate(mid) if m < here][-1:]
+        right = [k for k, m in enumerate(mid) if m >= here][:1]
+        told = spread is not None and v[i] != v[i + 1] and v[i] in usual and v[i + 1] in usual
+        if j == G:
+            doubt[i] = "no pause found: cut at the moment ElevenLabs gave"
+        elif any(wrong(k, v[i]) > 0.1 for k in left) or any(wrong(k, v[i + 1]) > 0.1 for k in right):
+            doubt[i] = "the voice beside this cut does not sound like the speaker of its line"
+        elif not told and cost(i, j) > -0.05:
+            doubt[i] = "the voices cannot be told apart here, and the pause is short or far from the moment ElevenLabs gave"
+    return out, doubt
 
 
 def stamp(t):
@@ -202,8 +302,12 @@ def record(L, k, title, lines, model, aside, recut=False):
 
     # 2. cut: each line with a little air, never into its neighbours. Between two lines the cut goes in the real
     #    pause: this clip ends just after the pause begins, the next starts just before it ends
-    gaps = breaks(times, pauses(rawf))
-    cuts, starts, unsure = [], [], []
+    quiet, voice = pauses(rawf), voiceprint(rawf)
+    if voice is None and not NOTED:
+        NOTED.append(1)
+        print("   (the voices are not compared, only the pauses: for surer cuts, pip install praat-parselmouth)")
+    gaps, doubt = breaks(times, quiet, [x["voice_id"] for x in inputs], voice, length)
+    cuts, starts = [], []
     for i, (a, b) in enumerate(times):
         g0, g1 = (gaps[i - 1] if i else None), (gaps[i] if i < len(times) - 1 else None)
         if i == 0:
@@ -213,12 +317,11 @@ def record(L, k, title, lines, model, aside, recut=False):
         else:
             lo = max((times[i - 1][1] + a) / 2, a - LEAD)
         if i == len(times) - 1:
-            hi = min(b + TAIL, end)
+            hi = end   # where the speech of the scene ends: ElevenLabs' last moment can come before the last word (お疲れ様でした。おやすみ。 lost its おやすみ)
         elif g1:
             hi = g1[0] + min(TAIL, (g1[1] - g1[0]) / 2)
         else:
             hi = min((b + times[i + 1][0]) / 2, b + TAIL, end)
-            unsure.append(lines[i]["n"])
         cuts.append((lo, max(hi, lo + 0.05)))
         starts.append(a if i == 0 else g0[1] if g0 else a)   # when the line is first heard: where its subtitle begins
     made = []
@@ -260,10 +363,10 @@ def record(L, k, title, lines, model, aside, recut=False):
     with open(name + ".srt", "w", encoding="utf-8", newline="\r\n") as f:
         for i, l in enumerate(lines):   # a subtitle stays until the next line is heard
             last = i == len(lines) - 1
-            f.write(f"{i + 1}\n{stamp(starts[i])} --> {stamp(min(times[i][1], end) if last else starts[i + 1])}\n{shown(l, french)}\n\n")
+            f.write(f"{i + 1}\n{stamp(starts[i])} --> {stamp(end if last else starts[i + 1])}\n{shown(l, french)}\n\n")
     print(f"   scene {k} ({title}): {len(made)} clips, {loud:.1f} LUFS, model {used}\n   for the video: {name}.mp3 and .srt")
-    if unsure:
-        print(f"   LISTEN: no pause found after clip(s) {', '.join(f'{n:02d}' for n in unsure)}: cut at the moment ElevenLabs gave, which may clip a word or let the next line in")
+    for i, why in sorted(doubt.items()):
+        print(f"   LISTEN to clips {lines[i]['n']:02d} and {lines[i + 1]['n']:02d}: {why}")
     return made
 
 
