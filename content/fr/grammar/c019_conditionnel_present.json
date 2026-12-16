@@ -1,0 +1,637 @@
+{
+  "code": "C19",
+  "video": "https://youtube.com/shorts/5qNbNyaCX6k",
+  "title": "Le conditionnel présent",
+  "subtitle": "Would, could, should: polite requests, advice, wishes, and what you would do if…",
+  "seo_title": "French Conditional (Conditionnel Présent): Forms, Uses and Si Clauses",
+  "keywords": [
+    "conditionnel",
+    "conditionnel présent",
+    "conditional",
+    "would",
+    "je voudrais",
+    "tu pourrais",
+    "tu devrais",
+    "j'aimerais",
+    "si + imparfait",
+    "à ta place",
+    "politesse",
+    "conseil"
+  ],
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 19,
+  "review": "Written by Claude on 16 December 2026, planned from Grammaire progressive du français A2-B1 (pages 136, 230, 232) and Complete French Grammar (chapter 11). Check the French, the English explanations and the answers.",
+  "intro": "Lucas would like the remote, a coffee and a new sofa. Emma would like a husband who gets up. He should see a doctor, he would love to know how to cook, and if they won the lottery he would stop working, as soon as somebody lends him two euros for the ticket. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c019_conditionnel_present/",
+  "aud_ext": "mp3?v=2612161450",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/futur_simple",
+    "fr/grammar/c003_imparfait",
+    "fr/grammar/c020_conditionnel_passe",
+    "fr/grammar/c021_would"
+  ],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "Would, could, should: polite requests, advice, wishes, and what you would do if…"
+    },
+    "scenes": [
+      {
+        "title": "La télécommande",
+        "image_note": "Living room, evening. Lucas stretched out on the sofa under a blanket, one arm reaching lazily into the air; the remote control on the cushion right beside his elbow; Emma standing behind the sofa with a laundry basket on her hip, looking down at him.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Tu [[pourrais]] me passer la télécommande ?",
+            "tr": {
+              "en": "Could you pass me the remote?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle est à côté de toi.",
+            "tr": {
+              "en": "It's right next to you."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[voudrais]] aussi un café, s'il te plaît.",
+            "tr": {
+              "en": "I'd like a coffee too, please."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et moi, je [[voudrais]] un mari qui se lève.",
+            "tr": {
+              "en": "And I'd like a husband who gets up."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ce [[serait]] bien. Tu [[devrais]] lui en parler.",
+            "tr": {
+              "en": "That would be nice. You should talk to him about it."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Je lui en parle. Là, maintenant.",
+            "tr": {
+              "en": "I am talking to him about it. Right now."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Mal au dos",
+        "image_note": "Living room, morning. Lucas standing bent like a question mark, one hand on his lower back; behind him the sofa with a crumpled pillow and blanket where he has clearly spent the night; Emma with her coffee, pointing up the stairs.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "J'ai mal au dos.",
+            "tr": {
+              "en": "My back hurts."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[devrais]] aller chez le médecin.",
+            "tr": {
+              "en": "You should go to the doctor."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Tu [[irais]], toi, à ma place ?",
+            "tr": {
+              "en": "Would you go, if you were me?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "À ta place, j'[[arrêterais]] de dormir sur le canapé.",
+            "tr": {
+              "en": "If I were you, I'd stop sleeping on the sofa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Il [[faudrait]] un nouveau canapé, alors.",
+            "tr": {
+              "en": "We'd need a new sofa, then."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il [[faudrait]] surtout un lit. On en a un. Il est en haut.",
+            "tr": {
+              "en": "What we'd need is a bed. We have one. It's upstairs."
+            }
+          }
+        ]
+      },
+      {
+        "title": "J'aimerais bien",
+        "image_note": "Kitchen, early evening. Emma at the table with an Italian phrase book open; Lucas leaning on the counter beside a spotless, never-used pasta machine still in its box, scrolling through a pizza delivery app on his phone.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "J'[[aimerais]] apprendre l'italien.",
+            "tr": {
+              "en": "I'd like to learn Italian."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Moi, j'[[aimerais]] bien savoir cuisiner.",
+            "tr": {
+              "en": "And I'd really like to know how to cook."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ça me [[plairait]] beaucoup, à moi aussi.",
+            "tr": {
+              "en": "I'd like that very much too."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[mangerais]] bien une pizza, ce soir.",
+            "tr": {
+              "en": "I could really go for a pizza tonight."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu [[voudrais]] la faire toi-même ?",
+            "tr": {
+              "en": "Would you like to make it yourself?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Je [[préférerais]] la commander. Chaque chose en son temps.",
+            "tr": {
+              "en": "I'd rather order it. One thing at a time."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le loto",
+        "image_note": "Sofa, evening. On the TV, the lottery draw with its numbered balls; Lucas dreaming aloud, arms spread wide as if showing a huge house; Emma beside him holding out her empty hand, palm up; Lucas's wallet open on the coffee table, empty.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Si on [[gagnait]] au loto, qu'est-ce que tu [[ferais]] ?",
+            "tr": {
+              "en": "If we won the lottery, what would you do?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'[[arrêterais]] de travailler. On [[partirait]] en voyage.",
+            "tr": {
+              "en": "I'd stop working. We'd go travelling."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On [[irait]] où ?",
+            "tr": {
+              "en": "Where would we go?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Partout. Et on [[aurait]] une maison au bord de la mer. Tu [[serais]] contente.",
+            "tr": {
+              "en": "Everywhere. And we'd have a house by the sea. You'd be happy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il [[faudrait]] d'abord acheter un billet.",
+            "tr": {
+              "en": "We'd have to buy a ticket first."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Si j'[[avais]] deux euros, j'en [[achèterais]] un. Tu [[pourrais]] me prêter deux euros ?",
+            "tr": {
+              "en": "If I had two euros, I'd buy one. Could you lend me two euros?"
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Tu pourrais me passer… ? Je voudrais un café. Compare with Tu peux… ? and Je veux un café. What does the new form change?"
+        },
+        "a": {
+          "en": "It makes the request softer and more polite: [[pourrais]] (could you), [[voudrais]] (I would like). Je veux is an order; je voudrais is a request."
+        }
+      },
+      {
+        "q": {
+          "en": "Scenes 1 and 2: devrais, irais, arrêterais, faudrait, serait. Which letter comes just before the ending every time?"
+        },
+        "a": {
+          "en": "An [[r]]. Then the endings [[-ais, -ait]], the same as the imparfait. The conditionnel is the stem of the futur with the endings of the imparfait."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Je mangerais bien une pizza. Is Lucas eating a pizza?"
+        },
+        "a": {
+          "en": "No. It is a wish: conditionnel + [[bien]] means 'I feel like', 'I could go for'."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Si on gagnait au loto, qu'est-ce que tu ferais ? Si j'avais deux euros, j'en achèterais un. Which tense comes after si? And in the other half of the sentence?"
+        },
+        "a": {
+          "en": "After si: the [[imparfait]] (gagnait, avais). In the other half: the [[conditionnel]] (ferais, achèterais). Never the conditionnel right after si."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "The conditionnel présent is the French 'would': je [[parlerais]], I would speak. It has no helping word: the 'would' is inside the verb.",
+          "To build it: the stem of the [[futur]] + the endings of the [[imparfait]] (-ais, -ais, -ait, -ions, -iez, -aient). For -er and -ir verbs the stem is the whole infinitive: aimer → j'[[aimerais]], partir → on [[partirait]]. A verb in -re loses its e first: prendre → je [[prendrais]].",
+          "There is always an [[r]] just before the ending. It is the only thing that separates je mangeais (I was eating: imparfait) from je mange[[r]]ais (I would eat: conditionnel).",
+          "The verbs with an irregular stem in the futur keep it here: être → je [[serais]], avoir → j'[[aurais]], aller → j'[[irais]], faire → je [[ferais]], pouvoir → je [[pourrais]], vouloir → je [[voudrais]], devoir → je [[devrais]], falloir → il [[faudrait]].",
+          "Spelling, as in the futur: acheter → j'ach[[è]]terais, se lever → je me l[[è]]verais, appeler → j'appe[[ll]]erais.",
+          "Asking politely: Je [[voudrais]] un café. Tu [[pourrais]] m'aider ? Vous [[pourriez]] répéter ? In a shop or a café, je voudrais is the normal way to ask; je veux sounds like an order.",
+          "Giving advice: tu [[devrais]] + infinitive (you should), à ta place, je + conditionnel (if I were you, I would), il [[faudrait]] + infinitive (we, you, someone ought to). Tu [[devrais]] dormir. À ta place, j'[[irais]] chez le médecin.",
+          "A wish: j'[[aimerais]] + infinitive, with no de. J'aimerais apprendre l'italien. With bien, almost any verb becomes 'I feel like': Je [[mangerais bien]] une pizza. J'[[irais bien]] à la plage.",
+          "Imagining: [[si]] + imparfait, then the conditionnel. Si on [[gagnait]] au loto, j'[[arrêterais]] de travailler. The two halves can change places: J'arrêterais de travailler si on gagnait au loto. The conditionnel never comes right after si.",
+          "Si on + imparfait, alone, with a question mark, is a suggestion: Si on [[commandait]] une pizza ? = How about ordering a pizza?",
+          "In the news, the conditionnel marks what is said but not confirmed: D'après les voisins, la boulangerie [[fermerait]] en juin (is reportedly closing).",
+          "Sound: -ais, -ait and -aient are said the same way, so je parlerais, il parlerait and ils parleraient sound alike. The futur je parlerai and the conditionnel je parlerais are almost the same to the ear; in writing, the s makes the difference.",
+          "In everyday speech the ne of the negative is dropped: Je [[voudrais pas]] te déranger. In writing and in formal situations, keep it: Je [[ne]] voudrais pas vous déranger."
+        ]
+      },
+      "tables": [
+        {
+          "title": "parler",
+          "rows": [
+            ["je parler[[ais]]", "nous parler[[ions]]"],
+            ["tu parler[[ais]]", "vous parler[[iez]]"],
+            ["il / elle / on parler[[ait]]", "ils / elles parler[[aient]]"]
+          ]
+        },
+        {
+          "title": "Radicaux irréguliers (comme au futur)",
+          "rows": [
+            ["être", "je [[ser]]ais"],
+            ["avoir", "j'[[aur]]ais"],
+            ["aller", "j'[[ir]]ais"],
+            ["faire", "je [[fer]]ais"],
+            ["pouvoir", "je [[pourr]]ais"],
+            ["vouloir", "je [[voudr]]ais"],
+            ["devoir", "je [[devr]]ais"],
+            ["savoir", "je [[saur]]ais"],
+            ["venir", "je [[viendr]]ais"],
+            ["voir", "je [[verr]]ais"],
+            ["envoyer", "j'[[enverr]]ais"],
+            ["falloir", "il [[faudr]]ait"]
+          ]
+        },
+        {
+          "title": "Imparfait · futur · conditionnel",
+          "rows": [
+            ["je parlais", "je parlerai", "je [[parlerais]]"],
+            ["j'allais", "j'irai", "j'[[irais]]"],
+            ["j'avais", "j'aurai", "j'[[aurais]]"],
+            ["on faisait", "on fera", "on [[ferait]]"]
+          ]
+        },
+        {
+          "title": "À quoi ça sert ?",
+          "rows": [
+            ["Tu [[pourrais]] m'aider ?", "a polite request"],
+            ["Tu [[devrais]] dormir.", "advice"],
+            ["J'[[aimerais]] voyager.", "a wish"],
+            ["Si j'avais le temps, je [[viendrais]].", "imagining"],
+            ["Si on [[sortait]] ce soir ?", "a suggestion (imparfait)"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Si j'aurais le temps, je viendrais.",
+        "right": "Si j'[[avais]] le temps, je viendrais.",
+        "note": {
+          "en": "Never the conditionnel right after si. Si + imparfait; the conditionnel goes in the other half."
+        }
+      },
+      {
+        "wrong": "J'allerais au Japon.",
+        "right": "J'[[irais]] au Japon.",
+        "note": {
+          "en": "aller has an irregular stem, the same as in the futur: ir-."
+        }
+      },
+      {
+        "wrong": "Tu deverais dormir.",
+        "right": "Tu [[devrais]] dormir.",
+        "note": {
+          "en": "devoir → devr-: no e between the v and the r."
+        }
+      },
+      {
+        "wrong": "Je mangeais bien une pizza.",
+        "right": "Je [[mangerais]] bien une pizza.",
+        "note": {
+          "en": "Without the r, it is the imparfait: I was eating, I used to eat."
+        }
+      },
+      {
+        "wrong": "J'aimerais de voyager.",
+        "right": "J'[[aimerais voyager]].",
+        "note": {
+          "en": "After j'aimerais and je voudrais, the infinitive comes directly, with no de."
+        }
+      },
+      {
+        "wrong": "Je serai content si tu venais.",
+        "right": "Je [[serais]] content si tu venais.",
+        "note": {
+          "en": "-ai is the futur (I will be). With si + imparfait, the other verb is in the conditionnel: -ais."
+        }
+      },
+      {
+        "wrong": "Bonjour, je veux une baguette.",
+        "right": "Bonjour, je [[voudrais]] une baguette.",
+        "note": {
+          "en": "Not a grammar mistake, but it sounds like an order. To ask for something, French uses je voudrais."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Imparfait, futur or conditionnel?"
+        },
+        "labels": ["imparfait", "futur", "conditionnel"],
+        "items": [
+          {
+            "s": "je parlais",
+            "answer": 0
+          },
+          {
+            "s": "je parlerai",
+            "answer": 1
+          },
+          {
+            "s": "je parlerais",
+            "answer": 2
+          },
+          {
+            "s": "on irait",
+            "answer": 2
+          },
+          {
+            "s": "tu seras",
+            "answer": 1
+          },
+          {
+            "s": "il faisait",
+            "answer": 0
+          },
+          {
+            "s": "vous pourriez",
+            "answer": 2
+          },
+          {
+            "s": "elle aura",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Je ___ un café, s'il vous plaît.",
+            "options": ["voudrais", "voulais", "voudrai"],
+            "answer": 0
+          },
+          {
+            "s": "À ta place, j'___ chez le médecin.",
+            "options": ["irais", "allais", "allerais"],
+            "answer": 0
+          },
+          {
+            "s": "Si on gagnait au loto, on ___ en voyage.",
+            "options": ["partirait", "partait", "partira"],
+            "answer": 0
+          },
+          {
+            "s": "Si j'___ le temps, j'apprendrais l'italien.",
+            "options": ["aurais", "avais", "ai"],
+            "answer": 1
+          },
+          {
+            "s": "Vous ___ m'aider, s'il vous plaît ?",
+            "options": ["pourrais", "pourriez", "pourraient"],
+            "answer": 1
+          },
+          {
+            "s": "Je ___ bien une pizza, ce soir.",
+            "options": ["mangeais", "mangé", "mangerais"],
+            "answer": 2
+          },
+          {
+            "s": "S'il faisait beau, elles ___ à la plage.",
+            "options": ["iraient", "irait", "allaient"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the verb in the conditionnel présent"
+        },
+        "items": [
+          {
+            "s": "À ta place, je ___ (prendre) un taxi.",
+            "answers": ["prendrais"]
+          },
+          {
+            "s": "Tu ___ (devoir) appeler ta mère.",
+            "answers": ["devrais"]
+          },
+          {
+            "s": "Si on avait un jardin, on ___ (avoir) un chien.",
+            "answers": ["aurait"]
+          },
+          {
+            "s": "Emma ___ (aimer) vivre au bord de la mer.",
+            "answers": ["aimerait"]
+          },
+          {
+            "s": "Si j'avais deux euros, j'___ (acheter) un billet.",
+            "answers": ["achèterais"]
+          },
+          {
+            "s": "Vous ___ (pouvoir) répéter, s'il vous plaît ?",
+            "answers": ["pourriez"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Si j'aurais le temps, je viendrais.",
+            "answers": ["Si j'avais le temps, je viendrais."]
+          },
+          {
+            "s": "J'allerais bien au cinéma.",
+            "answers": ["J'irais bien au cinéma."]
+          },
+          {
+            "s": "Tu deverais te reposer.",
+            "answers": ["Tu devrais te reposer."]
+          },
+          {
+            "s": "J'aimerais de voyager.",
+            "answers": ["J'aimerais voyager."]
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Tu [[pourrais]] me passer le sel, s'il te plaît ?",
+      "À ta place, j'[[irais]] chez le médecin.",
+      "Je [[mangerais]] bien une pizza.",
+      "Si on [[gagnait]] au loto, j'[[arrêterais]] de travailler."
+    ],
+    "quiz": [
+      {
+        "s": "Bonjour, je ___ une baguette, s'il vous plaît.",
+        "options": ["voudrais", "voulais", "voudrai"],
+        "answer": 0
+      },
+      {
+        "s": "The conditionnel is built on the stem of:",
+        "options": ["the imparfait", "the futur", "the présent"],
+        "answer": 1
+      },
+      {
+        "s": "aller → j'___",
+        "options": ["allerais", "irais", "allais"],
+        "answer": 1
+      },
+      {
+        "s": "Si tu ___ plus tôt, tu serais moins fatigué.",
+        "options": ["te coucherais", "te couchais", "te couches"],
+        "answer": 1
+      },
+      {
+        "s": "Tu ___ mettre un manteau, il fait froid.",
+        "options": ["devrais", "devrait", "deverais"],
+        "answer": 0
+      },
+      {
+        "s": "'I could really go for a cup of tea' is:",
+        "options": [
+          "Je prenais bien un thé.",
+          "Je prendrais bien un thé.",
+          "Je prends bien un thé."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "Si on ___ une pizza ? (a suggestion)",
+        "options": ["commanderait", "commandait", "commandera"],
+        "answer": 1
+      },
+      {
+        "s": "D'après les voisins, la boulangerie ___ en juin. (not confirmed)",
+        "options": ["fermerait", "fermait", "a fermé"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Tu pourrais me passer la télécommande ?",
+    "Elle est à côté de toi.",
+    "Je voudrais aussi un café, s'il te plaît.",
+    "Et moi, je voudrais un mari qui se lève.",
+    "Ce serait bien. Tu devrais lui en parler.",
+    "Je lui en parle. Là, maintenant.",
+    "J'ai mal au dos.",
+    "Tu devrais aller chez le médecin.",
+    "Tu irais, toi, à ma place ?",
+    "À ta place, j'arrêterais de dormir sur le canapé.",
+    "Il faudrait un nouveau canapé, alors.",
+    "Il faudrait surtout un lit. On en a un. Il est en haut.",
+    "J'aimerais apprendre l'italien.",
+    "Moi, j'aimerais bien savoir cuisiner.",
+    "Ça me plairait beaucoup, à moi aussi.",
+    "Je mangerais bien une pizza, ce soir.",
+    "Tu voudrais la faire toi-même ?",
+    "Je préférerais la commander. Chaque chose en son temps.",
+    "Si on gagnait au loto, qu'est-ce que tu ferais ?",
+    "J'arrêterais de travailler. On partirait en voyage.",
+    "On irait où ?",
+    "Partout. Et on aurait une maison au bord de la mer. Tu serais contente.",
+    "Il faudrait d'abord acheter un billet.",
+    "Si j'avais deux euros, j'en achèterais un. Tu pourrais me prêter deux euros ?",
+    "Tu pourrais me passer le sel, s'il te plaît ?",
+    "À ta place, j'irais chez le médecin.",
+    "Je mangerais bien une pizza.",
+    "Si on gagnait au loto, j'arrêterais de travailler."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

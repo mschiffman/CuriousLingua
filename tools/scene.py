@@ -5,6 +5,7 @@
     python -E tools/scene.py <lesson> --only 1 3      only scenes 1 and 3
     python -E tools/scene.py <lesson> --list          only show the scenes and their sizes
     python -E tools/scene.py <lesson> --recut         cut the takes already recorded again: no new recording, no characters
+    python -E tools/scene.py <lesson> --recut --video the same, and write the video files again though the lesson has its video
 
 A scene is one section of a dialogue lesson. ElevenLabs gets the whole scene in one request (text to dialogue), so the
 two voices play it together, and it sends back the time at which every line starts and ends. The scene is then
@@ -18,6 +19,7 @@ two voices play it together, and it sends back the time at which every line star
 and the whole scene is also saved, with a subtitle file timed to the line, for the video of the scene. The lesson's
 plain script (<slug>.md beside the lesson file), when there is one, is copied there too: make_video shows its wording.
 An empty folder <slug> is made there as well, for the pictures of the video: 1.png, 2.png ... one per scene.
+Cutting again (--recut) a lesson that has a "video" line writes none of this: its video is made. --video writes it anyway.
 
 A stage direction goes in a line's "say": the page shows "text", the voices get "say".
     { "who": "E", "text": "Elle se repose.", "say": "[shocked] Elle se repose ?", "tr": { "en": "It's resting." } }
@@ -44,6 +46,7 @@ import lib
 
 NOTED = []   # the note about praat-parselmouth is printed once
 API = "https://api.elevenlabs.io/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_192"
+VIDEO = False                   # --video: when cutting again, write the video files even for a lesson that has its video
 REELS = r"G:\My Drive\_VIDEO"   # the scene recordings for videos go in a folder here (else beside the raw takes)
 LEAD, TAIL = 0.05, 0.15      # seconds kept before and after a line when it is cut out
 MAX_CHARS = 2000             # ElevenLabs: at most this many characters in one dialogue request
@@ -352,7 +355,13 @@ def record(L, k, title, lines, model, aside, recut=False):
     except (KeyError, IndexError, TypeError):
         pass   # no character times this time: `chunks` falls back on Whisper
 
-    # 3. the whole scene, leveled the same way, and its subtitles, for the video
+    # 3. the whole scene, leveled the same way, and its subtitles, for the video.
+    #    Not when cutting again a lesson whose video is made already (a "video" line in the lesson file): --video makes them anyway
+    if recut and L.get("video") and not VIDEO:
+        print(f"   scene {k} ({title}): {len(made)} clips, {loud:.1f} LUFS, model {used}\n   no video files: this lesson has its video already (add --video to make them again)")
+        for i, why in sorted(doubt.items()):
+            print(f"   LISTEN to clips {lines[i]['n']:02d} and {lines[i + 1]['n']:02d}: {why}")
+        return made
     home = os.path.join(REELS, f"{L['course']}-{L['slug']}") if os.path.isdir(REELS) else os.path.join(raw, "video")
     os.makedirs(os.path.join(home, L["slug"]), exist_ok=True)   # and, inside it, the empty folder for the pictures: 1.png, 2.png ... one per scene (as tools/chapter_video.py makes)
     script = os.path.join(lib.ROOT, "content", *L["id"].split("/")) + ".md"
@@ -405,8 +414,10 @@ def show(L):
 
 def main():
     a = sys.argv[1:]
+    global VIDEO
     recut = "--recut" in a
-    a = [x for x in a if x != "--recut"]
+    VIDEO = "--video" in a
+    a = [x for x in a if x not in ("--recut", "--video")]
     asked = not a
     if asked:
         a = [input("Lesson (for example fr/speaking/f009_agree): ").strip()]

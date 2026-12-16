@@ -322,3 +322,60 @@ Kitchen. The fridge door covered with takeaway menus held by magnets: a sushi ba
 **4. Dans le Périgord** (4.jpg)
 
 Living room. Emma on the phone, smiling, a property brochure in her hand showing a stone house among walnut trees; Lucas beside her with a road map of France open, measuring the distance from Nantes with his fingers, trying hard not to look pleased.
+
+## C19: Le conditionnel présent
+Folder: img\grammar\fr\c019_conditionnel_present\
+
+**1. La télécommande** (1.jpg)
+
+Living room, evening. Lucas stretched out on the sofa under a blanket, one arm reaching lazily into the air; the remote control on the cushion right beside his elbow; Emma standing behind the sofa with a laundry basket on her hip, looking down at him.
+
+**2. Mal au dos** (2.jpg)
+
+Living room, morning. Lucas standing bent like a question mark, one hand on his lower back; behind him the sofa with a crumpled pillow and blanket where he has clearly spent the night; Emma with her coffee, pointing up the stairs.
+
+**3. J'aimerais bien** (3.jpg)
+
+Kitchen, early evening. Emma at the table with an Italian phrase book open; Lucas leaning on the counter beside a spotless, never-used pasta machine still in its box, scrolling through a pizza delivery app on his phone.
+
+**4. Le loto** (4.jpg)
+
+Sofa, evening. On the TV, the lottery draw with its numbered balls; Lucas dreaming aloud, arms spread wide as if showing a huge house; Emma beside him holding out her empty hand, palm up; Lucas's wallet open on the coffee table, empty.
+
+## C20: Le conditionnel passé
+Folder: img\grammar\fr\c020_conditionnel_passe\
+
+**1. Le train** (1.jpg)
+
+Station platform, morning. The back of a train disappearing down the track; Emma with two suitcases, perfectly dressed, looking at her watch; Lucas beside her out of breath, hair on end, shirt buttoned wrong, one shoelace undone.
+
+**2. Le film** (2.jpg)
+
+Hallway, late evening. Emma taking off her coat, a cinema ticket in her hand; behind her, through the open door, her sister yawning hugely on the doorstep; Lucas coming out of the living room in slippers, a bowl of crisps in his hand.
+
+**3. Le parapluie** (3.jpg)
+
+A street in pouring rain. Emma and Lucas side by side under a narrow shop awning, both soaked, hair dripping; in the shop window behind them, a bright display of umbrellas with a 'Fermé' sign on the door.
+
+**4. Les regrets** (4.jpg)
+
+Sofa, evening, a documentary about airline pilots on TV. Emma with her feet up, one arm raised in a graceful ballet pose; Lucas gripping the armrest with both hands as the plane on the screen takes off, eyes wide.
+
+## C21: « Would » en français
+Folder: img\grammar\fr\c021_would\
+
+**1. Tu avais dit** (1.jpg)
+
+Kitchen, evening. An overflowing bin with a second full bag leaning against it; through the window, the car in the drive with its bonnet up; Emma, arms crossed, nodding towards the bin; Lucas at the table with a newspaper, entirely at peace.
+
+**2. Tous les dimanches** (2.jpg)
+
+An old colour photograph in Lucas's hand, seen close: a small boy of six holding a garden hose with both hands, enormously proud; beside a half-washed 1980s car, a father soaked from head to foot. Emma looking over Lucas's shoulder, smiling.
+
+**3. À ta place** (3.jpg)
+
+Living room, Friday evening. Lucas with his phone in his hand, looking guilty; Emma beside him holding the wall calendar, her finger on Saturday, where 'Déjeuner chez maman' is written in red and circled twice.
+
+**4. Un café ?** (4.jpg)
+
+Kitchen, morning. Emma sitting at the table with the newspaper, holding out two empty cups without looking up; Lucas standing in the middle of the kitchen in pyjamas, turning on the spot, every cupboard door closed around him.
