@@ -683,3 +683,22 @@ Kitchen. Emma at the cooker stirring a small pan clearly meant for two; Lucas in
 **4. Table for Two** (4.jpg)
 
 Their own kitchen in the evening, the table laid for two with a candle and a jam jar of flowers. Lucas standing very straight with a tea towel over his arm like a waiter, a pan of pasta steaming on the cooker behind him; Emma still in her coat, handbag on her shoulder, looking slowly around the kitchen.
+
+## G37: if I do and if I did
+Folder: img\grammar\eng\g037_if_i_do_if_i_did\
+
+**1. Lunch with Your Mother** (1.jpg)
+
+Bedroom, morning light through the curtains. Emma in bed with the duvet pulled up to her chin, eyes closed, perfectly calm; Lucas fully dressed with his coat half on and only one shoe, pointing at the alarm clock on the bedside table. Two train tickets sticking out of his coat pocket.
+
+**2. The Dog** (2.jpg)
+
+Sofa, evening. Emma holding out her phone to show Lucas a photo of a puppy; Lucas with his arms crossed, looking past the phone at the window, where rain is running down the glass. No dog anywhere in the room.
+
+**3. The Pizza** (3.jpg)
+
+Kitchen. Emma at the worktop chopping onions, a pan and vegetables set out beside her; Lucas behind her leaning on the fridge, looking at the ceiling with an innocent face, his phone held low behind his back with a pizza order on the screen. A stack of clean plates by the sink.
+
+**4. Fresh Eggs** (4.jpg)
+
+Living room of a small flat in town, late Sunday morning. Emma on the sofa with a magazine open at a photo of a country cottage with a garden and chickens; Lucas in his dressing gown holding a mug, a wall clock behind him showing ten o'clock, a shop box of eggs on the table.

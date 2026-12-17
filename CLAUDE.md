@@ -6,6 +6,10 @@ Read this first. It says where things are and which file owns each subject. It h
 
 A free language-learning site, curiouslingua.com, with five courses (French, English for children in Myanmar, Japanese, Korean, Latin American Spanish), and the short videos that send people to it. One person, Marissa, writes, records, builds and publishes all of it.
 
+## Handoffs
+
+At the start of every session, read `G:\My Drive\_HANDOFFS\HANDOFFS.md` and pick up any Open line addressed to Opus. Whenever your work creates a job for someone else (for example, a renamed page that a video or audit refers to), add one line under Open in the format given in that file. When you finish a job addressed to you, move its line to Done with the date. Do not rewrite or delete other agents' lines.
+
 ## The rules that always apply
 
 1. **Lessons are the `.json` files in `content\`. Every `.html` page is generated.** Edit the lesson file, never the page. (The exceptions are named in `README.md`.)

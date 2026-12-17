@@ -1710,6 +1710,21 @@
   "quiz": false
  },
  {
+  "id": "fr/expressions/invitations",
+  "url": "fr/expressions/invitations.html",
+  "course": "fr",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": true,
+  "topic": "Conversational",
+  "type": "cards",
+  "title": "Invitations & Plans",
+  "clips": 38,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/expressions/likes_dislikes",
   "url": "fr/expressions/likes_dislikes.html",
   "course": "fr",
@@ -4950,6 +4965,21 @@
   "quiz": true
  },
  {
+  "id": "eng/expressions/suggestion",
+  "url": "eng/expressions/suggestion.html",
+  "course": "eng",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": true,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Making Suggestions",
+  "clips": 25,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "eng/grammar/tenses",
   "url": "eng/grammar/tenses.html",
   "course": "eng",
@@ -5620,6 +5650,21 @@
   "type": "game",
   "title": "can you, could I, would you like",
   "clips": 37,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/grammar/g037_if_i_do_if_i_did",
+  "url": "eng/grammar/g037_if_i_do_if_i_did.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "if I do and if I did",
+  "clips": 31,
   "images": 0,
   "audio": "wired",
   "quiz": false

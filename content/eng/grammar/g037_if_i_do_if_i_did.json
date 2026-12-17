@@ -1,0 +1,904 @@
+{
+  "code": "G37",
+  "video": "https://youtube.com/shorts/PjwhndCZMDc",
+  "title": "if I do and if I did",
+  "subtitle": "if I do … I will (it may happen) and if I did … I would (we only imagine it): if + past is not past time; no would after if; could and might",
+  "seo_title": "If I Do or If I Did? First and Second Conditional in English",
+  "tr": {
+    "es": {
+      "title": "If I do o if I did: primer y segundo condicional"
+    },
+    "hi": {
+      "title": "If I do या if I did: पहला और दूसरा कंडीशनल"
+    },
+    "vi": {
+      "title": "If I do hay if I did: câu điều kiện loại 1 và loại 2"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 37,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "If they miss the train, they'll be late for lunch with Emma's mother. If they got a dog, somebody would have to walk it in the rain. If Lucas ordered a pizza, would Emma be angry? And if they moved to the country, they could keep chickens, at five in the morning. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g037_if_i_do_if_i_did/",
+  "aud_ext": "mp3?v=2612170853",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "if",
+    "if I do",
+    "if I did",
+    "first conditional",
+    "second conditional",
+    "conditionals",
+    "if + past",
+    "would",
+    "imagined situations",
+    "unreal",
+    "could",
+    "might"
+  ],
+  "related": [
+    "eng/grammar/g022_when_i_do",
+    "eng/grammar/g035_would",
+    "eng/grammar/g019_will_predictions"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "if I do … I will (တကယ် ဖြစ်နိုင်တာ) နဲ့ if I did … I would (စိတ်ကူးသက်သက်) − if + past က အတိတ်အချိန် မဟုတ်၊ if နောက်မှာ would မသုံးရ၊ could နဲ့ might",
+      "en": "if I do … I will (it may happen) and if I did … I would (we only imagine it): if + past is not past time; no would after if; could and might",
+      "es": "if I do … I will (puede pasar) e if I did … I would (solo lo imaginamos): if + pasado no habla del pasado; sin would después de if; could y might",
+      "hi": "if I do … I will (सचमुच हो सकता है) और if I did … I would (सिर्फ़ कल्पना): if + past बीता समय नहीं; if के बाद would नहीं; could और might",
+      "vi": "if I do … I will (có thể xảy ra) và if I did … I would (chỉ tưởng tượng): if + quá khứ không chỉ quá khứ; sau if không có would; could và might"
+    },
+    "scenes": [
+      {
+        "title": "Lunch with Your Mother",
+        "image_note": "Bedroom, morning light through the curtains. Emma in bed with the duvet pulled up to her chin, eyes closed, perfectly calm; Lucas fully dressed with his coat half on and only one shoe, pointing at the alarm clock on the bedside table. Two train tickets sticking out of his coat pocket.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Emma, wake up! [[If we don't leave]] now, [[we'll miss]] the train.",
+            "tr": {
+              "my": "အမ်မာ၊ ထတော့! အခု မထွက်ရင် ရထား လွတ်လိမ့်မယ်။",
+              "es": "¡Emma, despierta! Si no salimos ya, vamos a perder el tren.",
+              "hi": "एमा, उठो! अगर हम अभी नहीं निकले, तो ट्रेन छूट जाएगी।",
+              "vi": "Emma, dậy đi! Mình mà không đi ngay là trễ xe lửa đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If we miss]] it, [[we'll take]] the next one.",
+            "tr": {
+              "my": "လွတ်ရင် နောက်တစ်စီး စီးမှာပေါ့။",
+              "es": "Si lo perdemos, tomamos el siguiente.",
+              "hi": "छूट गई तो अगली पकड़ लेंगे।",
+              "vi": "Trễ thì mình đi chuyến sau."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[If we take]] the next one, [[we'll be]] late for lunch with your mother.",
+            "tr": {
+              "my": "နောက်တစ်စီး စီးရင် မင်းအမေနဲ့ နေ့လယ်စာ စားဖို့ နောက်ကျလိမ့်မယ်။",
+              "es": "Si tomamos el siguiente, vamos a llegar tarde a la comida con tu mamá.",
+              "hi": "अगली पकड़ी तो तुम्हारी माँ के साथ लंच के लिए देर हो जाएगी।",
+              "vi": "Đi chuyến sau thì mình sẽ trễ bữa trưa với mẹ em."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If we're]] late, [[she'll forgive]] me.",
+            "tr": {
+              "my": "နောက်ကျရင် အမေက ကျွန်မကို ခွင့်လွှတ်မှာပါ။",
+              "es": "Si llegamos tarde, a mí me va a perdonar.",
+              "hi": "देर हुई तो वे मुझे माफ़ कर देंगी।",
+              "vi": "Có trễ thì mẹ cũng tha cho em."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And me?",
+            "tr": {
+              "my": "ကျွန်တော့်ကိုရော။",
+              "es": "¿Y a mí?",
+              "hi": "और मुझे?",
+              "vi": "Còn anh?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If you bring]] flowers, [[she'll think]] about it.",
+            "tr": {
+              "my": "ပန်းယူသွားရင်တော့ အမေ စဉ်းစားပေးလိမ့်မယ်။",
+              "es": "Si llevas flores, lo va a pensar.",
+              "hi": "फूल ले जाओगे तो वे सोचेंगी।",
+              "vi": "Anh mà mang hoa tới thì mẹ sẽ suy nghĩ lại."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Dog",
+        "image_note": "Sofa, evening. Emma holding out her phone to show Lucas a photo of a puppy; Lucas with his arms crossed, looking past the phone at the window, where rain is running down the glass. No dog anywhere in the room.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[If we got]] a dog, who [[would walk]] it?",
+            "tr": {
+              "my": "တကယ်လို့ ခွေးတစ်ကောင် မွေးမယ်ဆိုရင် ဘယ်သူက လမ်းလျှောက် ထုတ်ပေးမှာလဲ။",
+              "es": "Si tuviéramos un perro, ¿quién lo sacaría a pasear?",
+              "hi": "अगर हम कुत्ता पालते, तो उसे घुमाने कौन ले जाता?",
+              "vi": "Giả sử mình nuôi chó thì ai dắt nó đi dạo?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I would. [[I'd take]] it out every morning.",
+            "tr": {
+              "my": "ကျွန်မပေါ့။ မနက်တိုင်း အပြင် ခေါ်ထုတ်မှာ။",
+              "es": "Yo. Lo sacaría todas las mañanas.",
+              "hi": "मैं। मैं उसे रोज़ सुबह बाहर ले जाती।",
+              "vi": "Em chứ ai. Sáng nào em cũng dắt nó ra ngoài."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And [[if it rained]]?",
+            "tr": {
+              "my": "မိုးရွာရင်ရော။",
+              "es": "¿Y si lloviera?",
+              "hi": "और अगर बारिश होती?",
+              "vi": "Lỡ trời mưa thì sao?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If it rained]], [[you'd take]] it out.",
+            "tr": {
+              "my": "မိုးရွာရင်တော့ ရှင်က ခေါ်ထုတ်ရမှာပေါ့။",
+              "es": "Si lloviera, lo sacarías tú.",
+              "hi": "बारिश होती तो तुम ले जाते।",
+              "vi": "Trời mưa thì anh dắt."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I see. And [[if I said]] no?",
+            "tr": {
+              "my": "ဪ… ကျွန်တော်က မလုပ်ဘူးလို့ ပြောရင်ရော။",
+              "es": "Ya veo. ¿Y si dijera que no?",
+              "hi": "अच्छा। और अगर मैं मना कर देता?",
+              "vi": "Ra vậy. Rồi nếu anh nói không thì sao?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If you said]] no, the dog [[would be]] very disappointed in you.",
+            "tr": {
+              "my": "ရှင် မလုပ်ဘူးလို့ ပြောရင် ခွေးလေးက ရှင့်ကို အရမ်း စိတ်ပျက်သွားမှာ။",
+              "es": "Si dijeras que no, el perro se sentiría muy decepcionado de ti.",
+              "hi": "तुम मना करते तो कुत्ता तुमसे बहुत निराश होता।",
+              "vi": "Anh mà nói không thì con chó sẽ thất vọng về anh lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We don't have a dog and it's already disappointed in me.",
+            "tr": {
+              "my": "ခွေးတောင် မရှိသေးဘူး၊ ကျွန်တော့်ကို စိတ်ပျက်နေပြီ။",
+              "es": "No tenemos perro y ya está decepcionado de mí.",
+              "hi": "हमारे पास कुत्ता है भी नहीं, और वह अभी से मुझसे निराश है।",
+              "vi": "Chưa nuôi chó mà nó đã thất vọng về anh rồi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Pizza",
+        "image_note": "Kitchen. Emma at the worktop chopping onions, a pan and vegetables set out beside her; Lucas behind her leaning on the fridge, looking at the ceiling with an innocent face, his phone held low behind his back with a pizza order on the screen. A stack of clean plates by the sink.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Shall we cook tonight or order a pizza?",
+            "tr": {
+              "my": "ဒီည ကိုယ်တိုင် ချက်စားမလား၊ ပီဇာ မှာမလား။",
+              "es": "¿Cocinamos hoy o pedimos una pizza?",
+              "hi": "आज रात खाना बनाएँ या पिज़्ज़ा मँगवाएँ?",
+              "vi": "Tối nay mình nấu hay đặt pizza?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[If we order]] a pizza, [[it'll be]] here in twenty minutes.",
+            "tr": {
+              "my": "ပီဇာ မှာရင် မိနစ်နှစ်ဆယ်အတွင်း ရောက်လာမှာ။",
+              "es": "Si pedimos una pizza, llega en veinte minutos.",
+              "hi": "पिज़्ज़ा मँगवाएँगे तो बीस मिनट में आ जाएगा।",
+              "vi": "Đặt pizza thì hai mươi phút là tới."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If we cook]], [[it'll be]] cheaper. Let's cook.",
+            "tr": {
+              "my": "ကိုယ်တိုင်ချက်ရင် ပိုသက်သာမယ်။ ချက်စားကြရအောင်။",
+              "es": "Si cocinamos, sale más barato. Vamos a cocinar.",
+              "hi": "खुद बनाएँगे तो सस्ता पड़ेगा। चलो, बनाते हैं।",
+              "vi": "Nấu thì rẻ hơn. Mình nấu đi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "All right. But [[if we ordered]] a pizza, we [[wouldn't have]] to wash up.",
+            "tr": {
+              "my": "ကောင်းပြီလေ။ ဒါပေမဲ့ ပီဇာသာ မှာလိုက်ရင် ပန်းကန် ဆေးစရာ မလိုဘူးနော်။",
+              "es": "Está bien. Pero si pidiéramos una pizza, no tendríamos que lavar los platos.",
+              "hi": "ठीक है। लेकिन अगर हम पिज़्ज़ा मँगवाते, तो बर्तन नहीं धोने पड़ते।",
+              "vi": "Thôi được. Nhưng nếu mình đặt pizza thì khỏi phải rửa chén."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "We're cooking, Lucas.",
+            "tr": {
+              "my": "ကျွန်မတို့ ချက်စားမှာ၊ လူးကပ်စ်။",
+              "es": "Vamos a cocinar, Lucas.",
+              "hi": "हम खाना बना रहे हैं, लुकास।",
+              "vi": "Mình nấu, Lucas."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I know. But [[if I ordered]] one, [[would you be]] angry?",
+            "tr": {
+              "my": "သိပါတယ်။ ဒါပေမဲ့ ကျွန်တော် တစ်ချပ်လောက် မှာလိုက်ရင် စိတ်ဆိုးမလား။",
+              "es": "Ya sé. Pero si pidiera una, ¿te enojarías?",
+              "hi": "पता है। लेकिन अगर मैं एक मँगवा लेता, तो क्या तुम नाराज़ होतीं?",
+              "vi": "Anh biết. Nhưng nếu anh đặt một cái thì em có giận không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[If you ordered]] one, [[I'd eat]] half of it.",
+            "tr": {
+              "my": "ရှင် မှာလိုက်ရင် ကျွန်မ တစ်ဝက် စားမှာ။",
+              "es": "Si pidieras una, me comería la mitad.",
+              "hi": "तुम मँगवाते तो आधा मैं खा जाती।",
+              "vi": "Anh mà đặt thì em ăn một nửa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Good. It'll be here in ten minutes.",
+            "tr": {
+              "my": "ကောင်းတယ်။ ဆယ်မိနစ်အတွင်း ရောက်လာလိမ့်မယ်။",
+              "es": "Qué bueno. Llega en diez minutos.",
+              "hi": "बढ़िया। दस मिनट में आ रहा है।",
+              "vi": "Tốt. Mười phút nữa nó tới."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Fresh Eggs",
+        "image_note": "Living room of a small flat in town, late Sunday morning. Emma on the sofa with a magazine open at a photo of a country cottage with a garden and chickens; Lucas in his dressing gown holding a mug, a wall clock behind him showing ten o'clock, a shop box of eggs on the table.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[If we moved]] to the country, [[we could have]] a garden.",
+            "tr": {
+              "my": "တကယ်လို့ တောဘက် ပြောင်းနေမယ်ဆိုရင် ဥယျာဉ်လေးတစ်ခု ထားလို့ ရမှာ။",
+              "es": "Si nos mudáramos al campo, podríamos tener un jardín.",
+              "hi": "अगर हम गाँव चले जाते, तो हम एक बग़ीचा रख सकते।",
+              "vi": "Nếu mình dọn về quê thì mình có thể có một mảnh vườn."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[We could keep]] chickens. [[We'd have]] fresh eggs every morning.",
+            "tr": {
+              "my": "ကြက်တွေ မွေးလို့ ရတာပေါ့။ မနက်တိုင်း ကြက်ဥ လတ်လတ်ဆတ်ဆတ် ရမှာ။",
+              "es": "Podríamos tener gallinas. Tendríamos huevos frescos todas las mañanas.",
+              "hi": "हम मुर्ग़ियाँ पाल सकते। रोज़ सुबह ताज़े अंडे मिलते।",
+              "vi": "Mình có thể nuôi gà. Sáng nào cũng có trứng tươi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[You might have]] to get up at five to feed them.",
+            "tr": {
+              "my": "ကြက်စာကျွေးဖို့ ရှင် မနက်ငါးနာရီ ထရချင် ထရမှာနော်။",
+              "es": "A lo mejor tendrías que levantarte a las cinco para darles de comer.",
+              "hi": "शायद उन्हें दाना डालने के लिए तुम्हें पाँच बजे उठना पड़ता।",
+              "vi": "Có khi anh phải dậy lúc năm giờ để cho tụi nó ăn đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[If I got up]] at five, I [[wouldn't be]] very nice to the chickens.",
+            "tr": {
+              "my": "ငါးနာရီ ထရရင်တော့ ကြက်တွေကို ကျွန်တော် သိပ်ကြင်နာနိုင်မှာ မဟုတ်ဘူး။",
+              "es": "Si me levantara a las cinco, no sería muy amable con las gallinas.",
+              "hi": "अगर मैं पाँच बजे उठता, तो मुर्ग़ियों से ज़्यादा प्यार से पेश नहीं आता।",
+              "vi": "Nếu anh dậy lúc năm giờ thì anh sẽ không dễ thương với mấy con gà đâu."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then the chickens [[might not be]] very nice to you.",
+            "tr": {
+              "my": "ဒါဆို ကြက်တွေကလည်း ရှင့်ကို သိပ်ကြင်နာချင်မှ ကြင်နာမှာ။",
+              "es": "Entonces a lo mejor las gallinas tampoco serían muy amables contigo.",
+              "hi": "तब शायद मुर्ग़ियाँ भी तुमसे प्यार से पेश न आतीं।",
+              "vi": "Vậy thì có khi mấy con gà cũng không dễ thương với anh đâu."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Let's stay here. [[If we stay]] here, [[I'll buy]] the eggs at the shop. At ten o'clock.",
+            "tr": {
+              "my": "ဒီမှာပဲ နေကြရအောင်။ ဒီမှာ နေရင် ကြက်ဥကို ဆိုင်မှာ ဝယ်မယ်။ ဆယ်နာရီမှာ။",
+              "es": "Mejor nos quedamos aquí. Si nos quedamos aquí, compro los huevos en la tienda. A las diez.",
+              "hi": "यहीं रहते हैं। यहाँ रहेंगे तो अंडे मैं दुकान से ख़रीदूँगा। दस बजे।",
+              "vi": "Thôi mình ở lại đây. Ở đây thì anh ra tiệm mua trứng. Lúc mười giờ."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − If we miss it, we'll take the next one. If you bring flowers, she'll think about it. ဒီအရာတွေက ဒီနေ့ တကယ် ဖြစ်နိုင်သလား။ if နောက်မှာ ဘယ် tense လာသလဲ။",
+          "en": "Scene 1: If we miss it, we'll take the next one. If you bring flowers, she'll think about it. Can these things really happen today? And which tense comes after if?",
+          "es": "Escena 1: If we miss it, we'll take the next one. If you bring flowers, she'll think about it. ¿Estas cosas pueden pasar de verdad hoy? ¿Y qué tiempo va después de if?",
+          "hi": "दृश्य 1: If we miss it, we'll take the next one. If you bring flowers, she'll think about it. क्या ये बातें आज सचमुच हो सकती हैं? और if के बाद कौन-सा tense आता है?",
+          "vi": "Cảnh 1: If we miss it, we'll take the next one. If you bring flowers, she'll think about it. Những chuyện này hôm nay có thể xảy ra thật không? Và sau if là thì nào?"
+        },
+        "a": {
+          "my": "ဖြစ်နိုင်ပါတယ်၊ ရထား တကယ် လွတ်ချင် လွတ်သွားနိုင်တယ်။ တကယ် ဖြစ်နိုင်တဲ့အရာအတွက် − [[if]] + present၊ ကျန်တဲ့အပိုင်းမှာ [[will]]။ [[If we miss]] it, [[we'll take]] the next one. အနာဂတ်အကြောင်း ပြောနေပေမဲ့ if နောက်မှာ will မထည့်ရ။",
+          "en": "Yes: they may well miss the train. For something that may really happen: [[if]] + present, and [[will]] in the other part. [[If we miss]] it, [[we'll take]] the next one. It is about the future, but there is no will after if.",
+          "es": "Sí: es muy posible que pierdan el tren. Para algo que de verdad puede pasar: [[if]] + presente, y [[will]] en la otra parte. [[If we miss]] it, [[we'll take]] the next one. Se habla del futuro, pero después de if no va will.",
+          "hi": "हाँ: ट्रेन सचमुच छूट सकती है। जो बात सचमुच हो सकती है, उसके लिए: [[if]] + present, और दूसरे हिस्से में [[will]]। [[If we miss]] it, [[we'll take]] the next one. बात भविष्य की है, फिर भी if के बाद will नहीं आता।",
+          "vi": "Có: họ rất có thể trễ xe lửa thật. Với chuyện có thể xảy ra thật: [[if]] + hiện tại, vế còn lại dùng [[will]]. [[If we miss]] it, [[we'll take]] the next one. Nói về tương lai, nhưng sau if không có will."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − If we got a dog, who would walk it? အမ်မာနဲ့ လူးကပ်စ်မှာ ခွေးရှိသလား။ မနက်ဖြန် ခွေးဝယ်ကြမှာလား။ ဒီနေရာက got က အတိတ်ကို ပြောတာလား။",
+          "en": "Scene 2: If we got a dog, who would walk it? Do Emma and Lucas have a dog? Are they going to buy one tomorrow? And is got about the past here?",
+          "es": "Escena 2: If we got a dog, who would walk it? ¿Emma y Lucas tienen perro? ¿Van a comprar uno mañana? ¿Y got habla aquí del pasado?",
+          "hi": "दृश्य 2: If we got a dog, who would walk it? क्या एमा और लुकास के पास कुत्ता है? क्या वे कल एक ख़रीदने वाले हैं? और क्या यहाँ got बीते समय की बात करता है?",
+          "vi": "Cảnh 2: If we got a dog, who would walk it? Emma và Lucas có nuôi chó không? Ngày mai họ có định mua một con không? Và got ở đây có nói về quá khứ không?"
+        },
+        "a": {
+          "my": "မရှိဘူး၊ မဝယ်ဘူး၊ အတိတ်လည်း မဟုတ်ဘူး။ သူတို့က စိတ်ကူးကြည့်နေရုံပါ။ စိတ်ကူးသက်သက်အတွက် − [[if]] + past၊ ကျန်တဲ့အပိုင်းမှာ [[would]] + ကြိယာ။ [[If it rained]], [[you'd take]] it out. ဒီနေရာက past ပုံစံဟာ အတိတ်အချိန်ကို ပြတာ မဟုတ်ဘူး၊ တကယ် မဟုတ်တဲ့ စိတ်ကူးဆိုတာကို ပြတာ။",
+          "en": "No, no and no. They are only imagining. For something we only imagine: [[if]] + past, and [[would]] + verb in the other part. [[If it rained]], [[you'd take]] it out. The past form is not past time here: it shows that the idea is not real.",
+          "es": "No, no y no. Solo se lo están imaginando. Para algo que solo imaginamos: [[if]] + pasado, y [[would]] + verbo en la otra parte. [[If it rained]], [[you'd take]] it out. Aquí la forma del pasado no habla del pasado: muestra que la idea no es real. Es como «si lloviera, lo sacarías tú».",
+          "hi": "नहीं, नहीं और नहीं। वे बस कल्पना कर रहे हैं। जो बात हम सिर्फ़ सोचते हैं, उसके लिए: [[if]] + past, और दूसरे हिस्से में [[would]] + क्रिया। [[If it rained]], [[you'd take]] it out. यहाँ past रूप बीता समय नहीं बताता: वह दिखाता है कि बात असली नहीं है। हिंदी में भी ऐसा ही है: \"अगर बारिश होती, तो तुम ले जाते।\"",
+          "vi": "Không, không và không. Họ chỉ đang tưởng tượng thôi. Với chuyện chỉ tưởng tượng: [[if]] + quá khứ, vế còn lại dùng [[would]] + động từ. [[If it rained]], [[you'd take]] it out. Dạng quá khứ ở đây không chỉ thời gian quá khứ: nó cho biết chuyện này không có thật."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − အစမှာ လူးကပ်စ်က If we order a pizza, it'll be here in twenty minutes လို့ ပြောတယ်။ ခဏနေတော့ If we ordered a pizza, we wouldn't have to wash up လို့ ပြောတယ်။ ကြားထဲမှာ ဘာဖြစ်သွားလို့လဲ။",
+          "en": "Scene 3: First Lucas says If we order a pizza, it'll be here in twenty minutes. A minute later he says If we ordered a pizza, we wouldn't have to wash up. What happened in between?",
+          "es": "Escena 3: Primero Lucas dice If we order a pizza, it'll be here in twenty minutes. Un minuto después dice If we ordered a pizza, we wouldn't have to wash up. ¿Qué pasó entre una frase y la otra?",
+          "hi": "दृश्य 3: पहले लुकास कहता है If we order a pizza, it'll be here in twenty minutes. एक मिनट बाद वह कहता है If we ordered a pizza, we wouldn't have to wash up. बीच में क्या हुआ?",
+          "vi": "Cảnh 3: Lúc đầu Lucas nói If we order a pizza, it'll be here in twenty minutes. Một phút sau anh ấy nói If we ordered a pizza, we wouldn't have to wash up. Giữa hai câu đó đã xảy ra chuyện gì?"
+        },
+        "a": {
+          "my": "အမ်မာက ဆုံးဖြတ်လိုက်ပြီ − ကိုယ်တိုင် ချက်စားမယ်။ မဆုံးဖြတ်ခင်တုန်းက ပီဇာက တကယ် ဖြစ်နိုင်သေးတယ် − [[if we order]] …, [[it'll be]] …။ ဆုံးဖြတ်ပြီးတော့ ပီဇာ မှာဖြစ်တော့မှာ မဟုတ်ဘူး − [[if we ordered]] …, we [[wouldn't have]] to …။ ကြိယာလည်း အတူတူ၊ ညလည်း အတူတူပဲ။ ပြောသူအတွက် အဲဒီအရာ ဘယ်လောက် ဖြစ်နိုင်သလဲဆိုတာကို သဒ္ဒါက ပြတယ်။ (wash up က ဗြိတိသျှအင်္ဂလိပ်၊ အမေရိကန်မှာ do the dishes။)",
+          "en": "Emma decided: they are cooking. Before the decision the pizza was a real possibility: [[if we order]] …, [[it'll be]] …. After it, the pizza is not going to happen: [[if we ordered]] …, we [[wouldn't have]] to …. Same verb, same evening: the grammar shows how real the idea is for the speaker. (Wash up is British; Americans say do the dishes.)",
+          "es": "Emma decidió: van a cocinar. Antes de la decisión, la pizza era una posibilidad real: [[if we order]] …, [[it'll be]] …. Después, la pizza ya no va a pasar: [[if we ordered]] …, we [[wouldn't have]] to …. El mismo verbo, la misma noche: la gramática muestra qué tan real es la idea para quien habla. (Wash up es británico; en inglés americano se dice do the dishes.)",
+          "hi": "एमा ने फ़ैसला कर लिया: खाना घर पर बनेगा। फ़ैसले से पहले पिज़्ज़ा सचमुच आ सकता था: [[if we order]] …, [[it'll be]] …। फ़ैसले के बाद पिज़्ज़ा नहीं आने वाला: [[if we ordered]] …, we [[wouldn't have]] to …। क्रिया वही, शाम वही: व्याकरण बताता है कि बोलने वाले के लिए बात कितनी असली है। (wash up ब्रिटिश है; अमेरिकी अंग्रेज़ी में do the dishes कहते हैं।)",
+          "vi": "Emma đã quyết định: tối nay nấu ăn. Trước khi quyết định, pizza là chuyện có thể xảy ra thật: [[if we order]] …, [[it'll be]] …. Sau đó thì sẽ không có pizza nữa: [[if we ordered]] …, we [[wouldn't have]] to …. Cùng một động từ, cùng một buổi tối: ngữ pháp cho thấy người nói coi chuyện đó thật tới mức nào. (Wash up là tiếng Anh Anh; người Mỹ nói do the dishes.)"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − we could have a garden, you might have to get up at five. would နေရာမှာ ဘယ်စကားလုံး နှစ်လုံး ဝင်လာသလဲ။ လူးကပ်စ်က ဘာလို့ If we stay here, I'll buy the eggs လို့ အဆုံးသတ်တာလဲ။",
+          "en": "Scene 4: we could have a garden, you might have to get up at five. Which two words take the place of would? And why does Lucas finish with If we stay here, I'll buy the eggs?",
+          "es": "Escena 4: we could have a garden, you might have to get up at five. ¿Qué dos palabras ocupan el lugar de would? ¿Y por qué Lucas termina con If we stay here, I'll buy the eggs?",
+          "hi": "दृश्य 4: we could have a garden, you might have to get up at five. would की जगह कौन-से दो शब्द आए हैं? और लुकास आख़िर में If we stay here, I'll buy the eggs क्यों कहता है?",
+          "vi": "Cảnh 4: we could have a garden, you might have to get up at five. Hai từ nào thay cho would? Và vì sao Lucas kết thúc bằng If we stay here, I'll buy the eggs?"
+        },
+        "a": {
+          "my": "[[could]] (= လုပ်နိုင်လိမ့်မယ်) နဲ့ [[might]] (= ဖြစ်ချင် ဖြစ်လိမ့်မယ်)။ မြို့ထဲမှာ ဆက်နေတာကတော့ လူးကပ်စ်အတွက် စိတ်ကူးယဉ်တာ မဟုတ်ဘူး၊ သူ့အစီအစဉ်ပဲ။ တကယ် ဖြစ်နိုင်တဲ့အရာမို့ [[if we stay]] …, [[I'll buy]] …။",
+          "en": "[[could]] (= would be able to) and [[might]] (= would perhaps). And staying in town is not a dream for Lucas, it is his plan: a real possibility, so [[if we stay]] …, [[I'll buy]] ….",
+          "es": "[[could]] (= would be able to, «podríamos») y [[might]] (= would perhaps, «a lo mejor»). Y quedarse en la ciudad no es un sueño para Lucas, es su plan: una posibilidad real, así que [[if we stay]] …, [[I'll buy]] ….",
+          "hi": "[[could]] (= would be able to, कर पाते) और [[might]] (= would perhaps, शायद)। और शहर में रहना लुकास के लिए सपना नहीं, उसकी योजना है: यह सचमुच हो सकता है, इसलिए [[if we stay]] …, [[I'll buy]] …।",
+          "vi": "[[could]] (= would be able to, có thể làm được) và [[might]] (= would perhaps, có lẽ sẽ). Còn ở lại thành phố thì với Lucas không phải là mơ, đó là dự định của anh ấy: chuyện có thể xảy ra thật, nên [[if we stay]] …, [[I'll buy]] …."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "တကယ် ဖြစ်နိုင်တဲ့အရာ − [[if]] + present၊ [[will]] + ကြိယာ။ [[If we miss]] the train, we[['ll take]] the next one. အနာဂတ်အကြောင်း ဖြစ်ပေမဲ့ if နောက်မှာ will မထည့်ရ (အခန်း G22)။",
+          "စိတ်ကူးသက်သက်၊ ဖြစ်လာမှာ မဟုတ်တဲ့အရာ (သို့) ဖြစ်မယ်လို့ မထင်တဲ့အရာ − [[if]] + past၊ [[would]] + ကြိယာ။ [[If we got]] a dog, I[['d walk]] it every morning (ခွေး မမွေးဖြစ်ပါဘူး)။",
+          "ဒီနေရာက past ပုံစံဟာ အတိတ်အချိန် မဟုတ်ဘူး။ If it [[snowed]] in Yangon tomorrow, … က မနက်ဖြန်အကြောင်း ပြောတာ။ past ပုံစံက \"ဒါ တကယ် မဟုတ်ဘူး\" ဆိုတာကိုပဲ ပြတယ်။ မြန်မာလို \"တကယ်လို့ … မယ်ဆိုရင်\" လို့ ပြောသလိုပေါ့။",
+          "ကြိယာတစ်ခုတည်း၊ အမြင် နှစ်မျိုး။ If I [[find]] your keys, I'll call you (သော့ ပျောက်နေတယ်၊ ကျွန်တော် တွေ့ချင် တွေ့မယ်)။ If I [[found]] a frog in my shoe, I'd scream (တွေ့မယ်လို့ မထင်ဘူး)။",
+          "if အပိုင်းထဲမှာ would မထည့်ရ။ If I [[saw]] a ghost, I'd run. If I would see a ghost လို့ မပြောရ။",
+          "ကျန်တဲ့အပိုင်းမှာ − [[would]] ([['d]]) (သို့) [[wouldn't]] + ကြိယာ၊ to မပါ။ I[['d be]] very happy if you came. If I drank coffee now, I [[wouldn't sleep]]. မေးခွန်း − What [[would]] you [[do]] if you lost your phone?",
+          "if အပိုင်းကို အငြင်းလုပ်ရင် − [[didn't]] + ကြိယာ။ It would be strange if she [[didn't phone]] (သူ ဖုန်းဆက်မယ်လို့ ထင်တယ်)။",
+          "if အပိုင်းကို အရှေ့မှာ ထားလည်း ရ၊ အနောက်မှာ ထားလည်း ရတယ်။ အရှေ့မှာ ထားရင် ကော်မာ ထည့်ပါ − If it rained, we'd stay in. = We'd stay in if it rained.",
+          "would နေရာမှာ [[could]] နဲ့ [[might]] သုံးလို့ ရတယ်။ could = လုပ်နိုင်လိမ့်မယ် − If we moved to the country, we [[could]] have a garden. might = ဖြစ်ချင် ဖြစ်လိမ့်မယ် − If you asked her nicely, she [[might]] say yes.",
+          "သဒ္ဒါစာအုပ်တွေထဲက နာမည်များ − if + present, will ကို first conditional၊ if + past, would ကို second conditional လို့ ခေါ်တယ်။"
+        ],
+        "en": [
+          "Something that may really happen: [[if]] + present, [[will]] + verb. [[If we miss]] the train, we[['ll take]] the next one. It is about the future, but there is no will after if (chapter G22).",
+          "Something we only imagine, because it is not going to happen or it is very unlikely: [[if]] + past, [[would]] + verb. [[If we got]] a dog, I[['d walk]] it every morning (we are not getting a dog).",
+          "The past form is not past time here. If it [[snowed]] in Yangon tomorrow, … is about tomorrow. The past form only says: this is not real.",
+          "The same verb, two ways of seeing it. If I [[find]] your keys, I'll call you (you have lost them, and I may find them). If I [[found]] a frog in my shoe, I'd scream (I don't expect to).",
+          "After if, no would. If I [[saw]] a ghost, I'd run. Not: If I would see a ghost.",
+          "In the other part: [[would]] ([['d]]) or [[wouldn't]] + verb, with no to. I[['d be]] very happy if you came. If I drank coffee now, I [[wouldn't sleep]]. Question: What [[would]] you [[do]] if you lost your phone?",
+          "Negative in the if-part: [[didn't]] + verb. It would be strange if she [[didn't phone]] (I think she will phone).",
+          "The if-part can come first or second. If it comes first, write a comma: If it rained, we'd stay in. = We'd stay in if it rained.",
+          "[[could]] and [[might]] can take the place of would. could = would be able to: If we moved to the country, we [[could]] have a garden. might = would perhaps: If you asked her nicely, she [[might]] say yes.",
+          "The names in grammar books: if + present, will is the first conditional; if + past, would is the second conditional."
+        ],
+        "es": [
+          "Algo que de verdad puede pasar: [[if]] + presente, [[will]] + verbo. [[If we miss]] the train, we[['ll take]] the next one. Se habla del futuro, pero después de if no va will (capítulo G22).",
+          "Algo que solo imaginamos, porque no va a pasar o no esperamos que pase: [[if]] + pasado, [[would]] + verbo. [[If we got]] a dog, I[['d walk]] it every morning (no vamos a tener perro). Es como «si tuviéramos un perro, lo sacaría»: donde el español usa el subjuntivo, el inglés usa el pasado simple.",
+          "Aquí la forma del pasado no habla del pasado. If it [[snowed]] in Yangon tomorrow, … habla de mañana. El pasado solo dice: esto no es real.",
+          "El mismo verbo, dos maneras de verlo. If I [[find]] your keys, I'll call you (las perdiste y puede que yo las encuentre). If I [[found]] a frog in my shoe, I'd scream (no espero encontrarla).",
+          "Sin would en la parte de if. If I [[saw]] a ghost, I'd run. No: If I would see a ghost.",
+          "En la otra parte: [[would]] ([['d]]) o [[wouldn't]] + verbo, sin to. I[['d be]] very happy if you came. If I drank coffee now, I [[wouldn't sleep]]. Pregunta: What [[would]] you [[do]] if you lost your phone?",
+          "Negación en la parte de if: [[didn't]] + verbo. It would be strange if she [[didn't phone]] (creo que sí va a llamar).",
+          "La parte de if puede ir primero o después. Si va primero, lleva coma: If it rained, we'd stay in. = We'd stay in if it rained.",
+          "[[could]] y [[might]] pueden ocupar el lugar de would. could = would be able to («podríamos»): If we moved to the country, we [[could]] have a garden. might = would perhaps («a lo mejor»): If you asked her nicely, she [[might]] say yes.",
+          "Los nombres en los libros de gramática: if + presente, will es el first conditional (primer condicional); if + pasado, would es el second conditional (segundo condicional)."
+        ],
+        "hi": [
+          "जो बात सचमुच हो सकती है: [[if]] + present, [[will]] + क्रिया। [[If we miss]] the train, we[['ll take]] the next one. बात भविष्य की है, फिर भी if के बाद will नहीं आता (अध्याय G22)।",
+          "जो बात हम सिर्फ़ सोचते हैं, क्योंकि वह होगी नहीं या हमें उसकी उम्मीद नहीं: [[if]] + past, [[would]] + क्रिया। [[If we got]] a dog, I[['d walk]] it every morning (हम कुत्ता नहीं पाल रहे)। हिंदी में: \"अगर हम कुत्ता पालते, तो मैं उसे घुमाती।\"",
+          "यहाँ past रूप बीता समय नहीं है। If it [[snowed]] in Yangon tomorrow, … कल की बात है। past रूप बस यह बताता है: यह असली नहीं है।",
+          "क्रिया वही, देखने के दो तरीक़े। If I [[find]] your keys, I'll call you (चाबियाँ खो गई हैं, और मुझे मिल सकती हैं)। If I [[found]] a frog in my shoe, I'd scream (मुझे ऐसी उम्मीद नहीं)।",
+          "if वाले हिस्से में would नहीं। If I [[saw]] a ghost, I'd run. यह नहीं: If I would see a ghost.",
+          "दूसरे हिस्से में: [[would]] ([['d]]) या [[wouldn't]] + क्रिया, बिना to के। I[['d be]] very happy if you came. If I drank coffee now, I [[wouldn't sleep]]. सवाल: What [[would]] you [[do]] if you lost your phone?",
+          "if वाले हिस्से में नकारात्मक: [[didn't]] + क्रिया। It would be strange if she [[didn't phone]] (मुझे लगता है वह फ़ोन करेगी)।",
+          "if वाला हिस्सा पहले भी आ सकता है, बाद में भी। पहले आए तो कॉमा लगाएँ: If it rained, we'd stay in. = We'd stay in if it rained.",
+          "would की जगह [[could]] और [[might]] आ सकते हैं। could = would be able to (कर पाते): If we moved to the country, we [[could]] have a garden. might = would perhaps (शायद): If you asked her nicely, she [[might]] say yes.",
+          "व्याकरण की किताबों में नाम: if + present, will को first conditional कहते हैं; if + past, would को second conditional।"
+        ],
+        "vi": [
+          "Chuyện có thể xảy ra thật: [[if]] + hiện tại, [[will]] + động từ. [[If we miss]] the train, we[['ll take]] the next one. Nói về tương lai, nhưng sau if không có will (chương G22).",
+          "Chuyện chỉ tưởng tượng, vì nó sẽ không xảy ra hoặc mình không nghĩ nó sẽ xảy ra: [[if]] + quá khứ, [[would]] + động từ. [[If we got]] a dog, I[['d walk]] it every morning (mình không định nuôi chó).",
+          "Dạng quá khứ ở đây không chỉ thời gian quá khứ. If it [[snowed]] in Yangon tomorrow, … là nói về ngày mai. Dạng quá khứ chỉ cho biết: chuyện này không có thật.",
+          "Cùng một động từ, hai cách nhìn. If I [[find]] your keys, I'll call you (bạn làm mất chìa khóa, và tôi có thể tìm thấy). If I [[found]] a frog in my shoe, I'd scream (tôi không nghĩ sẽ gặp chuyện đó).",
+          "Không dùng would trong vế if. If I [[saw]] a ghost, I'd run. Không nói: If I would see a ghost.",
+          "Ở vế còn lại: [[would]] ([['d]]) hoặc [[wouldn't]] + động từ, không có to. I[['d be]] very happy if you came. If I drank coffee now, I [[wouldn't sleep]]. Câu hỏi: What [[would]] you [[do]] if you lost your phone?",
+          "Phủ định trong vế if: [[didn't]] + động từ. It would be strange if she [[didn't phone]] (tôi nghĩ cô ấy sẽ gọi).",
+          "Vế if có thể đứng trước hoặc đứng sau. Đứng trước thì có dấu phẩy: If it rained, we'd stay in. = We'd stay in if it rained.",
+          "[[could]] và [[might]] có thể thay cho would. could = would be able to (có thể làm được): If we moved to the country, we [[could]] have a garden. might = would perhaps (có lẽ sẽ): If you asked her nicely, she [[might]] say yes.",
+          "Tên gọi trong sách ngữ pháp: if + hiện tại, will là câu điều kiện loại 1 (first conditional); if + quá khứ, would là câu điều kiện loại 2 (second conditional)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "it may happen: if + present, will",
+          "rows": [
+            ["positive", "[[If it rains]], I[['ll take]] the bus."],
+            ["negative", "[[If you don't hurry]], you[['ll be]] late."],
+            ["question", "What [[will]] you do [[if it rains]]?"]
+          ]
+        },
+        {
+          "title": "we only imagine it: if + past, would",
+          "rows": [
+            ["positive", "[[If it snowed]] in Yangon, I[['d make]] a snowman."],
+            [
+              "negative",
+              "[[If I didn't sleep]] tonight, I [[wouldn't get up]] tomorrow."
+            ],
+            ["question", "What [[would]] you do [[if it snowed]]?"]
+          ]
+        },
+        {
+          "title": "the same verb, two meanings",
+          "rows": [
+            ["it may happen", "If I [[see]] Thida, I[['ll]] tell her."],
+            ["only imagined", "If I [[saw]] a ghost, I[['d]] run."]
+          ]
+        },
+        {
+          "title": "could and might",
+          "rows": [
+            [
+              "could = would be able to",
+              "If I got up earlier, I [[could]] walk to school."
+            ],
+            ["might = would perhaps", "If you asked her, she [[might]] help."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "If I would see a ghost, I'd run.",
+        "right": "If I [[saw]] a ghost, I'd run.",
+        "note": {
+          "my": "if အပိုင်းထဲမှာ would မထည့်ရ၊ if + past။",
+          "en": "After if, no would: if + past.",
+          "es": "Sin would en la parte de if: if + pasado.",
+          "hi": "if वाले हिस्से में would नहीं: if + past.",
+          "vi": "Vế if không có would: if + quá khứ."
+        }
+      },
+      {
+        "wrong": "If it will rain tomorrow, we'll play inside.",
+        "right": "If it [[rains]] tomorrow, we'll play inside.",
+        "note": {
+          "my": "if နောက်မှာ will မထည့်ရ၊ present သုံးပါ။",
+          "en": "No will after if: use the present.",
+          "es": "Sin will después de if: va el presente.",
+          "hi": "if के बाद will नहीं: present लगाएँ।",
+          "vi": "Sau if không có will: dùng hiện tại."
+        }
+      },
+      {
+        "wrong": "If we got a dog, I will walk it.",
+        "right": "If we got a dog, I [[would]] walk it.",
+        "note": {
+          "my": "if + past နဲ့ တွဲရင် will မဟုတ်၊ would။",
+          "en": "if + past goes with would, not will.",
+          "es": "if + pasado va con would, no con will.",
+          "hi": "if + past के साथ would आता है, will नहीं।",
+          "vi": "if + quá khứ đi với would, không đi với will."
+        }
+      },
+      {
+        "wrong": "If it snows in Yangon tomorrow, I'll make a snowman.",
+        "right": "If it [[snowed]] in Yangon tomorrow, I[['d]] make a snowman.",
+        "note": {
+          "my": "ရန်ကုန်မှာ နှင်း မကျနိုင်ဘူး၊ စိတ်ကူးသက်သက်မို့ if + past, would။",
+          "en": "It never snows in Yangon. We only imagine it: if + past, would.",
+          "es": "En Yangon nunca nieva. Solo lo imaginamos: if + pasado, would.",
+          "hi": "यांगून में बर्फ़ कभी नहीं गिरती। यह सिर्फ़ कल्पना है: if + past, would.",
+          "vi": "Ở Yangon không bao giờ có tuyết. Chỉ là tưởng tượng: if + quá khứ, would."
+        }
+      },
+      {
+        "wrong": "If you asked me, I would to help you.",
+        "right": "If you asked me, I [[would help]] you.",
+        "note": {
+          "my": "would နောက်က ကြိယာမှာ to မပါ။",
+          "en": "No to after would.",
+          "es": "Sin to después de would.",
+          "hi": "would के बाद to नहीं।",
+          "vi": "Sau would không có to."
+        }
+      },
+      {
+        "wrong": "If she didn't came, I'd be sad.",
+        "right": "If she [[didn't come]], I'd be sad.",
+        "note": {
+          "my": "didn't နောက်မှာ ကြိယာ မူရင်းပုံစံ − didn't come။",
+          "en": "After didn't, the base verb: didn't come.",
+          "es": "Después de didn't, el verbo en su forma base: didn't come.",
+          "hi": "didn't के बाद क्रिया का मूल रूप: didn't come.",
+          "vi": "Sau didn't là động từ nguyên mẫu: didn't come."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "ဖြစ်နိုင်တာလား (will)၊ စိတ်ကူးသက်သက်လား (would)။",
+          "en": "It may happen (will) or only imagined (would)?",
+          "es": "¿Puede pasar (will) o solo lo imaginamos (would)?",
+          "hi": "सचमुच हो सकता है (will) या सिर्फ़ कल्पना (would)?",
+          "vi": "Có thể xảy ra (will) hay chỉ tưởng tượng (would)?"
+        },
+        "labels": ["will", "would"],
+        "items": [
+          {
+            "s": "If you don't eat breakfast, you ___ be hungry at school.",
+            "answer": 0
+          },
+          {
+            "s": "If I found a snake in my bag, I ___ scream.",
+            "answer": 1
+          },
+          {
+            "s": "If it rains this afternoon, we ___ play inside.",
+            "answer": 0
+          },
+          {
+            "s": "If I met a film star in the street, I ___ ask for a photo.",
+            "answer": 1
+          },
+          {
+            "s": "If you gave me a million kyats, I ___ buy a motorbike.",
+            "answer": 1
+          },
+          {
+            "s": "If she studies hard, she ___ pass the exam.",
+            "answer": 0
+          },
+          {
+            "s": "If we walked from Yangon to Mandalay, it ___ take weeks.",
+            "answer": 1
+          },
+          {
+            "s": "If I see Thida at school tomorrow, I ___ give her your book.",
+            "answer": 0
+          },
+          {
+            "s": "If animals talked, my cat ___ complain all day.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "If I ___ your pen, I'll bring it to you.",
+            "options": ["find", "found"],
+            "answer": 0
+          },
+          {
+            "s": "If I ___ a bag of gold, I'd give half to my mother.",
+            "options": ["find", "found"],
+            "answer": 1
+          },
+          {
+            "s": "If we ___ the early bus, we'll arrive at nine.",
+            "options": ["catch", "caught"],
+            "answer": 0
+          },
+          {
+            "s": "I'm not going to sell my bike. If I ___ it, I'd have to walk to work.",
+            "options": ["sell", "sold"],
+            "answer": 1
+          },
+          {
+            "s": "If somebody ___ me a free ticket to the moon, I wouldn't go.",
+            "options": ["gave", "would give"],
+            "answer": 0
+          },
+          {
+            "s": "What would you do if a monkey ___ your lunch?",
+            "options": ["would take", "took"],
+            "answer": 1
+          },
+          {
+            "s": "It's still raining. If it stopped, we ___ play football.",
+            "options": ["can", "could"],
+            "answer": 1
+          },
+          {
+            "s": "She'll be angry if you ___ late again.",
+            "options": ["are", "were"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "If we got a dog, who ___ walk it?",
+            "answers": ["would"]
+          },
+          {
+            "s": "Hurry up! If you don't run, you ___ miss the bus.",
+            "answers": ["will", "'ll"]
+          },
+          {
+            "s": "I'd be very happy if you ___ to my party. (come)",
+            "answers": ["came"]
+          },
+          {
+            "s": "If he ___ now, he'll be at school on time. (leave)",
+            "answers": ["leaves"]
+          },
+          {
+            "s": "If it ___ in Yangon, everybody would take photos. (snow)",
+            "answers": ["snowed"]
+          },
+          {
+            "s": "We aren't moving. But if we ___, I'd miss my friends. (move)",
+            "answers": ["moved"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "If I would see a ghost, I'd run.",
+            "answers": [
+              "If I saw a ghost, I'd run.",
+              "If I saw a ghost, I would run."
+            ]
+          },
+          {
+            "s": "If it will rain, we'll play inside.",
+            "answers": [
+              "If it rains, we'll play inside.",
+              "If it rains, we will play inside."
+            ]
+          },
+          {
+            "s": "If we got a dog, I will walk it.",
+            "answers": [
+              "If we got a dog, I would walk it.",
+              "If we got a dog, I'd walk it."
+            ]
+          },
+          {
+            "s": "If you asked me, I would to help you.",
+            "answers": [
+              "If you asked me, I would help you.",
+              "If you asked me, I'd help you."
+            ]
+          },
+          {
+            "s": "If she didn't came, I'd be sad.",
+            "answers": [
+              "If she didn't come, I'd be sad.",
+              "If she didn't come, I would be sad.",
+              "If she did not come, I'd be sad.",
+              "If she did not come, I would be sad."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I'll go",
+            "options": ["I'll go", "I'd go"],
+            "answer": 0
+          },
+          {
+            "say": "we'd take it",
+            "options": ["we'll take it", "we'd take it"],
+            "answer": 1
+          },
+          {
+            "say": "if we ordered",
+            "options": ["if we order", "if we ordered"],
+            "answer": 1
+          },
+          {
+            "say": "she'll be late",
+            "options": ["she'll be late", "she'd be late"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[If we miss]] it, [[we'll take]] the next one.",
+      "[[If it rained]], [[you'd take]] it out.",
+      "[[If you ordered]] one, [[I'd eat]] half of it.",
+      "[[If we moved]] to the country, [[we could have]] a garden."
+    ],
+    "quiz": [
+      {
+        "s": "If you ___ now, you'll catch the bus.",
+        "options": ["leave", "left", "will leave"],
+        "answer": 0
+      },
+      {
+        "s": "We're not getting a cat. If we ___ a cat, it would eat your fish.",
+        "options": ["get", "got", "would get"],
+        "answer": 1
+      },
+      {
+        "s": "If I saw a snake in the kitchen, I ___ out of the house.",
+        "options": ["run", "will run", "would run"],
+        "answer": 2
+      },
+      {
+        "s": "If it ___ tomorrow, we'll cancel the picnic.",
+        "options": ["rains", "will rain", "would rain"],
+        "answer": 0
+      },
+      {
+        "s": "What ___ you do if you saw a tiger in your street?",
+        "options": ["will", "would", "did"],
+        "answer": 1
+      },
+      {
+        "s": "If you ___ her nicely, she might lend you her bike.",
+        "options": ["would ask", "will ask", "asked"],
+        "answer": 2
+      },
+      {
+        "s": "I can't swim. If I fell into the river, I ___ get out.",
+        "options": ["couldn't", "can't", "won't"],
+        "answer": 0
+      },
+      {
+        "s": "Emma always comes. It would be strange if she ___.",
+        "options": ["doesn't come", "didn't come", "wouldn't come"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Emma, wake up! If we don't leave now, we'll miss the train.",
+    "If we miss it, we'll take the next one.",
+    "If we take the next one, we'll be late for lunch with your mother.",
+    "If we're late, she'll forgive me.",
+    "And me?",
+    "If you bring flowers, she'll think about it.",
+    "If we got a dog, who would walk it?",
+    "I would. I'd take it out every morning.",
+    "And if it rained?",
+    "If it rained, you'd take it out.",
+    "I see. And if I said no?",
+    "If you said no, the dog would be very disappointed in you.",
+    "We don't have a dog and it's already disappointed in me.",
+    "Shall we cook tonight or order a pizza?",
+    "If we order a pizza, it'll be here in twenty minutes.",
+    "If we cook, it'll be cheaper. Let's cook.",
+    "All right. But if we ordered a pizza, we wouldn't have to wash up.",
+    "We're cooking, Lucas.",
+    "I know. But if I ordered one, would you be angry?",
+    "If you ordered one, I'd eat half of it.",
+    "Good. It'll be here in ten minutes.",
+    "If we moved to the country, we could have a garden.",
+    "We could keep chickens. We'd have fresh eggs every morning.",
+    "You might have to get up at five to feed them.",
+    "If I got up at five, I wouldn't be very nice to the chickens.",
+    "Then the chickens might not be very nice to you.",
+    "Let's stay here. If we stay here, I'll buy the eggs at the shop. At ten o'clock.",
+    "I'll go",
+    "we'd take it",
+    "if we ordered",
+    "she'll be late"
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
