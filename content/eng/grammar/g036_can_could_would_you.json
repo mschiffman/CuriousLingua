@@ -1,0 +1,931 @@
+{
+  "code": "G36",
+  "video": "https://youtube.com/shorts/UPmDVUWNi7s",
+  "title": "can you, could I, would you like",
+  "subtitle": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like …: asking, offering and inviting politely",
+  "seo_title": "Polite Requests in English: Can You, Could I, May I, Would You Like",
+  "tr": {
+    "es": {
+      "title": "Can you, Could I, Would you like: pedir, ofrecer e invitar con cortesía"
+    },
+    "hi": {
+      "title": "Can you, Could I, Would you like: विनम्र अनुरोध, अनुमति और पेशकश"
+    },
+    "vi": {
+      "title": "Can you, Could I, Would you like: nhờ, xin phép và mời lịch sự"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 36,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers.",
+  "intro": "Emma asks for a blanket, a closed window and a cup of tea, all without leaving the sofa. Lucas isn't hungry, until her chips arrive. He asks if Ben can come to dinner, a little late in the day. And he takes her out to a restaurant she knows very well. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g036_can_could_would_you/",
+  "aud_ext": "mp3?v=2612170548",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "can you",
+    "could you",
+    "can I have",
+    "may I",
+    "do you mind if",
+    "is it OK if",
+    "would you like",
+    "I'd like",
+    "requests",
+    "permission",
+    "offers",
+    "invitations",
+    "polite"
+  ],
+  "related": [
+    "eng/grammar/g023_can_could_able_to",
+    "eng/grammar/g018_will_decisions",
+    "eng/grammar/g035_would",
+    "eng/expressions/offer_accept",
+    "eng/expressions/invitations"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like … − ယဉ်ယဉ်ကျေးကျေး တောင်းဆိုခြင်း၊ ခွင့်တောင်းခြင်း၊ ကမ်းလှမ်းခြင်းနဲ့ ဖိတ်ခေါ်ခြင်း",
+      "en": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like …: asking, offering and inviting politely",
+      "es": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like …: pedir, pedir permiso, ofrecer e invitar con cortesía",
+      "hi": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like …: विनम्रता से कुछ माँगना, अनुमति लेना, पेशकश करना और न्योता देना",
+      "vi": "Can you …? Could I …? May I …? Do you mind if I …? Would you like …? I'd like …: nhờ, xin, xin phép, đề nghị giúp và mời một cách lịch sự"
+    },
+    "scenes": [
+      {
+        "title": "The Blanket",
+        "image_note": "Living room, evening. Emma stretched out on the sofa with a book, one hand held out without looking up; Lucas standing in the middle of the room with a glass of water in one hand and a folded blanket in the other, looking at the glass. Behind him, an open window with the curtain moving.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas, [[can you]] pass me the blanket?",
+            "tr": {
+              "my": "လူးကပ်စ်၊ စောင်လေး လှမ်းပေးပါလား။",
+              "es": "Lucas, ¿me pasas la cobija?",
+              "hi": "लुकास, ज़रा कंबल पकड़ा दोगे?",
+              "vi": "Lucas, lấy giùm em cái mền được không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Here you are.",
+            "tr": {
+              "my": "ရော့။",
+              "es": "Aquí tienes.",
+              "hi": "यह लो।",
+              "vi": "Nè em."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Thanks. [[Could you]] close the window too?",
+            "tr": {
+              "my": "ကျေးဇူး။ ပြတင်းပေါက်လည်း ပိတ်ပေးနိုင်မလား။",
+              "es": "Gracias. ¿Podrías cerrar la ventana también?",
+              "hi": "शुक्रिया। क्या खिड़की भी बंद कर दोगे?",
+              "vi": "Cảm ơn anh. Anh đóng giùm cửa sổ luôn được không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Done.",
+            "tr": {
+              "my": "ပိတ်ပြီးပြီ။",
+              "es": "Listo.",
+              "hi": "हो गया।",
+              "vi": "Xong rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And [[do you think you could]] make some tea?",
+            "tr": {
+              "my": "ပြီးတော့ လက်ဖက်ရည်လေး ဖျော်ပေးနိုင်မလားဟင်။",
+              "es": "¿Y crees que podrías preparar un té?",
+              "hi": "और क्या तुम थोड़ी चाय बना सकोगे?",
+              "vi": "Rồi anh pha giùm em chút trà được không ha?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I only got up for a glass of water.",
+            "tr": {
+              "my": "ကျွန်တော်က ရေတစ်ခွက် သောက်ဖို့ ထလာတာပါ။",
+              "es": "Yo solo me levanté por un vaso de agua.",
+              "hi": "मैं तो बस एक गिलास पानी लेने उठा था।",
+              "vi": "Anh đứng dậy chỉ để lấy ly nước thôi mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lovely. [[Can you]] bring me one too?",
+            "tr": {
+              "my": "ကောင်းတာပေါ့။ ကျွန်မအတွက်လည်း တစ်ခွက် ယူလာပေးပါလား။",
+              "es": "Qué bien. ¿Me traes uno a mí también?",
+              "hi": "बढ़िया। मेरे लिए भी एक ले आओगे?",
+              "vi": "Hay quá. Lấy giùm em một ly luôn nha?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Chips",
+        "image_note": "Sofa in front of the television, a paper tray of fish and chips on Emma's lap. Lucas beside her with no food of his own, leaning over with a chip in one hand and a piece of her fish in the other; Emma holding the nearly empty tray away from him and looking down into it.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Are you sure you don't want anything?",
+            "tr": {
+              "my": "ရှင် တကယ် ဘာမှ မစားချင်ဘူးလား။",
+              "es": "¿Seguro que no quieres nada?",
+              "hi": "पक्का तुम्हें कुछ नहीं चाहिए?",
+              "vi": "Anh chắc là không ăn gì hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I'm fine. I had a big lunch.",
+            "tr": {
+              "my": "ရပါတယ်။ နေ့လယ်စာ အများကြီး စားထားတယ်။",
+              "es": "Estoy bien. Almorcé mucho.",
+              "hi": "नहीं, ठीक हूँ। दोपहर में बहुत खा लिया था।",
+              "vi": "Thôi khỏi. Trưa anh ăn no lắm rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Can I have]] one chip?",
+            "tr": {
+              "my": "အာလူးကြော်တစ်ချောင်းလောက် ရမလား။",
+              "es": "¿Me das una papa?",
+              "hi": "क्या मुझे एक फ्राई मिल सकता है?",
+              "vi": "Cho anh xin một miếng khoai tây chiên được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "One.",
+            "tr": {
+              "my": "တစ်ချောင်းတည်းနော်။",
+              "es": "Una.",
+              "hi": "एक।",
+              "vi": "Một miếng thôi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Could I have]] a bit of your fish as well?",
+            "tr": {
+              "my": "ငါးလည်း နည်းနည်း ရနိုင်မလား။",
+              "es": "¿Me podrías dar también un poco de tu pescado?",
+              "hi": "क्या थोड़ी-सी तुम्हारी मछली भी मिल सकती है?",
+              "vi": "Cho anh xin thêm chút cá của em được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You had a big lunch.",
+            "tr": {
+              "my": "ရှင် နေ့လယ်စာ အများကြီး စားထားတယ်ဆို။",
+              "es": "Tú almorzaste mucho.",
+              "hi": "तुमने तो दोपहर में बहुत खा लिया था।",
+              "vi": "Trưa anh ăn no lắm rồi mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "That was lunch. [[Can I get]] some ketchup?",
+            "tr": {
+              "my": "အဲဒါက နေ့လယ်စာလေ။ ခရမ်းချဉ်သီးဆော့စ် နည်းနည်း ရမလား။",
+              "es": "Eso fue el almuerzo. ¿Me das un poco de cátsup?",
+              "hi": "वह तो दोपहर का खाना था। थोड़ा केचप मिलेगा?",
+              "vi": "Đó là bữa trưa. Cho anh xin chút tương cà nha?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[May I have]] my dinner back, please?",
+            "tr": {
+              "my": "ကျွန်မရဲ့ ညစာကို ပြန်ပေးပါဦးလား ရှင်။",
+              "es": "¿Sería tan amable de devolverme mi cena, por favor?",
+              "hi": "क्या मुझे अपना खाना वापस मिल सकता है, कृपया?",
+              "vi": "Xin phép cho em lấy lại bữa tối của em được không ạ?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Guests",
+        "image_note": "Kitchen. Emma at the cooker stirring a small pan clearly meant for two; Lucas in the doorway with his phone in his hand, smiling a little too much. Through the window behind them, a car pulling up outside with two men in it, one of them waving.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[Can I]] ask you something?",
+            "tr": {
+              "my": "တစ်ခုလောက် မေးလို့ ရမလား။",
+              "es": "¿Te puedo preguntar algo?",
+              "hi": "एक बात पूछूँ?",
+              "vi": "Anh hỏi em cái này được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Of course.",
+            "tr": {
+              "my": "ရတာပေါ့။",
+              "es": "Claro.",
+              "hi": "हाँ, पूछो।",
+              "vi": "Được chứ."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Is it all right if I]] invite Ben for dinner tonight?",
+            "tr": {
+              "my": "ဒီည ဘန်ကို ညစာစားဖို့ ဖိတ်ရင် ရမလား။",
+              "es": "¿Está bien si invito a Ben a cenar hoy?",
+              "hi": "आज रात बेन को खाने पर बुला लूँ तो चलेगा?",
+              "vi": "Tối nay anh mời Ben qua ăn cơm được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tonight? Well, all right.",
+            "tr": {
+              "my": "ဒီည? အင်း… ရပါတယ်။",
+              "es": "¿Hoy? Bueno, está bien.",
+              "hi": "आज रात? चलो, ठीक है।",
+              "vi": "Tối nay hả? Thôi, cũng được."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "And [[do you mind if I]] invite his brother too?",
+            "tr": {
+              "my": "သူ့အစ်ကိုကိုပါ ဖိတ်ရင် စိတ်မရှိဘူးနော်။",
+              "es": "¿Y te molesta si invito también a su hermano?",
+              "hi": "और अगर उसके भाई को भी बुला लूँ तो तुम्हें बुरा तो नहीं लगेगा?",
+              "vi": "Rồi anh mời luôn anh của Ben thì em có phiền không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No, I don't mind. What time are they coming?",
+            "tr": {
+              "my": "စိတ်မရှိပါဘူး။ သူတို့ ဘယ်အချိန် လာမှာလဲ။",
+              "es": "No, no me molesta. ¿A qué hora vienen?",
+              "hi": "नहीं, कोई बात नहीं। वे कितने बजे आ रहे हैं?",
+              "vi": "Không, em không phiền. Mấy giờ họ tới?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "They're parking the car.",
+            "tr": {
+              "my": "အခု ကား ရပ်နေကြပြီ။",
+              "es": "Se están estacionando.",
+              "hi": "वे गाड़ी खड़ी कर रहे हैं।",
+              "vi": "Họ đang đậu xe ngoài kia."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Table for Two",
+        "image_note": "Their own kitchen in the evening, the table laid for two with a candle and a jam jar of flowers. Lucas standing very straight with a tea towel over his arm like a waiter, a pan of pasta steaming on the cooker behind him; Emma still in her coat, handbag on her shoulder, looking slowly around the kitchen.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[Would you like to]] go out for dinner tonight?",
+            "tr": {
+              "my": "ဒီည အပြင်မှာ ညစာ သွားစားချင်လား။",
+              "es": "¿Te gustaría salir a cenar hoy?",
+              "hi": "आज रात बाहर खाना खाने चलोगी?",
+              "vi": "Tối nay em muốn đi ăn tiệm không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I'd love to. Where?",
+            "tr": {
+              "my": "သွားချင်တာပေါ့။ ဘယ်မှာလဲ။",
+              "es": "Me encantaría. ¿Adónde?",
+              "hi": "ज़रूर। कहाँ?",
+              "vi": "Muốn chứ. Ở đâu?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "A little place I know. [[Can I]] take your coat?",
+            "tr": {
+              "my": "ကျွန်တော် သိတဲ့ ဆိုင်ကလေးတစ်ဆိုင်ပါ။ ကုတ်အင်္ကျီ ယူထားပေးရမလား။",
+              "es": "Un lugarcito que conozco. ¿Me permites tu abrigo?",
+              "hi": "एक छोटी-सी जगह है, मैं जानता हूँ। तुम्हारा कोट ले लूँ?",
+              "vi": "Một quán nhỏ anh biết. Để anh cất áo khoác cho em nha?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas, this is our kitchen.",
+            "tr": {
+              "my": "လူးကပ်စ်၊ ဒါ ကျွန်မတို့ မီးဖိုချောင်လေ။",
+              "es": "Lucas, esta es nuestra cocina.",
+              "hi": "लुकास, यह तो हमारी रसोई है।",
+              "vi": "Lucas, đây là bếp nhà mình mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Would you like]] the pasta or the pasta?",
+            "tr": {
+              "my": "ပါစတာ ယူမလား၊ ပါစတာ ယူမလား။",
+              "es": "¿Le gustaría la pasta o la pasta?",
+              "hi": "आप पास्ता लेंगी या पास्ता?",
+              "vi": "Em dùng mì Ý hay là mì Ý?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[I'd like]] the pasta, please. And [[I'd like to]] have a word with the manager.",
+            "tr": {
+              "my": "ပါစတာပဲ ပေးပါ။ ပြီးတော့ မန်နေဂျာနဲ့ စကားပြောချင်ပါတယ်။",
+              "es": "Quisiera la pasta, por favor. Y quisiera hablar con el gerente.",
+              "hi": "मुझे पास्ता चाहिए। और मैं मैनेजर से बात करना चाहूँगी।",
+              "vi": "Cho em mì Ý. Và em muốn gặp quản lý."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "He's cooking the pasta.",
+            "tr": {
+              "my": "သူက ပါစတာ ချက်နေတယ်။",
+              "es": "Está cocinando la pasta.",
+              "hi": "वह पास्ता बना रहा है।",
+              "vi": "Ổng đang nấu mì Ý."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − Can you pass me the blanket? Could you close the window? Do you think you could make some tea? ဒီအလုပ်တွေကို ဘယ်သူ လုပ်ရမှာလဲ၊ အမ်မာလား၊ လူးကပ်စ်လား။",
+          "en": "Scene 1: Can you pass me the blanket? Could you close the window? Do you think you could make some tea? Who is going to do these things, Emma or Lucas?",
+          "es": "Escena 1: Can you pass me the blanket? Could you close the window? Do you think you could make some tea? ¿Quién va a hacer estas cosas, Emma o Lucas?",
+          "hi": "दृश्य 1: Can you pass me the blanket? Could you close the window? Do you think you could make some tea? ये काम कौन करेगा, एमा या लुकास?",
+          "vi": "Cảnh 1: Can you pass me the blanket? Could you close the window? Do you think you could make some tea? Ai sẽ làm những việc này, Emma hay Lucas?"
+        },
+        "a": {
+          "my": "လူးကပ်စ်ပါ။ အမ်မာက သူ့ကို လုပ်ပေးဖို့ တောင်းဆိုနေတာ။ တစ်ယောက်ယောက်ကို တစ်ခုခု လုပ်ပေးဖို့ ပြောတဲ့အခါ [[Can you]] …? (သို့) [[Could you]] …? (နည်းနည်း ပိုယဉ်ကျေးတယ်) သုံးတယ်။ အကူအညီက ပိုကြီးရင် [[Do you think you could]] …?",
+          "en": "Lucas. Emma is asking him to do them. When you want somebody to do something for you: [[Can you]] …? or [[Could you]] …? (a little more polite). For a bigger favour: [[Do you think you could]] …?",
+          "es": "Lucas. Emma le pide que las haga. Para pedirle a alguien que haga algo: [[Can you]] …? o [[Could you]] …? (un poco más cortés). Para un favor más grande: [[Do you think you could]] …?",
+          "hi": "लुकास। एमा उससे ये काम करने को कह रही है। किसी से कुछ करने को कहना हो तो: [[Can you]] …? या [[Could you]] …? (थोड़ा ज़्यादा विनम्र)। बड़ी मदद के लिए: [[Do you think you could]] …?",
+          "vi": "Lucas. Emma đang nhờ anh ấy làm. Để nhờ ai làm việc gì: [[Can you]] …? hoặc [[Could you]] …? (lịch sự hơn một chút). Với việc lớn hơn: [[Do you think you could]] …?"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − Can I have one chip? Could I have a bit of your fish? May I have my dinner back? လူးကပ်စ်က ဘာလိုချင်တာလဲ။ ဘယ်မေးခွန်းက formal အဖြစ်ဆုံးလဲ။",
+          "en": "Scene 2: Can I have one chip? Could I have a bit of your fish? May I have my dinner back? What does Lucas want? And which question sounds the most formal?",
+          "es": "Escena 2: Can I have one chip? Could I have a bit of your fish? May I have my dinner back? ¿Qué quiere Lucas? ¿Y cuál pregunta suena más formal?",
+          "hi": "दृश्य 2: Can I have one chip? Could I have a bit of your fish? May I have my dinner back? लुकास को क्या चाहिए? और कौन-सा सवाल सबसे औपचारिक लगता है?",
+          "vi": "Cảnh 2: Can I have one chip? Could I have a bit of your fish? May I have my dinner back? Lucas muốn gì? Và câu hỏi nào nghe trang trọng nhất?"
+        },
+        "a": {
+          "my": "သူက ပစ္စည်းတွေ လိုချင်တာ − အာလူးကြော် (chip၊ အမေရိကန်အင်္ဂလိပ်မှာ fry)၊ ငါး၊ ဆော့စ်။ ပစ္စည်းတစ်ခုခု တောင်းတဲ့အခါ [[Can I have]] …?၊ [[Could I have]] …? (သို့) [[Can I get]] …? သုံးတယ်။ [[May I have]] …? က formal အဖြစ်ဆုံး။ ဒါကြောင့် အမ်မာက စိတ်မရှည်တော့တဲ့အခါ တမင် သုံးလိုက်တာ။",
+          "en": "He wants things: a chip (American: a fry), some fish, ketchup. To ask for a thing: [[Can I have]] …?, [[Could I have]] …? or [[Can I get]] …? [[May I have]] …? is the most formal, which is why Emma uses it when she has had enough.",
+          "es": "Quiere cosas: una papa (chip; en inglés americano, fry), pescado, cátsup. Para pedir una cosa: [[Can I have]] …?, [[Could I have]] …? o [[Can I get]] …? [[May I have]] …? es la más formal; por eso Emma la usa cuando ya se cansó.",
+          "hi": "उसे चीज़ें चाहिए: एक फ्राई (chip; अमेरिकी अंग्रेज़ी में fry), मछली, केचप। कोई चीज़ माँगनी हो तो: [[Can I have]] …?, [[Could I have]] …? या [[Can I get]] …? [[May I have]] …? सबसे औपचारिक है; इसीलिए एमा तंग आकर वही बोलती है।",
+          "vi": "Anh ấy muốn xin đồ: khoai tây chiên (chip; tiếng Anh Mỹ gọi là fry), cá, tương cà. Để xin một món gì đó: [[Can I have]] …?, [[Could I have]] …? hoặc [[Can I get]] …? [[May I have]] …? là trang trọng nhất; vì vậy Emma dùng nó khi đã chịu hết nổi."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − Is it all right if I invite Ben? Do you mind if I invite his brother? အမ်မာက \"No, I don't mind\" လို့ ဖြေတယ်။ အစ်ကိုကို ဖိတ်လို့ ရတယ်လို့ ဆိုလိုတာလား၊ မရဘူးလို့ ဆိုလိုတာလား။",
+          "en": "Scene 3: Is it all right if I invite Ben? Do you mind if I invite his brother? Emma answers \"No, I don't mind.\" Is that a yes or a no for the brother?",
+          "es": "Escena 3: Is it all right if I invite Ben? Do you mind if I invite his brother? Emma contesta \"No, I don't mind.\" ¿Eso es un sí o un no para el hermano?",
+          "hi": "दृश्य 3: Is it all right if I invite Ben? Do you mind if I invite his brother? एमा जवाब देती है \"No, I don't mind.\" भाई के लिए यह हाँ है या ना?",
+          "vi": "Cảnh 3: Is it all right if I invite Ben? Do you mind if I invite his brother? Emma trả lời \"No, I don't mind.\" Vậy là đồng ý hay không đồng ý cho mời người anh?"
+        },
+        "a": {
+          "my": "ရတယ်လို့ ဆိုလိုတာပါ။ Do you mind …? ဆိုတာ \"ခင်ဗျားအတွက် အဆင်မပြေ ဖြစ်မလား\" လို့ မေးတာ၊ ဒါကြောင့် [[No]] ဆိုရင် \"ပြဿနာမရှိဘူး၊ လုပ်ပါ\" လို့ အဓိပ္ပာယ်ရတယ်။ တစ်ခုခု လုပ်ခွင့်တောင်းတဲ့အခါ − [[Can I]] …?၊ [[Is it all right if I]] …?၊ [[Do you mind if I]] …?",
+          "en": "It is a yes. Do you mind …? means \"Is it a problem for you?\", so [[No]] means \"no problem, go ahead\". To ask if you may do something: [[Can I]] …?, [[Is it all right if I]] …?, [[Do you mind if I]] …?",
+          "es": "Es un sí. Do you mind …? quiere decir «¿te molesta?», así que [[No]] quiere decir «no me molesta, adelante». Para pedir permiso: [[Can I]] …?, [[Is it all right if I]] …?, [[Do you mind if I]] …?",
+          "hi": "यह हाँ है। Do you mind …? का मतलब है \"क्या आपको दिक़्क़त होगी?\", इसलिए [[No]] का मतलब है \"कोई दिक़्क़त नहीं, कर लो\"। कुछ करने की अनुमति माँगनी हो तो: [[Can I]] …?, [[Is it all right if I]] …?, [[Do you mind if I]] …?",
+          "vi": "Là đồng ý. Do you mind …? nghĩa là \"bạn có phiền không?\", nên [[No]] nghĩa là \"không phiền, cứ làm đi\". Để xin phép làm việc gì: [[Can I]] …?, [[Is it all right if I]] …?, [[Do you mind if I]] …?"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − Would you like to go out for dinner? Would you like the pasta? I'd like the pasta. လူးကပ်စ်က အမ်မာ ပုံမှန် ကြိုက်တတ်တာကို မေးနေတာလား၊ အခု လိုချင်တာကို မေးနေတာလား။",
+          "en": "Scene 4: Would you like to go out for dinner? Would you like the pasta? I'd like the pasta. Is Lucas asking what Emma likes in general, or what she wants now?",
+          "es": "Escena 4: Would you like to go out for dinner? Would you like the pasta? I'd like the pasta. ¿Lucas pregunta por lo que le gusta a Emma en general, o por lo que quiere ahora?",
+          "hi": "दृश्य 4: Would you like to go out for dinner? Would you like the pasta? I'd like the pasta. लुकास यह पूछ रहा है कि एमा को आम तौर पर क्या पसंद है, या यह कि उसे अभी क्या चाहिए?",
+          "vi": "Cảnh 4: Would you like to go out for dinner? Would you like the pasta? I'd like the pasta. Lucas đang hỏi Emma thích gì nói chung, hay muốn gì lúc này?"
+        },
+        "a": {
+          "my": "အခု လိုချင်တာကို မေးတာပါ။ [[Would you like]] …? က တစ်ခုခု ကမ်းလှမ်းတာ (သို့) ဖိတ်ခေါ်တာ။ [[I'd like]] … (= I would like) က I want ကို ယဉ်ယဉ်ကျေးကျေး ပြောတဲ့ပုံစံ။ [[Can I]] take your coat? ကတော့ သူ့အတွက် တစ်ခုခု လုပ်ပေးမယ်လို့ ကမ်းလှမ်းတာ။",
+          "en": "What she wants now. [[Would you like]] …? offers something or invites. [[I'd like]] … (= I would like) is the polite way to say I want. And [[Can I]] take your coat? is an offer to do something for her.",
+          "es": "Por lo que quiere ahora. [[Would you like]] …? ofrece algo o invita. [[I'd like]] … (= I would like) es la manera cortés de decir I want: «quisiera». Y [[Can I]] take your coat? es ofrecerse a hacer algo por ella.",
+          "hi": "यह कि उसे अभी क्या चाहिए। [[Would you like]] …? से कोई चीज़ पेश करते हैं या न्योता देते हैं। [[I'd like]] … (= I would like), I want कहने का विनम्र तरीक़ा है। और [[Can I]] take your coat? उसके लिए कोई काम कर देने की पेशकश है।",
+          "vi": "Muốn gì lúc này. [[Would you like]] …? dùng để mời một món gì đó hoặc mời đi đâu. [[I'd like]] … (= I would like) là cách nói lịch sự của I want. Còn [[Can I]] take your coat? là đề nghị làm giúp cô ấy một việc."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "တစ်ယောက်ယောက်ကို တစ်ခုခု လုပ်ပေးဖို့ တောင်းဆိုတဲ့အခါ − [[Can you]] …? (သို့) [[Could you]] …? + ကြိယာ။ Could က နည်းနည်း ပိုယဉ်ကျေးတယ်။ please ထည့်ပါ − [[Could you]] close the window, please?",
+          "အကူအညီက ပိုကြီးရင်၊ ဒါမှမဟုတ် ပိုယဉ်ကျေးချင်ရင် − [[Do you think you could]] …? ဒီနေရာမှာ can မသုံးဘဲ could သုံးပါ − [[Do you think you could]] make some tea?",
+          "ပစ္စည်းတစ်ခုခု တောင်းတဲ့အခါ − [[Can I have]] …?၊ [[Could I have]] …? (သို့) [[Can I get]] …? ကော်ဖီဆိုင်မှာ − [[Can we have]] two teas, please? [[May I have]] …? က ပို formal ဖြစ်တယ်။ Can I get …? ကို အမေရိကန်အင်္ဂလိပ်မှာ အများကြီး သုံးတယ်။",
+          "တစ်ခုခု လုပ်ခွင့်တောင်းတဲ့အခါ − [[Can I]] …? (သို့) [[Could I]] …? [[May I]] …? က formal အဖြစ်ဆုံး၊ ဆရာ၊ ဆရာမကို (သို့) မသိတဲ့သူကို ပြောတဲ့အခါ သုံးတယ် − [[May I]] come in?",
+          "ခွင့်တောင်းတဲ့ နောက်ထပ်နည်း နှစ်နည်း − [[Do you mind if I]] …? နဲ့ [[Is it all right if I]] …? / [[Is it OK if I]] …? ကြိယာက ပစ္စုပ္ပန်ပုံစံ − Do you mind if I [[turn]] the fan on?",
+          "Do you mind …? ရဲ့ အဖြေကို သတိထားပါ။ [[No, not at all]] ဆိုတာ \"ရပါတယ်၊ လုပ်ပါ\" လို့ ဆိုလိုတယ်။ တခြားမေးခွန်းတွေကို ခွင့်ပြုချင်ရင် − Sure. / Of course. / Yes, go ahead. ယဉ်ယဉ်ကျေးကျေး ငြင်းချင်ရင် − Sorry, … လို့ စပြီး အကြောင်းပြချက် ပေးပါ။",
+          "တစ်ခုခု လုပ်ပေးမယ်လို့ ကမ်းလှမ်းတဲ့အခါ − [[Can I]] …? [[Can I]] take your coat? [[Can I]] get you a drink? [[Can I]] carry that for you?",
+          "ပစ္စည်းတစ်ခုခု ကမ်းလှမ်းတဲ့အခါ၊ ဖိတ်ခေါ်တဲ့အခါ − [[Would you like]] + ပစ္စည်း၊ [[Would you like to]] + ကြိယာ။ [[Would you like]] some tea? [[Would you like]] a biscuit (အမေရိကန် − cookie)? [[Would you like to]] come with us? ဒီနေရာမှာ Do you like …? မသုံးရ။ အဲဒါက ပုံမှန် ကြိုက်၊ မကြိုက် မေးတာ (Do you like tea? Yes, especially in the morning)။",
+          "[[I'd like]] … (= I would like) က I want ကို ယဉ်ယဉ်ကျေးကျေး ပြောတဲ့ပုံစံ၊ ဆိုင်၊ ကော်ဖီဆိုင်၊ ရုံးတွေမှာ သုံးတယ် − [[I'd like]] a kilo of tomatoes, please. [[I'd like to]] send this parcel (အမေရိကန် − package). I want … လို့ ပြောရင် ရိုင်းသလို ဖြစ်နိုင်တယ်။",
+          "can, could, may နောက်က ကြိယာမှာ to မပါ − Could you [[help]] me? would like နောက်က ကြိယာမှာ to ပါတယ် − Would you like [[to dance]]? ပြီးတော့ [[May I]] …? လို့ပဲ ပြောပါ၊ May you …? လို့ ဘယ်တော့မှ မပြောရ။"
+        ],
+        "en": [
+          "When you want somebody to do something for you: [[Can you]] …? or [[Could you]] …? + verb. Could is a little more polite. Add please: [[Could you]] close the window, please?",
+          "For a bigger favour, or to be extra polite: [[Do you think you could]] …? Say could here, not can: [[Do you think you could]] make some tea?",
+          "To ask for a thing: [[Can I have]] …?, [[Could I have]] …? or [[Can I get]] …? In a café: [[Can we have]] two teas, please? [[May I have]] …? is more formal. Can I get …? is very common in American English.",
+          "To ask if you may do something: [[Can I]] …? or [[Could I]] …? [[May I]] …? is the most formal: you say it to a teacher, or to somebody you don't know. [[May I]] come in?",
+          "Two more ways to ask if you may: [[Do you mind if I]] …? and [[Is it all right if I]] …? / [[Is it OK if I]] …? The verb is in the present: Do you mind if I [[turn]] the fan on?",
+          "Careful with the answer to Do you mind …? [[No, not at all]] means go ahead. To say yes to the other questions: Sure. / Of course. / Yes, go ahead. To say no politely: Sorry, … and a reason.",
+          "To offer your help: [[Can I]] …? [[Can I]] take your coat? [[Can I]] get you a drink? [[Can I]] carry that for you?",
+          "To offer a thing, or to invite: [[Would you like]] + thing, [[Would you like to]] + verb. [[Would you like]] some tea? [[Would you like]] a biscuit (American: cookie)? [[Would you like to]] come with us? Don't say Do you like …? here: that asks what you like in general (Do you like tea? Yes, especially in the morning).",
+          "[[I'd like]] … (= I would like) is the polite way to say I want, in shops, cafés and offices: [[I'd like]] a kilo of tomatoes, please. [[I'd like to]] send this parcel (American: package). I want … can sound rude.",
+          "After can, could and may the verb has no to: Could you [[help]] me? After would like the verb has to: Would you like [[to dance]]? And say [[May I]] …?, never May you …?"
+        ],
+        "es": [
+          "Para pedirle a alguien que haga algo: [[Can you]] …? o [[Could you]] …? + verbo. Could es un poco más cortés. Añade please: [[Could you]] close the window, please?",
+          "Para un favor más grande, o para ser todavía más cortés: [[Do you think you could]] …? Aquí se dice could, no can: [[Do you think you could]] make some tea?",
+          "Para pedir una cosa: [[Can I have]] …?, [[Could I have]] …? o [[Can I get]] …? En un café: [[Can we have]] two teas, please? [[May I have]] …? es más formal. Can I get …? es muy común en inglés americano.",
+          "Para pedir permiso: [[Can I]] …? o [[Could I]] …? [[May I]] …? es la forma más formal: se le dice a un profesor o a alguien que no conoces. [[May I]] come in?",
+          "Otras dos maneras de pedir permiso: [[Do you mind if I]] …? («¿te molesta si…?») e [[Is it all right if I]] …? / [[Is it OK if I]] …? («¿está bien si…?»). El verbo va en presente: Do you mind if I [[turn]] the fan on?",
+          "Cuidado con la respuesta a Do you mind …? [[No, not at all]] quiere decir «adelante» (no me molesta). Para decir que sí a las otras preguntas: Sure. / Of course. / Yes, go ahead. Para decir que no con cortesía: Sorry, … y una razón.",
+          "Para ofrecerte a hacer algo: [[Can I]] …? [[Can I]] take your coat? [[Can I]] get you a drink? [[Can I]] carry that for you?",
+          "Para ofrecer una cosa o para invitar: [[Would you like]] + cosa, [[Would you like to]] + verbo. [[Would you like]] some tea? [[Would you like]] a biscuit (americano: cookie)? [[Would you like to]] come with us? Aquí no se dice Do you like …?: eso pregunta por tus gustos en general (Do you like tea? Yes, especially in the morning).",
+          "[[I'd like]] … (= I would like) es la manera cortés de decir I want, como «quisiera», en tiendas, cafés y oficinas: [[I'd like]] a kilo of tomatoes, please. [[I'd like to]] send this parcel (americano: package). I want … puede sonar grosero.",
+          "Después de can, could y may el verbo va sin to: Could you [[help]] me? Después de would like el verbo lleva to: Would you like [[to dance]]? Y se dice [[May I]] …?, nunca May you …?"
+        ],
+        "hi": [
+          "किसी से कोई काम करने को कहना: [[Can you]] …? या [[Could you]] …? + क्रिया। Could थोड़ा ज़्यादा विनम्र है। please जोड़ें: [[Could you]] close the window, please?",
+          "बड़ी मदद माँगनी हो, या और भी विनम्र होना हो: [[Do you think you could]] …? यहाँ could कहें, can नहीं: [[Do you think you could]] make some tea?",
+          "कोई चीज़ माँगना: [[Can I have]] …?, [[Could I have]] …? या [[Can I get]] …? कैफ़े में: [[Can we have]] two teas, please? [[May I have]] …? ज़्यादा औपचारिक है। Can I get …? अमेरिकी अंग्रेज़ी में बहुत आम है।",
+          "कुछ करने की अनुमति माँगना: [[Can I]] …? या [[Could I]] …? [[May I]] …? सबसे औपचारिक है: इसे शिक्षक से या किसी अनजान व्यक्ति से कहते हैं। [[May I]] come in?",
+          "अनुमति माँगने के दो और तरीक़े: [[Do you mind if I]] …? और [[Is it all right if I]] …? / [[Is it OK if I]] …? क्रिया वर्तमान रूप में रहती है: Do you mind if I [[turn]] the fan on?",
+          "Do you mind …? के जवाब में सावधान रहें। [[No, not at all]] का मतलब है \"ठीक है, कर लीजिए\"। बाक़ी सवालों पर हाँ कहने के लिए: Sure. / Of course. / Yes, go ahead. विनम्रता से मना करने के लिए: Sorry, … और एक कारण।",
+          "कोई काम कर देने की पेशकश: [[Can I]] …? [[Can I]] take your coat? [[Can I]] get you a drink? [[Can I]] carry that for you?",
+          "कोई चीज़ पेश करना या न्योता देना: [[Would you like]] + चीज़, [[Would you like to]] + क्रिया। [[Would you like]] some tea? [[Would you like]] a biscuit (अमेरिकी: cookie)? [[Would you like to]] come with us? यहाँ Do you like …? न कहें: वह आम पसंद के बारे में पूछता है (Do you like tea? Yes, especially in the morning)।",
+          "[[I'd like]] … (= I would like), I want कहने का विनम्र तरीक़ा है, दुकानों, कैफ़े और दफ़्तरों में: [[I'd like]] a kilo of tomatoes, please. [[I'd like to]] send this parcel (अमेरिकी: package). I want … रूखा लग सकता है।",
+          "can, could और may के बाद क्रिया में to नहीं लगता: Could you [[help]] me? would like के बाद क्रिया के साथ to लगता है: Would you like [[to dance]]? और [[May I]] …? कहें, May you …? कभी नहीं।"
+        ],
+        "vi": [
+          "Nhờ ai đó làm việc gì: [[Can you]] …? hoặc [[Could you]] …? + động từ. Could lịch sự hơn một chút. Thêm please: [[Could you]] close the window, please?",
+          "Khi nhờ việc lớn hơn, hoặc muốn lịch sự hơn nữa: [[Do you think you could]] …? Ở đây dùng could, không dùng can: [[Do you think you could]] make some tea?",
+          "Xin một món gì đó: [[Can I have]] …?, [[Could I have]] …? hoặc [[Can I get]] …? Trong quán cà phê: [[Can we have]] two teas, please? [[May I have]] …? trang trọng hơn. Can I get …? rất phổ biến trong tiếng Anh Mỹ.",
+          "Xin phép làm việc gì: [[Can I]] …? hoặc [[Could I]] …? [[May I]] …? là trang trọng nhất: dùng khi nói với thầy cô hoặc người lạ. [[May I]] come in?",
+          "Hai cách xin phép nữa: [[Do you mind if I]] …? và [[Is it all right if I]] …? / [[Is it OK if I]] …? Động từ ở thì hiện tại: Do you mind if I [[turn]] the fan on?",
+          "Cẩn thận với câu trả lời cho Do you mind …? [[No, not at all]] nghĩa là \"không sao, cứ làm đi\". Để đồng ý với các câu hỏi khác: Sure. / Of course. / Yes, go ahead. Để từ chối lịch sự: Sorry, … và một lý do.",
+          "Đề nghị làm giúp việc gì: [[Can I]] …? [[Can I]] take your coat? [[Can I]] get you a drink? [[Can I]] carry that for you?",
+          "Mời một món gì đó, hoặc mời ai đi đâu: [[Would you like]] + danh từ, [[Would you like to]] + động từ. [[Would you like]] some tea? [[Would you like]] a biscuit (Mỹ: cookie)? [[Would you like to]] come with us? Ở đây không nói Do you like …?: câu đó hỏi về sở thích nói chung (Do you like tea? Yes, especially in the morning).",
+          "[[I'd like]] … (= I would like) là cách nói lịch sự của I want, dùng ở cửa hàng, quán cà phê, văn phòng: [[I'd like]] a kilo of tomatoes, please. [[I'd like to]] send this parcel (Mỹ: package). I want … nghe có thể cộc lốc.",
+          "Sau can, could và may, động từ không có to: Could you [[help]] me? Sau would like, động từ có to: Would you like [[to dance]]? Và nói [[May I]] …?, không bao giờ nói May you …?"
+        ]
+      },
+      "tables": [
+        {
+          "title": "asking somebody to do something",
+          "rows": [
+            ["usual", "[[Can you]] open it?"],
+            ["more polite", "[[Could you]] open it?"],
+            ["a bigger favour", "[[Do you think you could]] open it?"]
+          ]
+        },
+        {
+          "title": "asking for a thing",
+          "rows": [
+            ["usual", "[[Can I have]] a tea? · [[Can I get]] a tea?"],
+            ["more polite", "[[Could I have]] a tea?"],
+            ["formal", "[[May I have]] a tea?"]
+          ]
+        },
+        {
+          "title": "asking if you may",
+          "rows": [
+            ["usual", "[[Can I]] take this chair?"],
+            ["more polite", "[[Could I]] take this chair?"],
+            ["formal", "[[May I]] take this chair?"],
+            [
+              "also",
+              "[[Do you mind if I]] take this chair? · [[Is it OK if I]] take this chair?"
+            ]
+          ]
+        },
+        {
+          "title": "offering and inviting",
+          "rows": [
+            ["offer to do something", "[[Can I]] carry that for you?"],
+            ["offer a thing", "[[Would you like]] some tea?"],
+            ["invite", "[[Would you like to]] join us?"],
+            ["say what you want", "[[I'd like]] some tea, please."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Could you to help me?",
+        "right": "Could you [[help]] me?",
+        "note": {
+          "my": "can, could, may နောက်မှာ to မထည့်ရ။",
+          "en": "No to after can, could or may.",
+          "es": "Sin to después de can, could o may.",
+          "hi": "can, could या may के बाद to नहीं।",
+          "vi": "Sau can, could, may không có to."
+        }
+      },
+      {
+        "wrong": "Do you think you can feed the cat tomorrow?",
+        "right": "Do you think you [[could]] feed the cat tomorrow?",
+        "note": {
+          "my": "Do you think နောက်မှာ could နဲ့ တောင်းဆိုပါ။",
+          "en": "After Do you think, ask with could.",
+          "es": "Después de Do you think, se pide con could.",
+          "hi": "Do you think के बाद could से पूछें।",
+          "vi": "Sau Do you think, dùng could để nhờ."
+        }
+      },
+      {
+        "wrong": "May you carry my bag, please?",
+        "right": "[[Could you]] carry my bag, please?",
+        "note": {
+          "my": "May I …? က ကိုယ် လုပ်ခွင့်တောင်းတာ။ တစ်ဖက်သားကို လုပ်ခိုင်းချင်ရင် Can you …? / Could you …?",
+          "en": "May I …? asks if I may. To ask you to do something: Can you …? / Could you …?",
+          "es": "May I …? pide permiso para mí. Para pedirte algo a ti: Can you …? / Could you …?",
+          "hi": "May I …? अपने लिए अनुमति माँगता है। आपसे कुछ करवाना हो तो: Can you …? / Could you …?",
+          "vi": "May I …? là xin phép cho mình. Muốn nhờ người khác thì: Can you …? / Could you …?"
+        }
+      },
+      {
+        "wrong": "Do you like a cup of tea?",
+        "right": "[[Would you like]] a cup of tea?",
+        "note": {
+          "my": "ကမ်းလှမ်းတဲ့အခါ Would you like …? သုံးပါ။ Do you like …? က ပုံမှန် ကြိုက်၊ မကြိုက် မေးတာ။",
+          "en": "To offer: Would you like …? Do you like …? asks what you like in general.",
+          "es": "Para ofrecer: Would you like …? Do you like …? pregunta por tus gustos en general.",
+          "hi": "पेशकश के लिए: Would you like …? Do you like …? आम पसंद के बारे में पूछता है।",
+          "vi": "Để mời: Would you like …? Do you like …? hỏi về sở thích nói chung."
+        }
+      },
+      {
+        "wrong": "Would you like come with us?",
+        "right": "Would you like [[to come]] with us?",
+        "note": {
+          "my": "would like + to + ကြိယာ။",
+          "en": "would like + to + verb.",
+          "es": "would like + to + verbo.",
+          "hi": "would like + to + क्रिया।",
+          "vi": "would like + to + động từ."
+        }
+      },
+      {
+        "wrong": "I like a kilo of tomatoes, please.",
+        "right": "[[I'd like]] a kilo of tomatoes, please.",
+        "note": {
+          "my": "လိုချင်တာ ပြောတဲ့အခါ I'd like သုံးပါ။ I like … က ကြိုက်တတ်တာကို ပြောတာ။",
+          "en": "To say what you want: I'd like. I like … says what you enjoy.",
+          "es": "Para decir lo que quieres: I'd like. I like … dice lo que te gusta.",
+          "hi": "जो चाहिए वह बताने के लिए: I'd like। I like … बताता है कि आपको क्या पसंद है।",
+          "vi": "Để nói mình muốn gì: I'd like. I like … là nói mình thích gì."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "ဘယ်သူ လုပ်မှာလဲ။ Can you လား၊ Can I လား။",
+          "en": "Who does it? Can you or Can I?",
+          "es": "¿Quién lo hace? ¿Can you o Can I?",
+          "hi": "काम कौन करेगा? Can you या Can I?",
+          "vi": "Ai làm? Can you hay Can I?"
+        },
+        "labels": ["Can you", "Can I"],
+        "items": [
+          {
+            "s": "___ hold this box for a minute? I need to find my keys.",
+            "answer": 0
+          },
+          {
+            "s": "___ have a glass of water, please? I'm very thirsty.",
+            "answer": 1
+          },
+          {
+            "s": "That bag looks heavy. ___ carry it for you?",
+            "answer": 1
+          },
+          {
+            "s": "___ turn the music down a little? I'm trying to sleep.",
+            "answer": 0
+          },
+          {
+            "s": "___ go home an hour early today? I have to see the dentist.",
+            "answer": 1
+          },
+          {
+            "s": "I forgot my umbrella. ___ borrow yours?",
+            "answer": 1
+          },
+          {
+            "s": "It's raining. ___ lend me your umbrella?",
+            "answer": 0
+          },
+          {
+            "s": "I'm going to the shop. ___ get you anything?",
+            "answer": 1
+          },
+          {
+            "s": "___ speak more slowly, please? I'm still learning English.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "___ some more rice? There's plenty.",
+            "options": ["Would you like", "Do you like"],
+            "answer": 0
+          },
+          {
+            "s": "___ spicy food? Yes, I love it.",
+            "options": ["Would you like", "Do you like"],
+            "answer": 1
+          },
+          {
+            "s": "Do you think you ___ water my plants while I'm away?",
+            "options": ["can", "could"],
+            "answer": 1
+          },
+          {
+            "s": "___ a ticket to Bagan, please.",
+            "options": ["I'd like", "I like"],
+            "answer": 0
+          },
+          {
+            "s": "Would you like ___ football with us on Saturday?",
+            "options": ["play", "to play"],
+            "answer": 1
+          },
+          {
+            "s": "Do you mind if I ___ the last biscuit?",
+            "options": ["take", "to take"],
+            "answer": 0
+          },
+          {
+            "s": "\"Do you mind if I sit next to you?\" \"___ Please do.\"",
+            "options": ["Yes, I do.", "No, not at all."],
+            "answer": 1
+          },
+          {
+            "s": "(to your teacher) ___ I come in?",
+            "options": ["May", "Would"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "Would you ___ a cup of tea?",
+            "answers": ["like"]
+          },
+          {
+            "s": "I ___ like two tickets, please.",
+            "answers": ["would", "'d"]
+          },
+          {
+            "s": "Do you ___ if I close the window? It's cold in here.",
+            "answers": ["mind"]
+          },
+          {
+            "s": "Is it all ___ if I park my bike here?",
+            "answers": ["right"]
+          },
+          {
+            "s": "Would you like ___ come to my birthday party?",
+            "answers": ["to"]
+          },
+          {
+            "s": "Do you think you ___ help me with my homework?",
+            "answers": ["could"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Could you to help me?",
+            "answers": ["Could you help me?"]
+          },
+          {
+            "s": "Do you like a biscuit with your tea?",
+            "answers": ["Would you like a biscuit with your tea?"]
+          },
+          {
+            "s": "Would you like dance?",
+            "answers": ["Would you like to dance?"]
+          },
+          {
+            "s": "May you carry my bag, please?",
+            "answers": [
+              "Could you carry my bag, please?",
+              "Can you carry my bag, please?",
+              "Would you carry my bag, please?",
+              "Will you carry my bag, please?"
+            ]
+          },
+          {
+            "s": "I like a coffee, please.",
+            "answers": [
+              "I'd like a coffee, please.",
+              "I would like a coffee, please."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "I'd like tea",
+            "options": ["I like tea", "I'd like tea"],
+            "answer": 1
+          },
+          {
+            "say": "Could you help?",
+            "options": ["Could you help?", "Can you help?"],
+            "answer": 0
+          },
+          {
+            "say": "we'd like to go",
+            "options": ["we like to go", "we'd like to go"],
+            "answer": 1
+          },
+          {
+            "say": "Can I help?",
+            "options": ["Can you help?", "Can I help?"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[Could you]] close the window too?",
+      "[[Can I have]] one chip?",
+      "[[Do you mind if I]] invite his brother too?",
+      "[[I'd like]] the pasta, please."
+    ],
+    "quiz": [
+      {
+        "s": "___ carry this for me, please? It's very heavy.",
+        "options": ["Could you", "May you", "Do you"],
+        "answer": 0
+      },
+      {
+        "s": "(in a café) ___ a cheese sandwich, please?",
+        "options": ["Do I have", "Can I have", "Can you have"],
+        "answer": 1
+      },
+      {
+        "s": "(to your teacher) Excuse me, ___ ask a question?",
+        "options": ["do I", "would I", "may I"],
+        "answer": 2
+      },
+      {
+        "s": "Do you mind if I ___ my shoes off?",
+        "options": ["to take", "take", "taking"],
+        "answer": 1
+      },
+      {
+        "s": "\"Is it OK if I use your pen?\" \"___\"",
+        "options": ["Sure, go ahead.", "Yes, I mind.", "No, I'd like."],
+        "answer": 0
+      },
+      {
+        "s": "We're going to the lake on Sunday. ___ to come with us?",
+        "options": ["Do you like", "Can you like", "Would you like"],
+        "answer": 2
+      },
+      {
+        "s": "(at the post office) ___ to send this parcel to Yangon, please.",
+        "options": ["I like", "I'd like", "I'm like"],
+        "answer": 1
+      },
+      {
+        "s": "You look tired. ___ make you a cup of tea?",
+        "options": ["Can I", "Can you", "Would I"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Lucas, can you pass me the blanket?",
+    "Here you are.",
+    "Thanks. Could you close the window too?",
+    "Done.",
+    "And do you think you could make some tea?",
+    "I only got up for a glass of water.",
+    "Lovely. Can you bring me one too?",
+    "Are you sure you don't want anything?",
+    "I'm fine. I had a big lunch.",
+    "Can I have one chip?",
+    "One.",
+    "Could I have a bit of your fish as well?",
+    "You had a big lunch.",
+    "That was lunch. Can I get some ketchup?",
+    "May I have my dinner back, please?",
+    "Can I ask you something?",
+    "Of course.",
+    "Is it all right if I invite Ben for dinner tonight?",
+    "Tonight? Well, all right.",
+    "And do you mind if I invite his brother too?",
+    "No, I don't mind. What time are they coming?",
+    "They're parking the car.",
+    "Would you like to go out for dinner tonight?",
+    "I'd love to. Where?",
+    "A little place I know. Can I take your coat?",
+    "Lucas, this is our kitchen.",
+    "Would you like the pasta or the pasta?",
+    "I'd like the pasta, please. And I'd like to have a word with the manager.",
+    "He's cooking the pasta.",
+    "I'd like tea",
+    "Could you help?",
+    "we'd like to go",
+    "Can I help?",
+    "Could you close the window too?",
+    "Can I have one chip?",
+    "Do you mind if I invite his brother too?",
+    "I'd like the pasta, please."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

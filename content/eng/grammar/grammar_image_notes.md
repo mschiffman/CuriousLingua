@@ -645,3 +645,41 @@ Bedroom, bright midday sun through the curtains. Lucas in bed with the duvet up 
 **4. The Light** (4.jpg)
 
 Bathroom in half-darkness, lit by a candle on the edge of the basin; a dead bulb in the ceiling light. Emma holding open a drawer in which a new light bulb sits in its box, covered in dust; Lucas looking at it, one hand on the back of his neck.
+
+## G35: would
+Folder: img\grammar\eng\g035_would\
+
+**1. A Million Pounds** (1.jpg)
+
+Living room in the evening. Emma on the sofa holding a lottery ticket; Lucas beside her, leaning back and gazing at the ceiling with a dreamy smile. On the coffee table, a magazine open at a photo of a sailing boat. Through the window, a garden clearly far too small for a boat.
+
+**2. The Party** (2.jpg)
+
+Hallway, late evening. Emma just home from a party in a nice dress, shoes in one hand, a paper party hat still on her head. Through the doorway, Lucas on the sofa in pyjamas with a bowl of crisps on his stomach and football on the television.
+
+**3. The Shelf** (3.jpg)
+
+Living room wall with pencil marks and no shelf on it; the shelf leaning against the wall below. Lucas holding an electric drill whose cable ends in a plug lying on the floor, a good metre short of the socket. Emma with her arms folded, biting her lip so as not to laugh.
+
+**4. Sandwiches** (4.jpg)
+
+Kitchen table on a Sunday afternoon, an old photo album open on it. One photo shows a small girl beside a grandmother holding an apple tart; another shows a boy on a riverbank eating a sandwich next to a grandfather asleep in a folding chair, his fishing rod drooping. Emma pointing at the second photo; Lucas, today, with a sandwich in his hand.
+
+## G36: can you, could I, would you like
+Folder: img\grammar\eng\g036_can_could_would_you\
+
+**1. The Blanket** (1.jpg)
+
+Living room, evening. Emma stretched out on the sofa with a book, one hand held out without looking up; Lucas standing in the middle of the room with a glass of water in one hand and a folded blanket in the other, looking at the glass. Behind him, an open window with the curtain moving.
+
+**2. The Chips** (2.jpg)
+
+Sofa in front of the television, a paper tray of fish and chips on Emma's lap. Lucas beside her with no food of his own, leaning over with a chip in one hand and a piece of her fish in the other; Emma holding the nearly empty tray away from him and looking down into it.
+
+**3. The Guests** (3.jpg)
+
+Kitchen. Emma at the cooker stirring a small pan clearly meant for two; Lucas in the doorway with his phone in his hand, smiling a little too much. Through the window behind them, a car pulling up outside with two men in it, one of them waving.
+
+**4. Table for Two** (4.jpg)
+
+Their own kitchen in the evening, the table laid for two with a candle and a jam jar of flowers. Lucas standing very straight with a tea towel over his arm like a waiter, a pan of pasta steaming on the cooker behind him; Emma still in her coat, handbag on her shoulder, looking slowly around the kitchen.
