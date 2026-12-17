@@ -6120,6 +6120,21 @@
   "quiz": true
  },
  {
+  "id": "jap/speaking/j035_not_understanding",
+  "url": "jap/speaking/j035_not_understanding.html",
+  "course": "jap",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Greetings and politeness",
+  "type": "dialogue",
+  "title": "Sorry, What?",
+  "clips": 39,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "jap/listening/cafe",
   "url": "jap/listening/cafe.html",
   "course": "jap",
@@ -7210,6 +7225,21 @@
   "type": "cards",
   "title": "Common Illnesses",
   "clips": 20,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "kor/expressions/small_talk",
+  "url": "kor/expressions/small_talk.html",
+  "course": "kor",
+  "strand": "expressions",
+  "level": "a1",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Small talk",
+  "clips": 28,
   "images": 0,
   "audio": "wired",
   "quiz": false

@@ -1,0 +1,551 @@
+{
+  "code": "J35",
+  "video": "https://youtube.com/shorts/csK8pUvj7KI",
+  "scene": 35,
+  "title": "Sorry, What?",
+  "subtitle": "イヤホン・せんたくき・カタカナ・れんしゅう",
+  "level": "a2",
+  "topic": "Greetings and politeness",
+  "type": "dialogue",
+  "register": "casual between Emi and Riku in the first three scenes; polite (desu, masu) from Emi in the last, where Riku plays her manager",
+  "review": "Script, kana, kanji (say), translations, notes, breakdowns (more) and questions written by Claude on 17 December 2026, as the speaking lesson for the expression page jap/expressions/not_understanding and for a guided lesson on the scene Renshū. The Japanese, the romaji and the humor have not been checked by a Japanese speaker. English support only: no Burmese lines yet. Number 35 is new: no other course has this lesson yet. Recorded on 17 December 2026, with its pictures and video; Marissa checked the pitch of the clips with pitch.bat the same day. Listen to the takes of the katakana words (ajenda, konsensasu, pendingu), of kopī against kōhī, and of the lines whose say begins with [slowly] or [pause] (Go-mi. Da-shi-ta? is given to the voice as a slow Gomi. Dashita?).",
+  "intro": "Earphones, a washing machine with three buttons, a meeting full of English words, and a practice session with a pretend manager: four short scenes with Emi and Riku. Listen for the casual ways to say you did not catch something (E? Nani? Mō ikkai itte. Motto yukkuri itte.) and, in the last scene, for the polite ones you need at work: Mō ichido onegai shimasu, Motto yukkuri onegai shimasu, … desu ne? and Wakarimashita.",
+  "aud_dir": "jap/speaking/j035_not_understanding/",
+  "aud_ext": "mp3?v=2612171333",
+  "speakers": {
+    "E": "Emi",
+    "R": "Riku"
+  },
+  "voice": {
+    "E": "ilBjLtdEW3SkjRXakAkO",
+    "R": "v91rKRL5eccBa78cK3jT"
+  },
+  "support": ["en"],
+  "related": ["jap/expressions/not_understanding", "jap/expressions/work"],
+  "keywords": [
+    "I don't understand",
+    "wakarimasen",
+    "wakarimashita",
+    "say it again",
+    "once more",
+    "mō ichido",
+    "mō ikkai",
+    "more slowly",
+    "motto yukkuri",
+    "what does it mean",
+    "dō iu imi",
+    "repeat",
+    "check",
+    "desu ne",
+    "at work",
+    "manager",
+    "buchō",
+    "earphones",
+    "washing machine",
+    "sentakuki",
+    "katakana",
+    "meeting",
+    "kaigi",
+    "copy",
+    "coffee"
+  ],
+  "sections": [
+    {
+      "title": "Iyahon",
+      "lines": [
+        {
+          "who": "R",
+          "romaji": "Emi, gomi, dashita?",
+          "kana": "エミ、ごみ、だした？",
+          "say": "エミ、ゴミ、出した？",
+          "tr": {
+            "en": "Emi, did you take the rubbish out?"
+          },
+          "note": "Gomi: rubbish. Dasu: to put out. Dashita?: did you put it out?"
+        },
+        {
+          "who": "E",
+          "romaji": "E? Nani?",
+          "kana": "え？なに？",
+          "say": "え？何？",
+          "tr": {
+            "en": "Eh? What?"
+          },
+          "note": "E? Nani?: the casual way to say you did not catch it. Only with family and friends."
+        },
+        {
+          "who": "R",
+          "romaji": "Gomi, dashita?",
+          "kana": "ごみ、だした？",
+          "say": "ゴミ、出した？",
+          "tr": {
+            "en": "Did you take the rubbish out?"
+          }
+        },
+        {
+          "who": "E",
+          "romaji": "Gomen, iyahon shite te, kikoenakatta. Mō ikkai itte.",
+          "kana": "ごめん、イヤホンしてて、きこえなかった。もういっかいいって。",
+          "say": "ごめん、イヤホンしてて、聞こえなかった。もう一回言って。",
+          "tr": {
+            "en": "Sorry, I had my earphones in and didn't hear. Say it once more."
+          },
+          "note": "Kikoeru: to be heard. Kikoenakatta: I couldn't hear. Mō ikkai itte: say it once more, casual."
+        },
+        {
+          "who": "R",
+          "romaji": "Go-mi. Da-shi-ta?",
+          "kana": "ご・み。だ・し・た？",
+          "say": "[slowly] ゴミ。出した？",
+          "tr": {
+            "en": "Rub-bish. Did-you-take-it-out?"
+          }
+        },
+        {
+          "who": "E",
+          "romaji": "Ā, gomi. Kikoeta.",
+          "kana": "ああ、ごみ。きこえた。",
+          "say": "ああ、ゴミ。聞こえた。",
+          "tr": {
+            "en": "Ah, the rubbish. I heard you."
+          },
+          "note": "Kikoeta: I heard it, it reached my ears."
+        },
+        {
+          "who": "R",
+          "romaji": "De, dashita?",
+          "kana": "で、だした？",
+          "say": "で、出した？",
+          "tr": {
+            "en": "So, did you take it out?"
+          },
+          "note": "De at the start: so, and then?"
+        },
+        {
+          "who": "E",
+          "romaji": "… Mō ikkai itte?",
+          "kana": "…もういっかいいって？",
+          "say": "[pause] もう一回言って？",
+          "tr": {
+            "en": "…Could you say that once more?"
+          },
+          "note": "She heard perfectly. It is the answer she would rather not give."
+        }
+      ]
+    },
+    {
+      "title": "Sentakuki",
+      "lines": [
+        {
+          "who": "E",
+          "romaji": "Sentakuki wa, koko o oshite, tsugi ni koko, saigo ni kore ne.",
+          "kana": "せんたくきは、ここをおして、つぎにここ、さいごにこれね。",
+          "say": "洗濯機は、ここを押して、次にここ、最後にこれね。",
+          "tr": {
+            "en": "For the washing machine, you press here, then here, and this one last."
+          },
+          "note": "Sentakuki: washing machine. Osu: to press. Tsugi ni: next. Saigo ni: last."
+        },
+        {
+          "who": "R",
+          "romaji": "Chotto matte. Motto yukkuri itte.",
+          "kana": "ちょっとまって。もっとゆっくりいって。",
+          "say": "ちょっと待って。もっとゆっくり言って。",
+          "tr": {
+            "en": "Wait a second. Say it more slowly."
+          },
+          "note": "Chotto matte: wait a moment. Motto yukkuri: more slowly. Polite: Motto yukkuri onegai shimasu."
+        },
+        {
+          "who": "E",
+          "romaji": "Koko o oshite.",
+          "kana": "ここをおして。",
+          "say": "ここを押して。",
+          "tr": {
+            "en": "Press here."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Un.",
+          "kana": "うん。",
+          "tr": {
+            "en": "Mm-hm."
+          }
+        },
+        {
+          "who": "E",
+          "romaji": "Tsugi ni, koko.",
+          "kana": "つぎに、ここ。",
+          "say": "次に、ここ。",
+          "tr": {
+            "en": "Next, here."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Un.",
+          "kana": "うん。",
+          "tr": {
+            "en": "Mm-hm."
+          }
+        },
+        {
+          "who": "E",
+          "romaji": "Saigo ni, kore.",
+          "kana": "さいごに、これ。",
+          "say": "最後に、これ。",
+          "tr": {
+            "en": "Last, this one."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Wakatta.",
+          "kana": "わかった。",
+          "tr": {
+            "en": "Got it."
+          },
+          "note": "Wakatta: I've understood, casual. Polite: Wakarimashita."
+        },
+        {
+          "who": "E",
+          "romaji": "Hontō ni wakatta?",
+          "kana": "ほんとうにわかった？",
+          "say": "本当にわかった？",
+          "tr": {
+            "en": "Did you really get it?"
+          },
+          "note": "Hontō ni: really, truly."
+        },
+        {
+          "who": "R",
+          "romaji": "… Saisho wa, doko datta kke?",
+          "kana": "…さいしょは、どこだったっけ？",
+          "say": "[pause] 最初は、どこだったっけ？",
+          "tr": {
+            "en": "…Where was the first one again?"
+          },
+          "note": "Saisho: the first. … kke?: what was it again? For something you were told and have lost."
+        }
+      ]
+    },
+    {
+      "title": "Katakana",
+      "lines": [
+        {
+          "who": "R",
+          "romaji": "Kyō no kaigi, ajenda ga nakute sa.",
+          "kana": "きょうのかいぎ、アジェンダがなくてさ。",
+          "say": "今日の会議、アジェンダがなくてさ。",
+          "tr": {
+            "en": "Today's meeting had no agenda, you see."
+          },
+          "note": "Kaigi: a meeting. Nakute: there wasn't one, and so… Sa keeps the listener with you."
+        },
+        {
+          "who": "E",
+          "romaji": "Ajenda tte, nani?",
+          "kana": "アジェンダって、なに？",
+          "say": "アジェンダって、何？",
+          "tr": {
+            "en": "What's an 'agenda'?"
+          },
+          "note": "A tte, nani?: what is A? Tte picks up the word you just heard."
+        },
+        {
+          "who": "R",
+          "romaji": "Kaigi de hanasu koto no risuto.",
+          "kana": "かいぎではなすことのリスト。",
+          "say": "会議で話すことのリスト。",
+          "tr": {
+            "en": "A list of the things to talk about in the meeting."
+          },
+          "note": "Hanasu koto: things to talk about."
+        },
+        {
+          "who": "E",
+          "romaji": "Fūn. Sorede?",
+          "kana": "ふうん。それで？",
+          "tr": {
+            "en": "Hmm. And then?"
+          },
+          "note": "Fūn: I see, without much interest. Sorede?: and then?"
+        },
+        {
+          "who": "R",
+          "romaji": "Buchō ga \"konsensasu ga hitsuyō da\" tte.",
+          "kana": "ぶちょうが「コンセンサスがひつようだ」って。",
+          "say": "部長が「コンセンサスが必要だ」って。",
+          "tr": {
+            "en": "The manager said, 'We need a consensus.'"
+          },
+          "note": "Buchō: the department manager. Hitsuyō: necessary. Tte at the end: he said."
+        },
+        {
+          "who": "E",
+          "romaji": "Konsensasu tte, dō iu imi?",
+          "kana": "コンセンサスって、どういういみ？",
+          "say": "コンセンサスって、どういう意味？",
+          "tr": {
+            "en": "What does 'consensus' mean?"
+          },
+          "note": "Imi: meaning. A tte, dō iu imi?: what does A mean?",
+          "more": {
+            "Forms": [
+              "Konsensasu tte, dō iu imi? コンセンサスって、どういう意味？ Casual: to family and friends.",
+              "Konsensasu wa, dō iu imi desu ka? コンセンサスは、どういう意味ですか？ Polite: at work.",
+              "Repeat the word exactly as you heard it, even if you cannot spell it, then add tte."
+            ],
+            "Use it": [
+              "Zangyō tte, dō iu imi desu ka? What does zangyō mean? (It means overtime.)",
+              "Kore wa nihongo de nan desu ka? What is this in Japanese? For a thing you can point at."
+            ],
+            "Don't confuse with": [
+              "Dō iu koto? What do you mean by that? It asks about the whole situation, and can sound annoyed.",
+              "Nan desu ka? What is it? It asks what a thing is, not what a word means."
+            ],
+            "Careful": "Japanese offices are full of English words in katakana (ajenda, konsensasu, pendingu) that Japanese people ask about too. Nobody minds the question."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Minna no iken ga onaji, tte koto.",
+          "kana": "みんなのいけんがおなじ、ってこと。",
+          "say": "みんなの意見が同じ、ってこと。",
+          "tr": {
+            "en": "It means everyone has the same opinion."
+          },
+          "note": "Iken: opinion. Onaji: the same. … tte koto: it means that…"
+        },
+        {
+          "who": "E",
+          "romaji": "De, kimatta no?",
+          "kana": "で、きまったの？",
+          "say": "で、決まったの？",
+          "tr": {
+            "en": "So, was anything decided?"
+          },
+          "note": "Kimaru: to be decided. No? at the end asks for an explanation."
+        },
+        {
+          "who": "R",
+          "romaji": "Uun. Pendingu.",
+          "kana": "ううん。ペンディング。",
+          "tr": {
+            "en": "No. It's pending."
+          },
+          "note": "Uun: a casual no (un is yes: listen to the difference). Pendingu: put off, not decided."
+        },
+        {
+          "who": "E",
+          "romaji": "… Sore wa wakaru. Riku no tokui na yatsu da.",
+          "kana": "…それはわかる。リクのとくいなやつだ。",
+          "say": "[pause] それはわかる。リクの得意なやつだ。",
+          "tr": {
+            "en": "…That one I know. It's what you do best."
+          },
+          "note": "Tokui: what you are good at. Yatsu: that thing, casual."
+        }
+      ]
+    },
+    {
+      "title": "Renshū",
+      "lines": [
+        {
+          "who": "E",
+          "romaji": "Kaisha ni, Myanmā kara kōhai ga kita n da. Nihongo no renshū, tetsudatte. Riku wa buchō ne.",
+          "kana": "かいしゃに、ミャンマーからこうはいがきたんだ。にほんごのれんしゅう、てつだって。リクはぶちょうね。",
+          "say": "会社に、ミャンマーから後輩が来たんだ。日本語の練習、手伝って。リクは部長ね。",
+          "tr": {
+            "en": "A new colleague from Myanmar has joined my company. Help me with Japanese practice. You're the manager."
+          },
+          "note": "Kōhai: someone who joined after you. Renshū: practice. Tetsudatte: help me. Emi rehearses what she will teach."
+        },
+        {
+          "who": "R",
+          "romaji": "Ii yo. … Kore, sanji made ni kopī shite, kaigishitsu ni motte kite.",
+          "kana": "いいよ。…これ、さんじまでにコピーして、かいぎしつにもってきて。",
+          "say": "いいよ。[pause] これ、三時までにコピーして、会議室に持ってきて。",
+          "tr": {
+            "en": "All right. …Copy this by three and bring it to the meeting room."
+          },
+          "note": "Sanji made ni: by three o'clock. Kopī suru: to photocopy. Kaigishitsu: meeting room. Motte kuru: to bring. A manager speaks casually to his staff."
+        },
+        {
+          "who": "E",
+          "romaji": "Sumimasen, mō ichido onegai shimasu.",
+          "kana": "すみません、もういちどおねがいします。",
+          "say": "すみません、もう一度お願いします。",
+          "tr": {
+            "en": "Excuse me, once more, please."
+          },
+          "note": "Mō ichido: one more time. Onegai shimasu: please. The sentence to learn first.",
+          "more": {
+            "Forms": [
+              "Mō ikkai itte. もう一回言って。 Casual: to family and friends.",
+              "Mō ichido onegai shimasu. もう一度お願いします。 Polite: at work, in a shop, at the office.",
+              "Mō ichido itte itadakemasu ka? もう一度言っていただけますか？ Very polite: to a customer or a director."
+            ],
+            "Use it": [
+              "Sumimasen, mō ichido onegai shimasu. Start with sumimasen: it makes any request softer.",
+              "Sumimasen, saigo no tokoro o mō ichido onegai shimasu. The last part once more, please."
+            ],
+            "Don't confuse with": [
+              "Mō ichido and mō ikkai mean the same: one more time. Ikkai is the everyday word, ichido the more careful one.",
+              "Mō ii desu. That's enough, no more. Mō with ii is a refusal, not a request."
+            ],
+            "Careful": "At work, do not say E? or Nani? to a senior: it sounds rude. And do not say hai when you have not understood: hai only means I am listening, but people will take it as I understood."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Kore, sanji made ni kopī shite, kaigishitsu ni motte kite.",
+          "kana": "これ、さんじまでにコピーして、かいぎしつにもってきて。",
+          "say": "これ、三時までにコピーして、会議室に持ってきて。",
+          "tr": {
+            "en": "Copy this by three and bring it to the meeting room."
+          },
+          "note": "He says it again at exactly the same speed. Asking for once more does not always get you slower."
+        },
+        {
+          "who": "E",
+          "romaji": "Sumimasen, motto yukkuri onegai shimasu.",
+          "kana": "すみません、もっとゆっくりおねがいします。",
+          "say": "すみません、もっとゆっくりお願いします。",
+          "tr": {
+            "en": "Excuse me, more slowly, please."
+          },
+          "note": "Motto yukkuri: more slowly. The second sentence to learn."
+        },
+        {
+          "who": "R",
+          "romaji": "Kore o, kopī shite kudasai.",
+          "kana": "これを、コピーしてください。",
+          "say": "[slowly] これを、コピーしてください。",
+          "tr": {
+            "en": "Please copy this."
+          },
+          "note": "… te kudasai: please do… Slower, and politer too."
+        },
+        {
+          "who": "E",
+          "romaji": "Hai. Sanji made desu ne?",
+          "kana": "はい。さんじまでですね？",
+          "say": "はい。三時までですね？",
+          "tr": {
+            "en": "Yes. By three, is that right?"
+          },
+          "note": "… desu ne?: … is that right? Say the important part back to check it.",
+          "more": {
+            "Forms": [
+              "Sanji made da yo ne? 三時までだよね？ Casual.",
+              "Sanji made desu ne? 三時までですね？ Polite.",
+              "Take the part that matters (a time, a place, a number) and add desu ne?"
+            ],
+            "Use it": [
+              "Kaigishitsu desu ne? The meeting room, is that right?",
+              "Ashita no kuji desu ne? Tomorrow at nine, is that right?",
+              "Kore de ii desu ka? Is this all right? To check the work itself."
+            ],
+            "Careful": "Checking back is not a sign that your Japanese is weak. Japanese colleagues do it all the time, and a wrong guess costs more than a question."
+          }
+        },
+        {
+          "who": "R",
+          "romaji": "Sō desu.",
+          "kana": "そうです。",
+          "tr": {
+            "en": "That's right."
+          }
+        },
+        {
+          "who": "E",
+          "romaji": "Wakarimashita.",
+          "kana": "わかりました。",
+          "tr": {
+            "en": "Understood."
+          },
+          "note": "Wakarimashita: I have understood. Say it only when it is true."
+        },
+        {
+          "who": "R",
+          "romaji": "Sore to, kōhī mo onegai.",
+          "kana": "それと、コーヒーもおねがい。",
+          "say": "それと、コーヒーもお願い。",
+          "tr": {
+            "en": "And a coffee too, please."
+          },
+          "note": "Sore to: and also. Kōhī (coffee) and kopī (a copy): the long vowel is the difference."
+        },
+        {
+          "who": "E",
+          "romaji": "Sumimasen, wakarimasen.",
+          "kana": "すみません、わかりません。",
+          "say": "[pause] すみません、わかりません。",
+          "tr": {
+            "en": "I'm sorry, I don't understand."
+          },
+          "note": "Wakarimasen: I don't understand. She understood the copies perfectly."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "You did not catch it. Casual: E? Nani? Mō ikkai itte. Polite: Sumimasen, mō ichido onegai shimasu.",
+    "Too fast. Casual: Motto yukkuri itte. Polite: Motto yukkuri onegai shimasu.",
+    "A word you do not know. Casual: A tte, nani? A tte, dō iu imi? Polite: A wa, dō iu imi desu ka?",
+    "Check before you start: say the important part back with desu ne? Sanji made desu ne?",
+    "Wakatta (casual) and Wakarimashita (polite): I've understood. Wakarimasen: I don't understand. Hai alone only means I'm listening.",
+    "What was it again? … kke? Doko datta kke?",
+    "Long vowels change the word: kopī is a copy, kōhī is coffee."
+  ],
+  "questions": [
+    {
+      "q": "Your manager speaks too fast. What do you say?",
+      "options": [
+        "Motto yukkuri onegai shimasu.",
+        "Motto yukkuri itte.",
+        "E? Nani?"
+      ],
+      "answer": 0,
+      "why": "Onegai shimasu makes it polite. Itte and E? Nani? are for family and friends."
+    },
+    {
+      "q": "Why does Emi ask Riku to say it once more the second time?",
+      "options": [
+        "Her earphones are still in.",
+        "She did not take the rubbish out.",
+        "Riku spoke too fast."
+      ],
+      "answer": 1,
+      "why": "Ā, gomi. Kikoeta: she heard. She is putting off the answer."
+    },
+    {
+      "q": "You hear the word zangyō at work and do not know it. What do you ask?",
+      "options": [
+        "Zangyō, mō ichido?",
+        "Zangyō desu ne?",
+        "Zangyō wa, dō iu imi desu ka?"
+      ],
+      "answer": 2,
+      "why": "Dō iu imi desu ka?: what does it mean? Desu ne? checks something you already understood."
+    },
+    {
+      "q": "How does Emi check the time she was given?",
+      "options": [
+        "Sanji made desu ne?",
+        "Sanji wa nani?",
+        "Sanji, wakarimasen."
+      ],
+      "answer": 0,
+      "why": "Say the important part back and add desu ne?"
+    },
+    {
+      "q": "What does Emi not understand at the end?",
+      "options": ["The copies.", "The meeting room.", "The coffee."],
+      "answer": 2,
+      "why": "Sore to, kōhī mo onegai. She understood everything until then."
+    }
+  ]
+}
