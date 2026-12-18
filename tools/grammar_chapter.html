@@ -92,7 +92,7 @@ input.good{border-color:var(--ok);background:var(--okbg)} input.wrong{border-col
 footer{text-align:center;color:var(--mut);font-size:13px;padding:8px}
 .langs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;color:var(--mut);font-size:13px;padding:0 8px 18px}
 .langs a{color:var(--acc)}.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
-.langs:empty,body[data-offline] .langs{display:none}
+.langs:empty,body[data-offline] .langs{display:none}/*__MOTION_CSS__*/
 </style>
 </head>
 <body>
@@ -257,7 +257,7 @@ function speak(root){const sec=el("section",null,`<h2><span class="n">6</span><s
 function quiz(root){const sec=el("section",null,`<h2><span class="n">7</span><span${lc()}>${u("quiz")}</span></h2>`);const box=el("div"),sc=el("p","score");let good=0,done=0;
   const show=()=>sc.innerHTML=`<span${lc()}>${u("score")}</span>: ${good} / ${L.quiz.length}`+(done==L.quiz.length?(good==L.quiz.length?" 🎉":""):"");
   const again=el("button",null,`<span${lc()}>${u("again")}</span>`);again.onclick=()=>{good=done=0;box.innerHTML="";pick(box,L.quiz,null,g=>{done++;if(g)good++;show()});show()};
-  pick(box,L.quiz,null,g=>{done++;if(g)good++;show()});show();sec.append(box,sc,again);root.append(sec)}
+  pick(box,L.quiz,null,g=>{done++;if(g)good++;show()});show();sec.append(box,sc,again);root.append(sec)}/*__MOTION_JS__*/
 
 function render(){DRAWN++;stopSound();document.body.dataset.l=LANG;const app=document.getElementById("app");app.innerHTML="";
   document.getElementById("code").textContent=L.code.toUpperCase();document.getElementById("title").textContent=L.title;

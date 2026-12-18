@@ -19,7 +19,7 @@
   "topic": "Grammar chapters",
   "type": "game",
   "order": 38,
-  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: Spanish \"¿Le llamo a mi papá?\" and \"no le llames\" (Latin American would be \"¿Llamo a mi papá?\", \"no lo llames\"); Vietnamese \"Không, không có.\" as the answer to \"are you awake?\"; Burmese Notice 1, \"မြန်မာလို … \"လား\" ထည့်ရုံနဲ့ မရဘူး\", which can read as if adding လား does not work in Burmese.",
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: Spanish \"¿Le llamo a mi papá?\" and \"no le llames\" (Latin American would be \"¿Llamo a mi papá?\", \"no lo llames\"); Vietnamese \"Không, không có.\" as the answer to \"are you awake?\"; Burmese Notice 1, \"မြန်မာလို … \"လား\" ထည့်ရုံနဲ့ မရဘူး\", which can read as if adding လား does not work in Burmese. The word-motion cards at the end of Notice (cards and drawings by Astra, put into the chapter by Claude): check their hints in Burmese, Spanish, Hindi and Vietnamese, and the widget's labels in those languages (tools/grammar_motion.js).",
   "intro": "Is Lucas awake? No, he isn't, and he says so himself. Did he buy the eggs? No, he didn't, but he bought something that wasn't on the list. Has he finished the shelf? Yes, he has. Is it moving? Yes, it is. And is there any cake in the fridge? Not any more. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "eng/grammar/g038_yes_no_questions/",
   "aud_ext": "mp3?v=2612180542",
@@ -504,6 +504,107 @@
         }
       }
     ],
+    "motion": {
+      "items": [
+        {
+          "art": "window",
+          "clip": "s1_03",
+          "from": "n:The window|h:is|a:open|p:.",
+          "to": "h:Is|n:the window|a:open|p:?",
+          "focus": "h",
+          "badge": "",
+          "quiz": ["The shelf is ready.", "___ the shelf ready?", ["Does", "Is", "Do"], "Is"],
+          "hint": {
+            "en": "Move is before the window. Do the same with am, are, was and were.",
+            "my": "is ကို the window ရဲ့ ရှေ့ပို့ပါ။ am, are, was, were ကိုလည်း ဒီလိုပဲ ရှေ့ပို့ပါ။",
+            "es": "Pon is delante de the window. Haz lo mismo con am, are, was y were.",
+            "hi": "is को the window से पहले रखें। am, are, was और were के साथ भी ऐसा करें।",
+            "vi": "Đưa is lên trước the window. Làm tương tự với am, are, was và were."
+          }
+        },
+        {
+          "art": "milk",
+          "clip": "s2_01",
+          "from": "n:You|v:bought|o:the milk|p:.",
+          "to": "h:Did|n:you|v:buy|o:the milk|p:?",
+          "focus": "v",
+          "badge": "past",
+          "quiz": ["Lucas forgot the eggs.", "Did Lucas ___ the eggs?", ["forgot", "forgets", "forget"], "forget"],
+          "hint": {
+            "en": "Did shows past time. Bought becomes buy. After did, use the base verb.",
+            "my": "အတိတ်ကို did က ပြတယ်။ bought က buy ဖြစ်သွားတယ်။ did နောက်မှာ ကြိယာ မူရင်းပုံစံကို သုံးပါ။",
+            "es": "Did indica el pasado. Bought cambia a buy. Después de did usa la forma base.",
+            "hi": "Did से बीते समय का पता चलता है। Bought से buy बनता है। Did के बाद क्रिया का मूल रूप लगाएँ।",
+            "vi": "Did chỉ quá khứ. Bought đổi thành buy. Sau did, dùng động từ nguyên mẫu."
+          }
+        },
+        {
+          "art": "eggs",
+          "clip": "s2_03",
+          "from": "n:We|v:have|o:some eggs|p:.",
+          "to": "h:Do|n:we|v:have|o:any eggs|p:?",
+          "focus": "",
+          "badge": "",
+          "quiz": ["They need eggs.", "___ they need eggs?", ["Do", "Does", "Are"], "Do"],
+          "hint": {
+            "en": "With we or they, add do. Here some becomes any in the question.",
+            "my": "we နဲ့ they ဆိုရင် ရှေ့မှာ do ထည့်ပါ။ ဒီမေးခွန်းမှာ some က any ဖြစ်သွားတယ်။",
+            "es": "Con we o they, añade do. En esta pregunta some cambia a any.",
+            "hi": "we या they के साथ शुरू में do लगाएँ। इस सवाल में some की जगह any आता है।",
+            "vi": "Với we hoặc they, thêm do vào đầu câu. Trong câu hỏi này, some đổi thành any."
+          }
+        },
+        {
+          "art": "list",
+          "clip": "s2_07",
+          "from": "n:The list|v:says|o:\"chocolate\"|p:.",
+          "to": "h:Does|n:the list|v:say|o:\"chocolate\"|p:?",
+          "focus": "v",
+          "badge": "-s",
+          "quiz": ["Emma likes chocolate.", "Does Emma ___ chocolate?", ["likes", "like", "liking"], "like"],
+          "hint": {
+            "en": "Does takes the -s. Says becomes say. Use the base verb after does.",
+            "my": "-s ကို does က ယူသွားတယ်။ says က say ဖြစ်သွားတယ်။ does နောက်မှာ ကြိယာ မူရင်းပုံစံကို သုံးပါ။",
+            "es": "Does lleva la -s. Says cambia a say. Después de does usa la forma base.",
+            "hi": "-s अब does में है। Says से say बनता है। Does के बाद क्रिया का मूल रूप लगाएँ।",
+            "vi": "Does mang đuôi -s. Says đổi thành say. Sau does, dùng động từ nguyên mẫu."
+          }
+        },
+        {
+          "art": "shelf",
+          "clip": "s3_07",
+          "from": "n:It|h:will|v:fall down|p:.",
+          "to": "h:Will|n:it|v:fall down|p:?",
+          "focus": "h",
+          "badge": "",
+          "quiz": ["Lucas can fix it.", "___ Lucas fix it?", ["Does", "Is", "Can"], "Can"],
+          "hint": {
+            "en": "Move will or can to the front. Leave the main verb where it is.",
+            "my": "will ဒါမှမဟုတ် can ကို ရှေ့ပို့ပါ။ အဓိကကြိယာကို နေရာမပြောင်းပါနဲ့။",
+            "es": "Pon will o can al principio. Deja el verbo principal en su sitio.",
+            "hi": "will या can को शुरू में रखें। मुख्य क्रिया को अपनी जगह पर रहने दें।",
+            "vi": "Đưa will hoặc can lên đầu câu. Giữ nguyên vị trí của động từ chính."
+          }
+        },
+        {
+          "art": "cake",
+          "clip": "s4_01",
+          "reply": "s4_02",
+          "from": "h:Is|n:there|c:any cake|o:in the fridge|p:?",
+          "to": "a:No,|n:there|h:isn't|p:.",
+          "focus": "h",
+          "badge": "",
+          "quiz": ["Is there any milk?", "No, there ___.", ["isn't", "aren't", "doesn't"], "isn't"],
+          "hint": {
+            "en": "Keep there. For a negative answer, is becomes isn’t.",
+            "my": "there ကို ဆက်သုံးပါ။ ငြင်းတဲ့အဖြေမှာ is က isn’t ဖြစ်သွားတယ်။",
+            "es": "Conserva there. En la respuesta negativa, is cambia a isn’t.",
+            "hi": "there को रहने दें। जब जवाब नहीं हो तो is की जगह isn’t लगाएँ।",
+            "vi": "Giữ lại there. Khi trả lời phủ định, is đổi thành isn’t."
+          }
+        }
+      ]
+    },
     "rule": {
       "points": {
         "my": [

@@ -1,0 +1,67 @@
+/* Word motion (tools/grammar_motion.js): written into a chapter that has "motion" in its lesson file. First made by Astra, December 2026. */
+.wm{--dark:#173952;--teal:#09685e;--edge:#c4ddd5;color:var(--dark);background:#fff;border:1px solid var(--edge);border-radius:19px;overflow:hidden;margin:14px 0 20px;scroll-margin-top:116px;box-shadow:0 4px 0 #e5f2ec;line-height:1.45}
+.wm *{box-sizing:border-box}
+.wm [hidden]{display:none!important}
+.wm:focus-visible,.wm :focus-visible,.wm_jump:focus-visible{outline:3px solid #a84700;outline-offset:-3px}
+.wm_hero{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(108deg,#e6f8ee 30%,#bdebdc);padding:12px 5%;position:relative;isolation:isolate}
+.wm_hero:before{content:"";position:absolute;inset:0 0 0 56%;background:radial-gradient(#418d7540 1px,transparent 1.5px) 0 0/12px 12px;z-index:-1}
+.wm_pic{width:30%;max-width:177px;flex:none}
+.wm_pic svg{width:100%;display:block;overflow:visible}
+.wm_left{max-width:66%}
+.wm_meta{font-size:13px;letter-spacing:.04em;font-weight:740;color:var(--teal);white-space:pre-wrap}
+.wm h3{font-size:clamp(20px,4vw,28px);font-weight:800;line-height:1.2;margin:5px 0 0;letter-spacing:-.025em}
+.wm:lang(my),.wm:lang(my) h3{line-height:1.9;letter-spacing:0}
+.wm:lang(hi) h3{line-height:1.5}
+.wm button,.wm_jump{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--teal);border:1px solid var(--edge);background:#fff;font-size:15px;font-weight:670;border-radius:12px;line-height:1.5;cursor:pointer}
+.wm_jump{padding:8px 14px;text-decoration:none;margin:2px 6px 12px 0;background:#ddf5ec}
+.wm button:active,.wm_jump:active{transform:translateY(1px)}
+.wm button:hover,.wm_jump:hover{border-color:var(--teal)}
+.wm button svg,.wm_jump svg{flex:none}
+.wm_nav{display:flex;gap:5px;margin:12px 4% 0}
+.wm_nav button{position:relative;padding:0;flex:1;color:#466278;background:#f2f6f8;border:1px solid transparent;gap:2px;border-radius:9px}
+.wm_nav button svg{width:15px;color:#137054}
+.wm_nav button[aria-current=step],.wm button.wm_main{color:white;background:var(--teal);border-color:var(--teal)}
+.wm_nav button[aria-current=step] svg{color:white}
+.wm_panel{text-align:center;padding:0 3% 8px}
+.wm_original{padding-top:15px;font-size:17px;font-weight:550;color:#465f70;line-height:1.4}
+.wm_sr{position:absolute!important;clip:rect(0,0,0,0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.wm_track{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px;padding:48px 0 16px;font-size:clamp(16px,4.65vw,24px);font-weight:720;line-height:1.45}
+.wm[data-mode=before] .wm_original{color:var(--teal);font-weight:650}
+.wm_original:lang(my){line-height:1.85}
+.wm_tail{display:inline-flex;align-items:center;gap:4px}
+.wm_suffix{color:#8c3a0c;background:#ffcf80;border-radius:4px}
+.wm button[aria-disabled=true]{opacity:.65;cursor:wait}
+.wm[data-mode=test] .wm_track,.wm[data-mode=won] .wm_track{padding:14px 0 6px}
+.wm_tile{padding:.36em .5em;border-radius:10px;box-shadow:inset 0 -3px #19395715;position:relative;background:#f1f3f5}
+.wm_n{color:#174b7d;background:#ddecff}
+.wm_h{color:#6c3411;background:#ffd385}
+.wm_v{color:#115447;background:#c7f0da}
+.wm_p{box-shadow:none;padding:0;background:none;margin-left:0}
+.wm_focus{outline:2px dashed #b65c18;outline-offset:3px}
+.wm_badge{position:absolute;left:50%;bottom:calc(100% + 7px);transform:translateX(-50%);background:#984613;color:white;border-radius:8px;font-size:14px;padding:2px 9px;white-space:nowrap;z-index:4;line-height:1.8}
+.wm_status{min-height:2.9em;font-size:16px;max-width:33em;margin:0 auto;color:#345469}
+.wm_choices,.wm_controls,.wm_settings{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 3%}
+.wm_choices button{font-size:18px;color:var(--dark);min-width:68px}
+.wm_choices .wm_no{border-color:#c45738;background:#fff0ea}
+.wm_choices .wm_yes{opacity:1;color:#094038;background:#acedd2;border-color:#2d906d}
+.wm button.wm_try{background:#fff2cf;color:#784515;border-color:#f6d388}
+.wm_settings{border-top:1px solid #e2eceb;background:#f8fbfa;font-size:14px;gap:4px 16px;margin-top:8px;padding:3px 4%;color:#415d6d}
+.wm_settings label,.wm_count{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer}
+.wm_settings input{width:18px;height:18px;margin:0;accent-color:var(--teal)}
+.wm_count{margin-left:auto;color:var(--teal);font-weight:700;cursor:default}
+.wm_active .wm_tilt,.wm_active .wm_breeze,.wm_active .wm_pop,.wm_active .wm_vanish{transform-box:fill-box;transform-origin:center bottom;animation:wm_wiggle 1.25s ease-in-out}
+.wm_active .wm_breeze{transform-origin:center top}
+.wm_active .wm_pop{animation-name:wm_bob}
+.wm_active .wm_vanish{animation:wm_fade .65s .35s both}
+@keyframes wm_wiggle{25%{transform:rotate(7deg)}55%{transform:rotate(-5deg)}75%{transform:rotate(3deg)}}
+@keyframes wm_bob{45%{transform:translateY(-12px)}}
+@keyframes wm_fade{to{opacity:0;transform:scale(.75)}}
+@media(max-width:520px){
+.wm_hero{padding:14px 4%}.wm_pic{width:33%}.wm_nav{gap:3px;margin:9px 3% 0}
+.wm_nav button svg{width:12px}.wm button{font-size:14px;padding:7px 9px}
+.wm_nav button{padding:0}.wm_choices button{font-size:17px}
+.wm_track{gap:5px}.wm_tile{padding:.42em .32em}.wm_tail{gap:2px}.wm_p{padding:0}.wm_status{font-size:15px}
+.wm_controls{gap:6px}.wm_settings{gap:0 10px;font-size:13px}
+.wm_controls button{flex:auto}.wm_jump{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.wm .wm_active *{animation:none}.wm button:active{transform:none}}

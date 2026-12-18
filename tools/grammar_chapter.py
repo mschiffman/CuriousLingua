@@ -18,6 +18,8 @@ Run it again after editing a chapter, and after an audio upload (the page carrie
 Pictures are optional: img/grammar/<course>/<slug>/1.jpg ... one per scene, written into the page so the offline copy has them.
 A rule may have one picture of its own, shown above its points and opened full size by a tap:
 "rule": {"figure": {"img": "in_on_at.jpg", "alt": "..."}}, a file in img/grammar/<course>/ (README, "Grammar chapters").
+A chapter may show its sentences changing word by word ("motion": {"items": [...]}): the widget at the end of Notice,
+written into the page from tools/grammar_motion.js and .css, with its drawings from img/grammar/<course>/<slug>/motion/.
 Standard library only.
 """
 import base64, html, json, os, re, sys
@@ -83,6 +85,42 @@ def wanted(ch):
     return rows
 
 
+def motion(ch, rel, strand, course, name, keys):
+    """The word-motion widget of a chapter that has "motion": (its styles, its script), or ("", "") for a chapter without.
+    Each card is one sentence turning into another: "from" and "to" are id:words groups between bars, and groups with
+    the same id travel together (n the subject, h the verb that moves or is added, v the main verb, p the full stop
+    or question mark; any other id is a plain tile). "clip" (and "reply", the answer to it) is a scene line, s2_01,
+    which Listen plays: the result of the card must be that line. "art": the card's drawing, a file name without .svg."""
+    mo = ch.get("motion")
+    if not mo:
+        return "", ""
+    words = lambda spec: re.sub(r" ([?.!])", r"\1", " ".join(x.split(":", 1)[1] for x in spec.split("|")))
+    art, folder = {}, os.path.join(ROOT, "img", strand, course, name, "motion")
+    for n, it in enumerate(mo["items"], 1):
+        for side in ("from", "to"):
+            ids = [x.split(":", 1)[0] for x in it[side].split("|")]
+            if len(set(ids)) != len(ids):
+                print(f"   {rel}: motion card {n}: an id is used twice in \"{side}\" (the words cannot be followed)")
+        for key, side in [(it["clip"], "from" if it.get("reply") else "to")] + ([(it["reply"], "to")] if it.get("reply") else []):
+            m = re.fullmatch(r"s(\d+)_(\d+)", key)
+            line = m and int(m[1]) <= len(ch["scenes"]) and int(m[2]) <= len(ch["scenes"][int(m[1]) - 1]["lines"]) and ch["scenes"][int(m[1]) - 1]["lines"][int(m[2]) - 1]
+            if not line or key not in keys:
+                print(f"   {rel}: motion card {n}: no scene line {key} (Listen has nothing to play)")
+            elif words(it[side]) != plain(line["text"]):
+                print(f"   {rel}: motion card {n}: the card says \"{words(it[side])}\", the recorded line {key} says \"{plain(line['text'])}\"")
+        quiz = it.get("quiz") or ["", "", [], ""]
+        if quiz[1].count("___") != 1 or quiz[2].count(quiz[3]) != 1:
+            print(f"   {rel}: motion card {n}: \"quiz\" needs one ___ and its answer once among the choices")
+        f = os.path.join(folder, it.get("art", "") + ".svg")
+        if os.path.exists(f):
+            art[it["art"]] = open(f, encoding="utf-8-sig").read().strip()
+        else:
+            print(f"   {rel}: motion card {n}: drawing missing: img/{strand}/{course}/{name}/motion/{it.get('art', '')}.svg (the card is shown without it)")
+    read = lambda f: open(os.path.join(ROOT, "tools", f), encoding="utf-8").read().strip("\n")
+    js = read("grammar_motion.js").replace("/*__ART__*/{}", json.dumps(art, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    return "\n" + read("grammar_motion.css"), "\n" + js
+
+
 def one(path):
     doc = json.load(open(path, encoding="utf-8"))
     ch = doc.get("chapter")
@@ -138,6 +176,7 @@ def one(path):
     own = f"{course}/{strand}/{name}.html"
     pages = {k: own if i == 0 else lib.lang_url(seen, k) for i, k in enumerate(langs)}
     template = open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
+    wm_css, wm_js = motion(ch, rel, strand, course, name, keys)   # nothing at all for a chapter without "motion": its page is unchanged
     made, total = 0, 0
     for k in langs or [None]:
         prel = pages.get(k, own)
@@ -160,6 +199,8 @@ def one(path):
                 .replace("__META__", meta)
                 .replace("__LANGS__", links)
                 .replace("__FONTS__", fonts(ch["langs"]))
+                .replace("/*__MOTION_CSS__*/", wm_css)
+                .replace("/*__MOTION_JS__*/", wm_js)
                 .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
                 .replace("/*__KEYS__*/{}", json.dumps(keys))
                 .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": "", "base": base,   # no clip folder beside a chapter's page: it plays from R2, its one-file copy has them inside
@@ -176,7 +217,7 @@ def one(path):
             made += 1
         total += len(page.encode("utf-8"))
     more = f" + {len(langs) - 1} language pages" if langs else ""
-    print(f"  {rel:<44} {total / 1024 / max(1, len(langs)):5.0f} KB  {len(clips)} clips  {scene_pics}/{len(ch['scenes'])} pictures{' + rule picture' if 'fig' in img else ''}{more}" + ("" if made else "   (no change)"))
+    print(f"  {rel:<44} {total / 1024 / max(1, len(langs)):5.0f} KB  {len(clips)} clips  {scene_pics}/{len(ch['scenes'])} pictures{' + rule picture' if 'fig' in img else ''}{' + word motion' if wm_js else ''}{more}" + ("" if made else "   (no change)"))
     return True
 
 
