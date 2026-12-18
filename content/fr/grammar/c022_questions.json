@@ -1,8 +1,9 @@
 {
   "code": "C22",
+  "video": "https://youtube.com/shorts/BtDnXJjQnnE",
   "title": "Poser une question : oui, non, si",
   "subtitle": "Three ways to ask a yes/no question (Tu viens ? Est-ce que tu viens ? Venez-vous ?), the answers oui, non and si, moi aussi and moi non plus, and the tags of real speech: hein ? non ? c'est ça ?",
-  "seo_title": "How to Ask Questions in French: Est-ce que, Inversion, Oui / Non / Si and Tag Questions (hein ? non ?)",
+  "seo_title": "How to Ask Questions in French: Est-ce que, Inversion, Oui / Si",
   "keywords": [
     "questions",
     "French questions",
@@ -31,7 +32,7 @@
   "review": "Written by Claude on 18 December 2026, planned from Grammaire progressive du français A2-B1 (page 18, La négation et l'interrogation (1); page 148 for inversion) with Complete French Grammar as second reference; the French companion of the English chapter G38. No n'est-ce pas, at Marissa's request: the tags are the ones people say. Check the French, the English explanations and the answers.",
   "intro": "Lucas is watching the match and says oui to everything, which is a mistake. He loves Emma's soup, si, si, and would like to know if there is any bread. They are not lost, it is a shortcut, and that is not the same cow. And on the phone with his boss he asks his questions back to front, which Emma finds delightful. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
   "aud_dir": "fr/grammar/c022_questions/",
-  "aud_ext": "mp3?v=pending",
+  "aud_ext": "mp3?v=2612180625",
   "voice": {
     "E": "q3NYiGPH7m2zMHydaJVv",
     "L": "fUzMXGEwYWmfjFB2ZfeA"
@@ -42,9 +43,7 @@
     "fr/grammar/c001_passe_compose_avoir"
   ],
   "chapter": {
-    "langs": [
-      "en"
-    ],
+    "langs": ["en"],
     "subtitle": {
       "en": "Three ways to ask a yes/no question (Tu viens ? Est-ce que tu viens ? Venez-vous ?), the answers oui, non and si, moi aussi and moi non plus, and the tags of real speech: hein ? non ? c'est ça ?"
     },
@@ -369,86 +368,44 @@
         {
           "title": "Three ways to ask",
           "rows": [
-            [
-              "everyday: the voice goes up",
-              "[[Tu viens]] ?"
-            ],
-            [
-              "neutral, clear, good on the phone",
-              "[[Est-ce que]] tu viens ?"
-            ],
-            [
-              "formal, written",
-              "[[Venez-vous]] ?"
-            ]
+            ["everyday: the voice goes up", "[[Tu viens]] ?"],
+            ["neutral, clear, good on the phone", "[[Est-ce que]] tu viens ?"],
+            ["formal, written", "[[Venez-vous]] ?"]
           ]
         },
         {
           "title": "Inversion (formal)",
           "rows": [
-            [
-              "vous",
-              "[[Avez-vous]] l'heure ?"
-            ],
+            ["vous", "[[Avez-vous]] l'heure ?"],
             [
               "il / elle / on: -t- between two vowels",
               "[[A-t-il]] appelé ? · [[Parle-t-elle]] anglais ?"
             ],
-            [
-              "with a noun",
-              "Le train [[est-il]] à l'heure ?"
-            ]
+            ["with a noun", "Le train [[est-il]] à l'heure ?"]
           ]
         },
         {
           "title": "oui, non, si",
           "rows": [
-            [
-              "Tu viens ?",
-              "[[Oui]]. (I am) · [[Non]]. (I'm not)"
-            ],
-            [
-              "Tu viens pas ?",
-              "[[Si]] ! (I am) · [[Non]]. (I'm not)"
-            ]
+            ["Tu viens ?", "[[Oui]]. (I am) · [[Non]]. (I'm not)"],
+            ["Tu viens pas ?", "[[Si]] ! (I am) · [[Non]]. (I'm not)"]
           ]
         },
         {
           "title": "So do I, neither do I",
           "rows": [
-            [
-              "J'adore le fromage.",
-              "[[Moi aussi]]. · Pas moi."
-            ],
-            [
-              "J'aime pas le lundi.",
-              "[[Moi non plus]]. · Moi, si."
-            ]
+            ["J'adore le fromage.", "[[Moi aussi]]. · Pas moi."],
+            ["J'aime pas le lundi.", "[[Moi non plus]]. · Moi, si."]
           ]
         },
         {
           "title": "Tags",
           "rows": [
-            [
-              "Il fait froid, [[hein ?]]",
-              "… isn't it?"
-            ],
-            [
-              "Tu as les clés, [[non ?]]",
-              "… haven't you?"
-            ],
-            [
-              "Vous êtes Lucas, [[c'est ça ?]]",
-              "… is that right?"
-            ],
-            [
-              "On part à huit heures, [[d'accord ?]]",
-              "… OK?"
-            ],
-            [
-              "C'est un peu cher, [[tu trouves pas ?]]",
-              "… don't you think?"
-            ]
+            ["Il fait froid, [[hein ?]]", "… isn't it?"],
+            ["Tu as les clés, [[non ?]]", "… haven't you?"],
+            ["Vous êtes Lucas, [[c'est ça ?]]", "… is that right?"],
+            ["On part à huit heures, [[d'accord ?]]", "… OK?"],
+            ["C'est un peu cher, [[tu trouves pas ?]]", "… don't you think?"]
           ]
         }
       ]
@@ -510,10 +467,7 @@
         "prompt": {
           "en": "Oui or Si? Look at the question: is it negative?"
         },
-        "labels": [
-          "Oui",
-          "Si"
-        ],
+        "labels": ["Oui", "Si"],
         "items": [
           {
             "s": "Tu aimes le chocolat ? ___, j'adore.",
@@ -540,7 +494,7 @@
             "answer": 0
           },
           {
-            "s": "On a plus de café ? ___, il en reste un peu.",
+            "s": "Il reste pas de café ? ___, un peu.",
             "answer": 1
           },
           {
@@ -558,74 +512,47 @@
         "items": [
           {
             "s": "___ tu viens demain ?",
-            "options": [
-              "Est-ce que",
-              "Est-ce"
-            ],
+            "options": ["Est-ce que", "Est-ce"],
             "answer": 0
           },
           {
             "s": "___ il a téléphoné ?",
-            "options": [
-              "Est-ce que",
-              "Est-ce qu'"
-            ],
+            "options": ["Est-ce que", "Est-ce qu'"],
             "answer": 1
           },
           {
             "s": "At a hotel desk: ___ une réservation, madame ?",
-            "options": [
-              "Avez-vous",
-              "Est-ce que avez-vous"
-            ],
+            "options": ["Avez-vous", "Est-ce que avez-vous"],
             "answer": 0
           },
           {
             "s": "Formal: ___ téléphoné ?",
-            "options": [
-              "A-il",
-              "A-t-il"
-            ],
+            "options": ["A-il", "A-t-il"],
             "answer": 1
           },
           {
             "s": "J'aime pas le lundi. Moi ___.",
-            "options": [
-              "aussi",
-              "non plus"
-            ],
+            "options": ["aussi", "non plus"],
             "answer": 1
           },
           {
             "s": "J'adore ce film. Moi ___.",
-            "options": [
-              "aussi",
-              "non plus"
-            ],
+            "options": ["aussi", "non plus"],
             "answer": 0
           },
           {
             "s": "Tu as soif ? ___",
-            "options": [
-              "Oui, j'ai.",
-              "Oui, j'ai soif."
-            ],
+            "options": ["Oui, j'ai.", "Oui, j'ai soif."],
             "answer": 1
           },
           {
             "s": "On se retrouve à midi, ___ ?",
-            "options": [
-              "d'accord",
-              "moi aussi"
-            ],
+            "options": ["d'accord", "moi aussi"],
             "answer": 0
           },
           {
             "s": "Do you like cheese? = ___",
-            "options": [
-              "Tu aimes le fromage ?",
-              "Fais-tu aimer le fromage ?"
-            ],
+            "options": ["Tu aimes le fromage ?", "Fais-tu aimer le fromage ?"],
             "answer": 0
           }
         ]
@@ -638,46 +565,31 @@
         "items": [
           {
             "s": "___ que tu as vu mes lunettes ?",
-            "answers": [
-              "Est-ce"
-            ]
+            "answers": ["Est-ce"]
           },
           {
             "s": "Tu veux pas de dessert ? ___, bien sûr !",
-            "answers": [
-              "Si"
-            ]
+            "answers": ["Si"]
           },
           {
             "s": "Je comprends rien. Moi non ___.",
-            "answers": [
-              "plus"
-            ]
+            "answers": ["plus"]
           },
           {
             "s": "J'ai sommeil. Moi ___.",
-            "answers": [
-              "aussi"
-            ]
+            "answers": ["aussi"]
           },
           {
             "s": "Est-ce ___ vient ce soir ? (il)",
-            "answers": [
-              "qu'il"
-            ]
+            "answers": ["qu'il"]
           },
           {
             "s": "Tu as fini ? Non, pas ___. (not yet)",
-            "answers": [
-              "encore"
-            ]
+            "answers": ["encore"]
           },
           {
             "s": "Il fait chaud ici, ___ ? (the everyday tag)",
-            "answers": [
-              "hein",
-              "non"
-            ]
+            "answers": ["hein", "non"]
           }
         ]
       },
@@ -686,33 +598,23 @@
         "items": [
           {
             "s": "Est-ce que parles-tu français ?",
-            "answers": [
-              "Est-ce que tu parles français ?"
-            ]
+            "answers": ["Est-ce que tu parles français ?"]
           },
           {
             "s": "Est-ce que il vient ?",
-            "answers": [
-              "Est-ce qu'il vient ?"
-            ]
+            "answers": ["Est-ce qu'il vient ?"]
           },
           {
             "s": "A il appelé ?",
-            "answers": [
-              "A-t-il appelé ?"
-            ]
+            "answers": ["A-t-il appelé ?"]
           },
           {
             "s": "Tu viens pas ? Oui, je viens.",
-            "answers": [
-              "Tu viens pas ? Si, je viens."
-            ]
+            "answers": ["Tu viens pas ? Si, je viens."]
           },
           {
             "s": "J'aime pas le café. Moi aussi.",
-            "answers": [
-              "J'aime pas le café. Moi non plus."
-            ]
+            "answers": ["J'aime pas le café. Moi non plus."]
           }
         ]
       },
@@ -721,34 +623,22 @@
         "items": [
           {
             "say": "Il est là ?",
-            "options": [
-              "Il est là.",
-              "Il est là ?"
-            ],
+            "options": ["Il est là.", "Il est là ?"],
             "answer": 1
           },
           {
             "say": "Tu as faim.",
-            "options": [
-              "Tu as faim.",
-              "Tu as faim ?"
-            ],
+            "options": ["Tu as faim.", "Tu as faim ?"],
             "answer": 0
           },
           {
             "say": "On part demain ?",
-            "options": [
-              "On part demain.",
-              "On part demain ?"
-            ],
+            "options": ["On part demain.", "On part demain ?"],
             "answer": 1
           },
           {
             "say": "C'est fini.",
-            "options": [
-              "C'est fini.",
-              "C'est fini ?"
-            ],
+            "options": ["C'est fini.", "C'est fini ?"],
             "answer": 0
           }
         ]
@@ -763,29 +653,17 @@
     "quiz": [
       {
         "s": "At home, 'Are you coming?' is usually:",
-        "options": [
-          "Viens-tu ?",
-          "Tu viens ?",
-          "Es-tu venant ?"
-        ],
+        "options": ["Viens-tu ?", "Tu viens ?", "Es-tu venant ?"],
         "answer": 1
       },
       {
         "s": "___ ta sœur a réservé une table ?",
-        "options": [
-          "Est-ce que",
-          "Est-ce",
-          "Est que"
-        ],
+        "options": ["Est-ce que", "Est-ce", "Est que"],
         "answer": 0
       },
       {
         "s": "Tu as pas froid ? ___, j'ai très froid.",
-        "options": [
-          "Oui",
-          "Si",
-          "Non"
-        ],
+        "options": ["Oui", "Si", "Non"],
         "answer": 1
       },
       {
@@ -799,20 +677,12 @@
       },
       {
         "s": "J'ai pas compris. ___",
-        "options": [
-          "Moi aussi.",
-          "Moi non plus.",
-          "Moi si plus."
-        ],
+        "options": ["Moi aussi.", "Moi non plus.", "Moi si plus."],
         "answer": 1
       },
       {
         "s": "'Did you call?' 'Yes, I did.' = Tu as appelé ? ___",
-        "options": [
-          "Oui, j'ai.",
-          "Oui, j'ai fait.",
-          "Oui, j'ai appelé."
-        ],
+        "options": ["Oui, j'ai.", "Oui, j'ai fait.", "Oui, j'ai appelé."],
         "answer": 2
       },
       {
