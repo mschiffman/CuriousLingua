@@ -721,3 +721,22 @@ Living room wall. A new wooden shelf, visibly sloping down to one side, one scre
 **4. The Cake** (4.jpg)
 
 Kitchen, evening. Lucas bending down in front of the open fridge, lit by the fridge light, looking back over his shoulder; the fridge shelf holds one empty cake plate with crumbs. Emma sitting at the table with a cup of tea and a perfectly innocent face, a few crumbs on her jumper.
+
+## G39: if I knew and I wish I knew
+Folder: img\grammar\eng\g039_if_i_knew_i_wish\
+
+**1. The Map** (1.jpg)
+
+Inside a small car stopped at the side of an empty country road, fields on both sides, a signpost outside with its arms broken off. Lucas at the wheel patting his jacket pockets with both hands, looking puzzled; Emma in the passenger seat with her arms folded, looking at him sideways. An empty phone holder on the dashboard.
+
+**2. The Trumpet** (2.jpg)
+
+Living room in the evening, Emma and Lucas side by side on the sofa, both looking at the wall behind them. Emma pressing a cushion over one ear; Lucas with a cup of tea, head tilted, listening hard like a judge at a music competition. A framed picture on the wall hangs slightly crooked, as if shaken; small music notes drawn coming through the wall.
+
+**3. The Haircut** (3.jpg)
+
+Bathroom. Lucas in front of the mirror holding kitchen scissors, a towel round his shoulders, hair on the floor and in the basin; his fringe is cut in a clear diagonal line, much too short on one side, and he looks pleased with it. Emma in the doorway with one hand over her mouth, a woolly hat hanging on the hook beside her.
+
+**4. The Piano** (4.jpg)
+
+Hallway by the front door. Lucas bent slightly forward with one hand pressed to the small of his back and a suffering face; in his other hand, half hidden behind his leg, a tennis racket, with a sports bag at his feet. Emma facing him, phone in hand showing a photo of an upright piano, one eyebrow raised.
