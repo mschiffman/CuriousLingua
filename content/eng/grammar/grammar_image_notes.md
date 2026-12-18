@@ -702,3 +702,22 @@ Kitchen. Emma at the worktop chopping onions, a pan and vegetables set out besid
 **4. Fresh Eggs** (4.jpg)
 
 Living room of a small flat in town, late Sunday morning. Emma on the sofa with a magazine open at a photo of a country cottage with a garden and chickens; Lucas in his dressing gown holding a mug, a wall clock behind him showing ten o'clock, a shop box of eggs on the table.
+
+## G38: Are you …? Do you …? (yes/no questions)
+Folder: img\grammar\eng\g038_yes_no_questions\
+
+**1. Are You Awake?** (1.jpg)
+
+Bedroom at night, lit only by a small bedside lamp on Emma's side. Emma sitting up in bed with the duvet wrapped round her shoulders, looking at the open window, where the curtain is blowing into the room; Lucas flat on his back beside her with his eyes firmly shut and a small, contented smile.
+
+**2. The Shopping List** (2.jpg)
+
+Kitchen, daytime. Lucas just back from the shop, putting a bottle of milk on the table; one shopping bag beside it with a large bar of chocolate clearly sticking out of the top. Emma facing him, holding up a handwritten shopping list in one hand and an empty egg box, open, in the other.
+
+**3. The Shelf** (3.jpg)
+
+Living room wall. A new wooden shelf, visibly sloping down to one side, one screw sticking out. Lucas standing next to it with a screwdriver, one hand casually pressed flat against the shelf to hold it up, trying to look relaxed; Emma facing it with a tall pile of heavy books in her arms, her phone on top of the pile.
+
+**4. The Cake** (4.jpg)
+
+Kitchen, evening. Lucas bending down in front of the open fridge, lit by the fridge light, looking back over his shoulder; the fridge shelf holds one empty cake plate with crumbs. Emma sitting at the table with a cup of tea and a perfectly innocent face, a few crumbs on her jumper.

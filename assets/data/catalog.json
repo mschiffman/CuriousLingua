@@ -2445,6 +2445,21 @@
   "quiz": false
  },
  {
+  "id": "fr/grammar/c022_questions",
+  "url": "fr/grammar/c022_questions.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Poser une question : oui, non, si",
+  "clips": 35,
+  "images": 0,
+  "audio": "pending",
+  "quiz": false
+ },
+ {
   "id": "fr/grammar/c018_merci_pour_de",
   "url": "fr/grammar/c018_merci_pour_de.html",
   "course": "fr",
@@ -5665,6 +5680,21 @@
   "type": "game",
   "title": "if I do and if I did",
   "clips": 31,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/grammar/g038_yes_no_questions",
+  "url": "eng/grammar/g038_yes_no_questions.html",
+  "course": "eng",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Are you …? Do you …? (yes/no questions)",
+  "clips": 41,
   "images": 0,
   "audio": "wired",
   "quiz": false

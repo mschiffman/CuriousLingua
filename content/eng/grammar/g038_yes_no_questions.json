@@ -1,0 +1,1064 @@
+{
+  "code": "G38",
+  "video": "https://youtube.com/shorts/ogxD2QxWthE",
+  "title": "Are you …? Do you …? (yes/no questions)",
+  "subtitle": "yes/no questions: Are you …? Have you …? (the verb goes first) and Do you …? Did you …? (add do); the base verb after do, does, did; short answers: Yes, I am. No, I didn't.",
+  "seo_title": "Yes/No Questions in English: Are You…? Do You…? Did You…? and Short Answers",
+  "tr": {
+    "es": {
+      "title": "Are you …? Do you …? (preguntas de sí o no)"
+    },
+    "hi": {
+      "title": "Are you …? Do you …? (हाँ/ना वाले सवाल)"
+    },
+    "vi": {
+      "title": "Are you …? Do you …? (câu hỏi Yes/No)"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 38,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: Spanish \"¿Le llamo a mi papá?\" and \"no le llames\" (Latin American would be \"¿Llamo a mi papá?\", \"no lo llames\"); Vietnamese \"Không, không có.\" as the answer to \"are you awake?\"; Burmese Notice 1, \"မြန်မာလို … \"လား\" ထည့်ရုံနဲ့ မရဘူး\", which can read as if adding လား does not work in Burmese.",
+  "intro": "Is Lucas awake? No, he isn't, and he says so himself. Did he buy the eggs? No, he didn't, but he bought something that wasn't on the list. Has he finished the shelf? Yes, he has. Is it moving? Yes, it is. And is there any cake in the fridge? Not any more. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g038_yes_no_questions/",
+  "aud_ext": "mp3?v=2612180542",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "questions",
+    "yes/no questions",
+    "closed questions",
+    "question form",
+    "word order",
+    "inversion",
+    "do",
+    "does",
+    "did",
+    "are you",
+    "do you",
+    "did you",
+    "have you",
+    "can you",
+    "is there",
+    "short answers",
+    "yes I am",
+    "no I don't",
+    "negative questions"
+  ],
+  "related": [
+    "eng/grammar/g001_present_simple",
+    "eng/grammar/g004_past_simple",
+    "eng/grammar/g036_can_could_would_you"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "yes/no မေးခွန်းများ − Are you …? Have you …? (ကြိယာက အရှေ့ရောက်) နဲ့ Do you …? Did you …? (do ထည့်)၊ do, does, did နောက်မှာ ကြိယာ မူရင်းပုံစံ၊ အဖြေတို − Yes, I am. No, I didn't.",
+      "en": "yes/no questions: Are you …? Have you …? (the verb goes first) and Do you …? Did you …? (add do); the base verb after do, does, did; short answers: Yes, I am. No, I didn't.",
+      "es": "preguntas de sí o no: Are you …? Have you …? (el verbo va primero) y Do you …? Did you …? (se agrega do); verbo en forma base después de do, does, did; respuestas cortas: Yes, I am. No, I didn't.",
+      "hi": "हाँ/ना वाले सवाल: Are you …? Have you …? (क्रिया आगे आती है) और Do you …? Did you …? (do जुड़ता है); do, does, did के बाद क्रिया का मूल रूप; छोटे जवाब: Yes, I am. No, I didn't.",
+      "vi": "câu hỏi Yes/No: Are you …? Have you …? (động từ đứng đầu) và Do you …? Did you …? (thêm do); động từ nguyên mẫu sau do, does, did; câu trả lời ngắn: Yes, I am. No, I didn't."
+    },
+    "scenes": [
+      {
+        "title": "Are You Awake?",
+        "image_note": "Bedroom at night, lit only by a small bedside lamp on Emma's side. Emma sitting up in bed with the duvet wrapped round her shoulders, looking at the open window, where the curtain is blowing into the room; Lucas flat on his back beside her with his eyes firmly shut and a small, contented smile.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas, [[are you]] awake?",
+            "tr": {
+              "my": "လူးကပ်စ်၊ နိုးနေလား။",
+              "es": "Lucas, ¿estás despierto?",
+              "hi": "लुकास, क्या तुम जाग रहे हो?",
+              "vi": "Lucas, anh còn thức không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[I'm not]].",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မနိုးဘူး။",
+              "es": "No, no estoy despierto.",
+              "hi": "नहीं, नहीं जाग रहा।",
+              "vi": "Không, không có."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Is]] the window open?",
+            "tr": {
+              "my": "ပြတင်းပေါက် ပွင့်နေလား။",
+              "es": "¿Está abierta la ventana?",
+              "hi": "क्या खिड़की खुली है?",
+              "vi": "Cửa sổ có mở không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, [[it is]]. [[Are you]] cold?",
+            "tr": {
+              "my": "အင်း၊ ပွင့်နေတယ်။ မင်း ချမ်းလို့လား။",
+              "es": "Sí, está abierta. ¿Tienes frío?",
+              "hi": "हाँ, खुली है। क्या तुम्हें ठंड लग रही है?",
+              "vi": "Có, đang mở. Em lạnh hả?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes, [[I am]].",
+            "tr": {
+              "my": "အင်း၊ ချမ်းတယ်။",
+              "es": "Sí, tengo frío.",
+              "hi": "हाँ, लग रही है।",
+              "vi": "Ừ, lạnh."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Were you]] cold last night?",
+            "tr": {
+              "my": "မနေ့ညကရော ချမ်းခဲ့လား။",
+              "es": "¿Tuviste frío anoche?",
+              "hi": "क्या कल रात तुम्हें ठंड लगी थी?",
+              "vi": "Tối qua em có lạnh không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes, [[I was]]. [[Were you]]?",
+            "tr": {
+              "my": "အင်း၊ ချမ်းခဲ့တယ်။ ရှင်ရော။",
+              "es": "Sí. ¿Y tú?",
+              "hi": "हाँ, लगी थी। और तुम्हें?",
+              "vi": "Có. Còn anh?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[I wasn't]]. I was asleep. It was lovely.",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မချမ်းခဲ့ဘူး။ ကျွန်တော်က အိပ်ပျော်နေတာ။ ကောင်းလိုက်တာ။",
+              "es": "No. Yo estaba dormido. Era maravilloso.",
+              "hi": "नहीं, नहीं लगी। मैं सो रहा था। बड़ा मज़ा आ रहा था।",
+              "vi": "Không. Anh ngủ rồi mà. Sướng lắm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Shopping List",
+        "image_note": "Kitchen, daytime. Lucas just back from the shop, putting a bottle of milk on the table; one shopping bag beside it with a large bar of chocolate clearly sticking out of the top. Emma facing him, holding up a handwritten shopping list in one hand and an empty egg box, open, in the other.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Did you buy]] the milk?",
+            "tr": {
+              "my": "နို့ ဝယ်ခဲ့လား။",
+              "es": "¿Compraste la leche?",
+              "hi": "क्या तुमने दूध ख़रीदा?",
+              "vi": "Anh mua sữa chưa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, [[I did]].",
+            "tr": {
+              "my": "အင်း၊ ဝယ်ခဲ့တယ်။",
+              "es": "Sí, la compré.",
+              "hi": "हाँ, ख़रीदा।",
+              "vi": "Rồi, mua rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Do we have]] any eggs?",
+            "tr": {
+              "my": "ကြက်ဥ ရှိသေးလား။",
+              "es": "¿Tenemos huevos?",
+              "hi": "क्या हमारे पास अंडे हैं?",
+              "vi": "Nhà mình còn trứng không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[we don't]].",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မရှိဘူး။",
+              "es": "No, no tenemos.",
+              "hi": "नहीं, नहीं हैं।",
+              "vi": "Không, hết rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Did you buy]] any eggs?",
+            "tr": {
+              "my": "ကြက်ဥရော ဝယ်ခဲ့လား။",
+              "es": "¿Compraste huevos?",
+              "hi": "क्या तुमने अंडे ख़रीदे?",
+              "vi": "Anh có mua trứng không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[I didn't]]. They weren't on the list.",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မဝယ်ခဲ့ဘူး။ စာရင်းထဲမှာ မပါဘူးလေ။",
+              "es": "No. No estaban en la lista.",
+              "hi": "नहीं, नहीं ख़रीदे। वे लिस्ट में नहीं थे।",
+              "vi": "Không. Trong danh sách đâu có trứng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Does]] the list [[say]] \"chocolate\"?",
+            "tr": {
+              "my": "စာရင်းထဲမှာ \"ချောကလက်\" လို့ ပါလို့လား။",
+              "es": "¿La lista dice «chocolate»?",
+              "hi": "क्या लिस्ट में \"चॉकलेट\" लिखा है?",
+              "vi": "Trong danh sách có ghi \"sô-cô-la\" không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[it doesn't]]. But I can read between the lines.",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မပါဘူး။ ဒါပေမဲ့ ကျွန်တော်က စာကြောင်းတွေကြားထဲက အဓိပ္ပာယ်ကို ဖတ်တတ်တယ်။",
+              "es": "No. Pero yo sé leer entre líneas.",
+              "hi": "नहीं, नहीं लिखा। लेकिन मैं लाइनों के बीच का मतलब पढ़ लेता हूँ।",
+              "vi": "Không. Nhưng anh biết đọc ẩn ý giữa mấy dòng chữ."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Shelf",
+        "image_note": "Living room wall. A new wooden shelf, visibly sloping down to one side, one screw sticking out. Lucas standing next to it with a screwdriver, one hand casually pressed flat against the shelf to hold it up, trying to look relaxed; Emma facing it with a tall pile of heavy books in her arms, her phone on top of the pile.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Have you finished]] the shelf?",
+            "tr": {
+              "my": "စင် တပ်ပြီးပြီလား။",
+              "es": "¿Ya terminaste la repisa?",
+              "hi": "क्या तुमने शेल्फ़ लगा ली?",
+              "vi": "Anh làm xong cái kệ chưa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, [[I have]].",
+            "tr": {
+              "my": "အင်း၊ ပြီးပြီ။",
+              "es": "Sí, ya terminé.",
+              "hi": "हाँ, लगा ली।",
+              "vi": "Xong rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Can I put]] my books on it?",
+            "tr": {
+              "my": "ကျွန်မ စာအုပ်တွေ တင်လို့ ရမလား။",
+              "es": "¿Puedo poner mis libros?",
+              "hi": "क्या मैं इस पर अपनी किताबें रख सकती हूँ?",
+              "vi": "Em để sách lên được không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[you can't]]. Not yet.",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မရဘူး။ အခု မရသေးဘူး။",
+              "es": "No, no puedes. Todavía no.",
+              "hi": "नहीं, नहीं रख सकतीं। अभी नहीं।",
+              "vi": "Không được. Chưa được."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Is it moving]]?",
+            "tr": {
+              "my": "အဲဒါ လှုပ်နေတာလား။",
+              "es": "¿Se está moviendo?",
+              "hi": "क्या यह हिल रही है?",
+              "vi": "Nó đang nhúc nhích hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, [[it is]]. Don't look at it.",
+            "tr": {
+              "my": "အင်း၊ လှုပ်နေတယ်။ မကြည့်နဲ့။",
+              "es": "Sí. No la mires.",
+              "hi": "हाँ, हिल रही है। उसकी तरफ़ मत देखो।",
+              "vi": "Ừ, có. Đừng nhìn nó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Will it fall]] down?",
+            "tr": {
+              "my": "ပြုတ်ကျမှာလား။",
+              "es": "¿Se va a caer?",
+              "hi": "क्या यह गिर जाएगी?",
+              "vi": "Nó có sập không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[it won't]]. Probably.",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မကျဘူး။ မကျလောက်ပါဘူး။",
+              "es": "No, no se va a caer. Probablemente.",
+              "hi": "नहीं, नहीं गिरेगी। शायद।",
+              "vi": "Không đâu. Chắc vậy."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Should I call]] my dad?",
+            "tr": {
+              "my": "အဖေ့ကို ဖုန်းဆက်လိုက်ရမလား။",
+              "es": "¿Le llamo a mi papá?",
+              "hi": "क्या मैं पापा को फ़ोन करूँ?",
+              "vi": "Em gọi ba em nha?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[you shouldn't]]. … [[Have you got]] his number?",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မဆက်နဲ့။ … သူ့ဖုန်းနံပါတ် မင်းဆီမှာ ရှိလား။",
+              "es": "No, no le llames. … ¿Tienes su número?",
+              "hi": "नहीं, मत करो। … तुम्हारे पास उनका नंबर है?",
+              "vi": "Không, đừng gọi. … Em có số của ba không?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Cake",
+        "image_note": "Kitchen, evening. Lucas bending down in front of the open fridge, lit by the fridge light, looking back over his shoulder; the fridge shelf holds one empty cake plate with crumbs. Emma sitting at the table with a cup of tea and a perfectly innocent face, a few crumbs on her jumper.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[Is there]] any cake in the fridge?",
+            "tr": {
+              "my": "ရေခဲသေတ္တာထဲမှာ ကိတ်မုန့် ရှိလား။",
+              "es": "¿Hay pastel en el refri?",
+              "hi": "क्या फ़्रिज में केक है?",
+              "vi": "Trong tủ lạnh có bánh ngọt không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "No, [[there isn't]].",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မရှိဘူး။",
+              "es": "No, no hay.",
+              "hi": "नहीं, नहीं है।",
+              "vi": "Không, không có."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Was there]] any cake this morning?",
+            "tr": {
+              "my": "ဒီမနက်တုန်းကရော ရှိခဲ့လား။",
+              "es": "¿Había pastel en la mañana?",
+              "hi": "क्या आज सुबह केक था?",
+              "vi": "Sáng nay có bánh không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes, [[there was]].",
+            "tr": {
+              "my": "အင်း၊ ရှိခဲ့တယ်။",
+              "es": "Sí, había.",
+              "hi": "हाँ, था।",
+              "vi": "Có."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Did you eat]] it?",
+            "tr": {
+              "my": "မင်း စားလိုက်တာလား။",
+              "es": "¿Te lo comiste tú?",
+              "hi": "क्या तुमने खा लिया?",
+              "vi": "Em ăn hết rồi hả?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Am I]] the only person in this flat?",
+            "tr": {
+              "my": "ဒီတိုက်ခန်းမှာ ကျွန်မတစ်ယောက်တည်း နေတာလား။",
+              "es": "¿Soy la única persona en este departamento?",
+              "hi": "क्या इस फ़्लैट में अकेली मैं ही रहती हूँ?",
+              "vi": "Bộ trong nhà này có mình em thôi hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, [[you aren't]].",
+            "tr": {
+              "my": "ဟင့်အင်း၊ မဟုတ်ဘူး။",
+              "es": "No, no eres la única.",
+              "hi": "नहीं, अकेली नहीं हो।",
+              "vi": "Không, đâu phải."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Aren't you]] on a diet?",
+            "tr": {
+              "my": "ရှင် ဝိတ်ချနေတာ မဟုတ်ဘူးလား။",
+              "es": "¿No estás a dieta?",
+              "hi": "क्या तुम डाइट पर नहीं हो?",
+              "vi": "Bộ anh không ăn kiêng hả?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, [[I am]]. [[Are there]] any biscuits?",
+            "tr": {
+              "my": "ချနေတယ်လေ။ ဘီစကစ် ရှိလား။",
+              "es": "Sí, estoy a dieta. ¿Hay galletas?",
+              "hi": "हाँ, हूँ। बिस्कुट हैं क्या?",
+              "vi": "Có, anh đang ăn kiêng. Có bánh quy không?"
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − Lucas is awake. → Are you awake? The window is open. → Is the window open? ဘယ်စကားလုံး နေရာရွှေ့သွားသလဲ။ အတိတ်မှာရော − Were you cold last night?",
+          "en": "Scene 1: Lucas is awake. → Are you awake? The window is open. → Is the window open? Which word has moved? And what happens in the past: Were you cold last night?",
+          "es": "Escena 1: Lucas is awake. → Are you awake? The window is open. → Is the window open? ¿Qué palabra cambió de lugar? ¿Y en pasado: Were you cold last night?",
+          "hi": "दृश्य 1: Lucas is awake. → Are you awake? The window is open. → Is the window open? कौन-सा शब्द अपनी जगह से हटा है? और बीते समय में: Were you cold last night?",
+          "vi": "Cảnh 1: Lucas is awake. → Are you awake? The window is open. → Is the window open? Từ nào đã đổi chỗ? Còn ở quá khứ: Were you cold last night?"
+        },
+        "a": {
+          "my": "ကြိယာ be ပါ။ မေးခွန်းမှာ [[am]], [[is]], [[are]], [[was]], [[were]] က subject ရဲ့ အရှေ့ကို ရောက်သွားတယ် − [[Are you]] awake? [[Is the window]] open? [[Were you]] cold? ဘာမှ ထပ်မထည့်ရ၊ do လည်း မလို။ မြန်မာလို ဝါကျအဆုံးမှာ \"လား\" ထည့်ရုံနဲ့ မရဘူး၊ အင်္ဂလိပ်လိုက စကားလုံးအစီအစဉ်ကို ပြောင်းရတယ်။",
+          "en": "The verb be. In a question [[am]], [[is]], [[are]], [[was]] and [[were]] go before the subject: [[Are you]] awake? [[Is the window]] open? [[Were you]] cold? Nothing is added, and there is no do.",
+          "es": "El verbo be. En una pregunta, [[am]], [[is]], [[are]], [[was]] y [[were]] van antes del sujeto: [[Are you]] awake? [[Is the window]] open? [[Were you]] cold? No se agrega nada, y no hay do. En español basta la entonación («¿Estás despierto?»); en inglés hay que cambiar el orden. Y solo hay un signo de interrogación, al final.",
+          "hi": "क्रिया be। सवाल में [[am]], [[is]], [[are]], [[was]] और [[were]] कर्ता (subject) से पहले आते हैं: [[Are you]] awake? [[Is the window]] open? [[Were you]] cold? कुछ जोड़ा नहीं जाता, और do नहीं आता। हिंदी में शुरू में \"क्या\" लगता है; अंग्रेज़ी में शब्दों का क्रम बदलता है।",
+          "vi": "Động từ be. Trong câu hỏi, [[am]], [[is]], [[are]], [[was]] và [[were]] đứng trước chủ ngữ: [[Are you]] awake? [[Is the window]] open? [[Were you]] cold? Không thêm gì cả, và không có do. Tiếng Việt thêm \"không\" ở cuối câu; tiếng Anh thì đổi trật tự từ."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − Lucas bought the milk. → Did you buy the milk? ဘယ်စကားလုံး အသစ် ဝင်လာသလဲ။ bought က ဘာဖြစ်သွားသလဲ။ Does the list say \"chocolate\"? မှာ says ရဲ့ -s က ဘယ်ရောက်သွားသလဲ။",
+          "en": "Scene 2: Lucas bought the milk. → Did you buy the milk? Which word is new? What has happened to bought? And in Does the list say \"chocolate\"?, where is the -s of says?",
+          "es": "Escena 2: Lucas bought the milk. → Did you buy the milk? ¿Qué palabra es nueva? ¿Qué le pasó a bought? Y en Does the list say \"chocolate\"?, ¿dónde quedó la -s de says?",
+          "hi": "दृश्य 2: Lucas bought the milk. → Did you buy the milk? कौन-सा शब्द नया है? bought का क्या हुआ? और Does the list say \"chocolate\"? में says का -s कहाँ गया?",
+          "vi": "Cảnh 2: Lucas bought the milk. → Did you buy the milk? Từ nào mới xuất hiện? Chuyện gì xảy ra với bought? Và trong Does the list say \"chocolate\"?, chữ -s của says đi đâu rồi?"
+        },
+        "a": {
+          "my": "ဒီမှာ be လည်း မပါ၊ အကူကြိယာလည်း မပါဘူး။ ဒါကြောင့် အင်္ဂလိပ်လိုက အရှေ့ဆုံးမှာ [[do]], [[does]] (သို့) [[did]] ကို ထည့်ပေးရတယ်။ အချိန်နဲ့ -s ကို အဲဒီစကားလုံးက သယ်သွားလို့ ပင်မကြိယာက မူရင်းပုံစံ ပြန်ဖြစ်သွားတယ် − [[Did]] you [[buy]]? (bought မဟုတ်)။ [[Does]] the list [[say]]? (says မဟုတ်)။",
+          "en": "There is no be and no helping verb here, so English adds one at the front: [[do]], [[does]] or [[did]]. That word carries the time and the -s, so the main verb goes back to its base form: [[Did]] you [[buy]]? (not bought). [[Does]] the list [[say]]? (not says).",
+          "es": "Aquí no hay be ni verbo auxiliar, así que el inglés agrega uno al principio: [[do]], [[does]] o [[did]]. Esa palabra lleva el tiempo y la -s, y el verbo principal vuelve a su forma base: [[Did]] you [[buy]]? (no bought). [[Does]] the list [[say]]? (no says). Do, does y did no se traducen.",
+          "hi": "यहाँ न be है, न कोई सहायक क्रिया, इसलिए अंग्रेज़ी शुरू में एक जोड़ती है: [[do]], [[does]] या [[did]]। समय और -s वही शब्द ढोता है, इसलिए मुख्य क्रिया अपने मूल रूप में लौट आती है: [[Did]] you [[buy]]? (bought नहीं)। [[Does]] the list [[say]]? (says नहीं)।",
+          "vi": "Ở đây không có be, cũng không có trợ động từ, nên tiếng Anh thêm một từ ở đầu câu: [[do]], [[does]] hoặc [[did]]. Từ đó mang thì và chữ -s, nên động từ chính trở về dạng nguyên mẫu: [[Did]] you [[buy]]? (không phải bought). [[Does]] the list [[say]]? (không phải says)."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − Have you finished the shelf? Can I put my books on it? Will it fall down? ဒီမေးခွန်းတွေထဲမှာ do, does, did ပါသလား။ ဘယ်စကားလုံးက အရှေ့ဆုံးမှာ လာသလဲ။",
+          "en": "Scene 3: Have you finished the shelf? Can I put my books on it? Will it fall down? Is there a do, does or did in these questions? Which word comes first?",
+          "es": "Escena 3: Have you finished the shelf? Can I put my books on it? Will it fall down? ¿Hay do, does o did en estas preguntas? ¿Qué palabra va primero?",
+          "hi": "दृश्य 3: Have you finished the shelf? Can I put my books on it? Will it fall down? क्या इन सवालों में do, does या did है? कौन-सा शब्द सबसे पहले आता है?",
+          "vi": "Cảnh 3: Have you finished the shelf? Can I put my books on it? Will it fall down? Trong mấy câu hỏi này có do, does hay did không? Từ nào đứng đầu?"
+        },
+        "a": {
+          "my": "မပါဘူး။ ဒီဝါကျတွေမှာ အကူကြိယာ ရှိပြီးသား − [[have]], [[can]], [[is]], [[will]], [[should]]။ အဲဒီစကားလုံးက subject ရဲ့ အရှေ့ကို ရောက်သွားပြီး ပင်မကြိယာက နေရာမရွှေ့ဘူး − Lucas [[has]] finished. → [[Have]] you finished? It [[will]] fall. → [[Will]] it fall?",
+          "en": "No. These sentences already have a helping verb: [[have]], [[can]], [[is]], [[will]], [[should]]. That word goes before the subject, and the main verb stays where it is: Lucas [[has]] finished. → [[Have]] you finished? It [[will]] fall. → [[Will]] it fall?",
+          "es": "No. Estas oraciones ya tienen un verbo auxiliar: [[have]], [[can]], [[is]], [[will]], [[should]]. Esa palabra pasa antes del sujeto y el verbo principal se queda en su lugar: Lucas [[has]] finished. → [[Have]] you finished? It [[will]] fall. → [[Will]] it fall?",
+          "hi": "नहीं। इन वाक्यों में सहायक क्रिया पहले से है: [[have]], [[can]], [[is]], [[will]], [[should]]। वही शब्द कर्ता से पहले चला जाता है, और मुख्य क्रिया अपनी जगह रहती है: Lucas [[has]] finished. → [[Have]] you finished? It [[will]] fall. → [[Will]] it fall?",
+          "vi": "Không. Mấy câu này đã có sẵn trợ động từ: [[have]], [[can]], [[is]], [[will]], [[should]]. Từ đó chuyển ra trước chủ ngữ, còn động từ chính đứng yên: Lucas [[has]] finished. → [[Have]] you finished? It [[will]] fall. → [[Will]] it fall?"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − အမ်မာက No လို့ချည်း မဖြေဘူး၊ No, there isn't any cake in the fridge လို့ အရှည်ကြီးလည်း မဖြေဘူး။ ဘယ်လို ဖြေသလဲ။ Aren't you on a diet? Yes, I am − လူးကပ်စ် ဝိတ်ချနေတာလား၊ မချဘူးလား။",
+          "en": "Scene 4: Emma doesn't say just No, and she doesn't say No, there isn't any cake in the fridge. What does she say? And Aren't you on a diet? Yes, I am: is Lucas on a diet or not?",
+          "es": "Escena 4: Emma no contesta solo No, ni tampoco No, there isn't any cake in the fridge. ¿Qué dice? Y Aren't you on a diet? Yes, I am: ¿Lucas está a dieta o no?",
+          "hi": "दृश्य 4: एमा सिर्फ़ No नहीं कहती, और No, there isn't any cake in the fridge भी नहीं कहती। वह क्या कहती है? और Aren't you on a diet? Yes, I am: लुकास डाइट पर है या नहीं?",
+          "vi": "Cảnh 4: Emma không trả lời cụt lủn No, cũng không nói nguyên câu No, there isn't any cake in the fridge. Cô ấy nói gì? Còn Aren't you on a diet? Yes, I am: Lucas có đang ăn kiêng không?"
+        },
+        "a": {
+          "my": "အဖြေတို − Yes / No + subject + မေးခွန်းရဲ့ ပထမဆုံး စကားလုံး။ [[Is there]] any cake? No, [[there isn't]]. [[Was there]] …? Yes, [[there was]]. လူးကပ်စ်က ဝိတ်ချနေပါတယ်။ အငြင်းမေးခွန်းကို ဖြေတဲ့အခါ တကယ် ဖြစ်နေတာကိုပဲ ကြည့်ဖြေပါ − Yes, I am = ဝိတ်ချနေတယ်၊ No, I'm not = မချဘူး။ မြန်မာလို \"ဟုတ်ကဲ့၊ မချပါဘူး\" ဆိုတဲ့ပုံစံမျိုး အင်္ဂလိပ်လို မရှိဘူး။ (biscuits နဲ့ flat က ဗြိတိသျှအင်္ဂလိပ်၊ အမေရိကန်မှာ cookies နဲ့ apartment။ Have you got his number? အစား Do you have his number?၊ films အစား movies လို့ အမေရိကန်တွေ များသောအားဖြင့် ပြောကြတယ်။)",
+          "en": "A short answer: Yes or No + subject + the first word of the question again. [[Is there]] any cake? No, [[there isn't]]. [[Was there]] …? Yes, [[there was]]. And yes, he is on a diet. With a negative question, answer the fact: Yes, I am = I am on a diet; No, I'm not = I am not. (Biscuits and flat are British; Americans say cookies and apartment. Americans would also usually say Do you have his number? rather than Have you got his number?, and movies rather than films.)",
+          "es": "Una respuesta corta: Yes o No + sujeto + otra vez la primera palabra de la pregunta. [[Is there]] any cake? No, [[there isn't]]. [[Was there]] …? Yes, [[there was]]. Y sí, está a dieta. Con una pregunta negativa se contesta según el hecho: Yes, I am = estoy a dieta; No, I'm not = no lo estoy. (Biscuits y flat son británicos; en inglés americano se dice cookies y apartment. Un estadounidense normalmente diría Do you have his number? en vez de Have you got his number?, y movies en vez de films.)",
+          "hi": "छोटा जवाब: Yes या No + कर्ता + सवाल का पहला शब्द दोबारा। [[Is there]] any cake? No, [[there isn't]]. [[Was there]] …? Yes, [[there was]]. और हाँ, वह डाइट पर है। नकारात्मक सवाल का जवाब असलियत के हिसाब से दें: Yes, I am = मैं डाइट पर हूँ; No, I'm not = नहीं हूँ। हिंदी की तरह \"हाँ, नहीं हूँ\" अंग्रेज़ी में नहीं चलता। (biscuits और flat ब्रिटिश हैं; अमेरिकी अंग्रेज़ी में cookies और apartment कहते हैं। अमेरिकी आम तौर पर Have you got his number? की जगह Do you have his number? और films की जगह movies कहते हैं।)",
+          "vi": "Câu trả lời ngắn: Yes hoặc No + chủ ngữ + lặp lại từ đầu tiên của câu hỏi. [[Is there]] any cake? No, [[there isn't]]. [[Was there]] …? Yes, [[there was]]. Và có, anh ấy đang ăn kiêng. Với câu hỏi phủ định, trả lời theo sự thật: Yes, I am = tôi đang ăn kiêng; No, I'm not = tôi không ăn kiêng. Tiếng Anh không trả lời kiểu \"Dạ, không có\" bằng Yes. (Biscuits và flat là tiếng Anh Anh; người Mỹ nói cookies và apartment. Người Mỹ cũng thường nói Do you have his number? thay vì Have you got his number?, và movies thay vì films.)"
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "Yes/no question ဆိုတာ yes (သို့) no နဲ့ ဖြေလို့ရတဲ့ မေးခွန်း။ မြန်မာလို ဝါကျအဆုံးမှာ \"လား\" ထည့်တယ်။ အင်္ဂလိပ်လိုကတော့ စကားလုံးအစီအစဉ်နဲ့ ပြတယ် − ကြိယာတစ်ခုက subject ရဲ့ အရှေ့မှာ လာတယ်။",
+          "be ပါရင် be ကိုယ်တိုင် ရွှေ့တယ် − [[am]], [[is]], [[are]], [[was]], [[were]] + subject။ She is at home. → [[Is she]] at home? They were late. → [[Were they]] late?",
+          "အကူကြိယာ ပါရင် ([[have]], [[can]], [[will]], [[should]], [[is]] … -ing) အကူကြိယာက ရွှေ့ပြီး ပင်မကြိယာက နေရာမရွှေ့ဘူး။ He can swim. → [[Can]] he swim? It is raining. → [[Is]] it raining? အကူကြိယာ နှစ်လုံးပါရင် ပထမတစ်လုံးပဲ ရွှေ့တယ် − [[Will]] you [[have]] finished by six?",
+          "be လည်း မပါ၊ အကူကြိယာလည်း မပါရင် (present simple နဲ့ past simple) အရှေ့ဆုံးမှာ [[do]], [[does]] (သို့) [[did]] ထည့်ပါ။ They live here. → [[Do]] they live here? She cooks. → [[Does]] she cook? He phoned. → [[Did]] he phone?",
+          "do, does, did နောက်က ပင်မကြိယာက မူရင်းပုံစံ − -s မပါ၊ past ပုံစံ မဟုတ်။ Does she [[cook]]? (cooks မဟုတ်)။ Did he [[phone]]? (phoned မဟုတ်)။",
+          "be နဲ့ဖြစ်စေ၊ can, will, should, have (done) နဲ့ဖြစ်စေ do ကို တွဲမသုံးရ။ [[Are]] you ready? [[Can]] he swim? Do you are ready? Does he can swim? လို့ မပြောရ။",
+          "အဖြေတို − Yes / No + နာမ်စား + မေးခွန်းရဲ့ ပထမဆုံး စကားလုံး။ Do you like tea? Yes, I [[do]]. / No, I [[don't]]. Has she left? Yes, she [[has]]. Yes, I like လို့ မဖြေရ။ Yes (သို့) No တစ်လုံးတည်း ဖြေလည်း မှန်ပါတယ်၊ ဒါပေမဲ့ နည်းနည်း ပြတ်တောက်တောက် နိုင်တယ်။",
+          "အဖြေမှာ you က I ဖြစ်၊ I က you ဖြစ်သွားတယ် − Are you tired? Yes, [[I am]]. Am I late? No, [[you aren't]]. နာမည်က he, she, it, they ဖြစ်သွားတယ် − Is Thida here? Yes, [[she]] is.",
+          "Yes နဲ့ဖြေတဲ့ အဖြေတိုမှာ အတိုကောက်ပုံစံ မသုံးရ − Yes, I [[am]]. Yes, it [[is]]. (Yes, I'm. Yes, it's. မဟုတ်)။ No နဲ့ဖြေရင်တော့ များသောအားဖြင့် အတိုကောက်သုံးတယ် − No, I[['m not]]. No, it [[isn't]]. No, they [[haven't]].",
+          "Is there …? Are there …? ကို ဖြေရင် there ကို ဆက်ထားပါ − Is there a key under the mat? Yes, [[there is]]. Are there any eggs? No, [[there aren't]].",
+          "အငြင်းမေးခွန်း ([[Aren't]] you …? [[Didn't]] you …? [[Can't]] you …?) က အံ့ဩတာ၊ ဒါမှမဟုတ် အဖြေက yes ဖြစ်မယ်လို့ ထင်တာကို ပြတယ်။ ဖြေတဲ့အခါ မေးခွန်းကို မကြည့်ဘဲ အမှန်တကယ် ဖြစ်နေတာကို ကြည့်ဖြေပါ − Aren't you hungry? [[Yes]], I am (= ဆာတယ်)။ [[No]], I'm not (= မဆာဘူး)။",
+          "စကားပြောတဲ့အခါ yes/no question ရဲ့ အဆုံးမှာ အသံ တက်သွားတယ် − Are you ready? ↗"
+        ],
+        "en": [
+          "A yes/no question is a question you can answer with yes or no. English shows it with word order: a verb comes before the subject.",
+          "With be, the verb itself moves: [[am]], [[is]], [[are]], [[was]], [[were]] + subject. She is at home. → [[Is she]] at home? They were late. → [[Were they]] late?",
+          "With a helping verb ([[have]], [[can]], [[will]], [[should]], [[is]] … -ing), the helping verb moves and the main verb stays. He can swim. → [[Can]] he swim? It is raining. → [[Is]] it raining? If there are two helping verbs, only the first moves: [[Will]] you [[have]] finished by six?",
+          "No be and no helping verb (present simple and past simple): add [[do]], [[does]] or [[did]] at the front. They live here. → [[Do]] they live here? She cooks. → [[Does]] she cook? He phoned. → [[Did]] he phone?",
+          "After do, does and did the main verb is in its base form: no -s, no past form. Does she [[cook]]? (not cooks). Did he [[phone]]? (not phoned).",
+          "Never do with be, or with can, will, should, have (done). [[Are]] you ready? [[Can]] he swim? Not: Do you are ready? Does he can swim?",
+          "Short answers: Yes or No + pronoun + the first word of the question again. Do you like tea? Yes, I [[do]]. / No, I [[don't]]. Has she left? Yes, she [[has]]. Not: Yes, I like. Just Yes or No is correct too, but it can sound a little cold.",
+          "In the answer, you becomes I and I becomes you: Are you tired? Yes, [[I am]]. Am I late? No, [[you aren't]]. A name becomes he, she, it or they: Is Thida here? Yes, [[she]] is.",
+          "A short answer with Yes has no short form: Yes, I [[am]]. Yes, it [[is]]. (not Yes, I'm. Yes, it's.) With No, the short form is usual: No, I[['m not]]. No, it [[isn't]]. No, they [[haven't]].",
+          "Is there …? and Are there …? keep there in the answer: Is there a key under the mat? Yes, [[there is]]. Are there any eggs? No, [[there aren't]].",
+          "A negative question ([[Aren't]] you …? [[Didn't]] you …? [[Can't]] you …?) shows surprise, or that you think the answer is yes. Answer the fact, not the question: Aren't you hungry? [[Yes]], I am (= I am hungry). [[No]], I'm not (= I am not hungry).",
+          "Said aloud, a yes/no question usually rises at the end: Are you ready? ↗"
+        ],
+        "es": [
+          "Una pregunta de sí o no (yes/no question) se puede contestar con yes o no. En español basta la entonación; el inglés lo muestra con el orden de las palabras: un verbo va antes del sujeto.",
+          "Con be, el verbo mismo cambia de lugar: [[am]], [[is]], [[are]], [[was]], [[were]] + sujeto. She is at home. → [[Is she]] at home? They were late. → [[Were they]] late?",
+          "Con un verbo auxiliar ([[have]], [[can]], [[will]], [[should]], [[is]] … -ing), el auxiliar cambia de lugar y el verbo principal se queda. He can swim. → [[Can]] he swim? It is raining. → [[Is]] it raining? Si hay dos auxiliares, solo se mueve el primero: [[Will]] you [[have]] finished by six?",
+          "Sin be y sin auxiliar (present simple y past simple): se agrega [[do]], [[does]] o [[did]] al principio. They live here. → [[Do]] they live here? She cooks. → [[Does]] she cook? He phoned. → [[Did]] he phone? Do, does y did no se traducen.",
+          "Después de do, does y did, el verbo principal va en su forma base: sin -s y sin forma de pasado. Does she [[cook]]? (no cooks). Did he [[phone]]? (no phoned).",
+          "Nunca do con be, ni con can, will, should, have (done). [[Are]] you ready? [[Can]] he swim? No: Do you are ready? Does he can swim?",
+          "Respuestas cortas: Yes o No + pronombre + otra vez la primera palabra de la pregunta. Do you like tea? Yes, I [[do]]. / No, I [[don't]]. Has she left? Yes, she [[has]]. No: Yes, I like. Contestar solo Yes o No también es correcto, pero puede sonar un poco seco.",
+          "En la respuesta, you se vuelve I, e I se vuelve you: Are you tired? Yes, [[I am]]. Am I late? No, [[you aren't]]. Un nombre se vuelve he, she, it o they: Is Thida here? Yes, [[she]] is. El pronombre no se puede omitir.",
+          "Una respuesta corta con Yes no lleva contracción: Yes, I [[am]]. Yes, it [[is]]. (no Yes, I'm. Yes, it's.) Con No, lo normal es la contracción: No, I[['m not]]. No, it [[isn't]]. No, they [[haven't]].",
+          "Is there …? y Are there …? conservan there en la respuesta: Is there a key under the mat? Yes, [[there is]]. Are there any eggs? No, [[there aren't]].",
+          "Una pregunta negativa ([[Aren't]] you …? [[Didn't]] you …? [[Can't]] you …?) muestra sorpresa, o que uno cree que la respuesta es sí. Se contesta según el hecho: Aren't you hungry? [[Yes]], I am (= sí tengo hambre). [[No]], I'm not (= no tengo hambre).",
+          "Al hablar, la voz sube al final de una pregunta de sí o no: Are you ready? ↗"
+        ],
+        "hi": [
+          "Yes/no question वह सवाल है जिसका जवाब yes या no में दिया जा सकता है। हिंदी में शुरू में \"क्या\" लगता है; अंग्रेज़ी इसे शब्दों के क्रम से दिखाती है: एक क्रिया कर्ता (subject) से पहले आती है।",
+          "be हो तो be ख़ुद आगे आता है: [[am]], [[is]], [[are]], [[was]], [[were]] + कर्ता। She is at home. → [[Is she]] at home? They were late. → [[Were they]] late?",
+          "सहायक क्रिया हो ([[have]], [[can]], [[will]], [[should]], [[is]] … -ing) तो वही आगे आती है और मुख्य क्रिया अपनी जगह रहती है। He can swim. → [[Can]] he swim? It is raining. → [[Is]] it raining? दो सहायक क्रियाएँ हों तो सिर्फ़ पहली आगे आती है: [[Will]] you [[have]] finished by six?",
+          "न be हो, न सहायक क्रिया (present simple और past simple): शुरू में [[do]], [[does]] या [[did]] जोड़ें। They live here. → [[Do]] they live here? She cooks. → [[Does]] she cook? He phoned. → [[Did]] he phone?",
+          "do, does और did के बाद मुख्य क्रिया मूल रूप में रहती है: न -s, न past रूप। Does she [[cook]]? (cooks नहीं)। Did he [[phone]]? (phoned नहीं)।",
+          "be के साथ, या can, will, should, have (done) के साथ do कभी नहीं। [[Are]] you ready? [[Can]] he swim? यह नहीं: Do you are ready? Does he can swim?",
+          "छोटे जवाब: Yes या No + सर्वनाम + सवाल का पहला शब्द दोबारा। Do you like tea? Yes, I [[do]]. / No, I [[don't]]. Has she left? Yes, she [[has]]. यह नहीं: Yes, I like. सिर्फ़ Yes या No कहना भी सही है, पर थोड़ा रूखा लग सकता है।",
+          "जवाब में you की जगह I और I की जगह you आता है: Are you tired? Yes, [[I am]]. Am I late? No, [[you aren't]]. नाम की जगह he, she, it या they आता है: Is Thida here? Yes, [[she]] is.",
+          "Yes वाले छोटे जवाब में छोटा रूप नहीं चलता: Yes, I [[am]]. Yes, it [[is]]. (Yes, I'm. Yes, it's. नहीं।) No के साथ आम तौर पर छोटा रूप आता है: No, I[['m not]]. No, it [[isn't]]. No, they [[haven't]].",
+          "Is there …? और Are there …? के जवाब में there बना रहता है: Is there a key under the mat? Yes, [[there is]]. Are there any eggs? No, [[there aren't]].",
+          "नकारात्मक सवाल ([[Aren't]] you …? [[Didn't]] you …? [[Can't]] you …?) हैरानी दिखाता है, या यह कि आपको जवाब yes लगता है। जवाब सवाल के हिसाब से नहीं, असलियत के हिसाब से दें: Aren't you hungry? [[Yes]], I am (= भूख लगी है)। [[No]], I'm not (= भूख नहीं लगी)।",
+          "बोलते समय yes/no question के आख़िर में आवाज़ ऊपर जाती है: Are you ready? ↗"
+        ],
+        "vi": [
+          "Câu hỏi Yes/No là câu hỏi có thể trả lời bằng yes hoặc no. Tiếng Việt thêm \"không\" ở cuối câu; tiếng Anh thể hiện bằng trật tự từ: một động từ đứng trước chủ ngữ.",
+          "Có be thì chính be đổi chỗ: [[am]], [[is]], [[are]], [[was]], [[were]] + chủ ngữ. She is at home. → [[Is she]] at home? They were late. → [[Were they]] late?",
+          "Có trợ động từ ([[have]], [[can]], [[will]], [[should]], [[is]] … -ing) thì trợ động từ đổi chỗ, động từ chính đứng yên. He can swim. → [[Can]] he swim? It is raining. → [[Is]] it raining? Nếu có hai trợ động từ, chỉ từ đầu tiên đổi chỗ: [[Will]] you [[have]] finished by six?",
+          "Không có be, không có trợ động từ (hiện tại đơn và quá khứ đơn): thêm [[do]], [[does]] hoặc [[did]] ở đầu câu. They live here. → [[Do]] they live here? She cooks. → [[Does]] she cook? He phoned. → [[Did]] he phone?",
+          "Sau do, does và did, động từ chính ở dạng nguyên mẫu: không có -s, không ở dạng quá khứ. Does she [[cook]]? (không phải cooks). Did he [[phone]]? (không phải phoned).",
+          "Không bao giờ dùng do với be, hay với can, will, should, have (done). [[Are]] you ready? [[Can]] he swim? Không nói: Do you are ready? Does he can swim?",
+          "Câu trả lời ngắn: Yes hoặc No + đại từ + lặp lại từ đầu tiên của câu hỏi. Do you like tea? Yes, I [[do]]. / No, I [[don't]]. Has she left? Yes, she [[has]]. Không nói: Yes, I like. Chỉ nói Yes hoặc No cũng đúng, nhưng nghe hơi cộc.",
+          "Trong câu trả lời, you thành I và I thành you: Are you tired? Yes, [[I am]]. Am I late? No, [[you aren't]]. Tên riêng thành he, she, it hoặc they: Is Thida here? Yes, [[she]] is.",
+          "Câu trả lời ngắn với Yes không viết tắt: Yes, I [[am]]. Yes, it [[is]]. (không phải Yes, I'm. Yes, it's.) Với No thì thường viết tắt: No, I[['m not]]. No, it [[isn't]]. No, they [[haven't]].",
+          "Is there …? và Are there …? giữ there trong câu trả lời: Is there a key under the mat? Yes, [[there is]]. Are there any eggs? No, [[there aren't]].",
+          "Câu hỏi phủ định ([[Aren't]] you …? [[Didn't]] you …? [[Can't]] you …?) thể hiện sự ngạc nhiên, hoặc người hỏi nghĩ câu trả lời là yes. Trả lời theo sự thật, không theo câu hỏi: Aren't you hungry? [[Yes]], I am (= tôi đói). [[No]], I'm not (= tôi không đói).",
+          "Khi nói, giọng lên cao ở cuối câu hỏi Yes/No: Are you ready? ↗"
+        ]
+      },
+      "tables": [
+        {
+          "title": "be: the verb goes first",
+          "rows": [
+            ["[[Am]] I", "late?"],
+            ["[[Are]] you / we / they", "ready?"],
+            ["[[Is]] he / she / it", "at home?"],
+            ["[[Was]] I / he / she / it", "right?"],
+            ["[[Were]] you / we / they", "there?"]
+          ]
+        },
+        {
+          "title": "have, can, will, is … -ing: the helping verb goes first",
+          "rows": [
+            ["She [[has]] finished.", "[[Has]] she finished?"],
+            ["They [[can]] swim.", "[[Can]] they swim?"],
+            ["It [[is]] raining.", "[[Is]] it raining?"],
+            ["He [[will]] come.", "[[Will]] he come?"]
+          ]
+        },
+        {
+          "title": "other verbs: add do, does, did + base verb",
+          "rows": [
+            ["They live here.", "[[Do]] they [[live]] here?"],
+            ["She work[[s]] here.", "[[Does]] she [[work]] here?"],
+            ["He [[bought]] it.", "[[Did]] he [[buy]] it?"]
+          ]
+        },
+        {
+          "title": "short answers",
+          "rows": [
+            ["Are you hungry?", "Yes, I [[am]]. / No, I[['m not]]."],
+            ["Does he cook?", "Yes, he [[does]]. / No, he [[doesn't]]."],
+            ["Did they phone?", "Yes, they [[did]]. / No, they [[didn't]]."],
+            ["Can you drive?", "Yes, I [[can]]. / No, I [[can't]]."],
+            ["Is there any rice?", "Yes, there [[is]]. / No, there [[isn't]]."]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Does she works here?",
+        "right": "Does she [[work]] here?",
+        "note": {
+          "my": "does နောက်မှာ ကြိယာ မူရင်းပုံစံ၊ -s မပါ။",
+          "en": "After does, the base verb: no -s.",
+          "es": "Después de does, el verbo en su forma base: sin -s.",
+          "hi": "does के बाद क्रिया का मूल रूप: -s नहीं।",
+          "vi": "Sau does là động từ nguyên mẫu: không có -s."
+        }
+      },
+      {
+        "wrong": "Did you bought the milk?",
+        "right": "Did you [[buy]] the milk?",
+        "note": {
+          "my": "did နောက်မှာ ကြိယာ မူရင်းပုံစံ − bought မဟုတ်၊ buy။",
+          "en": "After did, the base verb: buy, not bought.",
+          "es": "Después de did, el verbo en su forma base: buy, no bought.",
+          "hi": "did के बाद क्रिया का मूल रूप: buy, bought नहीं।",
+          "vi": "Sau did là động từ nguyên mẫu: buy, không phải bought."
+        }
+      },
+      {
+        "wrong": "Like you tea?",
+        "right": "[[Do]] you like tea?",
+        "note": {
+          "my": "be လည်း မပါ၊ အကူကြိယာလည်း မပါရင် do, does, did လိုတယ်။ ပင်မကြိယာကို အရှေ့မပို့ရ။",
+          "en": "With no be and no helping verb, a question needs do, does or did. The main verb does not go first.",
+          "es": "Sin be y sin auxiliar, la pregunta necesita do, does o did. El verbo principal no va primero.",
+          "hi": "न be हो, न सहायक क्रिया, तो सवाल में do, does या did चाहिए। मुख्य क्रिया आगे नहीं आती।",
+          "vi": "Không có be, không có trợ động từ thì câu hỏi cần do, does hoặc did. Động từ chính không đứng đầu."
+        }
+      },
+      {
+        "wrong": "Do you are hungry?",
+        "right": "[[Are]] you hungry?",
+        "note": {
+          "my": "be နဲ့ do တွဲမသုံးရ။ be ကိုယ်တိုင် အရှေ့ကို ရွှေ့ပါ။",
+          "en": "No do with be: be itself goes first.",
+          "es": "Sin do con be: be mismo va primero.",
+          "hi": "be के साथ do नहीं: be ख़ुद आगे आता है।",
+          "vi": "Không dùng do với be: chính be đứng đầu."
+        }
+      },
+      {
+        "wrong": "Does he can swim?",
+        "right": "[[Can]] he swim?",
+        "note": {
+          "my": "can, will, should တို့နဲ့ do, does တွဲမသုံးရ။",
+          "en": "No do or does with can, will, should.",
+          "es": "Sin do ni does con can, will, should.",
+          "hi": "can, will, should के साथ do या does नहीं।",
+          "vi": "Không dùng do hay does với can, will, should."
+        }
+      },
+      {
+        "wrong": "Do you like tea? Yes, I like.",
+        "right": "Do you like tea? Yes, I [[do]].",
+        "note": {
+          "my": "အဖြေတိုမှာ ပင်မကြိယာ မဟုတ်၊ do / does / did ကို သုံးပါ။",
+          "en": "In a short answer, use do, does or did, not the main verb.",
+          "es": "En la respuesta corta va do, does o did, no el verbo principal.",
+          "hi": "छोटे जवाब में do, does या did आता है, मुख्य क्रिया नहीं।",
+          "vi": "Trong câu trả lời ngắn, dùng do, does hoặc did, không dùng động từ chính."
+        }
+      },
+      {
+        "wrong": "Are you ready? Yes, I'm.",
+        "right": "Are you ready? Yes, I [[am]].",
+        "note": {
+          "my": "Yes နဲ့ဖြေတဲ့ အဖြေတိုမှာ အတိုကောက် မသုံးရ။",
+          "en": "No short form in a short answer with Yes.",
+          "es": "Sin contracción en la respuesta corta con Yes.",
+          "hi": "Yes वाले छोटे जवाब में छोटा रूप नहीं।",
+          "vi": "Câu trả lời ngắn với Yes không viết tắt."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "Are, Is, Do, Does − ဘယ်ဟာလဲ။",
+          "en": "Are, Is, Do or Does?",
+          "es": "¿Are, Is, Do o Does?",
+          "hi": "Are, Is, Do या Does?",
+          "vi": "Are, Is, Do hay Does?"
+        },
+        "labels": ["Are", "Is", "Do", "Does"],
+        "items": [
+          {
+            "s": "___ your brother play football?",
+            "answer": 3
+          },
+          {
+            "s": "___ you like mangoes?",
+            "answer": 2
+          },
+          {
+            "s": "___ she your teacher?",
+            "answer": 1
+          },
+          {
+            "s": "___ they at school today?",
+            "answer": 0
+          },
+          {
+            "s": "___ it rain a lot in July?",
+            "answer": 3
+          },
+          {
+            "s": "___ your parents live in Mandalay?",
+            "answer": 2
+          },
+          {
+            "s": "___ we late?",
+            "answer": 0
+          },
+          {
+            "s": "___ this bus go to the market?",
+            "answer": 3
+          },
+          {
+            "s": "___ your mother at home?",
+            "answer": 1
+          },
+          {
+            "s": "___ you know the answer?",
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "___ she finished her homework?",
+            "options": ["Has", "Does"],
+            "answer": 0
+          },
+          {
+            "s": "Did you ___ the film?",
+            "options": ["like", "liked"],
+            "answer": 0
+          },
+          {
+            "s": "Does your father ___ dinner on Sundays?",
+            "options": ["cooks", "cook"],
+            "answer": 1
+          },
+          {
+            "s": "___ swim?",
+            "options": ["Can you", "Do you can"],
+            "answer": 0
+          },
+          {
+            "s": "Were you at home last night? Yes, I ___.",
+            "options": ["was", "were"],
+            "answer": 0
+          },
+          {
+            "s": "Do they speak Burmese? Yes, they ___.",
+            "options": ["speak", "do"],
+            "answer": 1
+          },
+          {
+            "s": "Look outside. ___ it raining now?",
+            "options": ["Does", "Is"],
+            "answer": 1
+          },
+          {
+            "s": "Is there a key under the mat? No, there ___.",
+            "options": ["isn't", "doesn't"],
+            "answer": 0
+          },
+          {
+            "s": "Aren't you hungry? ___, I am. I'm very hungry.",
+            "options": ["Yes", "No"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "She likes dogs. → ___ she like dogs?",
+            "answers": ["Does"]
+          },
+          {
+            "s": "They went home. → ___ they go home?",
+            "answers": ["Did"]
+          },
+          {
+            "s": "He is sleeping. → ___ he sleeping?",
+            "answers": ["Is"]
+          },
+          {
+            "s": "You have eaten. → ___ you eaten?",
+            "answers": ["Have"]
+          },
+          {
+            "s": "Can you ride a motorbike? No, I ___.",
+            "answers": ["can't"]
+          },
+          {
+            "s": "Was the exam difficult? No, it ___.",
+            "answers": ["wasn't"]
+          },
+          {
+            "s": "Do your friends play chinlone? Yes, they ___.",
+            "answers": ["do"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Does she works here?",
+            "answers": ["Does she work here?"]
+          },
+          {
+            "s": "Did you bought the milk?",
+            "answers": ["Did you buy the milk?"]
+          },
+          {
+            "s": "Do you are hungry?",
+            "answers": ["Are you hungry?"]
+          },
+          {
+            "s": "Like you tea?",
+            "answers": ["Do you like tea?"]
+          },
+          {
+            "s": "Does he can swim?",
+            "answers": ["Can he swim?"]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "Did you phone her?",
+            "options": ["Do you phone her?", "Did you phone her?"],
+            "answer": 1
+          },
+          {
+            "say": "Are they at home?",
+            "options": ["Are they at home?", "Were they at home?"],
+            "answer": 0
+          },
+          {
+            "say": "Was he late?",
+            "options": ["Is he late?", "Was he late?"],
+            "answer": 1
+          },
+          {
+            "say": "Can't you swim?",
+            "options": ["Can you swim?", "Can't you swim?"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[Were you]] cold last night?",
+      "[[Did you buy]] the milk?",
+      "[[Have you finished]] the shelf?",
+      "[[Is there]] any cake in the fridge?"
+    ],
+    "quiz": [
+      {
+        "s": "___ your brother live in Yangon?",
+        "options": ["Do", "Does", "Is"],
+        "answer": 1
+      },
+      {
+        "s": "Did she ___ the door?",
+        "options": ["lock", "locked", "locks"],
+        "answer": 0
+      },
+      {
+        "s": "___ you at the market yesterday?",
+        "options": ["Did", "Was", "Were"],
+        "answer": 2
+      },
+      {
+        "s": "Do you like durian? No, I ___.",
+        "options": ["don't", "like not", "am not"],
+        "answer": 0
+      },
+      {
+        "s": "___ they arrived yet?",
+        "options": ["Did", "Have", "Are"],
+        "answer": 1
+      },
+      {
+        "s": "Are you ready? Yes, ___.",
+        "options": ["I'm", "I am", "I do"],
+        "answer": 1
+      },
+      {
+        "s": "___ there any water in the bottle?",
+        "options": ["Is", "Are", "Does"],
+        "answer": 0
+      },
+      {
+        "s": "Didn't you sleep? ___. I watched films all night.",
+        "options": ["No, I didn't", "Yes, I did", "Yes, I didn't"],
+        "answer": 0
+      },
+      {
+        "s": "Is Lucas at home? Yes, ___ is.",
+        "options": ["Lucas", "he", "it"],
+        "answer": 1
+      },
+      {
+        "s": "___ it rain tomorrow, do you think?",
+        "options": ["Does", "Is", "Will"],
+        "answer": 2
+      },
+      {
+        "s": "Are there any eggs in the fridge? No, there ___.",
+        "options": ["aren't", "isn't", "don't"],
+        "answer": 0
+      },
+      {
+        "s": "Am I late? No, ___.",
+        "options": ["I'm not", "you don't", "you aren't"],
+        "answer": 2
+      },
+      {
+        "s": "Does the shop ___ on Sundays?",
+        "options": ["opens", "open", "opened"],
+        "answer": 1
+      },
+      {
+        "s": "Aren't you cold? ___. I'm wearing my big coat.",
+        "options": ["Yes, I'm not", "No, I am", "No, I'm not"],
+        "answer": 2
+      },
+      {
+        "s": "___ working today?",
+        "options": ["Your sister is", "Is your sister", "Does your sister"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Lucas, are you awake?",
+    "No, I'm not.",
+    "Is the window open?",
+    "Yes, it is. Are you cold?",
+    "Yes, I am.",
+    "Were you cold last night?",
+    "Yes, I was. Were you?",
+    "No, I wasn't. I was asleep. It was lovely.",
+    "Did you buy the milk?",
+    "Yes, I did.",
+    "Do we have any eggs?",
+    "No, we don't.",
+    "Did you buy any eggs?",
+    "No, I didn't. They weren't on the list.",
+    "Does the list say \"chocolate\"?",
+    "No, it doesn't. But I can read between the lines.",
+    "Have you finished the shelf?",
+    "Yes, I have.",
+    "Can I put my books on it?",
+    "No, you can't. Not yet.",
+    "Is it moving?",
+    "Yes, it is. Don't look at it.",
+    "Will it fall down?",
+    "No, it won't. Probably.",
+    "Should I call my dad?",
+    "No, you shouldn't. … Have you got his number?",
+    "Is there any cake in the fridge?",
+    "No, there isn't.",
+    "Was there any cake this morning?",
+    "Yes, there was.",
+    "Did you eat it?",
+    "Am I the only person in this flat?",
+    "No, you aren't.",
+    "Aren't you on a diet?",
+    "Yes, I am. Are there any biscuits?",
+    "Did you phone her?",
+    "Are they at home?",
+    "Was he late?",
+    "Can't you swim?",
+    "Were you cold last night?",
+    "Is there any cake in the fridge?"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

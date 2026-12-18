@@ -1,0 +1,912 @@
+{
+  "code": "C22",
+  "title": "Poser une question : oui, non, si",
+  "subtitle": "Three ways to ask a yes/no question (Tu viens ? Est-ce que tu viens ? Venez-vous ?), the answers oui, non and si, moi aussi and moi non plus, and the tags of real speech: hein ? non ? c'est ça ?",
+  "seo_title": "How to Ask Questions in French: Est-ce que, Inversion, Oui / Non / Si and Tag Questions (hein ? non ?)",
+  "keywords": [
+    "questions",
+    "French questions",
+    "yes/no questions",
+    "est-ce que",
+    "inversion",
+    "intonation",
+    "oui non si",
+    "si",
+    "moi aussi",
+    "moi non plus",
+    "short answers",
+    "tag questions",
+    "question tags",
+    "hein",
+    "non ?",
+    "c'est ça",
+    "d'accord",
+    "interrogation",
+    "do does did in French"
+  ],
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 22,
+  "review": "Written by Claude on 18 December 2026, planned from Grammaire progressive du français A2-B1 (page 18, La négation et l'interrogation (1); page 148 for inversion) with Complete French Grammar as second reference; the French companion of the English chapter G38. No n'est-ce pas, at Marissa's request: the tags are the ones people say. Check the French, the English explanations and the answers.",
+  "intro": "Lucas is watching the match and says oui to everything, which is a mistake. He loves Emma's soup, si, si, and would like to know if there is any bread. They are not lost, it is a shortcut, and that is not the same cow. And on the phone with his boss he asks his questions back to front, which Emma finds delightful. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c022_questions/",
+  "aud_ext": "mp3?v=pending",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": [
+    "fr/grammar/c008_present_usage",
+    "fr/grammar/c005_present_er",
+    "fr/grammar/c001_passe_compose_avoir"
+  ],
+  "chapter": {
+    "langs": [
+      "en"
+    ],
+    "subtitle": {
+      "en": "Three ways to ask a yes/no question (Tu viens ? Est-ce que tu viens ? Venez-vous ?), the answers oui, non and si, moi aussi and moi non plus, and the tags of real speech: hein ? non ? c'est ça ?"
+    },
+    "scenes": [
+      {
+        "title": "Le match",
+        "image_note": "Living room, evening. Lucas on the sofa leaning towards the television, eyes wide, a football match on the screen, the remote held in both hands. Emma standing beside the sofa with her arms crossed and one eyebrow raised; behind her, through the open kitchen door, a bucket under the sink with water dripping into it.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Tu regardes]] le match ?",
+            "tr": {
+              "en": "Are you watching the match?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui.",
+            "tr": {
+              "en": "Yes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Est-ce que]] tu as appelé le plombier ?",
+            "tr": {
+              "en": "Did you call the plumber?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui.",
+            "tr": {
+              "en": "Yes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Tu es]] sûr ?",
+            "tr": {
+              "en": "Are you sure?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui.",
+            "tr": {
+              "en": "Yes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Est-ce que]] tu m'écoutes ?",
+            "tr": {
+              "en": "Are you listening to me?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui.",
+            "tr": {
+              "en": "Yes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Ma mère peut]] venir vivre avec nous ?",
+            "tr": {
+              "en": "Can my mother come and live with us?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. … Quoi ? Non !",
+            "tr": {
+              "en": "Yes. … What? No!"
+            }
+          }
+        ]
+      },
+      {
+        "title": "La soupe",
+        "image_note": "Kitchen table, dinner. Two bowls of a thick grey-green soup. Emma watching Lucas closely over her own untouched bowl; Lucas holding a full spoon in mid-air, halfway to his mouth, with a brave smile. A large glass of water beside his bowl, already half empty. No bread on the table.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Tu manges pas ? [[Tu aimes pas]] ma soupe ?",
+            "tr": {
+              "en": "You're not eating? Don't you like my soup?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Si, si]] ! J'adore.",
+            "tr": {
+              "en": "Yes, yes, I do! I love it."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Tu as pas]] faim ?",
+            "tr": {
+              "en": "Aren't you hungry?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Si]], j'ai très faim. C'est bien ça, le problème.",
+            "tr": {
+              "en": "Yes, I'm very hungry. That's exactly the problem."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Moi, je la trouve un peu salée.",
+            "tr": {
+              "en": "I think it's a bit salty, myself."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Moi aussi]].",
+            "tr": {
+              "en": "So do I."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Mais j'aime pas gaspiller.",
+            "tr": {
+              "en": "But I don't like wasting food."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Moi non plus]].",
+            "tr": {
+              "en": "Neither do I."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Alors tu en reprends ?",
+            "tr": {
+              "en": "So you'll have some more?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "… [[Est-ce qu']]on a du pain ?",
+            "tr": {
+              "en": "… Have we got any bread?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Le raccourci",
+        "image_note": "Inside a car on a narrow country road, seen from the back seat. Lucas driving, hands tight on the wheel, staring straight ahead; Emma in the passenger seat holding her phone with the map app ready, looking out of her window at a brown-and-white cow standing by the fence, which is looking straight back at her.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "On est perdus, [[hein ?]]",
+            "tr": {
+              "en": "We're lost, aren't we?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Mais non. C'est un raccourci.",
+            "tr": {
+              "en": "Of course not. It's a shortcut."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu as regardé le GPS, [[non ?]]",
+            "tr": {
+              "en": "You looked at the GPS, didn't you?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai pas besoin du GPS. Je connais la route.",
+            "tr": {
+              "en": "I don't need the GPS. I know the way."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "C'est la troisième fois qu'on passe devant cette vache, [[c'est ça ?]]",
+            "tr": {
+              "en": "This is the third time we've driven past that cow, is that right?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est pas la même vache.",
+            "tr": {
+              "en": "It's not the same cow."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Elle nous reconnaît, [[tu crois pas ?]]",
+            "tr": {
+              "en": "She recognises us, don't you think?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Bon. Tu peux allumer le GPS. Mais on dit rien à ta mère, [[d'accord ?]]",
+            "tr": {
+              "en": "All right. You can turn on the GPS. But we say nothing to your mother, OK?"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Monsieur",
+        "image_note": "Hallway or home office, morning. Lucas in a shirt and tie on top and pyjama bottoms and slippers below, standing very straight with his phone to his ear and a serious, professional face. Emma leaning in the doorway behind him with a coffee pot and a cup, giving a small, mocking bow like a waiter in a grand hotel.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Bonjour, madame. [[Avez-vous]] reçu mon message ? … Très bien. [[Pouvez-vous]] me rappeler demain ? Merci, au revoir.",
+            "tr": {
+              "en": "Good morning. Have you received my message? … Very good. Can you call me back tomorrow? Thank you, goodbye."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Voulez-vous]] un café, monsieur ?",
+            "tr": {
+              "en": "Would you care for a coffee, sir?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Tu te moques de moi ?",
+            "tr": {
+              "en": "Are you making fun of me?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Moi ? Pas du tout. [[Prenez-vous]] du sucre ?",
+            "tr": {
+              "en": "Me? Not at all. Do you take sugar?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Arrête. [[Est-ce que]] je parle vraiment comme ça ?",
+            "tr": {
+              "en": "Stop it. Do I really talk like that?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Seulement avec ta chef. Avec moi, tu dis « Y a du café ? ».",
+            "tr": {
+              "en": "Only with your boss. With me, you say 'Any coffee?'"
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: Tu regardes le match ? Est-ce que tu as appelé le plombier ? Compare each one with the plain statement (Tu regardes le match. Tu as appelé le plombier.). Has the word order changed? What makes them questions? And where is the French for do and did?"
+        },
+        "a": {
+          "en": "The order has not changed. In the first one, only the voice goes up at the end: [[Tu regardes le match ?]] In the second, [[Est-ce que]] goes in front and nothing else moves. And there is no French for do or did: nothing translates them."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: Tu aimes pas ma soupe ? Tu as pas faim ? Lucas does not answer Oui. What does he say, and why? And what is the difference between Moi aussi and Moi non plus?"
+        },
+        "a": {
+          "en": "He says [[Si]]. Si is the yes that contradicts a negative question: Tu as pas faim ? [[Si]], j'ai faim (= yes, I am hungry). [[Moi aussi]] agrees with a positive sentence (Je la trouve salée. Moi aussi.). [[Moi non plus]] agrees with a negative one (J'aime pas gaspiller. Moi non plus.)."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: Look at the end of Emma's lines: hein ? non ? c'est ça ? tu crois pas ? English would say aren't we? didn't you? Does the French tag change with the verb before it?"
+        },
+        "a": {
+          "en": "No. The sentence is an ordinary statement, and a small fixed tag is added after a comma: On est perdus, [[hein ?]] Tu as regardé le GPS, [[non ?]] English builds a new tag every time (aren't we, didn't you, doesn't she); French picks one from a short list and never changes it."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: Avez-vous reçu mon message ? Voulez-vous un café ? What has happened to the verb and vous? Who is Lucas talking to on the phone, and why does Emma talk like that to him? How does he ask for coffee at home?"
+        },
+        "a": {
+          "en": "The verb comes first, then a hyphen, then the pronoun: [[Avez-vous]], [[Voulez-vous]], [[Prenez-vous]]. This is inversion, the formal way to ask. Lucas uses it with his boss; Emma uses it to tease him. At home he just says Y a du café ? (= Il y a du café ?), with the voice going up."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "French has three ways to ask a yes/no question. They mean the same; what changes is how formal you sound.",
+          "Everyday: only the voice. Say the statement and let the voice go up at the end: Tu viens. → [[Tu viens ?]] This is what people say most of the time, at home and with friends.",
+          "Neutral and clear: [[Est-ce que]] + the statement. [[Est-ce que]] tu viens ? Nothing else moves. Before a vowel it becomes est-ce qu': [[Est-ce qu']]il vient ? [[Est-ce qu']]on a du pain ? It is right everywhere, and very useful on the phone, where a rising voice is easy to miss.",
+          "Formal: inversion. The verb goes first, then a hyphen, then the pronoun: Vous avez l'heure. → [[Avez-vous]] l'heure ? You hear it in shops, offices and announcements, and you see it in writing, mostly with vous. With tu at home (Viens-tu ?) it sounds stiff, or like a joke.",
+          "Inversion with il, elle, on: when the verb ends in a vowel, add -t- so that two vowels do not meet: [[A-t-il]] appelé ? [[Parle-t-elle]] anglais ? With a noun, keep the noun and add the pronoun after the verb: Le train [[est-il]] à l'heure ?",
+          "English do, does, did are never translated. Do you speak French? = Tu parles français ? Did he call? = Il a appelé ? Think of est-ce que as the French question-maker: like do, it has no meaning of its own.",
+          "The answers: [[oui]], [[non]], and [[si]]. Si is yes after a negative question: Tu viens pas ? [[Si]], je viens. Oui would not be clear there. Non stays non: Tu viens pas ? Non, je suis fatigué.",
+          "No Yes, I do. French does not answer with a helping verb alone. Say just Oui or Non, or say the verb with what follows: Tu as faim ? Oui, [[j'ai faim]]. Tu as appelé ? Oui, [[j'ai appelé]]. Never: Oui, j'ai. Oui, je fais.",
+          "Short answers that are not just oui or non: [[Bien sûr]] (of course). [[Pas du tout]] (not at all). [[Pas encore]] (not yet). [[Je crois que oui]] (I think so). [[Je crois que non]] (I don't think so). [[Peut-être]] (maybe).",
+          "So do I, neither do I: [[Moi aussi]] agrees with a positive sentence: J'ai faim. Moi aussi. [[Moi non plus]] agrees with a negative one: J'aime pas le lundi. Moi non plus. To disagree: Moi, si. (after a negative) Moi, non. or Pas moi. (after a positive)",
+          "Tags. English makes a new tag for each sentence (isn't it? don't you? haven't they?). French adds one fixed word or phrase after a comma, and the sentence before it stays a statement. [[hein ?]] is the everyday one, when you expect the other person to agree: Il fait froid, hein ? [[non ?]] comes after a positive statement: Tu as les clés, non ?",
+          "More tags: [[c'est ça ?]] checks that you have understood (= is that right?): Vous êtes Lucas, c'est ça ? [[d'accord ?]] asks the other person to say yes (= OK?): On part à huit heures, d'accord ? [[tu crois pas ?]] and [[tu trouves pas ?]] ask for an opinion (= don't you think?). Hein is for people you know: at a job interview, use non ? or c'est ça ?",
+          "In writing, French puts a space before the question mark: Tu viens ? And the question mark is the only sign that Tu viens ? is a question, so do not forget it.",
+          "In everyday speech the ne of the negative is dropped: Tu [[aimes pas]] ma soupe ? Tu [[as pas]] faim ? In writing and in formal situations, keep it: Tu [[n']]aimes pas ma soupe ? Vous [[n']]avez pas faim ?"
+        ]
+      },
+      "tables": [
+        {
+          "title": "Three ways to ask",
+          "rows": [
+            [
+              "everyday: the voice goes up",
+              "[[Tu viens]] ?"
+            ],
+            [
+              "neutral, clear, good on the phone",
+              "[[Est-ce que]] tu viens ?"
+            ],
+            [
+              "formal, written",
+              "[[Venez-vous]] ?"
+            ]
+          ]
+        },
+        {
+          "title": "Inversion (formal)",
+          "rows": [
+            [
+              "vous",
+              "[[Avez-vous]] l'heure ?"
+            ],
+            [
+              "il / elle / on: -t- between two vowels",
+              "[[A-t-il]] appelé ? · [[Parle-t-elle]] anglais ?"
+            ],
+            [
+              "with a noun",
+              "Le train [[est-il]] à l'heure ?"
+            ]
+          ]
+        },
+        {
+          "title": "oui, non, si",
+          "rows": [
+            [
+              "Tu viens ?",
+              "[[Oui]]. (I am) · [[Non]]. (I'm not)"
+            ],
+            [
+              "Tu viens pas ?",
+              "[[Si]] ! (I am) · [[Non]]. (I'm not)"
+            ]
+          ]
+        },
+        {
+          "title": "So do I, neither do I",
+          "rows": [
+            [
+              "J'adore le fromage.",
+              "[[Moi aussi]]. · Pas moi."
+            ],
+            [
+              "J'aime pas le lundi.",
+              "[[Moi non plus]]. · Moi, si."
+            ]
+          ]
+        },
+        {
+          "title": "Tags",
+          "rows": [
+            [
+              "Il fait froid, [[hein ?]]",
+              "… isn't it?"
+            ],
+            [
+              "Tu as les clés, [[non ?]]",
+              "… haven't you?"
+            ],
+            [
+              "Vous êtes Lucas, [[c'est ça ?]]",
+              "… is that right?"
+            ],
+            [
+              "On part à huit heures, [[d'accord ?]]",
+              "… OK?"
+            ],
+            [
+              "C'est un peu cher, [[tu trouves pas ?]]",
+              "… don't you think?"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Est-ce que parles-tu français ?",
+        "right": "[[Est-ce que tu parles]] français ?",
+        "note": {
+          "en": "After est-ce que, no inversion: the statement stays as it is. One question-maker is enough."
+        }
+      },
+      {
+        "wrong": "Est-ce que il vient ?",
+        "right": "[[Est-ce qu']]il vient ?",
+        "note": {
+          "en": "Before a vowel, que becomes qu'."
+        }
+      },
+      {
+        "wrong": "A il appelé ?",
+        "right": "A[[-t-]]il appelé ?",
+        "note": {
+          "en": "In inversion, -t- goes between two vowels."
+        }
+      },
+      {
+        "wrong": "Tu viens pas ? Oui, je viens.",
+        "right": "Tu viens pas ? [[Si]], je viens.",
+        "note": {
+          "en": "Yes after a negative question is si."
+        }
+      },
+      {
+        "wrong": "Tu as faim ? Oui, j'ai.",
+        "right": "Tu as faim ? Oui, [[j'ai faim]].",
+        "note": {
+          "en": "No 'Yes, I do' in French: say Oui, or say the verb with what follows."
+        }
+      },
+      {
+        "wrong": "J'aime pas le café. Moi aussi.",
+        "right": "J'aime pas le café. Moi [[non plus]].",
+        "note": {
+          "en": "To agree with a negative sentence: moi non plus."
+        }
+      },
+      {
+        "wrong": "Il fait beau, est-il pas ?",
+        "right": "Il fait beau, [[hein ?]]",
+        "note": {
+          "en": "Do not build an English-style tag from the verb. Use a fixed one: hein ? or non ?"
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "Oui or Si? Look at the question: is it negative?"
+        },
+        "labels": [
+          "Oui",
+          "Si"
+        ],
+        "items": [
+          {
+            "s": "Tu aimes le chocolat ? ___, j'adore.",
+            "answer": 0
+          },
+          {
+            "s": "Tu aimes pas le chocolat ? ___, j'adore.",
+            "answer": 1
+          },
+          {
+            "s": "Vous êtes pas fatigués ? ___, on est morts.",
+            "answer": 1
+          },
+          {
+            "s": "Il pleut ? ___, prends un parapluie.",
+            "answer": 0
+          },
+          {
+            "s": "Elle vient pas ce soir ? ___, elle arrive à huit heures.",
+            "answer": 1
+          },
+          {
+            "s": "Tu as les clés ? ___, elles sont dans ma poche.",
+            "answer": 0
+          },
+          {
+            "s": "On a plus de café ? ___, il en reste un peu.",
+            "answer": 1
+          },
+          {
+            "s": "C'est ton frère sur la photo ? ___, c'est lui.",
+            "answer": 0
+          },
+          {
+            "s": "C'est pas ton frère sur la photo ? ___, c'est lui.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "___ tu viens demain ?",
+            "options": [
+              "Est-ce que",
+              "Est-ce"
+            ],
+            "answer": 0
+          },
+          {
+            "s": "___ il a téléphoné ?",
+            "options": [
+              "Est-ce que",
+              "Est-ce qu'"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "At a hotel desk: ___ une réservation, madame ?",
+            "options": [
+              "Avez-vous",
+              "Est-ce que avez-vous"
+            ],
+            "answer": 0
+          },
+          {
+            "s": "Formal: ___ téléphoné ?",
+            "options": [
+              "A-il",
+              "A-t-il"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "J'aime pas le lundi. Moi ___.",
+            "options": [
+              "aussi",
+              "non plus"
+            ],
+            "answer": 1
+          },
+          {
+            "s": "J'adore ce film. Moi ___.",
+            "options": [
+              "aussi",
+              "non plus"
+            ],
+            "answer": 0
+          },
+          {
+            "s": "Tu as soif ? ___",
+            "options": [
+              "Oui, j'ai.",
+              "Oui, j'ai soif."
+            ],
+            "answer": 1
+          },
+          {
+            "s": "On se retrouve à midi, ___ ?",
+            "options": [
+              "d'accord",
+              "moi aussi"
+            ],
+            "answer": 0
+          },
+          {
+            "s": "Do you like cheese? = ___",
+            "options": [
+              "Tu aimes le fromage ?",
+              "Fais-tu aimer le fromage ?"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "___ que tu as vu mes lunettes ?",
+            "answers": [
+              "Est-ce"
+            ]
+          },
+          {
+            "s": "Tu veux pas de dessert ? ___, bien sûr !",
+            "answers": [
+              "Si"
+            ]
+          },
+          {
+            "s": "Je comprends rien. Moi non ___.",
+            "answers": [
+              "plus"
+            ]
+          },
+          {
+            "s": "J'ai sommeil. Moi ___.",
+            "answers": [
+              "aussi"
+            ]
+          },
+          {
+            "s": "Est-ce ___ vient ce soir ? (il)",
+            "answers": [
+              "qu'il"
+            ]
+          },
+          {
+            "s": "Tu as fini ? Non, pas ___. (not yet)",
+            "answers": [
+              "encore"
+            ]
+          },
+          {
+            "s": "Il fait chaud ici, ___ ? (the everyday tag)",
+            "answers": [
+              "hein",
+              "non"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Est-ce que parles-tu français ?",
+            "answers": [
+              "Est-ce que tu parles français ?"
+            ]
+          },
+          {
+            "s": "Est-ce que il vient ?",
+            "answers": [
+              "Est-ce qu'il vient ?"
+            ]
+          },
+          {
+            "s": "A il appelé ?",
+            "answers": [
+              "A-t-il appelé ?"
+            ]
+          },
+          {
+            "s": "Tu viens pas ? Oui, je viens.",
+            "answers": [
+              "Tu viens pas ? Si, je viens."
+            ]
+          },
+          {
+            "s": "J'aime pas le café. Moi aussi.",
+            "answers": [
+              "J'aime pas le café. Moi non plus."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "Il est là ?",
+            "options": [
+              "Il est là.",
+              "Il est là ?"
+            ],
+            "answer": 1
+          },
+          {
+            "say": "Tu as faim.",
+            "options": [
+              "Tu as faim.",
+              "Tu as faim ?"
+            ],
+            "answer": 0
+          },
+          {
+            "say": "On part demain ?",
+            "options": [
+              "On part demain.",
+              "On part demain ?"
+            ],
+            "answer": 1
+          },
+          {
+            "say": "C'est fini.",
+            "options": [
+              "C'est fini.",
+              "C'est fini ?"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[Est-ce que]] tu as appelé le plombier ?",
+      "[[Tu as pas]] faim ?",
+      "On est perdus, [[hein ?]]",
+      "[[Voulez-vous]] un café, monsieur ?"
+    ],
+    "quiz": [
+      {
+        "s": "At home, 'Are you coming?' is usually:",
+        "options": [
+          "Viens-tu ?",
+          "Tu viens ?",
+          "Es-tu venant ?"
+        ],
+        "answer": 1
+      },
+      {
+        "s": "___ ta sœur a réservé une table ?",
+        "options": [
+          "Est-ce que",
+          "Est-ce",
+          "Est que"
+        ],
+        "answer": 0
+      },
+      {
+        "s": "Tu as pas froid ? ___, j'ai très froid.",
+        "options": [
+          "Oui",
+          "Si",
+          "Non"
+        ],
+        "answer": 1
+      },
+      {
+        "s": "Formal: 'Does he speak English?'",
+        "options": [
+          "Parle-il anglais ?",
+          "Parle-t-il anglais ?",
+          "Est-ce que parle-t-il anglais ?"
+        ],
+        "answer": 1
+      },
+      {
+        "s": "J'ai pas compris. ___",
+        "options": [
+          "Moi aussi.",
+          "Moi non plus.",
+          "Moi si plus."
+        ],
+        "answer": 1
+      },
+      {
+        "s": "'Did you call?' 'Yes, I did.' = Tu as appelé ? ___",
+        "options": [
+          "Oui, j'ai.",
+          "Oui, j'ai fait.",
+          "Oui, j'ai appelé."
+        ],
+        "answer": 2
+      },
+      {
+        "s": "'It's cold, isn't it?'",
+        "options": [
+          "Il fait froid, hein ?",
+          "Il fait froid, est-il pas ?",
+          "Il fait froid, fait-il pas ?"
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'Do you like cheese?'",
+        "options": [
+          "Fais-tu aimer le fromage ?",
+          "Tu aimes le fromage ?",
+          "Est-ce tu aimes le fromage ?"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "Tu regardes le match ?",
+    "Oui.",
+    "Est-ce que tu as appelé le plombier ?",
+    "Tu es sûr ?",
+    "Est-ce que tu m'écoutes ?",
+    "Ma mère peut venir vivre avec nous ?",
+    "Oui. … Quoi ? Non !",
+    "Tu manges pas ? Tu aimes pas ma soupe ?",
+    "Si, si ! J'adore.",
+    "Tu as pas faim ?",
+    "Si, j'ai très faim. C'est bien ça, le problème.",
+    "Moi, je la trouve un peu salée.",
+    "Moi aussi.",
+    "Mais j'aime pas gaspiller.",
+    "Moi non plus.",
+    "Alors tu en reprends ?",
+    "… Est-ce qu'on a du pain ?",
+    "On est perdus, hein ?",
+    "Mais non. C'est un raccourci.",
+    "Tu as regardé le GPS, non ?",
+    "J'ai pas besoin du GPS. Je connais la route.",
+    "C'est la troisième fois qu'on passe devant cette vache, c'est ça ?",
+    "C'est pas la même vache.",
+    "Elle nous reconnaît, tu crois pas ?",
+    "Bon. Tu peux allumer le GPS. Mais on dit rien à ta mère, d'accord ?",
+    "Bonjour, madame. Avez-vous reçu mon message ? … Très bien. Pouvez-vous me rappeler demain ? Merci, au revoir.",
+    "Voulez-vous un café, monsieur ?",
+    "Tu te moques de moi ?",
+    "Moi ? Pas du tout. Prenez-vous du sucre ?",
+    "Arrête. Est-ce que je parle vraiment comme ça ?",
+    "Seulement avec ta chef. Avec moi, tu dis « Y a du café ? ».",
+    "Il est là ?",
+    "Tu as faim.",
+    "On part demain ?",
+    "C'est fini."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

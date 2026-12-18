@@ -379,3 +379,22 @@ Living room, Friday evening. Lucas with his phone in his hand, looking guilty; E
 **4. Un café ?** (4.jpg)
 
 Kitchen, morning. Emma sitting at the table with the newspaper, holding out two empty cups without looking up; Lucas standing in the middle of the kitchen in pyjamas, turning on the spot, every cupboard door closed around him.
+
+## C22: Poser une question : oui, non, si
+Folder: img\grammar\fr\c022_questions\
+
+**1. Le match** (1.jpg)
+
+Living room, evening. Lucas on the sofa leaning towards the television, eyes wide, a football match on the screen, the remote held in both hands. Emma standing beside the sofa with her arms crossed and one eyebrow raised; behind her, through the open kitchen door, a bucket under the sink with water dripping into it.
+
+**2. La soupe** (2.jpg)
+
+Kitchen table, dinner. Two bowls of a thick grey-green soup. Emma watching Lucas closely over her own untouched bowl; Lucas holding a full spoon in mid-air, halfway to his mouth, with a brave smile. A large glass of water beside his bowl, already half empty. No bread on the table.
+
+**3. Le raccourci** (3.jpg)
+
+Inside a car on a narrow country road, seen from the back seat. Lucas driving, hands tight on the wheel, staring straight ahead; Emma in the passenger seat holding her phone with the map app ready, looking out of her window at a brown-and-white cow standing by the fence, which is looking straight back at her.
+
+**4. Monsieur** (4.jpg)
+
+Hallway or home office, morning. Lucas in a shirt and tie on top and pyjama bottoms and slippers below, standing very straight with his phone to his ear and a serious, professional face. Emma leaning in the doorway behind him with a coffee pot and a cup, giving a small, mocking bow like a waiter in a grand hotel.
