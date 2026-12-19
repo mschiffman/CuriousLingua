@@ -776,7 +776,7 @@
           },
           {
             "s": "There are any screws on the floor.",
-            "answers": ["There are some screws on the floor."]
+            "answers": ["There are some screws on the floor.", "There aren't any screws on the floor."]
           },
           {
             "s": "There isn't no cake.",
