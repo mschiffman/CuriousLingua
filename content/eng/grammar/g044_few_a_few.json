@@ -1,0 +1,1020 @@
+{
+  "code": "G44",
+  "video": "https://youtube.com/shorts/fpMCy0wTol0",
+  "title": "Few and A Few",
+  "subtitle": "a few with plural nouns for a small number (a few things), few without a for not many (few people), very few, only a few, quite a few, a few of them, and a few with time words (a few days)",
+  "seo_title": "Few and A Few in English: a few things, few people, very few, only a few, quite a few",
+  "tr": {
+    "es": {
+      "title": "Few y a few (pocos, unos pocos)"
+    },
+    "hi": {
+      "title": "Few और a few (कम, कुछ)"
+    },
+    "vi": {
+      "title": "Few và a few (ít, một vài)"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 44,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: the Burmese for a few against few (နည်းနည်း / တချို့ / နှစ်ဇွန်းသုံးဇွန်း against မရှိသလောက် / ရှားတယ် / အလွန်နည်းတယ်) and for quite a few (တော်တော်များများ); in Spanish, a few is \"unos cuantos / unas cuantas\" and few is \"pocos / pocas\", and the photos are feminine (\"unas cuantas\", \"bastantes\"); Hindi \"कुछ\" against \"बहुत कम / कम ही\", with फ़ोटो treated as feminine; Vietnamese \"vài\" against \"ít / rất ít\", \"hình\" for photos, \"muỗng\" for spoonfuls and \"cùi chỏ\" for elbow (Southern, as in the other chapters). The level is B1 (G43 is A2), because few without a is a B1 point: change \"level\" if the series should stay together. Little and a little are left out on purpose (the next chapter), and many, much, a lot of, lots of and plenty of are not taught again (G43).",
+  "intro": "Lucas comes back from the shop with a few things: six bags of them. Very few people know his grandmother's soup recipe, and few people can eat the soup. Of his four hundred holiday photos, quite a few are of his lunch and only a few are of Emma. And her plants were watered a few times: the last time a few minutes ago. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g044_few_a_few/",
+  "aud_ext": "mp3?v=2612190610",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "few",
+    "a few",
+    "few or a few",
+    "few vs a few",
+    "few and a few",
+    "difference between few and a few",
+    "very few",
+    "only a few",
+    "quite a few",
+    "a few of",
+    "a few days ago",
+    "a few minutes",
+    "few people",
+    "not many",
+    "quantifiers",
+    "countable nouns"
+  ],
+  "related": [
+    "eng/grammar/g040_countable_uncountable",
+    "eng/grammar/g043_many_much_a_lot_of"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "အများကိန်းနာမ်နဲ့ a few − တချို့၊ အနည်းငယ် (a few things)၊ a မပါတဲ့ few − သိပ်မများဘူး (few people)၊ very few၊ only a few၊ quite a few၊ a few of them၊ အချိန်ပြစကားလုံးနဲ့ a few (a few days)",
+      "en": "a few with plural nouns for a small number (a few things), few without a for not many (few people), very few, only a few, quite a few, a few of them, and a few with time words (a few days)",
+      "es": "a few con plurales para un número pequeño (a few things), few sin a para «no muchos» (few people), very few, only a few, quite a few, a few of them, y a few con palabras de tiempo (a few days)",
+      "hi": "बहुवचन संज्ञा के साथ a few यानी कुछ, थोड़े-से (a few things), बिना a के few यानी ज़्यादा नहीं (few people), very few, only a few, quite a few, a few of them, और समय के शब्दों के साथ a few (a few days)",
+      "vi": "a few với danh từ số nhiều để chỉ một số ít (a few things), few không có a nghĩa là không nhiều (few people), very few, only a few, quite a few, a few of them, và a few với từ chỉ thời gian (a few days)"
+    },
+    "scenes": [
+      {
+        "title": "The Shop",
+        "image_note": "Hallway, the front door still open behind Lucas. He has just come in carrying six full shopping bags, three in each hand, with small green plants sticking out of two of them. Emma facing him with her arms folded, looking from the bags to the clock on the wall. There is no milk in any of the bags.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You were at the shop for two hours.",
+            "tr": {
+              "my": "ရှင် ဆိုင်မှာ နှစ်နာရီတောင် ကြာတယ်။",
+              "es": "Estuviste dos horas en la tienda.",
+              "hi": "तुम दो घंटे दुकान में थे।",
+              "vi": "Anh ở cửa hàng hai tiếng đồng hồ luôn đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I only bought [[a few]] things.",
+            "tr": {
+              "my": "ပစ္စည်း နည်းနည်းပါးပါးပဲ ဝယ်ခဲ့တာပါ။",
+              "es": "Solo compré unas cuantas cosas.",
+              "hi": "मैंने बस कुछ ही चीज़ें ख़रीदीं।",
+              "vi": "Anh chỉ mua có vài món thôi mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There are six bags.",
+            "tr": {
+              "my": "အိတ် ခြောက်လုံးတောင် ရှိတယ်။",
+              "es": "Hay seis bolsas.",
+              "hi": "यहाँ छह थैले हैं।",
+              "vi": "Sáu túi lận kìa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[A few]] things for the kitchen. [[A few]] plants for the balcony.",
+            "tr": {
+              "my": "မီးဖိုချောင်အတွက် ပစ္စည်း နည်းနည်း။ ဝရန်တာအတွက် အပင် နည်းနည်း။",
+              "es": "Unas cuantas cosas para la cocina. Unas cuantas plantas para el balcón.",
+              "hi": "रसोई के लिए कुछ चीज़ें। बालकनी के लिए कुछ पौधे।",
+              "vi": "Vài món cho nhà bếp. Vài cái cây cho ban công."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "We've got a very small balcony.",
+            "tr": {
+              "my": "ကျွန်မတို့ ဝရန်တာက သေးသေးလေးပါ။",
+              "es": "Tenemos un balcón muy chiquito.",
+              "hi": "हमारी बालकनी बहुत छोटी है।",
+              "vi": "Ban công nhà mình nhỏ xíu mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "They're small plants.",
+            "tr": {
+              "my": "အပင်တွေကလည်း သေးသေးလေးတွေပါ။",
+              "es": "Son plantas chiquitas.",
+              "hi": "पौधे भी छोटे हैं।",
+              "vi": "Thì cây cũng nhỏ mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Did you get the milk?",
+            "tr": {
+              "my": "နွားနို့ရော ဝယ်ခဲ့လား။",
+              "es": "¿Compraste la leche?",
+              "hi": "दूध लाए?",
+              "vi": "Anh có mua sữa không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I forgot [[a few]] things.",
+            "tr": {
+              "my": "တချို့ဟာတွေတော့ မေ့ခဲ့တယ်။",
+              "es": "Se me olvidaron unas cuantas cosas.",
+              "hi": "कुछ चीज़ें मैं भूल गया।",
+              "vi": "Anh quên vài thứ."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Soup",
+        "image_note": "Kitchen. Lucas at the cooker in an apron, proudly holding a ladle over a large pot of grey-green soup. Emma at the table with a bowl in front of her that is still almost full, her spoon put down beside it; she has a polite smile and a large glass of water in her hand.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Try this. It's my grandmother's soup.",
+            "tr": {
+              "my": "ဒါလေး မြည်းကြည့်ပါဦး။ ကျွန်တော့်အဖွားရဲ့ ဟင်းချိုလေ။",
+              "es": "Prueba esto. Es la sopa de mi abuela.",
+              "hi": "यह चखो। यह मेरी दादी का सूप है।",
+              "vi": "Em nếm thử đi. Súp của bà anh đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "What's in it?",
+            "tr": {
+              "my": "ဘာတွေ ထည့်ထားလဲ။",
+              "es": "¿Qué lleva?",
+              "hi": "इसमें क्या है?",
+              "vi": "Trong này có gì vậy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It's a secret. [[Very few]] people know the recipe.",
+            "tr": {
+              "my": "လျှို့ဝှက်ချက်လေ။ ဒီချက်နည်းကို သိတဲ့သူ အလွန်နည်းတယ်။",
+              "es": "Es un secreto. Muy pocas personas conocen la receta.",
+              "hi": "यह राज़ है। बहुत कम लोग इसकी विधि जानते हैं।",
+              "vi": "Bí mật. Rất ít người biết công thức này."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good.",
+            "tr": {
+              "my": "ကောင်းတာပေါ့။",
+              "es": "Qué bueno.",
+              "hi": "अच्छी बात है।",
+              "vi": "Vậy thì tốt."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Few]] people can make it.",
+            "tr": {
+              "my": "ဒါကို ချက်တတ်တဲ့သူ ရှားတယ်။",
+              "es": "Pocas personas saben prepararla.",
+              "hi": "कम ही लोग इसे बना सकते हैं।",
+              "vi": "Ít người nấu được món này lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Few]] people can eat it.",
+            "tr": {
+              "my": "စားနိုင်တဲ့သူလည်း ရှားတယ်။",
+              "es": "Pocas personas pueden comérsela.",
+              "hi": "कम ही लोग इसे खा सकते हैं।",
+              "vi": "Cũng ít người ăn nổi lắm."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "You had [[a few]] spoonfuls.",
+            "tr": {
+              "my": "နှစ်ဇွန်းသုံးဇွန်းတော့ သောက်လိုက်တာပဲ။",
+              "es": "Te tomaste unas cuantas cucharadas.",
+              "hi": "तुमने कुछ चम्मच तो पिए।",
+              "vi": "Em cũng ăn vài muỗng rồi mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "I was being polite.",
+            "tr": {
+              "my": "အားနာလို့ပါ။",
+              "es": "Era por educación.",
+              "hi": "वह तो मैं शिष्टाचार निभा रही थी।",
+              "vi": "Em lịch sự thôi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Holiday Photos",
+        "image_note": "Living room sofa. Lucas holding his phone out to Emma. On the screen, a large photo of a pizza on a restaurant table; at the very edge of the photo, an elbow. Emma leaning in and pointing at the elbow. On the coffee table, sunglasses and a suitcase tag.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "You took four hundred photos on holiday. Are there any of me?",
+            "tr": {
+              "my": "အားလပ်ရက်ခရီးမှာ ရှင် ဓာတ်ပုံ လေးရာ ရိုက်ခဲ့တယ်။ ကျွန်မပုံရော ပါလား။",
+              "es": "Tomaste cuatrocientas fotos en las vacaciones. ¿Hay alguna mía?",
+              "hi": "तुमने छुट्टियों में चार सौ फ़ोटो खींचीं। उनमें मेरी कोई है?",
+              "vi": "Đi nghỉ anh chụp bốn trăm tấm hình. Có tấm nào của em không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[A few]].",
+            "tr": {
+              "my": "နည်းနည်းတော့ ပါတယ်။",
+              "es": "Unas cuantas.",
+              "hi": "कुछ हैं।",
+              "vi": "Có vài tấm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And of your lunch?",
+            "tr": {
+              "my": "ရှင့် နေ့လယ်စာပုံတွေရော။",
+              "es": "¿Y de tu comida?",
+              "hi": "और तुम्हारे लंच की?",
+              "vi": "Còn hình bữa trưa của anh?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Quite a few]].",
+            "tr": {
+              "my": "တော်တော်များများ။",
+              "es": "Bastantes.",
+              "hi": "काफ़ी सारी।",
+              "vi": "Khá nhiều."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Show me the photos of me.",
+            "tr": {
+              "my": "ကျွန်မပုံတွေ ပြပါဦး။",
+              "es": "Enséñame las mías.",
+              "hi": "मेरी वाली दिखाओ।",
+              "vi": "Cho em xem hình của em đi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Here. There are [[only a few]], but they're good.",
+            "tr": {
+              "my": "ရော့။ နည်းနည်းလေးပဲ ရှိတာ၊ ဒါပေမဲ့ ကောင်းတယ်။",
+              "es": "Mira. Son solo unas cuantas, pero están buenas.",
+              "hi": "यह लो। बस कुछ ही हैं, पर अच्छी हैं।",
+              "vi": "Đây. Chỉ có vài tấm thôi, nhưng đẹp lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "That's my elbow.",
+            "tr": {
+              "my": "ဒါ ကျွန်မ တံတောင်ဆစ်ပဲ။",
+              "es": "Ese es mi codo.",
+              "hi": "यह तो मेरी कोहनी है।",
+              "vi": "Đây là cùi chỏ của em mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It's next to the pizza.",
+            "tr": {
+              "my": "ပီဇာဘေးမှာ ရှိနေလို့လေ။",
+              "es": "Está junto a la pizza.",
+              "hi": "पिज़्ज़ा के बगल में है।",
+              "vi": "Thì nó nằm kế cái pizza."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Plants",
+        "image_note": "Kitchen windowsill. A row of three pot plants, bare and brown; the middle one has two leaves left, and dead leaves lie on the floor below. The soil in the pots is dark and wet, and water is still dripping from the pots onto the sill. Emma, still in her coat with a suitcase beside her, holding up the middle plant. Lucas behind her, trying to hide a watering can behind his back.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I was away for [[a few]] days. Look at my plants.",
+            "tr": {
+              "my": "ကျွန်မ ရက်နည်းနည်းပဲ ခရီးထွက်တာ။ ကျွန်မ အပင်တွေ ကြည့်ပါဦး။",
+              "es": "Me fui unos cuantos días. Mira mis plantas.",
+              "hi": "मैं कुछ ही दिन बाहर थी। मेरे पौधों को देखो।",
+              "vi": "Em đi có vài ngày. Nhìn mấy cái cây của em nè."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "They've lost [[a few]] leaves.",
+            "tr": {
+              "my": "အရွက် နည်းနည်း ကြွေသွားတာပါ။",
+              "es": "Se les cayeron unas cuantas hojas.",
+              "hi": "इनके कुछ पत्ते गिर गए हैं।",
+              "vi": "Tụi nó rụng vài cái lá thôi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[A few]]? This one has [[very few]] leaves left.",
+            "tr": {
+              "my": "နည်းနည်း ဟုတ်လား။ ဒီအပင်မှာ အရွက် မရှိသလောက်ပဲ ကျန်တော့တယ်။",
+              "es": "¿Unas cuantas? A esta le quedan muy pocas hojas.",
+              "hi": "कुछ? इसमें तो बहुत कम पत्ते बचे हैं।",
+              "vi": "Vài cái hả? Cây này còn rất ít lá."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It's autumn.",
+            "tr": {
+              "my": "ဆောင်းဦးရာသီလေ။",
+              "es": "Es otoño.",
+              "hi": "पतझड़ का मौसम है।",
+              "vi": "Mùa thu mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "It lives in the kitchen.",
+            "tr": {
+              "my": "ဒီအပင်က မီးဖိုချောင်ထဲမှာ ထားတာလေ။",
+              "es": "Vive en la cocina.",
+              "hi": "यह रसोई में रहता है।",
+              "vi": "Nó ở trong bếp mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I watered them [[a few]] times.",
+            "tr": {
+              "my": "ရေ နှစ်ခါသုံးခါတော့ လောင်းပေးပါတယ်။",
+              "es": "Las regué unas cuantas veces.",
+              "hi": "मैंने इन्हें कुछ बार पानी दिया।",
+              "vi": "Anh có tưới vài lần mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "When?",
+            "tr": {
+              "my": "ဘယ်တုန်းကလဲ။",
+              "es": "¿Cuándo?",
+              "hi": "कब?",
+              "vi": "Hồi nào?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[A few]] minutes ago.",
+            "tr": {
+              "my": "လွန်ခဲ့တဲ့ မိနစ်အနည်းငယ်က။",
+              "es": "Hace unos minutos.",
+              "hi": "कुछ मिनट पहले।",
+              "vi": "Mới vài phút trước."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − I only bought a few things. A few plants for the balcony. လူးကပ်စ်က ဘာမှ မဝယ်ခဲ့တာလား၊ တချို့ ဝယ်ခဲ့တာလား၊ ဆိုင်တစ်ဆိုင်လုံး ဝယ်ခဲ့တာလား။ a few နောက်က နာမ်က အနည်းကိန်းလား၊ အများကိန်းလား။",
+          "en": "Scene 1: I only bought a few things. A few plants for the balcony. Did Lucas buy nothing, something, or the whole shop? What kind of noun comes after a few: singular or plural?",
+          "es": "Escena 1: I only bought a few things. A few plants for the balcony. ¿Lucas no compró nada, compró algo o compró toda la tienda? ¿El sustantivo que sigue a a few está en singular o en plural?",
+          "hi": "दृश्य 1: I only bought a few things. A few plants for the balcony. लुकास ने कुछ नहीं ख़रीदा, कुछ ख़रीदा, या पूरी दुकान ख़रीद ली? a few के बाद की संज्ञा एकवचन है या बहुवचन?",
+          "vi": "Cảnh 1: I only bought a few things. A few plants for the balcony. Lucas không mua gì, mua một ít, hay mua hết cả cửa hàng? Danh từ đứng sau a few ở số ít hay số nhiều?"
+        },
+        "a": {
+          "my": "တချို့ ဝယ်ခဲ့တယ် − [[a few]] ဆိုတာ တချို့၊ အရေအတွက် နည်းနည်း။ (အိတ်ခြောက်လုံးက လူးကပ်စ်အတွက်တော့ \"နည်းနည်း\" ပေါ့။) နောက်က နာမ်က အမြဲ အများကိန်း − [[a few]] things, [[a few]] plants. I only bought [[a few]] things မှာ only က အရေအတွက်ကို ပိုနည်းသလို ထင်ရအောင် ပြောတာ။",
+          "en": "He bought something: [[a few]] means some, a small number. (Six bags is Lucas's idea of a small number.) The noun after it is always plural: [[a few]] things, [[a few]] plants. In I only bought [[a few]] things, only makes the number sound even smaller.",
+          "es": "Compró algo: [[a few]] quiere decir algunos, un número pequeño («unos cuantos», «unos pocos»). (Seis bolsas es la idea que tiene Lucas de un número pequeño.) El sustantivo que le sigue siempre va en plural: [[a few]] things, [[a few]] plants. En I only bought [[a few]] things, only hace que el número suene todavía más pequeño.",
+          "hi": "उसने कुछ ख़रीदा: [[a few]] का मतलब है कुछ, थोड़ी-सी गिनती। (लुकास के हिसाब से छह थैले \"थोड़े\" ही हैं।) इसके बाद की संज्ञा हमेशा बहुवचन होती है: [[a few]] things, [[a few]] plants. I only bought [[a few]] things में only गिनती को और भी छोटा दिखाता है।",
+          "vi": "Anh có mua một ít: [[a few]] nghĩa là vài, một số ít. (Với Lucas thì sáu túi vẫn là \"ít\".) Danh từ theo sau luôn ở số nhiều: [[a few]] things, [[a few]] plants. Trong I only bought [[a few]] things, only làm con số nghe còn nhỏ hơn nữa."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − Very few people know the recipe. Few people can make it. few ရှေ့မှာ a ပါသလား။ လူးကပ်စ်က လူတချို့လို့ ဆိုလိုတာလား၊ လူမရှိသလောက်လို့ ဆိုလိုတာလား။ နောက်တော့ You had a few spoonfuls တဲ့။ a ပါတော့ ဘာပြောင်းသွားသလဲ။",
+          "en": "Scene 2: Very few people know the recipe. Few people can make it. Is there an a in front of few? Does Lucas mean some people, or almost nobody? Then he says You had a few spoonfuls. What does the a change?",
+          "es": "Escena 2: Very few people know the recipe. Few people can make it. ¿Hay una a delante de few? ¿Lucas habla de algunas personas o de casi nadie? Después dice You had a few spoonfuls. ¿Qué cambia con la a?",
+          "hi": "दृश्य 2: Very few people know the recipe. Few people can make it. क्या few से पहले a है? लुकास का मतलब कुछ लोग है, या लगभग कोई नहीं? फिर वह कहता है You had a few spoonfuls. a आने से क्या बदल जाता है?",
+          "vi": "Cảnh 2: Very few people know the recipe. Few people can make it. Trước few có a không? Lucas muốn nói một số người, hay gần như không ai? Rồi anh nói You had a few spoonfuls. Thêm a thì khác chỗ nào?"
+        },
+        "a": {
+          "my": "a မပါဘူး။ [[Few]] people ဆိုတာ လူသိပ်မများဘူး၊ မရှိသလောက်ပဲ။ [[very few]] ဆိုရင် ပိုတောင် နည်းသေးတယ်။ a ပါလာရင်တော့ အကောင်းဘက် အဓိပ္ပာယ် ဖြစ်သွားတယ် − [[a few]] spoonfuls = နှစ်ဇွန်းသုံးဇွန်း။ လူးကပ်စ်က ဒါကို အမ်မာ ဟင်းချိုကြိုက်တဲ့ သက်သေအဖြစ် သုံးတာ။ [[few]] က မရှိတာကို ကြည့်တယ်၊ [[a few]] က ရှိတာကို ကြည့်တယ်။",
+          "en": "There is no a. [[Few]] people means not many people, almost nobody, and [[very few]] is stronger still. With a, the idea turns positive: [[a few]] spoonfuls means some spoonfuls. Lucas uses it as proof that Emma liked the soup. [[Few]] looks at what is missing; [[a few]] looks at what is there.",
+          "es": "No hay a. [[Few]] people quiere decir pocas personas, casi nadie, y [[very few]] es todavía más fuerte. Con a, la idea se vuelve positiva: [[a few]] spoonfuls son unas cuantas cucharadas. Lucas lo usa como prueba de que a Emma le gustó la sopa. Es la misma diferencia que hay en español entre «pocos» ([[few]]) y «unos pocos» o «unos cuantos» ([[a few]]).",
+          "hi": "a नहीं है। [[Few]] people यानी ज़्यादा लोग नहीं, लगभग कोई नहीं; [[very few]] और भी ज़ोरदार है। a लगते ही बात सकारात्मक हो जाती है: [[a few]] spoonfuls यानी कुछ चम्मच। लुकास इसे सबूत की तरह पेश करता है कि एमा को सूप पसंद आया। [[few]] यह देखता है कि क्या कम है; [[a few]] यह देखता है कि क्या है।",
+          "vi": "Không có a. [[Few]] people nghĩa là không nhiều người, gần như không ai; [[very few]] còn mạnh hơn nữa. Thêm a thì ý chuyển sang tích cực: [[a few]] spoonfuls là vài muỗng. Lucas lấy đó làm bằng chứng là Emma thích món súp. [[Few]] nhìn vào cái thiếu; [[a few]] nhìn vào cái có."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − လူးကပ်စ်က အဖြေသုံးမျိုး ပေးတယ် − A few. Quite a few. There are only a few. ဘယ်ဟာက \"အများကြီး\" လို့ ဆိုလိုသလဲ။ ဘယ်ဟာက \"ရှိတော့ရှိတယ်၊ အမ်မာ မျှော်လင့်သလောက် မများဘူး\" လို့ ဆိုလိုသလဲ။ A few နောက်မှာ ဘယ်နာမ် ကျန်ခဲ့သလဲ။",
+          "en": "Scene 3: Lucas gives three answers: A few. Quite a few. There are only a few. Which one means a lot? Which one means some, but fewer than Emma hoped? And which noun is missing after A few?",
+          "es": "Escena 3: Lucas da tres respuestas: A few. Quite a few. There are only a few. ¿Cuál quiere decir «muchas»? ¿Cuál quiere decir «algunas, pero menos de las que Emma esperaba»? ¿Y qué sustantivo falta después de A few?",
+          "hi": "दृश्य 3: लुकास तीन जवाब देता है: A few. Quite a few. There are only a few. किसका मतलब \"बहुत सारी\" है? किसका मतलब \"हैं तो, पर एमा की उम्मीद से कम\" है? और A few के बाद कौन-सी संज्ञा छूटी हुई है?",
+          "vi": "Cảnh 3: Lucas trả lời ba kiểu: A few. Quite a few. There are only a few. Câu nào nghĩa là \"nhiều\"? Câu nào nghĩa là \"có, nhưng ít hơn Emma mong\"? Và sau A few thiếu danh từ nào?"
+        },
+        "a": {
+          "my": "[[Quite a few]] ဆိုတာ တော်တော်များများ − ထင်ထားတာထက် များတယ် (နေ့လယ်စာပုံတွေ)။ [[Only a few]] ဆိုတာ ရှိတော့ရှိတယ်၊ ဒါပေမဲ့ မများဘူး (အမ်မာ့ပုံတွေ)။ [[A few]] နောက်မှာ photos ဆိုတဲ့ နာမ်ကို ထပ်မပြောတော့ဘူး၊ အမ်မာက ပြောပြီးသားမို့။ a few နဲ့ quite a few က သူ့ချည်း နေလို့ရတယ်။",
+          "en": "[[Quite a few]] means a lot: more than you would expect (the lunch photos). [[Only a few]] means some, but not many (the photos of Emma). After [[A few]] the noun, photos, is not said again, because Emma has just said it: a few and quite a few can stand alone.",
+          "es": "[[Quite a few]] quiere decir bastantes, muchas: más de lo que uno esperaría (las fotos de la comida). [[Only a few]] quiere decir algunas, pero no muchas (las fotos de Emma). Después de [[A few]] no se repite el sustantivo, photos, porque Emma lo acaba de decir: a few y quite a few pueden ir solos.",
+          "hi": "[[Quite a few]] का मतलब है काफ़ी सारी: उम्मीद से ज़्यादा (लंच की फ़ोटो)। [[Only a few]] का मतलब है कुछ हैं, पर ज़्यादा नहीं (एमा की फ़ोटो)। [[A few]] के बाद संज्ञा photos दोबारा नहीं कही गई, क्योंकि एमा अभी-अभी कह चुकी है: a few और quite a few अकेले भी आ सकते हैं।",
+          "vi": "[[Quite a few]] nghĩa là khá nhiều: nhiều hơn mình tưởng (hình bữa trưa). [[Only a few]] nghĩa là có vài tấm, nhưng không nhiều (hình của Emma). Sau [[A few]] không nhắc lại danh từ photos, vì Emma vừa nói rồi: a few và quite a few đứng một mình được."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − a few days, a few times, a few minutes ago. ဒီသုံးခုမှာ a few နောက်က ဘယ်လိုစကားလုံးမျိုး လိုက်သလဲ။ ပြီးတော့ အပင်တစ်ပင်တည်းကို လူးကပ်စ်က They've lost a few leaves လို့ ပြောတယ်၊ အမ်မာက This one has very few leaves left တဲ့။ ကြမ်းပေါ်က အရွက်ကို ရေနေတာ ဘယ်သူလဲ၊ အပင်ပေါ်က အရွက်ကို ရေနေတာ ဘယ်သူလဲ။",
+          "en": "Scene 4: a few days, a few times, a few minutes ago. What kind of word comes after a few in these three? And the same plant: Lucas says They've lost a few leaves, Emma says This one has very few leaves left. Who is counting the leaves on the floor, and who is counting the leaves on the plant?",
+          "es": "Escena 4: a few days, a few times, a few minutes ago. ¿Qué tipo de palabra sigue a a few en los tres casos? Y la misma planta: Lucas dice They've lost a few leaves, Emma dice This one has very few leaves left. ¿Quién cuenta las hojas del suelo y quién cuenta las hojas de la planta?",
+          "hi": "दृश्य 4: a few days, a few times, a few minutes ago. इन तीनों में a few के बाद किस तरह का शब्द आता है? और पौधा वही है: लुकास कहता है They've lost a few leaves, एमा कहती है This one has very few leaves left. फ़र्श पर गिरे पत्ते कौन गिन रहा है, और पौधे पर बचे पत्ते कौन?",
+          "vi": "Cảnh 4: a few days, a few times, a few minutes ago. Trong ba chỗ này, sau a few là loại từ gì? Và cùng một cái cây: Lucas nói They've lost a few leaves, Emma nói This one has very few leaves left. Ai đang đếm lá dưới sàn, ai đang đếm lá trên cây?"
+        },
+        "a": {
+          "my": "days, times, minutes − [[a few]] ကို အချိန်ပြစကားလုံးတွေနဲ့ အရမ်းသုံးတယ်။ လူးကပ်စ်က ကြွေသွားတာကို ရေတယ် − [[a few]] leaves၊ အရွက်နည်းနည်း၊ ပြဿနာ မကြီးဘူးပေါ့။ အမ်မာက ကျန်နေတာကို ရေတယ် − [[very few]] leaves၊ မရှိသလောက်ပဲ။ အပင်က တစ်ပင်တည်း၊ ပြောချင်တာက နှစ်မျိုး။",
+          "en": "Days, times, minutes: [[a few]] is very common with time words. Lucas counts what fell: [[a few]] leaves, some, a small number, so no great problem. Emma counts what is still there: [[very few]] leaves, almost none. Same plant, two messages.",
+          "es": "Days, times, minutes: [[a few]] es muy común con palabras de tiempo. Lucas cuenta lo que se cayó: [[a few]] leaves, unas cuantas hojas, nada grave. Emma cuenta lo que queda: [[very few]] leaves, muy pocas, casi ninguna. La misma planta, dos mensajes.",
+          "hi": "days, times, minutes: [[a few]] समय के शब्दों के साथ बहुत आम है। लुकास वह गिनता है जो गिर गया: [[a few]] leaves, कुछ पत्ते, यानी कोई बड़ी बात नहीं। एमा वह गिनती है जो बचा है: [[very few]] leaves, बहुत कम, लगभग कुछ नहीं। पौधा एक, बातें दो।",
+          "vi": "Days, times, minutes: [[a few]] rất hay đi với từ chỉ thời gian. Lucas đếm phần đã rụng: [[a few]] leaves, vài cái lá, không có gì to tát. Emma đếm phần còn lại: [[very few]] leaves, rất ít, gần như không còn. Cùng một cái cây, hai ý khác nhau."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "[[a few]] နဲ့ [[few]] က ရေတွက်လို့ရတဲ့ အများကိန်းနာမ်နဲ့ တွဲတယ် − [[a few]] things, [[a few]] plants, [[few]] people. နောက်က နာမ်က အမြဲ အများကိန်း။ a few thing လို့ မပြောရ။ milk၊ time လို uncountable နာမ်တွေအတွက်တော့ တခြားစကားလုံး သုံးရတယ် − နောက်သင်ခန်းစာမှာ သင်ရမယ်။",
+          "[[a few]] ဆိုတာ တချို့၊ အရေအတွက် နည်းနည်း (နှစ်ခုသုံးခုလောက်)။ ရှိတယ်ဆိုတဲ့ အကောင်းဘက် အဓိပ္ပာယ် − I bought [[a few]] plants. We've got [[a few]] eggs, so I can make an omelette.",
+          "a မပါတဲ့ [[few]] ကတော့ သိပ်မများဘူး၊ မရှိသလောက်ပဲလို့ ဆိုလိုတယ်။ လိုချင်သလောက်၊ ထင်ထားသလောက် မရှိဘူးဆိုတဲ့ အငြင်းဘက် အဓိပ္ပာယ် − [[Few]] people know the recipe. [[Few]] shops are open on Sunday evening. မြန်မာလို နှစ်မျိုးလုံးကို \"နည်းနည်း\" လို့ ပြောတတ်ပေမဲ့ အင်္ဂလိပ်လိုတော့ a ပါ မပါက အဓိပ္ပာယ် ပြောင်းတယ်။",
+          "ဒါကြောင့် စာလုံးလေးတစ်လုံးက ပြောချင်တာကို ပြောင်းပစ်တယ်။ Lucas took [[a few]] good photos − ပုံကောင်း တချို့ရတယ်၊ သူ ကျေနပ်တယ်။ Lucas took [[few]] good photos − ပုံကောင်း မရှိသလောက်ပဲ၊ အများစုက မကောင်းဘူး။",
+          "[[few]] တစ်လုံးတည်းက စာဆန်တယ်။ စကားပြောတဲ့အခါ not many ဒါမှမဟုတ် [[very few]] ကို ပိုသုံးတယ် − [[Very few]] people can make this soup. There are [[very few]] leaves on the plant. very a few လို့ မပြောရ။",
+          "[[only a few]] ဆိုတာ ရှိတော့ရှိတယ်၊ ဒါပေမဲ့ မများဘူး − မျှော်လင့်ထားတာထက် နည်းတယ်။ There are [[only a few]] photos of Emma. [[Only a few]] guests came before eight. only a few လို့ပဲ ပြောတယ်။ only few လို့ မပြောရ။",
+          "[[quite a few]] ကတော့ အံ့သြစရာ − တော်တော်များများလို့ ဆိုလိုတယ်။ Lucas took [[quite a few]] photos of his lunch. [[Quite a few]] people came, so we needed more chairs.",
+          "နာမ်မပါတဲ့အခါ သူ့ချည်း နေလို့ရတယ် − How many plants did you buy? [[A few]]. How many are still green? [[Very few]].",
+          "the, my, these, those ရှေ့မှာ၊ them, us, you ရှေ့မှာ of ထည့်ရတယ် − [[a few of]] the plants, [[a few of]] my friends, [[a few of]] them. နာမ်ရှေ့ တိုက်ရိုက်ဆိုရင် of မပါဘူး − [[a few]] plants. a few of plants လို့ မပြောရ။",
+          "[[a few]] ကို အချိန်ပြစကားလုံးတွေနဲ့ အရမ်းသုံးတယ် − Emma came home [[a few]] minutes ago. I'll be ready in [[a few]] minutes. She was away for [[a few]] days. Lucas watered the plants [[a few]] times. the last, the next, the first နောက်မှာတော့ a မပါတဲ့ few၊ အငြင်းဘက် အဓိပ္ပာယ်လည်း မရှိဘူး − the last [[few]] days (ပြီးခဲ့တဲ့ ရက်အနည်းငယ်), the next [[few]] weeks.",
+          "ကြိယာက အများကိန်း − There [[are]] a few eggs in the fridge. A few guests [[were]] late. Few people [[know]] the recipe. There is a few eggs လို့ မပြောရ။"
+        ],
+        "en": [
+          "[[a few]] and [[few]] go with a plural noun, something we can count: [[a few]] things, [[a few]] plants, [[few]] people. The noun is always plural. Not: a few thing. Uncountable nouns such as milk and time take a different word, which has the next chapter to itself.",
+          "[[a few]] means some: a small number. The idea is positive, because there are some: I bought [[a few]] plants. We've got [[a few]] eggs, so I can make an omelette.",
+          "[[few]], without a, means not many. The idea is negative, because there are not as many as we want or expect: [[Few]] people know the recipe. [[Few]] shops are open on Sunday evening.",
+          "So one small word changes the message. Lucas took [[a few]] good photos: he is pleased with them. Lucas took [[few]] good photos: most of them are bad.",
+          "[[few]] on its own sounds rather formal. In conversation people more often say not many, or [[very few]]: [[Very few]] people can make this soup. There are [[very few]] leaves on the plant. Not: very a few.",
+          "[[only a few]] means some, but not many: there are fewer than we hoped. There are [[only a few]] photos of Emma. [[Only a few]] guests came before eight. We say only a few. Not: only few.",
+          "[[quite a few]] is a surprise: it means quite a lot. Lucas took [[quite a few]] photos of his lunch. [[Quite a few]] people came, so we needed more chairs.",
+          "Without a noun, they stand alone: How many plants did you buy? [[A few]]. How many are still green? [[Very few]].",
+          "Before the, my, these or those, and before them, us and you, add of: [[a few of]] the plants, [[a few of]] my friends, [[a few of]] them. Straight before a noun there is no of: [[a few]] plants. Not: a few of plants.",
+          "[[a few]] is very common with time words: Emma came home [[a few]] minutes ago. I'll be ready in [[a few]] minutes. She was away for [[a few]] days. Lucas watered the plants [[a few]] times. After the last, the next and the first, it is few with no a and no negative idea: the last [[few]] days, the next [[few]] weeks.",
+          "The verb is plural: There [[are]] a few eggs in the fridge. A few guests [[were]] late. Few people [[know]] the recipe. Not: There is a few eggs."
+        ],
+        "es": [
+          "[[a few]] y [[few]] van con un sustantivo en plural, algo que se puede contar: [[a few]] things, [[a few]] plants, [[few]] people. El sustantivo siempre va en plural. No: a few thing. Los incontables como milk y time llevan otra palabra, que tiene su propio capítulo, el siguiente.",
+          "[[a few]] quiere decir algunos: un número pequeño («unos cuantos», «unos pocos»). La idea es positiva, porque sí hay: I bought [[a few]] plants. We've got [[a few]] eggs, so I can make an omelette.",
+          "[[few]], sin a, quiere decir «pocos», no muchos. La idea es negativa, porque hay menos de los que queremos o esperamos: [[Few]] people know the recipe. [[Few]] shops are open on Sunday evening. Es la diferencia entre «pocos» ([[few]]) y «unos pocos» ([[a few]]).",
+          "Así que una palabrita cambia el mensaje. Lucas took [[a few]] good photos: está contento con ellas. Lucas took [[few]] good photos: la mayoría salieron mal.",
+          "[[few]] solo suena bastante formal. Al hablar es más común decir not many o [[very few]]: [[Very few]] people can make this soup. There are [[very few]] leaves on the plant. No: very a few.",
+          "[[only a few]] quiere decir algunos, pero no muchos: menos de los que esperábamos. There are [[only a few]] photos of Emma. [[Only a few]] guests came before eight. Se dice only a few. No: only few.",
+          "[[quite a few]] es una sorpresa: quiere decir bastantes, muchos. Lucas took [[quite a few]] photos of his lunch. [[Quite a few]] people came, so we needed more chairs.",
+          "Sin sustantivo, van solos: How many plants did you buy? [[A few]]. How many are still green? [[Very few]].",
+          "Delante de the, my, these o those, y delante de them, us y you, se añade of: [[a few of]] the plants, [[a few of]] my friends, [[a few of]] them. Directamente delante de un sustantivo no hay of: [[a few]] plants. No: a few of plants.",
+          "[[a few]] es muy común con palabras de tiempo: Emma came home [[a few]] minutes ago. I'll be ready in [[a few]] minutes. She was away for [[a few]] days. Lucas watered the plants [[a few]] times. Después de the last, the next y the first va few sin a y sin idea negativa: the last [[few]] days (los últimos días), the next [[few]] weeks.",
+          "El verbo va en plural: There [[are]] a few eggs in the fridge. A few guests [[were]] late. Few people [[know]] the recipe. No: There is a few eggs."
+        ],
+        "hi": [
+          "[[a few]] और [[few]] बहुवचन संज्ञा के साथ आते हैं, यानी ऐसी चीज़ जिसे गिन सकते हैं: [[a few]] things, [[a few]] plants, [[few]] people. संज्ञा हमेशा बहुवचन होती है। यह नहीं: a few thing. milk और time जैसी uncountable संज्ञाओं के लिए दूसरा शब्द है, जो अगले अध्याय में आएगा।",
+          "[[a few]] का मतलब है कुछ: थोड़ी-सी गिनती। बात सकारात्मक है, क्योंकि कुछ तो हैं: I bought [[a few]] plants. We've got [[a few]] eggs, so I can make an omelette.",
+          "बिना a के [[few]] का मतलब है ज़्यादा नहीं, बहुत कम। बात नकारात्मक है, क्योंकि जितने चाहिए या जितनों की उम्मीद थी, उतने नहीं हैं: [[Few]] people know the recipe. [[Few]] shops are open on Sunday evening. हिंदी में यह फ़र्क़ \"कुछ\" ([[a few]]) और \"बहुत कम\" या \"कम ही\" ([[few]]) जैसा है।",
+          "यानी एक छोटा-सा शब्द पूरी बात बदल देता है। Lucas took [[a few]] good photos: वह उनसे ख़ुश है। Lucas took [[few]] good photos: ज़्यादातर ख़राब आईं।",
+          "अकेला [[few]] काफ़ी औपचारिक लगता है। बातचीत में लोग ज़्यादातर not many या [[very few]] कहते हैं: [[Very few]] people can make this soup. There are [[very few]] leaves on the plant. यह नहीं: very a few.",
+          "[[only a few]] का मतलब है कुछ हैं, पर ज़्यादा नहीं: जितनों की उम्मीद थी, उससे कम। There are [[only a few]] photos of Emma. [[Only a few]] guests came before eight. only a few कहते हैं। यह नहीं: only few.",
+          "[[quite a few]] चौंकाता है: इसका मतलब है काफ़ी सारे। Lucas took [[quite a few]] photos of his lunch. [[Quite a few]] people came, so we needed more chairs.",
+          "जब बाद में संज्ञा न हो, तो ये अकेले आते हैं: How many plants did you buy? [[A few]]. How many are still green? [[Very few]].",
+          "the, my, these या those से पहले, और them, us, you से पहले of लगता है: [[a few of]] the plants, [[a few of]] my friends, [[a few of]] them. सीधे संज्ञा से पहले of नहीं लगता: [[a few]] plants. यह नहीं: a few of plants.",
+          "[[a few]] समय के शब्दों के साथ बहुत आम है: Emma came home [[a few]] minutes ago. I'll be ready in [[a few]] minutes. She was away for [[a few]] days. Lucas watered the plants [[a few]] times. the last, the next और the first के बाद बिना a का few आता है, और वहाँ कोई नकारात्मक भाव नहीं होता: the last [[few]] days (पिछले कुछ दिन), the next [[few]] weeks.",
+          "क्रिया बहुवचन में रहती है: There [[are]] a few eggs in the fridge. A few guests [[were]] late. Few people [[know]] the recipe. यह नहीं: There is a few eggs."
+        ],
+        "vi": [
+          "[[a few]] và [[few]] đi với danh từ số nhiều, tức là thứ đếm được: [[a few]] things, [[a few]] plants, [[few]] people. Danh từ luôn ở số nhiều. Không nói: a few thing. Danh từ không đếm được như milk, time thì dùng từ khác, sẽ có riêng trong bài sau.",
+          "[[a few]] nghĩa là vài, một số ít. Ý tích cực, vì có: I bought [[a few]] plants. We've got [[a few]] eggs, so I can make an omelette.",
+          "[[few]] không có a thì nghĩa là không nhiều, ít. Ý tiêu cực, vì ít hơn mình muốn hay mình tưởng: [[Few]] people know the recipe. [[Few]] shops are open on Sunday evening. Giống như \"vài\" ([[a few]]) với \"ít\" ([[few]]) trong tiếng Việt.",
+          "Vậy là một chữ nhỏ làm đổi cả ý. Lucas took [[a few]] good photos: anh hài lòng với mấy tấm đó. Lucas took [[few]] good photos: phần lớn là hình xấu.",
+          "[[few]] đứng một mình nghe khá trang trọng. Khi trò chuyện người ta hay nói not many hoặc [[very few]] hơn: [[Very few]] people can make this soup. There are [[very few]] leaves on the plant. Không nói: very a few.",
+          "[[only a few]] nghĩa là có, nhưng không nhiều: ít hơn mình mong. There are [[only a few]] photos of Emma. [[Only a few]] guests came before eight. Ta nói only a few. Không nói: only few.",
+          "[[quite a few]] thì gây bất ngờ: nó nghĩa là khá nhiều. Lucas took [[quite a few]] photos of his lunch. [[Quite a few]] people came, so we needed more chairs.",
+          "Khi không có danh từ theo sau, chúng đứng một mình: How many plants did you buy? [[A few]]. How many are still green? [[Very few]].",
+          "Trước the, my, these, those và trước them, us, you thì thêm of: [[a few of]] the plants, [[a few of]] my friends, [[a few of]] them. Đứng ngay trước danh từ thì không có of: [[a few]] plants. Không nói: a few of plants.",
+          "[[a few]] rất hay đi với từ chỉ thời gian: Emma came home [[a few]] minutes ago. I'll be ready in [[a few]] minutes. She was away for [[a few]] days. Lucas watered the plants [[a few]] times. Sau the last, the next, the first thì dùng few không có a, và không mang ý tiêu cực: the last [[few]] days (mấy ngày vừa qua), the next [[few]] weeks.",
+          "Động từ chia ở số nhiều: There [[are]] a few eggs in the fridge. A few guests [[were]] late. Few people [[know]] the recipe. Không nói: There is a few eggs."
+        ]
+      },
+      "tables": [
+        {
+          "title": "a few or few?",
+          "rows": [
+            [
+              "a few = some",
+              "I bought [[a few]] plants. · We've got [[a few]] eggs."
+            ],
+            [
+              "few = not many",
+              "[[Few]] people know the recipe. · [[Few]] shops are open."
+            ],
+            ["very few", "[[Very few]] people can make this soup."]
+          ]
+        },
+        {
+          "title": "how many is it?",
+          "rows": [
+            ["quite a few", "[[quite a few]] photos of lunch (= a lot)"],
+            ["a few", "[[a few]] photos of Emma (= some)"],
+            ["only a few", "[[only a few]] good photos (= some, but not many)"],
+            ["very few", "[[very few]] leaves (= almost none)"]
+          ]
+        },
+        {
+          "title": "with a noun, without a noun",
+          "rows": [
+            ["with a noun", "[[a few]] plants · [[few]] people"],
+            [
+              "alone",
+              "How many? [[A few]]. · [[Very few]]. · [[Quite a few]]."
+            ],
+            [
+              "of + the / my / them",
+              "[[a few of]] the plants · [[a few of]] my friends · [[a few of]] them"
+            ]
+          ]
+        },
+        {
+          "title": "a few and time",
+          "rows": [
+            ["the past", "[[a few]] minutes ago · [[a few]] days ago"],
+            ["the future", "in [[a few]] minutes · in [[a few]] weeks"],
+            ["how long, how often", "for [[a few]] days · [[a few]] times"],
+            [
+              "the last, the next",
+              "the last [[few]] days · the next [[few]] weeks"
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I bought a few thing.",
+        "right": "I bought a few [[things]].",
+        "note": {
+          "my": "a few နောက်မှာ အများကိန်းနာမ်။",
+          "en": "After a few, a plural noun.",
+          "es": "Después de a few, sustantivo en plural.",
+          "hi": "a few के बाद बहुवचन संज्ञा।",
+          "vi": "Sau a few là danh từ số nhiều."
+        }
+      },
+      {
+        "wrong": "There is a few plants on the balcony.",
+        "right": "There [[are]] a few plants on the balcony.",
+        "note": {
+          "my": "အများကိန်းနာမ်မို့ are။",
+          "en": "Plural noun, plural verb: are.",
+          "es": "Sustantivo en plural, verbo en plural: are.",
+          "hi": "बहुवचन संज्ञा, बहुवचन क्रिया: are.",
+          "vi": "Danh từ số nhiều thì động từ số nhiều: are."
+        }
+      },
+      {
+        "wrong": "Only few guests came.",
+        "right": "Only [[a few]] guests came.",
+        "note": {
+          "my": "only နောက်မှာ a few။",
+          "en": "After only: a few.",
+          "es": "Después de only: a few.",
+          "hi": "only के बाद a few.",
+          "vi": "Sau only dùng a few."
+        }
+      },
+      {
+        "wrong": "Very a few people know the recipe.",
+        "right": "[[Very few]] people know the recipe.",
+        "note": {
+          "my": "very နောက်မှာ a မပါတဲ့ few။",
+          "en": "After very: few, with no a.",
+          "es": "Después de very: few, sin a.",
+          "hi": "very के बाद बिना a का few.",
+          "vi": "Sau very dùng few, không có a."
+        }
+      },
+      {
+        "wrong": "A few of guests were late.",
+        "right": "[[A few]] guests were late.",
+        "note": {
+          "my": "နာမ်ရှေ့ တိုက်ရိုက်ဆိုရင် of မပါဘူး။",
+          "en": "Straight before a noun: no of.",
+          "es": "Directamente delante de un sustantivo: sin of.",
+          "hi": "सीधे संज्ञा से पहले of नहीं।",
+          "vi": "Đứng ngay trước danh từ thì không có of."
+        }
+      },
+      {
+        "wrong": "A few them are good.",
+        "right": "A few [[of]] them are good.",
+        "note": {
+          "my": "them, us, you ရှေ့မှာ a few of။",
+          "en": "Before them, us, you: a few of.",
+          "es": "Delante de them, us, you: a few of.",
+          "hi": "them, us, you से पहले a few of.",
+          "vi": "Trước them, us, you phải là a few of."
+        }
+      },
+      {
+        "wrong": "Quite few people came, so the room was full.",
+        "right": "[[Quite a few]] people came, so the room was full.",
+        "note": {
+          "my": "quite a few = တော်တော်များများ။ a မကျန်ခဲ့စေနဲ့။",
+          "en": "Quite a few = quite a lot. The a stays.",
+          "es": "Quite a few = bastantes. La a se queda.",
+          "hi": "quite a few = काफ़ी सारे। a नहीं हटता।",
+          "vi": "Quite a few = khá nhiều. Phải giữ a."
+        }
+      },
+      {
+        "wrong": "The party was fun. I knew few people there.",
+        "right": "The party was fun. I knew [[a few]] people there.",
+        "note": {
+          "my": "ကောင်းတဲ့အကြောင်း ပြောတာမို့ a few (တချို့)။ few ဆိုရင် လူမရှိသလောက်လို့ အဓိပ္ပာယ်ရသွားမယ်။",
+          "en": "Good news: a few (some). Few would mean almost nobody.",
+          "es": "Es algo bueno: a few (algunas). Few querría decir casi nadie.",
+          "hi": "अच्छी बात है, तो a few (कुछ)। few का मतलब होता लगभग कोई नहीं।",
+          "vi": "Chuyện vui thì dùng a few (vài người). Few sẽ thành gần như không quen ai."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "a few လား၊ few လား",
+          "en": "a few or few?",
+          "es": "¿a few o few?",
+          "hi": "a few या few?",
+          "vi": "a few hay few?"
+        },
+        "labels": ["a few", "few"],
+        "items": [
+          {
+            "s": "I'm not hungry. I only want ___ chips.",
+            "answer": 0
+          },
+          {
+            "s": "The film was boring, so very ___ people stayed to the end.",
+            "answer": 1
+          },
+          {
+            "s": "We can make an omelette. There are ___ eggs in the fridge.",
+            "answer": 0
+          },
+          {
+            "s": "We can't make an omelette. There are very ___ eggs.",
+            "answer": 1
+          },
+          {
+            "s": "Emma came home ___ days ago.",
+            "answer": 0
+          },
+          {
+            "s": "The shop is quiet on Mondays. It has very ___ customers.",
+            "answer": 1
+          },
+          {
+            "s": "Wait for me. I'll be ready in ___ minutes.",
+            "answer": 0
+          },
+          {
+            "s": "The new café is not popular. ___ people go there.",
+            "answer": 1
+          },
+          {
+            "s": "Emma wants to ask the waiter ___ questions about the menu.",
+            "answer": 0
+          },
+          {
+            "s": "Lucas is new at the tennis club. He knows very ___ people there.",
+            "answer": 1
+          },
+          {
+            "s": "Only ___ guests came before eight o'clock.",
+            "answer": 0
+          },
+          {
+            "s": "I've seen that film quite ___ times. I know every word.",
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "Only ___ of the photos are good.",
+            "options": ["a few", "few"],
+            "answer": 0
+          },
+          {
+            "s": "There ___ a few apples in the bowl.",
+            "options": ["is", "are"],
+            "answer": 1
+          },
+          {
+            "s": "Lucas bought ___ plants.",
+            "options": ["a few", "a few of"],
+            "answer": 0
+          },
+          {
+            "s": "___ my friends are coming tonight.",
+            "options": ["A few", "A few of"],
+            "answer": 1
+          },
+          {
+            "s": "Very ___ shops are open on Sunday evening.",
+            "options": ["a few", "few"],
+            "answer": 1
+          },
+          {
+            "s": "How many biscuits are left? ___.",
+            "options": ["A few", "A few of"],
+            "answer": 0
+          },
+          {
+            "s": "Quite a few people came. The room was ___.",
+            "options": ["full", "almost empty"],
+            "answer": 0
+          },
+          {
+            "s": "We stayed for a few ___.",
+            "options": ["day", "days"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "Lucas watered the plants ___ few times. (a / the)",
+            "answers": ["a"]
+          },
+          {
+            "s": "There are ___ few good photos. Only three. (very / much)",
+            "answers": ["very"]
+          },
+          {
+            "s": "The soup needs a few more ___. (minute / minutes)",
+            "answers": ["minutes"]
+          },
+          {
+            "s": "A few ___ them are for the balcony. (of / from)",
+            "answers": ["of"]
+          },
+          {
+            "s": "___ a few people came, so we needed more chairs. (Quite / Very)",
+            "answers": ["Quite"]
+          },
+          {
+            "s": "We've got ___ a few eggs, so it will be a small omelette. (only / very)",
+            "answers": ["only"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I bought a few thing.",
+            "answers": ["I bought a few things."]
+          },
+          {
+            "s": "There is a few plants on the balcony.",
+            "answers": ["There are a few plants on the balcony."]
+          },
+          {
+            "s": "Only few guests came.",
+            "answers": ["Only a few guests came."]
+          },
+          {
+            "s": "A few of guests were late.",
+            "answers": [
+              "A few guests were late.",
+              "A few of the guests were late."
+            ]
+          },
+          {
+            "s": "Very a few shops are open today.",
+            "answers": ["Very few shops are open today."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "things",
+            "options": ["thing", "things"],
+            "answer": 1
+          },
+          {
+            "say": "plant",
+            "options": ["plant", "plants"],
+            "answer": 0
+          },
+          {
+            "say": "photos",
+            "options": ["photo", "photos"],
+            "answer": 1
+          },
+          {
+            "say": "day",
+            "options": ["day", "days"],
+            "answer": 0
+          },
+          {
+            "say": "minutes",
+            "options": ["minute", "minutes"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "I only bought [[a few]] things.",
+      "[[Very few]] people know the recipe.",
+      "There are [[only a few]], but they're good.",
+      "I watered them [[a few]] times."
+    ],
+    "quiz": [
+      {
+        "s": "I'm going out for ___ minutes.",
+        "options": ["a few", "few", "a few of"],
+        "answer": 0
+      },
+      {
+        "s": "Very ___ people can make this soup.",
+        "options": ["a few", "few", "quite"],
+        "answer": 1
+      },
+      {
+        "s": "Only ___ photos are good.",
+        "options": ["few", "a few", "a few of"],
+        "answer": 1
+      },
+      {
+        "s": "There ___ a few eggs in the fridge.",
+        "options": ["is", "are", "be"],
+        "answer": 1
+      },
+      {
+        "s": "Quite a few people came. There were ___ people.",
+        "options": ["a lot of", "not many", "no"],
+        "answer": 0
+      },
+      {
+        "s": "How many plants did you buy? ___.",
+        "options": ["A few of", "A few", "Few of"],
+        "answer": 1
+      },
+      {
+        "s": "It's a quiet street. ___ cars use it at night.",
+        "options": ["A few of", "Few", "Only few"],
+        "answer": 1
+      },
+      {
+        "s": "A few of ___ are from Italy.",
+        "options": ["they", "them", "their"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "You were at the shop for two hours.",
+    "I only bought a few things.",
+    "There are six bags.",
+    "A few things for the kitchen. A few plants for the balcony.",
+    "We've got a very small balcony.",
+    "They're small plants.",
+    "Did you get the milk?",
+    "I forgot a few things.",
+    "Try this. It's my grandmother's soup.",
+    "What's in it?",
+    "It's a secret. Very few people know the recipe.",
+    "Good.",
+    "Few people can make it.",
+    "Few people can eat it.",
+    "You had a few spoonfuls.",
+    "I was being polite.",
+    "You took four hundred photos on holiday. Are there any of me?",
+    "A few.",
+    "And of your lunch?",
+    "Quite a few.",
+    "Show me the photos of me.",
+    "Here. There are only a few, but they're good.",
+    "That's my elbow.",
+    "It's next to the pizza.",
+    "I was away for a few days. Look at my plants.",
+    "They've lost a few leaves.",
+    "A few? This one has very few leaves left.",
+    "It's autumn.",
+    "It lives in the kitchen.",
+    "I watered them a few times.",
+    "When?",
+    "A few minutes ago.",
+    "things",
+    "plant",
+    "photos",
+    "day",
+    "minutes",
+    "I only bought a few things.",
+    "Very few people know the recipe.",
+    "There are only a few, but they're good.",
+    "I watered them a few times."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

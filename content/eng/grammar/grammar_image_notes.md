@@ -740,3 +740,98 @@ Bathroom. Lucas in front of the mirror holding kitchen scissors, a towel round h
 **4. The Piano** (4.jpg)
 
 Hallway by the front door. Lucas bent slightly forward with one hand pressed to the small of his back and a suffering face; in his other hand, half hidden behind his leg, a tennis racket, with a sports bag at his feet. Emma facing him, phone in hand showing a photo of an upright piano, one eyebrow raised.
+
+## G40: Countable and Uncountable
+Folder: img\grammar\eng\g040_countable_uncountable\
+
+**1. The Pancakes** (1.jpg)
+
+Kitchen, morning. Emma in an apron holding a mixing bowl and a whisk, an open recipe book on the worktop. Lucas in front of the open fridge, which is completely empty except for one egg on the middle shelf; he holds the door open and points at the egg like a shop assistant showing the last item in the shop.
+
+**2. The Walk Home** (2.jpg)
+
+Hallway by the front door. Lucas just in, coat on, holding up a shopping bag with a loaf of bread, a bag of rice and three tomatoes showing at the top. A small smear of chocolate at the corner of his mouth and an empty chocolate wrapper sticking out of his coat pocket. Emma facing him with one hand held out, palm up.
+
+**3. The Soup** (3.jpg)
+
+Kitchen table, evening. Two bowls of perfectly clear hot water, each with one whole carrot lying in it, steam rising. Lucas holding up his spoon and looking down into his bowl; Emma sitting opposite, already eating calmly. An empty vegetable basket on the worktop behind them.
+
+**4. The Guests** (4.jpg)
+
+Dining table set for four with a white cloth: three chairs and one cardboard box where the fourth chair should be. On the table a small plate with bread, a piece of cheese and one whole onion, and a single tall lit candle in the middle. Lucas lighting the candle with a pleased look; Emma standing with her hands on her hips.
+
+## G41: Countable and Uncountable 2: a hair or hair, advice, news
+Folder: img\grammar\eng\g041_countable_uncountable_2\
+
+**1. The Hair** (1.jpg)
+
+Hallway mirror. Emma holding up one long white hair between finger and thumb, just pulled from the shoulder of the dark jacket Lucas is wearing. Emma has long dark hair. Lucas looking at the hair with a tired face; a black cat sitting on the floor between them, looking up.
+
+**2. The Coffee** (2.jpg)
+
+Hallway. A door lying flat across two chairs, a tin of paint and a brush beside it, the wooden floor under it bare and new. Lucas in old clothes holding the brush; Emma at the front door with her coat on and her bag over her shoulder, one hand on the door handle, smiling.
+
+**3. The Advice** (3.jpg)
+
+Inside a small parked car, seen from the back seat. Emma at the wheel, both hands gripping it, leaning forward, the car clearly straining and not moving; Lucas in the passenger seat pointing calmly down at the handbrake lever between them, which is pulled up.
+
+**4. The News** (4.jpg)
+
+Living room. Emma holding her phone and showing Lucas the screen. Through the window behind them, a removal van parked in the street: two men carrying a wardrobe towards the house, and an older woman with two suitcases directing them. Lucas with his cup of tea stopped halfway to his mouth.
+
+## G42: Some and Any
+Folder: img\grammar\eng\g042_some_any\
+
+**1. The Biscuits** (1.jpg)
+
+Kitchen. Emma holding an open biscuit tin upside down over the worktop: nothing falls out but two crumbs. Lucas sitting at the table behind a newspaper, a few crumbs on his jumper and one on his chin, not looking up.
+
+**2. The Wardrobe** (2.jpg)
+
+Bedroom. A flat-pack wardrobe standing half built and slightly crooked, with one door on and a dark gap where the second door should be. Lucas kneeling in front of it with a screwdriver, looking confident. Emma in the doorway holding the unopened instruction booklet. Six or seven screws scattered on the floor, and through the open doorway behind her, the second wardrobe door lying across the sofa.
+
+**3. The Cake** (3.jpg)
+
+Kitchen. Lucas sitting at the table with a clean plate and a fork held ready, smiling. Emma at the worktop with a full jug of cream in one hand, lifting the glass cover of a cake stand with the other: on the stand there are only crumbs.
+
+**4. Saturday** (4.jpg)
+
+Living room. Lucas lying full length on the sofa with his feet up and his hands behind his head, eyes half closed, perfectly happy. Emma standing beside the sofa holding up her phone, which shows a photo of a man waving in front of a removal van and a tall pile of boxes.
+
+## G43: Many, Much and A Lot Of
+Folder: img\grammar\eng\g043_many_much_a_lot_of\
+
+**1. The Cupboard** (1.jpg)
+
+Kitchen. A food cupboard with its doors open. The top shelf is almost bare: one small bag of rice lying flat and an egg box with two eggs in it. The shelf below is packed tight with bars of chocolate, wall to wall. Emma in front of the cupboard holding a shopping list; Lucas beside her with an empty shopping bag folded under his arm, looking at the ceiling.
+
+**2. The Weekend Bag** (2.jpg)
+
+Bedroom. Two travel bags on the bed. Emma's bag is small, neatly packed with folded clothes and zipped half shut. Lucas is lifting his own, bigger bag off the bed with both hands, bent sideways by the weight; the zip is open and high heels, boots and trainers are sticking out of the top. Emma standing beside her bag with an innocent face, one more shoe held behind her back.
+
+**3. The Quiz** (3.jpg)
+
+Living room. Emma on the sofa with a magazine open at a health quiz, a pen in her hand, ticking boxes. Lucas in the armchair opposite with a very large mug of tea. Behind him, through the open kitchen doorway, the fridge is only a few steps away, and the carpet between his armchair and the fridge is worn into a pale path.
+
+**4. The Party** (4.jpg)
+
+Hallway looking towards the open front door, evening. Emma in the foreground holding a short stack of six plates against her chest, staring at the door. Lucas beside a side table piled high with bread and cheese, smiling and waving. Outside, a long line of guests with bottles and balloons stretches down the garden path and out of the gate.
+
+## G44: Few and A Few
+Folder: img\grammar\eng\g044_few_a_few\
+
+**1. The Shop** (1.jpg)
+
+Hallway, the front door still open behind Lucas. He has just come in carrying six full shopping bags, three in each hand, with small green plants sticking out of two of them. Emma facing him with her arms folded, looking from the bags to the clock on the wall. There is no milk in any of the bags.
+
+**2. The Soup** (2.jpg)
+
+Kitchen. Lucas at the cooker in an apron, proudly holding a ladle over a large pot of grey-green soup. Emma at the table with a bowl in front of her that is still almost full, her spoon put down beside it; she has a polite smile and a large glass of water in her hand.
+
+**3. The Holiday Photos** (3.jpg)
+
+Living room sofa. Lucas holding his phone out to Emma. On the screen, a large photo of a pizza on a restaurant table; at the very edge of the photo, an elbow. Emma leaning in and pointing at the elbow. On the coffee table, sunglasses and a suitcase tag.
+
+**4. The Plants** (4.jpg)
+
+Kitchen windowsill. A row of three pot plants, bare and brown; the middle one has two leaves left, and dead leaves lie on the floor below. The soil in the pots is dark and wet, and water is still dripping from the pots onto the sill. Emma, still in her coat with a suitcase beside her, holding up the middle plant. Lucas behind her, trying to hide a watering can behind his back.

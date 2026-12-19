@@ -1,0 +1,951 @@
+{
+  "code": "G42",
+  "video": "https://youtube.com/shorts/u-gvYnEgDuo",
+  "title": "Some and Any",
+  "subtitle": "some in positive sentences (some biscuits), any in negatives and most questions (not any, any plans?), some when you offer or ask for something, and no cake = not any cake, none",
+  "seo_title": "Some and Any in English: some biscuits, not any, Would you like some?, no and none",
+  "tr": {
+    "es": {
+      "title": "Some y any (y no, none)"
+    },
+    "hi": {
+      "title": "Some और any (कुछ, कोई), no और none"
+    },
+    "vi": {
+      "title": "Some và any (và no, none)"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 42,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: the Burmese word for a positive sentence (ရိုးရိုးဝါကျ) and the counting words (ဘီစကွတ် တစ်ချပ်, တံခါး တစ်ချပ်); Emma's brother is အစ်ကို (older) in Burmese and anh trai in Vietnamese; cake is \"pastel\" in Spanish and \"bánh bông lan\" in Vietnamese, so that it is not confused with the cream (kem); scene 3's \"There isn't any\" has to stay unclear between the cream and the cake in every language; Hindi \"फ़ालतू\" for spare.",
+  "intro": "Lucas says there are some biscuits in the tin, and the tin is empty. He builds a wardrobe without any help, any instructions, or one of its doors. He asks for some cake and is offered some cream, and one of the two is gone. And he has no plans for Saturday, until Emma's brother needs some help. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g042_some_any/",
+  "aud_ext": "mp3?v=2612190543",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "some",
+    "any",
+    "some and any",
+    "some or any",
+    "some any",
+    "quantifiers",
+    "no",
+    "none",
+    "not any",
+    "no or none",
+    "something",
+    "anything",
+    "somebody",
+    "anybody",
+    "someone",
+    "anyone",
+    "would you like some",
+    "can I have some",
+    "any in questions",
+    "double negative"
+  ],
+  "related": ["eng/grammar/g040_countable_uncountable"],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "ရိုးရိုးဝါကျမှာ some (some biscuits)၊ အငြင်းဝါကျနဲ့ မေးခွန်းအများစုမှာ any (not any, any plans?)၊ ကမ်းလှမ်းတဲ့အခါနဲ့ တောင်းတဲ့အခါ some၊ no cake = not any cake၊ none",
+      "en": "some in positive sentences (some biscuits), any in negatives and most questions (not any, any plans?), some when you offer or ask for something, and no cake = not any cake, none",
+      "es": "some en afirmativas (some biscuits), any en negativas y en casi todas las preguntas (not any, any plans?), some para ofrecer y pedir, y no cake = not any cake, none",
+      "hi": "सकारात्मक वाक्य में some (some biscuits), नकारात्मक वाक्य और ज़्यादातर सवालों में any (not any, any plans?), कुछ पेश करते या माँगते समय some, और no cake = not any cake, none",
+      "vi": "some trong câu khẳng định (some biscuits), any trong câu phủ định và phần lớn câu hỏi (not any, any plans?), some khi mời hoặc xin, và no cake = not any cake, none"
+    },
+    "scenes": [
+      {
+        "title": "The Biscuits",
+        "image_note": "Kitchen. Emma holding an open biscuit tin upside down over the worktop: nothing falls out but two crumbs. Lucas sitting at the table behind a newspaper, a few crumbs on his jumper and one on his chin, not looking up.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Are there [[any]] biscuits?",
+            "tr": {
+              "my": "ဘီစကွတ် ရှိလား။",
+              "es": "¿Hay galletas?",
+              "hi": "क्या बिस्कुट हैं?",
+              "vi": "Còn bánh quy không anh?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, there are [[some]] biscuits in the tin.",
+            "tr": {
+              "my": "ရှိတယ်၊ ဘူးထဲမှာ ဘီစကွတ် တချို့ ရှိတယ်။",
+              "es": "Sí, hay algunas galletas en la lata.",
+              "hi": "हाँ, डिब्बे में कुछ बिस्कुट हैं।",
+              "vi": "Có, trong hộp còn mấy cái bánh quy đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "The tin is empty.",
+            "tr": {
+              "my": "ဘူးက အလွတ်ကြီး။",
+              "es": "La lata está vacía.",
+              "hi": "डिब्बा खाली है।",
+              "vi": "Hộp trống trơn mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Then there aren't [[any]] biscuits in the tin.",
+            "tr": {
+              "my": "ဒါဆို ဘူးထဲမှာ ဘီစကွတ် တစ်ချပ်မှ မရှိဘူးပေါ့။",
+              "es": "Entonces no hay galletas en la lata.",
+              "hi": "तो फिर डिब्बे में कोई बिस्कुट नहीं है।",
+              "vi": "Vậy là trong hộp không còn cái bánh quy nào."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There were [[some]] this morning.",
+            "tr": {
+              "my": "ဒီမနက်တုန်းက တချို့ ရှိသေးတယ်။",
+              "es": "Esta mañana había algunas.",
+              "hi": "आज सुबह तो कुछ थे।",
+              "vi": "Hồi sáng còn mấy cái mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "This morning was a long time ago.",
+            "tr": {
+              "my": "ဒီမနက်ဆိုတာ ကြာလှပြီလေ။",
+              "es": "Esta mañana fue hace mucho tiempo.",
+              "hi": "आज सुबह तो बहुत पुरानी बात है।",
+              "vi": "Hồi sáng là chuyện lâu lắm rồi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Wardrobe",
+        "image_note": "Bedroom. A flat-pack wardrobe standing half built and slightly crooked, with one door on and a dark gap where the second door should be. Lucas kneeling in front of it with a screwdriver, looking confident. Emma in the doorway holding the unopened instruction booklet. Six or seven screws scattered on the floor, and through the open doorway behind her, the second wardrobe door lying across the sofa.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Do you need [[any]] help?",
+            "tr": {
+              "my": "အကူအညီ လိုလား။",
+              "es": "¿Necesitas ayuda?",
+              "hi": "कोई मदद चाहिए?",
+              "vi": "Anh cần giúp gì không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "No, thanks. I don't need [[any]] help.",
+            "tr": {
+              "my": "မလိုပါဘူး၊ ကျေးဇူးပဲ။ အကူအညီ ဘာမှ မလိုဘူး။",
+              "es": "No, gracias. No necesito ayuda.",
+              "hi": "नहीं, शुक्रिया। मुझे कोई मदद नहीं चाहिए।",
+              "vi": "Không, cảm ơn em. Anh không cần giúp gì hết."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There are [[some]] instructions in the box.",
+            "tr": {
+              "my": "သေတ္တာထဲမှာ တပ်ဆင်နည်း လမ်းညွှန်တွေ ပါတယ်နော်။",
+              "es": "Hay unas instrucciones en la caja.",
+              "hi": "डिब्बे में कुछ निर्देश रखे हैं।",
+              "vi": "Trong thùng có tờ hướng dẫn đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I don't need [[any]] instructions.",
+            "tr": {
+              "my": "လမ်းညွှန် ဘာမှ မလိုဘူး။",
+              "es": "No necesito instrucciones.",
+              "hi": "मुझे कोई निर्देश नहीं चाहिए।",
+              "vi": "Anh không cần hướng dẫn gì hết."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "There are [[some]] screws on the floor.",
+            "tr": {
+              "my": "ကြမ်းပေါ်မှာ ဝက်အူ တချို့ ကျန်နေတယ်။",
+              "es": "Hay unos tornillos en el piso.",
+              "hi": "फ़र्श पर कुछ पेंच पड़े हैं।",
+              "vi": "Dưới sàn còn mấy con ốc kìa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "They're spare.",
+            "tr": {
+              "my": "အဲဒါတွေက အပိုတွေ။",
+              "es": "Son de repuesto.",
+              "hi": "वे फ़ालतू हैं।",
+              "vi": "Ốc dư đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And there's [[a]] door on the sofa.",
+            "tr": {
+              "my": "ဆိုဖာပေါ်မှာလည်း တံခါး တစ်ချပ် ရှိနေတယ်။",
+              "es": "Y hay una puerta en el sofá.",
+              "hi": "और सोफ़े पर एक दरवाज़ा पड़ा है।",
+              "vi": "Còn có một cái cửa trên sofa nữa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "That's spare too.",
+            "tr": {
+              "my": "အဲဒါလည်း အပိုပဲ။",
+              "es": "También es de repuesto.",
+              "hi": "वह भी फ़ालतू है।",
+              "vi": "Cái đó cũng dư luôn."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Cake",
+        "image_note": "Kitchen. Lucas sitting at the table with a clean plate and a fork held ready, smiling. Emma at the worktop with a full jug of cream in one hand, lifting the glass cover of a cake stand with the other: on the stand there are only crumbs.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Can I have [[some]] cake?",
+            "tr": {
+              "my": "ကိတ်မုန့် နည်းနည်း စားလို့ရမလား။",
+              "es": "¿Me das un poco de pastel?",
+              "hi": "मुझे थोड़ा केक मिलेगा?",
+              "vi": "Cho anh xin ít bánh bông lan được không?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Of course. Would you like [[some]] cream with it?",
+            "tr": {
+              "my": "ရတာပေါ့။ ခရင်မ်လေးပါ ထည့်ပေးရမလား။",
+              "es": "Claro. ¿Quieres un poco de crema?",
+              "hi": "ज़रूर। साथ में थोड़ी क्रीम लोगे?",
+              "vi": "Được chứ. Anh ăn kèm ít kem tươi không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Yes, please.",
+            "tr": {
+              "my": "ဟုတ်ကဲ့၊ ထည့်ပေးပါ။",
+              "es": "Sí, por favor.",
+              "hi": "हाँ, ज़रूर।",
+              "vi": "Có, cho anh xin."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Oh. There isn't [[any]].",
+            "tr": {
+              "my": "အော်။ နည်းနည်းမှ မရှိတော့ဘူး။",
+              "es": "Ah. Ya no hay.",
+              "hi": "ओह। बिल्कुल नहीं है।",
+              "vi": "Ủa. Hết trơn rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[No]] cream? Never mind.",
+            "tr": {
+              "my": "ခရင်မ် မရှိဘူးလား။ ကိစ္စမရှိပါဘူး။",
+              "es": "¿No hay crema? No importa.",
+              "hi": "क्रीम नहीं है? कोई बात नहीं।",
+              "vi": "Hết kem hả? Không sao."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[No]] cake. But we've got [[some]] cream.",
+            "tr": {
+              "my": "ကိတ်မုန့် မရှိတာ။ ခရင်မ်တော့ ရှိတယ်။",
+              "es": "No hay pastel. Pero tenemos crema.",
+              "hi": "केक नहीं है। पर क्रीम है।",
+              "vi": "Hết bánh. Chứ kem thì còn."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Saturday",
+        "image_note": "Living room. Lucas lying full length on the sofa with his feet up and his hands behind his head, eyes half closed, perfectly happy. Emma standing beside the sofa holding up her phone, which shows a photo of a man waving in front of a removal van and a tall pile of boxes.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Have you got [[any]] plans for Saturday?",
+            "tr": {
+              "my": "စနေနေ့အတွက် အစီအစဉ် တစ်ခုခု ရှိလား။",
+              "es": "¿Tienes planes para el sábado?",
+              "hi": "शनिवार का कोई प्लान है?",
+              "vi": "Thứ bảy anh có kế hoạch gì không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[None]]. [[No]] plans, [[no]] work, [[no]] problems.",
+            "tr": {
+              "my": "တစ်ခုမှ မရှိဘူး။ အစီအစဉ်လည်း မရှိ၊ အလုပ်လည်း မရှိ၊ ပြဿနာလည်း မရှိ။",
+              "es": "Ninguno. Ni planes, ni trabajo, ni problemas.",
+              "hi": "कोई नहीं। न प्लान, न काम, न कोई परेशानी।",
+              "vi": "Không có gì hết. Không kế hoạch, không công việc, không rắc rối."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good. My brother is moving house, and he needs [[some]] help.",
+            "tr": {
+              "my": "ကောင်းတယ်။ ကျွန်မ အစ်ကို အိမ်ပြောင်းမလို့၊ အကူအညီ နည်းနည်း လိုနေတယ်။",
+              "es": "Qué bien. Mi hermano se muda y necesita ayuda.",
+              "hi": "बढ़िया। मेरा भाई घर बदल रहा है, और उसे थोड़ी मदद चाहिए।",
+              "vi": "Tốt. Anh trai em sắp dọn nhà, ảnh cần người phụ một tay."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I've got [[some]] plans.",
+            "tr": {
+              "my": "ကျွန်တော့်မှာ အစီအစဉ် တချို့ ရှိတယ်။",
+              "es": "Tengo algunos planes.",
+              "hi": "मेरे कुछ प्लान हैं।",
+              "vi": "Anh có vài kế hoạch rồi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You said [[none]].",
+            "tr": {
+              "my": "တစ်ခုမှ မရှိဘူးလို့ ပြောတယ်လေ။",
+              "es": "Dijiste que ninguno.",
+              "hi": "तुमने कहा था, कोई नहीं।",
+              "vi": "Anh mới nói không có gì hết mà."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I've got [[some]] now.",
+            "tr": {
+              "my": "အခု ရှိသွားပြီ။",
+              "es": "Ahora tengo algunos.",
+              "hi": "अब कुछ हैं।",
+              "vi": "Giờ thì có rồi."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − There are some biscuits in the tin. နောက်တော့ There aren't any biscuits in the tin. အမ်မာကလည်း Are there any biscuits? လို့ မေးတယ်။ ရိုးရိုးဝါကျမှာ ဘယ်စကားလုံး ပါသလဲ။ အငြင်းဝါကျနဲ့ မေးခွန်းမှာရော။",
+          "en": "Scene 1: There are some biscuits in the tin. Then: There aren't any biscuits in the tin. And Emma asks: Are there any biscuits? Which word is in the positive sentence? Which one is in the negative sentence and in the question?",
+          "es": "Escena 1: There are some biscuits in the tin. Después: There aren't any biscuits in the tin. Y Emma pregunta: Are there any biscuits? ¿Qué palabra está en la oración afirmativa? ¿Y cuál en la negativa y en la pregunta?",
+          "hi": "दृश्य 1: There are some biscuits in the tin. फिर: There aren't any biscuits in the tin. और एमा पूछती है: Are there any biscuits? सकारात्मक वाक्य में कौन-सा शब्द है? नकारात्मक वाक्य और सवाल में कौन-सा?",
+          "vi": "Cảnh 1: There are some biscuits in the tin. Sau đó: There aren't any biscuits in the tin. Còn Emma thì hỏi: Are there any biscuits? Câu khẳng định có từ nào? Câu phủ định và câu hỏi có từ nào?"
+        },
+        "a": {
+          "my": "ရိုးရိုးဝါကျ (positive) မှာ [[some]] − There are [[some]] biscuits. အငြင်းဝါကျနဲ့ မေးခွန်းမှာ [[any]] − There aren't [[any]] biscuits. Are there [[any]] biscuits? နှစ်လုံးစလုံးက အရေအတွက်ကို အတိအကျ မပြောတာ − နှစ်ချပ်၊ ဆယ်ချပ် မဟုတ်ဘဲ \"ဘီစကွတ် တချို့\" ပေါ့။ (biscuits က ဗြိတိသျှအသုံး၊ အမေရိကန်မှာ cookies လို့ ပြောတယ်။)",
+          "en": "[[some]] in the positive sentence: There are [[some]] biscuits. [[any]] in the negative sentence and in the question: There aren't [[any]] biscuits. Are there [[any]] biscuits? Both words mean a number that we do not say exactly: not two biscuits or ten biscuits, just biscuits. (Biscuits is British; American English says cookies.)",
+          "es": "[[some]] en la afirmativa: There are [[some]] biscuits. [[any]] en la negativa y en la pregunta: There aren't [[any]] biscuits. Are there [[any]] biscuits? Las dos indican un número que no decimos con exactitud: ni dos galletas ni diez, solo galletas. En español no hace falta ninguna palabra («¿Hay galletas?»); en inglés sí. (Biscuits es británico; en inglés americano se dice cookies.)",
+          "hi": "सकारात्मक वाक्य में [[some]]: There are [[some]] biscuits. नकारात्मक वाक्य और सवाल में [[any]]: There aren't [[any]] biscuits. Are there [[any]] biscuits? दोनों शब्द ऐसी संख्या बताते हैं जो हम ठीक-ठीक नहीं कहते: दो या दस बिस्कुट नहीं, बस \"कुछ\" बिस्कुट। (biscuits ब्रिटिश शब्द है; अमेरिकी अंग्रेज़ी में cookies कहते हैं।)",
+          "vi": "Câu khẳng định dùng [[some]]: There are [[some]] biscuits. Câu phủ định và câu hỏi dùng [[any]]: There aren't [[any]] biscuits. Are there [[any]] biscuits? Cả hai từ đều chỉ một số lượng không nói chính xác: không phải hai hay mười cái bánh, chỉ là \"mấy cái\" bánh. (Biscuits là tiếng Anh-Anh; tiếng Anh-Mỹ nói cookies.)"
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − any help, some instructions, some screws၊ ဒါပေမဲ့ a door. ဘယ်နာမ်တွေက အများကိန်းလဲ၊ ဘယ်ဟာက uncountable လဲ။ some door မဟုတ်ဘဲ ဘာလို့ a door လဲ။",
+          "en": "Scene 2: any help, some instructions, some screws, but a door. Which nouns are plural, and which one is uncountable? Why is it a door, and not some door?",
+          "es": "Escena 2: any help, some instructions, some screws, pero a door. ¿Qué sustantivos están en plural y cuál es incontable? ¿Por qué a door y no some door?",
+          "hi": "दृश्य 2: any help, some instructions, some screws, पर a door. कौन-सी संज्ञाएँ बहुवचन में हैं, और कौन-सी uncountable है? some door क्यों नहीं, a door क्यों?",
+          "vi": "Cảnh 2: any help, some instructions, some screws, nhưng lại là a door. Danh từ nào ở số nhiều, danh từ nào không đếm được? Sao lại là a door chứ không phải some door?"
+        },
+        "a": {
+          "my": "instructions နဲ့ screws က အများကိန်း၊ help က uncountable။ [[some]] နဲ့ [[any]] က နှစ်မျိုးလုံးနဲ့ တွဲလို့ရတယ် − [[some]] screws, [[any]] instructions, [[any]] help. တံခါးကတော့ တစ်ချပ်တည်း၊ countable နာမ် တစ်ခုတည်းဆိုရင် [[a]] ဒါမှမဟုတ် an သုံးရတယ် − [[a]] door.",
+          "en": "Instructions and screws are plural; help is uncountable. [[some]] and [[any]] go with both kinds: [[some]] screws, [[any]] instructions, [[any]] help. There is only one door, and one countable thing takes [[a]] or an: [[a]] door.",
+          "es": "Instructions y screws están en plural; help es incontable. [[some]] y [[any]] van con los dos tipos: [[some]] screws, [[any]] instructions, [[any]] help. Puerta hay una sola, y una sola cosa contable lleva [[a]] o an: [[a]] door.",
+          "hi": "instructions और screws बहुवचन में हैं; help uncountable है। [[some]] और [[any]] दोनों तरह की संज्ञाओं के साथ आते हैं: [[some]] screws, [[any]] instructions, [[any]] help. दरवाज़ा एक ही है, और एक countable चीज़ के साथ [[a]] या an आता है: [[a]] door.",
+          "vi": "Instructions và screws ở số nhiều; help không đếm được. [[some]] và [[any]] đi được với cả hai loại: [[some]] screws, [[any]] instructions, [[any]] help. Cửa thì chỉ có một cái, mà một vật đếm được thì dùng [[a]] hoặc an: [[a]] door."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − Can I have some cake? Would you like some cream? နှစ်ခုလုံး မေးခွန်းတွေ၊ ဒါပေမဲ့ any မဟုတ်ဘဲ some ပါတယ်။ လူးကပ်စ်က သူ့မေးခွန်းနဲ့ ဘာလုပ်နေတာလဲ။ အမ်မာကရော။",
+          "en": "Scene 3: Can I have some cake? Would you like some cream? These are questions, but they have some, not any. What is Lucas doing with his question? And what is Emma doing with hers?",
+          "es": "Escena 3: Can I have some cake? Would you like some cream? Son preguntas, pero llevan some, no any. ¿Qué hace Lucas con su pregunta? ¿Y Emma con la suya?",
+          "hi": "दृश्य 3: Can I have some cake? Would you like some cream? ये सवाल हैं, फिर भी इनमें any नहीं, some है। लुकास अपने सवाल से क्या कर रहा है? और एमा अपने सवाल से?",
+          "vi": "Cảnh 3: Can I have some cake? Would you like some cream? Đây là câu hỏi, nhưng lại dùng some chứ không phải any. Lucas hỏi như vậy để làm gì? Còn Emma?"
+        },
+        "a": {
+          "my": "လူးကပ်စ်က တစ်ခုခု တောင်းနေတာ၊ အမ်မာက တစ်ခုခု ကမ်းလှမ်းနေတာ။ တောင်းတဲ့အခါနဲ့ ကမ်းလှမ်းတဲ့အခါ \"yes\" လို့ ဖြေမယ် မျှော်လင့်လို့ [[some]] သုံးတယ် − Can I have [[some]] cake? Would you like [[some]] cream? ပြီးတော့ အမ်မာက There isn't [[any]] လို့ ပြောတယ် − any က နာမ်မပါဘဲ သူ့ချည်း။ မရှိတာက ခရင်မ်လား၊ ကိတ်မုန့်လား။ လူးကပ်စ် သိတော့ နောက်ကျသွားပြီ။",
+          "en": "Lucas is asking for something, and Emma is offering something. In a request or an offer we use [[some]], because we hope the answer is yes: Can I have [[some]] cake? Would you like [[some]] cream? Then Emma says There isn't [[any]]: any stands alone, with no noun after it. Is it the cream or the cake? Lucas finds out one line too late.",
+          "es": "Lucas pide algo y Emma ofrece algo. Para pedir y para ofrecer se usa [[some]], porque esperamos un sí: Can I have [[some]] cake? Would you like [[some]] cream? Después Emma dice There isn't [[any]]: any va solo, sin sustantivo detrás. ¿Habla de la crema o del pastel? Lucas se entera una línea demasiado tarde.",
+          "hi": "लुकास कुछ माँग रहा है, और एमा कुछ पेश कर रही है। माँगते या पेश करते समय [[some]] आता है, क्योंकि हमें \"हाँ\" की उम्मीद होती है: Can I have [[some]] cake? Would you like [[some]] cream? फिर एमा कहती है There isn't [[any]]: any अकेला है, उसके बाद कोई संज्ञा नहीं। बात क्रीम की है या केक की? लुकास को एक पंक्ति देर से पता चलता है।",
+          "vi": "Lucas đang xin một thứ, còn Emma đang mời một thứ. Khi xin hoặc mời, ta dùng [[some]], vì ta mong câu trả lời là \"có\": Can I have [[some]] cake? Would you like [[some]] cream? Sau đó Emma nói There isn't [[any]]: any đứng một mình, không có danh từ theo sau. Hết kem hay hết bánh? Lucas biết ra thì đã trễ một câu."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − လူးကပ်စ်က None လို့ ဖြေတယ်။ ပြီးတော့ No plans, no work, no problems. ဘယ်စကားလုံးရဲ့ နောက်မှာ နာမ် ပါသလဲ၊ ဘယ်ဟာက သူ့ချည်း နေသလဲ။ ဇာတ်ကွက် ၃ က No cake ကို တခြားဘယ်လို ပြောလို့ရသလဲ။",
+          "en": "Scene 4: Lucas answers None. Then: No plans, no work, no problems. Which word has a noun after it, and which one stands alone? And in scene 3, what is another way to say No cake?",
+          "es": "Escena 4: Lucas contesta None. Y después: No plans, no work, no problems. ¿Qué palabra lleva un sustantivo detrás y cuál va sola? Y en la escena 3, ¿de qué otra forma se dice No cake?",
+          "hi": "दृश्य 4: लुकास जवाब देता है None. फिर: No plans, no work, no problems. किस शब्द के बाद संज्ञा है, और कौन-सा अकेला है? और दृश्य 3 के No cake को दूसरी तरह कैसे कहेंगे?",
+          "vi": "Cảnh 4: Lucas trả lời None. Rồi: No plans, no work, no problems. Từ nào có danh từ theo sau, từ nào đứng một mình? Và ở cảnh 3, No cake còn nói cách nào khác?"
+        },
+        "a": {
+          "my": "[[no]] ရဲ့ နောက်မှာ နာမ် အမြဲပါတယ် − [[no]] plans, [[no]] work. [[none]] က သူ့ချည်း နေတယ် − Have you got any plans? [[None]]. no ဆိုတာ not any ပါပဲ − [[No]] cake = There isn't [[any]] cake. လူးကပ်စ်မှာ အစီအစဉ် ပြန်ရှိလာတော့ ဝါကျက ရိုးရိုးဝါကျ ဖြစ်သွားလို့ some ပြန်ပေါ်လာတယ် − I've got [[some]] plans.",
+          "en": "[[no]] always has a noun after it: [[no]] plans, [[no]] work. [[none]] stands alone: Have you got any plans? [[None]]. No means not any: [[No]] cake = There isn't [[any]] cake. And when Lucas has plans again, the sentence is positive, so some comes back: I've got [[some]] plans.",
+          "es": "[[no]] siempre lleva un sustantivo detrás: [[no]] plans, [[no]] work. [[none]] va solo: Have you got any plans? [[None]]. No quiere decir not any: [[No]] cake = There isn't [[any]] cake. Y cuando Lucas vuelve a tener planes, la oración es afirmativa y vuelve some: I've got [[some]] plans.",
+          "hi": "[[no]] के बाद हमेशा संज्ञा आती है: [[no]] plans, [[no]] work. [[none]] अकेला आता है: Have you got any plans? [[None]]. no का मतलब not any है: [[No]] cake = There isn't [[any]] cake. और जब लुकास के पास फिर से प्लान आ जाते हैं, तो वाक्य सकारात्मक है, इसलिए some लौट आता है: I've got [[some]] plans.",
+          "vi": "Sau [[no]] luôn có danh từ: [[no]] plans, [[no]] work. [[none]] thì đứng một mình: Have you got any plans? [[None]]. No nghĩa là not any: [[No]] cake = There isn't [[any]] cake. Và khi Lucas lại có kế hoạch, câu là câu khẳng định, nên some quay lại: I've got [[some]] plans."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "[[some]] နဲ့ [[any]] က အရေအတွက် ဒါမှမဟုတ် ပမာဏကို အတိအကျ မပြောတဲ့အခါ သုံးတယ် − \"တချို့\"၊ \"နည်းနည်း\" လိုမျိုး။ အများကိန်းနာမ်နဲ့ရော uncountable နာမ်နဲ့ပါ တွဲလို့ရတယ် − [[some]] biscuits, [[some]] cream, [[any]] screws, [[any]] help. မြန်မာလို ဘာမှမထည့်ဘဲ \"ဘီစကွတ် ရှိလား\" လို့ ပြောလို့ရပေမဲ့ အင်္ဂလိပ်လိုတော့ some ဒါမှမဟုတ် any ထည့်လေ့ရှိတယ်။",
+          "ရိုးရိုးဝါကျ (positive) မှာ [[some]] − There are [[some]] biscuits in the tin. We've got [[some]] cream.",
+          "အငြင်းဝါကျ (negative) မှာ [[any]] − There aren't [[any]] biscuits. I don't need [[any]] help. I don't need some help လို့ မပြောရ။ never နဲ့ without နောက်မှာလည်း any − Lucas never reads [[any]] instructions. He built the wardrobe without [[any]] help. မြန်မာလို \"တစ်ခုမှ\"၊ \"ဘာမှ\" နဲ့ ဆင်တယ်။",
+          "မေးခွန်း အများစုမှာ [[any]] − Are there [[any]] biscuits? Have you got [[any]] plans?",
+          "ဒါပေမဲ့ တစ်ခုခု ကမ်းလှမ်းတဲ့အခါ၊ တစ်ခုခု တောင်းတဲ့အခါ မေးခွန်းထဲမှာ [[some]] သုံးတယ်၊ \"yes\" လို့ ဖြေမယ် မျှော်လင့်လို့ − Would you like [[some]] cream? Can I have [[some]] cake?",
+          "countable နာမ် တစ်ခုတည်းဆိုရင် some၊ any မဟုတ်ဘဲ [[a]] ဒါမှမဟုတ် [[an]] − There's [[a]] door on the sofa. I haven't got [[a]] screwdriver. some နဲ့ any နောက်က countable နာမ်က အများကိန်း ဖြစ်ရမယ် − some screw[[s]]. some screw လို့ မပြောရ။",
+          "ဘာအကြောင်း ပြောနေမှန်း သိပြီးသားဆိုရင် [[some]] နဲ့ [[any]] ကို နာမ်မပါဘဲ သူ့ချည်း သုံးလို့ရတယ် − There were [[some]] this morning. There isn't [[any]].",
+          "[[no]] + နာမ် = not any။ ကြိယာကို အငြင်း မလုပ်ရဘူး − There's [[no]] cake = There isn't [[any]] cake. အင်္ဂလိပ်လို အငြင်း နှစ်ခါ မထပ်ရ − There isn't no cake လို့ မပြောရ။",
+          "[[no]] ရဲ့ နောက်မှာ နာမ် အမြဲပါတယ်။ [[none]] ကတော့ နာမ်မပါဘဲ သူ့ချည်း နေတယ် − Have you got any plans? [[None]]. How much cake is there? [[None]]. None plans လို့ မပြောရ၊ [[No]] plans လို့ ပြောပါ။",
+          "ရိုးရိုးဝါကျထဲက [[any]] က \"ဘယ်ဟာဖြစ်ဖြစ်\" လို့လည်း အဓိပ္ပာယ်ရတယ် − Sit on [[any]] chair. They're all free. [[Any]] day is fine for me.",
+          "[[something]] နဲ့ [[anything]] (တစ်ခုခု)၊ [[somebody]] နဲ့ [[anybody]] (someone, anyone လည်း အတူတူပဲ − တစ်ယောက်ယောက်)၊ [[somewhere]] နဲ့ [[anywhere]] (တစ်နေရာရာ) တွေလည်း ဒီစည်းမျဉ်းအတိုင်းပဲ − There's [[something]] on the floor. I can't see [[anything]]. Is [[anybody]] at home?"
+        ],
+        "en": [
+          "[[some]] and [[any]] mean a number or an amount that we do not say exactly. They go with a plural noun or an uncountable noun: [[some]] biscuits, [[some]] cream, [[any]] screws, [[any]] help.",
+          "In a positive sentence, [[some]]: There are [[some]] biscuits in the tin. We've got [[some]] cream.",
+          "In a negative sentence, [[any]]: There aren't [[any]] biscuits. I don't need [[any]] help. Not: I don't need some help. Also after never and without: Lucas never reads [[any]] instructions. He built the wardrobe without [[any]] help.",
+          "In most questions, [[any]]: Are there [[any]] biscuits? Have you got [[any]] plans?",
+          "But [[some]] in a question when we offer something or ask for something, because we expect the answer yes: Would you like [[some]] cream? Can I have [[some]] cake?",
+          "One countable thing takes [[a]] or [[an]], not some or any: There's [[a]] door on the sofa. I haven't got [[a]] screwdriver. After some and any, a countable noun is plural: some screw[[s]]. Not: some screw.",
+          "[[some]] and [[any]] can stand alone when we know what we are talking about: There were [[some]] this morning. There isn't [[any]].",
+          "[[no]] + noun means not any. The verb stays positive: There's [[no]] cake = There isn't [[any]] cake. English never has two negatives together. Not: There isn't no cake.",
+          "[[no]] always has a noun after it. [[none]] stands alone: Have you got any plans? [[None]]. How much cake is there? [[None]]. Not: None plans. Say: [[No]] plans.",
+          "In a positive sentence, [[any]] can also mean it doesn't matter which: Sit on [[any]] chair. They're all free. [[Any]] day is fine for me.",
+          "The same rules work for [[something]] and [[anything]], [[somebody]] and [[anybody]] (or someone and anyone), [[somewhere]] and [[anywhere]]: There's [[something]] on the floor. I can't see [[anything]]. Is [[anybody]] at home?"
+        ],
+        "es": [
+          "[[some]] y [[any]] indican un número o una cantidad que no decimos con exactitud. Van con un sustantivo en plural o con un incontable: [[some]] biscuits, [[some]] cream, [[any]] screws, [[any]] help. En español muchas veces no se pone nada («¿Hay galletas?», «No hay crema»); en inglés casi siempre se pone some o any.",
+          "En una oración afirmativa, [[some]]: There are [[some]] biscuits in the tin. We've got [[some]] cream.",
+          "En una oración negativa, [[any]]: There aren't [[any]] biscuits. I don't need [[any]] help. No: I don't need some help. También después de never y without: Lucas never reads [[any]] instructions. He built the wardrobe without [[any]] help.",
+          "En la mayoría de las preguntas, [[any]]: Are there [[any]] biscuits? Have you got [[any]] plans?",
+          "Pero [[some]] en una pregunta cuando ofrecemos o pedimos algo, porque esperamos un sí: Would you like [[some]] cream? Can I have [[some]] cake?",
+          "Una sola cosa contable lleva [[a]] o [[an]], no some ni any: There's [[a]] door on the sofa. I haven't got [[a]] screwdriver. Después de some y any, un contable va en plural: some screw[[s]]. No: some screw.",
+          "[[some]] y [[any]] pueden ir solos cuando ya se sabe de qué hablamos: There were [[some]] this morning. There isn't [[any]].",
+          "[[no]] + sustantivo quiere decir not any. El verbo va en afirmativo: There's [[no]] cake = There isn't [[any]] cake. En inglés nunca van dos negaciones juntas: no se dice There isn't no cake. Ojo: en español sí («No necesito nada»); en inglés es I don't need [[anything]].",
+          "[[no]] siempre lleva un sustantivo detrás. [[none]] va solo («ninguno», «nada»): Have you got any plans? [[None]]. How much cake is there? [[None]]. No: None plans. Se dice [[No]] plans.",
+          "En una oración afirmativa, [[any]] también quiere decir «cualquiera»: Sit on [[any]] chair. They're all free. [[Any]] day is fine for me.",
+          "Las mismas reglas valen para [[something]] y [[anything]] (algo, nada), [[somebody]] y [[anybody]] (o someone y anyone: alguien, nadie), [[somewhere]] y [[anywhere]]: There's [[something]] on the floor. I can't see [[anything]]. Is [[anybody]] at home?"
+        ],
+        "hi": [
+          "[[some]] और [[any]] ऐसी संख्या या मात्रा बताते हैं जो हम ठीक-ठीक नहीं कहते। ये बहुवचन संज्ञा या uncountable संज्ञा के साथ आते हैं: [[some]] biscuits, [[some]] cream, [[any]] screws, [[any]] help. हिंदी में दोनों के लिए अक्सर \"कुछ\" या \"कोई\" आता है; अंग्रेज़ी में वाक्य के हिसाब से some या any चुनना पड़ता है।",
+          "सकारात्मक वाक्य में [[some]]: There are [[some]] biscuits in the tin. We've got [[some]] cream.",
+          "नकारात्मक वाक्य में [[any]]: There aren't [[any]] biscuits. I don't need [[any]] help. यह नहीं: I don't need some help. never और without के बाद भी any: Lucas never reads [[any]] instructions. He built the wardrobe without [[any]] help. हिंदी का \"कोई … नहीं\" यही है।",
+          "ज़्यादातर सवालों में [[any]]: Are there [[any]] biscuits? Have you got [[any]] plans?",
+          "पर जब हम कुछ पेश करते हैं या कुछ माँगते हैं, तो सवाल में [[some]] आता है, क्योंकि हमें \"हाँ\" की उम्मीद होती है: Would you like [[some]] cream? Can I have [[some]] cake?",
+          "एक countable चीज़ के साथ [[a]] या [[an]] आता है, some या any नहीं: There's [[a]] door on the sofa. I haven't got [[a]] screwdriver. some और any के बाद countable संज्ञा बहुवचन में होती है: some screw[[s]]. यह नहीं: some screw.",
+          "जब पता हो कि किस चीज़ की बात हो रही है, तो [[some]] और [[any]] अकेले आ सकते हैं: There were [[some]] this morning. There isn't [[any]].",
+          "[[no]] + संज्ञा का मतलब not any है। क्रिया सकारात्मक रहती है: There's [[no]] cake = There isn't [[any]] cake. अंग्रेज़ी में दो नकार एक साथ कभी नहीं आते: There isn't no cake नहीं कहते।",
+          "[[no]] के बाद हमेशा संज्ञा आती है। [[none]] अकेला आता है: Have you got any plans? [[None]]. How much cake is there? [[None]]. यह नहीं: None plans. कहिए: [[No]] plans.",
+          "सकारात्मक वाक्य में [[any]] का मतलब \"कोई भी\" भी होता है: Sit on [[any]] chair. They're all free. [[Any]] day is fine for me.",
+          "यही नियम [[something]] और [[anything]] (कुछ), [[somebody]] और [[anybody]] (या someone और anyone: कोई), [[somewhere]] और [[anywhere]] (कहीं) पर भी चलते हैं: There's [[something]] on the floor. I can't see [[anything]]. Is [[anybody]] at home?"
+        ],
+        "vi": [
+          "[[some]] và [[any]] chỉ một số lượng hoặc một lượng mà ta không nói chính xác. Chúng đi với danh từ số nhiều hoặc danh từ không đếm được: [[some]] biscuits, [[some]] cream, [[any]] screws, [[any]] help. Tiếng Việt thường dùng \"vài\", \"một ít\", hoặc không dùng từ nào cả (\"Còn bánh quy không?\"); tiếng Anh thì gần như luôn có some hoặc any.",
+          "Trong câu khẳng định, dùng [[some]]: There are [[some]] biscuits in the tin. We've got [[some]] cream.",
+          "Trong câu phủ định, dùng [[any]]: There aren't [[any]] biscuits. I don't need [[any]] help. Không nói: I don't need some help. Sau never và without cũng dùng any: Lucas never reads [[any]] instructions. He built the wardrobe without [[any]] help. Giống \"không … nào\", \"không … gì\" trong tiếng Việt.",
+          "Trong phần lớn câu hỏi, dùng [[any]]: Are there [[any]] biscuits? Have you got [[any]] plans?",
+          "Nhưng khi mời hoặc xin một thứ gì đó, câu hỏi dùng [[some]], vì ta mong câu trả lời là \"có\": Would you like [[some]] cream? Can I have [[some]] cake?",
+          "Một vật đếm được thì dùng [[a]] hoặc [[an]], không dùng some hay any: There's [[a]] door on the sofa. I haven't got [[a]] screwdriver. Sau some và any, danh từ đếm được phải ở số nhiều: some screw[[s]]. Không nói: some screw.",
+          "[[some]] và [[any]] có thể đứng một mình khi đã biết đang nói về cái gì: There were [[some]] this morning. There isn't [[any]].",
+          "[[no]] + danh từ nghĩa là not any. Động từ ở dạng khẳng định: There's [[no]] cake = There isn't [[any]] cake. Tiếng Anh không dùng hai lần phủ định trong một câu: không nói There isn't no cake.",
+          "Sau [[no]] luôn có danh từ. [[none]] thì đứng một mình: Have you got any plans? [[None]]. How much cake is there? [[None]]. Không nói: None plans. Phải nói: [[No]] plans.",
+          "Trong câu khẳng định, [[any]] còn có nghĩa là \"bất kỳ … nào\": Sit on [[any]] chair. They're all free. [[Any]] day is fine for me.",
+          "Các quy tắc này cũng đúng với [[something]] và [[anything]] (cái gì đó), [[somebody]] và [[anybody]] (hoặc someone và anyone: ai đó), [[somewhere]] và [[anywhere]] (đâu đó): There's [[something]] on the floor. I can't see [[anything]]. Is [[anybody]] at home?"
+        ]
+      },
+      "tables": [
+        {
+          "title": "some / any",
+          "rows": [
+            [
+              "+ positive",
+              "There are [[some]] biscuits. · We've got [[some]] cream."
+            ],
+            [
+              "− negative",
+              "There aren't [[any]] biscuits. · I don't need [[any]] help."
+            ],
+            [
+              "? question",
+              "Are there [[any]] biscuits? · Have you got [[any]] plans?"
+            ],
+            [
+              "? offer, request",
+              "Would you like [[some]] cream? · Can I have [[some]] cake?"
+            ]
+          ]
+        },
+        {
+          "title": "which noun?",
+          "rows": [
+            ["plural", "[[some]] screws · [[any]] screws"],
+            ["uncountable", "[[some]] cream · [[any]] help"],
+            ["one countable thing", "[[a]] door · [[an]] egg"]
+          ]
+        },
+        {
+          "title": "not any = no",
+          "rows": [
+            [
+              "not … any",
+              "There is[[n't any]] cake. · I have[[n't]] got [[any]] plans."
+            ],
+            ["no + noun", "There's [[no]] cake. · I've got [[no]] plans."],
+            ["none (alone)", "How much cake is there? [[None]]."]
+          ]
+        },
+        {
+          "title": "-thing, -body, -where",
+          "rows": [
+            [
+              "some-",
+              "[[something]] · [[somebody]], [[someone]] · [[somewhere]]"
+            ],
+            ["any-", "[[anything]] · [[anybody]], [[anyone]] · [[anywhere]]"],
+            [
+              "+ / −",
+              "There's [[something]] on the floor. · I can't see [[anything]]."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "I don't need some help.",
+        "right": "I don't need [[any]] help.",
+        "note": {
+          "my": "အငြင်းဝါကျမှာ any။",
+          "en": "Negative sentence: any.",
+          "es": "Oración negativa: any.",
+          "hi": "नकारात्मक वाक्य में any.",
+          "vi": "Câu phủ định dùng any."
+        }
+      },
+      {
+        "wrong": "There are any biscuits in the tin.",
+        "right": "There are [[some]] biscuits in the tin.",
+        "note": {
+          "my": "ရိုးရိုးဝါကျ (positive) မှာ some။",
+          "en": "Positive sentence: some.",
+          "es": "Oración afirmativa: some.",
+          "hi": "सकारात्मक वाक्य में some.",
+          "vi": "Câu khẳng định dùng some."
+        }
+      },
+      {
+        "wrong": "There isn't no cake.",
+        "right": "There isn't [[any]] cake.",
+        "note": {
+          "my": "အငြင်း နှစ်ခါ မထပ်ရ။ There's no cake လို့လည်း ပြောလို့ရတယ်။",
+          "en": "Never two negatives. You can also say: There's no cake.",
+          "es": "Nunca dos negaciones. También se puede decir There's no cake.",
+          "hi": "दो नकार एक साथ नहीं आते। There's no cake भी कह सकते हैं।",
+          "vi": "Không dùng hai lần phủ định. Cũng có thể nói There's no cake."
+        }
+      },
+      {
+        "wrong": "Can I have any cake?",
+        "right": "Can I have [[some]] cake?",
+        "note": {
+          "my": "တစ်ခုခု တောင်းတဲ့ မေးခွန်းမှာ some။",
+          "en": "When you ask for something: some.",
+          "es": "Para pedir algo: some.",
+          "hi": "कुछ माँगते समय some.",
+          "vi": "Khi xin một thứ gì đó thì dùng some."
+        }
+      },
+      {
+        "wrong": "I haven't got any screwdriver.",
+        "right": "I haven't got [[a]] screwdriver.",
+        "note": {
+          "my": "countable နာမ် တစ်ခုတည်းဆိုရင် a ဒါမှမဟုတ် an။",
+          "en": "One countable thing: a or an.",
+          "es": "Una sola cosa contable: a o an.",
+          "hi": "एक countable चीज़ के साथ a या an.",
+          "vi": "Một vật đếm được thì dùng a hoặc an."
+        }
+      },
+      {
+        "wrong": "There are some screw on the floor.",
+        "right": "There are some [[screws]] on the floor.",
+        "note": {
+          "my": "some နောက်က countable နာမ်မှာ -s ထည့်ရတယ် − screws။ မြန်မာလို \"ဝက်အူ တချို့\" မှာ နာမ် မပြောင်းပေမဲ့ အင်္ဂလိပ်လို ပြောင်းတယ်။",
+          "en": "After some, a countable noun is plural: screws.",
+          "es": "Después de some, un contable va en plural: screws.",
+          "hi": "some के बाद countable संज्ञा बहुवचन में: screws.",
+          "vi": "Sau some, danh từ đếm được ở số nhiều: screws. Tiếng Việt không đổi danh từ, tiếng Anh thì có."
+        }
+      },
+      {
+        "wrong": "None plans.",
+        "right": "[[No]] plans.",
+        "note": {
+          "my": "နာမ်ရှေ့မှာ no။ none က သူ့ချည်းပဲ နေတယ်။",
+          "en": "Before a noun: no. None stands alone.",
+          "es": "Delante de un sustantivo, no. None va solo.",
+          "hi": "संज्ञा से पहले no. none अकेला आता है।",
+          "vi": "Trước danh từ dùng no. None đứng một mình."
+        }
+      },
+      {
+        "langs": ["es"],
+        "wrong": "I don't need nothing.",
+        "right": "I don't need [[anything]].",
+        "note": {
+          "en": "English uses one negative only: don't … anything.",
+          "es": "En español decimos «No necesito nada», con dos negaciones; en inglés solo va una: I don't need anything."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "some လား၊ any လား",
+          "en": "some or any?",
+          "es": "¿some o any?",
+          "hi": "some या any?",
+          "vi": "some hay any?"
+        },
+        "labels": ["some", "any"],
+        "items": [
+          {
+            "s": "There are ___ biscuits in the tin.",
+            "answer": 0
+          },
+          {
+            "s": "There aren't ___ biscuits in the tin.",
+            "answer": 1
+          },
+          {
+            "s": "Are there ___ eggs in the fridge?",
+            "answer": 1
+          },
+          {
+            "s": "I don't need ___ help.",
+            "answer": 1
+          },
+          {
+            "s": "We've got ___ cream.",
+            "answer": 0
+          },
+          {
+            "s": "Would you like ___ tea?",
+            "answer": 0
+          },
+          {
+            "s": "Have you got ___ plans for Saturday?",
+            "answer": 1
+          },
+          {
+            "s": "Can I have ___ water, please?",
+            "answer": 0
+          },
+          {
+            "s": "Lucas never reads ___ instructions.",
+            "answer": 1
+          },
+          {
+            "s": "Emma's brother needs ___ help.",
+            "answer": 0
+          },
+          {
+            "s": "There isn't ___ sugar in my tea.",
+            "answer": 1
+          },
+          {
+            "s": "He built the wardrobe without ___ help.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "There ___ any biscuits. The tin is empty.",
+            "options": ["are", "aren't"],
+            "answer": 1
+          },
+          {
+            "s": "We've got ___ cake. It's all gone.",
+            "options": ["no", "any"],
+            "answer": 0
+          },
+          {
+            "s": "There's ___ door on the sofa.",
+            "options": ["some", "a"],
+            "answer": 1
+          },
+          {
+            "s": "Have you got any plans? ___.",
+            "options": ["None", "Any"],
+            "answer": 0
+          },
+          {
+            "s": "It's dark. I can't see ___.",
+            "options": ["something", "anything"],
+            "answer": 1
+          },
+          {
+            "s": "Look! There's ___ in the box.",
+            "options": ["something", "anything"],
+            "answer": 0
+          },
+          {
+            "s": "Emma hasn't got ___ for Saturday.",
+            "options": ["no plans", "any plans"],
+            "answer": 1
+          },
+          {
+            "s": "Sit on ___ chair. They're all free.",
+            "options": ["any", "no"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "There aren't ___ screws in the box. (some / any)",
+            "answers": ["any"]
+          },
+          {
+            "s": "Would you like ___ cream with it? (some / any)",
+            "answers": ["some"]
+          },
+          {
+            "s": "There's ___ cake. We ate it all. (no / none)",
+            "answers": ["no"]
+          },
+          {
+            "s": "How many plans have you got? ___. (no / none)",
+            "answers": ["none"]
+          },
+          {
+            "s": "I don't need ___. I can do it. (anything / nothing)",
+            "answers": ["anything"]
+          },
+          {
+            "s": "These biscuits are good. Would you like ___? (some / any)",
+            "answers": ["some"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "I don't need some help.",
+            "answers": ["I don't need any help."]
+          },
+          {
+            "s": "There are any screws on the floor.",
+            "answers": ["There are some screws on the floor."]
+          },
+          {
+            "s": "There isn't no cake.",
+            "answers": [
+              "There isn't any cake.",
+              "There's no cake.",
+              "There is no cake."
+            ]
+          },
+          {
+            "s": "Can I have any cake?",
+            "answers": ["Can I have some cake?"]
+          },
+          {
+            "s": "I haven't got any screwdriver.",
+            "answers": ["I haven't got a screwdriver."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "biscuits",
+            "options": ["biscuit", "biscuits"],
+            "answer": 1
+          },
+          {
+            "say": "screw",
+            "options": ["screw", "screws"],
+            "answer": 0
+          },
+          {
+            "say": "plans",
+            "options": ["plan", "plans"],
+            "answer": 1
+          },
+          {
+            "say": "instructions",
+            "options": ["instruction", "instructions"],
+            "answer": 1
+          },
+          {
+            "say": "door",
+            "options": ["door", "doors"],
+            "answer": 0
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "There are [[some]] biscuits in the tin.",
+      "I don't need [[any]] help.",
+      "Would you like [[some]] cream with it?",
+      "Have you got [[any]] plans for Saturday?"
+    ],
+    "quiz": [
+      {
+        "s": "There are ___ screws on the floor.",
+        "options": ["any", "some", "a"],
+        "answer": 1
+      },
+      {
+        "s": "We haven't got ___ milk.",
+        "options": ["some", "no", "any"],
+        "answer": 2
+      },
+      {
+        "s": "Are there ___ biscuits in the tin?",
+        "options": ["any", "a", "none"],
+        "answer": 0
+      },
+      {
+        "s": "Would you like ___ cream with it?",
+        "options": ["some", "a", "none"],
+        "answer": 0
+      },
+      {
+        "s": "There's ___ cake. Somebody ate it.",
+        "options": ["no", "any", "none"],
+        "answer": 0
+      },
+      {
+        "s": "How much cream is there? ___.",
+        "options": ["No", "None", "Any"],
+        "answer": 1
+      },
+      {
+        "s": "I don't need ___.",
+        "options": ["nothing", "none", "anything"],
+        "answer": 2
+      },
+      {
+        "s": "Emma is holding ___ empty tin.",
+        "options": ["some", "any", "an"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Are there any biscuits?",
+    "Yes, there are some biscuits in the tin.",
+    "The tin is empty.",
+    "Then there aren't any biscuits in the tin.",
+    "There were some this morning.",
+    "This morning was a long time ago.",
+    "Do you need any help?",
+    "No, thanks. I don't need any help.",
+    "There are some instructions in the box.",
+    "I don't need any instructions.",
+    "There are some screws on the floor.",
+    "They're spare.",
+    "And there's a door on the sofa.",
+    "That's spare too.",
+    "Can I have some cake?",
+    "Of course. Would you like some cream with it?",
+    "Yes, please.",
+    "Oh. There isn't any.",
+    "No cream? Never mind.",
+    "No cake. But we've got some cream.",
+    "Have you got any plans for Saturday?",
+    "None. No plans, no work, no problems.",
+    "Good. My brother is moving house, and he needs some help.",
+    "I've got some plans.",
+    "You said none.",
+    "I've got some now.",
+    "biscuits",
+    "screw",
+    "plans",
+    "instructions",
+    "door",
+    "There are some biscuits in the tin.",
+    "I don't need any help.",
+    "Would you like some cream with it?"
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

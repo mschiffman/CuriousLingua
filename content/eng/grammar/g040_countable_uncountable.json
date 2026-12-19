@@ -1,0 +1,964 @@
+{
+  "code": "G40",
+  "video": "https://youtube.com/shorts/puSpGQsvPvU",
+  "title": "Countable and Uncountable",
+  "subtitle": "an egg, two eggs (countable) and flour, milk, rice (uncountable): a and an, the plural, nouns that stand alone, a loaf of bread, a bag of rice",
+  "seo_title": "Countable and Uncountable Nouns in English: a/an, Plurals, a Loaf of Bread",
+  "tr": {
+    "es": {
+      "title": "Sustantivos contables e incontables"
+    },
+    "hi": {
+      "title": "Countable और uncountable संज्ञाएँ (गिनी जाने वाली और न गिनी जाने वाली)"
+    },
+    "vi": {
+      "title": "Danh từ đếm được và không đếm được"
+    }
+  },
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 40,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: the Burmese and Vietnamese rule points compare English with their own counting words (ကြက်ဥ နှစ်လုံး, ရေ နှစ်ပုလင်း; hai quả trứng, hai chai nước); the Burmese counting words in the scenes (မုန်လာဥနီ တစ်ဥ, ကုလားထိုင် လေးလုံး, ဖယောင်းတိုင် တစ်တိုင်); Spanish \"un pan\" for a loaf of bread; Hindi \"आटा\" for flour and the note on \"चावल … हैं\".",
+  "intro": "Lucas has an egg, and only an egg. He comes home with a loaf of bread, a bag of rice and three tomatoes, and without a bar of chocolate. Emma makes soup from water and a carrot. And dinner for her parents is bread, cheese and an onion, with a candle. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g040_countable_uncountable/",
+  "aud_ext": "mp3?v=2612190510",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "countable",
+    "uncountable",
+    "countable and uncountable",
+    "countable nouns",
+    "uncountable nouns",
+    "count nouns",
+    "mass nouns",
+    "nouns",
+    "a or an",
+    "a an",
+    "plural",
+    "plurals",
+    "a loaf of bread",
+    "a bag of rice",
+    "a glass of water",
+    "money"
+  ],
+  "related": [
+    "eng/speaking/e023_cooking_together",
+    "eng/grammar/g014_have_and_have_got"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "an egg, two eggs (countable − ရေတွက်လို့ရ) နဲ့ flour, milk, rice (uncountable − ရေတွက်လို့မရ) − a နဲ့ an၊ အများကိန်း၊ သူ့ချည်းသုံးလို့ရတဲ့ နာမ်၊ a loaf of bread, a bag of rice",
+      "en": "an egg, two eggs (countable) and flour, milk, rice (uncountable): a and an, the plural, nouns that stand alone, a loaf of bread, a bag of rice",
+      "es": "an egg, two eggs (contables) y flour, milk, rice (incontables): a y an, el plural, sustantivos que van solos, a loaf of bread, a bag of rice",
+      "hi": "an egg, two eggs (countable) और flour, milk, rice (uncountable): a और an, बहुवचन, अकेली आने वाली संज्ञाएँ, a loaf of bread, a bag of rice",
+      "vi": "an egg, two eggs (đếm được) và flour, milk, rice (không đếm được): a và an, số nhiều, danh từ đứng một mình, a loaf of bread, a bag of rice"
+    },
+    "scenes": [
+      {
+        "title": "The Pancakes",
+        "image_note": "Kitchen, morning. Emma in an apron holding a mixing bowl and a whisk, an open recipe book on the worktop. Lucas in front of the open fridge, which is completely empty except for one egg on the middle shelf; he holds the door open and points at the egg like a shop assistant showing the last item in the shop.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I want to make pancakes. We need [[an egg]], [[flour]] and [[milk]].",
+            "tr": {
+              "my": "ပန်ကိတ် လုပ်ချင်တယ်။ ကြက်ဥ တစ်လုံး၊ ဂျုံမှုန့်နဲ့ နွားနို့ လိုတယ်။",
+              "es": "Quiero hacer panqueques. Necesitamos un huevo, harina y leche.",
+              "hi": "मैं पैनकेक बनाना चाहती हूँ। हमें एक अंडा, आटा और दूध चाहिए।",
+              "vi": "Em muốn làm bánh pancake. Mình cần một cái trứng, bột mì với sữa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We've got [[an egg]].",
+            "tr": {
+              "my": "ကြက်ဥ တစ်လုံး ရှိတယ်။",
+              "es": "Tenemos un huevo.",
+              "hi": "हमारे पास एक अंडा है।",
+              "vi": "Mình có một cái trứng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good. And [[flour]]?",
+            "tr": {
+              "my": "ကောင်းတယ်။ ဂျုံမှုန့်ရော။",
+              "es": "Bien. ¿Y harina?",
+              "hi": "अच्छा। और आटा?",
+              "vi": "Tốt. Còn bột mì?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We've got [[an egg]].",
+            "tr": {
+              "my": "ကြက်ဥ တစ်လုံး ရှိတယ်။",
+              "es": "Tenemos un huevo.",
+              "hi": "हमारे पास एक अंडा है।",
+              "vi": "Mình có một cái trứng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Milk]]?",
+            "tr": {
+              "my": "နွားနို့ရော။",
+              "es": "¿Leche?",
+              "hi": "दूध?",
+              "vi": "Sữa thì sao?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Emma. We've got [[an egg]].",
+            "tr": {
+              "my": "အမ်မာ။ ကြက်ဥ တစ်လုံး ရှိတယ်။",
+              "es": "Emma. Tenemos un huevo.",
+              "hi": "एमा। हमारे पास एक अंडा है।",
+              "vi": "Emma. Mình có một cái trứng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then we're sharing [[a boiled egg]].",
+            "tr": {
+              "my": "ဒါဆို ကြက်ဥပြုတ် တစ်လုံးကို နှစ်ယောက် ခွဲစားကြတာပေါ့။",
+              "es": "Entonces compartimos un huevo cocido.",
+              "hi": "तो फिर हम एक उबला अंडा बाँटकर खाएँगे।",
+              "vi": "Vậy thì mình chia nhau một cái trứng luộc."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Walk Home",
+        "image_note": "Hallway by the front door. Lucas just in, coat on, holding up a shopping bag with a loaf of bread, a bag of rice and three tomatoes showing at the top. A small smear of chocolate at the corner of his mouth and an empty chocolate wrapper sticking out of his coat pocket. Emma facing him with one hand held out, palm up.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Did you get everything?",
+            "tr": {
+              "my": "အကုန် ဝယ်ခဲ့လား။",
+              "es": "¿Compraste todo?",
+              "hi": "सब कुछ ले आए?",
+              "vi": "Anh mua đủ hết chưa?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[A loaf of bread]], [[a bag of rice]] and [[three tomatoes]].",
+            "tr": {
+              "my": "ပေါင်မုန့် တစ်လုံး၊ ဆန် တစ်အိတ်နဲ့ ခရမ်းချဉ်သီး သုံးလုံး။",
+              "es": "Un pan, una bolsa de arroz y tres tomates.",
+              "hi": "एक ब्रेड, चावल की एक थैली और तीन टमाटर।",
+              "vi": "Một ổ bánh mì, một bịch gạo với ba trái cà chua."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And my [[bar of chocolate]]?",
+            "tr": {
+              "my": "ကျွန်မရဲ့ ချောကလက်တောင့်ရော။",
+              "es": "¿Y mi barra de chocolate?",
+              "hi": "और मेरी चॉकलेट?",
+              "vi": "Còn thanh sô-cô-la của em?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "There was [[a bar of chocolate]].",
+            "tr": {
+              "my": "ချောကလက် တစ်တောင့်တော့ ရှိခဲ့တယ်။",
+              "es": "Había una barra de chocolate.",
+              "hi": "एक चॉकलेट थी तो।",
+              "vi": "Hồi nãy có một thanh sô-cô-la."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Was?",
+            "tr": {
+              "my": "ရှိခဲ့တယ် ဟုတ်လား။",
+              "es": "¿Había?",
+              "hi": "थी?",
+              "vi": "Hồi nãy?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It was a long walk home.",
+            "tr": {
+              "my": "အိမ်ပြန်လမ်းက အဝေးကြီးလေ။",
+              "es": "El camino a casa era largo.",
+              "hi": "घर तक का रास्ता लंबा था।",
+              "vi": "Đường về nhà xa lắm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Soup",
+        "image_note": "Kitchen table, evening. Two bowls of perfectly clear hot water, each with one whole carrot lying in it, steam rising. Lucas holding up his spoon and looking down into his bowl; Emma sitting opposite, already eating calmly. An empty vegetable basket on the worktop behind them.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Do you like [[soup]]?",
+            "tr": {
+              "my": "ဟင်းချို ကြိုက်လား။",
+              "es": "¿Te gusta la sopa?",
+              "hi": "तुम्हें सूप पसंद है?",
+              "vi": "Anh thích súp không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I love [[soup]].",
+            "tr": {
+              "my": "ဟင်းချို အရမ်းကြိုက်တယ်။",
+              "es": "Me encanta la sopa.",
+              "hi": "मुझे सूप बहुत पसंद है।",
+              "vi": "Anh mê súp lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Do you like [[carrots]]?",
+            "tr": {
+              "my": "မုန်လာဥနီ ကြိုက်လား။",
+              "es": "¿Te gustan las zanahorias?",
+              "hi": "तुम्हें गाजर पसंद है?",
+              "vi": "Anh thích cà rốt không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I love [[carrots]].",
+            "tr": {
+              "my": "မုန်လာဥနီလည်း အရမ်းကြိုက်တယ်။",
+              "es": "Me encantan las zanahorias.",
+              "hi": "मुझे गाजर बहुत पसंद है।",
+              "vi": "Anh mê cà rốt lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Good. Dinner is ready.",
+            "tr": {
+              "my": "ကောင်းတယ်။ ညစာ ရပြီ။",
+              "es": "Qué bien. La cena está lista.",
+              "hi": "बढ़िया। खाना तैयार है।",
+              "vi": "Tốt. Cơm tối xong rồi đó."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "This is [[water]] with [[a carrot]] in it.",
+            "tr": {
+              "my": "ဒါက မုန်လာဥနီ တစ်ဥ ထည့်ထားတဲ့ ရေပဲ။",
+              "es": "Esto es agua con una zanahoria.",
+              "hi": "यह तो पानी है, जिसमें एक गाजर पड़ी है।",
+              "vi": "Cái này là nước với một củ cà rốt trong đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Yes. We had [[water]] and [[a carrot]].",
+            "tr": {
+              "my": "ဟုတ်တယ်။ အိမ်မှာ ရေနဲ့ မုန်လာဥနီ တစ်ဥပဲ ရှိတာ။",
+              "es": "Sí. Teníamos agua y una zanahoria.",
+              "hi": "हाँ। घर में पानी और एक गाजर ही थी।",
+              "vi": "Ừ. Nhà mình có nước với một củ cà rốt thôi."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Guests",
+        "image_note": "Dining table set for four with a white cloth: three chairs and one cardboard box where the fourth chair should be. On the table a small plate with bread, a piece of cheese and one whole onion, and a single tall lit candle in the middle. Lucas lighting the candle with a pleased look; Emma standing with her hands on her hips.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "My parents are coming for dinner. We need [[four chairs]].",
+            "tr": {
+              "my": "ကျွန်မ မိဘတွေ ညစာ လာစားမယ်။ ကုလားထိုင် လေးလုံး လိုတယ်။",
+              "es": "Mis papás vienen a cenar. Necesitamos cuatro sillas.",
+              "hi": "मेरे मम्मी-पापा खाने पर आ रहे हैं। हमें चार कुर्सियाँ चाहिए।",
+              "vi": "Ba má em tới ăn tối. Mình cần bốn cái ghế."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We've got [[three chairs]] and [[a box]].",
+            "tr": {
+              "my": "ကုလားထိုင် သုံးလုံးနဲ့ သေတ္တာ တစ်လုံး ရှိတယ်။",
+              "es": "Tenemos tres sillas y una caja.",
+              "hi": "हमारे पास तीन कुर्सियाँ और एक डिब्बा है।",
+              "vi": "Mình có ba cái ghế với một cái thùng."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And we need [[food]].",
+            "tr": {
+              "my": "အစားအစာလည်း လိုတယ်။",
+              "es": "Y necesitamos comida.",
+              "hi": "और खाना भी चाहिए।",
+              "vi": "Mình cần đồ ăn nữa."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We've got [[bread]], [[cheese]] and [[an onion]].",
+            "tr": {
+              "my": "ပေါင်မုန့်၊ ဒိန်ခဲနဲ့ ကြက်သွန်နီ တစ်လုံး ရှိတယ်။",
+              "es": "Tenemos pan, queso y una cebolla.",
+              "hi": "हमारे पास ब्रेड, चीज़ और एक प्याज़ है।",
+              "vi": "Mình có bánh mì, phô mai với một củ hành tây."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas, that's not dinner.",
+            "tr": {
+              "my": "လူးကပ်စ်၊ အဲဒါ ညစာ မဟုတ်ဘူး။",
+              "es": "Lucas, eso no es una cena.",
+              "hi": "लुकास, इसे खाना नहीं कहते।",
+              "vi": "Lucas, vậy đâu phải bữa tối."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "It is, with [[a candle]].",
+            "tr": {
+              "my": "ဖယောင်းတိုင် တစ်တိုင် ထွန်းလိုက်ရင် ညစာ ဖြစ်သွားတာပဲ။",
+              "es": "Con una vela, sí.",
+              "hi": "एक मोमबत्ती जला दो, तो है।",
+              "vi": "Thêm một cây đèn cầy là thành bữa tối liền."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − We need an egg, flour and milk. သုံးခုထဲက ဘယ်စကားလုံးရှေ့မှာ an ပါသလဲ။ ကြက်ဥကို တစ်လုံး၊ နှစ်လုံး ရေတွက်လို့ ရသလား။ ဂျုံမှုန့်ကိုရော။",
+          "en": "Scene 1: We need an egg, flour and milk. Which of the three has an in front of it? Can Lucas count the eggs? Can he count the flour?",
+          "es": "Escena 1: We need an egg, flour and milk. ¿Cuál de las tres palabras lleva an delante? ¿Lucas puede contar los huevos? ¿Y la harina?",
+          "hi": "दृश्य 1: We need an egg, flour and milk. तीनों में से किस शब्द के आगे an है? क्या लुकास अंडे गिन सकता है? और आटा?",
+          "vi": "Cảnh 1: We need an egg, flour and milk. Trong ba từ, từ nào có an đứng trước? Lucas có đếm trứng được không? Còn bột mì?"
+        },
+        "a": {
+          "my": "egg တစ်ခုတည်းပဲ။ ကြက်ဥကို ရေတွက်လို့ ရတယ် − one egg, two eggs။ ဒါကြောင့် egg က countable (ရေတွက်လို့ရတဲ့ နာမ်)၊ တစ်လုံးဆိုရင် [[an egg]]။ ဂျုံမှုန့်နဲ့ နွားနို့ကိုတော့ တစ်ခုချင်း မရေတွက်ဘူး၊ ဒါကြောင့် uncountable (ရေတွက်လို့မရတဲ့ နာမ်) − ရှေ့မှာ a၊ an မထည့်ရ၊ အများကိန်းလည်း မရှိဘူး။ We need [[flour]] and [[milk]].",
+          "en": "Only egg. Lucas can count eggs: one egg, two eggs. So egg is countable, and one of them is [[an egg]]. Flour and milk are not counted one by one, so they are uncountable: no a or an, and no plural. We need [[flour]] and [[milk]].",
+          "es": "Solo egg. Los huevos se pueden contar: one egg, two eggs. Por eso egg es contable, y uno solo es [[an egg]]. La harina y la leche no se cuentan de una en una: son incontables, sin a ni an y sin plural. We need [[flour]] and [[milk]].",
+          "hi": "सिर्फ़ egg के आगे। अंडे गिने जा सकते हैं: one egg, two eggs. इसलिए egg countable है, और एक हो तो [[an egg]]। आटा और दूध एक-एक करके नहीं गिने जाते, इसलिए वे uncountable हैं: न a या an, न बहुवचन। We need [[flour]] and [[milk]].",
+          "vi": "Chỉ có egg. Trứng thì đếm được: one egg, two eggs. Vì vậy egg là danh từ đếm được, và một quả là [[an egg]]. Bột mì và sữa không đếm từng cái được, nên là danh từ không đếm được: không có a hay an, và không có số nhiều. We need [[flour]] and [[milk]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − A loaf of bread, a bag of rice and three tomatoes. ဘယ်နာမ်ရဲ့ ရှေ့မှာ ဂဏန်း တိုက်ရိုက် ပါသလဲ။ ပေါင်မုန့်နဲ့ ဆန်ကိုတော့ လူးကပ်စ် ဘယ်လို ရေတွက်သလဲ။",
+          "en": "Scene 2: A loaf of bread, a bag of rice and three tomatoes. Which noun has a number right in front of it? And how does Lucas count the bread and the rice?",
+          "es": "Escena 2: A loaf of bread, a bag of rice and three tomatoes. ¿Qué sustantivo lleva un número justo delante? ¿Y cómo cuenta Lucas el pan y el arroz?",
+          "hi": "दृश्य 2: A loaf of bread, a bag of rice and three tomatoes. किस संज्ञा के ठीक आगे संख्या है? और लुकास ब्रेड और चावल को कैसे गिनता है?",
+          "vi": "Cảnh 2: A loaf of bread, a bag of rice and three tomatoes. Danh từ nào có con số đứng ngay trước? Còn bánh mì và gạo thì Lucas đếm bằng cách nào?"
+        },
+        "a": {
+          "my": "tomatoes။ ခရမ်းချဉ်သီးက countable မို့ ရှေ့မှာ ဂဏန်း ထည့်ပြီး နာမ်ကို အများကိန်း ပြောင်းတယ် − [[three tomatoes]]။ bread နဲ့ rice က uncountable မို့ တခြားအရာကို ရေတွက်တယ် − အလုံး (loaf) နဲ့ အိတ် (bag)။ [[A loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate. မြန်မာလို \"ဆန် တစ်အိတ်\" လို့ ပြောသလိုပဲ။",
+          "en": "Tomatoes. A tomato is countable, so the number goes in front and the noun takes the plural: [[three tomatoes]]. Bread and rice are uncountable, so Lucas counts something else: the loaf and the bag. [[A loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate.",
+          "es": "Tomatoes. El tomate es contable: el número va delante y el sustantivo va en plural, [[three tomatoes]]. Bread y rice son incontables, así que Lucas cuenta otra cosa: la pieza y la bolsa. [[A loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate. Ojo: en español decimos «un pan», pero en inglés no existe a bread.",
+          "hi": "Tomatoes. टमाटर countable है, इसलिए संख्या आगे आती है और संज्ञा बहुवचन में जाती है: [[three tomatoes]]। bread और rice uncountable हैं, इसलिए लुकास कुछ और गिनता है: loaf और bag। [[A loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate. हिंदी में \"दो रोटी\" कहते हैं, पर अंग्रेज़ी में two breads नहीं होता।",
+          "vi": "Tomatoes. Cà chua đếm được, nên con số đứng trước và danh từ ở số nhiều: [[three tomatoes]]. Bread và rice không đếm được, nên Lucas đếm thứ khác: ổ và bịch. [[A loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate. Giống \"một ổ bánh mì\", \"một bịch gạo\" trong tiếng Việt."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − I love soup. I love carrots. နောက်တော့ water with a carrot in it. ပထမတစ်ခါ carrots၊ ဒုတိယတစ်ခါ a carrot − ဘာလို့လဲ။ soup နဲ့ water ရှေ့မှာရော ဘာပါသလဲ။",
+          "en": "Scene 3: I love soup. I love carrots. Then: water with a carrot in it. Why carrots the first time and a carrot the second time? And what is in front of soup and water?",
+          "es": "Escena 3: I love soup. I love carrots. Y después: water with a carrot in it. ¿Por qué carrots la primera vez y a carrot la segunda? ¿Y qué llevan delante soup y water?",
+          "hi": "दृश्य 3: I love soup. I love carrots. और फिर: water with a carrot in it. पहली बार carrots और दूसरी बार a carrot क्यों? और soup और water के आगे क्या है?",
+          "vi": "Cảnh 3: I love soup. I love carrots. Rồi sau đó: water with a carrot in it. Sao lần đầu là carrots, lần sau là a carrot? Còn trước soup và water có gì?"
+        },
+        "a": {
+          "my": "I love [[carrots]] က မုန်လာဥနီ အားလုံးကို ယေဘုယျ ပြောတာမို့ အများကိန်းကို သူ့ချည်းပဲ သုံးတယ်။ ပန်းကန်ထဲမှာတော့ တစ်ဥတည်းမို့ [[a carrot]]။ countable နာမ်က အနည်းကိန်းဆိုရင် သူ့ချည်း မနေနိုင်ဘူး − I love carrot လို့ မပြောရ။ soup နဲ့ water က uncountable မို့ ရှေ့မှာ ဘာမှ မလိုဘူး − I love [[soup]]. This is [[water]].",
+          "en": "I love [[carrots]] is about carrots in general, so the plural stands alone. In the bowl there is only one, so it is [[a carrot]]. A countable noun is never alone in the singular: not I love carrot. Soup and water are uncountable and have nothing in front: I love [[soup]]. This is [[water]].",
+          "es": "I love [[carrots]] habla de las zanahorias en general: el plural va solo, sin the (en español decimos «las zanahorias»). En el plato hay una sola, así que es [[a carrot]]. Un sustantivo contable en singular nunca va solo: no se dice I love carrot. Soup y water son incontables y no llevan nada delante: I love [[soup]]. This is [[water]].",
+          "hi": "I love [[carrots]] आम तौर पर गाजरों की बात है, इसलिए बहुवचन अकेला आता है। कटोरे में एक ही है, इसलिए [[a carrot]]। countable संज्ञा एकवचन में कभी अकेली नहीं आती: I love carrot नहीं कहते। soup और water uncountable हैं, उनके आगे कुछ नहीं चाहिए: I love [[soup]]. This is [[water]].",
+          "vi": "I love [[carrots]] nói về cà rốt nói chung, nên dùng số nhiều đứng một mình. Trong tô chỉ có một củ, nên là [[a carrot]]. Danh từ đếm được ở số ít không bao giờ đứng một mình: không nói I love carrot. Soup và water không đếm được, không cần gì đứng trước: I love [[soup]]. This is [[water]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − three chairs and a box၊ bread, cheese and an onion. ဒီထဲက ဘယ်ဟာတွေကို ရေတွက်လို့ ရပြီး ဘယ်ဟာတွေကို မရဘူးလဲ။ a onion မဟုတ်ဘဲ ဘာလို့ an onion လဲ။",
+          "en": "Scene 4: three chairs and a box; bread, cheese and an onion. Which of these can you count, and which can't you? And why an onion, not a onion?",
+          "es": "Escena 4: three chairs and a box; bread, cheese and an onion. ¿Cuáles se pueden contar y cuáles no? ¿Y por qué an onion y no a onion?",
+          "hi": "दृश्य 4: three chairs and a box; bread, cheese and an onion. इनमें से किन्हें गिन सकते हैं और किन्हें नहीं? और an onion क्यों, a onion क्यों नहीं?",
+          "vi": "Cảnh 4: three chairs and a box; bread, cheese and an onion. Trong các từ này, từ nào đếm được, từ nào không? Và sao lại là an onion chứ không phải a onion?"
+        },
+        "a": {
+          "my": "countable − [[chairs]]၊ [[a box]]၊ [[an onion]]၊ [[a candle]]။ uncountable − [[food]]၊ [[bread]]၊ [[cheese]]။ သရသံ (a, e, i, o, u) နဲ့ စတဲ့ စကားလုံးရှေ့မှာ a က [[an]] ဖြစ်သွားတယ်၊ ပြောရတာ ပိုလွယ်လို့ − an onion, an egg.",
+          "en": "Countable: [[chairs]], [[a box]], [[an onion]], [[a candle]]. Uncountable: [[food]], [[bread]], [[cheese]]. Before a vowel sound (a, e, i, o, u) a becomes [[an]], because it is easier to say: an onion, an egg.",
+          "es": "Contables: [[chairs]], [[a box]], [[an onion]], [[a candle]]. Incontables: [[food]], [[bread]], [[cheese]]. Delante de un sonido de vocal (a, e, i, o, u), a se convierte en [[an]], porque es más fácil de decir: an onion, an egg.",
+          "hi": "Countable: [[chairs]], [[a box]], [[an onion]], [[a candle]]. Uncountable: [[food]], [[bread]], [[cheese]]. स्वर की ध्वनि (a, e, i, o, u) से पहले a बदलकर [[an]] हो जाता है, क्योंकि बोलना आसान होता है: an onion, an egg.",
+          "vi": "Đếm được: [[chairs]], [[a box]], [[an onion]], [[a candle]]. Không đếm được: [[food]], [[bread]], [[cheese]]. Trước một nguyên âm (a, e, i, o, u), a đổi thành [[an]] cho dễ đọc: an onion, an egg."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "countable နာမ် − တစ်ခုချင်း ရေတွက်လို့ရတဲ့ အရာတွေ။ one [[egg]], two [[eggs]], four [[chairs]]. အနည်းကိန်းနဲ့ အများကိန်း ရှိတယ်။ မြန်မာလို \"ကြက်ဥ နှစ်လုံး\" မှာ နာမ် မပြောင်းပေမဲ့ အင်္ဂလိပ်လိုတော့ -s ထည့်ရတယ် − two egg[[s]]။",
+          "uncountable နာမ် − တစ်ခုချင်း မရေတွက်တဲ့ အရာတွေ။ [[flour]], [[milk]], [[rice]], [[water]], [[bread]], [[cheese]], [[money]]. ပုံစံ တစ်မျိုးတည်းပဲ − အများကိန်း မရှိ၊ ရှေ့မှာ ဂဏန်းလည်း မထည့်ရ။ two flours, three rices လို့ မပြောရ။",
+          "[[a]] နဲ့ [[an]] က \"တစ်ခု\" လို့ အဓိပ္ပာယ်ရတာမို့ countable နာမ်နဲ့ပဲ တွဲတယ် − [[a]] carrot, [[a]] box, [[an]] egg, [[an]] onion (သရသံရှေ့မှာ [[an]])။ uncountable နာမ်နဲ့ ဘယ်တော့မှ မတွဲရ − We need [[flour]]. a flour လို့ မပြောရ။",
+          "countable နာမ် တစ်ခုတည်းဆိုရင် သူ့ချည်း မနေနိုင်ဘူး။ ရှေ့မှာ a, an, the, my, this … တစ်ခုခု လိုတယ် − We've got [[an egg]]. Where is [[my]] chair? We've got egg လို့ မပြောရ။",
+          "uncountable နာမ်နဲ့ အများကိန်းကတော့ သူ့ချည်း နေနိုင်တယ် − We've got [[bread]] and [[cheese]]. We need [[chairs]]. ယေဘုယျ ပြောတဲ့အခါလည်း ဒီလိုပဲ − I love [[soup]]. I love [[carrots]].",
+          "uncountable အရာကို ရေတွက်ချင်ရင် ထည့်စရာ (အိတ်၊ ပုလင်း၊ ခွက်)၊ အတုံးအလုံး ဒါမှမဟုတ် အလေးချိန်ကို ရေတွက်တယ် − [[a loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate, [[a glass of]] water. တစ်ခုထက်ပိုရင် -s ကို အဲဒီစကားလုံးမှာ တပ်တယ် − two [[bottles]] of water. မြန်မာလို \"ရေ နှစ်ပုလင်း\" လို့ ပြောသလိုပဲ။",
+          "uncountable နာမ်နဲ့ဆိုရင် ကြိယာက အနည်းကိန်း − The rice [[is]] ready. The water [[is]] cold. The rice are ready လို့ မပြောရ။",
+          "အင်္ဂလိပ်လို [[money]] က uncountable။ ရေတွက်တာက ဒင်္ဂါး၊ ငွေစက္ကူ၊ ပေါင်၊ ကျပ် စတာတွေကို − [[a coin]], [[two coins]], [[ten pounds]]. two moneys လို့ မပြောရ။",
+          "ဒါ ဘာလို့ အရေးကြီးသလဲ − တချို့စကားလုံးတွေက တစ်မျိုးနဲ့ပဲ တွဲလို့ရတယ်။ [[many]] eggs၊ [[a few]] carrots (countable)၊ [[much]] flour၊ [[a little]] milk (uncountable)။ [[some]] နဲ့ [[any]] ကတော့ နှစ်မျိုးလုံးနဲ့ ရတယ် − some eggs, some flour. နောက်အခန်းတွေမှာ တစ်ခုချင်း လေ့လာမယ်။"
+        ],
+        "en": [
+          "Countable nouns are things we can count one by one: one [[egg]], two [[eggs]], four [[chairs]]. They have a singular and a plural.",
+          "Uncountable nouns are things we do not count one by one: [[flour]], [[milk]], [[rice]], [[water]], [[bread]], [[cheese]], [[money]]. They have one form only: no plural, and no number in front. Not: two flours, three rices.",
+          "[[a]] and [[an]] mean one, so they go only with a countable noun: [[a]] carrot, [[a]] box, [[an]] egg, [[an]] onion ([[an]] before a vowel sound). Never with an uncountable noun: We need [[flour]]. Not: a flour.",
+          "One countable thing cannot stand alone. It needs a, an, the, my, this …: We've got [[an egg]]. Where is [[my]] chair? Not: We've got egg.",
+          "An uncountable noun can stand alone, and so can a plural: We've got [[bread]] and [[cheese]]. We need [[chairs]]. This is how we talk about things in general: I love [[soup]]. I love [[carrots]].",
+          "To count something uncountable, count its container, its piece or its weight: [[a loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate, [[a glass of]] water. For more than one, the -s goes on that word: two [[bottles]] of water.",
+          "An uncountable noun takes a singular verb: The rice [[is]] ready. The water [[is]] cold. Not: The rice are ready.",
+          "[[Money]] is uncountable in English. We count coins, notes and pounds, not money: [[a coin]], [[two coins]], [[ten pounds]]. Not: two moneys.",
+          "Why this matters: some words go with one kind only. [[many]] eggs and [[a few]] carrots (countable), but [[much]] flour and [[a little]] milk (uncountable). [[some]] and [[any]] go with both: some eggs, some flour. The chapters after this one take them one by one."
+        ],
+        "es": [
+          "Los sustantivos contables son cosas que se cuentan de una en una: one [[egg]], two [[eggs]], four [[chairs]]. Tienen singular y plural.",
+          "Los incontables son cosas que no se cuentan de una en una: [[flour]], [[milk]], [[rice]], [[water]], [[bread]], [[cheese]], [[money]]. Tienen una sola forma: sin plural y sin número delante. No: two flours, three rices.",
+          "[[a]] y [[an]] quieren decir «uno», así que van solo con un sustantivo contable: [[a]] carrot, [[a]] box, [[an]] egg, [[an]] onion ([[an]] delante de un sonido de vocal). Nunca con un incontable: We need [[flour]]. No: a flour.",
+          "Un contable en singular no puede ir solo. Necesita a, an, the, my, this …: We've got [[an egg]]. Where is [[my]] chair? No: We've got egg.",
+          "Un incontable sí puede ir solo, y un plural también: We've got [[bread]] and [[cheese]]. We need [[chairs]]. Así se habla de las cosas en general, sin the: I love [[soup]] («me encanta la sopa»). I love [[carrots]] («me encantan las zanahorias»).",
+          "Para contar algo incontable, se cuenta el envase, la pieza o el peso: [[a loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate, [[a glass of]] water. Con más de uno, la -s va en esa palabra: two [[bottles]] of water. En español decimos «un pan» y «dos panes»; en inglés, a loaf of bread y two loaves of bread.",
+          "Un incontable lleva el verbo en singular: The rice [[is]] ready. The water [[is]] cold. No: The rice are ready.",
+          "[[Money]] es incontable en inglés, igual que «dinero». Se cuentan las monedas, los billetes y las libras: [[a coin]], [[two coins]], [[ten pounds]]. No: two moneys.",
+          "Por qué importa: algunas palabras van con un solo tipo. [[many]] eggs y [[a few]] carrots (contables), pero [[much]] flour y [[a little]] milk (incontables). [[some]] y [[any]] van con los dos: some eggs, some flour. Los capítulos que siguen las ven una por una."
+        ],
+        "hi": [
+          "Countable संज्ञाएँ वे चीज़ें हैं जिन्हें एक-एक करके गिन सकते हैं: one [[egg]], two [[eggs]], four [[chairs]]. इनका एकवचन और बहुवचन होता है।",
+          "Uncountable संज्ञाएँ वे चीज़ें हैं जिन्हें एक-एक करके नहीं गिनते: [[flour]], [[milk]], [[rice]], [[water]], [[bread]], [[cheese]], [[money]]. इनका एक ही रूप होता है: न बहुवचन, न आगे कोई संख्या। यह नहीं: two flours, three rices.",
+          "[[a]] और [[an]] का मतलब \"एक\" है, इसलिए ये सिर्फ़ countable संज्ञा के साथ आते हैं: [[a]] carrot, [[a]] box, [[an]] egg, [[an]] onion (स्वर की ध्वनि से पहले [[an]])। uncountable के साथ कभी नहीं: We need [[flour]]. यह नहीं: a flour.",
+          "एकवचन की countable संज्ञा अकेली नहीं आ सकती। उसे a, an, the, my, this … में से कुछ चाहिए: We've got [[an egg]]. Where is [[my]] chair? यह नहीं: We've got egg.",
+          "Uncountable संज्ञा अकेली आ सकती है, और बहुवचन भी: We've got [[bread]] and [[cheese]]. We need [[chairs]]. आम बात कहने के लिए भी ऐसे ही: I love [[soup]]. I love [[carrots]].",
+          "Uncountable चीज़ को गिनना हो तो उसका बर्तन, टुकड़ा या वज़न गिनते हैं: [[a loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate, [[a glass of]] water. एक से ज़्यादा हों तो -s उसी शब्द पर लगता है: two [[bottles]] of water. हिंदी का \"दो गिलास पानी\" भी ऐसा ही है; पर \"दो रोटी\" की तरह two breads नहीं कहते।",
+          "Uncountable संज्ञा के साथ क्रिया एकवचन में रहती है: The rice [[is]] ready. The water [[is]] cold. यह नहीं: The rice are ready.",
+          "अंग्रेज़ी में [[money]] uncountable है। गिने जाते हैं सिक्के, नोट और पाउंड: [[a coin]], [[two coins]], [[ten pounds]]. यह नहीं: two moneys.",
+          "यह ज़रूरी क्यों है: कुछ शब्द एक ही तरह की संज्ञा के साथ आते हैं। [[many]] eggs और [[a few]] carrots (countable), पर [[much]] flour और [[a little]] milk (uncountable)। [[some]] और [[any]] दोनों के साथ आते हैं: some eggs, some flour. आगे के अध्याय इन्हें एक-एक करके सिखाते हैं।"
+        ],
+        "vi": [
+          "Danh từ đếm được là những thứ đếm từng cái được: one [[egg]], two [[eggs]], four [[chairs]]. Chúng có số ít và số nhiều. Tiếng Việt nói \"hai quả trứng\" và danh từ không đổi; tiếng Anh phải thêm -s: two egg[[s]].",
+          "Danh từ không đếm được là những thứ không đếm từng cái: [[flour]], [[milk]], [[rice]], [[water]], [[bread]], [[cheese]], [[money]]. Chúng chỉ có một dạng: không có số nhiều, không có con số đứng trước. Không nói: two flours, three rices.",
+          "[[a]] và [[an]] nghĩa là \"một\", nên chỉ đi với danh từ đếm được: [[a]] carrot, [[a]] box, [[an]] egg, [[an]] onion ([[an]] trước nguyên âm). Không bao giờ đi với danh từ không đếm được: We need [[flour]]. Không nói: a flour.",
+          "Danh từ đếm được số ít không đứng một mình được. Nó cần a, an, the, my, this …: We've got [[an egg]]. Where is [[my]] chair? Không nói: We've got egg.",
+          "Danh từ không đếm được thì đứng một mình được, số nhiều cũng vậy: We've got [[bread]] and [[cheese]]. We need [[chairs]]. Khi nói chung chung cũng dùng như thế: I love [[soup]]. I love [[carrots]].",
+          "Muốn đếm thứ không đếm được, mình đếm đồ đựng, miếng hoặc cân nặng của nó: [[a loaf of]] bread, [[a bag of]] rice, [[a bar of]] chocolate, [[a glass of]] water. Từ hai trở lên, -s nằm ở chính từ đó: two [[bottles]] of water. Giống \"hai chai nước\" trong tiếng Việt.",
+          "Danh từ không đếm được đi với động từ số ít: The rice [[is]] ready. The water [[is]] cold. Không nói: The rice are ready.",
+          "Trong tiếng Anh, [[money]] không đếm được. Mình đếm đồng xu, tờ tiền, bảng Anh: [[a coin]], [[two coins]], [[ten pounds]]. Không nói: two moneys.",
+          "Vì sao điều này quan trọng: có những từ chỉ đi với một loại. [[many]] eggs và [[a few]] carrots (đếm được), nhưng [[much]] flour và [[a little]] milk (không đếm được). [[some]] và [[any]] đi với cả hai: some eggs, some flour. Các chương sau sẽ học từng từ một."
+        ]
+      },
+      "tables": [
+        {
+          "title": "countable",
+          "rows": [
+            ["one", "[[a]] carrot · [[a]] chair · [[an]] egg · [[an]] onion"],
+            [
+              "two or more",
+              "two carrot[[s]] · three egg[[s]] · four chair[[s]]"
+            ],
+            ["in general", "I love carrot[[s]]."]
+          ]
+        },
+        {
+          "title": "uncountable",
+          "rows": [
+            [
+              "one form only",
+              "flour · milk · rice · water · bread · cheese · money"
+            ],
+            ["alone", "We need [[flour]]. I love [[soup]]."],
+            ["singular verb", "The rice [[is]] ready."]
+          ]
+        },
+        {
+          "title": "a … of",
+          "rows": [
+            ["bread", "[[a loaf of]] bread · [[a slice of]] bread"],
+            ["rice, flour", "[[a bag of]] rice · [[a kilo of]] flour"],
+            ["chocolate, soap", "[[a bar of]] chocolate · [[a bar of]] soap"],
+            ["water, milk", "[[a glass of]] water · [[a bottle of]] milk"],
+            ["tea, coffee", "[[a cup of]] tea · [[a cup of]] coffee"],
+            ["two or more", "[[two bottles of]] water · [[three bags of]] rice"]
+          ]
+        },
+        {
+          "title": "the plural",
+          "rows": [
+            [
+              "+ s",
+              "egg → egg[[s]] · chair → chair[[s]] · carrot → carrot[[s]]"
+            ],
+            [
+              "+ es",
+              "tomato → tomato[[es]] · box → box[[es]] · glass → glass[[es]]"
+            ],
+            ["f → ves", "loaf → loa[[ves]] · knife → kni[[ves]]"]
+          ]
+        }
+      ]
+    },
+    "sounds": {
+      "intro": {
+        "my": "အများကိန်း [[-s]] ကို အသံ သုံးမျိုး ထွက်တယ်။ နှိပ်ပြီး နားထောင်ပါ။ စကားလုံးရဲ့ အဆုံးသံကို မဖြုတ်ပါနဲ့။",
+        "en": "The plural [[-s]] has three sounds. Tap to listen, and do not drop the ending.",
+        "es": "La [[-s]] del plural tiene tres sonidos. Toca para escuchar y no te comas el final.",
+        "hi": "बहुवचन के [[-s]] की तीन ध्वनियाँ होती हैं। सुनने के लिए टैप करें, और अंत की ध्वनि न छोड़ें।",
+        "vi": "Đuôi [[-s]] số nhiều có ba cách đọc. Chạm để nghe, và đừng bỏ âm cuối."
+      },
+      "items": [
+        {
+          "word": "cups",
+          "ipa": "/s/"
+        },
+        {
+          "word": "carrots",
+          "ipa": "/s/"
+        },
+        {
+          "word": "eggs",
+          "ipa": "/z/"
+        },
+        {
+          "word": "chairs",
+          "ipa": "/z/"
+        },
+        {
+          "word": "boxes",
+          "ipa": "/ɪz/"
+        },
+        {
+          "word": "glasses",
+          "ipa": "/ɪz/"
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "We've got egg.",
+        "right": "We've got [[an]] egg.",
+        "note": {
+          "my": "countable နာမ် တစ်ခုတည်းဆိုရင် a ဒါမှမဟုတ် an လိုတယ်။",
+          "en": "One countable thing needs a or an.",
+          "es": "Un contable en singular necesita a o an.",
+          "hi": "एकवचन की countable संज्ञा को a या an चाहिए।",
+          "vi": "Danh từ đếm được số ít cần a hoặc an."
+        }
+      },
+      {
+        "wrong": "I need a flour.",
+        "right": "I need [[flour]].",
+        "note": {
+          "my": "flour က uncountable − a မထည့်ရ။",
+          "en": "Flour is uncountable: no a.",
+          "es": "Flour es incontable: sin a.",
+          "hi": "flour uncountable है: a नहीं लगता।",
+          "vi": "Flour không đếm được: không có a."
+        }
+      },
+      {
+        "wrong": "Can you buy two breads?",
+        "right": "Can you buy [[two loaves of bread]]?",
+        "note": {
+          "my": "bread မှာ အများကိန်း မရှိ − loaf (အလုံး) ကို ရေတွက်ပါ။",
+          "en": "Bread has no plural: count the loaves.",
+          "es": "Bread no tiene plural. «Dos panes» = two loaves of bread.",
+          "hi": "bread का बहुवचन नहीं होता। \"दो ब्रेड\" = two loaves of bread.",
+          "vi": "Bread không có số nhiều: \"hai ổ bánh mì\" = two loaves of bread."
+        }
+      },
+      {
+        "wrong": "We need four chair.",
+        "right": "We need four [[chairs]].",
+        "note": {
+          "my": "တစ်ခုထက်ပိုရင် နာမ်မှာ -s ထည့်ရတယ် − chairs။ မြန်မာလို နာမ် မပြောင်းပေမဲ့ အင်္ဂလိပ်လို ပြောင်းတယ်။",
+          "en": "After a number above one, the plural: chairs.",
+          "es": "Con un número mayor que uno, plural: chairs.",
+          "hi": "एक से बड़ी संख्या के बाद बहुवचन: chairs.",
+          "vi": "Sau con số lớn hơn một phải dùng số nhiều: chairs. Tiếng Việt không đổi danh từ, tiếng Anh thì có."
+        }
+      },
+      {
+        "wrong": "I like tomato.",
+        "right": "I like [[tomatoes]].",
+        "note": {
+          "my": "ယေဘုယျ ပြောရင် အများကိန်း − tomatoes။ အနည်းကိန်းကို သူ့ချည်း မသုံးရ။",
+          "en": "In general: the plural, not the singular alone.",
+          "es": "En general, plural y sin the: «me gustan los tomates» = I like tomatoes.",
+          "hi": "आम बात के लिए बहुवचन: tomatoes. एकवचन अकेला नहीं आता।",
+          "vi": "Nói chung chung thì dùng số nhiều: tomatoes. Số ít không đứng một mình."
+        }
+      },
+      {
+        "wrong": "There is a onion in the soup.",
+        "right": "There is [[an]] onion in the soup.",
+        "note": {
+          "my": "သရသံရှေ့မှာ an − an onion, an egg။",
+          "en": "Before a vowel sound, an: an onion, an egg.",
+          "es": "Delante de un sonido de vocal, an: an onion, an egg.",
+          "hi": "स्वर की ध्वनि से पहले an: an onion, an egg.",
+          "vi": "Trước nguyên âm dùng an: an onion, an egg."
+        }
+      },
+      {
+        "langs": ["hi"],
+        "wrong": "The rice are ready.",
+        "right": "The rice [[is]] ready.",
+        "note": {
+          "en": "Rice is uncountable, so the verb is singular: is.",
+          "hi": "हिंदी में \"चावल तैयार हैं\" कहते हैं, पर अंग्रेज़ी में rice uncountable है: rice is."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "countable လား၊ uncountable လား",
+          "en": "Countable or uncountable?",
+          "es": "¿Contable o incontable?",
+          "hi": "Countable या uncountable?",
+          "vi": "Đếm được hay không đếm được?"
+        },
+        "labels": ["countable", "uncountable"],
+        "items": [
+          {
+            "s": "egg",
+            "answer": 0
+          },
+          {
+            "s": "flour",
+            "answer": 1
+          },
+          {
+            "s": "tomato",
+            "answer": 0
+          },
+          {
+            "s": "rice",
+            "answer": 1
+          },
+          {
+            "s": "money",
+            "answer": 1
+          },
+          {
+            "s": "coin",
+            "answer": 0
+          },
+          {
+            "s": "water",
+            "answer": 1
+          },
+          {
+            "s": "bottle",
+            "answer": 0
+          },
+          {
+            "s": "carrot",
+            "answer": 0
+          },
+          {
+            "s": "bread",
+            "answer": 1
+          },
+          {
+            "s": "candle",
+            "answer": 0
+          },
+          {
+            "s": "cheese",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "We've got ___ in the fridge.",
+            "options": ["egg", "an egg"],
+            "answer": 1
+          },
+          {
+            "s": "We need ___ for the pancakes.",
+            "options": ["flour", "a flour"],
+            "answer": 0
+          },
+          {
+            "s": "There are three ___ on the table.",
+            "options": ["tomato", "tomatoes"],
+            "answer": 1
+          },
+          {
+            "s": "Can you buy ___ bread, please?",
+            "options": ["a", "a loaf of"],
+            "answer": 1
+          },
+          {
+            "s": "I like ___. I eat them every day.",
+            "options": ["carrot", "carrots"],
+            "answer": 1
+          },
+          {
+            "s": "Lucas is drinking ___ water.",
+            "options": ["a glass of", "a"],
+            "answer": 0
+          },
+          {
+            "s": "Is there ___ in the soup?",
+            "options": ["an onion", "a onion"],
+            "answer": 0
+          },
+          {
+            "s": "The rice ___ ready. Come and eat!",
+            "options": ["is", "are"],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "One egg, two ___. (egg)",
+            "answers": ["eggs"]
+          },
+          {
+            "s": "One tomato, three ___. (tomato)",
+            "answers": ["tomatoes"]
+          },
+          {
+            "s": "One box, two ___. (box)",
+            "answers": ["boxes"]
+          },
+          {
+            "s": "We've got ___ onion. (a / an)",
+            "answers": ["an"]
+          },
+          {
+            "s": "Lucas bought a bag ___ rice.",
+            "answers": ["of"]
+          },
+          {
+            "s": "One loaf of bread, two ___ of bread. (loaf)",
+            "answers": ["loaves"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "We've got egg.",
+            "answers": ["We've got an egg."]
+          },
+          {
+            "s": "I need a flour.",
+            "answers": ["I need flour.", "I need some flour."]
+          },
+          {
+            "s": "We need four chair.",
+            "answers": ["We need four chairs."]
+          },
+          {
+            "s": "I like tomato.",
+            "answers": ["I like tomatoes."]
+          },
+          {
+            "s": "Can you buy two breads?",
+            "answers": [
+              "Can you buy two loaves of bread?",
+              "Can you buy two loaves?"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "eggs",
+            "options": ["egg", "eggs"],
+            "answer": 1
+          },
+          {
+            "say": "chair",
+            "options": ["chair", "chairs"],
+            "answer": 0
+          },
+          {
+            "say": "tomatoes",
+            "options": ["tomato", "tomatoes"],
+            "answer": 1
+          },
+          {
+            "say": "carrot",
+            "options": ["carrot", "carrots"],
+            "answer": 0
+          },
+          {
+            "say": "boxes",
+            "options": ["box", "boxes"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "We need [[an egg]], [[flour]] and [[milk]].",
+      "[[A loaf of bread]], [[a bag of rice]] and [[three tomatoes]].",
+      "I love [[soup]]. I love [[carrots]].",
+      "We've got [[bread]], [[cheese]] and [[an onion]]."
+    ],
+    "quiz": [
+      {
+        "s": "We need ___ for the pancakes.",
+        "options": ["a flour", "flour", "flours"],
+        "answer": 1
+      },
+      {
+        "s": "Lucas has got ___.",
+        "options": ["an egg", "egg", "a egg"],
+        "answer": 0
+      },
+      {
+        "s": "Can you buy ___ bread?",
+        "options": ["two", "a", "a loaf of"],
+        "answer": 2
+      },
+      {
+        "s": "There are three ___ in the bag.",
+        "options": ["tomato", "tomatos", "tomatoes"],
+        "answer": 2
+      },
+      {
+        "s": "I'd like ___ water, please.",
+        "options": ["a glass of", "a glass", "glass of"],
+        "answer": 0
+      },
+      {
+        "s": "We need ___ for the guests.",
+        "options": ["foods", "a food", "food"],
+        "answer": 2
+      },
+      {
+        "s": "Which word is uncountable?",
+        "options": ["coin", "money", "bottle"],
+        "answer": 1
+      },
+      {
+        "s": "We've got three ___ and a box.",
+        "options": ["chair", "chairs", "chaires"],
+        "answer": 1
+      }
+    ]
+  },
+  "clips": [
+    "I want to make pancakes. We need an egg, flour and milk.",
+    "We've got an egg.",
+    "Good. And flour?",
+    "Milk?",
+    "Emma. We've got an egg.",
+    "Then we're sharing a boiled egg.",
+    "Did you get everything?",
+    "A loaf of bread, a bag of rice and three tomatoes.",
+    "And my bar of chocolate?",
+    "There was a bar of chocolate.",
+    "Was?",
+    "It was a long walk home.",
+    "Do you like soup?",
+    "I love soup.",
+    "Do you like carrots?",
+    "I love carrots.",
+    "Good. Dinner is ready.",
+    "This is water with a carrot in it.",
+    "Yes. We had water and a carrot.",
+    "My parents are coming for dinner. We need four chairs.",
+    "We've got three chairs and a box.",
+    "And we need food.",
+    "We've got bread, cheese and an onion.",
+    "Lucas, that's not dinner.",
+    "It is, with a candle.",
+    "cups",
+    "carrots",
+    "eggs",
+    "chairs",
+    "boxes",
+    "glasses",
+    "chair",
+    "tomatoes",
+    "carrot",
+    "We need an egg, flour and milk.",
+    "A loaf of bread, a bag of rice and three tomatoes.",
+    "I love soup. I love carrots.",
+    "We've got bread, cheese and an onion."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
