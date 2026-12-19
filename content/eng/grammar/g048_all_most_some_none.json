@@ -1,0 +1,1030 @@
+{
+  "code": "G48",
+  "video": "https://youtube.com/shorts/PAFajnOgV20",
+  "title": "All, Most, Some and None",
+  "subtitle": "all, most and some + noun for people and things in general (most people, some food), all of, most of, some of and none of + the, my, these (most of the photos), of + it, us, you, them (none of them), all the with or without of, and none of with a singular or a plural verb (none of them is / are)",
+  "seo_title": "All, Most, Some, None in English: most people or most of the people, all of them, none of us, none of is or are",
+  "tr": {
+    "es": {
+      "title": "All, most, some y none (todos, la mayoría, algunos, ninguno)"
+    },
+    "hi": {
+      "title": "All, most, some और none (सब, ज़्यादातर, कुछ, कोई नहीं)"
+    },
+    "vi": {
+      "title": "All, most, some và none (tất cả, đa số, một số, không ai)"
+    }
+  },
+  "level": "b1",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 48,
+  "review": "Written by Claude. Check the Burmese, Spanish, Hindi and Vietnamese (explanations and scene translations) and the answers. Points to look at: none of the four languages marks the difference between most people and most of the people with a word like of, so the translations of scenes 1 and 2 cannot show it; rule points 1 to 3 say it in each language. Burmese: အများစု for most, တချို့ for some, အားလုံး for all, တစ်ခုမှ / တစ်ပင်မှ / တစ်လုံးမှ မ…ဘူး for none of. Spanish: la mayoría de / la mayor parte de for most (rule point 2 says that English has neither de nor the article), ninguno + a positive verb in English against the Spanish double negative (rule point 8), parrillada, panecillos, molde, papá as the Latin American words. Hindi: ज़्यादातर for most, एक भी नहीं for none of. Vietnamese: đa số / phần lớn for most, không … nào hết for none of, con nít, hình, ba (Southern, as in the other chapters). Planned from Murphy Unit 88. The level is B1, like G44 to G47. Not taught again: some / any and no / none (G42), many, much, a lot of (G43), few and a few (G44), little and a little (G45), too much, too many, enough (G46), fewer and less (G47). Some and none come back only for what is new: some of and none of, and the verb after none of. On the verb after none of: Emma says None of my plants are alive and Lucas answers None of them is dead (scene 4, recorded lines, on purpose); rule point 10 says that both are correct with a plural, and that an uncountable noun takes the singular only. The exercises never mark is or are wrong after none of + plural: where the verb is asked for, the other choice is a double negative (don't have, doesn't know). Things added on purpose: most without the (the most children), most of the + singular noun (most of the week), the noun left out (Most are good), and not all against none. Left out, for their own chapters: each and every, both, either and neither, all against everybody and everything, all in mid position (they all came). Also left out: half (of), any of, many of, much of, a few of, most of + a name (most of Europe). British words in the scenes: holiday, jug (American: vacation, pitcher). The Hear exercise asks for the plural ending after most of the / all of the (most of the cake / most of the cakes), since Burmese speakers tend to drop it.",
+  "intro": "Emma says that most people like barbecues; Lucas burns most food, so he gets the drinks, and most drinks are hard to burn. Most of the holiday photos show his thumb. Some of the lasagne is still in the dish, and he ate none of the bread rolls: Emma's father tested all of them. And after a week alone with Emma's plants, none of them is dead; some of them are resting. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "eng/grammar/g048_all_most_some_none/",
+  "aud_ext": "mp3?v=2612191049",
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI"
+  },
+  "keywords": [
+    "all",
+    "most",
+    "some",
+    "none",
+    "all of",
+    "most of",
+    "some of",
+    "none of",
+    "most people or most of the people",
+    "most of people",
+    "all the or all of the",
+    "all of them",
+    "none of us",
+    "none of them is or are",
+    "none of is or are",
+    "most or the most",
+    "some of it",
+    "quantifiers",
+    "quantifiers with of",
+    "countable and uncountable nouns"
+  ],
+  "related": [
+    "eng/grammar/g042_some_any",
+    "eng/grammar/g043_many_much_a_lot_of"
+  ],
+  "chapter": {
+    "langs": ["my", "en", "es", "hi", "vi"],
+    "subtitle": {
+      "my": "လူတွေ၊ အရာတွေကို ယေဘုယျပြောတဲ့ all, most, some + နာမ် (most people, some food)၊ all of, most of, some of, none of + the, my, these (most of the photos)၊ of + it, us, you, them (none of them)၊ of ပါပါ မပါပါ ရတဲ့ all the၊ none of နောက်က အနည်းကိန်း ဒါမှမဟုတ် အများကိန်း ကြိယာ (none of them is / are)",
+      "en": "all, most and some + noun for people and things in general (most people, some food), all of, most of, some of and none of + the, my, these (most of the photos), of + it, us, you, them (none of them), all the with or without of, and none of with a singular or a plural verb (none of them is / are)",
+      "es": "all, most y some + sustantivo para personas y cosas en general (most people, some food), all of, most of, some of y none of + the, my, these (most of the photos), of + it, us, you, them (none of them), all the con of o sin of, y none of con el verbo en singular o en plural (none of them is / are)",
+      "hi": "लोगों और चीज़ों की आम बात के लिए all, most और some + संज्ञा (most people, some food), all of, most of, some of और none of + the, my, these (most of the photos), of + it, us, you, them (none of them), of के साथ या उसके बिना all the, और none of के बाद एकवचन या बहुवचन क्रिया (none of them is / are)",
+      "vi": "all, most và some + danh từ khi nói về người và vật nói chung (most people, some food), all of, most of, some of và none of + the, my, these (most of the photos), of + it, us, you, them (none of them), all the có of hoặc không có of, và none of với động từ số ít hoặc số nhiều (none of them is / are)"
+    },
+    "scenes": [
+      {
+        "title": "The Barbecue",
+        "image_note": "Back garden on a sunny afternoon. Lucas at a small barbecue in an apron, holding tongs with a completely black sausage; a thin line of smoke rises behind him. Emma at the garden table with a notepad and a pen, writing a list, looking at the sausage and not at him.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Most]] people like barbecues.",
+            "tr": {
+              "my": "လူအများစုက ဘာဘီကျူး ကြိုက်ကြတယ်။",
+              "es": "A la mayoría de la gente le gustan las parrilladas.",
+              "hi": "ज़्यादातर लोगों को बारबेक्यू पसंद होता है।",
+              "vi": "Đa số người ta thích tiệc nướng."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Some]] people like eating. I like cooking.",
+            "tr": {
+              "my": "တချို့လူတွေက စားရတာ ကြိုက်တယ်။ ကျွန်တော်ကတော့ ချက်ရတာ ကြိုက်တယ်။",
+              "es": "A algunas personas les gusta comer. A mí me gusta cocinar.",
+              "hi": "कुछ लोगों को खाना पसंद है। मुझे पकाना पसंद है।",
+              "vi": "Có người thích ăn. Anh thì thích nấu."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You burn [[most]] food, Lucas.",
+            "tr": {
+              "my": "ရှင်က အစားအစာ အများစုကို တူးအောင် ချက်တာပဲ လူးကပ်စ်။",
+              "es": "Quemas la mayor parte de la comida, Lucas.",
+              "hi": "तुम ज़्यादातर खाना जला देते हो, लुकास।",
+              "vi": "Phần lớn đồ ăn anh nấu đều bị cháy, Lucas."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Some]] food tastes better that way.",
+            "tr": {
+              "my": "တချို့အစားအစာက အဲလိုမှ ပိုအရသာရှိတာ။",
+              "es": "Hay comida que sabe mejor así.",
+              "hi": "कुछ खाना ऐसे ही ज़्यादा स्वादिष्ट लगता है।",
+              "vi": "Có món cháy vậy mới ngon hơn."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[All]] children hate burnt sausages.",
+            "tr": {
+              "my": "ကလေးအားလုံးက တူးနေတဲ့ ဝက်အူချောင်းကို မုန်းကြတယ်။",
+              "es": "Todos los niños odian las salchichas quemadas.",
+              "hi": "सभी बच्चों को जले हुए सॉसेज से नफ़रत होती है।",
+              "vi": "Tất cả con nít đều ghét xúc xích cháy."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Most]] children eat them anyway.",
+            "tr": {
+              "my": "ကလေးအများစုကတော့ စားကြတာပါပဲ။",
+              "es": "La mayoría de los niños se las comen de todos modos.",
+              "hi": "ज़्यादातर बच्चे फिर भी खा लेते हैं।",
+              "vi": "Đa số con nít vẫn ăn thôi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then you're making the drinks on Saturday.",
+            "tr": {
+              "my": "ဒါဆို စနေနေ့ကျရင် ရှင်က ဖျော်ရည်ပဲ လုပ်။",
+              "es": "Entonces el sábado tú preparas las bebidas.",
+              "hi": "तो शनिवार को तुम ड्रिंक्स बनाओगे।",
+              "vi": "Vậy thứ Bảy anh lo phần đồ uống đi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Fine. [[Most]] drinks are hard to burn.",
+            "tr": {
+              "my": "ကောင်းပြီ။ ဖျော်ရည်အများစုက တူးဖို့ ခက်ပါတယ်။",
+              "es": "Está bien. La mayoría de las bebidas son difíciles de quemar.",
+              "hi": "ठीक है। ज़्यादातर ड्रिंक्स को जलाना मुश्किल होता है।",
+              "vi": "Được. Đa số đồ uống khó mà nấu cháy lắm."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Photos",
+        "image_note": "Living room sofa in the evening. Emma with a laptop on her knees, scrolling through a grid of holiday photos; a large pink blur (a thumb) covers a corner of most of them. Lucas beside her with a cup of tea, leaning in, proud of his work.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I've looked at [[all the]] photos from our holiday.",
+            "tr": {
+              "my": "ကျွန်မတို့ အားလပ်ရက်ခရီးက ဓာတ်ပုံတွေအားလုံး ကြည့်ပြီးပြီ။",
+              "es": "Ya vi todas las fotos de nuestras vacaciones.",
+              "hi": "मैंने हमारी छुट्टियों की सारी तस्वीरें देख ली हैं।",
+              "vi": "Em coi hết hình chuyến đi chơi của mình rồi."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[All of the]] photos? There are three hundred.",
+            "tr": {
+              "my": "ဓာတ်ပုံတွေ အားလုံးလား။ သုံးရာတောင် ရှိတာ။",
+              "es": "¿Todas las fotos? Son trescientas.",
+              "hi": "सारी तस्वीरें? तीन सौ हैं।",
+              "vi": "Hết luôn hả? Có tới ba trăm tấm mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Most of the]] photos show your thumb.",
+            "tr": {
+              "my": "ဓာတ်ပုံအများစုမှာ ရှင့်လက်မပဲ ပါတယ်။",
+              "es": "En la mayoría de las fotos sale tu pulgar.",
+              "hi": "ज़्यादातर तस्वीरों में तुम्हारा अँगूठा दिख रहा है।",
+              "vi": "Phần lớn hình là dính ngón tay cái của anh."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Some of my]] best work is in there.",
+            "tr": {
+              "my": "အဲဒီထဲမှာ ကျွန်တော့်လက်ရာ အကောင်းဆုံးတချို့ ပါတယ်။",
+              "es": "Ahí está parte de mi mejor trabajo.",
+              "hi": "मेरा कुछ सबसे अच्छा काम उन्हीं में है।",
+              "vi": "Trong đó có mấy tác phẩm đẹp nhất của anh đó."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Some of these]] pictures are just the sky.",
+            "tr": {
+              "my": "ဒီပုံတွေထဲက တချို့က ကောင်းကင်ချည်းပဲ။",
+              "es": "Algunas de estas fotos son puro cielo.",
+              "hi": "इनमें से कुछ तस्वीरों में सिर्फ़ आसमान है।",
+              "vi": "Mấy tấm này có vài tấm toàn là trời không."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "We spent [[most of the]] week outside.",
+            "tr": {
+              "my": "ကျွန်တော်တို့ တစ်ပတ်လုံးနီးပါး အပြင်မှာပဲ နေခဲ့တာလေ။",
+              "es": "Pasamos la mayor parte de la semana afuera.",
+              "hi": "हमने हफ़्ते का ज़्यादातर समय बाहर बिताया था।",
+              "vi": "Gần như cả tuần mình ở ngoài trời mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And you deleted [[most of my]] photos.",
+            "tr": {
+              "my": "ပြီးတော့ ရှင်က ကျွန်မဓာတ်ပုံ အများစုကို ဖျက်ပစ်လိုက်တယ်။",
+              "es": "Y borraste la mayoría de mis fotos.",
+              "hi": "और तुमने मेरी ज़्यादातर तस्वीरें डिलीट कर दीं।",
+              "vi": "Mà anh xóa phần lớn hình của em."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Only [[some of your]] photos. I was asleep in those.",
+            "tr": {
+              "my": "ရှင့်ဓာတ်ပုံ တချို့ပဲပါ။ အဲဒီပုံတွေထဲမှာ ကျွန်တော် အိပ်နေတာ။",
+              "es": "Solo algunas de tus fotos. En esas yo salía dormido.",
+              "hi": "तुम्हारी बस कुछ तस्वीरें। उनमें मैं सो रहा था।",
+              "vi": "Có vài tấm của em thôi. Mấy tấm đó anh đang ngủ."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Lasagne",
+        "image_note": "Kitchen, early evening. A large oven dish on the counter with one small corner of lasagne left in it and a fork resting inside. Lucas wiping his mouth with a napkin. Emma holding up an empty bread basket. Through the doorway behind them, the table is laid for dinner.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Dinner is in an hour. Where's the lasagne?",
+            "tr": {
+              "my": "နောက်တစ်နာရီဆို ညစာစားမှာ။ လာဆာညာ ဘယ်မှာလဲ။",
+              "es": "La cena es en una hora. ¿Dónde está la lasaña?",
+              "hi": "एक घंटे में डिनर है। लज़ान्या कहाँ है?",
+              "vi": "Một tiếng nữa là ăn tối rồi. Món lasagna đâu?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Some of it]] is in the dish.",
+            "tr": {
+              "my": "တချို့က ပန်းကန်ထဲမှာ ရှိသေးတယ်။",
+              "es": "Una parte está en el molde.",
+              "hi": "उसका कुछ हिस्सा बर्तन में है।",
+              "vi": "Còn một ít trong khay."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "You've eaten [[most of it]]!",
+            "tr": {
+              "my": "ရှင် အများစုကို စားပစ်လိုက်တာပဲ။",
+              "es": "¡Te comiste la mayor parte!",
+              "hi": "तुमने उसका ज़्यादातर हिस्सा खा लिया!",
+              "vi": "Anh ăn gần hết rồi!"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I was testing it for [[all of us]].",
+            "tr": {
+              "my": "ကျွန်တော်တို့အားလုံးအတွက် မြည်းကြည့်ပေးနေတာပါ။",
+              "es": "La estaba probando por todos nosotros.",
+              "hi": "मैं हम सबके लिए चखकर देख रहा था।",
+              "vi": "Anh ăn thử giùm cho tất cả tụi mình mà."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "And the bread rolls? There were twelve.",
+            "tr": {
+              "my": "ပေါင်မုန့်လုံးတွေကော။ ဆယ့်နှစ်လုံး ရှိတာ။",
+              "es": "¿Y los panecillos? Había doce.",
+              "hi": "और ब्रेड रोल? बारह थे।",
+              "vi": "Còn bánh mì tròn? Hồi nãy có mười hai cái."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I ate [[none of them]].",
+            "tr": {
+              "my": "ကျွန်တော် တစ်လုံးမှ မစားဘူး။",
+              "es": "No me comí ninguno.",
+              "hi": "मैंने उनमें से एक भी नहीं खाया।",
+              "vi": "Anh không ăn cái nào hết."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Then where are they?",
+            "tr": {
+              "my": "ဒါဆို ဘယ်ရောက်သွားလဲ။",
+              "es": "¿Entonces dónde están?",
+              "hi": "तो वे कहाँ हैं?",
+              "vi": "Vậy chúng đâu rồi?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Ask your father. He arrived early and tested [[all of them]].",
+            "tr": {
+              "my": "ရှင့်အဖေကို မေးကြည့်။ သူ စောရောက်ပြီး အားလုံးကို မြည်းကြည့်သွားတာ။",
+              "es": "Pregúntale a tu papá. Llegó temprano y los probó todos.",
+              "hi": "अपने पापा से पूछो। वे जल्दी आ गए और सारे के सारे चखकर देख लिए।",
+              "vi": "Hỏi ba em đi. Ba tới sớm rồi ăn thử hết mấy cái đó."
+            }
+          }
+        ]
+      },
+      {
+        "title": "The Plants",
+        "image_note": "Living room by the window. A row of house plants on the sill, all of them brown and drooping; one stands in a saucer full of water. Emma in her coat, suitcase still at her feet, holding a handwritten note. Lucas next to an empty water jug, hands in his pockets, studying one plant with a hopeful face.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "I was away for one week. [[None of]] my plants [[are]] alive.",
+            "tr": {
+              "my": "ကျွန်မ တစ်ပတ်ပဲ ခရီးထွက်တာ။ ကျွန်မအပင်တွေ တစ်ပင်မှ မရှင်တော့ဘူး။",
+              "es": "Estuve fuera una semana. Ninguna de mis plantas está viva.",
+              "hi": "मैं बस एक हफ़्ते बाहर थी। मेरा एक भी पौधा ज़िंदा नहीं है।",
+              "vi": "Em đi có một tuần. Không cây nào của em còn sống hết."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[None of them]] [[is]] dead. [[Some of them]] are resting.",
+            "tr": {
+              "my": "တစ်ပင်မှ မသေပါဘူး။ တချို့က အနားယူနေတာ။",
+              "es": "Ninguna está muerta. Algunas están descansando.",
+              "hi": "उनमें से कोई मरा नहीं है। कुछ आराम कर रहे हैं।",
+              "vi": "Không cây nào chết hết. Có mấy cây đang nghỉ thôi."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Did you give them any water?",
+            "tr": {
+              "my": "ရေကော လောင်းပေးသေးလား။",
+              "es": "¿Les echaste agua?",
+              "hi": "तुमने इन्हें पानी दिया था?",
+              "vi": "Anh có tưới nước cho tụi nó không?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[All the]] water in the jug. On Monday.",
+            "tr": {
+              "my": "ရေကရားထဲက ရေအားလုံး လောင်းပေးတယ်။ တနင်္လာနေ့က။",
+              "es": "Toda el agua de la jarra. El lunes.",
+              "hi": "जग का सारा पानी। सोमवार को।",
+              "vi": "Hết nước trong bình luôn. Hôm thứ Hai."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[All of it]], in one day?",
+            "tr": {
+              "my": "အားလုံးကို တစ်ရက်တည်းနဲ့လား။",
+              "es": "¿Toda, en un solo día?",
+              "hi": "सारा का सारा, एक ही दिन में?",
+              "vi": "Hết trơn, trong một ngày?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Most of the]] plants enjoyed it.",
+            "tr": {
+              "my": "အပင်အများစုကတော့ သဘောကျကြပါတယ်။",
+              "es": "A la mayoría de las plantas les gustó.",
+              "hi": "ज़्यादातर पौधों को अच्छा लगा।",
+              "vi": "Đa số mấy cây đó khoái lắm."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[None of]] my advice [[was]] difficult, Lucas.",
+            "tr": {
+              "my": "ကျွန်မ မှာခဲ့တာတွေထဲမှာ ခက်တာ တစ်ခုမှ မပါဘူး လူးကပ်စ်။",
+              "es": "Ninguno de mis consejos era difícil, Lucas.",
+              "hi": "मेरी कोई भी सलाह मुश्किल नहीं थी, लुकास।",
+              "vi": "Em dặn có gì khó đâu, Lucas."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "I read [[some of it]]. [[Most of]] the first line.",
+            "tr": {
+              "my": "တချို့တော့ ဖတ်ပါတယ်။ ပထမစာကြောင်းရဲ့ အများစုကိုပေါ့။",
+              "es": "Leí una parte. La mayor parte de la primera línea.",
+              "hi": "मैंने कुछ पढ़ी थी। पहली लाइन का ज़्यादातर हिस्सा।",
+              "vi": "Anh có đọc một ít. Gần hết dòng đầu."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၁ − Most people like barbecues. Some people like eating. You burn most food. Some food tastes better that way. All children hate burnt sausages. Most drinks are hard to burn. အမ်မာက သီးသန့်လူတစ်စုကို ပြောနေတာလား၊ လူတွေကို ယေဘုယျ ပြောနေတာလား။ most, some, all နောက်မှာ the ဒါမှမဟုတ် of ပါသလား။ ဒီနာမ်တွေထဲက ဘယ်ဟာတွေက အများကိန်းလဲ၊ ဘယ်ဟာက uncountable လဲ။",
+          "en": "Scene 1: Most people like barbecues. Some people like eating. You burn most food. Some food tastes better that way. All children hate burnt sausages. Most drinks are hard to burn. Is Emma talking about particular people, or about people in general? Is there the or of after most, some and all? Which of these nouns are plural, and which one is uncountable?",
+          "es": "Escena 1: Most people like barbecues. Some people like eating. You burn most food. Some food tastes better that way. All children hate burnt sausages. Most drinks are hard to burn. ¿Emma habla de unas personas concretas o de la gente en general? ¿Hay the o of después de most, some y all? ¿Cuáles de estos sustantivos están en plural y cuál es incontable?",
+          "hi": "दृश्य 1: Most people like barbecues. Some people like eating. You burn most food. Some food tastes better that way. All children hate burnt sausages. Most drinks are hard to burn. एमा किन्हीं ख़ास लोगों की बात कर रही है या आम तौर पर लोगों की? most, some और all के बाद the या of है? इनमें से कौन-सी संज्ञाएँ बहुवचन हैं, और कौन-सी uncountable है?",
+          "vi": "Cảnh 1: Most people like barbecues. Some people like eating. You burn most food. Some food tastes better that way. All children hate burnt sausages. Most drinks are hard to burn. Emma đang nói về những người cụ thể, hay về người ta nói chung? Sau most, some và all có the hay of không? Trong các danh từ này, cái nào ở số nhiều, cái nào không đếm được?"
+        },
+        "a": {
+          "my": "အမ်မာက လူတွေကို ယေဘုယျ ပြောတာ၊ လူးကပ်စ်ကလည်း ဖျော်ရည်တွေကို ယေဘုယျ ပြောတာ။ ဒါကြောင့် the လည်း မပါဘူး၊ of လည်း မပါဘူး − [[most]] people, [[some]] people, [[all]] children, [[most]] drinks. people, children, sausages, drinks က အများကိန်း၊ food က uncountable − ပုံစံက အတူတူပဲ − [[most]] food, [[some]] food. all က ၁၀၀%၊ most က တစ်ဝက်ကျော်၊ some က တစ်စိတ်တစ်ပိုင်း။",
+          "en": "She means people in general, any people, and Lucas means drinks in general. So there is no the and no of: [[most]] people, [[some]] people, [[all]] children, [[most]] drinks. People, children, sausages and drinks are plural; food is uncountable, and it works the same way: [[most]] food, [[some]] food. All is 100%, most is more than half, some is a part.",
+          "es": "Habla de la gente en general, de cualquier persona, y Lucas habla de las bebidas en general. Por eso no hay the ni of: [[most]] people, [[some]] people, [[all]] children, [[most]] drinks. People, children, sausages y drinks están en plural; food es incontable y funciona igual: [[most]] food, [[some]] food. All es el 100%, most es más de la mitad, some es una parte.",
+          "hi": "वह आम तौर पर लोगों की बात कर रही है, किसी भी लोगों की, और लुकास आम तौर पर ड्रिंक्स की। इसलिए न the है, न of: [[most]] people, [[some]] people, [[all]] children, [[most]] drinks. people, children, sausages और drinks बहुवचन हैं; food uncountable है, और वह भी इसी तरह चलता है: [[most]] food, [[some]] food. all यानी 100%, most यानी आधे से ज़्यादा, some यानी एक हिस्सा।",
+          "vi": "Emma nói về người ta nói chung, bất kỳ ai, còn Lucas nói về đồ uống nói chung. Vì vậy không có the, cũng không có of: [[most]] people, [[some]] people, [[all]] children, [[most]] drinks. People, children, sausages và drinks ở số nhiều; food không đếm được, và cũng dùng y như vậy: [[most]] food, [[some]] food. All là 100%, most là hơn một nửa, some là một phần."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၂ − all the photos from our holiday. All of the photos? Most of the photos show your thumb. Some of my best work. Some of these pictures. Most of the week. Most of my photos. ဒါတွေက ဓာတ်ပုံတွေကို ယေဘုယျ ပြောတာလား၊ သီးသန့်ဓာတ်ပုံတွေလား။ of နောက်မှာ အကြိမ်တိုင်း ဘာစကားလုံး လိုက်သလဲ။ အမ်မာက all the photos၊ လူးကပ်စ်က all of the photos လို့ ပြောတယ် − ကွာသလား။",
+          "en": "Scene 2: all the photos from our holiday. All of the photos? Most of the photos show your thumb. Some of my best work. Some of these pictures. Most of the week. Most of my photos. Are these photos in general, or particular photos? What comes after of each time? Emma says all the photos and Lucas says all of the photos: is there a difference?",
+          "es": "Escena 2: all the photos from our holiday. All of the photos? Most of the photos show your thumb. Some of my best work. Some of these pictures. Most of the week. Most of my photos. ¿Son fotos en general o unas fotos concretas? ¿Qué va después de of cada vez? Emma dice all the photos y Lucas dice all of the photos: ¿hay alguna diferencia?",
+          "hi": "दृश्य 2: all the photos from our holiday. All of the photos? Most of the photos show your thumb. Some of my best work. Some of these pictures. Most of the week. Most of my photos. ये आम तौर पर तस्वीरें हैं या कुछ ख़ास तस्वीरें? हर बार of के बाद क्या आता है? एमा all the photos कहती है और लुकास all of the photos: क्या कोई फ़र्क़ है?",
+          "vi": "Cảnh 2: all the photos from our holiday. All of the photos? Most of the photos show your thumb. Some of my best work. Some of these pictures. Most of the week. Most of my photos. Đây là hình nói chung, hay những tấm hình cụ thể? Mỗi lần, sau of là từ gì? Emma nói all the photos còn Lucas nói all of the photos: có khác gì không?"
+        },
+        "a": {
+          "my": "ဒါတွေက သီးသန့်ဓာတ်ပုံတွေ − ခရီးတစ်ခုက ပုံသုံးရာ။ သီးသန့်အရာတွေအတွက် of + the, my, these သုံးတယ် − [[most of the]] photos, [[some of my]] best work, [[some of these]] pictures, [[most of my]] photos. all နောက်မှာ of ပါလည်းရ၊ မပါလည်းရ − [[all the]] photos နဲ့ [[all of the]] photos အဓိပ္ပာယ် အတူတူပဲ။ most နဲ့ some နောက်မှာတော့ of ပါရမယ်။ အနည်းကိန်းနာမ်နဲ့ဆိုရင် အရာတစ်ခုရဲ့ အစိတ်အပိုင်းကို ပြောတာ − [[most of the]] week.",
+          "en": "These are particular photos: the three hundred from one holiday. For particular things we say of + the, my, these: [[most of the]] photos, [[some of my]] best work, [[some of these]] pictures, [[most of my]] photos. After all, of can stay or go: [[all the]] photos and [[all of the]] photos mean the same. After most and some it must stay. With a singular noun the words mean a part of one thing: [[most of the]] week.",
+          "es": "Son fotos concretas: las trescientas de un viaje. Para cosas concretas decimos of + the, my, these: [[most of the]] photos, [[some of my]] best work, [[some of these]] pictures, [[most of my]] photos. Después de all, of puede estar o no: [[all the]] photos y [[all of the]] photos quieren decir lo mismo. Después de most y some tiene que estar. Con un sustantivo en singular hablan de una parte de una sola cosa: [[most of the]] week.",
+          "hi": "ये ख़ास तस्वीरें हैं: एक छुट्टी की तीन सौ तस्वीरें। ख़ास चीज़ों के लिए हम of + the, my, these कहते हैं: [[most of the]] photos, [[some of my]] best work, [[some of these]] pictures, [[most of my]] photos. all के बाद of रह भी सकता है और हट भी सकता है: [[all the]] photos और [[all of the]] photos का मतलब एक ही है। most और some के बाद of ज़रूरी है। एकवचन संज्ञा के साथ ये शब्द एक ही चीज़ के हिस्से की बात करते हैं: [[most of the]] week.",
+          "vi": "Đây là những tấm hình cụ thể: ba trăm tấm của một chuyến đi. Với những vật cụ thể, mình nói of + the, my, these: [[most of the]] photos, [[some of my]] best work, [[some of these]] pictures, [[most of my]] photos. Sau all, of có cũng được, không có cũng được: [[all the]] photos và [[all of the]] photos nghĩa như nhau. Sau most và some thì phải có of. Với danh từ số ít, mấy từ này nói về một phần của một vật: [[most of the]] week."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၃ − Some of it is in the dish. You've eaten most of it! I was testing it for all of us. I ate none of them. He tested all of them. it က ဘာလဲ။ them နဲ့ us က ဘယ်သူတွေ၊ ဘာတွေလဲ။ it, us, them ရှေ့မှာ အကြိမ်တိုင်း ဘယ်စကားလုံး ပါသလဲ။ လူးကပ်စ် ပေါင်မုန့်လုံး ဘယ်နှလုံး စားသလဲ။",
+          "en": "Scene 3: Some of it is in the dish. You've eaten most of it! I was testing it for all of us. I ate none of them. He tested all of them. What is it? Who or what are them and us? Which word stands before it, us and them every time? How many bread rolls did Lucas eat?",
+          "es": "Escena 3: Some of it is in the dish. You've eaten most of it! I was testing it for all of us. I ate none of them. He tested all of them. ¿Qué es it? ¿Quiénes o qué son them y us? ¿Qué palabra va siempre delante de it, us y them? ¿Cuántos panecillos se comió Lucas?",
+          "hi": "दृश्य 3: Some of it is in the dish. You've eaten most of it! I was testing it for all of us. I ate none of them. He tested all of them. it क्या है? them और us कौन या क्या हैं? it, us और them से पहले हर बार कौन-सा शब्द है? लुकास ने कितने ब्रेड रोल खाए?",
+          "vi": "Cảnh 3: Some of it is in the dish. You've eaten most of it! I was testing it for all of us. I ate none of them. He tested all of them. It là gì? Them và us là ai, là cái gì? Từ nào lần nào cũng đứng trước it, us và them? Lucas ăn mấy cái bánh mì tròn?"
+        },
+        "a": {
+          "my": "it က လာဆာညာ၊ them က ပေါင်မုန့်လုံး ဆယ့်နှစ်လုံး၊ us က ညစာစားမယ့်လူအားလုံး။ it, us, you, them ရှေ့မှာ of အမြဲပါတယ် − [[some of it]], [[most of it]], [[all of us]], [[none of them]], [[all of them]]. မှားတာက − all them. none of them = တစ်လုံးမှ မဟုတ်ဘူး − လူးကပ်စ်က ပေါင်မုန့်လုံး သုညလုံး စားတာ။ none နဲ့တွဲတဲ့ ကြိယာက အငြင်းမဟုတ်ဘူး − I ate [[none of them]].",
+          "en": "It is the lasagne, them are the twelve bread rolls, us is everybody at dinner. Before it, us, you and them there is always of: [[some of it]], [[most of it]], [[all of us]], [[none of them]], [[all of them]]. Not: all them. None of them means not one: Lucas ate zero bread rolls. The verb with none is positive: I ate [[none of them]].",
+          "es": "It es la lasaña, them son los doce panecillos, us son todos los que van a cenar. Delante de it, us, you y them siempre va of: [[some of it]], [[most of it]], [[all of us]], [[none of them]], [[all of them]]. No: all them. None of them quiere decir ni uno: Lucas se comió cero panecillos. Con none el verbo va en afirmativo: I ate [[none of them]].",
+          "hi": "it लज़ान्या है, them बारह ब्रेड रोल हैं, us यानी डिनर पर आने वाले सब लोग। it, us, you और them से पहले हमेशा of होता है: [[some of it]], [[most of it]], [[all of us]], [[none of them]], [[all of them]]. ग़लत: all them. none of them का मतलब है एक भी नहीं: लुकास ने शून्य ब्रेड रोल खाए। none के साथ क्रिया सकारात्मक रहती है: I ate [[none of them]].",
+          "vi": "It là món lasagna, them là mười hai cái bánh mì tròn, us là mọi người trong bữa tối. Trước it, us, you và them luôn có of: [[some of it]], [[most of it]], [[all of us]], [[none of them]], [[all of them]]. Không nói: all them. None of them nghĩa là không cái nào: Lucas ăn không cái bánh nào. Với none, động từ ở thể khẳng định: I ate [[none of them]]."
+        }
+      },
+      {
+        "q": {
+          "my": "ဇာတ်ကွက် ၄ − None of my plants are alive. None of them is dead. Some of them are resting. All the water in the jug. All of it. None of my advice was difficult. အမ်မာက none … are၊ လူးကပ်စ်က none … is လို့ ပြောတယ် − ဘယ်သူ မှန်သလဲ။ advice ကို ရေတွက်လို့ရသလား။ none of my advice နောက်မှာ ဘယ်ကြိယာ လိုက်သလဲ။",
+          "en": "Scene 4: None of my plants are alive. None of them is dead. Some of them are resting. All the water in the jug. All of it. None of my advice was difficult. Emma says none … are and Lucas says none … is: who is right? Can we count advice? Which verb comes after none of my advice?",
+          "es": "Escena 4: None of my plants are alive. None of them is dead. Some of them are resting. All the water in the jug. All of it. None of my advice was difficult. Emma dice none … are y Lucas dice none … is: ¿quién tiene razón? ¿Se puede contar advice? ¿Qué verbo va después de none of my advice?",
+          "hi": "दृश्य 4: None of my plants are alive. None of them is dead. Some of them are resting. All the water in the jug. All of it. None of my advice was difficult. एमा none … are कहती है और लुकास none … is: कौन सही है? क्या advice को गिन सकते हैं? none of my advice के बाद कौन-सी क्रिया है?",
+          "vi": "Cảnh 4: None of my plants are alive. None of them is dead. Some of them are resting. All the water in the jug. All of it. None of my advice was difficult. Emma nói none … are còn Lucas nói none … is: ai đúng? Advice có đếm được không? Sau none of my advice là động từ nào?"
+        },
+        "a": {
+          "my": "နှစ်ယောက်လုံး မှန်တယ်။ none of + အများကိန်းနာမ် (ဒါမှမဟုတ် them) နောက်က ကြိယာက လူအများစု ပြောသလို အများကိန်းလည်း ရတယ် (None of my plants [[are]] alive)၊ ပိုဂရုတစိုက်ပုံစံဖြစ်တဲ့ အနည်းကိန်းလည်း ရတယ် (None of them [[is]] dead)။ advice က uncountable ဖြစ်လို့ အဲဒီမှာတော့ ကြိယာက အနည်းကိန်းပဲ − None of my advice [[was]] difficult. water လည်း uncountable ပဲ − [[all the]] water, [[all of it]].",
+          "en": "Both are right. After none of + a plural noun or them, the verb can be plural, as most people say it (None of my plants [[are]] alive), or singular, which is more careful (None of them [[is]] dead). Advice is uncountable, so there the verb is singular only: None of my advice [[was]] difficult. Water is uncountable too: [[all the]] water, [[all of it]].",
+          "es": "Los dos tienen razón. Después de none of + un plural o them, el verbo puede ir en plural, como lo dice la mayoría de la gente (None of my plants [[are]] alive), o en singular, que es más cuidado (None of them [[is]] dead). Advice es incontable, así que ahí el verbo va solo en singular: None of my advice [[was]] difficult. Water también es incontable: [[all the]] water, [[all of it]].",
+          "hi": "दोनों सही हैं। none of + बहुवचन संज्ञा या them के बाद क्रिया बहुवचन हो सकती है, जैसा ज़्यादातर लोग बोलते हैं (None of my plants [[are]] alive), या एकवचन, जो ज़्यादा सधा हुआ रूप है (None of them [[is]] dead)। advice uncountable है, इसलिए वहाँ क्रिया सिर्फ़ एकवचन होती है: None of my advice [[was]] difficult. water भी uncountable है: [[all the]] water, [[all of it]].",
+          "vi": "Cả hai đều đúng. Sau none of + danh từ số nhiều hoặc them, động từ có thể ở số nhiều, như đa số người ta nói (None of my plants [[are]] alive), hoặc ở số ít, cách nói cẩn thận hơn (None of them [[is]] dead). Advice không đếm được, nên ở đó động từ chỉ ở số ít: None of my advice [[was]] difficult. Water cũng không đếm được: [[all the]] water, [[all of it]]."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "my": [
+          "[[all]], [[most]], [[some]] + နာမ် (the မပါ၊ of မပါ) က လူတွေ၊ အရာတွေကို ယေဘုယျ ပြောတာ − [[Most]] people like barbecues. [[Some]] food is hard to burn. [[All]] children need sleep. နာမ်က အများကိန်း ဒါမှမဟုတ် uncountable ဖြစ်ရတယ်။ all = အားလုံး၊ most = အများစု၊ some = တချို့။",
+          "ယေဘုယျ အဓိပ္ပာယ်မှာ of လည်း မထည့်နဲ့၊ the လည်း မထည့်နဲ့ − [[most]] people. မှားတာက − most of people, the most people. (the most က superlative ဖြစ်ပြီး တခြားအဓိပ္ပာယ် − Lucas ate the most cake = လူးကပ်စ်က ကိတ်မုန့် အများဆုံး စားတယ်။)",
+          "သီးသန့် လူတစ်စု၊ အရာတစ်စုကို ပြောချင်ရင် of + the, my, your, this, these, those သုံးတယ် − [[most of the]] photos, [[some of my]] friends, [[all of these]] chairs, [[none of those]] keys. နှိုင်းယှဉ်ကြည့်ပါ − Most children like sweets (ကလေးတွေ ယေဘုယျ). Most of the children at the party fell asleep (အဲဒီပါတီက ကလေးတွေ).",
+          "of နောက်မှာ အဲဒီစကားလုံးတွေထဲက တစ်ခု ပါရမယ်။ မှားတာက − some of friends, most of photos. [[some of my]] friends လို့ ပြောပါ၊ ဒါမှမဟုတ် [[some]] friends လို့ပဲ ပြောပါ။",
+          "အနည်းကိန်းနာမ်နဲ့ဆိုရင် most of the, some of the က အရာတစ်ခုရဲ့ အစိတ်အပိုင်းကို ပြောတာ − [[most of the]] week (တစ်ပတ်ရဲ့ အချိန်အများစု), [[some of the]] cake, [[all of the]] film.",
+          "all နောက်မှာတော့ the, my, these ရှေ့က of ကို ချန်ထားလို့ရတယ် − [[all the]] photos = [[all of the]] photos, [[all my]] friends = [[all of my]] friends. most, some, none နောက်မှာတော့ of ပါရမယ် − [[most of]] the photos. မှားတာက − most the photos.",
+          "it, us, you, them ရှေ့မှာ of အမြဲပါရတယ်၊ all နောက်မှာလည်း ပါရတယ် − [[all of it]], [[most of us]], [[some of you]], [[none of them]]. မှားတာက − all them, most us.",
+          "[[none of]] = တစ်ခုမှ / တစ်ယောက်မှ မ…ဘူး − [[None of]] my friends live near here. I ate [[none of]] them. none ကိုယ်တိုင်က အငြင်းအဓိပ္ပာယ် ပါပြီးသားမို့ ကြိယာကို အငြင်းမလုပ်ရဘူး။ မှားတာက − None of them didn't come. G42 မှာ none တစ်လုံးတည်း သုံးတာ သင်ခဲ့ပြီ (How many? None.)၊ နောက်မှာ နာမ် ဒါမှမဟုတ် နာမ်စား ပါရင် none of လို့ ပြောတယ်။",
+          "all, most, some နောက်က ကြိယာက နာမ်အတိုင်း လိုက်တယ် − Most of the biscuits [[are]] gone. Most of the milk [[is]] gone. Some of it [[is]] in the fridge. All of them [[are]] here.",
+          "none of + အများကိန်းနာမ် (ဒါမှမဟုတ် them, us, you) နောက်က ကြိယာက အနည်းကိန်းလည်း ရတယ်၊ အများကိန်းလည်း ရတယ် − None of the shops [[is]] open (ဂရုတစိုက်၊ စာအရေးအသား). None of the shops [[are]] open (နေ့စဉ်စကားပြော). နှစ်ခုလုံး မှန်တယ်။ none of + uncountable နာမ် (ဒါမှမဟုတ် it) ဆိုရင်တော့ အနည်းကိန်းပဲ − None of the milk [[is]] fresh.",
+          "ဘာကိုပြောနေတာလဲ သိပြီးသားဆိုရင် most, some, none နောက်က နာမ်ကို ချန်ထားလို့ရတယ် − Emma took fifty photos. [[Most]] are good, [[some]] are very good, and [[none]] show a thumb. all ဆိုရင်တော့ all of them ဒါမှမဟုတ် all of it လို့ ပြောပါ။",
+          "not all နဲ့ none မတူဘူး − [[Not all]] of the photos are bad (တချို့က ကောင်းတယ်). [[None]] of the photos are bad (အားလုံး ကောင်းတယ်)."
+        ],
+        "en": [
+          "[[all]], [[most]] and [[some]] + noun, with no the and no of, speak about people or things in general: [[Most]] people like barbecues. [[Some]] food is hard to burn. [[All]] children need sleep. The noun is plural or uncountable.",
+          "In this general meaning, do not add of or the: [[most]] people. Not: most of people, the most people. (The most is the superlative, a different thing: Lucas ate the most cake.)",
+          "For particular people or things, use of + the, my, your, this, these, those: [[most of the]] photos, [[some of my]] friends, [[all of these]] chairs, [[none of those]] keys. Compare: Most children like sweets (children in general). Most of the children at the party fell asleep (those children).",
+          "After of there must be one of these words. Not: some of friends, most of photos. Say [[some of my]] friends, or simply [[some]] friends.",
+          "With a singular noun, most of the and some of the mean a part of one thing: [[most of the]] week, [[some of the]] cake, [[all of the]] film.",
+          "After all, of can be left out before the, my, these: [[all the]] photos = [[all of the]] photos, [[all my]] friends = [[all of my]] friends. After most, some and none, of stays: [[most of]] the photos. Not: most the photos.",
+          "Before it, us, you and them, of is always there, after all too: [[all of it]], [[most of us]], [[some of you]], [[none of them]]. Not: all them, most us.",
+          "[[none of]] means not one, or not any: [[None of]] my friends live near here. I ate [[none of]] them. None is already negative, so the verb is positive. Not: None of them didn't come. G42 has none on its own (How many? None.); with a noun or a pronoun after it, say none of.",
+          "After all, most and some, the verb follows the noun: Most of the biscuits [[are]] gone. Most of the milk [[is]] gone. Some of it [[is]] in the fridge. All of them [[are]] here.",
+          "After none of + a plural noun (or them, us, you), you may choose a singular verb or a plural one: None of the shops [[is]] open (careful, written). None of the shops [[are]] open (everyday). Both are correct. After none of + an uncountable noun (or it), the verb is singular: None of the milk [[is]] fresh.",
+          "When we know what we are talking about, the noun can be left out after most, some and none: Emma took fifty photos. [[Most]] are good, [[some]] are very good, and [[none]] show a thumb. With all, say all of them or all of it.",
+          "Not all is not the same as none: [[Not all]] of the photos are bad (some are good). [[None]] of the photos are bad (they are all good)."
+        ],
+        "es": [
+          "[[all]], [[most]] y [[some]] + sustantivo, sin the y sin of, hablan de personas o cosas en general: [[Most]] people like barbecues. [[Some]] food is hard to burn. [[All]] children need sleep. El sustantivo va en plural o es incontable. All = todos, most = la mayoría, some = algunos, algo de.",
+          "En este sentido general no se pone of ni the: [[most]] people. No: most of people, the most people. En español decimos «la mayoría de la gente», con de y con artículo; en inglés, ninguno de los dos. (The most es el superlativo, otra cosa: Lucas ate the most cake = Lucas fue el que más pastel comió.)",
+          "Para personas o cosas concretas se usa of + the, my, your, this, these, those: [[most of the]] photos, [[some of my]] friends, [[all of these]] chairs, [[none of those]] keys. Compara: Most children like sweets (los niños en general). Most of the children at the party fell asleep (esos niños).",
+          "Después de of tiene que ir una de esas palabras. No: some of friends, most of photos. Di [[some of my]] friends, o simplemente [[some]] friends.",
+          "Con un sustantivo en singular, most of the y some of the hablan de una parte de una sola cosa: [[most of the]] week (la mayor parte de la semana), [[some of the]] cake, [[all of the]] film.",
+          "Después de all, of se puede quitar delante de the, my, these: [[all the]] photos = [[all of the]] photos, [[all my]] friends = [[all of my]] friends. Después de most, some y none, of se queda: [[most of]] the photos. No: most the photos.",
+          "Delante de it, us, you y them siempre va of, también después de all: [[all of it]], [[most of us]], [[some of you]], [[none of them]]. No: all them, most us.",
+          "[[none of]] quiere decir ninguno, nada de: [[None of]] my friends live near here. I ate [[none of]] them. None ya es negativo, así que el verbo va en afirmativo. No: None of them didn't come (en español sí decimos «no vino ninguno»; en inglés, una sola negación). En G42 está none solo (How many? None.); con un sustantivo o un pronombre detrás se dice none of.",
+          "Después de all, most y some, el verbo sigue al sustantivo: Most of the biscuits [[are]] gone. Most of the milk [[is]] gone. Some of it [[is]] in the fridge. All of them [[are]] here.",
+          "Después de none of + un plural (o them, us, you), el verbo puede ir en singular o en plural: None of the shops [[is]] open (cuidado, por escrito). None of the shops [[are]] open (de todos los días). Las dos formas son correctas. Después de none of + un incontable (o it), el verbo va en singular: None of the milk [[is]] fresh.",
+          "Cuando ya se sabe de qué hablamos, el sustantivo se puede quitar después de most, some y none: Emma took fifty photos. [[Most]] are good, [[some]] are very good, and [[none]] show a thumb. Con all, di all of them o all of it.",
+          "Not all no es lo mismo que none: [[Not all]] of the photos are bad (algunas son buenas). [[None]] of the photos are bad (todas son buenas)."
+        ],
+        "hi": [
+          "[[all]], [[most]] और [[some]] + संज्ञा, बिना the और बिना of के, लोगों या चीज़ों के बारे में आम बात कहते हैं: [[Most]] people like barbecues. [[Some]] food is hard to burn. [[All]] children need sleep. संज्ञा बहुवचन या uncountable होती है। all = सब, most = ज़्यादातर, some = कुछ।",
+          "इस आम अर्थ में न of लगाएँ, न the: [[most]] people. ग़लत: most of people, the most people. (the most superlative है, अलग चीज़: Lucas ate the most cake = लुकास ने सबसे ज़्यादा केक खाया।)",
+          "किसी ख़ास समूह के लोगों या चीज़ों के लिए of + the, my, your, this, these, those: [[most of the]] photos, [[some of my]] friends, [[all of these]] chairs, [[none of those]] keys. तुलना करें: Most children like sweets (आम तौर पर बच्चे). Most of the children at the party fell asleep (वही बच्चे, जो पार्टी में थे).",
+          "of के बाद इनमें से कोई एक शब्द ज़रूर आता है। ग़लत: some of friends, most of photos. कहें [[some of my]] friends, या सीधे [[some]] friends.",
+          "एकवचन संज्ञा के साथ most of the और some of the एक ही चीज़ के हिस्से की बात करते हैं: [[most of the]] week (हफ़्ते का ज़्यादातर हिस्सा), [[some of the]] cake, [[all of the]] film.",
+          "all के बाद the, my, these से पहले of छोड़ा जा सकता है: [[all the]] photos = [[all of the]] photos, [[all my]] friends = [[all of my]] friends. most, some और none के बाद of रहता है: [[most of]] the photos. ग़लत: most the photos.",
+          "it, us, you और them से पहले of हमेशा आता है, all के बाद भी: [[all of it]], [[most of us]], [[some of you]], [[none of them]]. ग़लत: all them, most us.",
+          "[[none of]] का मतलब है एक भी नहीं, ज़रा भी नहीं: [[None of]] my friends live near here. I ate [[none of]] them. none ख़ुद नकारात्मक है, इसलिए क्रिया सकारात्मक रहती है। ग़लत: None of them didn't come (हिंदी के «कोई नहीं आया» में नहीं लगता है; अंग्रेज़ी में none के साथ not नहीं लगता)। G42 में अकेला none है (How many? None.); उसके बाद संज्ञा या सर्वनाम हो तो none of कहते हैं।",
+          "all, most और some के बाद क्रिया संज्ञा के अनुसार होती है: Most of the biscuits [[are]] gone. Most of the milk [[is]] gone. Some of it [[is]] in the fridge. All of them [[are]] here.",
+          "none of + बहुवचन संज्ञा (या them, us, you) के बाद क्रिया एकवचन या बहुवचन हो सकती है: None of the shops [[is]] open (सधी हुई, लिखित भाषा). None of the shops [[are]] open (रोज़ की बोलचाल). दोनों सही हैं। none of + uncountable संज्ञा (या it) के बाद क्रिया एकवचन ही होती है: None of the milk [[is]] fresh.",
+          "जब पता हो कि किसकी बात हो रही है, तो most, some और none के बाद संज्ञा छोड़ी जा सकती है: Emma took fifty photos. [[Most]] are good, [[some]] are very good, and [[none]] show a thumb. all के साथ all of them या all of it कहें।",
+          "not all और none एक ही बात नहीं हैं: [[Not all]] of the photos are bad (कुछ अच्छी हैं). [[None]] of the photos are bad (सब अच्छी हैं)."
+        ],
+        "vi": [
+          "[[all]], [[most]] và [[some]] + danh từ, không có the và không có of, nói về người hay vật nói chung: [[Most]] people like barbecues. [[Some]] food is hard to burn. [[All]] children need sleep. Danh từ ở số nhiều hoặc không đếm được. All = tất cả, most = đa số, phần lớn, some = một số, một ít.",
+          "Với nghĩa chung này, đừng thêm of hay the: [[most]] people. Không nói: most of people, the most people. (The most là so sánh nhất, chuyện khác: Lucas ate the most cake = Lucas ăn nhiều bánh nhất.)",
+          "Với những người hay vật cụ thể, dùng of + the, my, your, this, these, those: [[most of the]] photos, [[some of my]] friends, [[all of these]] chairs, [[none of those]] keys. So sánh: Most children like sweets (con nít nói chung). Most of the children at the party fell asleep (mấy đứa nhỏ ở bữa tiệc đó).",
+          "Sau of phải có một trong những từ đó. Không nói: some of friends, most of photos. Hãy nói [[some of my]] friends, hoặc chỉ [[some]] friends.",
+          "Với danh từ số ít, most of the và some of the nói về một phần của một vật: [[most of the]] week (gần hết tuần), [[some of the]] cake, [[all of the]] film.",
+          "Sau all, có thể bỏ of trước the, my, these: [[all the]] photos = [[all of the]] photos, [[all my]] friends = [[all of my]] friends. Sau most, some và none thì phải giữ of: [[most of]] the photos. Không nói: most the photos.",
+          "Trước it, us, you và them luôn có of, sau all cũng vậy: [[all of it]], [[most of us]], [[some of you]], [[none of them]]. Không nói: all them, most us.",
+          "[[none of]] nghĩa là không ai, không cái nào, không chút nào: [[None of]] my friends live near here. I ate [[none of]] them. None đã mang nghĩa phủ định rồi, nên động từ ở thể khẳng định. Không nói: None of them didn't come (tiếng Việt nói «không ai đến» với một chữ không; tiếng Anh cũng chỉ phủ định một lần). G42 có none đứng một mình (How many? None.); khi có danh từ hay đại từ theo sau thì nói none of.",
+          "Sau all, most và some, động từ theo danh từ: Most of the biscuits [[are]] gone. Most of the milk [[is]] gone. Some of it [[is]] in the fridge. All of them [[are]] here.",
+          "Sau none of + danh từ số nhiều (hoặc them, us, you), động từ có thể ở số ít hoặc số nhiều: None of the shops [[is]] open (cẩn thận, văn viết). None of the shops [[are]] open (hằng ngày). Cả hai đều đúng. Sau none of + danh từ không đếm được (hoặc it), động từ ở số ít: None of the milk [[is]] fresh.",
+          "Khi đã biết đang nói về cái gì, có thể bỏ danh từ sau most, some và none: Emma took fifty photos. [[Most]] are good, [[some]] are very good, and [[none]] show a thumb. Với all thì nói all of them hoặc all of it.",
+          "Not all không giống none: [[Not all]] of the photos are bad (có vài tấm đẹp). [[None]] of the photos are bad (tấm nào cũng đẹp)."
+        ]
+      },
+      "tables": [
+        {
+          "title": "in general, or these ones?",
+          "rows": [
+            [
+              "in general",
+              "[[most]] people · [[some]] food · [[all]] children"
+            ],
+            [
+              "these ones",
+              "[[most of the]] people · [[some of my]] food · [[all of these]] children"
+            ]
+          ]
+        },
+        {
+          "title": "what comes after of",
+          "rows": [
+            ["the", "most of [[the]] photos"],
+            ["my, your, his, her, our, their", "some of [[my]] friends"],
+            ["this, that, these, those", "none of [[these]] keys"],
+            ["it, us, you, them", "all of [[them]] · most of [[it]]"]
+          ]
+        },
+        {
+          "title": "with of, or without?",
+          "rows": [
+            [
+              "all + the, my, these",
+              "[[all the]] photos = [[all of the]] photos"
+            ],
+            [
+              "most, some, none + the, my, these",
+              "[[most of]] the photos · [[none of]] my friends"
+            ],
+            [
+              "all, most, some, none + it, us, you, them",
+              "[[all of]] them · [[some of]] it"
+            ],
+            ["in general", "[[most]] photos · [[all]] photos"]
+          ]
+        },
+        {
+          "title": "the verb",
+          "rows": [
+            [
+              "all, most, some + plural noun",
+              "Most of the biscuits [[are]] gone."
+            ],
+            [
+              "all, most, some, none + uncountable noun",
+              "Most of the milk [[is]] gone. · None of the milk [[is]] fresh."
+            ],
+            [
+              "none of + plural noun",
+              "None of the shops [[is]] open. · None of the shops [[are]] open."
+            ]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "Most of people like music.",
+        "right": "[[Most]] people like music.",
+        "note": {
+          "my": "လူတွေကို ယေဘုယျ ပြောတာမို့ of မပါဘူး။",
+          "en": "People in general: no of.",
+          "es": "La gente en general: sin of.",
+          "hi": "आम तौर पर लोग: of नहीं।",
+          "vi": "Người ta nói chung: không có of."
+        }
+      },
+      {
+        "wrong": "The most children like sweets.",
+        "right": "[[Most]] children like sweets.",
+        "note": {
+          "my": "most (= အများစု) ရှေ့မှာ the မပါဘူး။",
+          "en": "Most (= more than half) has no the.",
+          "es": "Most (= la mayoría) va sin the.",
+          "hi": "most (= ज़्यादातर) के साथ the नहीं लगता।",
+          "vi": "Most (= đa số) không có the."
+        }
+      },
+      {
+        "wrong": "Most the shops are closed.",
+        "right": "[[Most of]] the shops are closed.",
+        "note": {
+          "my": "most, some, none နောက်မှာ the ရှေ့က of ပါရမယ်။",
+          "en": "After most, some and none, of stays before the.",
+          "es": "Después de most, some y none, of se queda delante de the.",
+          "hi": "most, some और none के बाद the से पहले of रहता है।",
+          "vi": "Sau most, some và none, phải giữ of trước the."
+        }
+      },
+      {
+        "wrong": "All them came to the party.",
+        "right": "[[All of]] them came to the party.",
+        "note": {
+          "my": "it, us, you, them ရှေ့မှာ of ပါရမယ်။",
+          "en": "Before it, us, you, them: of.",
+          "es": "Delante de it, us, you, them: of.",
+          "hi": "it, us, you, them से पहले: of.",
+          "vi": "Trước it, us, you, them: of."
+        }
+      },
+      {
+        "wrong": "Some of friends are coming.",
+        "right": "[[Some of my]] friends are coming.",
+        "note": {
+          "my": "of နောက်မှာ the, my, these လို စကားလုံးတစ်လုံး လိုတယ်။ (Some friends လို့လည်း ပြောလို့ရတယ်။)",
+          "en": "After of, a word like the, my or these is needed. (Or simply: Some friends.)",
+          "es": "Después de of hace falta una palabra como the, my o these. (O simplemente: Some friends.)",
+          "hi": "of के बाद the, my या these जैसा कोई शब्द चाहिए। (या सीधे: Some friends.)",
+          "vi": "Sau of cần một từ như the, my hoặc these. (Hoặc chỉ: Some friends.)"
+        }
+      },
+      {
+        "wrong": "None of them didn't phone.",
+        "right": "None of them [[phoned]].",
+        "note": {
+          "my": "none က အငြင်းအဓိပ္ပာယ် ပါပြီးသားမို့ ကြိယာကို အငြင်းမလုပ်ရဘူး။",
+          "en": "None is already negative: the verb is positive.",
+          "es": "None ya es negativo: el verbo va en afirmativo.",
+          "hi": "none ख़ुद नकारात्मक है: क्रिया सकारात्मक रहती है।",
+          "vi": "None đã là phủ định rồi: động từ ở thể khẳng định."
+        }
+      },
+      {
+        "wrong": "Most of the milk are gone.",
+        "right": "Most of the milk [[is]] gone.",
+        "note": {
+          "my": "milk က uncountable ဖြစ်လို့ is။",
+          "en": "Milk is uncountable: is.",
+          "es": "Milk es incontable: is.",
+          "hi": "milk uncountable है: is.",
+          "vi": "Milk không đếm được: is."
+        }
+      },
+      {
+        "wrong": "None of the bread are fresh.",
+        "right": "None of the bread [[is]] fresh.",
+        "note": {
+          "my": "none of + uncountable နာမ် − ကြိယာက အနည်းကိန်းပဲ။",
+          "en": "None of + an uncountable noun: the verb is singular.",
+          "es": "None of + un incontable: el verbo va en singular.",
+          "hi": "none of + uncountable संज्ञा: क्रिया एकवचन।",
+          "vi": "None of + danh từ không đếm được: động từ ở số ít."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "my": "most လား၊ most of လား",
+          "en": "most or most of?",
+          "es": "¿most o most of?",
+          "hi": "most या most of?",
+          "vi": "most hay most of?"
+        },
+        "labels": ["most", "most of"],
+        "items": [
+          {
+            "s": "___ children like ice cream.",
+            "answer": 0
+          },
+          {
+            "s": "___ my friends live in the city.",
+            "answer": 1
+          },
+          {
+            "s": "___ the biscuits have gone.",
+            "answer": 1
+          },
+          {
+            "s": "___ cats sleep a lot.",
+            "answer": 0
+          },
+          {
+            "s": "___ these chairs are broken.",
+            "answer": 1
+          },
+          {
+            "s": "___ us were tired after the walk.",
+            "answer": 1
+          },
+          {
+            "s": "___ shops close early on Sundays.",
+            "answer": 0
+          },
+          {
+            "s": "Lucas burnt ___ the sausages.",
+            "answer": 1
+          },
+          {
+            "s": "___ cheese is made from milk.",
+            "answer": 0
+          },
+          {
+            "s": "Emma has read ___ those books.",
+            "answer": 1
+          },
+          {
+            "s": "___ people need eight hours of sleep.",
+            "answer": 0
+          },
+          {
+            "s": "I spent ___ it on train tickets.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "___ are easy to grow.",
+            "options": ["Some of plants", "Some plants"],
+            "answer": 1
+          },
+          {
+            "s": "I've invited ___ to the party.",
+            "options": ["all my friends", "all of friends"],
+            "answer": 0
+          },
+          {
+            "s": "___ were closed, so we went home.",
+            "options": ["Most the cafés", "Most of the cafés"],
+            "answer": 1
+          },
+          {
+            "s": "The cake was good. Lucas ate ___.",
+            "options": ["most of it", "most it"],
+            "answer": 0
+          },
+          {
+            "s": "___ knew the answer.",
+            "options": ["None of us", "None us"],
+            "answer": 0
+          },
+          {
+            "s": "Most of the furniture ___ old.",
+            "options": ["are", "is"],
+            "answer": 1
+          },
+          {
+            "s": "None of my neighbours ___ a car.",
+            "options": ["don't have", "have"],
+            "answer": 1
+          },
+          {
+            "s": "___ like chocolate.",
+            "options": ["The most children", "Most children"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "my": "လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ",
+          "en": "Type the missing word",
+          "es": "Escribe la palabra que falta",
+          "hi": "छूटा हुआ शब्द लिखें",
+          "vi": "Gõ từ còn thiếu"
+        },
+        "items": [
+          {
+            "s": "Most of the windows ___ open. (is / are)",
+            "answers": ["are"]
+          },
+          {
+            "s": "Some of the soup ___ still hot. (is / are)",
+            "answers": ["is"]
+          },
+          {
+            "s": "All of ___ enjoyed the film. (we / us)",
+            "answers": ["us"]
+          },
+          {
+            "s": "Most ___ my cousins live abroad. (of / from)",
+            "answers": ["of"]
+          },
+          {
+            "s": "None of the cheese ___ left. (is / are)",
+            "answers": ["is"]
+          },
+          {
+            "s": "Lucas ate all of ___. (they / them)",
+            "answers": ["them"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "Most of people like music.",
+            "answers": ["Most people like music."]
+          },
+          {
+            "s": "All them came to the party.",
+            "answers": ["All of them came to the party."]
+          },
+          {
+            "s": "Most the shops are closed.",
+            "answers": ["Most of the shops are closed."]
+          },
+          {
+            "s": "None of them didn't phone.",
+            "answers": ["None of them phoned."]
+          },
+          {
+            "s": "Most of the milk are gone.",
+            "answers": ["Most of the milk is gone."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "most of the cakes",
+            "options": ["most of the cake", "most of the cakes"],
+            "answer": 1
+          },
+          {
+            "say": "all of the book",
+            "options": ["all of the book", "all of the books"],
+            "answer": 0
+          },
+          {
+            "say": "some of the plants",
+            "options": ["some of the plant", "some of the plants"],
+            "answer": 1
+          },
+          {
+            "say": "most of the road",
+            "options": ["most of the road", "most of the roads"],
+            "answer": 0
+          },
+          {
+            "say": "all of the eggs",
+            "options": ["all of the egg", "all of the eggs"],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "[[Most]] people like barbecues.",
+      "[[Most of the]] photos show your thumb.",
+      "I ate [[none of them]].",
+      "[[None of]] my plants [[are]] alive."
+    ],
+    "quiz": [
+      {
+        "s": "___ people enjoy a good meal.",
+        "options": ["Most of", "Most", "The most"],
+        "answer": 1
+      },
+      {
+        "s": "___ my shoes are under the bed.",
+        "options": ["Most", "Most of", "The most of"],
+        "answer": 1
+      },
+      {
+        "s": "We didn't finish the soup. ___ is in the fridge.",
+        "options": ["Some of it", "Some it", "Some of"],
+        "answer": 0
+      },
+      {
+        "s": "Everyone was at the party. ___ came.",
+        "options": ["All them", "All of they", "All of them"],
+        "answer": 2
+      },
+      {
+        "s": "None of the bread ___ fresh.",
+        "options": ["are", "is", "aren't"],
+        "answer": 1
+      },
+      {
+        "s": "Emma knows ___ the songs on this album.",
+        "options": ["all", "most", "none"],
+        "answer": 0
+      },
+      {
+        "s": "None of our neighbours ___ us.",
+        "options": ["doesn't know", "don't know", "know"],
+        "answer": 2
+      },
+      {
+        "s": "___ of the film was boring, but the end was good.",
+        "options": ["Most", "The most", "Almost"],
+        "answer": 0
+      }
+    ]
+  },
+  "clips": [
+    "Most people like barbecues.",
+    "Some people like eating. I like cooking.",
+    "You burn most food, Lucas.",
+    "Some food tastes better that way.",
+    "All children hate burnt sausages.",
+    "Most children eat them anyway.",
+    "Then you're making the drinks on Saturday.",
+    "Fine. Most drinks are hard to burn.",
+    "I've looked at all the photos from our holiday.",
+    "All of the photos? There are three hundred.",
+    "Most of the photos show your thumb.",
+    "Some of my best work is in there.",
+    "Some of these pictures are just the sky.",
+    "We spent most of the week outside.",
+    "And you deleted most of my photos.",
+    "Only some of your photos. I was asleep in those.",
+    "Dinner is in an hour. Where's the lasagne?",
+    "Some of it is in the dish.",
+    "You've eaten most of it!",
+    "I was testing it for all of us.",
+    "And the bread rolls? There were twelve.",
+    "I ate none of them.",
+    "Then where are they?",
+    "Ask your father. He arrived early and tested all of them.",
+    "I was away for one week. None of my plants are alive.",
+    "None of them is dead. Some of them are resting.",
+    "Did you give them any water?",
+    "All the water in the jug. On Monday.",
+    "All of it, in one day?",
+    "Most of the plants enjoyed it.",
+    "None of my advice was difficult, Lucas.",
+    "I read some of it. Most of the first line.",
+    "most of the cakes",
+    "all of the book",
+    "some of the plants",
+    "most of the road",
+    "all of the eggs",
+    "I ate none of them.",
+    "None of my plants are alive."
+  ],
+  "clip_who": [
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}
