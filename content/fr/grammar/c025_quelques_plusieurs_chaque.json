@@ -1,0 +1,832 @@
+{
+  "code": "C25",
+  "video": "https://youtube.com/shorts/2a5EFN28-iU",
+  "title": "Quelques, plusieurs, chaque : et chacun, chacune",
+  "subtitle": "J'ai invité quelques amis. Onze, c'est pas quelques amis. Quelques (a few), plusieurs (several) and chaque (each, every): no de, a plural noun after quelques and plusieurs, a singular one after chaque. With chacun and chacune, un euro chacun, plusieurs de mes amis, and the look-alikes quelqu'un and quelque chose.",
+  "seo_title": "French quelques, plusieurs, chaque: a few, several, each and every; chaque or chacun?",
+  "keywords": [
+    "quantifiers",
+    "French quantifiers",
+    "quantity",
+    "indefinite adjectives",
+    "quelques",
+    "plusieurs",
+    "chaque",
+    "chacun",
+    "chacune",
+    "quelques or plusieurs",
+    "chaque or chacun",
+    "chaque or tous les",
+    "a few in French",
+    "several in French",
+    "each in French",
+    "every in French",
+    "every day in French",
+    "chaque jour",
+    "plusieurs fois",
+    "quelques minutes",
+    "mes quelques amis",
+    "plusieurs de mes amis",
+    "quelques-uns",
+    "chacun de nous",
+    "un euro chacun",
+    "quelqu'un",
+    "quelque chose",
+    "quelquefois",
+    "quelque part",
+    "liaison",
+    "friends",
+    "party",
+    "guests"
+  ],
+  "level": "a2",
+  "topic": "Grammar chapters",
+  "type": "game",
+  "order": 25,
+  "review": "Written by Claude on 20 December 2026. The points are Marissa's list for the third chapter of the French quantifier series; Grammaire progressive du français A2-B1 (page 68, the indefinite adjective; page 70, the indefinite pronoun) and Complete French Grammar (the imparfait chapter, page 67: chaque jour, chaque semaine among the time expressions) were the references. Checked against both books on 20 December 2026, before any recording: the tool lists nothing to rewrite and no recorded line; the scan of page 68 runs its words together, so pages 68 and 70 were also read by eye, and no example is shared. It builds on C23 and C24: quelques with no de and quelques against un peu de are not taught again. Check the French, the English explanations and the answers. Points to look at when recording: the liaisons quelques‿amis, quelques‿olives, plusieurs‿amies, quelques‿-uns (z); no liaison and no elision before onze (Il y a | onze, Pour | onze); the s of quelques and plusieurs is silent before a consonant (quelques minutes, plusieurs fois); chaque invité runs together (cha-kin-vi-té); chips is said with sh and its s (ships); the last line is one word, Plusieurs, and needs its dry pause. The Hear exercise asks for quelqu'un against quelques-uns, chacun against chacune, quelque chose against quelques choses, and quelques against plusieurs. Things added on purpose, beyond the list: plusieurs alone as an answer; no article before plusieurs (les plusieurs); ces quelques jours; quelques-unes and chacune de; the plural verb after plusieurs de mes amis and the singular one after chacun de nous; un euro chaque as a mistake (it is heard in casual speech, and the rule calls it wrong); quelques fois in two words beside quelquefois. The rule says quelques and plusieurs can name the same number and differ in point of view; that is a simplification a native speaker may want to shade. Tous les jours gets one line, as asked. Left out for their own chapters: tout, tous, toute(s), en (j'en ai plusieurs, j'en ai quelques-uns), peu, un peu and très peu, aucun, certains, la plupart, plus, moins, autant, davantage, tant, tellement, pas mal de. Left out altogether: plusieurs d'entre nous and chacun d'entre nous, quelque in the singular (quelque temps, quelque peu), chaque with a number (chaque deux jours is wrong; tous les deux jours belongs to tout), tout un chacun, and the sayings chacun son tour and chacun ses goûts.",
+  "intro": "Lucas has invited a few friends for this evening: three or four, he says, and they arrive in a few minutes. Eleven turn up. Emma has a few crisps and the few olives left from Sunday. The next morning every glass in the house is dirty, and there are thirty of them. And Lucas is already planning next Saturday, at one euro each. Four short scenes, then the rule, the mistakes to watch for, practice and a quiz.",
+  "aud_dir": "fr/grammar/c025_quelques_plusieurs_chaque/",
+  "aud_ext": "mp3?v=2612200626",
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "related": ["fr/grammar/c024_beaucoup_trop"],
+  "chapter": {
+    "langs": ["en"],
+    "subtitle": {
+      "en": "J'ai invité quelques amis. Onze, c'est pas quelques amis. Quelques (a few), plusieurs (several) and chaque (each, every): no de, a plural noun after quelques and plusieurs, a singular one after chaque. With chacun and chacune, un euro chacun, plusieurs de mes amis, and the look-alikes quelqu'un and quelque chose."
+    },
+    "scenes": [
+      {
+        "title": "Quelques amis",
+        "image_note": "Living room, early evening. Emma on the sofa in pyjamas and slippers, a small bowl with a few crisps and a saucer with four olives on the low table in front of her, staring at Lucas. Lucas standing near the front door, cheerful and relaxed, his phone in one hand, the other hand raised in a calming gesture.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "Au fait, j'ai invité [[quelques]] amis ce soir.",
+            "tr": {
+              "en": "By the way, I've invited a few friends over tonight."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Ce soir ? [[Quelques]] amis, c'est combien ?",
+            "tr": {
+              "en": "Tonight? A few friends: how many is that?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Trois ou quatre. Juste [[mes quelques]] amis du bureau.",
+            "tr": {
+              "en": "Three or four. Just my few friends from the office."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Bon. Il y a [[quelques]] chips, et [[les quelques]] olives de dimanche.",
+            "tr": {
+              "en": "Right. There are a few crisps, and the few olives from Sunday."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Parfait ! Tu vois, c'est simple.",
+            "tr": {
+              "en": "Perfect! You see, it's simple."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et ils arrivent à quelle heure ?",
+            "tr": {
+              "en": "And what time are they coming?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Dans [[quelques]] minutes.",
+            "tr": {
+              "en": "In a few minutes."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Lucas. Je suis en pyjama.",
+            "tr": {
+              "en": "Lucas. I'm in my pyjamas."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Onze",
+        "image_note": "The same living room, now crowded: eleven guests standing and sitting everywhere, talking and laughing, coats piled on a chair. In the foreground Emma, now dressed, holds out a saucer with four olives and looks at Lucas. Lucas, beside her, holds up one olive between two fingers and studies it, a small knife in his other hand.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "Lucas. Il y a onze personnes dans le salon.",
+            "tr": {
+              "en": "Lucas. There are eleven people in the living room."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Oui. [[Quelques]] amis.",
+            "tr": {
+              "en": "Yes. A few friends."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Onze, c'est pas [[quelques]] amis. C'est une équipe de foot.",
+            "tr": {
+              "en": "Eleven isn't a few friends. It's a football team."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "Bon, j'ai invité [[plusieurs]] collègues. Et Julie est venue avec [[plusieurs]] amies.",
+            "tr": {
+              "en": "All right, I invited several colleagues. And Julie came with several friends."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Tu as dit « trois ou quatre ». [[Plusieurs]] fois.",
+            "tr": {
+              "en": "You said 'three or four'. Several times."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "J'ai peut-être envoyé le message à [[plusieurs]] groupes.",
+            "tr": {
+              "en": "I may have sent the message to several groups."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "On a [[quelques]] olives, Lucas. Pour onze personnes.",
+            "tr": {
+              "en": "We've got a few olives, Lucas. For eleven people."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "On peut les couper en [[plusieurs]] morceaux.",
+            "tr": {
+              "en": "We can cut them into several pieces."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Chaque fois",
+        "image_note": "Kitchen, the next morning. The worktop and the table covered with dirty glasses, far too many of them, and a stack of plates. Emma in rubber gloves at the sink, holding one glass up to the light. Lucas beside her in a T-shirt, a tea towel over his shoulder, shrugging with both hands open.",
+        "lines": [
+          {
+            "who": "Emma",
+            "text": "[[Chaque]] fois, c'est pareil. Tu invites, et moi, je range.",
+            "tr": {
+              "en": "Every time, it's the same. You invite, and I tidy up."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est pas juste ! Je fais la vaisselle [[chaque]] jour.",
+            "tr": {
+              "en": "That's not fair! I do the washing-up every day."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Chaque]] jour ? [[Chaque]] semaine, Lucas. Le dimanche.",
+            "tr": {
+              "en": "Every day? Every week, Lucas. On Sundays."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Chaque]] dimanche, oui. C'est régulier.",
+            "tr": {
+              "en": "Every Sunday, yes. It's regular."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Regarde. [[Chaque]] verre est sale. [[Chaque]] assiette aussi.",
+            "tr": {
+              "en": "Look. Every glass is dirty. Every plate too."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est normal. [[Chaque]] invité a pris un verre.",
+            "tr": {
+              "en": "That's normal. Each guest took a glass."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Il y a trente verres, Lucas. Pour onze invités.",
+            "tr": {
+              "en": "There are thirty glasses, Lucas. For eleven guests."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Chaque]] invité a perdu son verre [[plusieurs]] fois.",
+            "tr": {
+              "en": "Each guest lost their glass several times."
+            }
+          }
+        ]
+      },
+      {
+        "title": "Chacun",
+        "image_note": "Kitchen table, late morning, the clean glasses stacked in rows behind them. Lucas sitting with his phone, very pleased with himself, a small jar with a few coins in it on the table in front of him. Emma standing opposite, typing on her own phone with a small smile, not looking at him.",
+        "lines": [
+          {
+            "who": "Lucas",
+            "text": "[[Plusieurs de]] mes amis ont écrit. Ils ont adoré la soirée.",
+            "tr": {
+              "en": "Several of my friends have written. They loved the evening."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Et [[quelques-uns de]] tes amis ont cassé des verres.",
+            "tr": {
+              "en": "And a few of your friends broke glasses."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "C'est rien. Samedi prochain, [[chacun]] apporte son verre.",
+            "tr": {
+              "en": "That's nothing. Next Saturday, everyone brings their own glass."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "Samedi prochain ? Et on mange quoi ?",
+            "tr": {
+              "en": "Next Saturday? And what do we eat?"
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Chacun de]] nous fait un plat, et mes amis donnent un euro [[chacun]].",
+            "tr": {
+              "en": "Each of us makes a dish, and my friends give one euro each."
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "D'accord. Alors moi aussi, j'invite [[quelques]] amies. [[Chacune]] avec son verre.",
+            "tr": {
+              "en": "All right. Then I'm inviting a few friends too. Each with her own glass."
+            }
+          },
+          {
+            "who": "Lucas",
+            "text": "[[Quelques]] amies… c'est combien ?",
+            "tr": {
+              "en": "A few friends… how many is that?"
+            }
+          },
+          {
+            "who": "Emma",
+            "text": "[[Plusieurs]].",
+            "tr": {
+              "en": "Several."
+            }
+          }
+        ]
+      }
+    ],
+    "notice": [
+      {
+        "q": {
+          "en": "Scene 1: quelques amis, quelques chips, quelques minutes. Is the noun singular or plural? Is there a de? Then look at mes quelques amis and les quelques olives: which words stand in front of quelques?"
+        },
+        "a": {
+          "en": "The noun is always plural, and there is no de: [[quelques]] amis, [[quelques]] minutes. Quelques can follow mes or les: [[mes quelques]] amis (my few friends), [[les quelques]] olives (the few olives). Listen to quelques amis and quelques olives: before a vowel the s is heard, as a z."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 2: plusieurs collègues, plusieurs amies, plusieurs fois, plusieurs groupes. Does plusieurs change for the feminine amies? Is there a de? And why does Emma refuse the word quelques for eleven people?"
+        },
+        "a": {
+          "en": "[[plusieurs]] never changes: [[plusieurs]] collègues, [[plusieurs]] amies, with no de and no extra e. Quelques means a small number, not many: three or four. Eleven is not that. Plusieurs says more than one, and often more than expected: Tu as dit ça [[plusieurs]] fois."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 3: chaque fois, chaque jour, chaque semaine, chaque verre, chaque assiette, chaque invité. Is the noun after chaque singular or plural? Does chaque change for the feminine assiette? Look at the verbs in Chaque verre est sale and Chaque invité a pris un verre."
+        },
+        "a": {
+          "en": "After [[chaque]] the noun is always singular, and chaque never changes: [[chaque]] verre, [[chaque]] assiette. The verb is singular too: chaque verre [[est]] sale, chaque invité [[a]] pris un verre. Thirty glasses, but French looks at them one at a time."
+        }
+      },
+      {
+        "q": {
+          "en": "Scene 4: chaque invité has become chacun, and for Emma's friends chacune. What is missing after chacun? Where does it stand in un euro chacun? Then look at plusieurs de mes amis and quelques-uns de tes amis: which small words follow de?"
+        },
+        "a": {
+          "en": "[[chacun]] and [[chacune]] stand for chaque + noun, so no noun follows: chacun apporte son verre, chacune avec son verre. For each of us: [[chacun de]] nous. For one euro each, chacun goes at the end: un euro [[chacun]]. Before mes and tes, de appears: [[plusieurs de]] mes amis. And quelques changes its shape: [[quelques-uns de]] tes amis."
+        }
+      }
+    ],
+    "rule": {
+      "points": {
+        "en": [
+          "Three small words stand in front of a noun and count it without a number: [[quelques]] (a few), [[plusieurs]] (several) and [[chaque]] (each, every). None of them takes de before a noun, and none of them changes for masculine and feminine.",
+          "[[quelques]] + plural noun: [[quelques]] amis, [[quelques]] chips, [[quelques]] minutes. It is a small number, three or four, of things you can count. It works like a number, so there is no de: trois amis, [[quelques]] amis.",
+          "Quelques can follow les, mes, ces: [[les quelques]] olives de dimanche (the few olives), [[mes quelques]] amis (my few friends), [[ces quelques]] jours (these few days). It says there are not many of them.",
+          "[[plusieurs]] + plural noun, no de: [[plusieurs]] collègues, [[plusieurs]] groupes, [[plusieurs]] fois (several times). It never changes. The s is part of the word, and there is no feminine form: [[plusieurs]] amis, [[plusieurs]] amies. Not plusieures. No article goes in front of it either: not les plusieurs amis.",
+          "Quelques or plusieurs? The number can be the same; the point of view is not. [[quelques]] says: not many. [[plusieurs]] says: more than one, and more than you would think. On a [[quelques]] olives (so there are not enough). Tu as dit ça [[plusieurs]] fois (so I heard it). Lucas calls eleven people quelques amis: that is the joke.",
+          "Plusieurs can be an answer by itself: C'est combien ? [[Plusieurs]]. Quelques cannot stand alone: it needs its noun, or it becomes quelques-uns (below).",
+          "[[chaque]] + singular noun: [[chaque]] jour, [[chaque]] semaine, [[chaque]] dimanche, [[chaque]] fois. It is each and every in one word. It never changes: [[chaque]] verre (masculine), [[chaque]] assiette (feminine). It has no plural: not chaques, and not chaque jours.",
+          "After chaque + noun the verb is singular too: Chaque verre [[est]] sale. Chaque invité [[a]] pris un verre. English does the same: every glass is dirty.",
+          "No article after chaque: [[chaque]] jour. Not chaque le jour, not chaque les jours.",
+          "You will also hear tous les jours for chaque jour: the same meaning, with a plural noun. Tout has its own chapter.",
+          "Chaque always needs a noun. When there is no noun after it, it becomes [[chacun]] (masculine) or [[chacune]] (feminine). [[Chaque]] invité apporte son verre. [[Chacun]] apporte son verre. [[Chaque]] amie vient avec son verre. [[Chacune]] vient avec son verre. The verb stays singular.",
+          "Each of us, each of my friends: [[chacun de]] nous, [[chacun de]] vous, [[chacun de]] mes amis, [[chacune de]] mes amies. Still singular: Chacun de nous [[fait]] un plat. Never chaque de nous.",
+          "Each, at the end of the sentence, is chacun or chacune as well: Mes amis donnent un euro [[chacun]]. Mes sœurs ont une voiture [[chacune]]. Not un euro chaque.",
+          "Several of my friends, several of these glasses: before mes, tes, ces, les, put de. [[plusieurs de]] mes amis, [[plusieurs de]] ces verres. Quelques cannot stand before de: it becomes [[quelques-uns de]] or, in the feminine, [[quelques-unes de]]. [[Quelques-uns de]] tes amis, [[quelques-unes de]] mes amies. The verb is plural: Plusieurs de mes amis [[ont]] écrit.",
+          "So de depends on what follows. Straight before the noun, no de: [[plusieurs]] amis, [[quelques]] amis. Before mes, ces, les, with de: [[plusieurs de]] mes amis, [[quelques-uns de]] mes amis.",
+          "Do not mix up quelques with four words that look like it and have no s: [[quelqu'un]] (someone), [[quelque chose]] (something), [[quelque part]] (somewhere) and [[quelquefois]] (sometimes, in one word). Quelqu'un a cassé un verre. Tu veux quelque chose ? In two words and with an s, quelques fois is simply a few times.",
+          "Liaison. Before a vowel the s of quelques and plusieurs is heard, as a z: quelques‿amis, quelques‿olives, plusieurs‿amies, quelques‿-uns. Before a consonant it is silent: quelques minutes, plusieurs fois. The e of chaque is silent, and its k runs into a vowel: chaque invité sounds like cha-kin-vi-té.",
+          "In everyday speech the ne of the negative is dropped: C'est [[pas]] quelques amis. C'est [[pas]] juste. In writing and in formal situations, keep it: Ce [[n']]est pas juste."
+        ]
+      },
+      "tables": [
+        {
+          "title": "Three words, no de",
+          "rows": [
+            ["a few", "[[quelques]] amis · [[quelques]] minutes"],
+            ["several", "[[plusieurs]] collègues · [[plusieurs]] amies"],
+            ["each, every", "[[chaque]] jour · [[chaque]] invité"]
+          ]
+        },
+        {
+          "title": "Singular or plural?",
+          "rows": [
+            ["quelques + plural", "[[Quelques]] verres [[sont]] sales."],
+            ["plusieurs + plural", "[[Plusieurs]] verres [[sont]] sales."],
+            ["chaque + singular", "[[Chaque]] verre [[est]] sale."]
+          ]
+        },
+        {
+          "title": "After les, mes, ces",
+          "rows": [
+            ["the few", "[[les quelques]] olives de dimanche"],
+            ["my few", "[[mes quelques]] amis"],
+            ["these few", "[[ces quelques]] jours"]
+          ]
+        },
+        {
+          "title": "Chaque or chacun?",
+          "rows": [
+            ["with a noun", "[[chaque]] invité · [[chaque]] amie"],
+            ["with no noun", "[[chacun]] · [[chacune]]"],
+            ["each of us", "[[chacun de]] nous"],
+            ["… each", "un euro [[chacun]] · une voiture [[chacune]]"]
+          ]
+        },
+        {
+          "title": "Of my, of these: de",
+          "rows": [
+            ["plusieurs amis", "[[plusieurs de]] mes amis"],
+            ["quelques amis", "[[quelques-uns de]] mes amis"],
+            ["quelques amies", "[[quelques-unes de]] mes amies"],
+            ["chaque ami", "[[chacun de]] mes amis"]
+          ]
+        },
+        {
+          "title": "Not the same word",
+          "rows": [
+            ["a few", "[[quelques]] amis"],
+            ["someone", "[[quelqu'un]]"],
+            ["something", "[[quelque chose]]"],
+            ["somewhere", "[[quelque part]]"],
+            ["sometimes", "[[quelquefois]]"]
+          ]
+        },
+        {
+          "title": "The s: heard or silent",
+          "rows": [
+            [
+              "before a vowel: z",
+              "quelques‿amis · plusieurs‿amies · quelques‿-uns"
+            ],
+            ["before a consonant: silent", "quelques minutes · plusieurs fois"]
+          ]
+        }
+      ]
+    },
+    "mistakes": [
+      {
+        "wrong": "J'ai quelques de questions.",
+        "right": "J'ai [[quelques]] questions.",
+        "note": {
+          "en": "Quelques goes straight in front of the noun, like a number."
+        }
+      },
+      {
+        "wrong": "Il a plusieurs d'amis à Lyon.",
+        "right": "Il a [[plusieurs]] amis à Lyon.",
+        "note": {
+          "en": "No de before a noun. De comes only before mes, ces, les: plusieurs de mes amis."
+        }
+      },
+      {
+        "wrong": "Elle a plusieures amies.",
+        "right": "Elle a [[plusieurs]] amies.",
+        "note": {
+          "en": "Plusieurs never changes. There is no feminine form."
+        }
+      },
+      {
+        "wrong": "Je cours chaques jours.",
+        "right": "Je cours [[chaque]] jour.",
+        "note": {
+          "en": "Chaque has no plural, and its noun is singular."
+        }
+      },
+      {
+        "wrong": "Chaque invités sont partis.",
+        "right": "Chaque invité [[est]] parti.",
+        "note": {
+          "en": "Singular noun, singular verb."
+        }
+      },
+      {
+        "wrong": "Chaque les matins, je bois un thé.",
+        "right": "[[Chaque]] matin, je bois un thé.",
+        "note": {
+          "en": "No article after chaque."
+        }
+      },
+      {
+        "wrong": "Chaque de nous a une clé.",
+        "right": "[[Chacun de]] nous a une clé.",
+        "note": {
+          "en": "With no noun after it, chaque becomes chacun or chacune."
+        }
+      },
+      {
+        "wrong": "Quelques de mes voisins sont sympas.",
+        "right": "[[Quelques-uns de]] mes voisins sont sympas.",
+        "note": {
+          "en": "Before de, quelques becomes quelques-uns or quelques-unes."
+        }
+      },
+      {
+        "wrong": "Tu veux quelques chose ?",
+        "right": "Tu veux [[quelque chose]] ?",
+        "note": {
+          "en": "Something is quelque chose, with no s. Quelques, with s, needs a plural noun."
+        }
+      }
+    ],
+    "practice": [
+      {
+        "type": "sort",
+        "prompt": {
+          "en": "chaque or quelques? Look at the noun: singular or plural."
+        },
+        "labels": ["chaque", "quelques"],
+        "items": [
+          {
+            "s": "Je cours ___ matin.",
+            "answer": 0
+          },
+          {
+            "s": "Il reste ___ places.",
+            "answer": 1
+          },
+          {
+            "s": "___ enfant a un cadeau.",
+            "answer": 0
+          },
+          {
+            "s": "J'ai ___ idées.",
+            "answer": 1
+          },
+          {
+            "s": "On se voit ___ semaine.",
+            "answer": 0
+          },
+          {
+            "s": "Attends ___ secondes.",
+            "answer": 1
+          },
+          {
+            "s": "___ chambre a une fenêtre.",
+            "answer": 0
+          },
+          {
+            "s": "Elle a acheté ___ livres.",
+            "answer": 1
+          },
+          {
+            "s": "___ fois, il oublie ses clés.",
+            "answer": 0
+          },
+          {
+            "s": "Il part dans ___ jours.",
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "choose",
+        "items": [
+          {
+            "s": "J'ai ___ questions.",
+            "options": ["quelques", "quelques de"],
+            "answer": 0
+          },
+          {
+            "s": "Elle parle ___ langues.",
+            "options": ["plusieures", "plusieurs"],
+            "answer": 1
+          },
+          {
+            "s": "___ de mes cousins habitent à Lyon.",
+            "options": ["Plusieurs", "Quelques"],
+            "answer": 0
+          },
+          {
+            "s": "___ de nous a une clé.",
+            "options": ["Chaque", "Chacun"],
+            "answer": 1
+          },
+          {
+            "s": "Chaque élève ___ un cahier.",
+            "options": ["a", "ont"],
+            "answer": 0
+          },
+          {
+            "s": "___ de ces photos sont floues.",
+            "options": ["Quelques", "Quelques-unes"],
+            "answer": 1
+          },
+          {
+            "s": "Les gâteaux coûtent deux euros ___.",
+            "options": ["chacun", "chaque"],
+            "answer": 0
+          },
+          {
+            "s": "Je t'ai appelé ___ fois.",
+            "options": ["plusieurs de", "plusieurs"],
+            "answer": 1
+          },
+          {
+            "s": "Tu cherches ___ ?",
+            "options": ["quelque chose", "quelques chose"],
+            "answer": 0
+          },
+          {
+            "s": "Mes sœurs ont une voiture ___.",
+            "options": ["chacun", "chacune"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "type": "type",
+        "prompt": {
+          "en": "Type the missing word"
+        },
+        "items": [
+          {
+            "s": "Le train part dans ___ minutes. (a few)",
+            "answers": ["quelques"]
+          },
+          {
+            "s": "Je vais au marché ___ samedi. (every)",
+            "answers": ["chaque"]
+          },
+          {
+            "s": "Elle a vécu dans ___ pays. (several)",
+            "answers": ["plusieurs"]
+          },
+          {
+            "s": "___ de vous a un badge. (each one)",
+            "answers": ["chacun", "chacune"]
+          },
+          {
+            "s": "___ de mes collègues parlent espagnol. (several)",
+            "answers": ["plusieurs"]
+          },
+          {
+            "s": "Ils ont payé dix euros ___. (each)",
+            "answers": ["chacun"]
+          },
+          {
+            "s": "Merci pour ces ___ jours ! (few)",
+            "answers": ["quelques"]
+          }
+        ]
+      },
+      {
+        "type": "fix",
+        "items": [
+          {
+            "s": "J'ai plusieures amies à Paris.",
+            "answers": ["J'ai plusieurs amies à Paris."]
+          },
+          {
+            "s": "Il téléphone chaques jours.",
+            "answers": ["Il téléphone chaque jour."]
+          },
+          {
+            "s": "Chaque les soirs, on regarde un film.",
+            "answers": ["Chaque soir, on regarde un film."]
+          },
+          {
+            "s": "Chaque enfants ont un vélo.",
+            "answers": ["Chaque enfant a un vélo."]
+          },
+          {
+            "s": "Elle a quelques de problèmes.",
+            "answers": ["Elle a quelques problèmes."]
+          }
+        ]
+      },
+      {
+        "type": "hear",
+        "items": [
+          {
+            "say": "Quelqu'un a téléphoné.",
+            "options": [
+              "Quelqu'un a téléphoné.",
+              "Quelques-uns ont téléphoné."
+            ],
+            "answer": 0
+          },
+          {
+            "say": "Chacune a son verre.",
+            "options": ["Chacun a son verre.", "Chacune a son verre."],
+            "answer": 1
+          },
+          {
+            "say": "Quelque chose a changé.",
+            "options": [
+              "Quelque chose a changé.",
+              "Quelques choses ont changé."
+            ],
+            "answer": 0
+          },
+          {
+            "say": "J'ai plusieurs idées.",
+            "options": ["J'ai quelques idées.", "J'ai plusieurs idées."],
+            "answer": 1
+          }
+        ]
+      }
+    ],
+    "speak": [
+      "Bon. Il y a [[quelques]] chips, et [[les quelques]] olives de dimanche.",
+      "Tu as dit « trois ou quatre ». [[Plusieurs]] fois.",
+      "Regarde. [[Chaque]] verre est sale. [[Chaque]] assiette aussi.",
+      "D'accord. Alors moi aussi, j'invite [[quelques]] amies. [[Chacune]] avec son verre."
+    ],
+    "quiz": [
+      {
+        "s": "'A few minutes'",
+        "options": [
+          "quelques minutes",
+          "quelques de minutes",
+          "quelque minute"
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'Several times'",
+        "options": ["plusieures fois", "plusieurs de fois", "plusieurs fois"],
+        "answer": 2
+      },
+      {
+        "s": "___ matin, je marche une heure.",
+        "options": ["Chaques", "Chaque", "Chacun"],
+        "answer": 1
+      },
+      {
+        "s": "Chaque invité ___ un verre.",
+        "options": ["a", "ont", "avons"],
+        "answer": 0
+      },
+      {
+        "s": "'Each of us'",
+        "options": ["chaque de nous", "chaque nous", "chacun de nous"],
+        "answer": 2
+      },
+      {
+        "s": "'Several of my friends'",
+        "options": [
+          "plusieurs mes amis",
+          "plusieurs de mes amis",
+          "plusieurs d'amis"
+        ],
+        "answer": 1
+      },
+      {
+        "s": "'Someone has called.'",
+        "options": [
+          "Quelqu'un a appelé.",
+          "Quelques ont appelé.",
+          "Quelque chose a appelé."
+        ],
+        "answer": 0
+      },
+      {
+        "s": "'One euro each'",
+        "options": ["chaque un euro", "un euro chaque", "un euro chacun"],
+        "answer": 2
+      }
+    ]
+  },
+  "clips": [
+    "Au fait, j'ai invité quelques amis ce soir.",
+    "Ce soir ? Quelques amis, c'est combien ?",
+    "Trois ou quatre. Juste mes quelques amis du bureau.",
+    "Bon. Il y a quelques chips, et les quelques olives de dimanche.",
+    "Parfait ! Tu vois, c'est simple.",
+    "Et ils arrivent à quelle heure ?",
+    "Dans quelques minutes.",
+    "Lucas. Je suis en pyjama.",
+    "Lucas. Il y a onze personnes dans le salon.",
+    "Oui. Quelques amis.",
+    "Onze, c'est pas quelques amis. C'est une équipe de foot.",
+    "Bon, j'ai invité plusieurs collègues. Et Julie est venue avec plusieurs amies.",
+    "Tu as dit « trois ou quatre ». Plusieurs fois.",
+    "J'ai peut-être envoyé le message à plusieurs groupes.",
+    "On a quelques olives, Lucas. Pour onze personnes.",
+    "On peut les couper en plusieurs morceaux.",
+    "Chaque fois, c'est pareil. Tu invites, et moi, je range.",
+    "C'est pas juste ! Je fais la vaisselle chaque jour.",
+    "Chaque jour ? Chaque semaine, Lucas. Le dimanche.",
+    "Chaque dimanche, oui. C'est régulier.",
+    "Regarde. Chaque verre est sale. Chaque assiette aussi.",
+    "C'est normal. Chaque invité a pris un verre.",
+    "Il y a trente verres, Lucas. Pour onze invités.",
+    "Chaque invité a perdu son verre plusieurs fois.",
+    "Plusieurs de mes amis ont écrit. Ils ont adoré la soirée.",
+    "Et quelques-uns de tes amis ont cassé des verres.",
+    "C'est rien. Samedi prochain, chacun apporte son verre.",
+    "Samedi prochain ? Et on mange quoi ?",
+    "Chacun de nous fait un plat, et mes amis donnent un euro chacun.",
+    "D'accord. Alors moi aussi, j'invite quelques amies. Chacune avec son verre.",
+    "Quelques amies… c'est combien ?",
+    "Plusieurs.",
+    "Quelqu'un a téléphoné.",
+    "Chacune a son verre.",
+    "Quelque chose a changé.",
+    "J'ai plusieurs idées."
+  ],
+  "clip_who": [
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "L",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+  ]
+}

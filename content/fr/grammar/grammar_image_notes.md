@@ -398,3 +398,117 @@ Inside a car on a narrow country road, seen from the back seat. Lucas driving, h
 **4. Monsieur** (4.jpg)
 
 Hallway or home office, morning. Lucas in a shirt and tie on top and pyjama bottoms and slippers below, standing very straight with his phone to his ear and a serious, professional face. Emma leaning in the doorway behind him with a coffee pot and a cup, giving a small, mocking bow like a waiter in a grand hotel.
+
+## C23: De après une quantité : beaucoup de, un kilo de, pas de
+Folder: img\grammar\fr\c023_quantite_de\
+
+**1. Les courses** (1.jpg)
+
+Hallway by the front door, morning. Lucas ready to go out, a shopping bag over his shoulder and the car keys in one hand, holding up a small notepad with a single short scribble on it (a wavy line, no readable text) and looking pleased with himself. Emma beside him, an empty oil bottle in one hand and an empty flour packet in the other, looking at the notepad with one eyebrow raised.
+
+**2. Cinq kilos** (2.jpg)
+
+Kitchen, an hour later. The table buried under tomatoes: full bags, a wooden crate, two or three tomatoes rolling off the edge. Lucas unpacking proudly, three wedges of hard yellow cheese lined up in front of him. Emma standing with her hands on her hips, staring at the tomatoes. No rice and no oil anywhere.
+
+**3. Les crêpes** (3.jpg)
+
+Kitchen, Sunday morning. Lucas in an apron, a frying pan in one hand and a whisk in the other, full of energy. Emma at the open cupboard, showing him its bare shelf with one hand and holding an empty egg box open in the other. On the worktop behind them, the mountain of tomatoes, hardly smaller.
+
+**4. Le dîner** (4.jpg)
+
+Dinner table, evening. Three dishes, all red: a tureen of tomato soup, a tomato salad, a dish of stuffed tomatoes. Emma with a soup spoon just lowered from her lips and a puzzled frown, holding up a white paper packet (blank label) in her other hand. Lucas across the table, his proud smile just beginning to fade.
+
+## C24: Beaucoup, un peu, assez, trop : avec un nom, un verbe, un adjectif
+Folder: img\grammar\fr\c024_beaucoup_trop\
+
+**1. Six tasses** (1.jpg)
+
+Kitchen, morning. Lucas slumped at the table in his dressing gown, eyes half closed, both hands round a coffee cup. Five more used cups stand in a row in front of him. Emma stands opposite, wide awake, counting the cups with one pointing finger, her eyebrows up.
+
+**2. Les baskets** (2.jpg)
+
+A sports shop, in front of a wall of running shoes. Lucas sits on the fitting bench with one foot squeezed into a running shoe that is clearly too small, wincing through a brave smile. On a stand beside him, a very flashy pair with a blank price tag. Emma stands over him holding out an open shoebox with a bigger pair, one eyebrow raised.
+
+**3. Le footing** (3.jpg)
+
+A park on a sunny morning, a wide and perfectly flat path. Lucas in brand-new bright running shoes, bent over with his hands on his knees, red in the face and out of breath. Emma beside him, upright and fresh, a water bottle in her hand, plainly just walking. Behind them an elderly lady with a small dog is overtaking them at a stroll.
+
+**4. Le champion** (4.jpg)
+
+Living room, evening. Lucas lying flat on the sofa, still in his running clothes, feet up on a cushion, the new running shoes placed neatly on the floor beside him, one weak hand raised. Emma standing in the doorway holding a pizza box, looking at him without much pity. Behind her, the dining table with nothing on it.
+
+## C25: Quelques, plusieurs, chaque : et chacun, chacune
+Folder: img\grammar\fr\c025_quelques_plusieurs_chaque\
+
+**1. Quelques amis** (1.jpg)
+
+Living room, early evening. Emma on the sofa in pyjamas and slippers, a small bowl with a few crisps and a saucer with four olives on the low table in front of her, staring at Lucas. Lucas standing near the front door, cheerful and relaxed, his phone in one hand, the other hand raised in a calming gesture.
+
+**2. Onze** (2.jpg)
+
+The same living room, now crowded: eleven guests standing and sitting everywhere, talking and laughing, coats piled on a chair. In the foreground Emma, now dressed, holds out a saucer with four olives and looks at Lucas. Lucas, beside her, holds up one olive between two fingers and studies it, a small knife in his other hand.
+
+**3. Chaque fois** (3.jpg)
+
+Kitchen, the next morning. The worktop and the table covered with dirty glasses, far too many of them, and a stack of plates. Emma in rubber gloves at the sink, holding one glass up to the light. Lucas beside her in a T-shirt, a tea towel over his shoulder, shrugging with both hands open.
+
+**4. Chacun** (4.jpg)
+
+Kitchen table, late morning, the clean glasses stacked in rows behind them. Lucas sitting with his phone, very pleased with himself, a small jar with a few coins in it on the table in front of him. Emma standing opposite, typing on her own phone with a small smile, not looking at him.
+
+## C26: Tout, toute, tous, toutes : tout le monde, tous les jours
+Folder: img\grammar\fr\c026_tout_tous\
+
+**1. Tout le gâteau** (1.jpg)
+
+Kitchen, evening. On the worktop a cake stand, empty except for crumbs and a small heap of birthday candles. Emma just home, coat still on and her bag on her shoulder, pointing at the stand with her eyebrows up. Lucas leaning against the fridge, a fork in his hand and a trace of chocolate at the corner of his mouth, studying the ceiling.
+
+**2. Pas du tout** (2.jpg)
+
+The same kitchen, late at night, the window dark. Lucas holds out a handful of birthday candles like a peace offering, with a hopeful smile. Emma faces him with her arms crossed, an empty chocolate wrapper (blank, no lettering) pinched between two fingers. The empty cake stand between them.
+
+**3. Tout le monde** (3.jpg)
+
+Living room, Sunday lunchtime, full of Emma's family: cousins and aunts chatting, a grandmother in an armchair. In the foreground Lucas, dark circles under his eyes and flour on his jumper, proudly holds a plate with a small, pale, lopsided cake and one candle in it. Emma beside him looks down at the cake with one eyebrow raised.
+
+**4. Tous les deux jours** (4.jpg)
+
+The living room that evening, after the party: empty cups and plates on the low table, a paper garland hanging loose. Emma on the sofa with her shoes off, one firm finger raised. Lucas beside her, already wearing an apron, holding the empty cake plate against his chest and counting on the fingers of his free hand.
+
+## C27: En avec une quantité : j'en ai trois, il y en a, je les ai tous
+Folder: img\grammar\fr\c027_en_quantite\
+
+**1. Des œufs** (1.jpg)
+
+Kitchen, late morning. Emma in an apron at the worktop, a mixing bowl, a bag of flour (blank, no lettering) and an empty tart tin in front of her, turned towards the fridge with four fingers held up. Lucas at the open fridge, holding an egg box open towards her with a small apologetic smile: one single egg in it. Behind him on the draining rack, a large frying pan and one plate.
+
+**2. J'en ai acheté trois** (2.jpg)
+
+Back garden, afternoon. Three brown hens pecking at the lawn beside a brand-new little wooden hen house. Lucas stands among them with his arms spread like a showman, an empty shopping bag hanging from one hand. Emma in the kitchen doorway, still in her apron, arms crossed, looking at the hens and not at him.
+
+**3. Il y en a trop** (3.jpg)
+
+The kitchen, a month later, overrun with eggs: bowls full of them, egg boxes stacked on the table, eggs in the fruit bowl, the fridge door open on shelves of eggs. Emma in the middle, an open egg box in each hand, looking around her. Lucas at the cooker with a frying pan in one hand and a whisk in the other, perfectly happy. Outside the window, a brown hen on the sill looking in.
+
+**4. Il en reste trois** (4.jpg)
+
+The same kitchen, tidy again and strangely bare: no eggs in sight. Emma at the open fridge, holding out a small bowl with exactly three eggs in it, one eyebrow raised; her empty tart tin waits on the worktop. Lucas at the back door, already pulling on his jacket, car keys in one hand, pointing a thumb towards the garden, where the three hens can be seen through the glass.
+
+## C28: Peu, un peu, très peu : peu de temps ou un peu de temps ?
+Folder: img\grammar\fr\c028_peu_un_peu\
+
+**1. Un peu de place** (1.jpg)
+
+A garage on Saturday morning, packed with plain cardboard boxes (no lettering) stacked to the ceiling, an old floor lamp and a pile of books among them. One narrow gap on the left, just wide enough for the bicycle leaning in it. Lucas stands among the boxes pointing proudly at the gap. Emma in the open garage doorway, car keys dangling from one finger, the front of their car visible on the drive behind her, looking at the gap and then at the car.
+
+**2. Peu de monde** (2.jpg)
+
+A village flea market in steady rain, almost deserted: wet paving, a few empty stalls, one distant passer-by. Lucas behind a trestle table under a dripping parasol, with books, cups and the tall floor lamp wearing a blank price tag; three folded umbrellas are tucked under his arm. Emma in front of the table under her own umbrella, holding the lamp's price tag between two fingers. At the next stall, a cheerful man beside a bucket full of umbrellas.
+
+**3. Si peu de clients** (3.jpg)
+
+The same garage that evening, exactly as full as before, lamp included. The car is parked outside with its boot open. Lucas is carrying in a cardboard box of a different colour from the others, umbrella handles sticking out of the top; five more boxes of that colour are already stacked by the door. Emma stands in front of them counting on her fingers, eyebrows up.
+
+**4. Il en reste très peu** (4.jpg)
+
+The kitchen, evening. Lucas sits at the table in a damp jumper, mid-yawn, two small coins (blank, no numbers) lined up in front of him and a single baguette lying on the table. A wet umbrella hangs from the back of his chair, dripping. Emma leans against the worktop with her arms crossed, looking at the two coins with a small smile.
