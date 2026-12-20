@@ -512,3 +512,41 @@ The same garage that evening, exactly as full as before, lamp included. The car 
 **4. Il en reste très peu** (4.jpg)
 
 The kitchen, evening. Lucas sits at the table in a damp jumper, mid-yawn, two small coins (blank, no numbers) lined up in front of him and a single baguette lying on the table. A wet umbrella hangs from the back of his chair, dripping. Emma leans against the worktop with her arms crossed, looking at the two coins with a small smile.
+
+## C29: Aucun, certains, la plupart : aucune idée, certains jours, la plupart des gens
+Folder: img\grammar\fr\c029_aucun_certains_la_plupart\
+
+**1. Aucun problème** (1.jpg)
+
+Kitchen, midday. Lucas just back from the forest in muddy boots and a rain jacket, proudly holding out a wicker basket heaped with wild mushrooms of every shape and colour, one bright red one sitting on top. An old, yellowed book with a worn blank cover is tucked under his arm. Emma faces him with her arms crossed, leaning slightly back, her eyes on the red mushroom.
+
+**2. La plupart du temps** (2.jpg)
+
+The kitchen table, early afternoon, covered with a plain tea towel. The mushrooms are sorted into two heaps: a big one on the right, a small heap of odd-looking ones on the left. Lucas sits with a magnifying glass in one hand and the old book open in front of him (its pages show only faded drawings of mushrooms, no writing; a few pages are stuck together). Emma stands behind him with a cup in her hand, pointing at the small heap on the left.
+
+**3. Il en reste aucun** (3.jpg)
+
+The hallway by the front door, mid-afternoon. Lucas just back from the pharmacy, coat on, tilting the wicker basket towards Emma to show the inside: empty except for one shiny brown chestnut and a few yellow autumn leaves. His face is brave. Emma, holding the chestnut up between two fingers, looks from it to him with one eyebrow raised.
+
+**4. Sans aucun doute** (4.jpg)
+
+The kitchen, evening. Lucas at the cooker in an apron, cheerfully tipping a golden omelette in a frying pan. On the worktop beside him, a shop punnet of neat white mushrooms (blank label, no lettering) and a paper market bag. Emma sits at the table with a fork in her hand, looking at the punnet with a small smile. The chestnut sits alone on the table like a trophy; the old book is closed on a shelf, the empty basket on the floor.
+
+## C30: Plus, moins, autant : plus de livres, moins de vingt kilos, autant que toi
+Folder: img\grammar\fr\c030_plus_moins_autant\
+
+**1. Autant de livres que de jours** (1.jpg)
+
+Bedroom, the evening before a trip. Two open suitcases side by side on the bed: Emma's neatly packed, folded clothes and several pairs of shoes; Lucas's holds a few jumpers and a tall stack of seven thick books (plain covers, no lettering). Lucas stands by his suitcase hugging one more book against his chest, his free hand raised in a calm, reasonable gesture. Emma, a pair of shoes in one hand, points at the stack of books with the other.
+
+**2. Plus de vingt kilos** (2.jpg)
+
+The bathroom. Lucas's bulging suitcase stands upright on the bathroom scales; Lucas crouches beside it, peering at the dial (a needle far to the right, no numbers) with a wince. Emma stands in the doorway with her own suitcase neatly at her feet, her phone in one hand (screen blank) and three fingers of the other hand held up.
+
+**3. Un livre de moins** (3.jpg)
+
+The bedroom again. A heap of rolled-up socks on the bed beside Lucas's suitcase, where the seven thick books still sit untouched. Lucas holds up two pairs of socks, one in each hand, with the face of a man who has made a great sacrifice. Emma stands with her arms crossed, looking past the socks at the stack of books, one eyebrow raised.
+
+**4. Plus de place** (4.jpg)
+
+The bedroom, later. Lucas's suitcase lies open and half empty, two jumpers and two pairs of socks lost in it; he shows off the empty space with both hands, delighted. Beside it Emma's suitcase is crammed and will not close, the stack of thick books (plain covers) wedged on top of her clothes. Emma leans on the lid with one hand, looking not at the suitcase but at Lucas.
