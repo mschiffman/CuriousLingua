@@ -103,6 +103,15 @@ def one(L):
                     embed[f"{base}{p['audio']}.{L.get('aud_ext', 'mp3')}"] = uri(f, None if full else small(f))
                 else:
                     missing.append(p["audio"])
+    if L.get("slow_dir") and L.get("slow_ext") and "pending" not in L["slow_ext"]:   # a shadowing lesson's slow, clear takes, as recorded
+        split = {c.get("clip") or c["n"] for c in L.get("chunks", []) if c.get("te")}   # clips that also have a phrase-by-phrase take
+        for n in sorted({c.get("clip") or c["n"] for c in L.get("chunks", [])}):
+            for name in [f"{n:02d}"] + ([f"echo/{n:02d}"] if n in split else []):
+                f = lib.find(f"media/{L['slow_dir']}{name}.mp3")
+                if f:
+                    embed[f"{C['media_base']}{L['slow_dir']}{name}.{L['slow_ext']}"] = uri(f)
+                else:
+                    missing.append(f"slow {name}")
     ver = "?v=" + L["audio_ver"] if L.get("audio_ver") else ""   # the page asks for the recording and glossary clips with this tag
     if L.get("audio_file"):
         f = lib.find("media/" + L["audio_file"])

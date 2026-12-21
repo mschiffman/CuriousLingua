@@ -458,6 +458,45 @@ SHADOW = '''<section x-data="shadow" class="mt-6">
 <p x-show="pending" x-cloak class="mt-4 text-sm text-muted">The audio for this lesson is not recorded yet.</p>
 </section>'''
 
+# The five-step shadowing page ("ladder": true in the lesson file): listen, read and listen, echo, shadow slowly, shadow at
+# natural speed. Steps 3 and 4 play the lesson's slow, clear takes ("slow_dir", made by `audio.py slow`).
+SHADOW_LADDER = '''<section x-data="shadow" class="mt-6">
+<div class="rounded-2xl border border-line bg-card p-4">
+<p class="text-sm font-bold uppercase tracking-wide text-muted">Five steps</p>
+<div class="mt-2 flex flex-wrap gap-2">
+<button class="btn" :class="step === 1 && 'btn-on'" @click="setStep(1)">1 &middot; Listen</button>
+<button class="btn" :class="step === 2 && 'btn-on'" @click="setStep(2)">2 &middot; Read and listen</button>
+<button class="btn" :class="step === 3 && 'btn-on'" @click="setStep(3)">3 &middot; Echo</button>
+<button class="btn" :class="step === 4 && 'btn-on'" @click="setStep(4)">4 &middot; Shadow, slow</button>
+<button class="btn" :class="step === 5 && 'btn-on'" @click="setStep(5)">5 &middot; Shadow, natural</button>
+</div>
+<p class="mt-3 text-muted" x-show="step === 1">Just listen. No text yet: let your ears do the work.</p>
+<p class="mt-3 text-muted" x-show="step === 2" x-cloak>Listen again, and follow the words with your eyes.</p>
+<p class="mt-3 text-muted" x-show="step === 3" x-cloak>Slow and clear. The voice says a phrase, then waits. Say it back in the silence.</p>
+<p class="mt-3 text-muted" x-show="step === 4" x-cloak>Slow and clear, without stopping. Speak along with the voice, a split second behind it.</p>
+<p class="mt-3 text-muted" x-show="step === 5" x-cloak>Natural speed, no text. Copy the rhythm; the words will follow.</p>
+<p class="mt-2 text-sm text-muted" x-show="slowNow && !slowTake" x-cloak>The slow, clear recording is on its way. For now this is the usual recording, slowed down.</p>
+<div class="mt-4 flex flex-wrap items-center gap-2">
+<button class="btn btn-primary" :disabled="pending" :class="pending && 'opacity-40'" @click="start()">__PLAY__<span x-text="busy && !loop ? 'Stop' : 'Start'"></span></button>
+<button class="btn" :disabled="!(playing || busy)" :class="[P.held && 'btn-on', !(playing || busy) && 'opacity-40']" @click="togglePause()" x-text="P.held ? 'Resume' : 'Pause'"></button>
+<button class="btn" x-show="step === 1 || step === 5" :class="peek && 'btn-on'" @click="peek = !peek">Show the text</button>
+<button class="btn" x-show="finished && step < 5" x-cloak @click="setStep(step + 1)">Next step &rarr;</button>
+</div></div>
+<ol class="mt-5 space-y-3">
+<template x-for="c in chunks" :key="c.n"><li class="flex items-center gap-3 rounded-2xl border bg-card p-3 sm:p-4" :class="playing === c.n ? 'border-accent shadow-md' : 'border-line'">
+<button class="play small" :class="[pending && 'pending', playing === c.n && 'playing']" :disabled="pending" @click="one(c)" aria-label="Play">__PLAY__</button>
+<div class="min-w-0 flex-1">
+<p class="text-xl font-bold leading-snug" lang="__LANG__" x-show="!noText" x-text="c.text"></p>
+<p class="text-xl text-muted" x-show="noText" x-cloak>&bull; &bull; &bull;</p>
+<p class="mt-0.5 text-muted" x-show="c.tr && !noText" x-text="c.tr"></p>
+<p class="mt-0.5 text-sm font-bold text-good" x-show="turn === c.n" x-cloak>Your turn</p>
+</div>
+<button class="btn px-3" :class="loop === c.n && 'btn-on'" :disabled="pending" @click="one(c, true)" aria-label="Loop this chunk" title="Loop this chunk">__LOOP__</button>
+</li></template>
+</ol>
+<p x-show="pending" x-cloak class="mt-4 text-sm text-muted">The audio for this lesson is not recorded yet.</p>
+</section>'''
+
 QUIZ = '''<section x-data="quiz" x-show="qs.length" class="mt-12 rounded-2xl border border-line bg-card p-5 sm:p-6">
 <h2 class="text-2xl font-semibold">Check what stuck</h2>
 <div x-show="!over" class="mt-4">
@@ -1061,7 +1100,7 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
         tail = f'{data_script(L, r)}\n<script src="{r}assets/js/site.js"></script>\n<script defer src="{r}assets/js/alpine.min.js"></script>'
         return frame(rel, lib.lesson_title(L, parent), body, L["course"], tail, cls="site flex h-dvh flex-col overflow-hidden", foot=False, **seo)
 
-    shell = {"dialogue": LINES, "shadow": SHADOW, "practice": PRACTICE, "text": TEXT.replace("__ALT__", e(L.get("img_alt", "Picture goes here")))}.get(L.get("type"))
+    shell = {"dialogue": LINES, "shadow": SHADOW_LADDER if L.get("ladder") else SHADOW, "practice": PRACTICE, "text": TEXT.replace("__ALT__", e(L.get("img_alt", "Picture goes here")))}.get(L.get("type"))
     shell = {"words": WORDS, "hotspots": HOTSPOTS, "timeline": TIMELINE, "family": FAMILY}.get(L.get("type"), shell)
     if L.get("type") == "grammar":
         shell = grammar_shell(L, course["lang"])

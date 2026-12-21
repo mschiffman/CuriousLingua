@@ -90,6 +90,52 @@
       }).catch(() => end(false));
     });
   }
+  /* Slow, clear takes of a shadowing lesson, made by `tools/audio.py slow <lesson>`. LESSON.slow_dir holds two per clip
+     (same numbers), both read slowly by the voice itself:
+       NN.mp3        the sentence in one flow; a chunk's place in it is "ts": [start, end]
+       echo/NN.mp3   the sentence read phrase by phrase, with a real pause after each, so that every phrase can be played
+                     alone with silence on both sides; a chunk's place in it is "te": [start, end]
+     Until they are online ("slow_ext" pending) the slow steps play the usual clips slowed down. */
+  const SLOW = !!L.slow_dir && !!L.slow_ext && !/pending/.test(L.slow_ext);
+  const slowEls = {}, echoEls = {};
+  const slowUrl = (n, echo) => (/^https?:/.test(L.slow_dir) ? "" : BASE) + L.slow_dir + (echo ? "echo/" : "") + pad(n) + "." + L.slow_ext;
+  /* Plays chunks that follow each other inside one clip as one stretch of it: no seek between them, so the sentence
+     stays whole. onChunk(n) is called as the voice reaches each chunk. take: "echo" (the phrase-by-phrase take) or
+     "slow" (the slow take in one flow), when every chunk has its place in it; else the usual clip at `rate`.
+     The slow take asked for as "slow" plays at the lesson's "slow_rate" (default 1): for takes that came out at the
+     natural pace, so that step 4 is still slower than step 5. The echo take always plays as recorded.
+     Resolves with the seconds it took (0 if it could not play or was stopped). */
+  function playSpan(list, rate, take, onChunk) {
+    stop();
+    return new Promise((res) => {
+      if (pending || !list.length) return res(0);
+      const key = take === "echo" && SLOW && list.every((c) => c.te) ? "te" : take && SLOW && list.every((c) => c.ts) ? "ts" : "t";
+      const first = list[0], clip = first.clip || first.n, els = key === "te" ? echoEls : key === "ts" ? slowEls : clipEls;
+      const a = els[clip] || (els[clip] = new Audio(media(key === "t" ? clipUrl(clip) : slowUrl(clip, key === "te"))));
+      const speed = key === "t" ? rate || 1 : key === "ts" && take === "slow" ? +L.slow_rate || 1 : 1, ranged = list.every((c) => c[key]);
+      const from = ranged ? first[key][0] : 0, to = ranged ? list[list.length - 1][key][1] : Infinity;
+      a.playbackRate = speed; cur = a; done = res;
+      let on = 0;
+      const end = (ok) => {
+        clearInterval(tick); a.pause(); a.onended = null;
+        if (done === res) { done = null; cur = null; res(ok ? Math.max(((to === Infinity ? a.duration || 1 : to) - from) / speed, 0.1) : 0); }
+      };
+      const go = () => {
+        try { a.currentTime = from; } catch (e) {}
+        a.play().then(() => {
+          tick = setInterval(() => {
+            if (cur !== a) return;
+            if (a.currentTime >= to || a.ended) return end(true);
+            let n = first.n;
+            if (ranged) for (const c of list) { if (a.currentTime >= c[key][0] - 0.05) n = c.n; else break; }
+            if (n !== on) { on = n; if (onChunk) onChunk(n); }
+          }, 25);
+        }).catch(() => end(false));
+      };
+      a.onended = () => end(true); a.onerror = () => end(false);
+      if (a.readyState >= 1) go(); else a.addEventListener("loadedmetadata", go, { once: true });
+    });
+  }
   const common = () => ({
     pending, rate: 1, playing: 0, busy: false, run: 0,
     /* every new action takes a new run number; a sequence that wakes up under an old number stops quietly */
@@ -481,7 +527,56 @@
     /* ---- shadow: listen, then speak along with the voice ---- */
     Alpine.data("shadow", () => ({
       ...common(), chunks: L.chunks || [], mode: 1, loop: 0,
-      get noText() { return this.mode === 3; },
+      /* The five steps ("ladder": true in the lesson file): 1 listen, 2 read and listen, 3 echo (slow, a silence after each
+         phrase), 4 shadow slowly, 5 shadow at natural speed without the text. Steps 3 and 4 use the slow, clear take. */
+      step: 1, turn: 0, peek: false, finished: false, slowTake: SLOW,
+      get noText() { return L.ladder ? (this.step === 1 || this.step === 5) && !this.peek : this.mode === 3; },
+      get slowNow() { return this.step === 3 || this.step === 4; },
+      halt() { this.run++; this.busy = false; this.playing = 0; this.turn = 0; stop(); },
+      setStep(k) { this.halt(); this.loop = 0; this.step = k; this.peek = false; this.finished = false; },
+      /* the chunks, sentence by sentence: neighbours cut from the same clip are played as one stretch */
+      spans() {
+        const out = [];
+        for (const c of this.chunks) {
+          const last = out[out.length - 1];
+          if (last && c.clip && last[0].clip === c.clip) last.push(c); else out.push([c]);
+        }
+        return out;
+      },
+      async start() {
+        if (this.busy) { this.loop = 0; return this.halt(); }
+        this.halt(); this.loop = 0; this.finished = false;
+        const r = ++this.run, slow = this.slowNow, echo = this.step === 3;
+        this.busy = true;
+        for (const g of echo ? this.chunks.map((c) => [c]) : this.spans()) {
+          this.playing = g[0].n;
+          const d = await playSpan(g, slow ? 0.8 : 1, echo ? "echo" : slow ? "slow" : "", (n) => { this.playing = n; });
+          if (r !== this.run) return;
+          if (!d) break;
+          if (echo) { this.turn = g[0].n; await sleep(d * 1300 + 400); this.turn = 0; }   // the silence to say it back
+          else await sleep(slow ? 700 : 350);                                              // a breath between sentences
+          if (r !== this.run) return;
+        }
+        this.playing = 0; this.busy = false; this.finished = true;
+      },
+      /* one chunk alone: from the phrase-by-phrase take when it has one (clean silence on both sides, at every step),
+         else at the pace of the step; again and again when looped, with room to say it back */
+      async one(c, looped) {
+        const same = looped && this.loop === c.n;
+        this.halt(); this.loop = 0;
+        if (same) return;
+        const r = ++this.run, slow = this.slowNow;
+        if (looped) { this.loop = c.n; this.busy = true; }
+        for (;;) {
+          this.playing = c.n;
+          const d = await playSpan([c], slow ? 0.8 : 1, c.te || this.step === 3 ? "echo" : slow ? "slow" : "");   // step 3 never speeds or slows a take
+          if (r !== this.run) return;
+          if (!d || !looped) break;
+          this.turn = c.n; await sleep(d * 1300 + 400); this.turn = 0;
+          if (r !== this.run) return;
+        }
+        this.loop = 0; this.playing = 0; this.busy = false;
+      },
       async seq(list, gap) {
         const r = ++this.run; this.busy = true;
         for (const c of list) {

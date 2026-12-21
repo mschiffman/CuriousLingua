@@ -2591,7 +2591,7 @@
   "title": "Tellement, tant, pas mal de, plein de : tellement de photos, plein de mouettes",
   "clips": 36,
   "images": 0,
-  "audio": "pending",
+  "audio": "wired",
   "quiz": false
  },
  {
@@ -6130,6 +6130,21 @@
   "type": "words",
   "title": "Say the Last Sound",
   "clips": 0,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/pronunciation/shadow_asteroid",
+  "url": "eng/pronunciation/shadow_asteroid.html",
+  "course": "eng",
+  "strand": "pronunciation",
+  "level": "b2",
+  "level_provisional": false,
+  "topic": "Shadowing practice",
+  "type": "shadow",
+  "title": "Shadowing: The Asteroid That Changed the Earth",
+  "clips": 12,
   "images": 0,
   "audio": "wired",
   "quiz": false

@@ -209,6 +209,23 @@ Finds every chunk inside its clip and writes its `"t": [start, end]`, then rebui
 - New takes are saved with their timings. Clips recorded before November 2026 are timed by Whisper the first time, which is a little less exact.
 - After a `--redo` of a dialogue clip, run `chunks` again for its shadowing lesson: the timings of the new take are different.
 
+### Slow, clear takes for a five-step shadowing page
+
+For a shadowing lesson with `"ladder": true` and a `"slow_dir"` (model: `content\eng\pronunciation\shadow_asteroid.json`). The voice reads each sentence again, twice: in one flow (step 4), and phrase by phrase with a pause after each phrase (step 3, Echo, and the phrase buttons). The phrases are the lesson's chunks; the tool cuts only in the silences, never inside running speech.
+
+```
+python -E tools\audio.py slow eng/pronunciation/shadow_asteroid --test       one phrase-by-phrase take: is the pace right, does it stop after every phrase?
+python -E tools\audio.py slow eng/pronunciation/shadow_asteroid              all of them; lists them and asks before using characters
+python -E tools\audio.py slow eng/pronunciation/shadow_asteroid --redo 5     new takes of clip 5
+python -E tools\audio.py slow eng/pronunciation/shadow_asteroid --upload     to R2; sets "slow_ext" and rebuilds
+```
+
+- `--pause "[long pause]"` asks for longer pauses.
+- **The pace.** The tool asks the voice to read slowly (`--speed`, 0.8 if not said; 0.7 to 1.2), but the model decides, and `eleven_v4` ignored it (December 2026: the takes came out at the usual pace). So after recording, the tool times the one-flow takes against the usual clips and says whether the voice slowed down. When it did not, `"slow_rate": 0.8` in the lesson file makes step 4 play those takes at that speed; Echo always plays as recorded, since its slowness is the pauses.
+- For each echo take it prints the shortest pause between two phrases and the longest pause inside one. A take where the voice ran two phrases together is named, with the `--redo` to run.
+- After changing the lesson's chunks, record again (`--redo` the clips you changed): the phrases of a take are the chunks it was made from.
+- Until the upload, steps 3 and 4 of the page play the usual clips slowed down, and say so.
+
 ### Link a lesson to its YouTube video
 
 The videos are not shown on the site; each lesson page links to its own. After posting a video, add its address to the lesson file, under `"code"`:

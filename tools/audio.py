@@ -15,6 +15,14 @@
                                                      maison.mp3); --redo maison.mp3 for a new take. Then `upload` as usual
     python -E tools/audio.py shadow <dialogue>       draft a shadowing lesson from a dialogue: its sentences, as parts of the same clips
     python -E tools/audio.py chunks <shadow lesson>  find each chunk inside its clip and write its "t": [start, end]. Uses no characters
+    python -E tools/audio.py slow <shadow lesson>    the takes of a five-step shadowing lesson (its "slow_dir"). Two per clip: the sentence in
+                                                     one flow, and phrase by phrase with a pause after each (echo/), so that a phrase is never
+                                                     cut out of running speech. Writes each chunk's place in them ("ts", "te"). The voice is
+                                                     asked to read slowly (--speed, 0.8 if not said), but a model may ignore that (eleven_v4
+                                                     did, December 2026): the tool measures the pace it got and says so; step 4 is then slowed
+                                                     by the lesson's "slow_rate". Lists the takes and asks first. --test: one echo take only, to hear the pace and the pauses; --redo 3 5: new
+                                                     takes of those clips; --pause "[long pause]": another pause tag; then
+                                                     `slow <lesson> --upload` sends them to R2
     python -E tools/audio.py pages <story>           one clip per page of a picture story (p01.mp3 ...), read in one go, for Play page;
                                                      each chunk's place in it is written into the page. --redo 3 for a new take
     python -E tools/audio.py narrate <reading text>  read a reading text in one take (its "audio_file"), time every sentence in it,
@@ -108,13 +116,13 @@ def balance():
     return sub["character_limit"] - sub["character_count"], sub["character_limit"]
 
 
-def tts(text, voice, model, dest):
-    """One take, saved to dest. The request also asks for the time of every character and saves that beside the
+def tts(text, voice, model, dest, speed=None):
+    """One take, saved to dest. speed: ElevenLabs' own pace, 0.7 (slowest) to 1.2, for a slow, clear take. The request also asks for the time of every character and saves that beside the
     take (NN.json), so `chunks` can find phrases inside the clip later without paying for new takes."""
     if not voice:
         sys.exit('no voice to read this with: give the course a "voice" in assets/data/voices.json, or the lesson its own ("voice": {"narrator": "<voice id>"})')
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice}"
-    body = json.dumps({"text": text, "model_id": model}).encode()
+    body = json.dumps({"text": text, "model_id": model, **({"voice_settings": {"speed": speed}} if speed else {})}).encode()
     head = {"xi-api-key": env("ELEVENLABS_API_KEY"), "Content-Type": "application/json"}
     try:
         with urllib.request.urlopen(urllib.request.Request(url + "/with-timestamps?output_format=mp3_44100_192", data=body, headers=head)) as r:
@@ -592,6 +600,249 @@ def shadow(L):
     print(f"Split or join chunks there if you like (keep each chunk's \"clip\"), then: python -E tools\\audio.py chunks {L['course']}/pronunciation/shadow_{L['slug']}")
 
 
+PAUSE = "[pause]"   # what tells the voice to stop between two phrases of an echo take (Eleven v3 and v4 read audio tags, not SSML breaks)
+
+
+def slow_parts(L):
+    """(folder of the slow takes, {clip number: its chunks' texts}) of a five-step shadowing lesson"""
+    if L.get("type") != "shadow" or not L.get("slow_dir") or L["slow_dir"].startswith("http"):
+        sys.exit(f'{L["id"]}: a shadowing lesson with "slow_dir": "{L["id"]}/slow/" is needed')
+    parts = {}
+    for c in L.get("chunks", []):   # the chunks cut from one clip, put back together, are the sentence the voice reads
+        parts.setdefault(c.get("clip") or c["n"], []).append(lib.spoken(c["text"]))
+    return os.path.join(ROOT, "media", *L["slow_dir"].strip("/").split("/")), dict(sorted(parts.items()))
+
+
+def slow_takes(L, pause=PAUSE):
+    """[(kind, clip number, file, raw take, what the voice is given)]: for every clip the sentence in one flow ("flow"),
+    and, when it is cut into several phrases, the same sentence with a pause after each phrase ("echo", in echo/)."""
+    media, parts = slow_parts(L)
+    raw = os.path.join(ROOT, "media", "elevenlabs-raw", L["slow_dir"].strip("/").replace("/", "_"))
+    out = []
+    for n, p in parts.items():
+        out.append(("flow", n, os.path.join(media, f"{n:02d}.mp3"), os.path.join(raw, f"{n:02d}.mp3"), " ".join(p)))
+        if len(p) > 1:
+            out.append(("echo", n, os.path.join(media, "echo", f"{n:02d}.mp3"), os.path.join(raw + "_echo", f"{n:02d}.mp3"), f" {pause} ".join(p)))
+    return out
+
+
+def phrase_cuts(path, texts, al):
+    """Where each phrase of an echo take is: ([[start, end], ...], [pause in seconds after each phrase but the last]), or
+    None when a phrase's words are not found in the take. `al` is the time of every letter of the take (saved with it).
+    The letters say roughly where one phrase ends and the next begins; the cut itself is made in the sound, in the middle
+    of the longest silence found there (10 ms windows, 35 dB under the loudest part, at least 0.08 s long). A pause that
+    the voice merely held a word through is no silence: its length comes back as 0, and the cut falls between the letters.
+    Counting pauses is not enough: the voice also stops inside a phrase ("and yet / open the door") about as long."""
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    a, w = array.array("h", pcm[:len(pcm) // 2 * 2]), 160
+    db = [20 * math.log10(max(1.0, math.sqrt(sum(x * x for x in a[k:k + w]) / w)) / 32768) for k in range(0, len(a) - w + 1, w)]
+    if not db or not al:
+        return None
+    peak, quiet, total = max(db), [], len(db) * 0.01
+    for k, x in enumerate(db):
+        if x <= peak - 35:
+            if quiet and quiet[-1][1] == k:
+                quiet[-1][1] = k + 1
+            else:
+                quiet.append([k, k + 1])
+    quiet = [(q[0] * 0.01, q[1] * 0.01) for q in quiet if q[1] - q[0] >= 8]
+    line = []   # one (letter, start, end) per letter the voice was given
+    for ch, t0, t1 in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        line += [(x, t0, t1) for x in plain(ch)]
+    said, pos, spans = "".join(x[0] for x in line), 0, []
+    for t in texts:
+        want = plain(t)
+        k = said.find(want, pos)
+        if k < 0:
+            return None
+        spans.append((line[k][1], line[k + len(want) - 1][2]))
+        pos = k + len(want)
+    edges, pauses = [], []   # for each pair of neighbours: (where the first one ends, where the next one starts)
+    for (_, end), (start, _) in zip(spans, spans[1:]):
+        near = [q for q in quiet if q[1] > end - 0.2 and q[0] < start + 0.2]
+        if near:
+            q = max(near, key=lambda q: q[1] - q[0])
+            mid = (q[0] + q[1]) / 2
+            edges.append((min(q[0] + 0.15, mid), max(q[1] - 0.08, mid)))
+            pauses.append(round(q[1] - q[0], 2))
+        else:
+            mid = (end + start) / 2
+            edges.append((mid, mid))
+            pauses.append(0)
+    first = max(spans[0][0] - 0.08, 0)
+    out = [[round(lo, 2), round(hi, 2)] for lo, hi in zip([first] + [e[1] for e in edges], [e[0] for e in edges] + [total])]
+    return out, pauses
+
+
+def phrase_levels(path, cuts):
+    """How loud each phrase of a take is, in dB: the mean power of its 10 ms windows that hold sound (35 dB under the
+    loudest part of the take or more). Silence does not count, so a phrase with more air around it is not judged quieter."""
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    a, w = array.array("h", pcm[:len(pcm) // 2 * 2]), 160
+    pw = [sum(x * x for x in a[k:k + w]) / w for k in range(0, len(a) - w + 1, w)]
+    floor = max(pw) / 10 ** 3.5
+    out = []
+    for lo, hi in cuts:
+        part = [p for p in pw[int(lo * 100):int(hi * 100)] if p > floor] or [floor]
+        out.append(10 * math.log10(sum(part) / len(part)))
+    return out
+
+
+def level_phrases(src, dest, cuts, target, stereo):
+    """level(), for an echo take: every phrase is first brought to the same loudness (the voice lets a sentence fall
+    away towards its end, which is right in one flow and wrong for phrases played one by one), then the whole take to
+    the course loudness. The gain changes only in the middle of the silences between phrases. Made from the raw take
+    again each time, so the clip is encoded once. Returns (loudness, the phrases' gains in dB)."""
+    base = "pan=stereo|c0=c0|c1=c0,aresample=48000" if stereo else "aresample=44100"
+    end = speech_end(src)
+    if end:
+        base = f"atrim=end={end:.2f},afade=t=out:st={end - 0.06:.2f}:d=0.06," + base
+    loud = phrase_levels(src, cuts)
+    mid = sorted(loud)[len(loud) // 2]
+    gains = [max(-9.0, min(9.0, mid - x)) for x in loud]
+    edges = [0] + [round((cuts[k][1] + cuts[k + 1][0]) / 2, 3) for k in range(len(cuts) - 1)] + [9999]
+    even = ",".join(f"volume=volume={g:.2f}dB:enable='between(t,{edges[k]},{edges[k + 1]})'" for k, g in enumerate(gains) if abs(g) >= 0.2)
+    base += ("," + even) if even else ""
+    gain = target - lufs(src, base)
+    for _ in range(3):   # the limiter shaves some loudness off; correct for it
+        chain = f"{base},volume={gain:.2f}dB,alimiter=limit=0.891:level=false"
+        got = lufs(src, chain)
+        if abs(got - target) < 0.3:
+            break
+        gain += target - got
+    out = ["-b:a", "320k"] if stereo else ["-ac", "1", "-b:a", "192k"]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", chain, *out, dest], check=True)
+    return got, gains
+
+
+def slow(L, speed=0.8, redo=(), test=False, pause=PAUSE):
+    """The takes of a five-step shadowing lesson. Two per clip: the sentence in one flow, and the sentence phrase by phrase
+    with a pause after each phrase, so that the Echo step plays every phrase with silence on both sides instead of cutting
+    it out of running speech. Then each chunk's place in them is written into the lesson: "ts" (flow) and "te" (echo).
+    The voice is asked for `speed`, but the model decides: eleven_v4 read at its usual pace whatever was asked (December
+    2026). So the pace is measured, not assumed: the one-flow takes are timed against the usual clips of the same
+    sentences, and when the voice did not slow down the tool says so and names the lesson's "slow_rate" as the remedy."""
+    if not 0.7 <= speed <= 1.2:
+        sys.exit("--speed is between 0.7 (slowest) and 1.2")
+    takes = slow_takes(L, pause)
+    clips = sorted({t[1] for t in takes})
+    for n in redo:
+        if n not in clips:
+            sys.exit(f"--redo: no clip {n} (they are {', '.join(str(k) for k in clips)})")
+    todo = [t for t in takes if t[1] in redo or not os.path.exists(t[2])]
+    if test:   # the hardest take: the phrase-by-phrase reading with the most pauses
+        todo = sorted([t for t in takes if t[0] == "echo"] or takes, key=lambda t: -t[4].count(pause))[:1]
+    voice, model = narrator(L)
+    print(f"{L['id']}: {len(takes)} slow take(s) in all, {len(takes) - len(todo)} already there  ->  {os.path.dirname(takes[0][2])}")
+    for kind, n, _, _, say in todo:
+        print(f"   {kind} {n:02d}  {speed:.2f}  {say}")
+    if todo:
+        chars = sum(len(t[4]) for t in todo)
+        try:
+            left = "{:,} characters left".format(balance()[0])
+        except Exception:
+            left = "the balance could not be read"
+        if input(f"Record {len(todo)} take(s), {chars} characters ({left})? (Y/N) ").strip().lower() not in ("y", "yes"):
+            print("Nothing recorded.")
+            return
+        stamp = "_replaced_" + datetime.datetime.now().strftime("%y%m%d-%H%M%S")
+        for kind, n, dest, rawf, say in todo:
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            os.makedirs(os.path.dirname(rawf), exist_ok=True)
+            for f in (dest, rawf, rawf[:-4] + ".json"):
+                if os.path.exists(f):   # a new take: the old one is moved aside, not deleted
+                    aside = os.path.join(os.path.dirname(rawf), stamp)
+                    os.makedirs(aside, exist_ok=True)
+                    shutil.move(f, os.path.join(aside, ("" if f == dest else "raw_") + os.path.basename(f)))
+            tts(say, voice, model, rawf, speed=speed)
+            got = level(rawf, dest, VOICES[L["course"]]["lufs"], stereo=L["course"] == "eng")
+            print(f"   {kind} {n:02d}.mp3 {got:6.1f} LUFS  {duration(dest):5.1f} s")
+    # each chunk's place in the takes
+    numbered = [dict(c, clip=c.get("clip") or c["n"]) for c in L["chunks"]]
+    ts, lost = ({}, []) if test else chunk_times(dict(L, aud_dir=L["slow_dir"], chunks=numbered))   # in one flow: by the times of the letters, as `chunks`
+    te, bad = {}, []
+    for kind, n, dest, rawf, say in (todo if test else takes):
+        if kind != "echo" or not os.path.exists(dest):
+            continue
+        group = [c for c in numbered if c["clip"] == n]
+        echo = dict(L, aud_dir=L["slow_dir"].strip("/") + "/echo/")
+        found = phrase_cuts(dest, [lib.spoken(c["text"]) for c in group], timings(echo, [n])[n])
+        if not found:
+            bad.append(n)
+            print(f"   echo {n:02d}: the words of a phrase were not found in this take. A new take: --redo {n}")
+            continue
+        cuts, pauses = found
+        te.update({c["n"]: t for c, t in zip(group, cuts)})
+        if os.path.exists(rawf):   # every phrase at the same loudness (the times do not move: only the gain changes, in the silences)
+            _, gains = level_phrases(rawf, dest, cuts, VOICES[L["course"]]["lufs"], stereo=L["course"] == "eng")
+            print(f"   echo {n:02d}: phrases evened out, {min(gains):+.1f} to {max(gains):+.1f} dB")
+            again = phrase_cuts(dest, [lib.spoken(c["text"]) for c in group], timings(echo, [n])[n])   # a quiet phrase made louder has a little less silence around it
+            if again:
+                te.update({c["n"]: t for c, t in zip(group, again[0])})
+        joined = [group[k]["text"] + " / " + group[k + 1]["text"] for k, p in enumerate(pauses) if not p]
+        if joined:
+            bad.append(n)
+        print(f"   echo {n:02d}: {len(group)} phrases, pauses between them {min(pauses):.2f} to {max(pauses):.2f} s"
+              + ("".join(f"\n      <<< no silence between: {x}" for x in joined) + f"\n      a new take: --redo {n} (or --pause \"[long pause]\")" if joined else ""))
+    if test:
+        print(f"Listen to {todo[0][2]}: is the pace right, and does the voice stop after every phrase?")
+        print(f"Longer pauses: slow {L['id']} --test --redo {todo[0][1]} --pause \"[long pause]\". Good: run it again without --test.")
+        print("(--speed 0.75 asks for a slower reading, 0.7 to 1.2, but eleven_v4 ignores it: the full run measures the pace and says what it got.)")
+        return
+    doc = json.load(open(L["file"], encoding="utf-8"))
+    for mine, c in zip(doc["chunks"], L["chunks"]):
+        for key, times in (("ts", ts), ("te", te)):
+            if c["n"] in times:
+                mine[key] = times[c["n"]]
+            else:
+                mine.pop(key, None)   # not found: this chunk is played from the next best take
+    open(L["file"], "w", encoding="utf-8", newline="\n").write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+    for c, why in lost:
+        print(f"{c['n']:>3}  NO TIME in the flow take: {why}  | {c['text']}")
+    print(f"{L['id']}: {len(te)} phrase(s) placed in the echo takes, {len(ts)} chunk(s) in the flow takes" + (f"; echo takes to redo: {bad}" if bad else "") + ".")
+    pace = [(duration(t[2]), duration(lib.clip_file(L, t[1]))) for t in takes
+            if t[0] == "flow" and os.path.exists(t[2]) and os.path.exists(lib.clip_file(L, t[1]) or "")]
+    if pace:   # did the voice slow down? the one-flow takes against the usual clips of the same sentences
+        mine, usual = sum(p[0] for p in pace), sum(p[1] for p in pace)
+        print(f"Pace: the one-flow takes last {mine:.1f} s, the usual clips of the same sentences {usual:.1f} s ({mine / usual:.2f} times as long).")
+        if speed < 0.95 and mine / usual < 1 + (1 / speed - 1) / 2:
+            rate = L.get("slow_rate")
+            print(f"   <<< THE VOICE DID NOT SLOW DOWN: speed {speed:.2f} was asked for, and this model ignored it. --speed changes nothing for this voice.")
+            print(f"   Step 4 plays these takes at the lesson's \"slow_rate\": " + (f"it is {rate}." if rate else "there is none yet. Put  \"slow_rate\": 0.8  in the lesson file."))
+    print(f"Listen to them in {os.path.dirname(takes[0][2])} (and its echo folder); a new take of a clip: --redo <number>.")
+    print(f"Then: python -E tools\\audio.py slow {L['id']} --upload")
+
+
+def slow_upload(L):
+    """Sends the slow takes to R2 and stamps "slow_ext" in the lesson file, so the page starts using them."""
+    takes = slow_takes(L)
+    gone = [f"{t[0]} {t[1]:02d}" for t in takes if not os.path.exists(t[2])]
+    if gone:
+        sys.exit(f"missing slow takes, not uploading: {gone}")
+    media, prefix = slow_parts(L)[0], L["slow_dir"].strip("/") + "/"
+    names = [os.path.relpath(t[2], media).replace(os.sep, "/") for t in takes]
+    s3 = r2()
+    md5 = lambda f: hashlib.md5(open(os.path.join(media, f), "rb").read()).hexdigest()
+    online = {}
+    for pg in s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET, Prefix=prefix):
+        online.update({o["Key"]: o["ETag"].strip('"') for o in pg.get("Contents", [])})
+    todo = [f for f in names if online.get(prefix + f) != md5(f)]
+    for f in todo:
+        s3.upload_file(os.path.join(media, f), BUCKET, prefix + f, ExtraArgs={"ContentType": "audio/mpeg"})
+    print(f"R2 {prefix}: {len(online)} already online, {len(todo)} uploaded")
+    ext = L.get("slow_ext", "mp3?v=pending")
+    if todo or "pending" in ext:
+        ext = "mp3?v=" + datetime.datetime.now().strftime("%y%m%d%H%M")
+        src = open(L["file"], encoding="utf-8").read()
+        new = re.sub(r'"slow_ext":\s*"[^"]*"', f'"slow_ext": "{ext}"', src, count=1)
+        if new == src:
+            sys.exit(f'could not find "slow_ext" in {L["file"]}: set it to "{ext}" by hand')
+        open(L["file"], "w", encoding="utf-8", newline="\n").write(new)
+        print(f"slow_ext set to {ext}")
+    import build
+    build.main()
+
+
 def word_file(text):
     """maison -> maison.mp3, porte d'entrée -> porte_d_entree.mp3: the file a word's clip is saved under"""
     import unicodedata
@@ -907,6 +1158,12 @@ if __name__ == "__main__":
         shadow(get(a[1]))
     elif a[0] == "chunks" and len(a) > 1:
         chunks(get(a[1]))
+    elif a[0] == "slow" and len(a) > 1:
+        if "--upload" in a:
+            slow_upload(get(a[1]))
+        else:
+            slow(get(a[1]), speed=float(a[a.index("--speed") + 1]) if "--speed" in a else 0.8, redo=nums("--redo"), test="--test" in a,
+                 pause=a[a.index("--pause") + 1] if "--pause" in a else PAUSE)
     elif a[0] == "pages" and len(a) > 1:
         pages(get(a[1]), nums("--redo"))
     elif a[0] == "narrate" and len(a) > 1:
