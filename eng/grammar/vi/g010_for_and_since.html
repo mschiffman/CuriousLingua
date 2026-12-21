@@ -50,7 +50,7 @@ button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:
 button:disabled{opacity:.55;cursor:default}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .tabs button{padding:6px 10px;min-height:36px;font-size:14px}
-.tabs button.on{background:var(--accbg);border-color:var(--acc);color:var(--acc);font-weight:600}
+.tabs button.on,.row button.on{background:var(--accbg);border-color:var(--acc);color:var(--acc);font-weight:600}
 .stage{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#d9efe9,#f6ead2);display:grid;place-items:center;text-align:center;color:#47605b;position:relative}
 .stage img{width:100%;height:100%;object-fit:cover;display:block}
 .stage .ph{padding:12px}
@@ -128,31 +128,31 @@ const IMG = {"s1": "data:image/jpeg;base64,/9j/2wBDAAgICAgJCAkKCgkNDgwODRMREBARE
 const PAGE = {"lang": "vi", "pages": {"my": "../../../eng/grammar/g010_for_and_since.html", "en": "../../../eng/grammar/en/g010_for_and_since.html", "es": "../../../eng/grammar/es/g010_for_and_since.html", "hi": "../../../eng/grammar/hi/g010_for_and_since.html", "vi": "../../../eng/grammar/vi/g010_for_and_since.html"}};  // {lang, pages}: the chapter has one page per explanation language (tools/grammar_chapter.py). lang: this page's, null on the chapter's own page
 const LANGNAME = {my:"မြန်မာ",en:"English",es:"Español",vi:"Tiếng Việt",hi:"हिन्दी",fr:"Français"};
 const UI = {
- es:{zoom:"Toca la imagen para verla más grande.",close:"Cerrar",yt:"Ver el video en YouTube",dl:"Descargar para usar sin internet",scenes:"Las escenas",play:"Reproducir",pause:"Pausa",all:"Mostrar todas las líneas",tr:"Mostrar traducción",tap:"Toca una línea para oírla otra vez.",
+ es:{zoom:"Toca la imagen para verla más grande.",close:"Cerrar",yt:"Ver el video en YouTube",dl:"Descargar para usar sin internet",scenes:"Las escenas",play:"Reproducir",pause:"Pausa",stop:"Detener",resume:"Continuar",all:"Mostrar todas las líneas",tr:"Mostrar traducción",tap:"Toca una línea para oírla otra vez.",
   notice:"Observa",rule:"La regla",sounds:"Pronuncia el final",mistakes:"Errores comunes",practice:"Práctica",speak:"Habla",quiz:"Prueba",
   see:"Ver la respuesta",check:"Comprobar",ok:"¡Correcto!",no:"Todavía no. Inténtalo otra vez.",ans:"Respuesta: ",score:"Puntos",again:"Empezar de nuevo",
   choose:"Elige la forma correcta",sort:"¿Cuál es?",type:"Escribe el verbo",fix:"Corrige la oración",hear:"¿Qué oyes?",
   speakhint:"Escucha y di cada línea en voz alta. No te comas el final.",listen:"Escuchar",scene:"Escena",image:"Aquí va la imagen",
   noaudio:"Todavía no hay audio grabado. Por ahora se usa la voz del dispositivo."},
- vi:{zoom:"Chạm vào hình để xem lớn hơn.",close:"Đóng",yt:"Xem video trên YouTube",dl:"Tải về để dùng khi không có mạng",scenes:"Các cảnh",play:"Phát",pause:"Dừng",all:"Hiện tất cả các câu",tr:"Hiện bản dịch",tap:"Chạm vào một câu để nghe lại.",
+ vi:{zoom:"Chạm vào hình để xem lớn hơn.",close:"Đóng",yt:"Xem video trên YouTube",dl:"Tải về để dùng khi không có mạng",scenes:"Các cảnh",play:"Phát",pause:"Tạm dừng",stop:"Dừng",resume:"Tiếp tục",all:"Hiện tất cả các câu",tr:"Hiện bản dịch",tap:"Chạm vào một câu để nghe lại.",
   notice:"Quan sát",rule:"Quy tắc",sounds:"Đọc rõ âm cuối",mistakes:"Lỗi thường gặp",practice:"Luyện tập",speak:"Nói",quiz:"Bài kiểm tra",
   see:"Xem đáp án",check:"Kiểm tra",ok:"Đúng rồi!",no:"Chưa đúng. Hãy thử lại.",ans:"Đáp án: ",score:"Điểm",again:"Làm lại từ đầu",
   choose:"Chọn dạng đúng",sort:"Cái nào?",type:"Gõ động từ",fix:"Sửa câu cho đúng",hear:"Bạn nghe thấy gì?",
   speakhint:"Nghe rồi đọc to từng câu. Đừng bỏ âm cuối.",listen:"Nghe",scene:"Cảnh",image:"Chỗ đặt hình",
   noaudio:"Chưa có âm thanh thu sẵn. Tạm thời dùng giọng đọc của máy."},
- hi:{zoom:"चित्र को बड़ा देखने के लिए उस पर टैप करें।",close:"बंद करें",yt:"YouTube पर वीडियो देखें",dl:"ऑफ़लाइन इस्तेमाल के लिए डाउनलोड करें",scenes:"दृश्य",play:"चलाएँ",pause:"रोकें",all:"सभी पंक्तियाँ दिखाएँ",tr:"अनुवाद दिखाएँ",tap:"दोबारा सुनने के लिए किसी पंक्ति पर टैप करें।",
+ hi:{zoom:"चित्र को बड़ा देखने के लिए उस पर टैप करें।",close:"बंद करें",yt:"YouTube पर वीडियो देखें",dl:"ऑफ़लाइन इस्तेमाल के लिए डाउनलोड करें",scenes:"दृश्य",play:"चलाएँ",pause:"रोकें",stop:"बंद करें",resume:"जारी रखें",all:"सभी पंक्तियाँ दिखाएँ",tr:"अनुवाद दिखाएँ",tap:"दोबारा सुनने के लिए किसी पंक्ति पर टैप करें।",
   notice:"ध्यान दें",rule:"नियम",sounds:"अंत की ध्वनि बोलें",mistakes:"आम गलतियाँ",practice:"अभ्यास",speak:"बोलें",quiz:"क्विज़",
   see:"उत्तर देखें",check:"जाँचें",ok:"सही!",no:"अभी नहीं। फिर कोशिश करें।",ans:"उत्तर: ",score:"अंक",again:"फिर से शुरू करें",
   choose:"सही रूप चुनें",sort:"कौन सा?",type:"क्रिया लिखें",fix:"वाक्य ठीक करें",hear:"आपने क्या सुना?",
   speakhint:"सुनें, फिर हर पंक्ति ज़ोर से बोलें। अंत की ध्वनि न छोड़ें।",listen:"सुनें",scene:"दृश्य",image:"यहाँ चित्र आएगा",
   noaudio:"रिकॉर्ड की हुई आवाज़ अभी नहीं जुड़ी है। फ़िलहाल आपके फ़ोन की आवाज़ इस्तेमाल हो रही है।"},
- en:{zoom:"Tap the picture to make it bigger.",close:"Close",yt:"Watch the video on YouTube",dl:"Download for offline use",scenes:"The scenes",play:"Play",pause:"Pause",all:"Show all lines",tr:"Show translation",tap:"Tap a line to hear it again.",
+ en:{zoom:"Tap the picture to make it bigger.",close:"Close",yt:"Watch the video on YouTube",dl:"Download for offline use",scenes:"The scenes",play:"Play",pause:"Pause",stop:"Stop",resume:"Resume",all:"Show all lines",tr:"Show translation",tap:"Tap a line to hear it again.",
   notice:"Notice",rule:"The rule",sounds:"Say the ending",mistakes:"Common mistakes",practice:"Practice",speak:"Speak",quiz:"Quiz",
   see:"Show the answer",check:"Check",ok:"Correct!",no:"Not yet. Try again.",ans:"Answer: ",score:"Score",again:"Start again",
   choose:"Choose the correct form",sort:"Which one?",type:"Type the verb",fix:"Fix the sentence",hear:"What do you hear?",
   speakhint:"Listen, then say each line aloud. Do not drop the ending.",listen:"Listen",scene:"Scene",image:"Picture goes here",
   noaudio:"Recorded audio is not added yet. Your device voice is used for now."},
- my:{zoom:"ပုံကို နှိပ်ပြီး အကြီးချဲ့ကြည့်ပါ။",close:"ပိတ်မည်",yt:"YouTube တွင် ဗီဒီယိုကြည့်မည်",dl:"အင်တာနက်မလိုဘဲ သုံးရန် ဒေါင်းလုဒ်လုပ်မည်",scenes:"ဇာတ်ကွက်များ",play:"ဖွင့်မည်",pause:"ရပ်မည်",all:"စာကြောင်းအားလုံး ပြမည်",tr:"ဘာသာပြန် ပြမည်",tap:"စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်သည်။",
+ my:{zoom:"ပုံကို နှိပ်ပြီး အကြီးချဲ့ကြည့်ပါ။",close:"ပိတ်မည်",yt:"YouTube တွင် ဗီဒီယိုကြည့်မည်",dl:"အင်တာနက်မလိုဘဲ သုံးရန် ဒေါင်းလုဒ်လုပ်မည်",scenes:"ဇာတ်ကွက်များ",play:"ဖွင့်မည်",pause:"ခဏရပ်မည်",stop:"ရပ်မည်",resume:"ဆက်ဖွင့်မည်",all:"စာကြောင်းအားလုံး ပြမည်",tr:"ဘာသာပြန် ပြမည်",tap:"စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်သည်။",
   notice:"သတိပြုကြည့်ပါ",rule:"စည်းမျဉ်း",sounds:"အဆုံးသံကို ထွက်ပါ",mistakes:"မှားတတ်သော အမှားများ",practice:"လေ့ကျင့်ခန်း",speak:"ပြောကြည့်ပါ",quiz:"စစ်ဆေးမေးခွန်း",
   see:"အဖြေကြည့်မည်",check:"စစ်မည်",ok:"မှန်ပါတယ်!",no:"မမှန်သေးပါ။ ထပ်ကြိုးစားပါ။",ans:"အဖြေ − ",score:"ရမှတ်",again:"အစက ပြန်လုပ်မည်",
   choose:"မှန်သောပုံစံကို ရွေးပါ",sort:"ဘယ်ဟာလဲ",type:"ကြိယာကို ရိုက်ထည့်ပါ",fix:"စာကြောင်းကို အမှန်ပြင်ပါ",hear:"ဘာကြားရသလဲ",
@@ -180,7 +180,14 @@ function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className
 
 /* ---------- sound: recorded clip if present, else device voice, else a timer ---------- */
 let curA=null,curDone=null,DRAWN=0;   // DRAWN: counts redraws, so a scene still playing when the page is redrawn (offline language change) stops
-function stopSound(){if(curA){curA.pause();curA=null}try{speechSynthesis.cancel()}catch(e){}if(curDone){const d=curDone;curDone=null;d()}}
+/* Pause, as on the speaking lessons: HELD freezes a recorded line where it is, and the gap between two lines, until Resume carries on from the same spot.
+   The device voice cannot be paused on every phone, so a pause stops its line (REDO) and Resume says that line again from its start.
+   SCENE: the scenes section, told when something else (a line tapped, another sound, a scene tab) ends the pause; it also takes the space bar */
+let HELD=false,REDO=false,SCENE=null;
+function stopSound(){if(curA){curA.pause();curA=null}try{speechSynthesis.cancel()}catch(e){}if(curDone){const d=curDone;curDone=null;d()}if(HELD){HELD=false;REDO=false;if(SCENE)SCENE.freed()}}
+function holdSound(){HELD=true;if(!curDone)return;   // between two lines: the gap waits
+  if(curA)curA.pause();else{REDO=true;try{speechSynthesis.cancel()}catch(e){}const d=curDone;curDone=null;d()}}
+function freeSound(){HELD=false;if(curDone&&curA)curA.play().catch(()=>{})}
 function voice(text,who,fin){const ms=900+text.length*75;
   try{if(!("speechSynthesis" in window))throw 0;const x=new SpeechSynthesisUtterance(text);x.lang=L.speech||"en-US";x.rate=.88;who=ROLE[who]||who;x.pitch=who=="Lucas"?.8:who=="Emma"?1.25:1;
     const t0=Date.now(),soft=()=>{const e=Date.now()-t0;e<ms*.4?setTimeout(fin,ms-e):fin()};x.onend=soft;x.onerror=soft;speechSynthesis.speak(x);setTimeout(fin,ms*2+1500)}catch(e){setTimeout(fin,ms)}}
@@ -189,20 +196,26 @@ function say(key,text,who){return new Promise(res=>{stopSound();let done=false;c
   const n=KEY[key],inside=window.GAME_CLIPS&&window.GAME_CLIPS[n];
   if(n&&(inside||!/pending/.test(CLIPS.ext))){const nn=String(n).padStart(2,"0"),a=new Audio(inside||(CLIPS.local?CLIPS.local+nn+".mp3":CLIPS.base+nn+"."+CLIPS.ext));curA=a;
     let step=inside||!CLIPS.local||document.body.hasAttribute("data-offline")?1:0;   // inside the one-file copy, else beside the page if there is a folder (none now), then online, then the device voice
-    a.onended=fin;a.onerror=()=>{if(done)return;if(step==0){step=1;a.src=CLIPS.base+nn+"."+CLIPS.ext;a.play().catch(()=>{})}else{curA=null;voice(text,who,fin)}};
+    a.onended=fin;a.onerror=()=>{if(done)return;if(step==0){step=1;a.src=CLIPS.base+nn+"."+CLIPS.ext;if(!HELD)a.play().catch(()=>{})}else{curA=null;if(HELD){REDO=true;fin()}else voice(text,who,fin)}};
     a.play().catch(()=>{});return}
   voice(text,who,fin)})}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const held=async()=>{while(HELD)await wait(120)};
+/* space bar = pause / resume while a scene plays, when the focus is not on a button, a line or a text box (as on the speaking lessons) */
+document.addEventListener("keydown",e=>{if(e.code!="Space"||!SCENE||(e.target.closest&&e.target.closest("button,input,textarea,select,summary,a,video,[role=button]")))return;if(SCENE.space())e.preventDefault()});
 
 /* ---------- 1 scenes ---------- */
 function scenes(root){const sec=el("section");sec.innerHTML=`<h2><span class="n">1</span><span${lc()}>${u("scenes")}</span></h2>`;
   const tabs=el("div","tabs"),stage=el("div","stage"),lines=el("div","lines"),row=el("div","row");
-  const bPlay=el("button","pri"),bAll=el("button",null,`<span${lc()}>${u("all")}</span>`);
+  const bPlay=el("button","pri"),bHold=el("button"),bAll=el("button",null,`<span${lc()}>${u("all")}</span>`);   // Play / Stop and Pause / Resume, as on the speaking lessons
   const hasTr=L.scenes.some(s=>s.lines.some(l=>l.tr&&l.tr[LANG]));
   const chk=el("label","chk",`<input type="checkbox"><span${lc()}>${u("tr")}</span>`);
   const hasKana=L.scenes.some(s=>s.lines.some(l=>l.kana)),chkK=el("label","chk",`<input type="checkbox"><span lang="ja">かな</span>`);   // Japanese: the line in kana under the romaji, off until asked for
-  let si=0,cur=-1,tok=0,playing=false,cut=false;   // cut: Pause stopped a line part-way, so Play says that line again from its start
-  function setBtn(){bPlay.innerHTML=`<span${lc()}>${playing?"❚❚ "+u("pause"):"▶ "+u("play")}</span>`}
+  let si=0,cur=-1,tok=0,playing=false,cut=false;   // cut: a paused scene was ended by another sound, so Play says that line again from its start
+  function setBtn(){bPlay.innerHTML=`<span${lc()}>${playing?"■ "+u("stop"):"▶ "+u("play")}</span>`;
+    const h=HELD&&playing;bHold.innerHTML=`<span${lc()}>${h?"▶ "+u("resume"):"❚❚ "+u("pause")}</span>`;bHold.disabled=!playing;bHold.classList.toggle("on",h)}
+  SCENE={freed(){if(playing){tok++;playing=false;cut=true}setBtn()},
+    space(){if(!playing)return false;bHold.onclick();return true}};
   function load(i){tok++;stopSound();playing=false;cut=false;si=i;cur=-1;const s=L.scenes[i];
     [...tabs.children].forEach((b,j)=>b.classList.toggle("on",j==i));
     const im=IMG["s"+(i+1)];
@@ -215,16 +228,19 @@ function scenes(root){const sec=el("section");sec.innerHTML=`<h2><span class="n"
   function hi(j){cur=j;[...lines.children].forEach((d,k)=>{if(k<=j)d.classList.add("show");d.classList.toggle("cur",k==j)});
     lines.children[j].scrollIntoView({block:"nearest",behavior:"smooth"})}
   function showTr(){const on=chk.querySelector("input").checked;lines.querySelectorAll(".tr").forEach(x=>x.hidden=!on);const k=chkK.querySelector("input").checked;lines.querySelectorAll(".kana").forEach(x=>x.hidden=!k)}
-  async function play(){const s=L.scenes[si],my=++tok,dr=DRAWN;playing=true;setBtn();
+  async function play(){const s=L.scenes[si],my=++tok,dr=DRAWN,gone=()=>tok!=my||dr!=DRAWN;playing=true;setBtn();
     const from=cut&&cur>=0?cur:cur+1;cut=false;
     for(let j=from>=s.lines.length?0:from;j<s.lines.length;j++){if(j==0)[...lines.children].forEach(d=>d.classList.remove("show","cur"));
-      hi(j);await say(`s${si+1}_${String(j+1).padStart(2,"0")}`,heard(s.lines[j]),s.lines[j].who);if(tok!=my||dr!=DRAWN)return;await wait(350);if(tok!=my||dr!=DRAWN)return}
+      hi(j);
+      do{REDO=false;await say(`s${si+1}_${String(j+1).padStart(2,"0")}`,heard(s.lines[j]),s.lines[j].who);if(gone())return;await held();if(gone())return}while(REDO);   // REDO: a device-voice line cut by Pause is said again
+      await wait(350);if(gone())return;await held();if(gone())return}
     playing=false;setBtn()}
   L.scenes.forEach((s,i)=>{const b=el("button",null,`${i+1}. ${esc(s.title)}`);b.onclick=()=>load(i);tabs.append(b)});
-  bPlay.onclick=()=>{if(playing){tok++;stopSound();playing=false;cut=true;setBtn()}else play()};
+  bPlay.onclick=()=>{if(playing){tok++;playing=false;cut=false;cur=-1;stopSound();setBtn()}else play()};   // Stop: the next Play starts the scene again
+  bHold.onclick=()=>{if(!playing)return;if(HELD)freeSound();else holdSound();setBtn()};
   bAll.onclick=()=>{[...lines.children].forEach(d=>d.classList.add("show"))};
   chk.querySelector("input").onchange=showTr;chkK.querySelector("input").onchange=showTr;
-  row.append(bPlay,bAll);if(hasTr)row.append(chk);if(hasKana)row.append(chkK);
+  row.append(bPlay,bHold,bAll);if(hasTr)row.append(chk);if(hasKana)row.append(chkK);
   sec.append(tabs,stage,lines,row,el("p","hint"+(LANG!="en"?" my":""),u("tap")+(RECORDED()?"":" "+u("noaudio"))));
   root.append(sec);load(0)}
 

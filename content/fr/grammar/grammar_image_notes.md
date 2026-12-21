@@ -550,3 +550,22 @@ The bedroom again. A heap of rolled-up socks on the bed beside Lucas's suitcase,
 **4. Plus de place** (4.jpg)
 
 The bedroom, later. Lucas's suitcase lies open and half empty, two jumpers and two pairs of socks lost in it; he shows off the empty space with both hands, delighted. Beside it Emma's suitcase is crammed and will not close, the stack of thick books (plain covers) wedged on top of her clothes. Emma leans on the lid with one hand, looking not at the suitcase but at Lucas.
+
+## C31: Tellement, tant, pas mal de, plein de : tellement de photos, plein de mouettes
+Folder: img\grammar\fr\c031_tellement_pas_mal_plein\
+
+**1. Plein de photos** (1.jpg)
+
+Living room, the evening they come home from holiday: two suitcases still standing by the door, a sun hat on one of them. Emma sits on the sofa, one hand held out towards Lucas, waiting. Lucas stands in front of her holding his phone up between two fingers like something that has let him down, with a helpless face; the screen shows only a long bar filled to the very end in red (no letters, no numbers).
+
+**2. Tellement belle** (2.jpg)
+
+The sofa. Emma and Lucas sit side by side; Emma holds Lucas's phone and swipes with one finger, her eyebrows up. The screen, turned enough to be seen, shows a grid of small pictures that are all the same white seagull on the same post (no letters). Lucas leans in with one hand on his heart, proud and moved, like a man showing pictures of his child.
+
+**3. Pas mal** (3.jpg)
+
+The kitchen table, later. Lucas sits hunched over his phone, thumb hovering above the screen, with the face of a man asked to give away his children; the screen shows one small picture of two bare feet in sand. Emma stands beside the table with her arms crossed and her own phone in one hand, looking up at the wall clock (plain face, hands only, no numbers).
+
+**4. Tant de choses** (4.jpg)
+
+The living room again. Emma holds her own phone out at arm's length towards Lucas; its screen shows one picture: Lucas lying flat on his stomach on a beach, phone held out in front of him, photographing a seagull that stands a metre away and looks straight at him (no letters). Lucas, standing, points at the screen with a delighted smile, his own phone forgotten in his other hand. Emma is calm, the corner of her mouth just lifted.
