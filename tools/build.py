@@ -472,7 +472,7 @@ SHADOW_LADDER = '''<section x-data="shadow" class="mt-6">
 </div>
 <p class="mt-3 text-muted" x-show="step === 1">Just listen. No text yet: let your ears do the work.</p>
 <p class="mt-3 text-muted" x-show="step === 2" x-cloak>Listen again, and follow the words with your eyes.</p>
-<p class="mt-3 text-muted" x-show="step === 3" x-cloak>Slow and clear. The voice says a phrase, then waits. Say it back in the silence.</p>
+<p class="mt-3 text-muted" x-show="step === 3" x-cloak>Clear. The voice says a phrase, then waits. Say it back in the silence.</p>
 <p class="mt-3 text-muted" x-show="step === 4" x-cloak>Slow and clear, without stopping. Speak along with the voice, a split second behind it.</p>
 <p class="mt-3 text-muted" x-show="step === 5" x-cloak>Natural speed, no text. Copy the rhythm; the words will follow.</p>
 <p class="mt-2 text-sm text-muted" x-show="slowNow && !slowTake" x-cloak>The slow, clear recording is on its way. For now this is the usual recording, slowed down.</p>
