@@ -310,6 +310,9 @@ def whisper(L, nums):
 
 def make(L, only, redo):
     v = VOICES[L["course"]]
+    bad = lib.say_problems(L)   # a card left out of "say" by mistake would be recorded without its tone
+    if bad:
+        sys.exit(f"{L['id']}: nothing recorded. Fix the lesson's \"say\" first:\n   " + "\n   ".join(bad))
     media, raw = paths(L)
     os.makedirs(media, exist_ok=True)
     os.makedirs(raw, exist_ok=True)

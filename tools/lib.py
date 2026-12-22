@@ -1,6 +1,6 @@
 """Shared helpers for the site tools: reading site.json and the lesson files, and working out
 which audio clips and images each lesson needs. Standard library only."""
-import html, json, os, re, urllib.parse
+import html, json, os, re, unicodedata, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVEL_ORDER = ["pre-a1", "a1", "a2", "b1", "b2", "c1"]
@@ -80,16 +80,39 @@ def native_line(card):
     return first if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]", first) else ""
 
 
+def cards_of(L):
+    return [c for cat in L.get("categories", []) for c in cat["cards"]]
+
+
+def card_line(L, card):
+    """What the voice reads on a card without a "say" entry: the card's phrase, or on a Japanese or Korean card
+    the line in that script that opens the note (not the romanization)."""
+    return (L.get("course") in ("jap", "kor") and native_line(card)) or card[0]
+
+
+def say_problems(L):
+    """What is wrong with a cards lesson's "say" map: an entry that names no card (a typo, or a card edited after its
+    entry was written, so the card would be read without its tone), or one whose words are not the card's."""
+    words = lambda s: re.sub(r"\W", "", "".join(ch for ch in unicodedata.normalize("NFD", re.sub(r"\[[^\]]*\]", "", spoken(s)).casefold())
+                                                 if unicodedata.category(ch) != "Mn"))
+    cards = {c[0]: c for c in cards_of(L)}
+    out = []
+    for key, said in (L.get("say") or {}).items():
+        if key not in cards:
+            out.append(f"\"say\" names no card: {key}")
+        elif words(said) != words(card_line(L, cards[key])):
+            out.append(f"\"say\" does not read the card's words: {key} -> {said}")
+    return out
+
+
 def clips(L):
     """[(clip number, text the voice says)] for a lesson, in the order of the NN.mp3 files."""
     t = L.get("type")
     if L.get("audio_file"):   # nothing to make: the lesson plays ranges of one existing recording
         return []
-    if t == "cards":
-        cards = [c for cat in L.get("categories", []) for c in cat["cards"]]
-        if L.get("course") in ("jap", "kor"):   # the voice reads the Japanese or Korean line that opens the note, not the romanization on the card
-            return [(i, native_line(c) or c[0]) for i, c in enumerate(cards, 1)]
-        return [(i, c[0]) for i, c in enumerate(cards, 1)]
+    if t == "cards":   # "say": {card text: what the voice reads} beside "categories", for a tone tag: "[deadpan] Bien joué."
+        say = L.get("say") or {}
+        return [(i, say.get(c[0]) or card_line(L, c)) for i, c in enumerate(cards_of(L), 1)]
     if t == "reader":
         return sorted({(c[1], c[0]) for p in L.get("pages", []) for s in p["sentences"] for c in s})
     if t == "dialogue":

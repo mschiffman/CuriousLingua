@@ -1680,6 +1680,21 @@
   "quiz": false
  },
  {
+  "id": "fr/expressions/humour",
+  "url": "fr/expressions/humour.html",
+  "course": "fr",
+  "strand": "expressions",
+  "level": "b1",
+  "level_provisional": true,
+  "topic": "Conversational",
+  "type": "cards",
+  "title": "Humour",
+  "clips": 11,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "fr/expressions/idioms",
   "url": "fr/expressions/idioms.html",
   "course": "fr",

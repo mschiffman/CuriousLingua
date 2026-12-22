@@ -1,0 +1,141 @@
+{
+ "code": "FX4",
+ "title": "Humour",
+ "subtitle": "L'humour au quotidien",
+ "seo_title": "French Humour and Irony: {n} Everyday Phrases with Audio",
+ "level": "b1",
+ "level_provisional": true,
+ "strand": "expressions",
+ "topic": "Conversational",
+ "type": "cards",
+ "review": "DRAFT, not for publishing yet: one group of six (second degré, 11 cards), written by Claude on 22 December 2026 and waiting for Marissa's go for the other five (understatement, la vanne, self-mockery, complaining as comedy, comebacks), then the quiz. The French has not been checked by a native speaker: check the French, the meanings and the notes. The meaning line of a card says what the phrase really means, not its literal sense; the note opens with the literal sense. Recorded on 22 December with the tone tag of each card from \"say\" (card text -> what the voice reads; README, \"Tone tags on expression cards\"); Marissa listened to every clip: all deadpan. The voice is Emma's, the one the tone test passed with; about one take in two has the right tone, so the takes are chosen by ear, and the Whisper check hears words, not tone. Seven phrases are also on other pages, filed there by function (Bravo on critique and congrats, Bien joué on congrats, Mais bien sûr and C'est ça, oui on disbelief; later groups: C'est pas terrible on critique, C'est pas de refus on offers, Ça se mange on quality): kept here on purpose, with other examples. Short address: FX4.",
+ "related": [
+  "fr/speaking/f036_irony"
+ ],
+ "keywords": [
+  "humour",
+  "humor",
+  "irony",
+  "ironie",
+  "sarcasm",
+  "second degré",
+  "deadpan",
+  "understatement",
+  "litote",
+  "vanne",
+  "teasing",
+  "taquiner",
+  "autodérision",
+  "self-mockery",
+  "comeback",
+  "repartie",
+  "joke",
+  "blague",
+  "funny",
+  "drôle"
+ ],
+ "aud_dir": "fr/expressions/humour/",
+ "aud_ext": "mp3?v=2612220658",
+ "voice": {
+  "narrator": "q3NYiGPH7m2zMHydaJVv"
+ },
+ "say": {
+  "Ah, bravo.": "[flat, unimpressed] Ah, bravo.",
+  "Bien joué.": "[deadpan] Bien joué.",
+  "Ça commence bien.": "[dry, unimpressed] Ça commence bien.",
+  "Il manquait plus que ça.": "[weary, dry] Il manquait plus que ça.",
+  "Quelle surprise.": "[flat, deadpan] Quelle surprise.",
+  "Mais bien sûr.": "[dry, sceptical] Mais bien sûr.",
+  "C'est ça, oui.": "[dry, sceptical, drawn out] C'est ça, oui.",
+  "Tu m'étonnes.": "[dry] Tu m'étonnes.",
+  "Te gêne pas, surtout.": "[dry, sarcastic] Te gêne pas, surtout.",
+  "Prends ton temps, surtout.": "[dry, sarcastic] Prends ton temps, surtout.",
+  "Pendant que t'y es.": "[dry] Pendant que t'y es."
+ },
+ "categories": [
+  {
+   "en": "Second degré",
+   "fr": "Le second degré",
+   "desc": "Saying the opposite of what you mean, with a straight face. How to spot it: the words are too kind for what has just happened, and the voice is flat, with no smile.",
+   "cards": [
+    [
+     "Ah, bravo.",
+     "That was clumsy.",
+     "Literally: oh, well done. Said after a blunder: something broken, spilt or forgotten. Flat voice, no smile. A warm, lively Bravo ! is real praise.",
+     "— J'ai fait tomber ton téléphone dans l'évier. — Ah, bravo.",
+     "— I've dropped your phone in the sink. — Oh, well done."
+    ],
+    [
+     "Bien joué.",
+     "Now look what you've done.",
+     "Literally: well played. Sincere after a clever move; after a blunder it means the opposite. Said flat, often followed by a slow Vraiment.",
+     "— J'ai lavé ton pull en laine à soixante degrés. — Bien joué.",
+     "— I washed your wool jumper at sixty degrees. — Nice work."
+    ],
+    [
+     "Ça commence bien.",
+     "This is off to a bad start.",
+     "Literally: it's starting well. Said at the first thing that goes wrong, at the start of a day, a trip or a job. Dry, a little weary.",
+     "— On part dans dix minutes, et je trouve plus les clés de la voiture. — Ça commence bien.",
+     "— We leave in ten minutes, and I can't find the car keys. — We're off to a great start."
+    ],
+    [
+     "Il manquait plus que ça.",
+     "That's all we needed.",
+     "Literally: only that was missing. Said when one more thing goes wrong, after several others. Weary, with a sigh. Careful French keeps ne: il ne manquait plus que ça.",
+     "— Le four est en panne. Et tes parents arrivent dans une heure. — Il manquait plus que ça.",
+     "— The oven's broken. And your parents arrive in an hour. — That's all we needed."
+    ],
+    [
+     "Quelle surprise.",
+     "I saw that coming.",
+     "Literally: what a surprise. Said when the thing was entirely predictable. Flat, with a full stop in the voice; a real surprise goes up: Quelle surprise !",
+     "— J'ai oublié d'acheter le pain. — Quelle surprise.",
+     "— I forgot to buy the bread. — What a surprise."
+    ],
+    [
+     "Mais bien sûr.",
+     "I don't believe a word of it.",
+     "Literally: but of course. Said slowly and flat, to a promise or an excuse you don't believe. Said quickly and warmly, it is a real yes: the voice decides.",
+     "— Demain, je me lève à six heures et je vais courir. — Mais bien sûr.",
+     "— Tomorrow I'm getting up at six and going for a run. — Of course you are."
+    ],
+    [
+     "C'est ça, oui.",
+     "Yeah, right.",
+     "Literally: that's it, yes. Same use as Mais bien sûr, a little more dismissive: drawn out, eyes to the ceiling. Said normally, C'est ça just means that's right.",
+     "— C'est pas moi qui ai fini le chocolat. — C'est ça, oui.",
+     "— It wasn't me who finished the chocolate. — Yeah, right."
+    ],
+    [
+     "Tu m'étonnes.",
+     "No kidding.",
+     "Literally: you astonish me. It means the opposite: that is no surprise at all. It agrees with what was just said, drily, and is often friendly.",
+     "— Je suis fatigué. — Tu m'étonnes. T'as regardé des séries jusqu'à trois heures du matin.",
+     "— I'm tired. — No kidding. You watched series until three in the morning."
+    ],
+    [
+     "Te gêne pas, surtout.",
+     "You might have asked.",
+     "Literally: above all, don't be shy. Sincere to a guest: Ne te gêne pas, sers-toi. Said dry, to someone already helping himself, it means the opposite. Careful French keeps ne: ne te gêne pas.",
+     "— Je prends ton chargeur. Et ton écharpe. — Te gêne pas, surtout.",
+     "— I'm taking your charger. And your scarf. — Oh, do help yourself."
+    ],
+    [
+     "Prends ton temps, surtout.",
+     "Hurry up.",
+     "Literally: above all, take your time. Kind without surtout and with a warm voice. Said dry, to someone who is keeping everyone waiting, it means the opposite.",
+     "— J'arrive ! Je change juste de chaussures. Et de chemise. — Prends ton temps, surtout. Le film a commencé.",
+     "— Coming! I'm just changing my shoes. And my shirt. — Oh, take your time. The film has started."
+    ],
+    [
+     "Pendant que t'y es.",
+     "That's asking a bit much.",
+     "Literally: while you're at it. Said when someone asks for one thing too many. It usually ends a mock offer that goes even further. In full: pendant que tu y es.",
+     "— Tu peux me prêter ta voiture ce week-end ? Et faire le plein ? — Tu veux pas que je te la lave aussi, pendant que t'y es ?",
+     "— Can you lend me your car this weekend? And fill it up? — Shall I wash it for you too, while you're at it?"
+    ]
+   ]
+  }
+ ]
+}
