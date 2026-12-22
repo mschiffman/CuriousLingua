@@ -225,6 +225,9 @@ python -E tools\audio.py slow eng/pronunciation/shadow_asteroid --upload     to 
 - For each echo take it prints the shortest pause between two phrases and the longest pause inside one. A take where the voice ran two phrases together is named, with the `--redo` to run.
 - After changing the lesson's chunks, record again (`--redo` the clips you changed): the phrases of a take are the chunks it was made from.
 - Until the upload, steps 3 and 4 of the page play the usual clips slowed down, and say so.
+- **Two speakers** (`content\fr\pronunciation\shadow_irony.json`): when the chunks carry `"who"`, each take is read in that speaker's voice from the lesson's `"voice"` line; the list before recording names the speaker of each take.
+- **Echo takes only**: `"echo_only": true` in the lesson file. No one-flow takes; only `echo\NN.mp3`, for the lines of more than one phrase. A line of one phrase keeps its usual clip in every step (natural speed in step 3), and step 4 plays the usual clips at `"slow_rate"`. `--upload` and the offline copy expect only the Echo takes.
+- **Where the phrases end matters**: the voice pauses at every boundary, and the learner copies the pause. Do not end a phrase inside a link (`connais‿un`, `est‿un`, `met‿à`): keep such words in one phrase.
 
 ### Link a lesson to its YouTube video
 

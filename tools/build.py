@@ -252,6 +252,7 @@ LINES = '''<section x-data="lines" class="mt-6">
 <button class="btn btn-primary" @click="playAll()">__PLAY__<span x-text="busy ? 'Stop' : 'Play all'"></span></button>
 <button class="btn" :disabled="!(playing || busy)" :class="[P.held && 'btn-on', !(playing || busy) && 'opacity-40']" @click="togglePause()" x-text="P.held ? 'Resume' : 'Pause'"></button>
 <button class="btn" :class="rate < 1 && 'btn-on'" @click="slow()">Slow</button>
+<button class="btn" :class="gap && 'btn-on'" @click="toggleGap()" title="Play all waits after each line, so you can say it back">Time to repeat</button>
 <button class="btn" :class="hide && 'btn-on'" @click="hide = !hide; shown = {}">Hide text</button>
 <span class="mx-1 hidden h-6 w-px bg-line sm:block"></span>
 <template x-for="k in langs" :key="k"><button class="btn" :class="trLang === k && 'btn-on'" @click="trLang = trLang === k ? '' : k" :lang="k" x-text="names[k] || k"></button></template>
@@ -285,6 +286,7 @@ LINES = '''<section x-data="lines" class="mt-6">
 </div></template>
 </div></template>
 <template x-if="veiled(l)"><button class="mt-2 block text-left text-base text-ink/60 underline decoration-dotted" @click="shown[l.n] = true" x-text="role === l.who ? 'Your turn. Tap to see the line.' : 'Tap to show the text'"></button></template>
+<p x-show="busy && turn === l.n" x-cloak class="mt-1 text-sm font-bold text-good">Your turn: say it back</p>
 </li></template>
 </ol></div></template>
 <p x-show="pending" x-cloak class="mt-4 text-sm text-muted">The audio for this lesson is not recorded yet.</p>
@@ -486,6 +488,7 @@ SHADOW_LADDER = '''<section x-data="shadow" class="mt-6">
 <template x-for="c in chunks" :key="c.n"><li class="flex items-center gap-3 rounded-2xl border bg-card p-3 sm:p-4" :class="playing === c.n ? 'border-accent shadow-md' : 'border-line'">
 <button class="play small" :class="[pending && 'pending', playing === c.n && 'playing']" :disabled="pending" @click="one(c)" aria-label="Play">__PLAY__</button>
 <div class="min-w-0 flex-1">
+<p class="mb-1 flex items-center gap-2 text-sm font-bold text-muted" x-show="who(c)" x-cloak><span class="h-3 w-3 rounded-full border" :class="dot(c)"></span><span x-text="who(c)"></span></p>
 <p class="text-xl font-bold leading-snug" lang="__LANG__" x-show="!noText" x-text="c.text"></p>
 <p class="text-xl text-muted" x-show="noText" x-cloak>&bull; &bull; &bull;</p>
 <p class="mt-0.5 text-muted" x-show="c.tr && !noText" x-text="c.tr"></p>

@@ -232,8 +232,12 @@
         main(l) { const r = l.romaji || l.rom, k = l.kana || l.hangul; return r ? (this.script === "kana" ? k || r : r) : l.text; },
         sub(l) { return (l.romaji || l.rom) && this.script === "both" ? l.kana || l.hangul : ""; },
         veiled(l) { return (this.hide || (this.role && this.role === l.who)) && !this.shown[l.n]; },
+        /* "Time to repeat": Play all leaves a silence after each line to say it back (as the shadowing pages' Echo:
+           1.3 times the line, plus 0.4 s), so nobody has to be quick with Pause. Remembered on this device. */
+        gap: (() => { try { return localStorage.getItem("repeat_gap") === "1"; } catch (e) { return false; } })(), turn: 0,
+        toggleGap() { this.gap = !this.gap; try { localStorage.setItem("repeat_gap", this.gap ? "1" : "0"); } catch (e) {} },
         async playAll() {
-          if (this.busy) return this.halt();
+          if (this.busy) { this.turn = 0; return this.halt(); }
           const r = ++this.run; this.busy = true; this.shown = {};
           for (const l of all) {
             this.playing = l.n;
@@ -241,7 +245,9 @@
             const d = await play(l.n, this.rate);
             if (r !== this.run) return;
             if (!d && !pending) break;
-            await sleep(pending ? 1200 : 350); if (r !== this.run) return;
+            if (this.gap && d) { this.turn = l.n; await sleep((d / this.rate) * 1300 + 400); this.turn = 0; }
+            else await sleep(pending ? 1200 : 350);
+            if (r !== this.run) return;
           }
           this.playing = 0; this.busy = false;
         },
@@ -532,6 +538,22 @@
       step: 1, turn: 0, peek: false, finished: false, slowTake: SLOW,
       get noText() { return L.ladder ? (this.step === 1 || this.step === 5) && !this.peek : this.mode === 3; },
       get slowNow() { return this.step === 3 || this.step === 4; },
+      /* the pace of the usual clip where it stands in for a slow take: step 4 at the lesson's "slow_rate" (0.8 if none);
+         in step 3 only a phrase cut out of a longer line is slowed: a line of one phrase plays as recorded, since its
+         slowness is the silence after it, and a take chosen by ear for its tone keeps that tone */
+      line(c) { return c.clip || c.n; },
+      rateFor(c) {
+        if (!this.slowNow) return 1;
+        if (this.step === 3 && this.chunks.filter((x) => this.line(x) === this.line(c)).length === 1) return 1;
+        return +L.slow_rate || 0.8;
+      },
+      /* who speaks ("who" on the chunks, names in "speakers"): shown at the first phrase of each line, with the dialogue's colour */
+      speakers: L.speakers || {},
+      who(c) {
+        const k = this.chunks.indexOf(c), prev = this.chunks[k - 1];
+        return c.who && (!prev || this.line(prev) !== this.line(c)) ? this.speakers[c.who] || c.who : "";
+      },
+      dot(c) { const i = Object.keys(this.speakers).indexOf(c.who); return "dot-" + ((i < 0 ? 0 : i) % 4); },
       halt() { this.run++; this.busy = false; this.playing = 0; this.turn = 0; stop(); },
       setStep(k) { this.halt(); this.loop = 0; this.step = k; this.peek = false; this.finished = false; },
       /* the chunks, sentence by sentence: neighbours cut from the same clip are played as one stretch */
@@ -550,7 +572,7 @@
         this.busy = true;
         for (const g of echo ? this.chunks.map((c) => [c]) : this.spans()) {
           this.playing = g[0].n;
-          const d = await playSpan(g, slow ? 0.8 : 1, echo ? "echo" : slow ? "slow" : "", (n) => { this.playing = n; });
+          const d = await playSpan(g, this.rateFor(g[0]), echo ? "echo" : slow ? "slow" : "", (n) => { this.playing = n; });
           if (r !== this.run) return;
           if (!d) break;
           if (echo) { this.turn = g[0].n; await sleep(d * 1300 + 400); this.turn = 0; }   // the silence to say it back
@@ -569,7 +591,7 @@
         if (looped) { this.loop = c.n; this.busy = true; }
         for (;;) {
           this.playing = c.n;
-          const d = await playSpan([c], slow ? 0.8 : 1, c.te || this.step === 3 ? "echo" : slow ? "slow" : "");   // step 3 never speeds or slows a take
+          const d = await playSpan([c], this.rateFor(c), c.te || this.step === 3 ? "echo" : slow ? "slow" : "");   // step 3 never speeds or slows a take
           if (r !== this.run) return;
           if (!d || !looped) break;
           this.turn = c.n; await sleep(d * 1300 + 400); this.turn = 0;

@@ -20,7 +20,9 @@
                                                      cut out of running speech. Writes each chunk's place in them ("ts", "te"). The voice is
                                                      asked to read slowly (--speed, 0.8 if not said), but a model may ignore that (eleven_v4
                                                      did, December 2026): the tool measures the pace it got and says so; step 4 is then slowed
-                                                     by the lesson's "slow_rate". Lists the takes and asks first. --test: one echo take only, to hear the pace and the pauses; --redo 3 5: new
+                                                     by the lesson's "slow_rate". A clip whose chunks carry "who" is read in that speaker's
+                                                     voice (the lesson's "voice" line). "echo_only": true in the lesson: the echo takes
+                                                     alone, for lines of more than one phrase. Lists the takes and asks first. --test: one echo take only, to hear the pace and the pauses; --redo 3 5: new
                                                      takes of those clips; --pause "[long pause]": another pause tag; then
                                                      `slow <lesson> --upload` sends them to R2
     python -E tools/audio.py pages <story>           one clip per page of a picture story (p01.mp3 ...), read in one go, for Play page;
@@ -655,15 +657,33 @@ def slow_parts(L):
 
 def slow_takes(L, pause=PAUSE):
     """[(kind, clip number, file, raw take, what the voice is given)]: for every clip the sentence in one flow ("flow"),
-    and, when it is cut into several phrases, the same sentence with a pause after each phrase ("echo", in echo/)."""
+    and, when it is cut into several phrases, the same sentence with a pause after each phrase ("echo", in echo/).
+    "echo_only": true in the lesson file: no one-flow takes, only the echo takes (step 4 then plays the usual clips at
+    "slow_rate", and a line of one phrase keeps its usual clip in every step)."""
     media, parts = slow_parts(L)
     raw = os.path.join(ROOT, "media", "elevenlabs-raw", L["slow_dir"].strip("/").replace("/", "_"))
     out = []
     for n, p in parts.items():
-        out.append(("flow", n, os.path.join(media, f"{n:02d}.mp3"), os.path.join(raw, f"{n:02d}.mp3"), " ".join(p)))
+        if not L.get("echo_only"):
+            out.append(("flow", n, os.path.join(media, f"{n:02d}.mp3"), os.path.join(raw, f"{n:02d}.mp3"), " ".join(p)))
         if len(p) > 1:
             out.append(("echo", n, os.path.join(media, "echo", f"{n:02d}.mp3"), os.path.join(raw + "_echo", f"{n:02d}.mp3"), f" {pause} ".join(p)))
     return out
+
+
+def slow_voice(L, n):
+    """(voice, model, name) of clip n's slow takes: the speaker's own voice when the clip's chunks carry "who" and the
+    lesson's "voice" line names it (a dialogue: Emma and Lucas), else narrator(L)."""
+    voice, model = narrator(L)
+    who = sorted({c.get("who") for c in L.get("chunks", []) if (c.get("clip") or c["n"]) == n} - {None})
+    if not who:
+        return voice, model, ""
+    if len(who) > 1:
+        sys.exit(f'{L["id"]}: the chunks of clip {n} have more than one "who" ({", ".join(who)}): a clip is one speaker\'s line')
+    own = (L.get("voice") or {}).get(who[0])
+    if not own:
+        sys.exit(f'{L["id"]}: clip {n} is said by "{who[0]}", and the lesson\'s "voice" line gives no voice for it')
+    return own, model, (L.get("speakers") or {}).get(who[0], who[0])
 
 
 def phrase_cuts(path, texts, al):
@@ -765,6 +785,8 @@ def slow(L, speed=0.8, redo=(), test=False, pause=PAUSE):
     if not 0.7 <= speed <= 1.2:
         sys.exit("--speed is between 0.7 (slowest) and 1.2")
     takes = slow_takes(L, pause)
+    if not takes:
+        sys.exit(f"{L['id']}: nothing to record: \"echo_only\" makes takes only for lines cut into more than one phrase, and there are none")
     clips = sorted({t[1] for t in takes})
     for n in redo:
         if n not in clips:
@@ -772,10 +794,11 @@ def slow(L, speed=0.8, redo=(), test=False, pause=PAUSE):
     todo = [t for t in takes if t[1] in redo or not os.path.exists(t[2])]
     if test:   # the hardest take: the phrase-by-phrase reading with the most pauses
         todo = sorted([t for t in takes if t[0] == "echo"] or takes, key=lambda t: -t[4].count(pause))[:1]
-    voice, model = narrator(L)
-    print(f"{L['id']}: {len(takes)} slow take(s) in all, {len(takes) - len(todo)} already there  ->  {os.path.dirname(takes[0][2])}")
+    voices = {n: slow_voice(L, n) for n in clips}   # each line in its speaker's voice
+    print(f"{L['id']}: {len(takes)} slow take(s) in all, {len(takes) - len(todo)} already there  ->  {os.path.dirname(takes[0][2])}"
+          + ("  (echo takes only)" if L.get("echo_only") else ""))
     for kind, n, _, _, say in todo:
-        print(f"   {kind} {n:02d}  {speed:.2f}  {say}")
+        print(f"   {kind} {n:02d}  {speed:.2f}  {voices[n][2] + ': ' if voices[n][2] else ''}{say}")
     if todo:
         chars = sum(len(t[4]) for t in todo)
         try:
@@ -794,12 +817,12 @@ def slow(L, speed=0.8, redo=(), test=False, pause=PAUSE):
                     aside = os.path.join(os.path.dirname(rawf), stamp)
                     os.makedirs(aside, exist_ok=True)
                     shutil.move(f, os.path.join(aside, ("" if f == dest else "raw_") + os.path.basename(f)))
-            tts(say, voice, model, rawf, speed=speed)
+            tts(say, voices[n][0], voices[n][1], rawf, speed=speed)
             got = level(rawf, dest, VOICES[L["course"]]["lufs"], stereo=L["course"] == "eng")
             print(f"   {kind} {n:02d}.mp3 {got:6.1f} LUFS  {duration(dest):5.1f} s")
     # each chunk's place in the takes
     numbered = [dict(c, clip=c.get("clip") or c["n"]) for c in L["chunks"]]
-    ts, lost = ({}, []) if test else chunk_times(dict(L, aud_dir=L["slow_dir"], chunks=numbered))   # in one flow: by the times of the letters, as `chunks`
+    ts, lost = ({}, []) if test or L.get("echo_only") else chunk_times(dict(L, aud_dir=L["slow_dir"], chunks=numbered))   # in one flow: by the times of the letters, as `chunks`
     te, bad = {}, []
     for kind, n, dest, rawf, say in (todo if test else takes):
         if kind != "echo" or not os.path.exists(dest):

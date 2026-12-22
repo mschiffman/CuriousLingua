@@ -106,7 +106,7 @@ def one(L):
     if L.get("slow_dir") and L.get("slow_ext") and "pending" not in L["slow_ext"]:   # a shadowing lesson's slow, clear takes, as recorded
         split = {c.get("clip") or c["n"] for c in L.get("chunks", []) if c.get("te")}   # clips that also have a phrase-by-phrase take
         for n in sorted({c.get("clip") or c["n"] for c in L.get("chunks", [])}):
-            for name in [f"{n:02d}"] + ([f"echo/{n:02d}"] if n in split else []):
+            for name in ([] if L.get("echo_only") else [f"{n:02d}"]) + ([f"echo/{n:02d}"] if n in split else []):   # "echo_only": no one-flow takes
                 f = lib.find(f"media/{L['slow_dir']}{name}.mp3")
                 if f:
                     embed[f"{C['media_base']}{L['slow_dir']}{name}.{L['slow_ext']}"] = uri(f)

@@ -1,0 +1,309 @@
+{
+ "title": "Shadowing: Le raccourci",
+ "subtitle": "Le second degré in one scene, five steps",
+ "level": "b1",
+ "topic": "Shadowing practice",
+ "type": "shadow",
+ "ladder": true,
+ "review": "Written by Claude on 22 December 2026: the second five-step shadowing page, and the first with two speakers. Scene 2 of fr/speaking/f036_irony (clips 13 to 24), cut into 20 phrases. On 22 December four phrase boundaries were moved at Opus's request, so that no Echo pause falls inside a link (connais‿un, est‿un, met‿à) or before le quartier: clip 13 is one phrase; clip 19 is Bon. / Je crois / qu'on est un peu perdus.; clip 21 is Et il se met à / pleuvoir.; clip 23 is Regarde le bon côté. / Maintenant, / tu connais bien le quartier. Their \"t\" were written again by `audio.py chunks` the same day: 20 phrases timed, none missing. Recorded on 22 December 2026 and uploaded (tag 2612220834): Echo takes only (\"echo_only\"), for the five lines of more than one phrase (clips 15, 19, 21, 23, 24), each in its speaker's voice (`audio.py slow` reads \"who\" and the \"voice\" line; Opus, 22 December 2026). The one-phrase lines, Emma's four second-degré lines and now Je connais un raccourci among them, keep the lesson's own clips in every step, at natural speed in step 3, so the tone Marissa chose by ear is the tone here. Step 4 plays the usual clips at \"slow_rate\". The page shows who speaks at the first phrase of each line. Loudness: the Echo takes are at the course level (-16.2 to -16.3 LUFS), in the middle of the usual clips around them (-14.4 to -17.7); of Emma's flat lines only Quelle surprise is clearly under (-21.3), as on the dialogue page. Check the English under each phrase, and listen to the Echo takes.",
+ "echo_only": true,
+ "slow_rate": 0.8,
+ "intro": "Lucas knows a shortcut. Emma does not believe a word of it, and says so four times without saying it once. One scene of Le second degré (F36), cut into short phrases. Climb the five steps in order, and copy Emma's voice as much as her words: flat, no smile.",
+ "related": [
+  "fr/speaking/f036_irony",
+  "fr/expressions/humour"
+ ],
+ "aud_shared": true,
+ "aud_dir": "fr/speaking/f036_irony/",
+ "aud_ext": "mp3?v=2612220615",
+ "slow_dir": "fr/pronunciation/shadow_irony/slow/",
+ "slow_ext": "mp3?v=2612220834",
+ "speakers": {
+  "E": "Emma",
+  "L": "Lucas"
+ },
+ "voice": {
+  "E": "q3NYiGPH7m2zMHydaJVv",
+  "L": "fUzMXGEwYWmfjFB2ZfeA"
+ },
+ "chunks": [
+  {
+   "n": 1,
+   "text": "Je connais un raccourci.",
+   "tr": "I know a shortcut.",
+   "who": "L",
+   "clip": 13,
+   "t": [
+    0,
+    1.27
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Mais bien sûr.",
+   "tr": "Of course you do.",
+   "who": "E",
+   "clip": 14,
+   "t": [
+    0.02,
+    1.13
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Fais-moi confiance.",
+   "tr": "Trust me.",
+   "who": "L",
+   "clip": 15,
+   "t": [
+    0,
+    1.08
+   ],
+   "te": [
+    0,
+    1.09
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Prends à gauche.",
+   "tr": "Turn left.",
+   "who": "L",
+   "clip": 15,
+   "t": [
+    1.29,
+    2.04
+   ],
+   "te": [
+    2.01,
+    2.96
+   ]
+  },
+  {
+   "n": 5,
+   "text": "C'est un sens interdit.",
+   "tr": "It's a no-entry street.",
+   "who": "E",
+   "clip": 16,
+   "t": [
+    0,
+    1.32
+   ]
+  },
+  {
+   "n": 6,
+   "text": "À droite, alors.",
+   "tr": "Right, then.",
+   "who": "L",
+   "clip": 17,
+   "t": [
+    0,
+    0.94
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Ça commence bien.",
+   "tr": "We're off to a great start.",
+   "who": "E",
+   "clip": 18,
+   "t": [
+    0.03,
+    1.06
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Bon.",
+   "tr": "Right.",
+   "who": "L",
+   "clip": 19,
+   "t": [
+    0.01,
+    0.48
+   ],
+   "te": [
+    0,
+    0.5
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Je crois",
+   "tr": "I think",
+   "who": "L",
+   "clip": 19,
+   "t": [
+    0.81,
+    1.31
+   ],
+   "te": [
+    1.32,
+    2.52
+   ]
+  },
+  {
+   "n": 10,
+   "text": "qu'on est un peu perdus.",
+   "tr": "we're a bit lost.",
+   "who": "L",
+   "clip": 19,
+   "t": [
+    1.31,
+    2.4
+   ],
+   "te": [
+    2.75,
+    4.16
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Quelle surprise.",
+   "tr": "What a surprise.",
+   "who": "E",
+   "clip": 20,
+   "t": [
+    0,
+    1.24
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Et il se met à",
+   "tr": "And it's starting",
+   "who": "L",
+   "clip": 21,
+   "t": [
+    0,
+    0.75
+   ],
+   "te": [
+    0,
+    1.53
+   ]
+  },
+  {
+   "n": 13,
+   "text": "pleuvoir.",
+   "tr": "to rain.",
+   "who": "L",
+   "clip": 21,
+   "t": [
+    0.75,
+    1.42
+   ],
+   "te": [
+    2.14,
+    2.96
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Il manquait plus que ça.",
+   "tr": "That's all we needed.",
+   "who": "E",
+   "clip": 22,
+   "t": [
+    0,
+    1.25
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Regarde le bon côté.",
+   "tr": "Look on the bright side.",
+   "who": "L",
+   "clip": 23,
+   "t": [
+    0,
+    1.13
+   ],
+   "te": [
+    0,
+    1.3
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Maintenant,",
+   "tr": "Now,",
+   "who": "L",
+   "clip": 23,
+   "t": [
+    1.46,
+    2.06
+   ],
+   "te": [
+    2.06,
+    2.9
+   ]
+  },
+  {
+   "n": 17,
+   "text": "tu connais bien le quartier.",
+   "tr": "you know the area well.",
+   "who": "L",
+   "clip": 23,
+   "t": [
+    2.1,
+    3.29
+   ],
+   "te": [
+    3.39,
+    4.8
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Surtout cette boulangerie.",
+   "tr": "Especially this bakery.",
+   "who": "E",
+   "clip": 24,
+   "t": [
+    0.02,
+    1.37
+   ],
+   "te": [
+    0,
+    1.57
+   ]
+  },
+  {
+   "n": 19,
+   "text": "C'est la troisième fois",
+   "tr": "It's the third time",
+   "who": "E",
+   "clip": 24,
+   "t": [
+    1.54,
+    2.54
+   ],
+   "te": [
+    2.53,
+    4.09
+   ]
+  },
+  {
+   "n": 20,
+   "text": "qu'on passe devant.",
+   "tr": "we've gone past it.",
+   "who": "E",
+   "clip": 24,
+   "t": [
+    2.54,
+    3.37
+   ],
+   "te": [
+    4.72,
+    5.92
+   ]
+  }
+ ],
+ "focus": [
+  "Emma's four replies (Mais bien sûr. Ça commence bien. Quelle surprise. Il manquait plus que ça.) mean the opposite of their words. The voice says so: flat, level, no smile. Copy that, not the dictionary.",
+  "Lucas carries on as if nothing had been said. That is half the joke.",
+  "qu'on est runs together as one beat: [kɔ̃nɛ]. So does il se met à: the e of se almost disappears.",
+  "Spoken French: on est for nous sommes, and no ne (il manquait plus que ça). In writing and in formal situations, keep ne: il ne manquait plus que ça."
+ ]
+}

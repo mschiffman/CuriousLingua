@@ -1050,6 +1050,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f035_not_understanding",
+  "url": "fr/speaking/f035_not_understanding.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Reactions",
+  "type": "dialogue",
+  "title": "J'ai rien compris",
+  "clips": 51,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/speaking/f036_irony",
   "url": "fr/speaking/f036_irony.html",
   "course": "fr",
@@ -2665,6 +2680,21 @@
   "type": "shadow",
   "title": "Shadowing: Le garde-manger et les cartons",
   "clips": 16,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/pronunciation/shadow_irony",
+  "url": "fr/pronunciation/shadow_irony.html",
+  "course": "fr",
+  "strand": "pronunciation",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Shadowing practice",
+  "type": "shadow",
+  "title": "Shadowing: Le raccourci",
+  "clips": 12,
   "images": 0,
   "audio": "wired",
   "quiz": false
