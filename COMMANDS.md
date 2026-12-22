@@ -254,7 +254,7 @@ A page that reads every line in one voice is still using the device's own voice:
 
 ## Offline copies
 
-Offline copies are handed out through the Google Drive shared drive, never downloaded from the website: the site has no download buttons and no "Offline lessons" page, and `<course>\single\` is not in GitHub. After building them, copy the files you want to the shared drive. The one exception is the grammar chapters: each chapter page has a Download button for its own copy, and those copies (`<course>\single\grammar__g…html`) are in GitHub and on the website.
+Only English offline copies are online: each English page has a "Download for offline use" button (below). This is on purpose (Marissa, 2026-12-21). French, Japanese, Korean and Spanish copies, the French and Japanese grammar chapters included, are never put online. Burmese learners get them on request through the contact page, sent from the Google Drive shared drive, and members of other nationalities will get them later. `<course>\single\` is not in GitHub, except the English grammar chapters' copies (`eng\single\grammar__g…html`), which are in GitHub and on the website.
 
 Double-click `3_offline.bat`, or:
 

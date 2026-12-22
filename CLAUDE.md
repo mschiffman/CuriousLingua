@@ -8,7 +8,7 @@ A free language-learning site, curiouslingua.com, with five courses (French, Eng
 
 ## Handoffs
 
-At the start of every session, read `G:\My Drive\_HANDOFFS\HANDOFFS.md` and pick up any Open line addressed to Opus. Whenever your work creates a job for someone else (for example, a renamed page that a video or audit refers to), add one line under Open in the format given in that file. When you finish a job addressed to you, move its line to Done with the date. Do not rewrite or delete other agents' lines.
+At the start of every session, read `G:\My Drive\_HANDOFFS\HANDOFFS.md` and pick up any Open line addressed to Opus. Whenever your work creates a job for someone else (for example, a renamed page that a video or audit refers to), add one line under Open in the format given in that file. When you start a job of your own, add a line from Opus to `all` with the status STARTED, even if nobody else has to act, so that nobody is surprised and nothing is made twice. When you finish a job, move its line to Done with the date. Do not rewrite or delete other agents' lines. Put every folder path and file name in backticks: Marissa's editor removes `\_` and `__` from anything outside backticks when she saves the file.
 
 ## The rules that always apply
 
