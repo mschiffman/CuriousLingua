@@ -1,7 +1,7 @@
 """Audio for the lessons: ElevenLabs takes, leveling, Whisper check, upload to R2.
 
     python -E tools/audio.py                         the menu (what 2_audio.bat opens)
-    python -E tools/audio.py status                  every lesson with clips still to make
+    python -E tools/audio.py status                  every lesson with clips still to make, or made here and not uploaded
     python -E tools/audio.py make <lesson>           make the missing clips (a picture story: then its page clips too, see `pages`)
     python -E tools/audio.py make <lesson> --only 3 4     only these
     python -E tools/audio.py make <lesson> --redo 6 12    new takes (old clip and raw take are moved aside, not deleted)
@@ -35,6 +35,8 @@ Wire: the lesson file's "aud_dir" is both the R2 folder and the folder under med
 Every take is asked for with the time of each character (NN.json beside the raw take): that is what `chunks` reads,
 so shadowing chunks are played as parts of the line's clip and are never recorded a second time.
 A lesson is "pending" while "aud_ext" is "mp3?v=pending"; upload replaces that with a dated tag.
+A clip made or remade later (make, --redo, trim, pages, scene.py) is noted in media/not_uploaded.json, so the menu
+lists its lesson again although the tag is dated; a successful upload of the lesson takes the note away.
 Voices and loudness per course: assets/data/voices.json.
   English   48 kHz stereo 320 kbps, as the existing story and expression clips
   French, Japanese   mono 192 kbps, leveled by gain only
@@ -108,6 +110,38 @@ def narrator(L):
 
 def missing(L):
     return [n for n in texts(L) if not os.path.exists(lib.clip_file(L, n) or "")]
+
+
+NOT_UPLOADED = os.path.join(ROOT, "media", "not_uploaded.json")
+
+
+def not_uploaded():
+    """{aud_dir: [clip names]}: clips made or changed on this computer since their folder's last upload. Kept in media/,
+    not in the lesson file: a "pending" tag there would grey out the lesson's sound on the site if the page were
+    published before the upload."""
+    try:
+        return json.load(open(NOT_UPLOADED, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _keep(d):
+    with open(NOT_UPLOADED, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+
+
+def changed(L, names):
+    """Notes clips of L's folder (numbers or file names) as made or changed here: the menu lists the lesson until `upload`."""
+    names = [n if isinstance(n, str) else f"{n:02d}.mp3" for n in names]
+    if names:
+        d, key = not_uploaded(), L["aud_dir"].strip("/") + "/"
+        d[key] = sorted(set(d.get(key, [])) | set(names))
+        _keep(d)
+
+
+def waiting(L, d=None):
+    """L's clips made or changed here and not uploaded since"""
+    return (not_uploaded() if d is None else d).get((L.get("aud_dir") or "").strip("/") + "/", [])
 
 
 def balance():
@@ -299,6 +333,7 @@ def make(L, only, redo):
         rawf = os.path.join(raw, f"{n:02d}.mp3")
         tts(tx[n], voice, narrator(L)[1], rawf)   # "voice_model" in a lesson overrides the course model
         got = level(rawf, lib.clip_file(L, n), v["lufs"], stereo=L["course"] == "eng")
+        changed(L, [n])
         print(f"{n:02d}.mp3 {got:6.1f} LUFS  {tx[n]}")
     whisper(L, todo)
     left = missing(L)
@@ -335,6 +370,7 @@ def trim(L, dry=False):
         os.makedirs(aside, exist_ok=True)
         shutil.move(clip, os.path.join(aside, f"{n:02d}.mp3"))
         level(rawf, clip, v["lufs"], stereo=L["course"] == "eng")
+        changed(L, [n])
         print(f"   {n:02d}.mp3  {was:5.2f} s -> {duration(clip):5.2f} s")
     if done or no_raw:
         print(f"{L['id']}: {len(done)} clip(s) {'to trim' if dry else 'trimmed'}" + (f", {no_raw} without a raw take (left alone)" if no_raw else "") + ("" if dry or not done else ". Next: upload."))
@@ -468,6 +504,7 @@ def pages(L, redo=()):
                         shutil.move(f, os.path.join(aside, ("raw_" if f != dest else "") + os.path.basename(f)))
             tts(text, voice, model, rawf)
             got = level(rawf, dest, v["lufs"], stereo=L["course"] == "eng")
+            changed(L, [name + ".mp3"])
             made.append(k)
             print(f"{name}.mp3 {got:6.1f} LUFS  {text}")
         if not os.path.exists(rawj):
@@ -1070,6 +1107,9 @@ def upload(L):
         if hashlib.md5(got).hexdigest() != md5(f):
             wrong.append(f)
     print(f"CDN check: {len(names) - len(wrong)}/{len(names)} match" + (f", DIFFERENT: {wrong}" if wrong else ""))
+    d = not_uploaded()
+    if not wrong and d.pop(prefix, None) is not None:   # all sent and served: the menu stops listing the lesson
+        _keep(d)
     if L.get("chapter"):   # a grammar chapter's page carries the tag itself: write the page again, or it goes on reading with the device's voice
         import grammar_chapter
         grammar_chapter.one(L["file"])
@@ -1083,16 +1123,18 @@ def status(show=True):
     rows = []
     if not os.path.isdir(os.path.join(ROOT, "media")):
         sys.exit("media/ is not in this folder yet: run SETUP.bat first")
+    new = not_uploaded()   # a lesson with a dated tag is listed too when a clip was added or remade here since its upload
     for L in lib.lessons():
         tx = texts(L)
         if not tx or not L.get("aud_dir") or L["aud_dir"].startswith("http") or L.get("aud_shared"):
             continue
         miss = missing(L)
-        if miss or lib.pending(L):
+        if miss or lib.pending(L) or waiting(L, new):
             rows.append((L, len(tx), miss, sum(len(tx[n]) for n in miss)))
     if show:
         for i, (L, total, miss, chars) in enumerate(rows, 1):
-            state = "ready to upload" if not miss else f"{total - len(miss)}/{total} clips"
+            n = len(waiting(L, new))
+            state = f"{total - len(miss)}/{total} clips" if miss else f"{n} to upload" if n and not lib.pending(L) else "ready to upload"
             print(f"{i:>3}  {L['id']:<44} {state:<16} {chars:>6,} characters to make")
         print(f"{len(rows)} lesson(s) need audio work; {sum(r[3] for r in rows):,} characters in all")
     return rows
@@ -1109,7 +1151,9 @@ def menu():
         if not pick.isdigit() or not 1 <= int(pick) <= len(rows):
             return
         L, total, miss, chars = rows[int(pick) - 1]
-        print(f"\n{L['id']}: {len(miss)} of {total} clips missing, about {chars:,} characters")
+        new = waiting(L)
+        print(f"\n{L['id']}: {len(miss)} of {total} clips missing, about {chars:,} characters"
+              + (f"; not uploaded yet: {', '.join(x[:-4] for x in new)}" if new else ""))
         print("  1  make ONE clip (the next missing one)\n  2  make ALL missing clips\n  3  new takes of some clips\n  4  Whisper check all\n  5  upload to R2\n  6  offline copy")
         act = input("Choice: ").strip()
         try:

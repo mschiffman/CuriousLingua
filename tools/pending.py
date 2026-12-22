@@ -4,7 +4,8 @@
     python -E tools/pending.py --list     only list what is pending
 
 Card pages, dialogues and grammar chapters only. Word lists, reading texts and picture stories have their own commands: use 2_audio.bat.
-A lesson counts as soon as its file says "aud_ext": "mp3?v=pending", whether or not you have read it yet."""
+A lesson counts as soon as its file says "aud_ext": "mp3?v=pending", whether or not you have read it yet, and while it has
+clips made or remade here that are not uploaded yet (media/not_uploaded.json, see audio.py): those are only uploaded."""
 import os
 import sys
 

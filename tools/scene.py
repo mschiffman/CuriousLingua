@@ -397,7 +397,9 @@ def run(L, only, recut=False):
     made = []
     for k, t, ls in todo:
         print(f"\n=== {L['id']}  scene {k}: {t} ===")
-        made += record(L, k, t, ls, model, aside, recut)
+        got = record(L, k, t, ls, model, aside, recut)
+        audio.changed(L, got)   # the 2_audio.bat menu lists the lesson until it is uploaded
+        made += got
     if os.path.isdir(aside):
         print(f"\nThe clips these replace are in {aside}")
     try:
