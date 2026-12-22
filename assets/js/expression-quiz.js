@@ -1,6 +1,10 @@
 /* ---------------------------------------------------------------
-   Expression quiz for the English expression pages
-   (eng/expressions/<topic>.html), built with Alpine.js.
+   Expression quiz for the expression pages (eng/expressions/<topic>.html,
+   and a page of another course that has a quiz), built with Alpine.js.
+   A page of another course has no langs: its cards (French …) are explained
+   in English, and build.py gives it  CARD_LANG = "French". The quiz then
+   speaks English only (no second lines) and asks to match the French with
+   the English; questions name the cards by their French phrase.
 
    The page defines, in its data <script>, after `categories`:
      quiz = [ ...questions ]        (without it this script does nothing)
@@ -90,9 +94,12 @@
   const LANGS = typeof langs !== "undefined" && Array.isArray(langs) ? langs : [];
   const KEY = "explain:" + (typeof COURSE !== "undefined" ? COURSE : "");
   const isObj = (x) => x && typeof x === "object" && !Array.isArray(x);
+  /* the language the cards are written in. build.py sets CARD_LANG ("French") on a page of another course that
+     has no langs: its cards are explained in English, so the quiz speaks English only, with no second lines */
+  const CARDS_IN = typeof CARD_LANG !== "undefined" ? CARD_LANG : "English";
   let lang = "my";
   function readLang() {
-    lang = LANGS[0] || "my";
+    lang = LANGS[0] || (CARDS_IN !== "English" ? "en" : "my");
     if (typeof PAGE_LANG !== "undefined" && LANGS.includes(PAGE_LANG)) {   // a page in one language (expression-flash.js)
       lang = PAGE_LANG;
       return;
@@ -124,7 +131,8 @@
       time: "Watch the time of day.",
       moment: "Check the moment: arriving or leaving? Meeting for the first time, or seeing someone again?",
       register: "Think about who you're talking to: a friend, a teacher, a customer or a stranger.",
-      literal: "Don't translate word for word from Burmese: English says it in its own way.",
+      literal: CARDS_IN === "English" ? "Don't translate word for word from Burmese: English says it in its own way."
+        : `Don't translate word for word from English: ${CARDS_IN} says it in its own way.`,
       reply: "Answer what the person said.",
       meaning: "Learn what each phrase means: go through the cards again.",
       words: "Check the word order and the form of each word.",
@@ -250,7 +258,7 @@
       reply: ["What do you say back?", s.reply],
       build: ["Put the words in order.", s.build],
       judge: ["Is this OK?", s.judge],
-      match: [`Match the English with the ${s.name}.`, s.match],
+      match: [`Match the ${CARDS_IN} with the ${s.name}.`, s.match],
       matchReply: ["Match each line with its reply.", s.matchReply],
     };
   }

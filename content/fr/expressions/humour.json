@@ -8,7 +8,7 @@
  "strand": "expressions",
  "topic": "Conversational",
  "type": "cards",
- "review": "DRAFT, not for publishing yet: one group of six (second degré, 11 cards), written by Claude on 22 December 2026 and waiting for Marissa's go for the other five (understatement, la vanne, self-mockery, complaining as comedy, comebacks), then the quiz. The French has not been checked by a native speaker: check the French, the meanings and the notes. The meaning line of a card says what the phrase really means, not its literal sense; the note opens with the literal sense. Recorded on 22 December with the tone tag of each card from \"say\" (card text -> what the voice reads; README, \"Tone tags on expression cards\"); Marissa listened to every clip: all deadpan. The voice is Emma's, the one the tone test passed with; about one take in two has the right tone, so the takes are chosen by ear, and the Whisper check hears words, not tone. Seven phrases are also on other pages, filed there by function (Bravo on critique and congrats, Bien joué on congrats, Mais bien sûr and C'est ça, oui on disbelief; later groups: C'est pas terrible on critique, C'est pas de refus on offers, Ça se mange on quality): kept here on purpose, with other examples. Short address: FX4.",
+ "review": "DRAFT, not for publishing yet: six groups, 53 cards, written by Claude on 22 December 2026; the quiz (18 questions, the first on a French expression page) was written the same day and has not been tried on the page: until Opus has adapted expression-quiz.js to a page explained in English, it shows Burmese second lines under its instructions and says Match the English with the Burmese (handoff line of 22 December). The French has not been checked by a native speaker: check the French, the meanings and the notes. The meaning line of a card says what the phrase really means, not its literal sense; the note opens with the literal sense; every example is a two-line exchange. Group 1 (cards 1 to 11) was recorded on 22 December with the tone tag of each card from \"say\" (card text -> what the voice reads; README, \"Tone tags on expression cards\"); Marissa listened to every clip: all deadpan. Cards 12 to 53 were recorded the same day and uploaded with the first eleven (tag 2612220739); clips 18, 32, 35 and 42 are second takes, and the breath before the first word was cut from 3, 4, 8, 10, 14, 21, 22, 23, 31, 32 (the sigh), 33, 35, 42, 43 and 52 (originals in media\\elevenlabs-raw\\fr_expressions_humour\\_breath_261222-072841). Marissa listened to the first takes; the second takes and the cut clips were checked by Whisper only. The voice is Emma's, the one the tone test passed with; about one take in two has the right tone, so the takes are chosen by ear, and the Whisper check hears words, not tone. Only flat and warm were tested: the other tags of groups 2 to 6 (grudging, mock tragic, smug, dignified …) are untested. Three cards have (e): mort(e), which Emma reads as morte, as a woman says it, and surpassé(e) and doué(e), which sound the same either way. The card Jaloux. Jalouse. is read in full, both words. Opus's eight points on groups 2 to 6 were settled on 22 December (examples of C'est pas la joie, Y a pas de justice, Tu peux parler, Bien vu and C'est pas gagné; the note of T'es un marrant, toi, now given as nearly always ironic: one for the native speaker). Seven phrases are also on other pages, filed there by function (Bravo on critique and congrats, Bien joué on congrats, Mais bien sûr and C'est ça, oui on disbelief, C'est pas terrible on critique, C'est pas de refus on offers, Ça se mange on quality): kept here on purpose, with other examples. Short address: FX4.",
  "related": [
   "fr/speaking/f036_irony"
  ],
@@ -35,7 +35,7 @@
   "drôle"
  ],
  "aud_dir": "fr/expressions/humour/",
- "aud_ext": "mp3?v=2612220658",
+ "aud_ext": "mp3?v=2612220739",
  "voice": {
   "narrator": "q3NYiGPH7m2zMHydaJVv"
  },
@@ -50,11 +50,53 @@
   "Tu m'étonnes.": "[dry] Tu m'étonnes.",
   "Te gêne pas, surtout.": "[dry, sarcastic] Te gêne pas, surtout.",
   "Prends ton temps, surtout.": "[dry, sarcastic] Prends ton temps, surtout.",
-  "Pendant que t'y es.": "[dry] Pendant que t'y es."
+  "Pendant que t'y es.": "[dry] Pendant que t'y es.",
+  "C'est pas mal.": "[warmly, appreciative] C'est pas mal.",
+  "C'est pas terrible.": "[flat, unimpressed] C'est pas terrible.",
+  "C'est pas faux.": "[grudging, thoughtful] C'est pas faux.",
+  "C'est pas donné.": "[dry] C'est pas donné.",
+  "Il fait pas chaud.": "[dry, understated] Il fait pas chaud.",
+  "C'est pas gagné.": "[dry, weary] C'est pas gagné.",
+  "Je dis pas non.": "[warmly, pleased] Je dis pas non.",
+  "C'est pas de refus.": "[warmly] C'est pas de refus.",
+  "Je suis pas contre.": "[casual, pleased] Je suis pas contre.",
+  "Y a pire.": "[dry, smiling] Y a pire.",
+  "Ça se mange.": "[flat, deadpan] Ça se mange.",
+  "C'est pas la joie.": "[flat, weary] C'est pas la joie.",
+  "Tu veux une médaille ?": "[flat, deadpan] Tu veux une médaille ?",
+  "T'as fait ça tout seul ?": "[mock admiration] T'as fait ça tout seul ?",
+  "Ça va, tu te fatigues pas trop ?": "[dry, sarcastic] Ça va, tu te fatigues pas trop ?",
+  "Tu t'es coiffé avec un pétard ?": "[amused, teasing] Tu t'es coiffé avec un pétard ?",
+  "C'est tout toi, ça.": "[fondly, amused] C'est tout toi, ça.",
+  "T'es un marrant, toi.": "[flat, unamused] T'es un marrant, toi.",
+  "Bravo, moi.": "[flat, self-mocking] Bravo, moi.",
+  "Je me suis surpassé(e).": "[dry, self-mocking] Je me suis surpassé.",
+  "Je suis pas doué(e).": "[sighing, amused] Je suis pas doué.",
+  "J'ai deux mains gauches.": "[light, self-mocking] J'ai deux mains gauches.",
+  "Quelle andouille !": "[laughing at herself] Quelle andouille !",
+  "On se refait pas.": "[resigned, amused] On se refait pas.",
+  "Comme par hasard.": "[dry, suspicious] Comme par hasard.",
+  "C'est bien ma veine.": "[weary, sighing] C'est bien ma veine.",
+  "Évidemment.": "[flat, weary] Évidemment.",
+  "C'est toujours pareil.": "[exasperated, theatrical] C'est toujours pareil.",
+  "Non mais je rêve.": "[indignant, theatrical] Non mais je rêve.",
+  "Y a pas de justice.": "[mock tragic] Y a pas de justice.",
+  "Très drôle.": "[flat, deadpan] Très drôle.",
+  "Je suis mort(e) de rire.": "[flat, deadpan] Je suis morte de rire.",
+  "Tu peux parler, toi !": "[amused, indignant] Tu peux parler, toi !",
+  "Ça te va bien de dire ça.": "[dry] Ça te va bien de dire ça.",
+  "Jaloux. Jalouse.": "[smug, playful] Jaloux. Jalouse.",
+  "C'est un style.": "[dignified, deadpan] C'est un style.",
+  "Elle était facile, celle-là.": "[dry, unimpressed] Elle était facile, celle-là.",
+  "T'as fini ?": "[patient, flat] T'as fini ?",
+  "Je note.": "[dry, mock threatening] Je note.",
+  "Bien vu.": "[amused, conceding] Bien vu.",
+  "Un point pour toi.": "[amused, conceding] Un point pour toi.",
+  "Joker.": "[quick, playful] Joker."
  },
  "categories": [
   {
-   "en": "Second degré",
+   "en": "Deadpan irony",
    "fr": "Le second degré",
    "desc": "Saying the opposite of what you mean, with a straight face. How to spot it: the words are too kind for what has just happened, and the voice is flat, with no smile.",
    "cards": [
@@ -136,6 +178,591 @@
      "— Can you lend me your car this weekend? And fill it up? — Shall I wash it for you too, while you're at it?"
     ]
    ]
+  },
+  {
+   "en": "Understatement",
+   "fr": "La litote",
+   "desc": "Saying less to mean more: French praises and complains by denying the opposite. How to spot it: pas, followed by a word that points the other way. In writing and in formal French, ne comes back: ce n'est pas mal.",
+   "cards": [
+    [
+     "C'est pas mal.",
+     "It's good.",
+     "Literally: it's not bad. Real praise in French. Said warmly, it means good; C'est vraiment pas mal and C'est pas mal du tout mean very good. Said flat, it only means all right: the voice decides. Careful French: ce n'est pas mal.",
+     "— Alors, mon gâteau ? — C'est pas mal. Je peux en reprendre ?",
+     "— So, my cake? — It's good. Can I have some more?"
+    ],
+    [
+     "C'est pas terrible.",
+     "It's poor.",
+     "Literally: it's not terrible. A trap for English speakers: it does not mean quite good, it means not good at all. Said with a wince, to stay polite.",
+     "— Il est comment, le nouveau restaurant ? — C'est pas terrible. On a attendu une heure pour une salade.",
+     "— What's the new restaurant like? — Not great. We waited an hour for a salad."
+    ],
+    [
+     "C'est pas faux.",
+     "You're right, and I'd rather not say so.",
+     "Literally: it's not false. A grudging way of agreeing, when the other person has made a point you can't argue with. Said slowly, a little reluctantly.",
+     "— Si tu te couchais plus tôt, tu serais moins fatigué. — C'est pas faux.",
+     "— If you went to bed earlier, you'd be less tired. — You're not wrong."
+    ],
+    [
+     "C'est pas donné.",
+     "It's expensive.",
+     "Literally: it's not given away. Said on seeing a price, with raised eyebrows. Politer than C'est cher, and funnier.",
+     "— Douze euros, le café en terrasse. — C'est pas donné.",
+     "— Twelve euros for a coffee on the terrace. — That's not cheap."
+    ],
+    [
+     "Il fait pas chaud.",
+     "It's freezing.",
+     "Literally: it's not warm. Said when it is really cold, usually while shivering. Careful French: il ne fait pas chaud.",
+     "— Il fait moins cinq ce matin. — Il fait pas chaud, non.",
+     "— It's minus five this morning. — Not exactly warm, no."
+    ],
+    [
+     "C'est pas gagné.",
+     "This is going to be hard.",
+     "Literally: it's not won. Said when success looks a long way off. Dry, with a look at the size of the job.",
+     "— Il reste trente cartons à monter au cinquième étage. Sans ascenseur. — C'est pas gagné.",
+     "— There are thirty boxes left to carry up to the fifth floor. With no lift. — That's a tall order."
+    ],
+    [
+     "Je dis pas non.",
+     "Yes, please.",
+     "Literally: I don't say no. A relaxed yes to an offer, as if you were only being polite. Said with a smile. Careful French: je ne dis pas non.",
+     "— Tu veux un autre café ? — Je dis pas non.",
+     "— Do you want another coffee? — I wouldn't say no."
+    ],
+    [
+     "C'est pas de refus.",
+     "Yes, gladly.",
+     "Literally: it's not a refusal. Same idea as Je dis pas non, a little more eager: for a drink, a second helping or a helping hand.",
+     "— Je te dépose à la gare ? — C'est pas de refus, il pleut.",
+     "— Shall I drop you at the station? — I won't say no, it's raining."
+    ],
+    [
+     "Je suis pas contre.",
+     "I'd like that.",
+     "Literally: I'm not against it. A yes to a suggestion, said as if you needed persuading. Often with a half-smile. Careful French: je ne suis pas contre.",
+     "— On commande des pizzas ce soir ? — Je suis pas contre.",
+     "— Shall we order pizzas tonight? — I'm not against it."
+    ],
+    [
+     "Y a pire.",
+     "It's rather nice.",
+     "Literally: there's worse. Two uses: to play down a problem (it could be worse), and, with a smile, to say that something is very pleasant. In full: il y a pire.",
+     "— Alors, ces vacances au bord de la mer ? — Y a pire.",
+     "— So, how's the holiday by the sea? — Could be worse."
+    ],
+    [
+     "Ça se mange.",
+     "It's edible, and no more.",
+     "Literally: it can be eaten. The faintest praise there is for food. Said to the cook, it is a tease: keep it for people you know well.",
+     "— Alors, mes lasagnes ? — Ça se mange.",
+     "— So, my lasagne? — It's edible."
+    ],
+    [
+     "C'est pas la joie.",
+     "Things are pretty grim.",
+     "Literally: it's not joy. Said of a mood, a place or a situation that is gloomy. Flat and resigned.",
+     "— Ça va, au bureau, en ce moment ? — C'est pas la joie. Ils ont supprimé la machine à café.",
+     "— How are things at the office these days? — Not much fun. They've taken the coffee machine away."
+    ]
+   ]
+  },
+  {
+   "en": "Teasing",
+   "fr": "La vanne",
+   "desc": "A vanne is a friendly dig: you tease people because you like them. How to spot it: it exaggerates, it is said with a straight face, and it is aimed at something small.",
+   "cards": [
+    [
+     "Tu veux une médaille ?",
+     "That's nothing to boast about.",
+     "Literally: do you want a medal? Said to someone who is proud of doing something perfectly ordinary. Flat, as if it were a real question.",
+     "— J'ai sorti les poubelles. — Tu veux une médaille ?",
+     "— I've taken the bins out. — Do you want a medal?"
+    ],
+    [
+     "T'as fait ça tout seul ?",
+     "That wasn't hard, you know.",
+     "Literally: did you do that all by yourself? Mock admiration, as to a small child, for something easy. Said with wide eyes. T'as = tu as. To a woman: toute seule.",
+     "— Regarde, j'ai changé l'ampoule. — T'as fait ça tout seul ?",
+     "— Look, I've changed the light bulb. — Did you do that all by yourself?"
+    ],
+    [
+     "Ça va, tu te fatigues pas trop ?",
+     "You could give me a hand.",
+     "Literally: all right, you're not tiring yourself out too much? Said to someone who watches while others work. Careful French: tu ne te fatigues pas trop.",
+     "— Je te regarde ranger depuis le canapé. C'est reposant. — Ça va, tu te fatigues pas trop ?",
+     "— I'm watching you tidy up from the sofa. It's restful. — Not wearing yourself out, are you?"
+    ],
+    [
+     "Tu t'es coiffé avec un pétard ?",
+     "Your hair is a mess.",
+     "Literally: did you do your hair with a firecracker? A classic, for hair that is standing on end, usually in the morning. To a woman: coiffée, which sounds the same.",
+     "— Bonjour. J'ai bien dormi. — Ça se voit. Tu t'es coiffé avec un pétard ?",
+     "— Morning. I slept well. — So I see. Did you do your hair with a firecracker?"
+    ],
+    [
+     "C'est tout toi, ça.",
+     "That's so typical of you.",
+     "Literally: that's all you. Said when someone does exactly what they always do. Fond more than critical: the voice smiles.",
+     "— J'ai acheté trois livres. J'étais sorti pour du pain. — C'est tout toi, ça.",
+     "— I bought three books. I'd gone out for bread. — That's you all over."
+    ],
+    [
+     "T'es un marrant, toi.",
+     "You think you're funny.",
+     "Literally: you're a funny one, you. Nearly always ironic: said flat to someone whose joke does not amuse you. The sincere compliment is T'es marrant. T'es = tu es. To a woman: T'es une marrante, toi.",
+     "— J'ai mis ton réveil à cinq heures. Pour rire. — T'es un marrant, toi.",
+     "— I set your alarm for five. For a laugh. — You're a funny one."
+    ]
+   ]
+  },
+  {
+   "en": "Self-mockery",
+   "fr": "L'autodérision",
+   "desc": "Laughing at yourself before anyone else does. How to spot it: the speaker has just made the mistake, and the compliment or the insult is addressed to themselves.",
+   "cards": [
+    [
+     "Bravo, moi.",
+     "I've just done something silly.",
+     "Literally: well done, me. Second degré turned on yourself, straight after your own blunder. Flat, to nobody in particular.",
+     "— T'as pris le parapluie ? — Il est resté sur la table. Bravo, moi.",
+     "— Did you bring the umbrella? — It's still on the table. Well done, me."
+    ],
+    [
+     "Je me suis surpassé(e).",
+     "I've made a real mess of it.",
+     "Literally: I've outdone myself. Sincere after a success; after a failure, it is self-mockery. A woman writes surpassée; it sounds the same.",
+     "— C'est quoi, cette odeur de brûlé ? — Le gratin. Je me suis surpassé.",
+     "— What's that smell of burning? — The gratin. I've outdone myself."
+    ],
+    [
+     "Je suis pas doué(e).",
+     "I'm hopeless at this.",
+     "Literally: I'm not gifted. Said with a sigh after fumbling something practical. Doué and douée sound the same. Careful French: je ne suis pas doué.",
+     "— Ça fait dix minutes que t'essaies d'ouvrir ce bocal. — Je sais. Je suis pas doué.",
+     "— You've been trying to open that jar for ten minutes. — I know. I'm hopeless."
+    ],
+    [
+     "J'ai deux mains gauches.",
+     "I'm clumsy with my hands.",
+     "Literally: I have two left hands. Said to explain, or to excuse in advance, anything you build, repair or carry.",
+     "— Tu peux accrocher ce tableau ? — Si tu veux. Mais je te préviens, j'ai deux mains gauches.",
+     "— Can you hang this picture? — If you like. But I warn you, I'm all thumbs."
+    ],
+    [
+     "Quelle andouille !",
+     "How silly of me!",
+     "Literally: what a sausage! An andouille is a kind of sausage, and a gentle word for a silly person. Said of yourself, with a laugh; of someone else, only fondly.",
+     "— Tu cherches quoi ? — Mes lunettes. Ah. Elles sont sur ma tête. Quelle andouille !",
+     "— What are you looking for? — My glasses. Ah. They're on my head. Silly me!"
+    ],
+    [
+     "On se refait pas.",
+     "That's just how I am.",
+     "Literally: you can't remake yourself. Said with a shrug after doing the thing you always do. On means people in general, and above all me. Careful French: on ne se refait pas.",
+     "— T'as encore repris du dessert. — On se refait pas.",
+     "— You've had seconds of dessert again. — I am what I am."
+    ]
+   ]
+  },
+  {
+   "en": "Complaining as comedy",
+   "fr": "Râler pour rire",
+   "desc": "Grumbling as a performance: the speaker plays the victim of fate, and nobody is expected to solve anything. How to spot it: a small problem and a theatrical voice. The best reply is to agree.",
+   "cards": [
+    [
+     "Comme par hasard.",
+     "That's no coincidence.",
+     "Literally: as if by chance. Said when something happens at exactly the wrong moment, or exactly when it suits someone. Slow and knowing.",
+     "— Je peux pas t'aider, j'ai un appel. — Au moment de faire la vaisselle. Comme par hasard.",
+     "— I can't help you, I've got a call. — Just when it's time to wash up. What a coincidence."
+    ],
+    [
+     "C'est bien ma veine.",
+     "Just my luck.",
+     "Literally: that's just my luck. La veine is luck, and this is always said of bad luck. With a sigh.",
+     "— Le magasin ferme à dix-neuf heures. Il est dix-neuf heures deux. — C'est bien ma veine.",
+     "— The shop closes at seven. It's two minutes past seven. — Just my luck."
+    ],
+    [
+     "Évidemment.",
+     "Of course that had to happen.",
+     "Literally: obviously. Said alone and flat when the annoying thing you expected happens. A neutral évidemment simply means of course: the sigh makes the difference.",
+     "— Le bus vient de partir. — Évidemment.",
+     "— The bus has just left. — Of course it has."
+    ],
+    [
+     "C'est toujours pareil.",
+     "Here we go again.",
+     "Literally: it's always the same. The general complaint, for anything that goes wrong more than once. Said to the ceiling.",
+     "— Y a plus de papier dans l'imprimante. — C'est toujours pareil. Dès que je suis pressé.",
+     "— There's no paper left in the printer. — It's always the same. The minute I'm in a hurry."
+    ],
+    [
+     "Non mais je rêve.",
+     "I can't believe this.",
+     "Literally: no, but I'm dreaming. Mock outrage at something small and cheeky. Non mais adds the indignation.",
+     "— J'ai fini ton yaourt. Y en avait qu'un. — Non mais je rêve.",
+     "— I finished your yoghurt. There was only one. — I don't believe it."
+    ],
+    [
+     "Y a pas de justice.",
+     "Life is so unfair.",
+     "Literally: there's no justice. Said about a very small injustice, in a tragic voice: that is the joke. In full: il n'y a pas de justice.",
+     "— Il a plu tout le week-end, et il fait beau lundi matin. — Y a pas de justice.",
+     "— It rained all weekend, and it's sunny on Monday morning. — There's no justice."
+    ]
+   ]
+  },
+  {
+   "en": "Comebacks",
+   "fr": "La repartie",
+   "desc": "A tease expects a reply: answering shows that you took it as a game, and silence or taking offence ends it. How to spot the moment: someone has just scored a point off you, and is waiting.",
+   "cards": [
+    [
+     "Très drôle.",
+     "All right, you got me.",
+     "Literally: very funny. Said flat, without a smile: the standard reply to a tease. It means I'm not laughing, and I'm not hurt either.",
+     "— J'ai rangé tes clés. Dans le frigo. — Très drôle.",
+     "— I've put your keys away. In the fridge. — Very funny."
+    ],
+    [
+     "Je suis mort(e) de rire.",
+     "That wasn't funny.",
+     "Literally: I'm dead from laughing. Sincere with a real laugh; said flat, it means the opposite. A woman says morte, with the t; a man says mort, and the t is silent.",
+     "— T'as vu ta tête sur la photo du passeport ? — Je suis morte de rire.",
+     "— Have you seen your face in the passport photo? — I'm dying of laughter."
+    ],
+    [
+     "Tu peux parler, toi !",
+     "You're no better.",
+     "Literally: you can talk, you! Said to someone who criticises you for something they do themselves.",
+     "— T'es toujours en retard. — Tu peux parler, toi ! T'es arrivé en retard à ta propre fête d'anniversaire.",
+     "— You're always late. — You can talk! You were late for your own birthday party."
+    ],
+    [
+     "Ça te va bien de dire ça.",
+     "You're a fine one to talk.",
+     "Literally: it suits you well to say that. Same idea as Tu peux parler, toi !, drier and slower.",
+     "— Tu passes trop de temps sur ton téléphone. — Ça te va bien de dire ça. Tu m'écris depuis la pièce d'à côté.",
+     "— You spend too much time on your phone. — You're a fine one to talk. You're texting me from the next room."
+    ],
+    [
+     "Jaloux. Jalouse.",
+     "You only say that because you envy me.",
+     "Literally: jealous. One word, said with a smile, to turn a criticism into a compliment. Jaloux to a man, jalouse to a woman.",
+     "— Il est un peu voyant, ton nouveau pull. — Jaloux.",
+     "— Your new jumper is a bit loud. — Jealous."
+    ],
+    [
+     "C'est un style.",
+     "I did it on purpose. (I didn't.)",
+     "Literally: it's a style. Said to defend your hair, your clothes or your cooking against a tease, with great dignity.",
+     "— T'as mis deux chaussettes différentes. — C'est un style.",
+     "— You're wearing two different socks. — It's a look."
+    ],
+    [
+     "Elle était facile, celle-là.",
+     "That joke was too easy.",
+     "Literally: that one was easy. Said after a tease anyone could have made: you grant the point and mark it down. Elle stands for la vanne or la blague.",
+     "— Tu cuisines ce soir ? Je préviens les pompiers. — Elle était facile, celle-là.",
+     "— You're cooking tonight? I'll warn the fire brigade. — That one was too easy."
+    ],
+    [
+     "T'as fini ?",
+     "Have you had your fun?",
+     "Literally: have you finished? Said patiently to someone who keeps teasing or keeps laughing. T'as = tu as.",
+     "— Et le jour où t'as confondu le sel et le sucre ! Et la fois où… — T'as fini ?",
+     "— And the day you mixed up the salt and the sugar! And the time when… — Are you done?"
+    ],
+    [
+     "Je note.",
+     "I'll remember that.",
+     "Literally: I'm making a note. A mock threat: the tease has been recorded and will be paid back.",
+     "— Ton gâteau est bon. Pour une fois. — Pour une fois. Je note.",
+     "— Your cake is good. For once. — For once. Noted."
+    ],
+    [
+     "Bien vu.",
+     "Good point, you got me.",
+     "Literally: well seen. Admits, like a good sport, that the other person has spotted something true. Also sincere, for any sharp remark.",
+     "— Tu dis que t'as pas faim, mais t'as déjà la fourchette à la main. — Bien vu.",
+     "— You say you're not hungry, but you've already got a fork in your hand. — Well spotted."
+    ],
+    [
+     "Un point pour toi.",
+     "You win that one.",
+     "Literally: one point for you. Treats the exchange as a match and awards the point. Said with a nod.",
+     "— Qui a dit « je me perds jamais » ? — Un point pour toi.",
+     "— Who said “I never get lost”? — One point to you."
+    ],
+    [
+     "Joker.",
+     "I'd rather not answer that.",
+     "Literally: joker, the playing card. Said to dodge a question that would embarrass you, as in a quiz game. Said the French way: jo-kèr.",
+     "— Il a coûté combien, ce vélo ? — Joker.",
+     "— How much did that bike cost? — Pass."
+    ]
+   ]
+  }
+ ],
+ "quizTags": {
+  "literal": "Don't trust the words: in French humour they often say the opposite of what they mean, or much less. Look at what has just happened.",
+  "moment": "Check the moment: what has just happened, and whose mistake was it?",
+  "register": "Teasing and second degré are for people you know well. With a stranger or at work, wait until they start.",
+  "reply": "A tease expects a reply: play along, or send it back. Taking offence loses the round."
+ },
+ "quiz": [
+  {
+   "type": "match",
+   "cards": [
+    "Ah, bravo.",
+    "Quelle surprise.",
+    "Mais bien sûr.",
+    "Prends ton temps, surtout.",
+    "Tu m'étonnes."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "C'est pas mal.",
+    "C'est pas terrible.",
+    "C'est pas donné.",
+    "Il fait pas chaud.",
+    "Je dis pas non.",
+    "Y a pire."
+   ]
+  },
+  {
+   "type": "match",
+   "cards": [
+    "Tu veux une médaille ?",
+    "J'ai deux mains gauches.",
+    "Comme par hasard.",
+    "Y a pas de justice.",
+    "Je note.",
+    "Joker."
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": {
+    "Tu t'es coiffé avec un pétard ?": "C'est un style.",
+    "Tu veux une médaille ?": "Je dis pas non.",
+    "Ça va, tu te fatigues pas trop ?": "Un peu, si. Merci de demander."
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍝 In the kitchen · Lucas has just dropped the dish of pasta on the floor · Emma looks at it.",
+   "answer": "Ah, bravo.",
+   "wrong": {
+    "Bien vu.": [
+     "moment",
+     "Bien vu grants a point someone has just made. Nobody has made one: there is only pasta on the floor."
+    ],
+    "C'est pas de refus.": [
+     "meaning",
+     "That says yes to an offer. Nobody is offering anything."
+    ],
+    "Un point pour toi.": [
+     "moment",
+     "That is a comeback, for someone who has just teased you. Lucas has only dropped the dish."
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚗 Lucas says he knows a free parking space, right in the centre · Emma doesn't believe it for a moment.",
+   "answer": "Mais bien sûr.",
+   "wrong": {
+    "Quelle surprise.": [
+     "moment",
+     "That comes afterwards, when the predictable thing has happened. So far he has only promised."
+    ],
+    "Je suis pas contre.": [
+     "literal",
+     "That would be a real yes to his idea. She doesn't believe in it."
+    ],
+    "Bien vu.": [
+     "meaning",
+     "That would tell him he is right."
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🍰 Emma's cake is really good · Say so, the French way.",
+   "answer": "C'est pas mal.",
+   "wrong": {
+    "C'est pas terrible.": [
+     "literal",
+     "It looks like praise and means the opposite: it's poor."
+    ],
+    "Ça se mange.": [
+     "meaning",
+     "The faintest praise there is: edible, and no more."
+    ],
+    "C'est pas donné.": [
+     "meaning",
+     "That is about a price: it's expensive."
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🔑 You have just locked yourself out · Nobody's fault but yours.",
+   "answer": "Bravo, moi.",
+   "wrong": {
+    "Tu veux une médaille ?": [
+     "moment",
+     "That is for someone who boasts about something ordinary. Nobody is boasting."
+    ],
+    "Tu peux parler, toi !": [
+     "moment",
+     "That sends a criticism back to the person who made it. Nobody has said a word."
+    ],
+    "C'est tout toi, ça.": [
+     "words",
+     "That is about someone else: toi. The mistake is yours: moi."
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "scene": "🚌 You run to the stop · The bus leaves just as you get there · You sigh.",
+   "answer": "Évidemment.",
+   "wrong": {
+    "Y a pire.": [
+     "meaning",
+     "That plays a problem down. Here you are complaining, for the pleasure of it."
+    ],
+    "Joker.": [
+     "moment",
+     "Joker dodges an awkward question. Nobody has asked you anything."
+    ],
+    "Je dis pas non.": [
+     "meaning",
+     "That is a yes to an offer. The bus is not offering."
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "scene": "😏 Lucas, who is always late, tells Emma she is late · She sends it straight back.",
+   "answer": "Tu peux parler, toi !",
+   "wrong": {
+    "Bien vu.": [
+     "meaning",
+     "That grants him the point. She wants to send it back."
+    ],
+    "Comme par hasard.": [
+     "meaning",
+     "That is for something that happens at a suspiciously convenient moment."
+    ],
+    "Quelle andouille !": [
+     "register",
+     "Said of yourself, it is a joke. Thrown at someone in reply, it is an insult."
+    ]
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Ça te va bien de dire ça.",
+   "scene": "📱 You told Emma she spends too much time on her phone · You were texting her from the next room · She has caught you out.",
+   "answer": "Un point pour toi.",
+   "wrong": {
+    "Merci.": [
+     "literal",
+     "It is not a compliment. She means: you are no better."
+    ],
+    "Je suis désolé.": [
+     "reply",
+     "It is a game, not a reproach. Grant her the point."
+    ],
+    "Tu m'étonnes.": [
+     "meaning",
+     "That agrees that something is no surprise. Here she has caught you out: grant the point."
+    ]
+   }
+  },
+  {
+   "type": "reply",
+   "prompt": "Tu veux une médaille ?",
+   "scene": "🍽️ You have just announced that you emptied the dishwasher.",
+   "answer": "Je dis pas non.",
+   "wrong": {
+    "Quelle médaille ?": [
+     "literal",
+     "There is no medal. It means: that's nothing to boast about."
+    ],
+    "Je suis désolé.": [
+     "reply",
+     "It is a tease, not a reproach. Play along."
+    ],
+    "C'est pas donné.": [
+     "meaning",
+     "That is about a price."
+    ]
+   }
+  },
+  {
+   "type": "judge",
+   "scene": "💼 Your first day in a new job · Your manager spills coffee on the report.",
+   "phrase": "Ah, bravo.",
+   "ok": false,
+   "tag": "register",
+   "note": "Second degré is for people you know. With a manager you have just met, say nothing, and pass the paper towels."
+  },
+  {
+   "type": "judge",
+   "scene": "🏖️ A friend asks how your week by the sea is going · It is wonderful.",
+   "phrase": "Y a pire.",
+   "ok": true,
+   "tag": "meaning",
+   "note": "With a smile, Y a pire means it is very pleasant. That is understatement."
+  },
+  {
+   "type": "judge",
+   "scene": "🍲 Your friend's mother has cooked for you · She asks if you like it.",
+   "phrase": "Ça se mange.",
+   "ok": false,
+   "tag": "register",
+   "note": "Faint praise is a tease, for people you know well. To her: C'est très bon, merci."
+  },
+  {
+   "type": "judge",
+   "scene": "😢 Your friend has just failed her driving test · She is in tears.",
+   "phrase": "Bien joué.",
+   "ok": false,
+   "tag": "moment",
+   "note": "Second degré is for small mishaps. When someone is really upset, it hurts."
+  },
+  {
+   "type": "build",
+   "answer": "Il manquait plus que ça.",
+   "cue": "🌧️ The car won't start · And now it's raining",
+   "decoys": {
+    "moins": [
+     "words",
+     "Plus que ça: only that. Moins says the opposite."
+    ]
+   }
+  },
+  {
+   "type": "build",
+   "answer": "Elle était facile, celle-là.",
+   "cue": "😏 A tease anyone could have made",
+   "decoys": {
+    "celui-là": [
+     "words",
+     "Elle stands for la vanne, which is feminine: celle-là."
+    ]
+   }
   }
  ]
 }

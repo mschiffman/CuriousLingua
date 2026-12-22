@@ -1039,6 +1039,8 @@ def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
             data += f'const PAGE_LANG={js(lang)};'
     if L.get("quiz"):
         data += f'const quiz={js(L["quiz"])};'
+        if not langs and L["course"] != "eng":   # cards in French (or another course's language), explained in English (expression-quiz.js)
+            data += f'const CARD_LANG={js(C["courses"][L["course"]]["name"])};'
     if L.get("quizTags"):
         data += f'const quizTags={js(L["quizTags"])};'
     tail = f'<script>{data}</script>\n<script src="{r}assets/js/expression-flash.js"></script>\n'

@@ -92,7 +92,8 @@ def card_line(L, card):
 
 def say_problems(L):
     """What is wrong with a cards lesson's "say" map: an entry that names no card (a typo, or a card edited after its
-    entry was written, so the card would be read without its tone), or one whose words are not the card's."""
+    entry was written, so the card would be read without its tone), or one whose words are not the card's. A card's
+    letters in brackets may be read or left out: mort(e) de rire may be read morte de rire or mort de rire."""
     words = lambda s: re.sub(r"\W", "", "".join(ch for ch in unicodedata.normalize("NFD", re.sub(r"\[[^\]]*\]", "", spoken(s)).casefold())
                                                  if unicodedata.category(ch) != "Mn"))
     cards = {c[0]: c for c in cards_of(L)}
@@ -100,7 +101,7 @@ def say_problems(L):
     for key, said in (L.get("say") or {}).items():
         if key not in cards:
             out.append(f"\"say\" names no card: {key}")
-        elif words(said) != words(card_line(L, cards[key])):
+        elif words(said) not in (words(card_line(L, cards[key])), words(re.sub(r"\((\w+)\)", r"\1", card_line(L, cards[key])))):
             out.append(f"\"say\" does not read the card's words: {key} -> {said}")
     return out
 
