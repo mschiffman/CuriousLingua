@@ -1,0 +1,513 @@
+{
+  "code": "F36",
+  "video": "",
+  "scene": 36,
+  "title": "Le second degré",
+  "subtitle": "French deadpan: saying the opposite of what you mean, in four scenes",
+  "level": "b1",
+  "topic": "Humour",
+  "type": "dialogue",
+  "register": "casual (tu), a couple at home",
+  "review": "Script, notes, translations and questions written by Claude on 22 December 2026, the pilot of the French humour lessons (Track 2 of PLAN_shadowing_and_culture.md). Check the French lines, the English lines, the notes and the questions. Number 36 was the next free number; the topic heading Humour is new on the Speaking page. Fourteen lines carry a stage direction in \"say\" ([flat, unimpressed], [warmly, impressed] …): the page shows \"text\" only. Tone is the lesson, and the Whisper check hears words, not tone, so listen to every one of those takes: Emma's second-degré lines must be flat, her two bravos in scene 4 warm, and Lucas's last line flat. Not recorded yet; no video yet.",
+  "intro": "A broken glass, a shortcut, a plate of chips and a set of shelves: four short scenes between Emma and Lucas. In the first three, Emma says the opposite of what she means, with a straight face. The French call this le second degré, and nobody announces it: you are expected to catch it. In the last scene she means every word, and Lucas can no longer tell. Listen to her voice as much as to her words.",
+  "aud_dir": "fr/speaking/f036_irony/",
+  "aud_ext": "mp3?v=2612220615",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA"
+  },
+  "support": [
+    "en"
+  ],
+  "keywords": [
+    "second degré",
+    "irony",
+    "ironie",
+    "sarcasm",
+    "deadpan",
+    "French humour",
+    "French humor",
+    "humour",
+    "bravo",
+    "bien joué",
+    "tu m'étonnes",
+    "quelle surprise",
+    "pour de vrai",
+    "très drôle",
+    "teasing",
+    "vanne"
+  ],
+  "sections": [
+    {
+      "title": "Le verre",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Oups.",
+          "tr": {
+            "en": "Oops."
+          }
+        },
+        {
+          "who": "E",
+          "text": "C'était quoi, ce bruit ?",
+          "tr": {
+            "en": "What was that noise?"
+          },
+          "note": "Everyday word order, with the question word first and the subject named at the end. Careful French: Qu'est-ce que c'était, ce bruit ?"
+        },
+        {
+          "who": "L",
+          "text": "Un verre. Enfin, c'était un verre.",
+          "tr": {
+            "en": "A glass. Well, it was a glass."
+          },
+          "note": "Enfin corrects what he has just said: well, or rather."
+        },
+        {
+          "who": "E",
+          "text": "Ah, bravo.",
+          "say": "[flat, unimpressed] Ah, bravo.",
+          "tr": {
+            "en": "Oh, well done."
+          },
+          "note": "Second degré: she says the opposite of what she means. Bravo after a mistake is never praise. Listen to the voice: flat, no smile."
+        },
+        {
+          "who": "L",
+          "text": "Merci.",
+          "tr": {
+            "en": "Thank you."
+          },
+          "note": "He answers as if it were a real compliment. Playing along is the classic reply to second degré."
+        },
+        {
+          "who": "E",
+          "text": "C'était pas un compliment.",
+          "tr": {
+            "en": "That wasn't a compliment."
+          },
+          "note": "Ce n'était pas, without ne."
+        },
+        {
+          "who": "L",
+          "text": "Je sais. Je prends ce qu'on me donne.",
+          "tr": {
+            "en": "I know. I take what I'm given."
+          },
+          "note": "Ce qu'on me donne: what people give me. On here means people in general."
+        },
+        {
+          "who": "E",
+          "text": "C'était le dernier verre de ma grand-mère.",
+          "tr": {
+            "en": "That was the last of my grandmother's glasses."
+          },
+          "note": "Le dernier, la dernière: the last one."
+        },
+        {
+          "who": "L",
+          "text": "Il a bien vécu.",
+          "tr": {
+            "en": "It had a good life."
+          },
+          "note": "Vivre → vécu. People say it of someone who died very old. Said of a glass, it is a joke."
+        },
+        {
+          "who": "E",
+          "text": "Bien joué. Vraiment.",
+          "say": "[deadpan] Bien joué. Vraiment.",
+          "tr": {
+            "en": "Nicely done. Really."
+          },
+          "note": "Bien joué: well played. Sincere after a clever move, second degré after a blunder. Vraiment makes it drier."
+        },
+        {
+          "who": "L",
+          "text": "Là, c'est un compliment ?",
+          "tr": {
+            "en": "Is that one a compliment?"
+          },
+          "note": "Là: here, this time."
+        },
+        {
+          "who": "E",
+          "text": "Non plus.",
+          "say": "[flat] Non plus.",
+          "tr": {
+            "en": "Not that one either."
+          },
+          "note": "Non plus: neither, not either. Moi non plus: me neither."
+        }
+      ]
+    },
+    {
+      "title": "Le raccourci",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Je connais un raccourci.",
+          "tr": {
+            "en": "I know a shortcut."
+          },
+          "note": "Un raccourci: a shortcut. From court, short."
+        },
+        {
+          "who": "E",
+          "text": "Mais bien sûr.",
+          "say": "[dry, sceptical] Mais bien sûr.",
+          "tr": {
+            "en": "Of course you do."
+          },
+          "note": "Literally: but of course. Said flat, it means: I don't believe a word of it. Same idea: C'est ça, oui."
+        },
+        {
+          "who": "L",
+          "text": "Fais-moi confiance. Prends à gauche.",
+          "tr": {
+            "en": "Trust me. Turn left."
+          },
+          "note": "Faire confiance à quelqu'un: to trust someone. Prendre à gauche, à droite: to turn left, right."
+        },
+        {
+          "who": "E",
+          "text": "C'est un sens interdit.",
+          "tr": {
+            "en": "It's a no-entry street."
+          },
+          "note": "Un sens interdit: a street you may not enter from this end."
+        },
+        {
+          "who": "L",
+          "text": "À droite, alors.",
+          "tr": {
+            "en": "Right, then."
+          },
+          "note": "Alors at the end of a sentence: then, in that case."
+        },
+        {
+          "who": "E",
+          "text": "Ça commence bien.",
+          "say": "[dry, unimpressed] Ça commence bien.",
+          "tr": {
+            "en": "We're off to a great start."
+          },
+          "note": "Literally: it's starting well. Almost always second degré: it is starting badly."
+        },
+        {
+          "who": "L",
+          "text": "Bon. Je crois qu'on est un peu perdus.",
+          "tr": {
+            "en": "Right. I think we're a bit lost."
+          },
+          "note": "On est = nous sommes. Perdus takes an s because on means the two of them. Un peu is an understatement: they are completely lost."
+        },
+        {
+          "who": "E",
+          "text": "Quelle surprise.",
+          "say": "[flat, deadpan] Quelle surprise.",
+          "tr": {
+            "en": "What a surprise."
+          },
+          "note": "Said flat: it is no surprise at all. A real surprise has an exclamation mark in the voice."
+        },
+        {
+          "who": "L",
+          "text": "Et il se met à pleuvoir.",
+          "tr": {
+            "en": "And it's starting to rain."
+          },
+          "note": "Se mettre à + infinitive: to start doing something."
+        },
+        {
+          "who": "E",
+          "text": "Il manquait plus que ça.",
+          "say": "[weary, dry] Il manquait plus que ça.",
+          "tr": {
+            "en": "That's all we needed."
+          },
+          "note": "Literally: only that was missing. In full: il ne manquait plus que ça. Said when one more thing goes wrong."
+        },
+        {
+          "who": "L",
+          "text": "Regarde le bon côté. Maintenant, tu connais bien le quartier.",
+          "tr": {
+            "en": "Look on the bright side. Now you know the area well."
+          },
+          "note": "Le bon côté: the bright side. Le quartier: the neighbourhood."
+        },
+        {
+          "who": "E",
+          "text": "Surtout cette boulangerie. C'est la troisième fois qu'on passe devant.",
+          "tr": {
+            "en": "Especially this bakery. It's the third time we've gone past it."
+          },
+          "note": "C'est la troisième fois que + present: French keeps the present where English says we've gone. Passer devant: to go past."
+        }
+      ]
+    },
+    {
+      "title": "Les frites",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Tu veux des frites ?",
+          "tr": {
+            "en": "Do you want some chips?"
+          },
+          "note": "Des frites: chips in Britain, fries in America."
+        },
+        {
+          "who": "L",
+          "text": "Non merci, j'ai pas faim.",
+          "tr": {
+            "en": "No thanks, I'm not hungry."
+          },
+          "note": "Je n'ai pas faim, without ne. Avoir faim: to be hungry."
+        },
+        {
+          "who": "E",
+          "text": "Sûr ?",
+          "tr": {
+            "en": "Sure?"
+          },
+          "note": "Short for Tu es sûr ?"
+        },
+        {
+          "who": "L",
+          "text": "Sûr.",
+          "tr": {
+            "en": "Sure."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Lucas. C'est ma frite, ça.",
+          "tr": {
+            "en": "Lucas. That's my chip."
+          },
+          "note": "Ça at the end points at the thing: that one, there."
+        },
+        {
+          "who": "L",
+          "text": "Je goûte, c'est tout.",
+          "tr": {
+            "en": "I'm just tasting."
+          },
+          "note": "Goûter: to taste. C'est tout: that's all."
+        },
+        {
+          "who": "E",
+          "text": "Te gêne pas, surtout.",
+          "say": "[dry, sarcastic] Te gêne pas, surtout.",
+          "tr": {
+            "en": "Oh, do help yourself."
+          },
+          "note": "Ne te gêne pas: don't be shy. Sincere to a guest. With surtout, to someone who has already helped himself, it is second degré."
+        },
+        {
+          "who": "L",
+          "text": "Merci. Elles sont bonnes.",
+          "tr": {
+            "en": "Thanks. They're good."
+          },
+          "note": "He takes her at her word, again."
+        },
+        {
+          "who": "E",
+          "text": "Tu m'étonnes. T'en as mangé la moitié.",
+          "say": "[dry] Tu m'étonnes. T'en as mangé la moitié.",
+          "tr": {
+            "en": "No kidding. You've eaten half of them."
+          },
+          "note": "Tu m'étonnes: literally, you astonish me. It means the opposite: that is no surprise at all. T'en as = tu en as; en stands for the chips."
+        },
+        {
+          "who": "L",
+          "text": "J'avais pas faim. Maintenant, si.",
+          "tr": {
+            "en": "I wasn't hungry. Now I am."
+          },
+          "note": "Si says yes against a negative: I wasn't, but now I am."
+        },
+        {
+          "who": "E",
+          "text": "Finis-les, pendant que t'y es. Il en reste trois.",
+          "say": "[dry] Finis-les, pendant que t'y es. Il en reste trois.",
+          "tr": {
+            "en": "Finish them, while you're at it. There are three left."
+          },
+          "note": "Pendant que tu y es: while you're at it. Often second degré, as here. Il en reste trois: there are three left."
+        },
+        {
+          "who": "L",
+          "text": "Deux.",
+          "tr": {
+            "en": "Two."
+          },
+          "note": "He has just eaten another one."
+        }
+      ]
+    },
+    {
+      "title": "L'étagère",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Emma, viens voir. J'ai monté l'étagère.",
+          "tr": {
+            "en": "Emma, come and see. I've put the shelves together."
+          },
+          "note": "Monter un meuble: to put a piece of furniture together. Une étagère: a shelf, or a set of shelves."
+        },
+        {
+          "who": "E",
+          "text": "Tout seul ?",
+          "tr": {
+            "en": "All by yourself?"
+          },
+          "note": "Tout seul, toute seule: on your own."
+        },
+        {
+          "who": "L",
+          "text": "Tout seul. Et il reste aucune vis.",
+          "tr": {
+            "en": "All by myself. And there are no screws left over."
+          },
+          "note": "Il ne reste aucune vis, without ne. Aucun, aucune: not a single one. Une vis: a screw; you hear the s."
+        },
+        {
+          "who": "E",
+          "text": "Elle est droite. Elle tient. Bravo.",
+          "say": "[warmly, impressed] Elle est droite. Elle tient. Bravo.",
+          "tr": {
+            "en": "It's straight. It's standing. Well done."
+          },
+          "note": "Tenir: to hold, to stay up. This bravo is sincere: the voice is warm, and it follows a real success."
+        },
+        {
+          "who": "L",
+          "text": "C'est du second degré ?",
+          "tr": {
+            "en": "Are you being ironic?"
+          },
+          "note": "Le second degré: saying one thing and meaning another. Le premier degré: meaning exactly what you say. This is the question to ask when you are not sure."
+        },
+        {
+          "who": "E",
+          "text": "Non. Bravo, pour de vrai.",
+          "say": "[warmly, sincere] Non. Bravo, pour de vrai.",
+          "tr": {
+            "en": "No. Well done, for real."
+          },
+          "note": "Pour de vrai: for real. It marks that you mean what you say."
+        },
+        {
+          "who": "L",
+          "text": "Je sais plus comment réagir.",
+          "tr": {
+            "en": "I don't know how to react any more."
+          },
+          "note": "Je ne sais plus, without ne. Ne… plus: no longer."
+        },
+        {
+          "who": "E",
+          "text": "Dis merci. Et profite, ça arrive pas souvent.",
+          "say": "[teasing] Dis merci. Et profite, ça arrive pas souvent.",
+          "tr": {
+            "en": "Say thank you. And enjoy it, it doesn't happen often."
+          },
+          "note": "Profiter: to make the most of something. The compliment was sincere; the last words are une vanne, a friendly tease."
+        },
+        {
+          "who": "L",
+          "text": "Très drôle.",
+          "say": "[flat, deadpan] Très drôle.",
+          "tr": {
+            "en": "Very funny."
+          },
+          "note": "Said flat: the standard comeback to a tease. It means you got me, not you hurt me."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Le second degré: saying the opposite of what you mean, in a flat voice and with a straight face. Nobody says « I'm joking ». You are expected to catch it.",
+    "How to tell: look at what has just happened. Bravo after a broken glass cannot be praise. Then listen: a flat voice, no smile.",
+    "After a blunder: Ah, bravo. Bien joué.",
+    "When you don't believe it: Mais bien sûr. C'est ça, oui.",
+    "When things go wrong: Ça commence bien. Quelle surprise. Il manquait plus que ça.",
+    "To someone who helps himself: Te gêne pas, surtout. Pendant que t'y es.",
+    "Tu m'étonnes looks like « you astonish me » and means the opposite: no kidding, of course.",
+    "It is not unkind. Between friends and in a couple, second degré shows that you are at ease with each other. Play along (Merci.) or come back at it (Très drôle.). Taking offence loses the round.",
+    "Not sure? Ask: C'est du second degré ? To show that you mean it: pour de vrai.",
+    "Keep it for people you know. With a stranger or at work, wait until they start.",
+    "At home Emma and Lucas drop ne (c'était pas, j'ai pas faim, je sais plus) and say on for nous. In writing and in formal situations, keep ne: ce n'était pas, je n'ai pas faim."
+  ],
+  "questions": [
+    {
+      "q": "Lucas breaks a glass. Emma says: Ah, bravo. What does she mean?",
+      "options": [
+        "Well done, I'm impressed.",
+        "That was clumsy.",
+        "Thank you."
+      ],
+      "answer": 1,
+      "why": "Second degré: bravo after a mistake means the opposite. The flat voice confirms it."
+    },
+    {
+      "q": "Lucas knows a shortcut. Emma answers: Mais bien sûr. Does she believe him?",
+      "options": [
+        "Yes, completely.",
+        "No, not for a moment.",
+        "She did not hear him."
+      ],
+      "answer": 1,
+      "why": "Said flat, mais bien sûr means: I don't believe a word of it."
+    },
+    {
+      "q": "They are lost, and now it is raining. Which line fits?",
+      "options": [
+        "Il manquait plus que ça.",
+        "Pour de vrai.",
+        "Elle tient."
+      ],
+      "answer": 0,
+      "why": "Il manquait plus que ça: that's all we needed. Said when one more thing goes wrong."
+    },
+    {
+      "q": "Lucas says the chips are good. Emma answers: Tu m'étonnes. What does she mean?",
+      "options": [
+        "I'm astonished.",
+        "No kidding: of course they are.",
+        "You're wrong."
+      ],
+      "answer": 1,
+      "why": "Tu m'étonnes means the opposite of its words: that is no surprise. He has eaten half of them."
+    },
+    {
+      "q": "In the last scene, is Emma's Bravo sincere?",
+      "options": [
+        "Yes: the shelves are straight, and she adds pour de vrai.",
+        "No: it is second degré again.",
+        "Nobody can tell."
+      ],
+      "answer": 0,
+      "why": "The success is real, her voice is warm, and pour de vrai marks that she means it."
+    },
+    {
+      "q": "A friend teases you. Which reply keeps it friendly?",
+      "options": [
+        "Très drôle.",
+        "Tu es méchant.",
+        "Je comprends pas."
+      ],
+      "answer": 0,
+      "why": "Très drôle, said flat, is the standard comeback. It shows you took it as a tease."
+    }
+  ]
+}
