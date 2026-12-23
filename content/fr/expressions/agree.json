@@ -9,7 +9,7 @@
  "type": "cards",
  "legacy": "fr/expression/agree.html",
  "aud_dir": "lessons/Expressions/agree/",
- "aud_ext": "mp3?v=261010",
+ "aud_ext": "mp3?v=2612230856",
  "categories": [
   {
    "en": "Everyday agreement",
@@ -129,6 +129,27 @@
      "Picks up what the other person said and turns it into your argument. Not a plain ‘exactly’: it means that's precisely why.",
      "— Mais il pleut ! — Justement, on va au cinéma.",
      "— But it's raining! — Exactly, so we're going to the cinema."
+    ],
+    [
+     "Je te le fais pas dire !",
+     "You're telling me! / You said it!",
+     "The other person has just said exactly what you think. Word for word: I'm not making you say it. In writing: je ne te le fais pas dire.",
+     "— Il fait une chaleur, aujourd'hui ! — Je te le fais pas dire !",
+     "— It's so hot today! — You're telling me!"
+    ],
+    [
+     "Pas bête !",
+     "Not a bad idea! / Good thinking!",
+     "Praise by understatement: it means the idea is good. Also c'est pas bête.",
+     "— On pourrait y aller en train. — Pas bête !",
+     "— We could go by train. — Not a bad idea!"
+    ],
+    [
+     "Ça se tient.",
+     "That makes sense. / That holds up.",
+     "For reasoning or an explanation that hangs together, even if you are not fully convinced.",
+     "— Il répond pas parce qu'il est en réunion. — Oui, ça se tient.",
+     "— He's not answering because he's in a meeting. — Yes, that makes sense."
     ]
    ]
   },
@@ -195,5 +216,10 @@
     ]
    ]
   }
- ]
+ ],
+ "clip": {
+  "Je te le fais pas dire !": 22,
+  "Pas bête !": 23,
+  "Ça se tient.": 24
+ }
 }

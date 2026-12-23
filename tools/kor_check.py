@@ -62,9 +62,9 @@ def lines(L):
                 said = l.get("say") or l.get("hangul") or l.get("text") or ""
                 out.append((l["n"], L.get("speakers", {}).get(l.get("who"), l.get("who", "")), lib.spoken(shown), lib.spoken(said), lib.clip_file(L, l["n"])))
         return out
-    cards = [c for cat in L.get("categories", []) for c in cat["cards"]] if L.get("type") == "cards" else []
+    cards = dict(zip(lib.card_clips(L), lib.cards_of(L))) if L.get("type") == "cards" else {}   # clip number -> card
     for n, text in lib.clips(L):
-        shown = cards[n - 1][0] if cards and n <= len(cards) else ""
+        shown = cards[n][0] if n in cards else ""
         out.append((n, "", lib.spoken(shown), lib.spoken(text), lib.clip_file(L, n)))
     return out
 

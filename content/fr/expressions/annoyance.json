@@ -9,7 +9,7 @@
  "type": "cards",
  "legacy": "fr/expression/annoyance.html",
  "aud_dir": "lessons/Expressions/annoyance/",
- "aud_ext": "mp3?v=261011",
+ "aud_ext": "mp3?v=2612230856",
  "categories": [
   {
    "en": "It's annoying",
@@ -108,6 +108,13 @@
      "You forgot the keys again? Are you serious right now?"
     ],
     [
+     "Tu exagères !",
+     "Come on, that's too much! / You're pushing it.",
+     "For someone who has gone a bit too far: late again, or took the last one. Often with là: tu exagères, là. Also t'abuses !",
+     "— J'ai fini le gâteau. — Tout le gâteau ? Tu exagères !",
+     "— I finished the cake. — The whole cake? Come on, that's too much!"
+    ],
+    [
      "Pourquoi tu t'énerves ?",
      "Why are you getting worked up?",
      "S'énerver = to lose your temper. Often asked by the person causing it, which only makes things worse.",
@@ -134,6 +141,13 @@
      "For anything absurd, unfair or badly done. Cut to n'importe quoi ! as a dismissive retort.",
      "Quinze euros pour un café ? C'est n'importe quoi !",
      "Fifteen euros for a coffee? That's ridiculous!"
+    ],
+    [
+     "Faut pas pousser !",
+     "Don't push it! / That's a bit much!",
+     "There are limits. Said about a price or a demand as much as to a person. The full form is il ne faut pas pousser.",
+     "Vingt euros pour un sandwich ? Faut pas pousser !",
+     "Twenty euros for a sandwich? That's a bit much!"
     ],
     [
      "Allez, c'est reparti !",
@@ -207,5 +221,9 @@
     ]
    ]
   }
- ]
+ ],
+ "clip": {
+  "Tu exagères !": 24,
+  "Faut pas pousser !": 25
+ }
 }

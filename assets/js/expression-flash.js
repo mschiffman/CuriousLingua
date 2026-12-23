@@ -73,9 +73,12 @@
   const bare = () => other() && lang === "en";
   const isObj = (x) => x && typeof x === "object" && !Array.isArray(x);
 
-  // Audio files are numbered 01, 02, … in reading order across all categories.
+  // Audio files are numbered 01, 02, … in reading order across all categories, unless the page defines
+  // CLIPS: each card's clip number in reading order, when a card added later keeps the number after the last clip
+  // ("clip" in the lesson file; the build writes CLIPS from it, and expression-quiz.js reads it too).
   let audioNum = 0;
   const pad = (n) => String(n).padStart(2, "0");
+  const clipNo = (k) => (typeof CLIPS !== "undefined" && CLIPS[k - 1]) || k;
 
   const card = (c) => {
     const more = isObj(c[c.length - 1]) ? c[c.length - 1] : null;
@@ -88,7 +91,7 @@
     const popup = [note, ...examples].filter(Boolean).join("\n\n");
     return `
     <div class="card p-5 flex items-center gap-4 shadow-md">
-      <button class="sound-btn" data-audio="${esc(`${AUD_DIR}${pad(++audioNum)}.${AUD_EXT}`)}" title="Play audio">${SPEAKER}</button>
+      <button class="sound-btn" data-audio="${esc(`${AUD_DIR}${pad(clipNo(++audioNum))}.${AUD_EXT}`)}" title="Play audio">${SPEAKER}</button>
       <div class="flex-1 min-w-0">
         <p class="phrase text-lg mb-1" lang="fr">${phrase(frSpace(fr))}</p>
         ${en ? `<p class="english"${BURMESE.test(en) ? ' lang="my"' : ""}>${phrase(en)}</p>` : ""}

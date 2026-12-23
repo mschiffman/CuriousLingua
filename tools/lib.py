@@ -106,14 +106,45 @@ def say_problems(L):
     return out
 
 
+def card_clips(L):
+    """The clip number of each card of a cards lesson, in reading order. The cards are counted 1, 2, 3 ... in reading
+    order across the groups, except a card that "clip" names: "clip": {card text: number} beside "categories" gives a
+    card added later the number after the page's last clip, so that it can stand where it belongs on the page without
+    moving the clips of the cards after it. Those cards are counted as if it were not there."""
+    fixed, out, k = L.get("clip") or {}, [], 0
+    for c in cards_of(L):
+        if type(fixed.get(c[0])) is int and fixed[c[0]] > 0:   # anything else is counted, and clip_problems() names it
+            out.append(fixed[c[0]])
+        else:
+            k += 1
+            out.append(k)
+    return out
+
+
+def clip_problems(L):
+    """What is wrong with a cards lesson's "clip" map: an entry that names no card (a typo, or a card edited after its
+    entry was written: the card would then be counted in reading order and take the clip of the card after it), a
+    number that is not a whole number above 0, or two cards on one clip."""
+    fixed = L.get("clip") or {}
+    if not fixed:
+        return []
+    out = [f"\"clip\" names no card: {k}" for k in fixed if k not in {c[0] for c in cards_of(L)}]
+    out += [f"\"clip\" number is not a whole number above 0: {k} -> {n}" for k, n in fixed.items() if type(n) is not int or n < 1]
+    seen = {}
+    for c, n in zip(cards_of(L), card_clips(L)):
+        seen.setdefault(n, []).append(c[0])
+    out += [f"two cards on clip {n}: " + " / ".join(names) for n, names in sorted(seen.items()) if len(names) > 1]
+    return out
+
+
 def clips(L):
     """[(clip number, text the voice says)] for a lesson, in the order of the NN.mp3 files."""
     t = L.get("type")
     if L.get("audio_file"):   # nothing to make: the lesson plays ranges of one existing recording
         return []
     if t == "cards":   # "say": {card text: what the voice reads} beside "categories", for a tone tag: "[deadpan] Bien joué."
-        say = L.get("say") or {}
-        return [(i, say.get(c[0]) or card_line(L, c)) for i, c in enumerate(cards_of(L), 1)]
+        say = L.get("say") or {}   # "clip": {card text: clip number}, for a card added mid-page later (card_clips)
+        return sorted((n, say.get(c[0]) or card_line(L, c)) for n, c in zip(card_clips(L), cards_of(L)))
     if t == "reader":
         return sorted({(c[1], c[0]) for p in L.get("pages", []) for s in p["sentences"] for c in s})
     if t == "dialogue":

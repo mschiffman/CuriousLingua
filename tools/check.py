@@ -41,7 +41,7 @@ for k, c in C["courses"].items():
             gaps = sum(1 for sec in L["sections"] for l in sec["lines"] for w in want if not (l.get("tr") or {}).get(w))
             if gaps:
                 notr.append(f"- `{L['id']}`: {gaps} translation line(s) missing")
-        for p in lib.say_problems(L):   # a cards lesson's "say" map (tone tags)
+        for p in lib.say_problems(L) + lib.clip_problems(L):   # a cards lesson's "say" map (tone tags) and "clip" map (cards added mid-page)
             review.append(f"- `{L['id']}`: {p}")
         if not (L.get("quiz") or L.get("questions") or L.get("type") in ("game", "hotspots", "family", "page", "link")):   # a game, a hotspot page and a family tree are their own quiz; a hand-made page has none
             noquiz.append(L["id"])

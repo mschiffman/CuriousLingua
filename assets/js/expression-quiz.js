@@ -290,7 +290,7 @@
           en: text,
           my: strip(t[0] || (bare() ? "" : my)),
           note: t[1] != null ? t[1] : typeof note === "string" ? note : "",
-          url: media(`${AUD_DIR}${pad(num)}.${AUD_EXT}`),
+          url: media(`${AUD_DIR}${pad((typeof CLIPS !== "undefined" && CLIPS[num - 1]) || num)}.${AUD_EXT}`), // CLIPS: see expression-flash.js
         });
       }
     }

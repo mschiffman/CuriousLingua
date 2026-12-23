@@ -9,7 +9,7 @@
  "type": "cards",
  "legacy": "fr/expression/fillers.html",
  "aud_dir": "lessons/Expressions/fillers/",
- "aud_ext": "mp3?v=2610231933",
+ "aud_ext": "mp3?v=2612230857",
  "categories": [
   {
    "en": "Getting attention",
@@ -99,6 +99,13 @@
      "Informal oui. Sceptical, drawn out: ouais, ouais… (yeah, right…)",
      "— Tu viens ce soir ? — Ouais, je pense.",
      "— Are you coming tonight? — Yeah, I think so."
+    ],
+    [
+     "Ben oui.",
+     "Well, yes. / Obviously.",
+     "A yes that says the answer was obvious. Ben rhymes with bain. The opposite is ben non.",
+     "— Tu viens ce soir ? — Ben oui, je te l'ai dit hier.",
+     "— Are you coming tonight? — Well, yes, I told you yesterday."
     ]
    ]
   },
@@ -136,6 +143,13 @@
      "It's lovely today, isn't it?"
     ],
     [
+     "…, quoi.",
+     "…, you know. / …, basically.",
+     "Tacked onto the end of a sentence to sum up, or to say that is the word for it. Everywhere in speech, never in writing.",
+     "C'était long, ennuyeux… nul, quoi.",
+     "It was long, boring… rubbish, basically."
+    ],
+    [
      "En vrai, …",
      "Honestly, … / Actually, …",
      "Young and casual: to be honest, really. Also as a question: en vrai ? (seriously?)",
@@ -150,6 +164,13 @@
      "In any case, you keep this to yourself."
     ],
     [
+     "Enfin bon…",
+     "Anyway… / Oh well…",
+     "Closes a subject you would rather not go on about, often with a shrug.",
+     "J'aurais préféré partir en juin. Enfin bon, c'est comme ça.",
+     "I'd have preferred to go in June. Anyway, that's how it is."
+    ],
+    [
      "Effectivement.",
      "Indeed. / That's right.",
      "Confirms what someone said. Also en effet (more formal).",
@@ -158,5 +179,10 @@
     ]
    ]
   }
- ]
+ ],
+ "clip": {
+  "Ben oui.": 19,
+  "…, quoi.": 20,
+  "Enfin bon…": 21
+ }
 }

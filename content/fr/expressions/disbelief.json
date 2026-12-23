@@ -9,7 +9,7 @@
  "type": "cards",
  "legacy": "fr/expression/disbelief.html",
  "aud_dir": "lessons/Expressions/disbelief/",
- "aud_ext": "mp3?v=2612150525",
+ "aud_ext": "mp3?v=2612230857",
  "categories": [
   {
    "en": "Really?",
@@ -71,6 +71,13 @@
      "Disbelief aimed at someone's idea or behaviour. Among friends, often with mec on the end: t'es pas sérieux, mec.",
      "T'es pas sérieux ! Tu as invité ton ex à mon anniversaire ?",
      "You can't be serious! You invited your ex to my birthday?"
+    ],
+    [
+     "Mais arrête !",
+     "Get out of here! / No way!",
+     "Disbelief at news that sounds too good or too big to be true. Not a request to stop anything. Often just arrête !",
+     "— J'ai eu le poste ! — Mais arrête ! C'est génial !",
+     "— I got the job! — Get out of here! That's great!"
     ],
     [
      "Sans déconner ?",
@@ -335,5 +342,8 @@
     ]
    ]
   }
- ]
+ ],
+ "clip": {
+  "Mais arrête !": 41
+ }
 }

@@ -1036,6 +1036,8 @@ def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
 {f'<a {link} data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>' if off_href else ""}</p>{names}{goes}
 </div></div>'''
     data = f'const AUD_DIR={js(aud)};const AUD_EXT={js(L.get("aud_ext", "mp3?v=pending"))};const categories={js(L["categories"])};'
+    if L.get("clip"):   # cards added mid-page later: each card's clip number, in reading order (lib.card_clips)
+        data += f'const CLIPS={js(lib.card_clips(L))};'
     if langs:   # the explanation languages a visitor can choose (expression-flash.js)
         data += f'const langs={js(langs)};const COURSE={js(L["course"])};const LANG_PAGES={js({k: r + pages[k] for k in langs})};'
         if lang:
