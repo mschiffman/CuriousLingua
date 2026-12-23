@@ -3330,6 +3330,21 @@
   "quiz": false
  },
  {
+  "id": "eng/reading/a_little_every_day",
+  "url": "eng/reading/a_little_every_day.html",
+  "course": "eng",
+  "strand": "reading",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "People and places",
+  "type": "text",
+  "title": "A Little Every Day",
+  "clips": 11,
+  "images": 1,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
   "id": "eng/reading/Aladdin_lamp",
   "url": "eng/reading/Aladdin_lamp.html",
   "course": "eng",
@@ -6190,6 +6205,21 @@
   "type": "words",
   "title": "Say the Last Sound",
   "clips": 0,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "eng/pronunciation/shadow_a_little_every_day",
+  "url": "eng/pronunciation/shadow_a_little_every_day.html",
+  "course": "eng",
+  "strand": "pronunciation",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Shadowing practice",
+  "type": "shadow",
+  "title": "Shadowing: A Little Every Day",
+  "clips": 11,
   "images": 0,
   "audio": "wired",
   "quiz": false
