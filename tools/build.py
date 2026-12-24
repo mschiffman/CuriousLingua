@@ -86,6 +86,25 @@ INFO = [("videos", "Videos"), ("about", "About"), ("contact", "Contact"), ("priv
 PAGES = []   # every page frame() has made, for sitemap.xml
 
 
+def request_live():
+    """True once the request page is on the site: "request": {"status": "open"} or "closed" in site.json (see request_page())."""
+    return (str((C.get("request") or {}).get("status", "draft")).strip().lower() in ("open", "closed")
+            and os.path.exists(os.path.join(ROOT, "content", "pages", "request.md")))
+
+
+def teacher_strip():
+    """The home page's invitation to teachers, under "Pick a language and press play". Nothing while the request page is a draft."""
+    if not request_live():
+        return ""
+    return '''<section class="wrap pb-4 pt-6"><div class="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8" data-reveal style="border-left:6px solid rgb(var(--accent));display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 2rem">
+<div style="flex:1 1 20rem"><p class="kicker">For teachers</p>
+<h2 class="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Need a custom lesson for your students?</h2>
+<p class="mt-2 text-muted">Tell us the topic. We write the lesson for your class, with audio, a quiz and an offline file.</p></div>
+<a class="btn btn-primary px-6 py-3 text-base" href="request.html">Request a lesson</a>
+</div></section>
+'''
+
+
 def frame(rel, title, body, course=None, tail="", cls="site", head="", foot=True, desc="", image=None, kind="website"):
     """`desc`, `image` and `kind` are for search engines and link previews: see lib.meta()."""
     r = up(rel)
@@ -1036,6 +1055,8 @@ def cards_page(L, prev, nxt, off_href, off_size, related, pages, lang=None):
 {f'<a {link} data-offline-copy href="{e(off_href)}" rel="noopener">&darr; Download for offline use{off_size}</a>' if off_href else ""}</p>{names}{goes}
 </div></div>'''
     data = f'const AUD_DIR={js(aud)};const AUD_EXT={js(L.get("aud_ext", "mp3?v=pending"))};const categories={js(L["categories"])};'
+    if L.get("guide"):   # a collapsed note after the cards (expression-flash.js)
+        data += f'const guide={js(L["guide"])};'
     if L.get("clip"):   # cards added mid-page later: each card's clip number, in reading order (lib.card_clips)
         data += f'const CLIPS={js(lib.card_clips(L))};'
     if langs:   # the explanation languages a visitor can choose (expression-flash.js)
@@ -1376,7 +1397,7 @@ def home(all_lessons):
 <p class="mt-2 text-white/70">No sign-up. Every lesson is open.</p>
 <div class="space-langs">{pills}</div>
 </div></section>
-</main>'''
+{teacher_strip()}</main>'''
     names = [c["name"] for c in courses.values()]
     write("index.html", frame("index.html", f"{lib.brand()}: Free {', '.join(names[:-1])} and {names[-1]} Lessons", body, cls="site home",
                               desc=f"{total} free {', '.join(names[:-1])} and {names[-1]} lessons with real audio. Learn a language by ear, by eye and out loud. No account."))   # the count comes first: a description is cut at 158 characters (lib.brief)
@@ -1488,6 +1509,102 @@ def info_pages():
 </div></div>
 </main>"""
     write("contact.html", frame("contact.html", f"Contact | {lib.brand()}", body, tail=CONTACT_JS, desc="A question, a mistake you spotted in a lesson, an idea for a story? Write to us."))
+    request_page()
+
+
+# ------------------------------------------------------------------ Request a custom lesson
+# The text is content/pages/request.md. "request": {"status": ..., "note": ...} in site.json says what is made:
+#   "draft"   a preview only, in _reports/request_preview.html (that folder is neither in git nor served): nothing reaches the site
+#   "open"    request.html, with the form
+#   "closed"  request.html, with the note and no form (holidays)
+# The form goes to the same mailbox as the Contact form (the Web3Forms key in site.json). See README.md, "Request a custom lesson".
+REQUEST_CSS = """<style>
+.field select{display:block;margin-top:.4rem;width:100%;border:1px solid #D5CBBB;border-radius:.75rem;background:#fff;padding:.7rem .9rem;font:inherit;line-height:1.5;color:inherit}
+.field select:focus{outline:none;border-color:rgb(var(--accent));box-shadow:0 0 0 3px rgb(var(--accent)/.2)}
+.field textarea.short{min-height:5rem}
+.req-note{margin-bottom:2rem;border:1px solid #E4DCCF;border-left:4px solid rgb(var(--accent));border-radius:1rem;background:#fff;padding:1rem 1.25rem}
+.req-note p{margin-top:0}
+.req-draft{border-left-color:#B3261E}
+</style>
+"""
+
+
+# A teacher must give a WhatsApp or Viber number; a student must not have to.
+REQUEST_JS = """<script>
+(function () {
+  var who = document.getElementById("r-who"), phone = document.getElementById("r-phone"); if (!who || !phone) return;
+  function set() { phone.required = who.value === "A teacher"; }
+  who.addEventListener("change", set); set();
+})();
+</script>"""
+
+
+def request_page():
+    src = os.path.join(ROOT, "content", "pages", "request.md")
+    if not os.path.exists(src):
+        return
+    R = C.get("request") or {}
+    status = str(R.get("status", "draft")).strip().lower()
+    if status not in ("draft", "open", "closed"):
+        print(f'  request page: "status" in site.json is "{status}", which is not draft, open or closed. Treated as draft.')
+        status = "draft"
+    note = str(R.get("note", "")).strip()
+    live, preview = "request.html", "_reports/request_preview.html"
+    rel = preview if status == "draft" else live
+    r = up(rel)
+    title, lead, text = page_md(open(src, encoding="utf-8").read())
+    if r:   # the text's links are written from the top folder (contact.html); the preview sits one folder down
+        text = re.sub(r'href="(?!https?:|mailto:|#)', f'href="{r}', text)
+    key = C.get("contact", {}).get("access_key", "").strip()
+    name = lib.brand()
+    if status == "closed":
+        notice = f'<div class="req-note"><p><b>Requests are closed{" " + e(note) if note else " for now"}.</b> The form will be back when we reopen.</p></div>'
+    else:
+        notice = f'<div class="req-note"><p><b>Requests are open.</b>{" " + e(note) if note else ""}</p></div>'
+    if status == "draft":
+        notice = ('<div class="req-note req-draft"><p><b>Draft: this preview is not on the website.</b> To put the page on the site, set '
+                  '"request": {"status": "open"} in site.json and build.</p></div>') + notice
+    def options(xs):
+        return '<option value="" selected disabled>Choose…</option>' + "".join(f"<option>{e(x)}</option>" for x in xs)
+    form = "" if status == "closed" else f"""<h2 id="form">Send a request</h2>
+<form data-contact class="contact-form" action="https://api.web3forms.com/submit" method="POST" style="margin-top:1.25rem">
+<input type="hidden" name="access_key" value="{e(key)}">
+<input type="hidden" name="subject" value="Lesson request from the {name} website">
+<input type="hidden" name="from_name" value="{name} website">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<div class="field"><label for="r-who">I am</label><select id="r-who" name="I am" required>{options(["A teacher", "A student or learner"])}</select></div>
+<div class="field"><label for="r-name">Your name</label><input id="r-name" name="name" type="text" autocomplete="name" maxlength="100" required></div>
+<div class="field"><label for="r-email">Your email address</label><input id="r-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+<p class="hint">Only used to reply to you.</p></div>
+<div class="field"><label for="r-country">Your country</label><input id="r-country" name="Country" type="text" autocomplete="country-name" maxlength="80" required></div>
+<div class="field"><label for="r-phone">WhatsApp or Viber number, with the country code</label><input id="r-phone" name="WhatsApp or Viber" type="tel" autocomplete="tel" maxlength="40" placeholder="+" pattern="\\+[0-9][0-9 .\\(\\)\\-]{{6,}}" title="Start with + and your country code, for example +84 912 345 678">
+<p class="hint">Teachers: needed. We write to you there about your lesson and to confirm the teacher rate. Students: leave it empty.</p></div>
+<div class="field"><label for="r-lang">Language of the lesson</label><select id="r-lang" name="Language" required>{options([c["name"] for c in C["courses"].values()])}</select></div>
+<div class="field"><label for="r-level">Level</label><select id="r-level" name="Level" required>{options(list(C["levels"].values()) + ["Not sure"])}</select></div>
+<div class="field"><label for="r-size">Kind of lesson</label><select id="r-size" name="Kind of lesson" required>{options(["Standard lesson", "Grammar-chapter lesson", "Not sure", "Only a suggestion for the site"])}</select></div>
+<div class="field"><label for="r-topic">What should the lesson teach?</label><textarea id="r-topic" name="message" rows="5" maxlength="3000" required></textarea>
+<p class="hint">For example: "My students mix up <i>since</i> and <i>for</i>", or "ordering food in a restaurant".</p></div>
+<div class="field"><label for="r-world">Names, places and customs you would like in it</label><textarea id="r-world" class="short" name="Names, places, customs" rows="3" maxlength="2000"></textarea></div>
+<div class="field"><label for="r-avoid">Anything we should leave out</label><textarea id="r-avoid" class="short" name="Leave out" rows="3" maxlength="2000"></textarea></div>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-2"><button type="submit" class="btn btn-primary px-6 py-3 text-base">Send request</button><span data-status role="status" aria-live="polite"></span></div>
+<p class="hint">What you type here is sent to us by email and used only to answer you and to write your lesson. See the <a href="{r}privacy.html">Privacy Policy</a>. If you are a child, please ask a parent or teacher to write for you.</p>
+</form>
+<div data-contact-done hidden tabindex="-1" class="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
+<h2 style="margin-top:0">Thank you!</h2><p>Your request is on its way. We read every one and will reply as soon as we can.</p>
+<p><a href="{r}index.html">Back to the lessons</a></p></div>"""
+    body = (f'<main>\n{info_head("For teachers", title, lead)}\n<div class="wrap py-8 sm:py-12"><div class="page-text">\n{notice}\n'
+            f'<article>\n{text}\n</article>\n{form}\n</div></div>\n</main>')
+    head = REQUEST_CSS + ('<meta name="robots" content="noindex">\n' if status == "draft" else "")
+    page = frame(rel, f"{title} | {name}", body, tail=CONTACT_JS + REQUEST_JS if form else "", head=head, desc=lead)
+    write(rel, page)
+    if status == "draft":
+        PAGES.remove(rel)   # a preview is not listed in sitemap.xml
+        if os.path.exists(os.path.join(ROOT, live)):   # the page was on the site and has been taken back to draft
+            os.remove(os.path.join(ROOT, live))
+            print("  removed request.html (the request page is a draft again)")
+        print(f"  request page: draft. Preview: {preview.replace('/', os.sep)} (not on the site)")
+    elif not key:
+        print('  request.html: the form cannot send yet. Put the Web3Forms access key in site.json ("contact": {"access_key": "..."}).')
 
 
 def videos_page(all_lessons):

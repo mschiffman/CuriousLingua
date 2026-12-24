@@ -4665,6 +4665,21 @@
   "quiz": true
  },
  {
+  "id": "eng/speaking/e037_tag_questions",
+  "url": "eng/speaking/e037_tag_questions.html",
+  "course": "eng",
+  "strand": "speaking",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Opinions",
+  "type": "dialogue",
+  "title": "Isn't It? Don't You? Right?",
+  "clips": 42,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "eng/vocabulary/chores_hotspots",
   "url": "eng/vocabulary/chores_hotspots.html",
   "course": "eng",
@@ -5233,6 +5248,21 @@
   "images": 0,
   "audio": "wired",
   "quiz": true
+ },
+ {
+  "id": "eng/expressions/tag_questions",
+  "url": "eng/expressions/tag_questions.html",
+  "course": "eng",
+  "strand": "expressions",
+  "level": "b1",
+  "level_provisional": true,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Tag Questions",
+  "clips": 18,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
  },
  {
   "id": "eng/grammar/tenses",
@@ -6615,6 +6645,21 @@
   "quiz": true
  },
  {
+  "id": "jap/speaking/j037_tag_questions",
+  "url": "jap/speaking/j037_tag_questions.html",
+  "course": "jap",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Opinions",
+  "type": "dialogue",
+  "title": "Ne? Yo ne? Deshō?",
+  "clips": 34,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "jap/listening/cafe",
   "url": "jap/listening/cafe.html",
   "course": "jap",
@@ -7015,6 +7060,21 @@
   "type": "cards",
   "title": "Small Talk with Colleagues",
   "clips": 24,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "jap/expressions/tag_questions",
+  "url": "jap/expressions/tag_questions.html",
+  "course": "jap",
+  "strand": "expressions",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "title": "Tag Questions",
+  "clips": 14,
   "images": 0,
   "audio": "wired",
   "quiz": false

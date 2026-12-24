@@ -122,9 +122,36 @@
     </div>`;
   };
 
+  // An optional note after the cards, closed until it is tapped: the page's `guide`
+  //   { title, points: [ { h: heading, p: text, ex: ["You **are** late, **aren't** you?"] } ],
+  //     tr: { es: { title, points: [ [heading, text], … ] } } }
+  // The examples are in the language being taught and are not translated; ** ** marks the words to notice.
+  // A heading left "" in a translation keeps the first one (Do, does, did).
+  const guideBox = () => {
+    if (typeof guide === "undefined" || !guide || !Array.isArray(guide.points)) return "";
+    const t = (guide.tr && guide.tr[lang]) || {};
+    const mark = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b style="color: var(--cyan)">$1</b>');
+    const font = "font-family: 'Roboto', 'Noto Sans Myanmar', sans-serif";
+    return `
+    <details class="mx-auto rounded-2xl p-5 text-left" style="max-width: 48rem; margin-top: 3.5rem; border: 1px solid rgba(255, 255, 255, 0.15); background: rgba(255, 255, 255, 0.04)">
+      <summary class="cursor-pointer text-lg font-bold" style="color: white; ${font}">${esc(t.title || guide.title || "")}</summary>
+      ${guide.points
+        .map((pt, i) => {
+          const [h, p] = (t.points && t.points[i]) || [];
+          return `
+      <div class="mt-5">
+        <h3 class="text-base font-bold" style="color: var(--cyan); ${font}">${esc(h || pt.h || "")}</h3>
+        <p class="mt-1 text-sm" style="color: rgba(255, 255, 255, 0.75); ${font}">${esc(p || pt.p || "")}</p>
+        ${(pt.ex || []).map((x) => `<p class="mt-1 text-base" style="color: white">${mark(x)}</p>`).join("")}
+      </div>`;
+        })
+        .join("")}
+    </details>`;
+  };
+
   const draw = () => {
     audioNum = 0;
-    document.getElementById("cards").innerHTML = categories.map(section).join("");
+    document.getElementById("cards").innerHTML = categories.map(section).join("") + guideBox();
   };
   draw();
 
