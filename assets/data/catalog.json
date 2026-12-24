@@ -1080,6 +1080,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f037_tag_questions",
+  "url": "fr/speaking/f037_tag_questions.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "b1",
+  "level_provisional": false,
+  "topic": "Spoken French",
+  "type": "dialogue",
+  "title": "Hein ? Non ? C'est ça ?",
+  "clips": 38,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/carte_hotspots",
   "url": "fr/vocabulary/carte_hotspots.html",
   "course": "fr",
@@ -1975,6 +1990,21 @@
   "type": "cards",
   "title": "Suggesting",
   "clips": 37,
+  "images": 0,
+  "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/expressions/tag_questions",
+  "url": "fr/expressions/tag_questions.html",
+  "course": "fr",
+  "strand": "expressions",
+  "level": "b1",
+  "level_provisional": true,
+  "topic": "Conversational",
+  "type": "cards",
+  "title": "Tag Questions",
+  "clips": 23,
   "images": 0,
   "audio": "wired",
   "quiz": false
