@@ -1,0 +1,871 @@
+{
+  "code": "EX4",
+  "title": "Humour",
+  "subtitle": "အင်္ဂလိပ် ဟာသစကားများ",
+  "seo_title": "British Humour and Irony: {n} Everyday English Phrases with Audio",
+  "tr": {
+    "es": {
+      "title": "Humor e ironía"
+    },
+    "fr": {
+      "title": "L'humour et l'ironie"
+    },
+    "hi": {
+      "title": "हास्य और व्यंग्य"
+    },
+    "vi": {
+      "title": "Hài hước và mỉa mai"
+    }
+  },
+  "level": "b1",
+  "level_provisional": true,
+  "order": 28,
+  "review": "Four groups, 24 cards, written by Claude on 24 December 2026 as the English page of series 4 (FX4 is fr/expressions/humour), so that the numbers tally; the code EX4 was given with the page, as for EX3 and EX5, although the series' promotion video is the French one: take the code out if that is not wanted. Smaller than the French page (53 cards) on purpose, since every card carries six languages. Built like it: the meaning line says what the phrase really means, not its literal sense; the note opens with the literal sense; every example is a two-line exchange. Recorded on 24 December 2026. Twelve cards have a tone tag in \"say\" (README, \"Tone tags on expression cards\"): only flat and warm were tested, on the French page with Emma's French voice; the other tags here (dry, deadpan, weary, sceptical, resigned, with a sigh) and the English voice are untested, about one take in two had the right tone in French, and the Whisper check hears words, not tone: choose the takes by ear. No \"voice\" line: the course's own voice reads the page. No quiz yet (tools\\expression_quiz.py). The Burmese is a draft by Claude: check every line. Its meaning lines say what is really meant, and its example lines keep the irony where Burmese has it (ကောင်းရော, အဆင်ပြေလိုက်တာနော်, ရယ်ရလိုက်တာနော်, တော်လိုက်တဲ့ ကိုယ်): check that these read as ironic and not as sincere. No first-person pronoun but ကိုယ်, so nothing is gendered. The Spanish, French, Hindi and Vietnamese are drafts by Claude and have not been checked by a native speaker: check them. The Spanish leans Mexican (camión, coche, súper, pastel). British on the card, American in the note: brilliant and great, I've got and I have, Only joking and Just kidding. What the notes say about tone and use (flat voice for irony, teasing only between people who know each other, self-mockery answered with a smile) is common teaching advice, not checked against a source. Kept off this page because they have cards elsewhere: Yeah, right, As if! and Give me a break (Disbelief), Tell me about it! and You can say that again! (Agreeing), It could be worse (Comfort), Not bad (Greetings), Thanks a lot (Thanking: sincere there). You're a great cook! has a card on Compliments and is used here only in an example. No English speaking lesson on irony exists yet; the French one is F36.",
+  "strand": "expressions",
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "langs": ["my", "en", "es", "fr", "hi", "vi"],
+  "keywords": [
+    "humour",
+    "humor",
+    "irony",
+    "sarcasm",
+    "sarcastic",
+    "understatement",
+    "deadpan",
+    "dry humour",
+    "british humour",
+    "self-deprecation",
+    "self-mockery",
+    "teasing",
+    "banter",
+    "comeback",
+    "joke",
+    "joking",
+    "just kidding",
+    "only joking",
+    "not exactly",
+    "a bit of a",
+    "brilliant",
+    "very funny",
+    "nice try",
+    "in your dreams",
+    "look who's talking",
+    "two left feet",
+    "story of my life"
+  ],
+  "aud_dir": "eng/expressions/humour/",
+  "aud_ext": "mp3?v=2612241621",
+  "say": {
+    "It's not ideal.": "[calm, dry] It's not ideal.",
+    "I've had better days.": "[weary, dry] I've had better days.",
+    "Oh, brilliant.": "[flat, unimpressed] Oh, brilliant.",
+    "Well, that went well.": "[dry, deadpan] Well, that went well.",
+    "Just what I needed.": "[weary, dry] Just what I needed.",
+    "Good luck with that.": "[flat, sceptical] Good luck with that.",
+    "I hadn't noticed.": "[flat, deadpan] I hadn't noticed.",
+    "What could possibly go wrong?": "[dry] What could possibly go wrong?",
+    "Well done, me.": "[dry, resigned] Well done, me.",
+    "Story of my life.": "[weary, with a sigh] Story of my life.",
+    "Very funny.": "[flat, unimpressed] Very funny.",
+    "I wouldn't say no.": "[warmly] I wouldn't say no."
+  },
+  "categories": [
+    {
+      "en": "Understatement",
+      "my": "လျှော့ပြောခြင်း",
+      "desc": "The British habit of saying much less than you mean. The smaller the words, the bigger the problem.",
+      "tr": {
+        "es": [
+          "Quedarse corto",
+          "La costumbre británica de decir mucho menos de lo que piensas. Cuanto más pequeñas las palabras, más grande el problema."
+        ],
+        "fr": [
+          "L'euphémisme",
+          "L'habitude britannique d'en dire beaucoup moins qu'on ne pense. Plus les mots sont petits, plus le problème est gros."
+        ],
+        "hi": [
+          "बात को घटाकर कहना",
+          "ब्रिटिश आदत: जितना मतलब हो, उससे बहुत कम कहना। शब्द जितने छोटे, मुसीबत उतनी बड़ी।"
+        ],
+        "vi": [
+          "Nói giảm",
+          "Thói quen của người Anh: nói nhẹ hơn nhiều so với điều mình nghĩ. Lời càng nhỏ thì chuyện càng lớn."
+        ]
+      },
+      "cards": [
+        [
+          "It's not ideal.",
+          "အခြေအနေ မကောင်းဘူး။",
+          "Literally: not perfect. Really: it is bad, and the speaker is staying calm about it. The worse the situation, the funnier it sounds.",
+          "“The car won't start and it's raining.” “It's not ideal.”",
+          "“ကားက စက်မနှိုးဘူး၊ မိုးကလည်း ရွာနေတယ်။” “အခြေအနေတော့ သိပ်မကောင်းဘူး။”",
+          {
+            "es": [
+              "La cosa está bastante mal.",
+              "Literalmente: no es perfecto. En realidad: está mal, y quien habla conserva la calma. Cuanto peor la situación, más gracioso suena.",
+              "— El coche no arranca y está lloviendo. — No es lo ideal."
+            ],
+            "fr": [
+              "Ça va mal.",
+              "Littéralement : ce n'est pas parfait. En réalité : ça va mal, et celui qui parle garde son calme. Plus la situation est grave, plus c'est drôle.",
+              "— La voiture ne démarre pas et il pleut. — Ce n'est pas l'idéal."
+            ],
+            "hi": [
+              "हालत ख़राब है।",
+              "शब्दों में: एकदम सही नहीं है। असल में: हालत ख़राब है, और बोलने वाला शांत बना हुआ है। हालात जितने बुरे, बात उतनी मज़ेदार।",
+              "“गाड़ी स्टार्ट नहीं हो रही और बारिश हो रही है।” “हालात कुछ ख़ास अच्छे नहीं हैं।”"
+            ],
+            "vi": [
+              "Tình hình tệ lắm.",
+              "Nghĩa đen: chưa hoàn hảo. Thật ra: tình hình tệ, và người nói vẫn giữ bình tĩnh. Tình huống càng tệ thì câu này càng buồn cười.",
+              "“Xe không nổ máy mà trời lại đang mưa.” “Không lý tưởng cho lắm.”"
+            ]
+          }
+        ],
+        [
+          "We've got a bit of a problem.",
+          "ပြဿနာကြီး တက်နေပြီ။",
+          "Literally: a small problem. Really: a big one. A bit of makes bad news sound polite. American: We have a bit of a problem.",
+          "“We've got a bit of a problem. The kitchen is under water.” “A bit?”",
+          "“ပြဿနာလေး နည်းနည်း ရှိနေတယ်။ မီးဖိုချောင်ထဲ ရေတွေ လျှံနေပြီ။” “နည်းနည်း ဟုတ်လား။”",
+          {
+            "es": [
+              "Tenemos un problemón.",
+              "Literalmente: un problemita. En realidad: uno grande. A bit of hace que una mala noticia suene educada. En inglés americano: We have a bit of a problem.",
+              "— Tenemos un problemita. La cocina está inundada. — ¿Un problemita?"
+            ],
+            "fr": [
+              "On a un gros problème.",
+              "Littéralement : un petit problème. En réalité : un gros. A bit of rend une mauvaise nouvelle plus polie. En anglais américain : We have a bit of a problem.",
+              "— On a un petit problème. La cuisine est inondée. — Un petit ?"
+            ],
+            "hi": [
+              "बड़ी मुसीबत हो गई है।",
+              "शब्दों में: छोटी-सी दिक़्क़त। असल में: बड़ी। A bit of बुरी ख़बर को शिष्ट बना देता है। अमेरिकी अंग्रेज़ी में: We have a bit of a problem.",
+              "“एक छोटी-सी दिक़्क़त है। रसोई में पानी भर गया है।” “छोटी-सी?”"
+            ],
+            "vi": [
+              "Có chuyện lớn rồi.",
+              "Nghĩa đen: một vấn đề nho nhỏ. Thật ra: chuyện lớn. A bit of làm tin xấu nghe lịch sự hơn. Tiếng Anh Mỹ: We have a bit of a problem.",
+              "“Có chút vấn đề. Nhà bếp ngập nước rồi.” “Một chút thôi à?”"
+            ]
+          }
+        ],
+        [
+          "I've had better days.",
+          "ဒီနေ့ တော်တော် ဆိုးတယ်။",
+          "Literally: some of my days were better. Really: today was awful. A calm answer to How was your day?",
+          "“How was your day?” “I've had better days. I missed the bus, twice.”",
+          "“ဒီနေ့ ဘယ်လိုလဲ။” “ဒီထက်ကောင်းတဲ့နေ့တွေ ရှိခဲ့ဖူးပါတယ်။ ဘတ်စ်ကား နှစ်ခါတောင် လွတ်သွားတယ်။”",
+          {
+            "es": [
+              "Hoy me fue fatal.",
+              "Literalmente: he tenido días mejores. En realidad: hoy fue un día pésimo. Una respuesta tranquila a How was your day?",
+              "— ¿Cómo te fue hoy? — He tenido días mejores. Se me fue el camión, dos veces."
+            ],
+            "fr": [
+              "J'ai passé une sale journée.",
+              "Littéralement : j'ai connu de meilleurs jours. En réalité : la journée a été affreuse. Une réponse calme à How was your day?",
+              "— Ta journée s'est bien passée ? — J'ai connu mieux. J'ai raté le bus, deux fois."
+            ],
+            "hi": [
+              "आज का दिन बहुत बुरा रहा।",
+              "शब्दों में: मेरे कुछ दिन इससे अच्छे रहे हैं। असल में: आज का दिन बहुत बुरा था। How was your day? का शांत जवाब।",
+              "“आज का दिन कैसा रहा?” “इससे अच्छे दिन देखे हैं। बस छूट गई, दो बार।”"
+            ],
+            "vi": [
+              "Hôm nay tệ lắm.",
+              "Nghĩa đen: tôi từng có những ngày tốt hơn. Thật ra: hôm nay rất tệ. Một câu trả lời điềm tĩnh cho How was your day?",
+              "“Hôm nay thế nào?” “Mình từng có ngày khá hơn. Lỡ xe buýt, hai lần.”"
+            ]
+          }
+        ],
+        [
+          "It's not exactly cheap.",
+          "ဈေးအရမ်းကြီးတယ်။",
+          "Literally: not cheap, more or less. Really: very expensive. Not exactly + the opposite word is a favourite pattern: He's not exactly friendly.",
+          "“Shall we eat at the hotel?” “It's not exactly cheap. A coffee costs more than my shoes.”",
+          "“ဟိုတယ်မှာ စားကြမလား။” “ဈေးက သိပ်တော့ မချိုဘူးနော်။ ကော်ဖီတစ်ခွက်က ကိုယ့်ဖိနပ်ထက် ဈေးကြီးတယ်။”",
+          {
+            "es": [
+              "Es carísimo.",
+              "Literalmente: no es precisamente barato. En realidad: es muy caro. Not exactly + la palabra contraria es un patrón muy usado: He's not exactly friendly.",
+              "— ¿Comemos en el hotel? — No es precisamente barato. Un café cuesta más que mis zapatos."
+            ],
+            "fr": [
+              "C'est très cher.",
+              "Littéralement : pas vraiment bon marché. En réalité : très cher. Not exactly + le mot contraire, c'est une tournure très courante : He's not exactly friendly.",
+              "— On mange à l'hôtel ? — Ce n'est pas vraiment donné. Un café coûte plus cher que mes chaussures."
+            ],
+            "hi": [
+              "बहुत महँगा है।",
+              "शब्दों में: सस्ता तो नहीं कह सकते। असल में: बहुत महँगा। Not exactly + उलटा शब्द, यह ढाँचा बहुत चलता है: He's not exactly friendly.",
+              "“होटल में खाएँ?” “सस्ता तो नहीं कह सकते। वहाँ एक कॉफ़ी मेरे जूतों से महँगी है।”"
+            ],
+            "vi": [
+              "Đắt lắm.",
+              "Nghĩa đen: không hẳn là rẻ. Thật ra: rất đắt. Not exactly + từ trái nghĩa là kiểu nói rất quen: He's not exactly friendly.",
+              "“Mình ăn ở khách sạn nhé?” “Không hẳn là rẻ đâu. Một ly cà phê còn đắt hơn đôi giày của mình.”"
+            ]
+          }
+        ],
+        [
+          "I wouldn't say no.",
+          "လိုချင်တာပေါ့။",
+          "Literally: I would not refuse. Really: yes, please, I'd love some. A modest way to accept.",
+          "“Would you like another piece of cake?” “I wouldn't say no.”",
+          "“ကိတ်မုန့် နောက်တစ်ချပ် ယူဦးမလား။” “မငြင်းပါဘူး။”",
+          {
+            "es": [
+              "Sí, con mucho gusto.",
+              "Literalmente: no diría que no. En realidad: sí, por favor, me encantaría. Una forma modesta de aceptar.",
+              "— ¿Quieres otra rebanada de pastel? — No te diría que no."
+            ],
+            "fr": [
+              "Oui, avec plaisir.",
+              "Littéralement : je ne dirais pas non. En réalité : oui, volontiers. Une façon modeste d'accepter ; le français dit la même chose.",
+              "— Tu veux une autre part de gâteau ? — Je ne dirais pas non."
+            ],
+            "hi": [
+              "हाँ, ज़रूर।",
+              "शब्दों में: मना नहीं करेंगे। असल में: हाँ, बिलकुल चाहिए। स्वीकार करने का विनम्र तरीक़ा।",
+              "“केक का एक और टुकड़ा लोगे?” “मुझसे मना नहीं होगा।”"
+            ],
+            "vi": [
+              "Có chứ, thích lắm.",
+              "Nghĩa đen: tôi sẽ không từ chối. Thật ra: có, tôi rất muốn. Một cách nhận lời khiêm tốn.",
+              "“Bạn ăn thêm miếng bánh nữa nhé?” “Mình không từ chối đâu.”"
+            ]
+          }
+        ],
+        [
+          "It could have gone better.",
+          "တော်တော် ဆိုးဆိုးရွားရွား ဖြစ်သွားတယ်။",
+          "Literally: a better result was possible. Really: it went badly. Said after an exam, an interview or a first attempt at cooking.",
+          "“How was your driving test?” “It could have gone better. I hit the examiner's car.”",
+          "“ကားမောင်းစာမေးပွဲ ဘယ်လိုလဲ။” “ဒီထက်တော့ ကောင်းနိုင်ပါသေးတယ်။ စစ်ဆေးသူရဲ့ကားကို ဝင်တိုက်မိတယ်။”",
+          {
+            "es": [
+              "Salió mal.",
+              "Literalmente: pudo haber salido mejor. En realidad: salió mal. Se dice después de un examen, una entrevista o el primer intento de cocinar.",
+              "— ¿Cómo te fue en el examen de manejo? — Pudo haber salido mejor. Choqué con el coche del examinador."
+            ],
+            "fr": [
+              "Ça s'est mal passé.",
+              "Littéralement : ça aurait pu mieux se passer. En réalité : ça s'est mal passé. Se dit après un examen, un entretien ou un premier essai en cuisine.",
+              "— Alors, ton permis ? — Ça aurait pu mieux se passer. J'ai embouti la voiture de l'examinateur."
+            ],
+            "hi": [
+              "बहुत बुरा रहा।",
+              "शब्दों में: इससे अच्छा हो सकता था। असल में: बुरा रहा। परीक्षा, इंटरव्यू या खाना बनाने की पहली कोशिश के बाद कहते हैं।",
+              "“ड्राइविंग टेस्ट कैसा रहा?” “इससे अच्छा हो सकता था। परीक्षक की गाड़ी से टक्कर हो गई।”"
+            ],
+            "vi": [
+              "Hỏng bét rồi.",
+              "Nghĩa đen: lẽ ra có thể tốt hơn. Thật ra: mọi chuyện rất tệ. Nói sau một kỳ thi, một buổi phỏng vấn hay lần đầu vào bếp.",
+              "“Thi lái xe thế nào?” “Lẽ ra có thể tốt hơn. Mình tông vào xe của giám khảo.”"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Irony",
+      "my": "ပြောင်းပြန်ပြောခြင်း",
+      "desc": "Saying the opposite of what you mean, in a flat voice. Listen to the voice and look at what has just happened: the words alone will fool you.",
+      "tr": {
+        "es": [
+          "Ironía",
+          "Decir lo contrario de lo que piensas, con voz plana. Escucha la voz y fíjate en lo que acaba de pasar: las palabras solas te engañan."
+        ],
+        "fr": [
+          "L'ironie",
+          "Dire le contraire de ce qu'on pense, d'une voix plate. Écoutez la voix et regardez ce qui vient de se passer : les mots seuls vous tromperont."
+        ],
+        "hi": [
+          "व्यंग्य",
+          "सपाट आवाज़ में, जो मतलब हो उसका उलटा कहना। आवाज़ सुनिए और देखिए कि अभी-अभी क्या हुआ है: अकेले शब्द धोखा दे देंगे।"
+        ],
+        "vi": [
+          "Nói ngược",
+          "Nói điều trái với ý mình, bằng giọng đều đều. Hãy nghe giọng nói và nhìn chuyện vừa xảy ra: chỉ nghe chữ thôi là bị lừa."
+        ]
+      },
+      "cards": [
+        [
+          "Oh, brilliant.",
+          "ဒုက္ခပါပဲ။",
+          "Literally: wonderful. Really: this is bad news. The voice is flat, with no smile in it. Said sincerely, with energy, Brilliant! is real praise. American: Oh, great.",
+          "“The power is out again.” “Oh, brilliant. I've just put a cake in the oven.”",
+          "“မီး ပျက်ပြန်ပြီ။” “ကောင်းရော။ အခုလေးတင် ကိတ်မုန့်ကို မီးဖိုထဲ ထည့်ထားတာ။”",
+          {
+            "es": [
+              "¡Qué mala suerte!",
+              "Literalmente: genial. En realidad: es una mala noticia. La voz es plana, sin sonrisa. Dicho de verdad y con energía, Brilliant! es un elogio. En inglés americano: Oh, great.",
+              "— Se fue la luz otra vez. — Ah, genial. Acabo de meter un pastel al horno."
+            ],
+            "fr": [
+              "Quelle poisse !",
+              "Littéralement : formidable. En réalité : c'est une mauvaise nouvelle. La voix est plate, sans sourire. Dit sincèrement, avec énergie, Brilliant! est un vrai compliment. En anglais américain : Oh, great.",
+              "— Il y a encore une coupure de courant. — Ah, génial. Je viens de mettre un gâteau au four."
+            ],
+            "hi": [
+              "लो, हो गई मुसीबत।",
+              "शब्दों में: बहुत बढ़िया। असल में: बुरी ख़बर है। आवाज़ सपाट रहती है, मुस्कान के बिना। जोश के साथ सच्चे मन से कहा जाए तो Brilliant! असली तारीफ़ है। अमेरिकी अंग्रेज़ी में: Oh, great.",
+              "“बिजली फिर चली गई।” “वाह, बहुत बढ़िया। अभी-अभी केक ओवन में रखा है।”"
+            ],
+            "vi": [
+              "Xui thật.",
+              "Nghĩa đen: tuyệt vời. Thật ra: đây là tin xấu. Giọng đều đều, không hề cười. Nói thật lòng và hào hứng thì Brilliant! là lời khen thật. Tiếng Anh Mỹ: Oh, great.",
+              "“Lại mất điện rồi.” “Ồ, tuyệt nhỉ. Mình vừa cho bánh vào lò.”"
+            ]
+          }
+        ],
+        [
+          "Well, that went well.",
+          "လုံးဝ အဆင်မပြေခဲ့ဘူး။",
+          "Literally: it was a success. Really: it was a disaster. Said just after something has gone wrong, often to yourself.",
+          "“The baby is crying, the dog is hiding and the cake is on the floor.” “Well, that went well.”",
+          "“ကလေးက ငိုနေတယ်၊ ခွေးက ပုန်းနေတယ်၊ ကိတ်မုန့်က ကြမ်းပြင်ပေါ် ရောက်နေပြီ။” “အင်း၊ အဆင်ပြေလိုက်တာနော်။”",
+          {
+            "es": [
+              "Salió fatal.",
+              "Literalmente: salió bien. En realidad: fue un desastre. Se dice justo después de que algo sale mal, muchas veces para uno mismo.",
+              "— El bebé está llorando, el perro se escondió y el pastel está en el piso. — Bueno, salió de maravilla."
+            ],
+            "fr": [
+              "C'était une catastrophe.",
+              "Littéralement : ça s'est bien passé. En réalité : c'était une catastrophe. Se dit juste après un raté, souvent pour soi-même.",
+              "— Le bébé pleure, le chien se cache et le gâteau est par terre. — Eh bien, ça s'est bien passé."
+            ],
+            "hi": [
+              "सब चौपट हो गया।",
+              "शब्दों में: सब बढ़िया रहा। असल में: सब गड़बड़ हो गया। कुछ बिगड़ने के ठीक बाद कहते हैं, अक्सर ख़ुद से।",
+              "“बच्चा रो रहा है, कुत्ता छिपा हुआ है और केक फ़र्श पर है।” “वाह, सब कितना बढ़िया रहा।”"
+            ],
+            "vi": [
+              "Hỏng hết cả rồi.",
+              "Nghĩa đen: mọi chuyện suôn sẻ. Thật ra: đó là một thảm họa. Nói ngay sau khi có chuyện hỏng, thường là nói với chính mình.",
+              "“Em bé đang khóc, con chó đang trốn, còn cái bánh thì nằm dưới sàn.” “Chà, suôn sẻ ghê.”"
+            ]
+          }
+        ],
+        [
+          "Just what I needed.",
+          "ဒါ လုံးဝ မလိုချင်တဲ့အရာဘဲ (စိတ်ညစ်ပါတယ်ဆိုမှ)။",
+          "Literally: exactly the thing I needed. Really: the last thing I needed. It can also be sincere, for a cup of tea on a cold day: the situation decides.",
+          "“Your umbrella has just blown away.” “Just what I needed.”",
+          "“ထီးက လေထဲ လွင့်သွားပြီ။” “အော် ၊ စိတ်ညစ်ပါတယ်ဆိုမှ။”",
+          {
+            "es": [
+              "Justo lo que no quería.",
+              "Literalmente: justo lo que necesitaba. En realidad: lo último que necesitaba. También puede ser sincero, por un té en un día frío: la situación decide.",
+              "— Tu paraguas acaba de salir volando. — Justo lo que me faltaba."
+            ],
+            "fr": [
+              "Il ne manquait plus que ça.",
+              "Littéralement : exactement ce qu'il me fallait. En réalité : la dernière chose qu'il me fallait. Peut aussi être sincère, pour un thé par temps froid : c'est la situation qui décide.",
+              "— Ton parapluie vient de s'envoler. — Il ne manquait plus que ça."
+            ],
+            "hi": [
+              "यही तो नहीं चाहिए था।",
+              "शब्दों में: ठीक वही जो मुझे चाहिए था। असल में: यही तो बिलकुल नहीं चाहिए था। सच्चे मन से भी कह सकते हैं, जैसे ठंड के दिन चाय मिलने पर: हालात से पता चलता है।",
+              "“तुम्हारा छाता अभी-अभी उड़ गया।” “बस, इसी की कमी थी।”"
+            ],
+            "vi": [
+              "Đúng thứ mình không muốn.",
+              "Nghĩa đen: đúng thứ tôi cần. Thật ra: thứ tôi ít cần nhất. Cũng có thể nói thật lòng, như khi được ly trà ngày lạnh: tùy tình huống.",
+              "“Cái ô của bạn vừa bay mất rồi.” “Đúng thứ mình đang cần đấy.”"
+            ]
+          }
+        ],
+        [
+          "Good luck with that.",
+          "ဖြစ်နိုင်မယ် မထင်ပါဘူး။",
+          "Literally: I wish you luck. Really: I don't think it will work. Good luck! on its own is sincere; with that added, in a flat voice, it is doubt.",
+          "“I'm going to teach the cat to sit.” “Good luck with that.”",
+          "“ကြောင်ကို ထိုင်တတ်အောင် သင်ပေးမလို့။” “အင်း၊ ဖြစ်နိုင်မယ်မထင်ပါဘူး။”",
+          {
+            "es": [
+              "No creo que funcione.",
+              "Literalmente: te deseo suerte. En realidad: no creo que funcione. Good luck! solo es sincero; con with that y voz plana, es duda.",
+              "— Le voy a enseñar al gato a sentarse. — Pues suerte con eso."
+            ],
+            "fr": [
+              "Ça ne marchera pas.",
+              "Littéralement : je te souhaite bonne chance. En réalité : je n'y crois pas. Good luck! tout seul est sincère ; avec with that, d'une voix plate, c'est du doute.",
+              "— Je vais apprendre au chat à s'asseoir. — Bon courage."
+            ],
+            "hi": [
+              "यह होने वाला नहीं।",
+              "शब्दों में: शुभकामनाएँ। असल में: मुझे नहीं लगता यह हो पाएगा। अकेला Good luck! सच्चा होता है; with that जोड़कर सपाट आवाज़ में कहें तो शक है।",
+              "“बिल्ली को बैठना सिखाने का इरादा है।” “हाँ, शुभकामनाएँ।”"
+            ],
+            "vi": [
+              "Chắc không được đâu.",
+              "Nghĩa đen: chúc bạn may mắn. Thật ra: tôi không nghĩ là được. Good luck! đứng một mình thì thật lòng; thêm with that, giọng đều đều, là tỏ ý nghi ngờ.",
+              "“Mình sẽ dạy con mèo ngồi xuống.” “Ừ, chúc may mắn nhé.”"
+            ]
+          }
+        ],
+        [
+          "I hadn't noticed.",
+          "အသိသာကြီး။",
+          "Literally: I did not see it. Really: of course I noticed, it is obvious. A reply to someone who tells you what everybody can see.",
+          "“You're all wet. It's raining.” “Really? I hadn't noticed.”",
+          "“တစ်ကိုယ်လုံး စိုနေပြီ။ မိုးရွာနေတယ်လေ။” “ဟုတ်လား။ ငါသိပါတယ်လေ။”",
+          {
+            "es": [
+              "Claro que ya lo sabía.",
+              "Literalmente: no me había dado cuenta. En realidad: claro que sí, es obvio. Respuesta para quien te dice lo que todo el mundo ve.",
+              "— Estás todo mojado. Está lloviendo. — ¿En serio? No me había dado cuenta."
+            ],
+            "fr": [
+              "Évidemment que je le sais.",
+              "Littéralement : je n'avais pas remarqué. En réalité : bien sûr que si, c'est évident. Une réponse à quelqu'un qui vous annonce ce que tout le monde voit.",
+              "— Tu es trempé. Il pleut. — Ah bon ? Je n'avais pas remarqué."
+            ],
+            "hi": [
+              "ज़ाहिर है, पता है।",
+              "शब्दों में: मेरा ध्यान नहीं गया। असल में: बिलकुल गया, यह तो साफ़ दिख रहा है। उसका जवाब जो वही बताए जो सबको दिख रहा है।",
+              "“तुम पूरे भीग गए हो। बारिश हो रही है।” “अच्छा? मेरा तो ध्यान ही नहीं गया।”"
+            ],
+            "vi": [
+              "Biết thừa rồi.",
+              "Nghĩa đen: tôi không để ý. Thật ra: tất nhiên là có, chuyện rõ rành rành. Câu đáp cho người báo điều ai cũng thấy.",
+              "“Bạn ướt hết rồi. Trời đang mưa đấy.” “Thế à? Mình không để ý luôn.”"
+            ]
+          }
+        ],
+        [
+          "What could possibly go wrong?",
+          "ဒုက္ခတော့ ဖြစ်တော့မယ်။",
+          "Literally: nothing can go wrong. Really: I can see several things going wrong. Said before a risky plan, yours or someone else's.",
+          "“I'll carry all six plates at once.” “What could possibly go wrong?”",
+          "“ပန်းကန် ခြောက်ချပ်လုံး တစ်ခါတည်း သယ်လိုက်မယ်။” “ဒုက္ခတော့ ဖြစ်တော့မယ်။”",
+          {
+            "es": [
+              "Esto va a salir mal.",
+              "Literalmente: nada puede salir mal. En realidad: veo varias cosas que pueden salir mal. Se dice antes de un plan arriesgado, tuyo o de otra persona.",
+              "— Voy a llevar los seis platos de una vez. — ¿Qué podría salir mal?"
+            ],
+            "fr": [
+              "Ça va mal finir.",
+              "Littéralement : rien ne peut mal tourner. En réalité : je vois très bien ce qui va mal tourner. Se dit avant un plan risqué, le vôtre ou celui d'un autre.",
+              "— Je vais porter les six assiettes d'un coup. — Qu'est-ce qui pourrait mal tourner ?"
+            ],
+            "hi": [
+              "गड़बड़ होने ही वाली है।",
+              "शब्दों में: कुछ बिगड़ ही नहीं सकता। असल में: मुझे कई चीज़ें बिगड़ती दिख रही हैं। किसी जोखिम भरी योजना से पहले कहते हैं, अपनी हो या किसी और की।",
+              "“छहों प्लेटें एक साथ उठा लेते हैं।” “इसमें भला क्या गड़बड़ हो सकती है?”"
+            ],
+            "vi": [
+              "Thế nào cũng có chuyện.",
+              "Nghĩa đen: chẳng có gì hỏng được. Thật ra: tôi thấy rõ mấy thứ sắp hỏng. Nói trước một kế hoạch liều lĩnh, của mình hay của người khác.",
+              "“Mình sẽ bưng cả sáu cái đĩa một lần.” “Thì có gì mà hỏng được chứ?”"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Laughing at yourself",
+      "my": "ကိုယ့်ကိုယ်ကိုယ် ရယ်စရာလုပ်ခြင်း",
+      "desc": "Making fun of yourself before anyone else can. It shows you are relaxed, and the right reply is a smile, not Yes, you are.",
+      "tr": {
+        "es": [
+          "Reírse de uno mismo",
+          "Burlarte de ti antes de que alguien más lo haga. Muestra que estás relajado, y la respuesta correcta es una sonrisa, no Yes, you are."
+        ],
+        "fr": [
+          "L'autodérision",
+          "Se moquer de soi avant que les autres le fassent. Cela montre qu'on est détendu, et la bonne réponse est un sourire, pas Yes, you are."
+        ],
+        "hi": [
+          "ख़ुद पर हँसना",
+          "इससे पहले कि कोई और हँसे, ख़ुद अपना मज़ाक़ उड़ा लेना। इससे पता चलता है कि आप सहज हैं, और सही जवाब मुस्कान है, Yes, you are नहीं।"
+        ],
+        "vi": [
+          "Tự trêu mình",
+          "Tự chọc mình trước khi người khác kịp chọc. Điều đó cho thấy bạn thoải mái, và câu đáp đúng là một nụ cười, chứ không phải Yes, you are."
+        ]
+      },
+      "cards": [
+        [
+          "I'm not exactly a chef.",
+          "ဟင်းမချက်တတ်ဘူး။",
+          "Literally: I am not quite a professional cook. Really: I cook badly, and I know it. Change the last word: I'm not exactly an athlete.",
+          "“Did you cook all this yourself?” “I'm not exactly a chef. I made the rice. The restaurant did the rest.”",
+          "“ဒါတွေအကုန် ကိုယ်တိုင် ချက်တာလား။” “ဟင်းချက်ကျွမ်းတာတော့ မဟုတ်ပါဘူး။ ထမင်းပဲ ချက်တာ။ ကျန်တာ ဆိုင်က ချက်တာ။”",
+          {
+            "es": [
+              "Cocino muy mal.",
+              "Literalmente: no soy precisamente chef. En realidad: cocino mal, y lo sé. Cambia la última palabra: I'm not exactly an athlete.",
+              "— ¿Cocinaste todo esto tú? — No soy precisamente chef. Yo hice el arroz. Lo demás lo hizo el restaurante."
+            ],
+            "fr": [
+              "Je cuisine très mal.",
+              "Littéralement : je ne suis pas vraiment un chef. En réalité : je cuisine mal, et je le sais. Changez le dernier mot : I'm not exactly an athlete.",
+              "— C'est toi qui as tout préparé ? — Je ne suis pas vraiment un chef. J'ai fait le riz. Le restaurant a fait le reste."
+            ],
+            "hi": [
+              "मुझे खाना बनाना नहीं आता।",
+              "शब्दों में: मैं कोई शेफ़ तो नहीं हूँ। असल में: खाना बनाना ठीक से नहीं आता, और यह मुझे पता है। आख़िरी शब्द बदलिए: I'm not exactly an athlete.",
+              "“यह सब तुमने ख़ुद बनाया?” “मैं कोई शेफ़ तो नहीं हूँ। चावल मैंने बनाए। बाक़ी रेस्तराँ ने।”"
+            ],
+            "vi": [
+              "Mình nấu ăn dở lắm.",
+              "Nghĩa đen: tôi không hẳn là đầu bếp. Thật ra: tôi nấu dở, và tôi biết thế. Đổi từ cuối: I'm not exactly an athlete.",
+              "“Bạn tự nấu hết chỗ này à?” “Mình không hẳn là đầu bếp. Mình nấu cơm. Còn lại là nhà hàng nấu.”"
+            ]
+          }
+        ],
+        [
+          "Well done, me.",
+          "ကိုယ့်အမှားနဲ့ကိုယ်ပဲ။",
+          "Literally: I praise myself. Really: I have just done something silly. Well done! is real praise for someone else; said to yourself after a mistake, it is a joke.",
+          "“Where are your keys?” “Inside the house. With the door locked. Well done, me.”",
+          "“သော့ ဘယ်မှာလဲ။” “အိမ်ထဲမှာ။ တံခါးကလည်း သော့ခတ်ပြီးသား။ တော်လိုက်တဲ့ ကိုယ်။”",
+          {
+            "es": [
+              "Qué tontería hice.",
+              "Literalmente: me felicito. En realidad: acabo de hacer una tontería. Well done! es un elogio de verdad para otra persona; dicho a uno mismo después de un error, es una broma.",
+              "— ¿Dónde están tus llaves? — Adentro de la casa. Con la puerta cerrada. Bravo por mí."
+            ],
+            "fr": [
+              "J'ai fait une bêtise.",
+              "Littéralement : je me félicite. En réalité : je viens de faire une bêtise. Well done! est un vrai compliment pour quelqu'un d'autre ; dit à soi-même après une erreur, c'est une blague.",
+              "— Elles sont où, tes clés ? — Dans la maison. Et la porte est fermée. Bravo, moi."
+            ],
+            "hi": [
+              "मुझसे बेवक़ूफ़ी हो गई।",
+              "शब्दों में: मुझे शाबाशी। असल में: मुझसे अभी-अभी कोई बेवक़ूफ़ी हुई है। किसी और के लिए Well done! सच्ची तारीफ़ है; ग़लती के बाद ख़ुद से कहें तो मज़ाक़ है।",
+              "“तुम्हारी चाबियाँ कहाँ हैं?” “घर के अंदर। और दरवाज़ा बंद है। शाबाश, मैं।”"
+            ],
+            "vi": [
+              "Mình vừa làm một việc ngớ ngẩn.",
+              "Nghĩa đen: tôi tự khen mình. Thật ra: tôi vừa làm một việc ngớ ngẩn. Well done! là lời khen thật cho người khác; tự nói với mình sau khi mắc lỗi thì là câu đùa.",
+              "“Chìa khóa của bạn đâu?” “Trong nhà. Mà cửa khóa rồi. Giỏi lắm, tôi ơi.”"
+            ]
+          }
+        ],
+        [
+          "I'm hopeless with directions.",
+          "လမ်းမှတ်တာ လုံးဝ ညံ့တယ်။",
+          "Hopeless: very bad, with no hope of improving. Cheerful, not sad. Hopeless with things (names, numbers), hopeless at doing something (at cooking).",
+          "“The station is that way.” “Is it? I'm hopeless with directions. I get lost in supermarkets.”",
+          "“ဘူတာက ဟိုဘက်မှာ။” “ဟုတ်လား။ လမ်းမှတ်တာ လုံးဝ ညံ့တယ်။ စူပါမားကက်ထဲမှာတောင် လမ်းပျောက်တတ်တယ်။”",
+          {
+            "es": [
+              "Soy malísimo para ubicarme.",
+              "Hopeless: muy malo, sin esperanza de mejorar. Alegre, no triste. Hopeless with para cosas (names, numbers), hopeless at para actividades (at cooking).",
+              "— La estación queda para allá. — ¿Ah, sí? Soy malísimo para ubicarme. Me pierdo hasta en el súper."
+            ],
+            "fr": [
+              "Je n'ai aucun sens de l'orientation.",
+              "Hopeless : très mauvais, sans espoir de progrès. Joyeux, pas triste. Hopeless with pour des choses (names, numbers), hopeless at pour une activité (at cooking).",
+              "— La gare, c'est par là. — Ah bon ? Je n'ai aucun sens de l'orientation. Je me perds dans les supermarchés."
+            ],
+            "hi": [
+              "रास्ते याद रखना मेरे बस का नहीं।",
+              "Hopeless: बहुत बुरा, सुधरने की कोई उम्मीद नहीं। हँसते हुए कहते हैं, उदासी से नहीं। चीज़ों के साथ hopeless with (names, numbers), किसी काम के साथ hopeless at (at cooking).",
+              "“स्टेशन उस तरफ़ है।” “अच्छा? रास्ते याद रखना मेरे बस का नहीं। मुझसे तो सुपरमार्केट में भी रास्ता खो जाता है।”"
+            ],
+            "vi": [
+              "Mình mù đường lắm.",
+              "Hopeless: rất kém, hết hy vọng tiến bộ. Nói vui, không buồn. Hopeless with đi với sự vật (names, numbers), hopeless at đi với việc làm (at cooking).",
+              "“Nhà ga ở phía kia.” “Thế à? Mình mù đường lắm. Trong siêu thị mình còn lạc nữa là.”"
+            ]
+          }
+        ],
+        [
+          "I've got two left feet.",
+          "လုံးဝ မကတတ်ဘူး။",
+          "Literally: both my feet are left feet. Really: I dance very badly. A polite, funny way to refuse a dance. American: I have two left feet.",
+          "“Come and dance!” “I've got two left feet. Your toes are safer if I stay here.”",
+          "“လာ၊ ကကြရအောင်။” “လုံးဝ မကတတ်ဘူး။ ဒီမှာပဲ ထိုင်နေတာက ခြေချောင်းလေးတွေအတွက် ပိုစိတ်ချရတယ်။”",
+          {
+            "es": [
+              "Bailo pésimo.",
+              "Literalmente: tengo dos pies izquierdos. En realidad: bailo muy mal. Una forma amable y graciosa de no bailar. En inglés americano: I have two left feet.",
+              "— ¡Ven a bailar! — Tengo dos pies izquierdos. Tus dedos están más seguros si me quedo aquí."
+            ],
+            "fr": [
+              "Je danse comme un pied.",
+              "Littéralement : j'ai deux pieds gauches. En réalité : je danse très mal. Une façon polie et drôle de refuser une danse. En anglais américain : I have two left feet.",
+              "— Viens danser ! — J'ai deux pieds gauches. Tes orteils sont plus en sécurité si je reste ici."
+            ],
+            "hi": [
+              "मुझे नाचना बिलकुल नहीं आता।",
+              "शब्दों में: मेरे दोनों पैर बाएँ हैं। असल में: नाचना बिलकुल नहीं आता। नाचने से मना करने का विनम्र और मज़ेदार तरीक़ा। अमेरिकी अंग्रेज़ी में: I have two left feet.",
+              "“आओ, नाचो!” “मुझे नाचना बिलकुल नहीं आता। मैं यहीं रहूँ तो तुम्हारे पैरों की उँगलियाँ ज़्यादा सलामत रहेंगी।”"
+            ],
+            "vi": [
+              "Mình nhảy dở tệ.",
+              "Nghĩa đen: tôi có hai bàn chân trái. Thật ra: tôi nhảy rất dở. Một cách từ chối khiêu vũ lịch sự mà vui. Tiếng Anh Mỹ: I have two left feet.",
+              "“Ra nhảy đi!” “Mình có hai chân trái. Mình ngồi đây thì ngón chân bạn an toàn hơn.”"
+            ]
+          }
+        ],
+        [
+          "Story of my life.",
+          "အမြဲတမ်း ဒီလိုပဲ ဖြစ်တတ်တယ်။",
+          "This kind of bad luck always happens to me. Said with a sigh and half a smile, after a small misfortune.",
+          "“The bus left just as you arrived.” “Story of my life.”",
+          "“ရောက်ရောက်ချင်း ဘတ်စ်ကားက ထွက်သွားတာ။” “ကိုယ့်ဘဝက အမြဲ ဒီလိုပါပဲ။”",
+          {
+            "es": [
+              "Siempre me pasa lo mismo.",
+              "Esta clase de mala suerte siempre me toca a mí. Se dice con un suspiro y media sonrisa, después de un pequeño contratiempo.",
+              "— El camión se fue justo cuando llegaste. — La historia de mi vida."
+            ],
+            "fr": [
+              "Ça m'arrive tout le temps.",
+              "Ce genre de malchance, c'est toujours pour moi. Se dit avec un soupir et un demi-sourire, après une petite mésaventure.",
+              "— Le bus est parti juste quand tu arrivais. — C'est l'histoire de ma vie."
+            ],
+            "hi": [
+              "मेरे साथ हमेशा यही होता है।",
+              "ऐसी बदक़िस्मती हमेशा मेरे ही हिस्से आती है। किसी छोटी-मोटी मुसीबत के बाद, आह भरकर और आधी मुस्कान के साथ कहते हैं।",
+              "“तुम्हारे पहुँचते ही बस निकल गई।” “यही तो मेरी ज़िंदगी की कहानी है।”"
+            ],
+            "vi": [
+              "Mình toàn bị thế.",
+              "Kiểu xui xẻo này lúc nào cũng rơi vào tôi. Nói kèm tiếng thở dài và nửa nụ cười, sau một chuyện không may nho nhỏ.",
+              "“Bạn vừa tới thì xe buýt chạy mất.” “Chuyện đời mình mà.”"
+            ]
+          }
+        ],
+        [
+          "I have my moments.",
+          "တစ်ခါတလေတော့ ငါတော်ပါတယ်။",
+          "Literally: I have some good moments. A modest, joking reply to a compliment: I am good sometimes, not always.",
+          "“This cake is delicious! You're a great cook.” “I have my moments. Don't ask about last week's.”",
+          "“ဒီကိတ်မုန့် အရမ်းကောင်းတယ်။ ဟင်းချက် တော်လိုက်တာ။” “တစ်ခါတလေတော့ တော်ပါတယ်။ အရင်အပတ်က ဟာတော့ မမေးပါနဲ့။”",
+          {
+            "es": [
+              "A veces me sale bien.",
+              "Literalmente: tengo mis buenos momentos. Una respuesta modesta y bromista a un elogio: a veces soy bueno, no siempre.",
+              "— ¡Este pastel está delicioso! Cocinas muy bien. — A veces me sale. No preguntes por el de la semana pasada."
+            ],
+            "fr": [
+              "Ça m'arrive d'être bon.",
+              "Littéralement : j'ai mes bons moments. Une réponse modeste et amusée à un compliment : je suis bon parfois, pas toujours.",
+              "— Ce gâteau est délicieux ! Tu cuisines super bien. — Ça m'arrive. Ne me demande pas pour celui de la semaine dernière."
+            ],
+            "hi": [
+              "कभी-कभी अच्छा बन जाता है।",
+              "शब्दों में: मेरे भी कुछ अच्छे पल होते हैं। तारीफ़ का विनम्र, मज़ाक़िया जवाब: कभी-कभी अच्छा कर लेते हैं, हमेशा नहीं।",
+              "“यह केक बहुत स्वादिष्ट है! तुम बहुत अच्छा खाना बनाते हो।” “कभी-कभी बन जाता है। पिछले हफ़्ते वाले के बारे में मत पूछना।”"
+            ],
+            "vi": [
+              "Thỉnh thoảng mình cũng khá.",
+              "Nghĩa đen: tôi cũng có những lúc hay. Câu đáp khiêm tốn, pha đùa khi được khen: thỉnh thoảng tôi làm tốt, không phải lúc nào cũng vậy.",
+              "“Bánh này ngon quá! Bạn nấu ăn giỏi thật.” “Thỉnh thoảng thôi. Đừng hỏi cái bánh tuần trước nhé.”"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Teasing and comebacks",
+      "my": "စနောက်ခြင်းနှင့် ပြန်ပြောစကားများ",
+      "desc": "Friendly teasing between people who know each other well, and what to say back. With a stranger, a teacher or a boss, wait until they start.",
+      "tr": {
+        "es": [
+          "Bromas y respuestas",
+          "Bromas amistosas entre personas que se conocen bien, y qué contestar. Con un desconocido, un maestro o un jefe, espera a que ellos empiecen."
+        ],
+        "fr": [
+          "Taquineries et répliques",
+          "Des taquineries amicales entre gens qui se connaissent bien, et quoi répondre. Avec un inconnu, un professeur ou un chef, attendez qu'ils commencent."
+        ],
+        "hi": [
+          "छेड़छाड़ और जवाब",
+          "उन लोगों के बीच दोस्ताना छेड़छाड़ जो एक-दूसरे को अच्छी तरह जानते हैं, और पलटकर क्या कहें। अजनबी, शिक्षक या बॉस के साथ तब तक रुकिए जब तक वे ख़ुद शुरू न करें।"
+        ],
+        "vi": [
+          "Trêu đùa và đáp trả",
+          "Trêu đùa thân mật giữa những người quen thân, và cách đáp lại. Với người lạ, thầy cô hay sếp, hãy đợi họ đùa trước."
+        ]
+      },
+      "cards": [
+        [
+          "Very funny.",
+          "လုံးဝ ရယ်စရာ မကောင်းဘူး။",
+          "Literally: that is very funny. Really: it is not funny at all. Flat voice, no smile. If someone really is funny, say That's hilarious! or just laugh.",
+          "“I've hidden your shoes. One of them is on the roof.” “Very funny.”",
+          "“ဖိနပ်တွေ ဝှက်ထားတယ်။ တစ်ဖက်က ခေါင်မိုးပေါ်မှာ။” “ရယ်ရလိုက်တာနော်။”",
+          {
+            "es": [
+              "No tiene nada de gracia.",
+              "Literalmente: muy gracioso. En realidad: no tiene ninguna gracia. Voz plana, sin sonrisa. Si alguien de verdad es gracioso, di That's hilarious! o simplemente ríete.",
+              "— Escondí tus zapatos. Uno está en el techo. — Muy gracioso."
+            ],
+            "fr": [
+              "Ce n'est pas drôle du tout.",
+              "Littéralement : très drôle. En réalité : pas drôle du tout. Voix plate, sans sourire. Si quelqu'un est vraiment drôle, dites That's hilarious! ou riez, tout simplement.",
+              "— J'ai caché tes chaussures. Il y en a une sur le toit. — Très drôle."
+            ],
+            "hi": [
+              "बिलकुल मज़ेदार नहीं है।",
+              "शब्दों में: बहुत मज़ेदार। असल में: बिलकुल मज़ेदार नहीं। सपाट आवाज़, मुस्कान नहीं। अगर कोई सचमुच मज़ेदार हो, तो That's hilarious! कहिए या बस हँस दीजिए।",
+              "“मैंने तुम्हारे जूते छिपा दिए हैं। एक छत पर है।” “बहुत मज़ेदार।”"
+            ],
+            "vi": [
+              "Chẳng buồn cười chút nào.",
+              "Nghĩa đen: buồn cười lắm. Thật ra: chẳng buồn cười chút nào. Giọng đều đều, không cười. Nếu ai đó vui tính thật, hãy nói That's hilarious! hoặc cứ cười thôi.",
+              "“Mình giấu giày của bạn rồi. Một chiếc đang ở trên mái nhà.” “Buồn cười ghê.”"
+            ]
+          }
+        ],
+        [
+          "Look who's talking!",
+          "ကိုယ်ကိုကိုယ်ကျ မမြင်ဘူး။",
+          "You are criticising me for something you do yourself. A friendly comeback, said with a smile. Same idea: You can talk!",
+          "“You spend too much time on your phone.” “Look who's talking! You sent me that by text.”",
+          "“ဖုန်းကို အချိန်တွေ အများကြီး ပေးလွန်းတယ်။” “ကိုယ်တိုင်လည်း အတူတူပဲလေ။ အဲဒီစကားကိုတောင် မက်ဆေ့ချ်နဲ့ ပို့တာ။”",
+          {
+            "es": [
+              "¡Mira quién habla!",
+              "Me criticas por algo que tú también haces. Una respuesta amistosa, con una sonrisa. Misma idea: You can talk!",
+              "— Pasas demasiado tiempo en el teléfono. — ¡Mira quién habla! Eso me lo mandaste por mensaje."
+            ],
+            "fr": [
+              "Tu peux parler !",
+              "Tu me reproches quelque chose que tu fais toi-même. Une réplique amicale, avec le sourire. Même idée : You can talk!",
+              "— Tu passes trop de temps sur ton téléphone. — Tu peux parler ! Tu me l'as dit par texto."
+            ],
+            "hi": [
+              "देखो तो कौन बोल रहा है!",
+              "तुम मुझे उसी बात पर टोक रहे हो जो तुम ख़ुद करते हो। दोस्ताना जवाब, मुस्कुराकर। यही बात: You can talk!",
+              "“तुम फ़ोन पर बहुत ज़्यादा समय बिताते हो।” “देखो तो कौन बोल रहा है! यह बात भी तुमने मैसेज करके कही।”"
+            ],
+            "vi": [
+              "Xem ai đang nói kìa!",
+              "Bạn chê tôi một điều mà chính bạn cũng làm. Câu đáp thân mật, nói với nụ cười. Cùng ý: You can talk!",
+              "“Bạn dùng điện thoại nhiều quá đấy.” “Xem ai đang nói kìa! Câu đó bạn cũng nhắn tin cho mình mà.”"
+            ]
+          }
+        ],
+        [
+          "Nice try.",
+          "ယုံပါလိမ့်မယ် အားကြီးကြီး။",
+          "I can see what you are trying to do, and it has not worked. Said to someone who tried a small trick or an excuse.",
+          "“The dog ate my homework.” “Nice try. You don't have a dog.”",
+          "“အိမ်စာကို ခွေးက စားသွားလို့ပါ။” “ယုံပါလိမ့်မယ် အားကြီးကြီး။ အိမ်မှာ ခွေးမှ မရှိတာ။”",
+          {
+            "es": [
+              "Buen intento, pero no.",
+              "Veo lo que intentas hacer, y no funcionó. Se le dice a quien probó un truquito o una excusa.",
+              "— El perro se comió mi tarea. — Buen intento. No tienes perro."
+            ],
+            "fr": [
+              "Bien essayé, mais non.",
+              "Je vois ce que tu essaies de faire, et ça n'a pas marché. Se dit à quelqu'un qui a tenté une petite ruse ou une excuse.",
+              "— Le chien a mangé mes devoirs. — Bien essayé. Tu n'as pas de chien."
+            ],
+            "hi": [
+              "कोशिश अच्छी थी, पर नहीं चलेगी।",
+              "मुझे दिख रहा है कि तुम क्या करने की कोशिश कर रहे हो, और वह चली नहीं। उससे कहते हैं जिसने कोई छोटी चाल चली हो या बहाना बनाया हो।",
+              "“मेरा होमवर्क कुत्ता खा गया।” “कोशिश अच्छी थी। तुम्हारे पास कुत्ता है ही नहीं।”"
+            ],
+            "vi": [
+              "Cố đấy, nhưng không được đâu.",
+              "Tôi thấy bạn đang định làm gì, và không ăn thua. Nói với người vừa thử một mẹo nhỏ hay một cái cớ.",
+              "“Con chó ăn mất bài tập của em rồi.” “Cố đấy. Em có nuôi chó đâu.”"
+            ]
+          }
+        ],
+        [
+          "In your dreams!",
+          "အိပ်မက်ထဲမှာပဲ ဖြစ်နိုင်မယ်။",
+          "That will never happen, however much you want it. Playful between friends. Same idea: You wish!",
+          "“I'm going to beat you at chess tonight.” “In your dreams!”",
+          "“ဒီည စစ်တုရင်မှာ အနိုင်ယူပြမယ်။” “အိပ်မက်ထဲမှာပဲ မက်နေလိုက်ပါ။”",
+          {
+            "es": [
+              "¡Ni en sueños!",
+              "Eso nunca va a pasar, por más que quieras. Juguetón, entre amigos. Misma idea: You wish!",
+              "— Hoy en la noche te gano al ajedrez. — ¡Ni en tus sueños!"
+            ],
+            "fr": [
+              "Dans tes rêves !",
+              "Ça n'arrivera jamais, même si tu en as très envie. Taquin, entre amis. Même idée : You wish!",
+              "— Ce soir, je te bats aux échecs. — Dans tes rêves !"
+            ],
+            "hi": [
+              "सपने देखते रहो!",
+              "यह कभी नहीं होगा, तुम कितना भी चाहो। दोस्तों के बीच, हँसी-मज़ाक़ में। यही बात: You wish!",
+              "“आज रात शतरंज में तुम्हारी हार पक्की है।” “सपने देखते रहो!”"
+            ],
+            "vi": [
+              "Mơ đi!",
+              "Chuyện đó không bao giờ xảy ra, dù bạn có muốn đến đâu. Đùa vui giữa bạn bè. Cùng ý: You wish!",
+              "“Tối nay mình sẽ thắng bạn môn cờ vua.” “Mơ đi!”"
+            ]
+          }
+        ],
+        [
+          "Don't push your luck.",
+          "ဒီထက် ပိုမတောင်းနဲ့တော့။",
+          "You have been lucky once; don't ask for more. Half a warning, half a joke, often just after you have said yes to something.",
+          "“Thanks for lending me your bike. Can I borrow your car too?” “Don't push your luck.”",
+          "“စက်ဘီး ငှားပေးတာ ကျေးဇူးပဲ။ ကားပါ ငှားလို့ရမလား။” “ရတာနဲ့ ကျေနပ်လိုက်တော့။”",
+          {
+            "es": [
+              "No te pases.",
+              "Ya tuviste suerte una vez; no pidas más. Mitad advertencia, mitad broma, muchas veces justo después de haber dicho que sí a algo.",
+              "— Gracias por prestarme tu bici. ¿También me prestas tu coche? — No te pases."
+            ],
+            "fr": [
+              "N'en demande pas trop.",
+              "Tu as eu de la chance une fois ; n'en demande pas plus. Moitié avertissement, moitié plaisanterie, souvent juste après avoir dit oui à quelque chose.",
+              "— Merci de me prêter ton vélo. Je peux prendre ta voiture aussi ? — Ne pousse pas ta chance."
+            ],
+            "hi": [
+              "ज़्यादा फ़ायदा मत उठाओ।",
+              "एक बार क़िस्मत साथ दे गई; अब और मत माँगो। आधी चेतावनी, आधा मज़ाक़, अक्सर किसी बात पर हाँ कहने के ठीक बाद।",
+              "“साइकिल देने के लिए शुक्रिया। क्या तुम्हारी गाड़ी भी मिल सकती है?” “ज़्यादा फ़ायदा मत उठाओ।”"
+            ],
+            "vi": [
+              "Được voi đòi tiên hả?",
+              "Bạn đã may một lần rồi; đừng đòi thêm. Nửa cảnh cáo, nửa đùa, thường nói ngay sau khi vừa đồng ý một việc.",
+              "“Cảm ơn bạn cho mượn xe đạp. Cho mình mượn luôn ô tô được không?” “Được voi đòi tiên hả?”"
+            ]
+          }
+        ],
+        [
+          "Only joking!",
+          "နောက်တာပါ။",
+          "What I just said was not serious. Say it quickly if your joke is taken the wrong way: it is the safety line of all teasing. American: Just kidding!",
+          "“Your singing is terrible. Only joking! It's lovely.” “Too late. I heard the first part.”",
+          "“သီချင်းဆိုတာ ဆိုးလိုက်တာ။ နောက်တာပါ။ တကယ်တော့ ကောင်းပါတယ်။” “နောက်ကျသွားပြီ။ ပထမပိုင်းကို ကြားလိုက်ပြီ။”",
+          {
+            "es": [
+              "¡Es broma!",
+              "Lo que acabo de decir no era en serio. Dilo rápido si tu broma cayó mal: es la cuerda de seguridad de toda broma. En inglés americano: Just kidding!",
+              "— Cantas horrible. ¡Es broma! Cantas muy bonito. — Demasiado tarde. Ya oí la primera parte."
+            ],
+            "fr": [
+              "Je plaisante !",
+              "Ce que je viens de dire n'était pas sérieux. Dites-le vite si votre blague a été mal prise : c'est la corde de sécurité de toute taquinerie. En anglais américain : Just kidding!",
+              "— Tu chantes horriblement mal. Je plaisante ! C'est très joli. — Trop tard. J'ai entendu le début."
+            ],
+            "hi": [
+              "बस मज़ाक़ था!",
+              "मैंने अभी जो कहा, वह गंभीर नहीं था। अगर मज़ाक़ का ग़लत मतलब निकल जाए तो फ़ौरन कह दीजिए: हर छेड़छाड़ की यही सुरक्षा-डोर है। अमेरिकी अंग्रेज़ी में: Just kidding!",
+              "“तुम बहुत बुरा गाते हो। बस मज़ाक़ था! बहुत अच्छा गाते हो।” “अब देर हो गई। पहला हिस्सा सुन लिया।”"
+            ],
+            "vi": [
+              "Đùa thôi mà!",
+              "Điều tôi vừa nói không nghiêm túc đâu. Hãy nói ngay nếu câu đùa bị hiểu sai: đó là dây an toàn của mọi lời trêu chọc. Tiếng Anh Mỹ: Just kidding!",
+              "“Bạn hát dở tệ. Đùa thôi mà! Hay lắm.” “Muộn rồi. Mình nghe phần đầu rồi.”"
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "code": "EX3",
+  "title": "Idioms",
+  "subtitle": "အင်္ဂလိပ် အီဒီယံများ",
+  "seo_title": "Common English Idioms: {n} with Meanings, Examples and Audio",
+  "tr": {
+    "es": {
+      "title": "Modismos"
+    },
+    "fr": {
+      "title": "Expressions imagées"
+    },
+    "hi": {
+      "title": "मुहावरे"
+    },
+    "vi": {
+      "title": "Thành ngữ"
+    }
+  },
+  "level": "b1",
+  "level_provisional": true,
+  "order": 27,
+  "review": "Four groups, 21 cards, written by Claude on 24 December 2026 as the English page of series 3 (FX3 is fr/expressions/idioms, JX3 is jap/expressions/idioms), so that the numbers tally; the code EX3 was given with the page, as for EX5, although the series' promotion video is the French one: take the code out if that is not wanted. Recorded on 24 December 2026; Marissa listened to every take. No quiz yet (tools\\expression_quiz.py). The Burmese is a draft by Claude: check every line. It uses no first-person pronoun, so nothing is gendered; three meanings lean on Burmese sayings to confirm: တစ်ချက်ခုတ် နှစ်ချက်ပြတ် (two birds), ပါးစပ်ဖျားလေးတင် (tip of my tongue), ပြောရင်းဆိုရင်း ရောက်လာပြီ (speak of the devil). The Spanish, French, Hindi and Vietnamese are drafts by Claude and have not been checked by a native speaker: check them. Where the language has an idiom of its own, the meaning line gives it (pan comido, soltar la sopa, tomar con pinzas, un ojo de la cara, el rey de Roma; du gâteau, vendre la mèche, des pincettes, du pain sur la planche, tout ouïe, les trente-six du mois, pas dans mon assiette, quand on parle du loup; बाएँ हाथ का खेल, एक तीर से दो निशाने, टाँग खींचना, देर आए दुरुस्त आए; một mũi tên trúng hai đích, đắt cắt cổ, năm thì mười họa, Tào Tháo). The Spanish leans Mexican (soltar la sopa, tantito, ahorita, tacos). British on the card, American in the note: a pinch of salt and a grain of salt, I've got and I have, Pigs might fly and When pigs fly. Every idiom was chosen as one still heard in casual speech; It's raining cats and dogs was left out on purpose, as learners meet it far more often than speakers say it. Kept off this page because they have cards elsewhere: Can I take a rain check? (Polite refusal), Fingers crossed! (Wishes), Practice makes perfect (Comfort), You can say that again! (Agreeing). What the note says about a blue moon (the second full moon in one month) is the common definition, not checked against a source.",
+  "strand": "expressions",
+  "topic": "Everyday expressions",
+  "type": "cards",
+  "langs": ["my", "en", "es", "fr", "hi", "vi"],
+  "keywords": [
+    "idioms",
+    "idiom",
+    "sayings",
+    "proverbs",
+    "piece of cake",
+    "cup of tea",
+    "spill the beans",
+    "pinch of salt",
+    "grain of salt",
+    "a lot on my plate",
+    "hold your horses",
+    "two birds with one stone",
+    "elephant in the room",
+    "pigs might fly",
+    "when pigs fly",
+    "night owl",
+    "early bird",
+    "pulling my leg",
+    "all ears",
+    "arm and a leg",
+    "tip of my tongue",
+    "cold feet",
+    "better late than never",
+    "break the ice",
+    "icebreaker",
+    "blue moon",
+    "call it a day",
+    "under the weather",
+    "speak of the devil"
+  ],
+  "aud_dir": "eng/expressions/idioms/",
+  "aud_ext": "mp3?v=2612241221",
+  "categories": [
+    {
+      "en": "Food idioms",
+      "my": "အစားအစာနဲ့ ဆိုင်တဲ့ အီဒီယံများ",
+      "desc": "Cake, tea, beans and salt. Nobody is actually eating.",
+      "tr": {
+        "es": [
+          "Modismos de comida",
+          "Pastel, té, frijoles y sal. En realidad nadie está comiendo."
+        ],
+        "fr": [
+          "À table",
+          "Du gâteau, du thé, des haricots et du sel. En réalité, personne ne mange."
+        ],
+        "hi": [
+          "खाने से जुड़े मुहावरे",
+          "केक, चाय, बीन्स और नमक। असल में कोई कुछ खा नहीं रहा।"
+        ],
+        "vi": [
+          "Thành ngữ về đồ ăn",
+          "Bánh, trà, đậu và muối. Thật ra chẳng ai đang ăn cả."
+        ]
+      },
+      "cards": [
+        [
+          "It's a piece of cake.",
+          "လွယ်လွယ်လေးပါ။",
+          "Very easy. Also just: Piece of cake! Same idea: It's a breeze.",
+          "“How was the exam?” “A piece of cake. I finished early.”",
+          "“စာမေးပွဲ ဘယ်လိုလဲ။” “လွယ်လွယ်လေးပါ။ စောစော ပြီးသွားတယ်။”",
+          {
+            "es": [
+              "Es pan comido.",
+              "Muy fácil. También solo: Piece of cake! Misma idea: It's a breeze.",
+              "— ¿Qué tal el examen? — Pan comido. Terminé temprano."
+            ],
+            "fr": [
+              "C'est du gâteau.",
+              "Très facile. On dit aussi simplement : Piece of cake! Même idée : It's a breeze.",
+              "— C'était comment, l'examen ? — Du gâteau. J'ai fini en avance."
+            ],
+            "hi": [
+              "यह तो बाएँ हाथ का खेल है।",
+              "बहुत आसान। सिर्फ़ Piece of cake! भी कहते हैं। यही बात: It's a breeze.",
+              "“परीक्षा कैसी रही?” “बाएँ हाथ का खेल। जल्दी ख़त्म हो गई।”"
+            ],
+            "vi": [
+              "Dễ như ăn kẹo.",
+              "Rất dễ. Cũng nói gọn: Piece of cake! Cùng ý: It's a breeze.",
+              "“Bài thi thế nào?” “Dễ như ăn kẹo. Mình làm xong sớm.”"
+            ]
+          }
+        ],
+        [
+          "It's not my cup of tea.",
+          "ကိုယ့်အကြိုက် မဟုတ်ဘူး။",
+          "A polite way to say you don't like something much. Nearly always in the negative, and it has nothing to do with tea.",
+          "“Are you coming to karaoke tonight?” “No, thanks. Karaoke isn't really my cup of tea.”",
+          "“ဒီည ကာရာအိုကေ လိုက်မလား။” “မလိုက်တော့ဘူး။ ကာရာအိုကေက ကိုယ့်အကြိုက် သိပ်မဟုတ်ဘူး။”",
+          {
+            "es": [
+              "No es lo mío.",
+              "Una forma amable de decir que algo no te gusta mucho. Casi siempre en negativo, y no tiene nada que ver con el té.",
+              "— ¿Vienes al karaoke esta noche? — No, gracias. El karaoke no es lo mío."
+            ],
+            "fr": [
+              "Ce n'est pas ma tasse de thé.",
+              "Une façon polie de dire qu'on n'aime pas trop quelque chose. Presque toujours à la forme négative. Le français dit exactement la même chose.",
+              "— Tu viens au karaoké ce soir ? — Non, merci. Le karaoké, ce n'est pas trop ma tasse de thé."
+            ],
+            "hi": [
+              "यह मेरी पसंद की चीज़ नहीं है।",
+              "यह कहने का विनम्र तरीक़ा कि कोई चीज़ आपको ज़्यादा पसंद नहीं। लगभग हमेशा नकारात्मक वाक्य में आता है, और चाय से इसका कोई लेना-देना नहीं।",
+              "“आज रात कराओके चलोगे?” “नहीं, शुक्रिया। कराओके मेरी पसंद की चीज़ नहीं है।”"
+            ],
+            "vi": [
+              "Không phải gu của mình.",
+              "Cách nói lịch sự rằng bạn không thích lắm. Hầu như chỉ dùng ở dạng phủ định, và không liên quan gì đến trà.",
+              "“Tối nay đi karaoke không?” “Thôi, cảm ơn. Karaoke không phải gu của mình.”"
+            ]
+          }
+        ],
+        [
+          "Don't spill the beans!",
+          "လျှို့ဝှက်ချက် ထုတ်မပြောနဲ့နော်။",
+          "To spill the beans: to tell a secret, often by accident. Same idea: to let the cat out of the bag.",
+          "It's a surprise party for Thida, so don't spill the beans!",
+          "သီတာ့အတွက် အံ့သြစရာ ပါတီလေ၊ ထုတ်မပြောနဲ့နော်။",
+          {
+            "es": [
+              "¡No vayas a soltar la sopa!",
+              "To spill the beans: contar un secreto, muchas veces sin querer. Misma idea: to let the cat out of the bag.",
+              "Es una fiesta sorpresa para Thida, ¡así que no vayas a soltar la sopa!"
+            ],
+            "fr": [
+              "Ne vends pas la mèche !",
+              "To spill the beans : révéler un secret, souvent sans le vouloir. Même idée : to let the cat out of the bag.",
+              "C'est une fête surprise pour Thida, alors ne vends pas la mèche !"
+            ],
+            "hi": [
+              "राज़ मत खोल देना!",
+              "To spill the beans: कोई राज़ बता देना, अक्सर ग़लती से। यही बात: to let the cat out of the bag.",
+              "थीडा के लिए सरप्राइज़ पार्टी है, इसलिए राज़ मत खोल देना!"
+            ],
+            "vi": [
+              "Đừng làm lộ bí mật nhé!",
+              "To spill the beans: tiết lộ bí mật, thường là lỡ miệng. Cùng ý: to let the cat out of the bag.",
+              "Đây là tiệc bất ngờ cho Thida, nên đừng làm lộ nhé!"
+            ]
+          }
+        ],
+        [
+          "Take it with a pinch of salt.",
+          "အကုန်လုံး မယုံလိုက်နဲ့။",
+          "Don't believe all of it: it may be exaggerated, or only partly true. American: with a grain of salt.",
+          "He says he once ate fifty dumplings. Take it with a pinch of salt.",
+          "သူက တစ်ခါတုန်းက ဖက်ထုပ် ငါးဆယ် စားခဲ့တယ်တဲ့။ အကုန်လုံးတော့ မယုံလိုက်နဲ့။",
+          {
+            "es": [
+              "Tómalo con pinzas.",
+              "No te lo creas todo: puede ser exagerado, o cierto solo a medias. En inglés americano: with a grain of salt.",
+              "Dice que una vez se comió cincuenta tacos. Tómalo con pinzas."
+            ],
+            "fr": [
+              "À prendre avec des pincettes.",
+              "Ne croyez pas tout : c'est peut-être exagéré, ou vrai seulement en partie. En anglais américain : with a grain of salt.",
+              "Il dit qu'il a mangé cinquante raviolis d'un coup. À prendre avec des pincettes."
+            ],
+            "hi": [
+              "पूरा सच मत मान लेना।",
+              "हर बात पर यक़ीन मत कीजिए: हो सकता है बात बढ़ा-चढ़ाकर कही गई हो, या आधी ही सच हो। अमेरिकी अंग्रेज़ी में: with a grain of salt.",
+              "वह कहता है कि उसने एक बार पचास मोमो खाए थे। पूरा सच मत मान लेना।"
+            ],
+            "vi": [
+              "Nghe thì nghe, đừng tin hết.",
+              "Đừng tin hết: có thể bị phóng đại, hoặc chỉ đúng một phần. Tiếng Anh Mỹ: with a grain of salt.",
+              "Anh ấy nói có lần ăn hết năm mươi cái bánh bao. Nghe thì nghe, đừng tin hết."
+            ]
+          }
+        ],
+        [
+          "I've got a lot on my plate.",
+          "လုပ်စရာတွေ ပုံနေတယ်။",
+          "I'm very busy: I have many things to deal with. American: I have a lot on my plate.",
+          "Can we talk next week? I've got a lot on my plate right now.",
+          "နောက်အပတ်မှ ပြောကြမလား။ အခု လုပ်စရာတွေ ပုံနေလို့။",
+          {
+            "es": [
+              "Tengo muchísimo trabajo encima.",
+              "Estoy muy ocupado: tengo muchas cosas que atender. En inglés americano: I have a lot on my plate.",
+              "¿Hablamos la próxima semana? Ahorita tengo muchísimo trabajo encima."
+            ],
+            "fr": [
+              "J'ai du pain sur la planche.",
+              "Je suis très occupé : j'ai beaucoup de choses à régler. En anglais américain : I have a lot on my plate.",
+              "On en parle la semaine prochaine ? J'ai du pain sur la planche en ce moment."
+            ],
+            "hi": [
+              "मेरे सिर पर बहुत काम है।",
+              "बहुत व्यस्त: बहुत सारी चीज़ें सँभालनी हैं। अमेरिकी अंग्रेज़ी में: I have a lot on my plate.",
+              "क्या हम अगले हफ़्ते बात करें? अभी मेरे सिर पर बहुत काम है।"
+            ],
+            "vi": [
+              "Mình đang ngập đầu trong việc.",
+              "Tôi rất bận: có quá nhiều việc phải lo. Tiếng Anh Mỹ: I have a lot on my plate.",
+              "Tuần sau mình nói chuyện được không? Giờ mình đang ngập đầu trong việc."
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Animal idioms",
+      "my": "တိရစ္ဆာန်နဲ့ ဆိုင်တဲ့ အီဒီယံများ",
+      "desc": "Horses, birds, pigs and an owl, plus one elephant that everybody pretends not to see.",
+      "tr": {
+        "es": [
+          "Modismos de animales",
+          "Caballos, pájaros, cerdos y un búho, más un elefante que todos fingen no ver."
+        ],
+        "fr": [
+          "Les animaux",
+          "Des chevaux, des oiseaux, des cochons et une chouette, plus un éléphant que tout le monde fait semblant de ne pas voir."
+        ],
+        "hi": [
+          "जानवरों से जुड़े मुहावरे",
+          "घोड़े, चिड़ियाँ, सूअर और एक उल्लू, साथ में एक हाथी जिसे सब अनदेखा करने का नाटक करते हैं।"
+        ],
+        "vi": [
+          "Thành ngữ về động vật",
+          "Ngựa, chim, lợn và một con cú, thêm một con voi mà ai cũng giả vờ không thấy."
+        ]
+      },
+      "cards": [
+        [
+          "Hold your horses!",
+          "မလောနဲ့ဦး။",
+          "Wait a moment, don't rush. Friendly, said to someone who is going too fast.",
+          "“Let's buy it now!” “Hold your horses! We haven't even seen the price.”",
+          "“အခုပဲ ဝယ်လိုက်ရအောင်။” “မလောနဲ့ဦး။ ဈေးတောင် မကြည့်ရသေးဘူး။”",
+          {
+            "es": [
+              "¡Espérate tantito!",
+              "Espera un momento, no te apresures. Amistoso; se le dice a alguien que va demasiado rápido.",
+              "— ¡Vamos a comprarlo ya! — ¡Espérate tantito! Ni siquiera hemos visto el precio."
+            ],
+            "fr": [
+              "Pas si vite !",
+              "Attendez un instant, ne vous précipitez pas. Amical ; se dit à quelqu'un qui va trop vite. En français, on dit aussi : Minute, papillon !",
+              "— On l'achète tout de suite ! — Pas si vite ! On n'a même pas vu le prix."
+            ],
+            "hi": [
+              "ज़रा सब्र करो!",
+              "एक पल रुकिए, जल्दबाज़ी मत कीजिए। दोस्ताना; उससे कहते हैं जो बहुत जल्दी कर रहा हो।",
+              "“चलो, अभी ख़रीद लेते हैं!” “ज़रा सब्र करो! अभी तो दाम भी नहीं देखा।”"
+            ],
+            "vi": [
+              "Từ từ đã nào!",
+              "Chờ một chút, đừng vội. Thân mật; nói với người đang quá hấp tấp.",
+              "“Mua luôn đi!” “Từ từ đã nào! Mình còn chưa xem giá mà.”"
+            ]
+          }
+        ],
+        [
+          "Kill two birds with one stone.",
+          "တစ်ချက်ခုတ် နှစ်ချက်ပြတ်။",
+          "To get two things done with one action. Often shortened: two birds with one stone.",
+          "If I walk to the market, I get some exercise and do the shopping: two birds with one stone.",
+          "ဈေးကို လမ်းလျှောက်သွားရင် လေ့ကျင့်ခန်းလည်း ရ၊ ဈေးလည်း ဝယ်ပြီးသား။ တစ်ချက်ခုတ် နှစ်ချက်ပြတ်ပဲ။",
+          {
+            "es": [
+              "Matar dos pájaros de un tiro.",
+              "Lograr dos cosas con una sola acción. A menudo se acorta: two birds with one stone.",
+              "Si voy caminando al mercado, hago ejercicio y hago las compras: dos pájaros de un tiro."
+            ],
+            "fr": [
+              "Faire d'une pierre deux coups.",
+              "Régler deux choses en une seule action. Souvent abrégé : two birds with one stone.",
+              "Si je vais au marché à pied, je fais un peu d'exercice et les courses : d'une pierre deux coups."
+            ],
+            "hi": [
+              "एक तीर से दो निशाने।",
+              "एक ही काम से दो काम बना लेना। अक्सर छोटा करके कहते हैं: two birds with one stone.",
+              "अगर मैं बाज़ार पैदल जाऊँ, तो कसरत भी हो जाएगी और ख़रीदारी भी: एक तीर से दो निशाने।"
+            ],
+            "vi": [
+              "Một mũi tên trúng hai đích.",
+              "Làm một việc mà được hai việc. Thường nói gọn: two birds with one stone.",
+              "Nếu đi bộ ra chợ thì mình vừa tập thể dục vừa mua đồ: một mũi tên trúng hai đích."
+            ]
+          }
+        ],
+        [
+          "The elephant in the room.",
+          "လူတိုင်းသိပေမဲ့ ဘယ်သူမှ မပြောချင်တဲ့ ပြဿနာ။",
+          "A big problem that everybody knows about and nobody wants to mention. Often: to talk about the elephant in the room.",
+          "Nobody mentioned the broken window. It was the elephant in the room.",
+          "ကွဲနေတဲ့ ပြတင်းပေါက်အကြောင်း ဘယ်သူမှ မပြောကြဘူး။ လူတိုင်းသိပေမဲ့ ဘယ်သူမှ မပြောချင်တဲ့ ကိစ္စပေါ့။",
+          {
+            "es": [
+              "El elefante en la habitación.",
+              "Un problema grande que todos conocen y del que nadie quiere hablar. En español también se dice, copiado del inglés.",
+              "Nadie mencionó la ventana rota. Era el elefante en la habitación."
+            ],
+            "fr": [
+              "L'éléphant dans la pièce.",
+              "Un gros problème que tout le monde connaît et dont personne ne veut parler. L'image s'emploie aussi en français, calquée sur l'anglais.",
+              "Personne n'a parlé de la fenêtre cassée. C'était l'éléphant dans la pièce."
+            ],
+            "hi": [
+              "वह बड़ी समस्या जिस पर कोई बात नहीं करना चाहता।",
+              "एक बड़ी समस्या जिसे सब जानते हैं, पर कोई उसका ज़िक्र नहीं करना चाहता। अक्सर: to talk about the elephant in the room.",
+              "टूटी खिड़की के बारे में किसी ने कुछ नहीं कहा। सब जानते थे, पर कोई बोलना नहीं चाहता था।"
+            ],
+            "vi": [
+              "Vấn đề ai cũng biết mà không ai muốn nhắc đến.",
+              "Một vấn đề lớn ai cũng biết nhưng không ai muốn nói ra. Thường gặp: to talk about the elephant in the room.",
+              "Không ai nhắc đến cái cửa sổ bị vỡ. Ai cũng biết mà không ai muốn nói ra."
+            ]
+          }
+        ],
+        [
+          "Pigs might fly!",
+          "ဘယ်တော့မှ ဖြစ်မှာ မဟုတ်ဘူး။",
+          "Said when you think something will never happen. A little teasing. American: When pigs fly!",
+          "“Zaw says he'll tidy his room today.” “Yes, and pigs might fly!”",
+          "“ဇော်က ဒီနေ့ အခန်းရှင်းမယ်တဲ့။” “အေး၊ ဘယ်တော့မှ ဖြစ်မှာ မဟုတ်ပါဘူး။”",
+          {
+            "es": [
+              "¡Cuando las vacas vuelen!",
+              "Se dice cuando crees que algo nunca va a pasar. Un poco burlón. En inglés americano: When pigs fly!",
+              "— Zaw dice que hoy va a ordenar su cuarto. — Sí, ¡cuando las vacas vuelen!"
+            ],
+            "fr": [
+              "Quand les poules auront des dents !",
+              "Se dit quand on pense qu'une chose n'arrivera jamais. Un peu moqueur. En anglais américain : When pigs fly!",
+              "— Zaw dit qu'il va ranger sa chambre aujourd'hui. — Oui, quand les poules auront des dents !"
+            ],
+            "hi": [
+              "जब सूरज पश्चिम से निकलेगा!",
+              "तब कहते हैं जब लगे कि कोई बात कभी नहीं होगी। थोड़ी चुटकी लेते हुए। अमेरिकी अंग्रेज़ी में: When pigs fly!",
+              "“ज़ॉ कहता है कि आज वह अपना कमरा साफ़ करेगा।” “हाँ, जब सूरज पश्चिम से निकलेगा!”"
+            ],
+            "vi": [
+              "Còn lâu mới có chuyện đó!",
+              "Nói khi bạn nghĩ một việc sẽ không bao giờ xảy ra. Hơi trêu chọc. Tiếng Anh Mỹ: When pigs fly!",
+              "“Zaw nói hôm nay sẽ dọn phòng.” “Ừ, còn lâu mới có chuyện đó!”"
+            ]
+          }
+        ],
+        [
+          "I'm a night owl.",
+          "ညဉ့်နက်မှ အိပ်တတ်တဲ့သူပါ။",
+          "A night owl stays up late and feels most awake at night. The opposite: I'm an early bird, or I'm a morning person.",
+          "I'm a night owl. I do my best work after ten at night.",
+          "ညဉ့်နက်မှ အိပ်တတ်တဲ့သူပါ။ ည ဆယ်နာရီကျော်မှ အလုပ်အတွင်ဆုံးပဲ။",
+          {
+            "es": [
+              "Soy un ave nocturna.",
+              "A night owl se acuesta tarde y se siente más despierto de noche. Lo contrario: I'm an early bird o I'm a morning person.",
+              "Soy un ave nocturna. Trabajo mejor después de las diez de la noche."
+            ],
+            "fr": [
+              "Je suis un oiseau de nuit.",
+              "A night owl se couche tard et se sent plus éveillé la nuit. Le contraire : I'm an early bird ou I'm a morning person.",
+              "Je suis un oiseau de nuit. Je travaille mieux après dix heures du soir."
+            ],
+            "hi": [
+              "मैं देर रात तक जागने वालों में से हूँ।",
+              "A night owl देर तक जागता है और रात में सबसे ज़्यादा चुस्त रहता है। इसका उलटा: I'm an early bird या I'm a morning person.",
+              "मैं देर रात तक जागने वालों में से हूँ। मेरा सबसे अच्छा काम रात दस बजे के बाद होता है।"
+            ],
+            "vi": [
+              "Mình là cú đêm.",
+              "A night owl thức khuya và tỉnh táo nhất vào ban đêm. Trái nghĩa: I'm an early bird hoặc I'm a morning person.",
+              "Mình là cú đêm. Sau mười giờ tối mình làm việc hiệu quả nhất."
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Body idioms",
+      "my": "ခန္ဓာကိုယ်နဲ့ ဆိုင်တဲ့ အီဒီယံများ",
+      "desc": "Legs, ears, an arm, a tongue and feet. All of them stay attached.",
+      "tr": {
+        "es": [
+          "Modismos del cuerpo",
+          "Piernas, oídos, un brazo, una lengua y pies. Todos siguen en su lugar."
+        ],
+        "fr": [
+          "Le corps",
+          "Des jambes, des oreilles, un bras, une langue et des pieds. Tout reste bien attaché."
+        ],
+        "hi": [
+          "शरीर से जुड़े मुहावरे",
+          "टाँगें, कान, एक बाँह, ज़बान और पैर। सब अपनी जगह पर ही रहते हैं।"
+        ],
+        "vi": [
+          "Thành ngữ về cơ thể",
+          "Chân, tai, một cánh tay, cái lưỡi và bàn chân. Tất cả vẫn còn nguyên chỗ cũ."
+        ]
+      },
+      "cards": [
+        [
+          "You're pulling my leg!",
+          "နောက်နေတာမဟုတ်လား။",
+          "You're joking with me: you're telling me something untrue for fun. Friendly, never angry.",
+          "“The teacher said there's no homework this month.” “You're pulling my leg!”",
+          "“ဆရာမက ဒီလ အိမ်စာ မရှိဘူးတဲ့။” “နောက်နေတာပဲ။”",
+          {
+            "es": [
+              "¡Me estás tomando el pelo!",
+              "Me estás bromeando: me dices algo falso para divertirte. Amistoso, nunca enojado.",
+              "— La maestra dijo que este mes no hay tarea. — ¡Me estás tomando el pelo!"
+            ],
+            "fr": [
+              "Tu me fais marcher !",
+              "Tu plaisantes : tu me racontes quelque chose de faux pour rire. Amical, jamais fâché.",
+              "— La prof a dit qu'il n'y a pas de devoirs ce mois-ci. — Tu me fais marcher !"
+            ],
+            "hi": [
+              "तुम मेरी टाँग खींच रहे हो!",
+              "तुम मुझसे मज़ाक़ कर रहे हो: मज़े के लिए कोई झूठी बात बता रहे हो। दोस्ताना, ग़ुस्से में कभी नहीं। हिंदी में भी टाँग खींचना कहते हैं।",
+              "“टीचर ने कहा कि इस महीने होमवर्क नहीं है।” “तुम मेरी टाँग खींच रहे हो!”"
+            ],
+            "vi": [
+              "Bạn đang trêu mình đấy à!",
+              "Bạn đang đùa mình: nói điều không thật cho vui. Thân mật, không bao giờ giận dữ.",
+              "“Cô giáo bảo tháng này không có bài tập về nhà.” “Bạn đang trêu mình đấy à!”"
+            ]
+          }
+        ],
+        [
+          "I'm all ears.",
+          "ပြောလေ၊ နားထောင်နေတယ်။",
+          "I'm listening carefully and I want to hear it. Said just before someone tells you something.",
+          "“I have an idea for the weekend.” “Go on, I'm all ears.”",
+          "“စနေ၊ တနင်္ဂနွေအတွက် အကြံတစ်ခု ရှိတယ်။” “ပြောလေ၊ နားထောင်နေတယ်။”",
+          {
+            "es": [
+              "Soy todo oídos.",
+              "Te escucho con atención y quiero oírlo. Se dice justo antes de que alguien te cuente algo.",
+              "— Tengo una idea para el fin de semana. — Dime, soy todo oídos."
+            ],
+            "fr": [
+              "Je suis tout ouïe.",
+              "J'écoute attentivement et j'ai envie de savoir. Se dit juste avant que quelqu'un vous raconte quelque chose.",
+              "— J'ai une idée pour le week-end. — Vas-y, je suis tout ouïe."
+            ],
+            "hi": [
+              "मेरा पूरा ध्यान तुम्हारी बात पर है।",
+              "पूरे ध्यान से सुनने को तैयार। ठीक तब कहते हैं जब कोई आपको कुछ बताने वाला हो।",
+              "“वीकेंड के लिए मेरे पास एक आइडिया है।” “बताओ, मेरा पूरा ध्यान तुम्हारी बात पर है।”"
+            ],
+            "vi": [
+              "Mình đang nghe đây.",
+              "Tôi đang chăm chú lắng nghe và rất muốn biết. Nói ngay trước khi ai đó kể cho bạn điều gì.",
+              "“Mình có ý này cho cuối tuần.” “Nói đi, mình đang nghe đây.”"
+            ]
+          }
+        ],
+        [
+          "It costs an arm and a leg.",
+          "ဈေးအရမ်းကြီးတယ်။",
+          "Very expensive. In the past, cost does not change: It cost an arm and a leg.",
+          "I love that phone, but it costs an arm and a leg.",
+          "အဲဒီဖုန်းကို ကြိုက်တော့ ကြိုက်တယ်၊ ဒါပေမဲ့ ဈေးအရမ်းကြီးတယ်။",
+          {
+            "es": [
+              "Cuesta un ojo de la cara.",
+              "Carísimo. En pasado, cost no cambia: It cost an arm and a leg.",
+              "Me encanta ese teléfono, pero cuesta un ojo de la cara."
+            ],
+            "fr": [
+              "Ça coûte les yeux de la tête.",
+              "Très cher. Au passé, cost ne change pas : It cost an arm and a leg.",
+              "J'adore ce téléphone, mais il coûte les yeux de la tête."
+            ],
+            "hi": [
+              "यह बहुत ज़्यादा महँगा है।",
+              "बहुत महँगा। भूतकाल में cost नहीं बदलता: It cost an arm and a leg.",
+              "मुझे वह फ़ोन बहुत पसंद है, पर वह बहुत ज़्यादा महँगा है।"
+            ],
+            "vi": [
+              "Đắt cắt cổ.",
+              "Rất đắt. Ở thì quá khứ, cost không đổi: It cost an arm and a leg.",
+              "Mình thích cái điện thoại đó lắm, nhưng nó đắt cắt cổ."
+            ]
+          }
+        ],
+        [
+          "It's on the tip of my tongue.",
+          "ပါးစပ်ဖျားလေးတင် ရှိနေတာ။",
+          "You know the word or the name, but you can't remember it right now.",
+          "What's that actor's name? It's on the tip of my tongue!",
+          "အဲဒီမင်းသား နာမည် ဘာပါလိမ့်။ ပါးစပ်ဖျားလေးတင် ရှိနေတာ။",
+          {
+            "es": [
+              "Lo tengo en la punta de la lengua.",
+              "Sabes la palabra o el nombre, pero no te acuerdas en este momento.",
+              "¿Cómo se llama ese actor? ¡Lo tengo en la punta de la lengua!"
+            ],
+            "fr": [
+              "Je l'ai sur le bout de la langue.",
+              "Vous connaissez le mot ou le nom, mais il ne vous revient pas tout de suite.",
+              "Comment il s'appelle, cet acteur ? Je l'ai sur le bout de la langue !"
+            ],
+            "hi": [
+              "ज़बान पर है, पर याद नहीं आ रहा।",
+              "आपको शब्द या नाम पता है, पर इस वक़्त याद नहीं आ रहा।",
+              "उस अभिनेता का नाम क्या है? ज़बान पर है, पर याद नहीं आ रहा!"
+            ],
+            "vi": [
+              "Ở ngay đầu lưỡi mà chưa nhớ ra.",
+              "Bạn biết từ đó hay cái tên đó, nhưng ngay lúc này chưa nhớ ra.",
+              "Diễn viên đó tên gì nhỉ? Ở ngay đầu lưỡi mà mình chưa nhớ ra!"
+            ]
+          }
+        ],
+        [
+          "I got cold feet.",
+          "နောက်ဆုံးအချိန်ကျမှ နောက်တွန့်သွားတယ်။",
+          "To get cold feet: to become too nervous, at the last moment, to do something you had planned.",
+          "I wanted to sing at the party, but I got cold feet.",
+          "ပါတီမှာ သီချင်းဆိုမလို့ပဲ၊ နောက်ဆုံးအချိန်ကျမှ နောက်တွန့်သွားတယ်။",
+          {
+            "es": [
+              "Me eché para atrás.",
+              "To get cold feet: ponerse tan nervioso, en el último momento, que ya no haces lo que habías planeado.",
+              "Quería cantar en la fiesta, pero me eché para atrás."
+            ],
+            "fr": [
+              "J'ai flanché au dernier moment.",
+              "To get cold feet : avoir trop peur, au dernier moment, pour faire ce qu'on avait prévu.",
+              "Je voulais chanter à la fête, mais j'ai flanché au dernier moment."
+            ],
+            "hi": [
+              "ऐन वक़्त पर मेरी हिम्मत जवाब दे गई।",
+              "To get cold feet: ऐन वक़्त पर इतना घबरा जाना कि जो सोचा था, वह न कर पाएँ।",
+              "पार्टी में गाने का मन था, पर ऐन वक़्त पर मेरी हिम्मत जवाब दे गई।"
+            ],
+            "vi": [
+              "Đến phút chót mình lại run.",
+              "To get cold feet: đến phút chót thì lo quá, không dám làm điều đã định.",
+              "Mình định hát ở bữa tiệc, nhưng đến phút chót lại run."
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "en": "Everyday idioms",
+      "my": "နေ့စဉ်သုံး အီဒီယံများ",
+      "desc": "Sayings you will hear in any conversation, usually sooner than you expect.",
+      "tr": {
+        "es": [
+          "Modismos de todos los días",
+          "Dichos que vas a oír en cualquier conversación, casi siempre antes de lo que esperas."
+        ],
+        "fr": [
+          "La vie de tous les jours",
+          "Des expressions qu'on entend dans n'importe quelle conversation, en général plus tôt que prévu."
+        ],
+        "hi": [
+          "रोज़मर्रा के मुहावरे",
+          "ऐसी कहावतें जो किसी भी बातचीत में सुनाई देंगी, अक्सर आपकी उम्मीद से पहले।"
+        ],
+        "vi": [
+          "Thành ngữ hằng ngày",
+          "Những câu bạn sẽ nghe trong bất kỳ cuộc trò chuyện nào, thường là sớm hơn bạn nghĩ."
+        ]
+      },
+      "cards": [
+        [
+          "Better late than never.",
+          "နောက်ကျတာက လုံးဝမလုပ်တာထက် ကောင်းတယ်။",
+          "It is better to do something late than not to do it at all. Kind or teasing, depending on the voice.",
+          "“Sorry, I forgot your birthday. Here's your present.” “Better late than never!”",
+          "“ဆောရီး၊ မွေးနေ့ မေ့သွားတယ်။ ဒီမှာ လက်ဆောင်။” “နောက်ကျတာက လုံးဝမပေးတာထက်တော့ ကောင်းပါတယ်။”",
+          {
+            "es": [
+              "Más vale tarde que nunca.",
+              "Es mejor hacer algo tarde que no hacerlo. Amable o burlón, según el tono.",
+              "— Perdón, se me olvidó tu cumpleaños. Aquí está tu regalo. — ¡Más vale tarde que nunca!"
+            ],
+            "fr": [
+              "Mieux vaut tard que jamais.",
+              "Il vaut mieux faire une chose en retard que ne pas la faire du tout. Gentil ou taquin, selon le ton.",
+              "— Désolé, j'ai oublié ton anniversaire. Voilà ton cadeau. — Mieux vaut tard que jamais !"
+            ],
+            "hi": [
+              "देर आए, दुरुस्त आए।",
+              "कोई काम देर से करना, बिलकुल न करने से अच्छा है। लहजे के हिसाब से प्यार से या चुटकी लेते हुए।",
+              "“सॉरी, तुम्हारा जन्मदिन याद नहीं रहा। यह लो तुम्हारा तोहफ़ा।” “देर आए, दुरुस्त आए!”"
+            ],
+            "vi": [
+              "Muộn còn hơn không.",
+              "Làm muộn vẫn tốt hơn là không làm. Tử tế hay trêu chọc, tùy giọng nói.",
+              "“Xin lỗi, mình quên sinh nhật bạn. Quà của bạn đây.” “Muộn còn hơn không!”"
+            ]
+          }
+        ],
+        [
+          "Break the ice.",
+          "မရင်းနှီးသေးသူတွေကြား စကားစပြီး ရင်းနှီးအောင် လုပ်တယ်။",
+          "To help people relax when they meet for the first time, with a joke, a game or a question. An icebreaker is that game or question.",
+          "The teacher told a funny story to break the ice.",
+          "ကျောင်းသားတွေ အချင်းချင်း ရင်းနှီးသွားအောင် ဆရာမက ရယ်စရာ ပုံပြင်တစ်ပုဒ် ပြောပြတယ်။",
+          {
+            "es": [
+              "Romper el hielo.",
+              "Hacer que la gente se sienta a gusto cuando se ve por primera vez, con un chiste, un juego o una pregunta. An icebreaker es ese juego o esa pregunta.",
+              "La maestra contó una historia chistosa para romper el hielo."
+            ],
+            "fr": [
+              "Briser la glace.",
+              "Mettre les gens à l'aise quand ils se rencontrent pour la première fois, avec une blague, un jeu ou une question. An icebreaker, c'est ce jeu ou cette question.",
+              "La prof a raconté une histoire drôle pour briser la glace."
+            ],
+            "hi": [
+              "झिझक तोड़ना।",
+              "पहली बार मिल रहे लोगों को सहज करना, किसी चुटकुले, खेल या सवाल से। An icebreaker वही खेल या सवाल है।",
+              "झिझक तोड़ने के लिए टीचर ने एक मज़ेदार क़िस्सा सुनाया।"
+            ],
+            "vi": [
+              "Phá vỡ sự ngượng ngùng ban đầu.",
+              "Giúp mọi người thoải mái khi mới gặp lần đầu, bằng một câu đùa, một trò chơi hay một câu hỏi. An icebreaker chính là trò chơi hay câu hỏi đó.",
+              "Cô giáo kể một chuyện vui để phá vỡ sự ngượng ngùng ban đầu."
+            ]
+          }
+        ],
+        [
+          "Once in a blue moon.",
+          "ရှားရှားပါးပါး တစ်ခါတလေမှ။",
+          "Very rarely. A blue moon is a second full moon in the same month, which does not happen often.",
+          "We eat out once in a blue moon. My mother's cooking is better.",
+          "အပြင်မှာ ရှားရှားပါးပါးမှ စားဖြစ်တယ်။ အမေ့လက်ရာက ပိုကောင်းတာကိုး။",
+          {
+            "es": [
+              "Muy de vez en cuando.",
+              "Casi nunca. A blue moon es la segunda luna llena de un mismo mes, algo que pasa pocas veces.",
+              "Comemos fuera muy de vez en cuando. Mi mamá cocina mejor."
+            ],
+            "fr": [
+              "Tous les trente-six du mois.",
+              "Très rarement. A blue moon, c'est une deuxième pleine lune dans le même mois, ce qui n'arrive pas souvent.",
+              "On mange au restaurant tous les trente-six du mois. Ma mère cuisine mieux."
+            ],
+            "hi": [
+              "कभी-कभार ही।",
+              "बहुत कम। A blue moon एक ही महीने की दूसरी पूर्णिमा है, जो कम ही होती है।",
+              "हम बाहर कभी-कभार ही खाते हैं। मेरी माँ का खाना ज़्यादा अच्छा है।"
+            ],
+            "vi": [
+              "Năm thì mười họa.",
+              "Rất hiếm khi. A blue moon là lần trăng tròn thứ hai trong cùng một tháng, chuyện không mấy khi xảy ra.",
+              "Năm thì mười họa nhà mình mới đi ăn ngoài. Mẹ mình nấu ngon hơn."
+            ]
+          }
+        ],
+        [
+          "Let's call it a day.",
+          "ဒီနေ့အတွက် ဒီလောက်နဲ့ ရပ်ကြရအောင်။",
+          "Let's stop working now: we have done enough for today.",
+          "It's six o'clock and we're all tired. Let's call it a day.",
+          "ခြောက်နာရီ ထိုးပြီ၊ အားလုံးလည်း ပင်ပန်းနေပြီ။ ဒီနေ့အတွက် ဒီလောက်နဲ့ ရပ်ကြရအောင်။",
+          {
+            "es": [
+              "Hasta aquí por hoy.",
+              "Dejemos de trabajar: ya hicimos suficiente por hoy.",
+              "Son las seis y todos estamos cansados. Hasta aquí por hoy."
+            ],
+            "fr": [
+              "On s'arrête là pour aujourd'hui.",
+              "Arrêtons de travailler : on en a assez fait pour aujourd'hui.",
+              "Il est six heures et on est tous fatigués. On s'arrête là pour aujourd'hui."
+            ],
+            "hi": [
+              "आज के लिए बस इतना ही।",
+              "अब काम बंद करते हैं: आज के लिए काफ़ी हो गया।",
+              "छह बज गए हैं और हम सब थक गए हैं। आज के लिए बस इतना ही।"
+            ],
+            "vi": [
+              "Hôm nay làm đến đây thôi.",
+              "Mình nghỉ làm thôi: hôm nay vậy là đủ rồi.",
+              "Sáu giờ rồi, ai cũng mệt. Hôm nay làm đến đây thôi."
+            ]
+          }
+        ],
+        [
+          "I'm a bit under the weather.",
+          "နည်းနည်း နေမကောင်းဘူး။",
+          "I feel slightly ill: a cold, a headache, nothing serious. Not used for a serious illness.",
+          "I'm a bit under the weather today, so I'm going to bed early.",
+          "ဒီနေ့ နည်းနည်း နေမကောင်းလို့ စောစော အိပ်တော့မယ်။",
+          {
+            "es": [
+              "Me siento un poco mal.",
+              "Me siento un poco enfermo: un resfriado, dolor de cabeza, nada grave. No se usa para una enfermedad seria.",
+              "Hoy me siento un poco mal, así que me voy a acostar temprano."
+            ],
+            "fr": [
+              "Je ne suis pas dans mon assiette.",
+              "Je me sens un peu malade : un rhume, un mal de tête, rien de grave. Ne s'emploie pas pour une maladie sérieuse.",
+              "Je ne suis pas dans mon assiette aujourd'hui, alors je vais me coucher tôt."
+            ],
+            "hi": [
+              "मेरी तबीयत थोड़ी ठीक नहीं है।",
+              "तबीयत थोड़ी ख़राब है: ज़ुकाम, सिरदर्द, कुछ गंभीर नहीं। गंभीर बीमारी के लिए नहीं कहते।",
+              "आज मेरी तबीयत थोड़ी ठीक नहीं है, इसलिए आज जल्दी सोना है।"
+            ],
+            "vi": [
+              "Mình hơi mệt trong người.",
+              "Tôi thấy hơi ốm: cảm, nhức đầu, không có gì nặng. Không dùng cho bệnh nặng.",
+              "Hôm nay mình hơi mệt trong người nên sẽ đi ngủ sớm."
+            ]
+          }
+        ],
+        [
+          "Speak of the devil!",
+          "ပြောရင်းဆိုရင်း ရောက်လာပြီ။",
+          "Said when the person you were just talking about arrives. Friendly: nobody is being called a devil.",
+          "“Where's Aung? He's late again.” “Speak of the devil! Here he comes.”",
+          "“အောင် ဘယ်မှာလဲ။ နောက်ကျပြန်ပြီ။” “ပြောရင်းဆိုရင်း ရောက်လာပြီ။ ဟိုမှာ လာနေပြီ။”",
+          {
+            "es": [
+              "Hablando del rey de Roma…",
+              "Se dice cuando llega la persona de la que estaban hablando. Amistoso: a nadie le están diciendo diablo.",
+              "— ¿Dónde está Aung? Otra vez llega tarde. — Hablando del rey de Roma… Ahí viene."
+            ],
+            "fr": [
+              "Quand on parle du loup…",
+              "Se dit quand la personne dont on parlait arrive. Amical : personne n'est traité de diable.",
+              "— Il est où, Aung ? Encore en retard. — Quand on parle du loup… Le voilà."
+            ],
+            "hi": [
+              "शैतान का नाम लिया और शैतान हाज़िर!",
+              "तब कहते हैं जब वही इंसान आ जाए जिसकी अभी बात हो रही थी। दोस्ताना: किसी को शैतान नहीं कहा जा रहा।",
+              "“आंग कहाँ है? फिर देर कर दी।” “शैतान का नाम लिया और शैतान हाज़िर! वह आ रहा है।”"
+            ],
+            "vi": [
+              "Vừa nhắc Tào Tháo, Tào Tháo đến!",
+              "Nói khi người mình vừa nhắc đến xuất hiện. Thân mật: không ai bị gọi là quỷ cả.",
+              "“Aung đâu rồi? Lại trễ nữa.” “Vừa nhắc Tào Tháo, Tào Tháo đến! Cậu ấy tới kìa.”"
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}
