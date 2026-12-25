@@ -111,7 +111,9 @@ def restretch(L, stretch):
     print(f"\r{L['id']}: {len(have)} clips made again at {stretch} of the recorded pace ({before:.0f} s of sound before, {after:.0f} s now). No characters used.")
     if len(have) < len(tx):
         print(f"   {len(tx) - len(have)} line(s) have no raw take and were left alone.")
-    print("   Listen to a few clips, then slow_video.bat --draft. To upload: 2_audio.bat.")
+    print("   Listen to a few clips. Next:")
+    print(f"   slow_video.bat {L['id']} --draft      a quick look at the video")
+    print("   2_audio.bat                              to upload the clips")
 
 
 def record(L, speed, redo, test):
@@ -165,7 +167,18 @@ def record(L, speed, redo, test):
         return
     audio.whisper(L, todo)
     left = audio.missing(L)
-    print(f"{L['id']}: {len(todo)} take(s) made, {len(left)} line(s) still without one." + ("" if left else " Next: slow_video.bat for the video, 2_audio.bat to upload the clips."))
+    print(f"{L['id']}: {len(todo)} take(s) made, {len(left)} line(s) still without one.")
+    if left:
+        return
+    print()
+    if abs(stretch - 1.0) < 0.001:   # the takes are at the natural pace until they are slowed
+        print("Next, to slow them down (no characters are used; try 0.85 or 0.75 too, and listen):")
+        print(f"   slow_takes.bat {L['id']} --stretch 0.8")
+        print("Then:")
+    else:
+        print(f"These takes were slowed to {stretch} of their pace, like the others. Next:")
+    print(f"   slow_video.bat {L['id']} --draft      a quick look at the video")
+    print("   2_audio.bat                              to upload the clips")
 
 
 def pictures(folders, n):

@@ -1,0 +1,779 @@
+{
+  "code": "E39",
+  "video": "https://youtu.be/6WXc0PRivY0",
+  "scene": 39,
+  "title": "Getting Around",
+  "subtitle": "Bus, metro, tram, train and taxi: nine short scenes on holiday in Paris",
+  "seo_title": "Slow English Conversations: Bus, Metro, Train and Taxi",
+  "level": "a2",
+  "topic": "Getting around",
+  "type": "dialogue",
+  "fold": true,
+  "review": "Script, notes and questions written by Claude on 25 December 2026, at Marissa's request, as the English lesson of F39 (`fr/speaking/f039_getting_around`); Marissa has checked the lines, the notes and the questions (25 December 2026). Recorded, with its video. No Burmese yet. It reuses F39's nine pictures, which show Paris, so Emma and Lucas are on holiday there and speak English to everyone. British English on the line, the American word in the note. The nine other speakers are read by two voices, one for the men and one for the women.",
+  "intro": "Emma and Lucas are on holiday in Paris: nine short scenes on the bus, in the metro, on the tram, at the station and in a taxi. Each has one small problem and one useful word, explained in simple English.",
+  "aud_dir": "eng/speaking/e039_getting_around/",
+  "aud_ext": "mp3?v=2612250910",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "D": "Driver",
+    "M": "Man",
+    "A": "Agent",
+    "P": "Passenger",
+    "G": "Guard",
+    "I": "Inspector",
+    "W": "Woman",
+    "T": "Taxi driver",
+    "C": "Clerk"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI",
+    "D": "KImSbfszwPjEhg77C2Td",
+    "M": "KImSbfszwPjEhg77C2Td",
+    "A": "TOWjK573x9w4MlmKG5BW",
+    "P": "TOWjK573x9w4MlmKG5BW",
+    "G": "KImSbfszwPjEhg77C2Td",
+    "I": "KImSbfszwPjEhg77C2Td",
+    "W": "TOWjK573x9w4MlmKG5BW",
+    "T": "KImSbfszwPjEhg77C2Td",
+    "C": "TOWjK573x9w4MlmKG5BW"
+  },
+  "related": ["eng/speaking/e022_buy_ticket"],
+  "keywords": [
+    "transport",
+    "getting around",
+    "travel",
+    "travelling",
+    "holiday",
+    "Paris",
+    "bus",
+    "metro",
+    "underground",
+    "subway",
+    "tram",
+    "train",
+    "taxi",
+    "station",
+    "platform",
+    "ticket",
+    "ticket machine",
+    "validate",
+    "contactless",
+    "change",
+    "end of the line",
+    "terminus",
+    "cancelled",
+    "delayed",
+    "fine",
+    "roundabout",
+    "fixed price",
+    "flat rate",
+    "lost property",
+    "lost and found",
+    "directions",
+    "slow English"
+  ],
+  "sections": [
+    {
+      "title": "On the bus",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Good morning. One ticket, please."
+        },
+        {
+          "who": "D",
+          "text": "Good morning. Here you are.",
+          "note": "Here you are: what you say when you give something to someone."
+        },
+        {
+          "who": "L",
+          "text": "Can I pay by card?",
+          "note": "By card: with a bank card. In cash: with coins and notes."
+        },
+        {
+          "who": "D",
+          "text": "Yes. Tap your card here.",
+          "note": "To tap: to touch quickly and lightly."
+        },
+        {
+          "who": "L",
+          "text": "Thank you. Is that it?",
+          "note": "Is that it?: is that everything? am I finished?"
+        },
+        {
+          "who": "D",
+          "text": "Not quite. You have to validate the ticket.",
+          "note": "Not quite: almost, but not yet. You have to: you must."
+        },
+        {
+          "who": "L",
+          "text": "Validate? What does that mean?",
+          "note": "What does that mean?: the question to ask about any word you don't know."
+        },
+        {
+          "who": "D",
+          "text": "You hold the ticket against the little machine.",
+          "note": "To validate a ticket: to put it in or against a machine, to show when you started your journey."
+        },
+        {
+          "who": "L",
+          "text": "I see. Where is it?",
+          "note": "I see: I understand."
+        },
+        {
+          "who": "D",
+          "text": "Right behind you.",
+          "note": "Behind: at the back of. In front of: the opposite."
+        },
+        {
+          "who": "L",
+          "text": "Oh yes. And where can I put my bag?"
+        },
+        {
+          "who": "D",
+          "text": "Under the seat, or on your lap.",
+          "note": "Your lap: the top of your legs when you are sitting."
+        },
+        {
+          "who": "L",
+          "text": "It's very heavy.",
+          "note": "Heavy: it weighs a lot. The opposite: light."
+        },
+        {
+          "who": "D",
+          "text": "Under the seat, then. And don't forget it."
+        },
+        {
+          "who": "L",
+          "text": "Me? Never."
+        }
+      ]
+    },
+    {
+      "title": "At the ticket machine",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Excuse me. Could you help me?",
+          "note": "Could you…?: a polite way to ask."
+        },
+        {
+          "who": "M",
+          "text": "Of course. What's the problem?"
+        },
+        {
+          "who": "E",
+          "text": "I want to buy a ticket, but the machine won't take my card.",
+          "note": "Won't take: refuses."
+        },
+        {
+          "who": "M",
+          "text": "Did you put in your PIN?",
+          "note": "Your PIN: the four secret numbers of your bank card."
+        },
+        {
+          "who": "E",
+          "text": "Yes, twice.",
+          "note": "Twice: two times."
+        },
+        {
+          "who": "M",
+          "text": "Try contactless."
+        },
+        {
+          "who": "E",
+          "text": "Contactless? What's that?",
+          "note": "What's that?: another way to ask what a word means."
+        },
+        {
+          "who": "M",
+          "text": "You don't put the card in. You just touch the machine with it.",
+          "note": "Contactless: paying by touching the machine with your card or your phone."
+        },
+        {
+          "who": "E",
+          "text": "Like this?"
+        },
+        {
+          "who": "M",
+          "text": "That's it. It's working.",
+          "note": "That's it: yes, that is right."
+        },
+        {
+          "who": "E",
+          "text": "Thank you! You know this machine very well."
+        },
+        {
+          "who": "M",
+          "text": "I should. It refuses my card every morning.",
+          "note": "I should: of course I do, and here is why."
+        }
+      ]
+    },
+    {
+      "title": "In the metro",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Good morning. I'm going to the museum. Which line is it?",
+          "note": "Which line?: the metro has lines, each with a number."
+        },
+        {
+          "who": "A",
+          "text": "Good morning. Take line two."
+        },
+        {
+          "who": "L",
+          "text": "Is it direct?",
+          "note": "Direct: you stay on the same train all the way."
+        },
+        {
+          "who": "A",
+          "text": "No, you have to change."
+        },
+        {
+          "who": "L",
+          "text": "Change?",
+          "note": "Say the word again as a question: the simplest way to show you don't know it."
+        },
+        {
+          "who": "A",
+          "text": "Yes. You get off, and you take another line.",
+          "note": "To change: to leave one train and take another. To get off: to leave a bus or a train. To get on: the opposite."
+        },
+        {
+          "who": "L",
+          "text": "Where do I change?"
+        },
+        {
+          "who": "A",
+          "text": "At the third stop.",
+          "note": "First, second, third: one, two, three."
+        },
+        {
+          "who": "L",
+          "text": "And then?"
+        },
+        {
+          "who": "A",
+          "text": "Take line five. Get off at the second stop."
+        },
+        {
+          "who": "L",
+          "text": "How long does it take?",
+          "note": "How long does it take?: how much time?"
+        },
+        {
+          "who": "A",
+          "text": "About twenty minutes.",
+          "note": "About: more or less."
+        },
+        {
+          "who": "L",
+          "text": "Line two, third stop, line five, second stop."
+        },
+        {
+          "who": "A",
+          "text": "Perfect. You have a good memory.",
+          "note": "A good memory: you remember things well."
+        },
+        {
+          "who": "L",
+          "text": "Thank you. Which line was it again?",
+          "note": "Again, at the end of a question: tell me once more, I have forgotten."
+        }
+      ]
+    },
+    {
+      "title": "On the tram",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Excuse me. Is the next stop the park?",
+          "note": "A stop: where the bus or the tram stops. The next stop: the one after this."
+        },
+        {
+          "who": "P",
+          "text": "The park? No, that was three stops ago.",
+          "note": "Three stops ago: three stops before this one."
+        },
+        {
+          "who": "E",
+          "text": "Oh no. I've missed my stop.",
+          "note": "To miss a stop, a bus, a train: to be too late for it."
+        },
+        {
+          "who": "P",
+          "text": "Don't worry. Get off at the next one.",
+          "note": "Don't worry: it's not a problem."
+        },
+        {
+          "who": "E",
+          "text": "And then?"
+        },
+        {
+          "who": "P",
+          "text": "Cross the road and take the tram back the other way.",
+          "note": "The other way: in the opposite direction."
+        },
+        {
+          "who": "E",
+          "text": "And if I stay on this tram?"
+        },
+        {
+          "who": "P",
+          "text": "You go to the end of the line."
+        },
+        {
+          "who": "E",
+          "text": "The end of the line?"
+        },
+        {
+          "who": "P",
+          "text": "The last stop. Everybody gets off.",
+          "note": "The end of the line: the last stop. Also called the terminus."
+        },
+        {
+          "who": "E",
+          "text": "Is it far?",
+          "note": "Far: a long way. The opposite: near."
+        },
+        {
+          "who": "P",
+          "text": "Forty minutes."
+        },
+        {
+          "who": "E",
+          "text": "I'll get off at the next stop.",
+          "note": "I'll: I will. She decides now."
+        },
+        {
+          "who": "P",
+          "text": "Good idea. At the end of the line, there's only a car park.",
+          "note": "A car park: a place to leave cars. In America: a parking lot."
+        }
+      ]
+    },
+    {
+      "title": "On the platform",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Excuse me. The nine o'clock train to Lyon. Which platform is it?",
+          "note": "A platform: where you stand to get on a train. In America you ask: which track?"
+        },
+        {
+          "who": "G",
+          "text": "Look at the board, sir. It's cancelled.",
+          "note": "The board: the big screen with the times of the trains."
+        },
+        {
+          "who": "L",
+          "text": "Cancelled? What does that mean?"
+        },
+        {
+          "who": "G",
+          "text": "It isn't running. There's no train.",
+          "note": "Cancelled: it will not happen. A train runs: it goes. In America: canceled, with one l."
+        },
+        {
+          "who": "L",
+          "text": "But I have a ticket for that train!"
+        },
+        {
+          "who": "G",
+          "text": "Don't worry. Take the next one."
+        },
+        {
+          "who": "L",
+          "text": "With the same ticket?",
+          "note": "The same: not a different one."
+        },
+        {
+          "who": "G",
+          "text": "Yes, that's fine.",
+          "note": "That's fine: that's all right, no problem."
+        },
+        {
+          "who": "L",
+          "text": "What time does it leave?",
+          "note": "To leave: to go. The train leaves at nine."
+        },
+        {
+          "who": "G",
+          "text": "At half past nine.",
+          "note": "Half past nine: 9.30."
+        },
+        {
+          "who": "L",
+          "text": "Which platform?"
+        },
+        {
+          "who": "G",
+          "text": "Platform three. But it's delayed by twenty minutes.",
+          "note": "Delayed: late. Delayed by twenty minutes: twenty minutes late."
+        },
+        {
+          "who": "L",
+          "text": "So it leaves at ten to ten.",
+          "note": "Ten to ten: 9.50."
+        },
+        {
+          "who": "G",
+          "text": "With a bit of luck.",
+          "note": "With a bit of luck: if things go well. He is not sure."
+        }
+      ]
+    },
+    {
+      "title": "The ticket inspector",
+      "lines": [
+        {
+          "who": "I",
+          "text": "Good afternoon, madam. Your ticket, please.",
+          "note": "A ticket inspector: the person who checks the tickets."
+        },
+        {
+          "who": "E",
+          "text": "Good afternoon. Here you are."
+        },
+        {
+          "who": "I",
+          "text": "This ticket isn't validated."
+        },
+        {
+          "who": "E",
+          "text": "Really? But I bought it this morning.",
+          "note": "Bought: the past of buy."
+        },
+        {
+          "who": "I",
+          "text": "Yes, but you have to validate it on the tram."
+        },
+        {
+          "who": "E",
+          "text": "I'm so sorry. I forgot.",
+          "note": "Forgot: the past of forget."
+        },
+        {
+          "who": "I",
+          "text": "Normally, that's a fine.",
+          "note": "Normally: usually, as a rule."
+        },
+        {
+          "who": "E",
+          "text": "A fine? What's that?"
+        },
+        {
+          "who": "I",
+          "text": "Money you pay when you break a rule.",
+          "note": "A fine: money you must pay because you broke a rule. Not the same word as fine in That's fine."
+        },
+        {
+          "who": "E",
+          "text": "How much is it?"
+        },
+        {
+          "who": "I",
+          "text": "A lot more than a ticket.",
+          "note": "A lot more than: much more than."
+        },
+        {
+          "who": "E",
+          "text": "Can I validate it now?"
+        },
+        {
+          "who": "I",
+          "text": "Go on, then. But this is the last time.",
+          "note": "Go on, then: all right, do it."
+        },
+        {
+          "who": "E",
+          "text": "Thank you. I promise.",
+          "note": "I promise: I say that I will really do it."
+        },
+        {
+          "who": "I",
+          "text": "Your husband said the same thing yesterday.",
+          "note": "Your husband: the man you are married to."
+        }
+      ]
+    },
+    {
+      "title": "In the street",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Excuse me. Is the station far from here?",
+          "note": "The station: the railway station. In America: the train station."
+        },
+        {
+          "who": "W",
+          "text": "On foot? About ten minutes.",
+          "note": "On foot: walking."
+        },
+        {
+          "who": "L",
+          "text": "Which way is it?",
+          "note": "Which way?: in which direction?"
+        },
+        {
+          "who": "W",
+          "text": "Go straight on to the roundabout.",
+          "note": "Straight on: don't turn. In America: straight ahead."
+        },
+        {
+          "who": "L",
+          "text": "The roundabout?"
+        },
+        {
+          "who": "W",
+          "text": "The round one, with the fountain in the middle. The cars go round it.",
+          "note": "A roundabout: a round place where roads meet, and the cars go round. In America: a traffic circle."
+        },
+        {
+          "who": "L",
+          "text": "Ah, I see it. And at the roundabout?"
+        },
+        {
+          "who": "W",
+          "text": "Take the second street on the right.",
+          "note": "On the right, on the left."
+        },
+        {
+          "who": "L",
+          "text": "The second on the right."
+        },
+        {
+          "who": "W",
+          "text": "Yes. The station is opposite the chemist's.",
+          "note": "Opposite: on the other side of the street, facing it. In America: across from. The chemist's: the pharmacy; in America, the drugstore. In France it has a green cross."
+        },
+        {
+          "who": "L",
+          "text": "Thank you very much."
+        },
+        {
+          "who": "W",
+          "text": "You're welcome. Have you got a train to catch?",
+          "note": "Have you got…?: do you have…? To catch a train: to get on it in time."
+        },
+        {
+          "who": "L",
+          "text": "Yes, in five minutes."
+        },
+        {
+          "who": "W",
+          "text": "Then you'd better run.",
+          "note": "You'd better: you should, or there will be a problem."
+        }
+      ]
+    },
+    {
+      "title": "In a taxi",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Hello. To the airport, please."
+        },
+        {
+          "who": "T",
+          "text": "Certainly. Which terminal?",
+          "note": "Certainly: yes, of course. A terminal: one of the buildings of an airport."
+        },
+        {
+          "who": "E",
+          "text": "Terminal two. How much is it?"
+        },
+        {
+          "who": "T",
+          "text": "To the airport, it's a fixed price."
+        },
+        {
+          "who": "E",
+          "text": "A fixed price? What does that mean?"
+        },
+        {
+          "who": "T",
+          "text": "The price is always the same. Short trip, long trip, same price.",
+          "note": "A fixed price: it does not change. Also called a flat rate."
+        },
+        {
+          "who": "E",
+          "text": "Even in a traffic jam?",
+          "note": "A traffic jam: so many cars that nobody moves. Even: this too."
+        },
+        {
+          "who": "T",
+          "text": "Even in a traffic jam."
+        },
+        {
+          "who": "E",
+          "text": "Good. How long does it take?"
+        },
+        {
+          "who": "T",
+          "text": "About forty minutes. Are you in a hurry?",
+          "note": "In a hurry: you need to be quick."
+        },
+        {
+          "who": "E",
+          "text": "A little."
+        },
+        {
+          "who": "T",
+          "text": "Are you flying home today?",
+          "note": "To fly: to travel by plane."
+        },
+        {
+          "who": "E",
+          "text": "No. I'm picking up my mother.",
+          "note": "To pick someone up: to go and meet them and bring them back."
+        },
+        {
+          "who": "T",
+          "text": "Ah. Then I'll drive slowly.",
+          "note": "Slowly: not fast."
+        }
+      ]
+    },
+    {
+      "title": "Lost property",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Hello. I left my bag on the bus.",
+          "note": "Left: the past of leave. I left my bag on the bus: I forgot it there."
+        },
+        {
+          "who": "C",
+          "text": "Then you're in the right place. This is the lost property office.",
+          "note": "The right place: the place you need."
+        },
+        {
+          "who": "L",
+          "text": "Lost property?"
+        },
+        {
+          "who": "C",
+          "text": "Yes. People leave things on the bus. We keep them here.",
+          "note": "Lost property: things people have lost, and the office that keeps them. In America: the lost and found."
+        },
+        {
+          "who": "L",
+          "text": "Wonderful. It's a big black bag."
+        },
+        {
+          "who": "C",
+          "text": "Which bus was it?"
+        },
+        {
+          "who": "L",
+          "text": "The number twelve. Yesterday morning.",
+          "note": "The number twelve: bus number 12."
+        },
+        {
+          "who": "C",
+          "text": "What's in it?"
+        },
+        {
+          "who": "L",
+          "text": "Some clothes, a book and a sandwich."
+        },
+        {
+          "who": "C",
+          "text": "One moment. Is this it?",
+          "note": "Is this it?: is this the one?"
+        },
+        {
+          "who": "L",
+          "text": "Yes! That's my bag! Thank you!"
+        },
+        {
+          "who": "C",
+          "text": "Can I see some ID, please?",
+          "note": "ID: a card or a paper that shows who you are (a passport, an identity card)."
+        },
+        {
+          "who": "L",
+          "text": "Here you are. Is everything there?"
+        },
+        {
+          "who": "C",
+          "text": "Everything except the sandwich. The driver says thank you.",
+          "note": "Except: but not."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Three ways to ask what a word means: What does that mean? / What's that? / or say the word again as a question: Change?",
+    "The nine words: to validate a ticket, contactless, to change (trains or lines), the end of the line, cancelled, a fine, a roundabout, a fixed price, lost property.",
+    "Getting on and off: get on the bus, get off at the next stop, change at the third stop, miss your stop, catch a train.",
+    "Asking the way: Is it far? Which way is it? Go straight on. Take the second street on the right. It's opposite the chemist's.",
+    "Time: What time does it leave? At half past nine (9.30). At ten to ten (9.50). It's delayed by twenty minutes. How long does it take? About forty minutes.",
+    "Fine has two meanings here. That's fine: that's all right. A fine: money you pay because you broke a rule.",
+    "British and American words: a car park / a parking lot; the chemist's / the drugstore; lost property / the lost and found; a roundabout / a traffic circle; which platform? / which track?; straight on / straight ahead; on holiday / on vacation.",
+    "Rules change from country to country: where you buy a ticket, whether you must validate it, how much a fine is. When you travel, ask. And a real inspector does not have to be as kind as this one."
+  ],
+  "questions": [
+    {
+      "q": "On the bus, what does \"validate the ticket\" mean?",
+      "options": [
+        "Buy the ticket from the driver",
+        "Hold the ticket against the little machine",
+        "Show the ticket to an inspector"
+      ],
+      "answer": 1,
+      "why": "You hold the ticket against the little machine."
+    },
+    {
+      "q": "\"Try contactless.\" What does Emma do?",
+      "options": [
+        "She puts in her PIN again.",
+        "She touches the machine with her card.",
+        "She pays in cash."
+      ],
+      "answer": 1,
+      "why": "Contactless: you don't put the card in. You just touch the machine with it."
+    },
+    {
+      "q": "The agent says: \"You have to change.\" What must Lucas do?",
+      "options": [
+        "Get off and take another line",
+        "Buy another ticket",
+        "Wait twenty minutes"
+      ],
+      "answer": 0,
+      "why": "To change: to get off one train and take another line."
+    },
+    {
+      "q": "The train is cancelled. What does that mean?",
+      "options": [
+        "It is late.",
+        "It isn't running.",
+        "It leaves from another platform."
+      ],
+      "answer": 1,
+      "why": "Cancelled: there is no train. Delayed: it is late."
+    },
+    {
+      "q": "Where is the station?",
+      "options": [
+        "Opposite the chemist's",
+        "On the roundabout",
+        "At the end of the line"
+      ],
+      "answer": 0,
+      "why": "Straight on, the roundabout, the second street on the right: the station is opposite the chemist's."
+    },
+    {
+      "q": "What is missing from Lucas's bag?",
+      "options": ["The book", "The clothes", "The sandwich"],
+      "answer": 2,
+      "why": "Everything except the sandwich. Except: but not."
+    }
+  ]
+}
