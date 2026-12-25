@@ -311,6 +311,20 @@ LINES = '''<section x-data="lines" class="mt-6">
 <p x-show="pending" x-cloak class="mt-4 text-sm text-muted">The audio for this lesson is not recorded yet.</p>
 </section>'''
 
+# "fold": true in a dialogue with titled sections: each scene folds under its heading (number, title, how many lines).
+# Folding only hides: every line stays in the page. The state is in `lines` in assets/js/site.js. (what LINES has, what a folded page has)
+FOLD = (
+    ('<template x-for="(sec, si) in sections" :key="si"><div class="mt-6">',
+     '<div class="mt-6"><button type="button" class="btn" @click="foldAll()" x-text="allOpen ? \'Close all\' : \'Open all\'"></button></div>\n'
+     '<template x-for="(sec, si) in sections" :key="si"><div class="mt-6" style="scroll-margin-top:7rem" :data-scene="si + 1">'),
+    ('<h2 x-show="sec.title" class="text-2xl font-semibold" x-text="sec.title"></h2>',
+     '<h2 x-show="sec.title" class="text-2xl font-semibold"><button type="button" class="flex w-full items-center gap-3 rounded-2xl border border-line bg-card px-4 py-3 text-left shadow-sm transition hover:text-accent" @click="opened[si] = !opened[si]" :aria-expanded="isOpen(si) ? \'true\' : \'false\'">'
+     '<span class="shrink-0 text-base text-accent" aria-hidden="true" x-text="isOpen(si) ? \'\u25be\' : \'\u25b8\'"></span>'
+     '<span class="min-w-0 flex-1"><span x-text="(si + 1) + \'. \' + sec.title"></span> <span class="whitespace-nowrap font-body text-base font-normal text-muted" x-text="\'\u00b7 \' + sec.lines.length + (sec.lines.length === 1 ? \' line\' : \' lines\')"></span></span></button></h2>'),
+    ('<p x-show="sec.desc" ', '<p x-show="sec.desc && isOpen(si)" '),
+    ('<ol class="mt-3 space-y-3">', '<ol x-show="isOpen(si)" class="mt-3 space-y-3">'),
+)
+
 TEXT = '''<section x-data="text" class="mt-6">
 <div class="sticky top-14 z-20 flex flex-wrap items-center gap-2 rounded-2xl border border-line bg-card/95 p-2 shadow-sm backdrop-blur sm:top-28">
 <button x-show="!hasFile" class="btn btn-primary" :disabled="pending" :class="pending && 'opacity-40'" @click="playAll()">__PLAY__<span x-text="busy ? 'Stop' : 'Play all'"></span></button>
@@ -1132,6 +1146,10 @@ def lesson_page(L, prev, nxt, has_offline, parent=None, supplements=()):
     shell = {"words": WORDS, "hotspots": HOTSPOTS, "timeline": TIMELINE, "family": FAMILY}.get(L.get("type"), shell)
     if L.get("type") == "grammar":
         shell = grammar_shell(L, course["lang"])
+    if L.get("fold") and L.get("type") == "dialogue" and any(s.get("title") for s in L.get("sections", ())):
+        for plain, folded in FOLD:
+            assert plain in shell, "FOLD no longer matches LINES"
+            shell = shell.replace(plain, folded)
     if shell is None:
         shell = soon("This lesson is being written.")
     for key, word in UI.get(course["lang"], UI["en"]).items():

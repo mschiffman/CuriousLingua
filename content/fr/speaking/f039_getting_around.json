@@ -1,0 +1,1173 @@
+{
+  "code": "F39",
+  "video": "https://youtu.be/U2mtuyseAMs",
+  "scene": 39,
+  "title": "Se déplacer",
+  "subtitle": "Bus, metro, tram, train and taxi: nine short scenes for getting around",
+  "seo_title": "Slow French Conversations: Bus, Metro, Train and Taxi",
+  "level": "a2",
+  "topic": "Getting around",
+  "type": "dialogue",
+  "fold": true,
+  "register": "polite (vous) with strangers and staff; ne is kept",
+  "review": "Script, notes, translations and questions written by Claude on 25 December 2026, at Marissa's request: the first lesson of a new kind, made for a long, slow, landscape video of about fifteen minutes (several related scenes in one video, A1-A2, French on screen with English as a subtitle track), after she looked at slow everyday-French channels on YouTube. She read and approved the script (f039_getting_around.md) before this file was written. Not recorded yet. Check the French lines, the English lines, the notes and the questions; the French has not been checked by a native speaker. Nine scenes, 129 lines, short turns; in each scene one word is asked about and explained in French inside the dialogue (valider, une borne, une correspondance, le terminus, supprimé, une amende, un rond-point, un forfait, les objets trouvés). Emma and Lucas never speak to each other here: every line is to a stranger, so it is vous and the ne stays, unlike their scenes at home. Nine other speakers are read by four voices already used in the French lessons: the men by Fr-Pierre (C, G, T) and by the agent's voice of f004 (M, K), the women by the pharmacist's voice of f018 (P, O) and the baker's voice of f001 (A, S); the baker's voice is only ever opposite Lucas, because it has been noted as close to Emma's. Change a letter in \"voice\" for another of your French voices if two people sound alike. No fares and no town's own rules are in the lines; Mairie, République, Jean Jaurès and Hôpital are station names found in many French towns and stand for no real network; whether a driver sells tickets, whether a cancelled train's ticket is good for the next one and whether an inspector lets you off all vary, and the last note says so. Number 39 was the next free number in every course; the scene name is getting_around, for E39 and J39 if they are written. The takes are slow and clear, one per line: record with slow_takes.bat (not record_scenes.bat, which records at the natural pace), then make the video with slow_video.bat, which adds the pause after each line; both written on 25 December 2026 and tried with stand-in sound; the captions, the scene titles, the corner label and the end card were checked against the real make_video.py. Nothing has been recorded with it yet, so the first real run is a --test take and a --draft.",
+  "intro": "Nine short scenes on the bus, in the metro, on the tram, at the station and in a taxi. Each has one small problem and one useful word, explained in simple French.",
+  "aud_dir": "fr/speaking/f039_getting_around/",
+  "aud_ext": "mp3?v=2612250800",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "C": "Conducteur",
+    "M": "Monsieur",
+    "A": "Agente",
+    "P": "Passagère",
+    "G": "Agent",
+    "K": "Contrôleur",
+    "S": "Passante",
+    "T": "Chauffeur",
+    "O": "Employée"
+  },
+  "voice": {
+    "E": "q3NYiGPH7m2zMHydaJVv",
+    "L": "fUzMXGEwYWmfjFB2ZfeA",
+    "C": "raorKQeRhtnNgyXX4Iqm",
+    "M": "KKoLMp5NIRsM4N2KnhO9",
+    "A": "KzPZhE4ZluG6tjLsI1qh",
+    "P": "kpdfx4lSypfQFBq4eDa2",
+    "G": "raorKQeRhtnNgyXX4Iqm",
+    "K": "KKoLMp5NIRsM4N2KnhO9",
+    "S": "KzPZhE4ZluG6tjLsI1qh",
+    "T": "raorKQeRhtnNgyXX4Iqm",
+    "O": "kpdfx4lSypfQFBq4eDa2"
+  },
+  "support": ["en"],
+  "related": ["fr/speaking/f022_buy_ticket"],
+  "keywords": [
+    "transport",
+    "transports",
+    "getting around",
+    "se déplacer",
+    "bus",
+    "métro",
+    "metro",
+    "tram",
+    "tramway",
+    "train",
+    "taxi",
+    "gare",
+    "quai",
+    "ticket",
+    "billet",
+    "valider",
+    "borne",
+    "correspondance",
+    "terminus",
+    "supprimé",
+    "amende",
+    "rond-point",
+    "forfait",
+    "objets trouvés",
+    "lost property",
+    "directions",
+    "slow French",
+    "français lent"
+  ],
+  "sections": [
+    {
+      "title": "Dans le bus",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Bonjour. Un ticket, s'il vous plaît.",
+          "tr": {
+            "en": "Hello. One ticket, please."
+          }
+        },
+        {
+          "who": "C",
+          "text": "Bonjour. Voilà.",
+          "tr": {
+            "en": "Hello. Here you are."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Je peux payer par carte ?",
+          "tr": {
+            "en": "Can I pay by card?"
+          },
+          "note": "Payer par carte: to pay by card. En espèces: in cash."
+        },
+        {
+          "who": "C",
+          "text": "Oui. Posez la carte ici.",
+          "tr": {
+            "en": "Yes. Put your card here."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Merci. C'est bon ?",
+          "tr": {
+            "en": "Thank you. Has it gone through?"
+          },
+          "note": "C'est bon ?: is that all right? has it worked?"
+        },
+        {
+          "who": "C",
+          "text": "C'est bon. Il faut valider le ticket.",
+          "tr": {
+            "en": "It has. You have to validate the ticket."
+          },
+          "note": "Il faut + verb: you have to. Valider: to validate, to stamp."
+        },
+        {
+          "who": "L",
+          "text": "Valider ? C'est-à-dire ?",
+          "tr": {
+            "en": "Validate? Meaning?"
+          },
+          "note": "C'est-à-dire ?: meaning? A polite way to ask for an explanation."
+        },
+        {
+          "who": "C",
+          "text": "Vous passez le ticket devant la petite machine.",
+          "tr": {
+            "en": "You hold the ticket in front of the little machine."
+          },
+          "note": "Devant: in front of."
+        },
+        {
+          "who": "L",
+          "text": "D'accord. Elle est où ?",
+          "tr": {
+            "en": "All right. Where is it?"
+          }
+        },
+        {
+          "who": "C",
+          "text": "Juste derrière vous.",
+          "tr": {
+            "en": "Right behind you."
+          },
+          "note": "Derrière: behind. Juste derrière vous: right behind you."
+        },
+        {
+          "who": "L",
+          "text": "Ah oui. Et mon sac, je le mets où ?",
+          "tr": {
+            "en": "Oh yes. And my bag, where do I put it?"
+          }
+        },
+        {
+          "who": "C",
+          "text": "Sous le siège, ou sur vos genoux.",
+          "tr": {
+            "en": "Under the seat, or on your lap."
+          },
+          "note": "Sous: under. Sur vos genoux: on your knees, on your lap."
+        },
+        {
+          "who": "L",
+          "text": "Il est très lourd.",
+          "tr": {
+            "en": "It's very heavy."
+          },
+          "note": "Lourd: heavy. Léger: light."
+        },
+        {
+          "who": "C",
+          "text": "Alors sous le siège. Et ne l'oubliez pas.",
+          "tr": {
+            "en": "Under the seat, then. And don't forget it."
+          },
+          "note": "Ne l'oubliez pas: don't forget it. With a stranger, the ne stays."
+        },
+        {
+          "who": "L",
+          "text": "Moi ? Jamais.",
+          "tr": {
+            "en": "Me? Never."
+          }
+        }
+      ]
+    },
+    {
+      "title": "À la borne",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Excusez-moi, monsieur. Vous pouvez m'aider ?",
+          "tr": {
+            "en": "Excuse me. Can you help me?"
+          },
+          "note": "Vous pouvez m'aider ?: can you help me?"
+        },
+        {
+          "who": "M",
+          "text": "Oui, bien sûr.",
+          "tr": {
+            "en": "Yes, of course."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Je veux acheter un billet, mais ça ne marche pas.",
+          "tr": {
+            "en": "I want to buy a ticket, but it isn't working."
+          },
+          "note": "Ça ne marche pas: it doesn't work. Un billet for a train or a plane; un ticket for the bus, the metro, the tram."
+        },
+        {
+          "who": "M",
+          "text": "Sur la borne ?",
+          "tr": {
+            "en": "At the ticket machine?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "La borne ? Qu'est-ce que c'est ?",
+          "tr": {
+            "en": "\"La borne\"? What's that?"
+          },
+          "note": "Qu'est-ce que c'est ?: what is it? The question to ask for any word you don't know."
+        },
+        {
+          "who": "M",
+          "text": "C'est cette machine. Elle vend les billets.",
+          "tr": {
+            "en": "It's this machine. It sells tickets."
+          },
+          "note": "Une borne: a self-service machine."
+        },
+        {
+          "who": "E",
+          "text": "Ah, d'accord. Elle refuse ma carte.",
+          "tr": {
+            "en": "Oh, I see. It won't take my card."
+          },
+          "note": "Refuser: to refuse."
+        },
+        {
+          "who": "M",
+          "text": "Vous avez tapé le code ?",
+          "tr": {
+            "en": "Did you key in your PIN?"
+          },
+          "note": "Taper le code: to key in the PIN."
+        },
+        {
+          "who": "E",
+          "text": "Oui, deux fois.",
+          "tr": {
+            "en": "Yes, twice."
+          },
+          "note": "Deux fois: twice."
+        },
+        {
+          "who": "M",
+          "text": "Essayez sans contact.",
+          "tr": {
+            "en": "Try contactless."
+          },
+          "note": "Sans contact: contactless. Essayez: try."
+        },
+        {
+          "who": "E",
+          "text": "Comme ça ?",
+          "tr": {
+            "en": "Like this?"
+          }
+        },
+        {
+          "who": "M",
+          "text": "Oui, voilà. Ça marche.",
+          "tr": {
+            "en": "Yes, there you go. It's working."
+          },
+          "note": "Ça marche: it works."
+        },
+        {
+          "who": "E",
+          "text": "Merci ! Vous connaissez bien cette machine.",
+          "tr": {
+            "en": "Thank you! You know this machine well."
+          }
+        },
+        {
+          "who": "M",
+          "text": "Oui. Elle refuse ma carte tous les matins.",
+          "tr": {
+            "en": "Yes. It refuses my card every morning."
+          },
+          "note": "Tous les matins: every morning."
+        }
+      ]
+    },
+    {
+      "title": "Dans le métro",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Bonjour, madame. Je vais à l'hôpital. C'est quelle ligne ?",
+          "tr": {
+            "en": "Hello. I'm going to the hospital. Which line is it?"
+          },
+          "note": "C'est quelle ligne ?: which line is it?"
+        },
+        {
+          "who": "A",
+          "text": "Bonjour. Prenez la ligne deux, direction Mairie.",
+          "tr": {
+            "en": "Hello. Take line two, towards Mairie."
+          },
+          "note": "Direction + the last station of the line. La mairie: the town hall."
+        },
+        {
+          "who": "L",
+          "text": "C'est direct ?",
+          "tr": {
+            "en": "Is it direct?"
+          }
+        },
+        {
+          "who": "A",
+          "text": "Non, il y a une correspondance.",
+          "tr": {
+            "en": "No, there's a change."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Une correspondance ?",
+          "tr": {
+            "en": "\"Une correspondance\"?"
+          },
+          "note": "Repeat the word as a question: the simplest way to say you don't know it."
+        },
+        {
+          "who": "A",
+          "text": "Oui. Vous changez de ligne.",
+          "tr": {
+            "en": "Yes. You change lines."
+          },
+          "note": "Une correspondance: a change, a connection. Changer de ligne: to change lines."
+        },
+        {
+          "who": "L",
+          "text": "Je change où ?",
+          "tr": {
+            "en": "Where do I change?"
+          }
+        },
+        {
+          "who": "A",
+          "text": "À la station République.",
+          "tr": {
+            "en": "At République station."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Et après ?",
+          "tr": {
+            "en": "And then?"
+          },
+          "note": "Et après ?: and then?"
+        },
+        {
+          "who": "A",
+          "text": "Vous prenez la ligne cinq. Vous descendez à Hôpital.",
+          "tr": {
+            "en": "You take line five. You get off at Hôpital."
+          },
+          "note": "Descendre: to get off. Monter: to get on."
+        },
+        {
+          "who": "L",
+          "text": "C'est long ?",
+          "tr": {
+            "en": "Does it take long?"
+          }
+        },
+        {
+          "who": "A",
+          "text": "Vingt minutes.",
+          "tr": {
+            "en": "Twenty minutes."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Ligne deux, République, ligne cinq, Hôpital.",
+          "tr": {
+            "en": "Line two, République, line five, Hôpital."
+          }
+        },
+        {
+          "who": "A",
+          "text": "Parfait. Vous avez une bonne mémoire.",
+          "tr": {
+            "en": "Perfect. You have a good memory."
+          },
+          "note": "Une bonne mémoire: a good memory."
+        },
+        {
+          "who": "L",
+          "text": "Merci. C'était quelle ligne, déjà ?",
+          "tr": {
+            "en": "Thank you. Which line was it again?"
+          },
+          "note": "Déjà at the end of a question: again? I knew it a second ago."
+        }
+      ]
+    },
+    {
+      "title": "Dans le tram",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Excusez-moi, madame. Le prochain arrêt, c'est Jean Jaurès ?",
+          "tr": {
+            "en": "Excuse me. Is the next stop Jean Jaurès?"
+          },
+          "note": "Un arrêt: a stop. Le prochain arrêt: the next stop."
+        },
+        {
+          "who": "P",
+          "text": "Jean Jaurès ? Non, c'était il y a trois arrêts.",
+          "tr": {
+            "en": "Jean Jaurès? No, that was three stops ago."
+          },
+          "note": "Il y a trois arrêts: three stops ago."
+        },
+        {
+          "who": "E",
+          "text": "Oh non. J'ai raté mon arrêt.",
+          "tr": {
+            "en": "Oh no. I've missed my stop."
+          },
+          "note": "Rater: to miss (a stop, a train, a bus)."
+        },
+        {
+          "who": "P",
+          "text": "Ce n'est pas grave. Descendez au prochain.",
+          "tr": {
+            "en": "It doesn't matter. Get off at the next one."
+          },
+          "note": "Ce n'est pas grave: it doesn't matter, it's not serious."
+        },
+        {
+          "who": "E",
+          "text": "Et après ?",
+          "tr": {
+            "en": "And then?"
+          }
+        },
+        {
+          "who": "P",
+          "text": "Vous traversez. Vous prenez le tram dans l'autre sens.",
+          "tr": {
+            "en": "You cross over. You take the tram going the other way."
+          },
+          "note": "Traverser: to cross. Dans l'autre sens: in the other direction."
+        },
+        {
+          "who": "E",
+          "text": "Et si je reste dans ce tram ?",
+          "tr": {
+            "en": "And if I stay on this tram?"
+          }
+        },
+        {
+          "who": "P",
+          "text": "Vous allez jusqu'au terminus.",
+          "tr": {
+            "en": "You go all the way to the terminus."
+          },
+          "note": "Jusqu'à: as far as, all the way to."
+        },
+        {
+          "who": "E",
+          "text": "Le terminus ?",
+          "tr": {
+            "en": "\"Le terminus\"?"
+          }
+        },
+        {
+          "who": "P",
+          "text": "C'est le dernier arrêt. La fin de la ligne.",
+          "tr": {
+            "en": "It's the last stop. The end of the line."
+          },
+          "note": "Le dernier: the last. La fin: the end."
+        },
+        {
+          "who": "E",
+          "text": "C'est loin ?",
+          "tr": {
+            "en": "Is it far?"
+          },
+          "note": "C'est loin ?: is it far? C'est près: it's near."
+        },
+        {
+          "who": "P",
+          "text": "Quarante minutes.",
+          "tr": {
+            "en": "Forty minutes."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Alors je descends au prochain.",
+          "tr": {
+            "en": "Then I'll get off at the next one."
+          }
+        },
+        {
+          "who": "P",
+          "text": "C'est mieux. Au terminus, il y a seulement des vaches.",
+          "tr": {
+            "en": "That's better. At the terminus, there are only cows."
+          },
+          "note": "Seulement: only. Une vache: a cow."
+        }
+      ]
+    },
+    {
+      "title": "Sur le quai",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Excusez-moi. Le train de neuf heures pour Lille, c'est quel quai ?",
+          "tr": {
+            "en": "Excuse me. The nine o'clock train to Lille: which platform is it?"
+          },
+          "note": "Un quai: a platform. Pour Lille: to Lille."
+        },
+        {
+          "who": "G",
+          "text": "Regardez l'écran, monsieur. Il est supprimé.",
+          "tr": {
+            "en": "Look at the screen, sir. It's cancelled."
+          },
+          "note": "L'écran: the screen, the departures board."
+        },
+        {
+          "who": "L",
+          "text": "Supprimé ? Ça veut dire quoi ?",
+          "tr": {
+            "en": "\"Supprimé\"? What does that mean?"
+          },
+          "note": "Ça veut dire quoi ?: what does that mean?"
+        },
+        {
+          "who": "G",
+          "text": "Annulé. Il ne part pas.",
+          "tr": {
+            "en": "Cancelled. It isn't running."
+          },
+          "note": "Supprimé on the board means annulé: cancelled."
+        },
+        {
+          "who": "L",
+          "text": "Mais j'ai un billet pour ce train !",
+          "tr": {
+            "en": "But I have a ticket for that train!"
+          }
+        },
+        {
+          "who": "G",
+          "text": "Ne vous inquiétez pas. Prenez le train suivant.",
+          "tr": {
+            "en": "Don't worry. Take the next train."
+          },
+          "note": "Ne vous inquiétez pas: don't worry. Le train suivant: the next train."
+        },
+        {
+          "who": "L",
+          "text": "Avec le même billet ?",
+          "tr": {
+            "en": "With the same ticket?"
+          },
+          "note": "Le même: the same."
+        },
+        {
+          "who": "G",
+          "text": "Oui, pas de problème.",
+          "tr": {
+            "en": "Yes, no problem."
+          }
+        },
+        {
+          "who": "L",
+          "text": "Il part à quelle heure ?",
+          "tr": {
+            "en": "What time does it leave?"
+          },
+          "note": "Il part à quelle heure ?"
+        },
+        {
+          "who": "G",
+          "text": "À neuf heures trente.",
+          "tr": {
+            "en": "At half past nine."
+          }
+        },
+        {
+          "who": "L",
+          "text": "De quel quai ?",
+          "tr": {
+            "en": "From which platform?"
+          }
+        },
+        {
+          "who": "G",
+          "text": "Quai trois. Mais il a vingt minutes de retard.",
+          "tr": {
+            "en": "Platform three. But it's twenty minutes late."
+          },
+          "note": "Vingt minutes de retard: twenty minutes late. En retard: late."
+        },
+        {
+          "who": "L",
+          "text": "Donc il part à neuf heures cinquante.",
+          "tr": {
+            "en": "So it leaves at ten to ten."
+          },
+          "note": "Donc: so."
+        },
+        {
+          "who": "G",
+          "text": "Si tout va bien.",
+          "tr": {
+            "en": "If all goes well."
+          },
+          "note": "Si tout va bien: if all goes well."
+        }
+      ]
+    },
+    {
+      "title": "Le contrôle",
+      "lines": [
+        {
+          "who": "K",
+          "text": "Bonjour, madame. Votre ticket, s'il vous plaît.",
+          "tr": {
+            "en": "Hello, madam. Your ticket, please."
+          },
+          "note": "Un contrôleur: a ticket inspector."
+        },
+        {
+          "who": "E",
+          "text": "Bonjour. Voilà.",
+          "tr": {
+            "en": "Hello. Here you are."
+          }
+        },
+        {
+          "who": "K",
+          "text": "Il n'est pas validé.",
+          "tr": {
+            "en": "It hasn't been validated."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Ah bon ? Mais je l'ai acheté ce matin.",
+          "tr": {
+            "en": "Really? But I bought it this morning."
+          },
+          "note": "Ah bon ?: really? Je l'ai acheté: I bought it."
+        },
+        {
+          "who": "K",
+          "text": "Oui, mais il faut le valider dans le tram.",
+          "tr": {
+            "en": "Yes, but you have to validate it on the tram."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Je suis désolée. J'ai oublié.",
+          "tr": {
+            "en": "I'm sorry. I forgot."
+          },
+          "note": "Je suis désolé (a man), désolée (a woman): I'm sorry."
+        },
+        {
+          "who": "K",
+          "text": "Normalement, c'est une amende.",
+          "tr": {
+            "en": "Normally, that's a fine."
+          },
+          "note": "Normalement: normally, as a rule."
+        },
+        {
+          "who": "E",
+          "text": "Une amende ? Qu'est-ce que c'est ?",
+          "tr": {
+            "en": "\"Une amende\"? What's that?"
+          }
+        },
+        {
+          "who": "K",
+          "text": "C'est une punition. Vous devez payer.",
+          "tr": {
+            "en": "It's a penalty. You have to pay."
+          },
+          "note": "Une amende: a fine. Vous devez: you must."
+        },
+        {
+          "who": "E",
+          "text": "Combien ?",
+          "tr": {
+            "en": "How much?"
+          },
+          "note": "Combien ?: how much?"
+        },
+        {
+          "who": "K",
+          "text": "Beaucoup plus qu'un ticket.",
+          "tr": {
+            "en": "A lot more than a ticket."
+          },
+          "note": "Beaucoup plus que: a lot more than."
+        },
+        {
+          "who": "E",
+          "text": "Je peux le valider maintenant ?",
+          "tr": {
+            "en": "Can I validate it now?"
+          }
+        },
+        {
+          "who": "K",
+          "text": "Allez-y. Mais c'est la dernière fois.",
+          "tr": {
+            "en": "Go ahead. But this is the last time."
+          },
+          "note": "Allez-y: go ahead. La dernière fois: the last time."
+        },
+        {
+          "who": "E",
+          "text": "Merci, monsieur. C'est promis.",
+          "tr": {
+            "en": "Thank you. I promise."
+          },
+          "note": "C'est promis: I promise."
+        },
+        {
+          "who": "K",
+          "text": "Votre mari a dit la même chose hier.",
+          "tr": {
+            "en": "Your husband said the same thing yesterday."
+          },
+          "note": "Votre mari: your husband. La même chose: the same thing."
+        }
+      ]
+    },
+    {
+      "title": "Dans la rue",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Excusez-moi, madame. La gare, c'est loin ?",
+          "tr": {
+            "en": "Excuse me. Is the station far?"
+          },
+          "note": "La gare: the railway station."
+        },
+        {
+          "who": "S",
+          "text": "À pied ? Dix minutes.",
+          "tr": {
+            "en": "On foot? Ten minutes."
+          },
+          "note": "À pied: on foot."
+        },
+        {
+          "who": "L",
+          "text": "C'est par où ?",
+          "tr": {
+            "en": "Which way is it?"
+          },
+          "note": "C'est par où ?: which way is it?"
+        },
+        {
+          "who": "S",
+          "text": "Vous allez tout droit jusqu'au rond-point.",
+          "tr": {
+            "en": "You go straight on as far as the roundabout."
+          },
+          "note": "Tout droit: straight on."
+        },
+        {
+          "who": "L",
+          "text": "Le rond-point ?",
+          "tr": {
+            "en": "\"Le rond-point\"?"
+          }
+        },
+        {
+          "who": "S",
+          "text": "C'est une place ronde. Les voitures tournent autour.",
+          "tr": {
+            "en": "It's a round junction. The cars go round it."
+          },
+          "note": "Un rond-point: a roundabout. In America, a traffic circle. Une place: a square."
+        },
+        {
+          "who": "L",
+          "text": "D'accord. Et au rond-point ?",
+          "tr": {
+            "en": "All right. And at the roundabout?"
+          }
+        },
+        {
+          "who": "S",
+          "text": "Vous prenez la deuxième rue à droite.",
+          "tr": {
+            "en": "You take the second street on the right."
+          },
+          "note": "À droite: on the right. À gauche: on the left."
+        },
+        {
+          "who": "L",
+          "text": "La deuxième à droite.",
+          "tr": {
+            "en": "The second on the right."
+          }
+        },
+        {
+          "who": "S",
+          "text": "Oui. La gare est en face de la pharmacie.",
+          "tr": {
+            "en": "Yes. The station is opposite the chemist's."
+          },
+          "note": "En face de: opposite. In America: across from the pharmacy."
+        },
+        {
+          "who": "L",
+          "text": "Merci beaucoup, madame.",
+          "tr": {
+            "en": "Thank you very much."
+          }
+        },
+        {
+          "who": "S",
+          "text": "De rien. Vous avez un train ?",
+          "tr": {
+            "en": "You're welcome. Do you have a train to catch?"
+          },
+          "note": "De rien: you're welcome."
+        },
+        {
+          "who": "L",
+          "text": "Oui, dans cinq minutes.",
+          "tr": {
+            "en": "Yes, in five minutes."
+          },
+          "note": "Dans cinq minutes: in five minutes."
+        },
+        {
+          "who": "S",
+          "text": "Alors courez.",
+          "tr": {
+            "en": "Then run."
+          },
+          "note": "Courir: to run. Courez: run."
+        }
+      ]
+    },
+    {
+      "title": "En taxi",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Bonjour. À l'aéroport, s'il vous plaît.",
+          "tr": {
+            "en": "Hello. To the airport, please."
+          },
+          "note": "L'aéroport: the airport."
+        },
+        {
+          "who": "T",
+          "text": "Bonjour, madame. Quel terminal ?",
+          "tr": {
+            "en": "Hello, madam. Which terminal?"
+          }
+        },
+        {
+          "who": "E",
+          "text": "Terminal deux. C'est combien ?",
+          "tr": {
+            "en": "Terminal two. How much is it?"
+          },
+          "note": "C'est combien ?: how much is it?"
+        },
+        {
+          "who": "T",
+          "text": "Pour l'aéroport, c'est un forfait.",
+          "tr": {
+            "en": "For the airport, it's a flat rate."
+          }
+        },
+        {
+          "who": "E",
+          "text": "Un forfait ? C'est-à-dire ?",
+          "tr": {
+            "en": "\"Un forfait\"? Meaning?"
+          }
+        },
+        {
+          "who": "T",
+          "text": "C'est un prix fixe. Le même prix pour tout le monde.",
+          "tr": {
+            "en": "It's a fixed price. The same price for everyone."
+          },
+          "note": "Un forfait: a flat rate, a set price. Pour tout le monde: for everyone."
+        },
+        {
+          "who": "E",
+          "text": "Même avec les bouchons ?",
+          "tr": {
+            "en": "Even in traffic jams?"
+          },
+          "note": "Un bouchon: a traffic jam. Also a cork."
+        },
+        {
+          "who": "T",
+          "text": "Oui, même avec les bouchons.",
+          "tr": {
+            "en": "Yes, even in traffic jams."
+          },
+          "note": "Même: even."
+        },
+        {
+          "who": "E",
+          "text": "Très bien. On met combien de temps ?",
+          "tr": {
+            "en": "Very good. How long does it take?"
+          },
+          "note": "On met combien de temps ?: how long does it take?"
+        },
+        {
+          "who": "T",
+          "text": "Quarante minutes. Vous êtes pressée ?",
+          "tr": {
+            "en": "Forty minutes. Are you in a hurry?"
+          },
+          "note": "Pressé (a man), pressée (a woman): in a hurry."
+        },
+        {
+          "who": "E",
+          "text": "Un peu.",
+          "tr": {
+            "en": "A little."
+          }
+        },
+        {
+          "who": "T",
+          "text": "Vous partez en vacances ?",
+          "tr": {
+            "en": "Are you going on holiday?"
+          },
+          "note": "Partir en vacances: to go on holiday. In America: on vacation."
+        },
+        {
+          "who": "E",
+          "text": "Non. Je vais chercher ma mère.",
+          "tr": {
+            "en": "No. I'm picking up my mother."
+          },
+          "note": "Aller chercher quelqu'un: to go and pick someone up."
+        },
+        {
+          "who": "T",
+          "text": "Ah. Alors je roule doucement.",
+          "tr": {
+            "en": "Ah. Then I'll drive slowly."
+          },
+          "note": "Rouler: to drive along. Doucement: slowly, gently."
+        }
+      ]
+    },
+    {
+      "title": "Aux objets trouvés",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Bonjour. J'ai perdu mon sac dans le bus.",
+          "tr": {
+            "en": "Hello. I lost my bag on the bus."
+          },
+          "note": "J'ai perdu: I lost."
+        },
+        {
+          "who": "O",
+          "text": "Bonjour. Vous êtes au bon endroit. Ici, ce sont les objets trouvés.",
+          "tr": {
+            "en": "Hello. You're in the right place. This is lost property."
+          },
+          "note": "Au bon endroit: in the right place."
+        },
+        {
+          "who": "L",
+          "text": "Les objets trouvés ?",
+          "tr": {
+            "en": "\"Les objets trouvés\"?"
+          }
+        },
+        {
+          "who": "O",
+          "text": "Oui. Les gens oublient des choses dans le bus. On les garde ici.",
+          "tr": {
+            "en": "Yes. People leave things on the bus. We keep them here."
+          },
+          "note": "Les objets trouvés: lost property. In America, the lost and found. Word for word: found objects. Oublier: to forget, to leave behind."
+        },
+        {
+          "who": "L",
+          "text": "Parfait. C'est un grand sac noir.",
+          "tr": {
+            "en": "Perfect. It's a big black bag."
+          }
+        },
+        {
+          "who": "O",
+          "text": "Quelle ligne ?",
+          "tr": {
+            "en": "Which line?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "La ligne douze. Ce matin.",
+          "tr": {
+            "en": "Line twelve. This morning."
+          }
+        },
+        {
+          "who": "O",
+          "text": "Qu'est-ce qu'il y a dedans ?",
+          "tr": {
+            "en": "What's in it?"
+          },
+          "note": "Dedans: inside."
+        },
+        {
+          "who": "L",
+          "text": "Des vêtements, un livre et un sandwich.",
+          "tr": {
+            "en": "Clothes, a book and a sandwich."
+          },
+          "note": "Des vêtements: clothes."
+        },
+        {
+          "who": "O",
+          "text": "Un instant. C'est ce sac ?",
+          "tr": {
+            "en": "One moment. Is it this bag?"
+          }
+        },
+        {
+          "who": "L",
+          "text": "Oui ! C'est mon sac ! Merci !",
+          "tr": {
+            "en": "Yes! That's my bag! Thank you!"
+          }
+        },
+        {
+          "who": "O",
+          "text": "Une pièce d'identité, s'il vous plaît.",
+          "tr": {
+            "en": "Some ID, please."
+          },
+          "note": "Une pièce d'identité: a piece of ID (a passport, an identity card)."
+        },
+        {
+          "who": "L",
+          "text": "Voilà. Tout est là ?",
+          "tr": {
+            "en": "Here you are. Is everything there?"
+          },
+          "note": "Tout est là ?: is everything there?"
+        },
+        {
+          "who": "O",
+          "text": "Tout, sauf le sandwich. Le chauffeur vous dit merci.",
+          "tr": {
+            "en": "Everything except the sandwich. The driver says thank you."
+          },
+          "note": "Sauf: except."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "With strangers and staff, say vous and keep the ne: Ce n'est pas grave. Il ne part pas. Ne vous inquiétez pas. At home, Emma and Lucas drop it (C'est pas grave); here, nobody does.",
+    "Three ways to ask what a word means: Qu'est-ce que c'est ? / C'est-à-dire ? / Ça veut dire quoi ? Or just repeat the word as a question: Une correspondance ?",
+    "The nine words: valider (to validate a ticket), une borne (a ticket machine), une correspondance (a change of line), le terminus (the last stop), supprimé (cancelled), une amende (a fine), un rond-point (a roundabout), un forfait (a flat rate), les objets trouvés (lost property).",
+    "Un ticket is for the bus, the metro and the tram; un billet is for a train or a plane.",
+    "On and off: monter (to get on), descendre (to get off), changer de ligne (to change lines), rater son arrêt (to miss your stop). Je descends au prochain: I'm getting off at the next one.",
+    "Finding the way: C'est loin ? C'est par où ? Tout droit (straight on), à droite (on the right), à gauche (on the left), en face de (opposite), jusqu'à (as far as).",
+    "Time: Il part à quelle heure ? À neuf heures trente. Vingt minutes de retard: twenty minutes late. Dans cinq minutes: in five minutes.",
+    "Rules change from town to town: whether the driver sells tickets, how long a ticket lasts, how much the fine is. And a real inspector does not have to be as kind as this one."
+  ],
+  "questions": [
+    {
+      "q": "Dans le bus, que veut dire « valider le ticket » ?",
+      "options": [
+        "To buy the ticket",
+        "To hold the ticket in front of the machine",
+        "To show the ticket to the driver"
+      ],
+      "answer": 1,
+      "why": "Vous passez le ticket devant la petite machine."
+    },
+    {
+      "q": "« Il y a une correspondance. » Qu'est-ce que Lucas doit faire ?",
+      "options": [
+        "Changer de ligne",
+        "Acheter un autre ticket",
+        "Attendre vingt minutes"
+      ],
+      "answer": 0,
+      "why": "Une correspondance: you change lines. Here, at République."
+    },
+    {
+      "q": "Sur l'écran, le train est « supprimé ». Qu'est-ce que ça veut dire ?",
+      "options": [
+        "It is late.",
+        "It is cancelled.",
+        "It is at another platform."
+      ],
+      "answer": 1,
+      "why": "Supprimé: annulé. Il ne part pas."
+    },
+    {
+      "q": "La gare est où ?",
+      "options": [
+        "À gauche, après le rond-point",
+        "En face de la pharmacie",
+        "Au terminus"
+      ],
+      "answer": 1,
+      "why": "Tout droit, le rond-point, la deuxième rue à droite: la gare est en face de la pharmacie."
+    },
+    {
+      "q": "Qu'est-ce qu'un forfait ?",
+      "options": ["Un prix fixe", "Un bouchon", "Une amende"],
+      "answer": 0,
+      "why": "C'est un prix fixe: le même prix pour tout le monde."
+    },
+    {
+      "q": "Aux objets trouvés, qu'est-ce qui manque dans le sac de Lucas ?",
+      "options": ["Le livre", "Les vêtements", "Le sandwich"],
+      "answer": 2,
+      "why": "Tout, sauf le sandwich. Sauf: except."
+    }
+  ]
+}

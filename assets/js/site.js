@@ -203,6 +203,24 @@
       const langs = L.support || [...new Set(all.flatMap((l) => Object.keys(l.tr || {})))];
       return {
         ...common(), sections, langs, speakers: L.speakers || {},
+        /* "fold": true (a long dialogue in many scenes): a scene is hidden until its heading is tapped; the first one starts
+           open. #4 in the address opens scene 4 and goes to it. A scene with no title has no heading to tap: never folded. */
+        opened: { [sections.findIndex((s) => s.title)]: true },
+        isOpen(i) { return !L.fold || !sections[i].title || !!this.opened[i]; },
+        get allOpen() { return sections.every((s, i) => this.isOpen(i)); },
+        foldAll() { const on = !this.allOpen; sections.forEach((s, i) => { this.opened[i] = on; }); },
+        initFold() {
+          const go = () => {
+            const m = /^#(\d+)$/.exec(location.hash), i = m ? +m[1] - 1 : -1;
+            if (!sections[i] || !sections[i].title) return;
+            this.opened[i] = true;
+            this.$nextTick(() => { const el = this.$root.querySelector('[data-scene="' + (i + 1) + '"]'); if (el) el.scrollIntoView({ block: "start" }); });
+          };
+          go();
+          window.addEventListener("hashchange", go);
+          /* whatever plays a line (Play all above all) unfolds its scene */
+          this.$watch("playing", (n) => { const i = n ? sections.findIndex((s) => s.lines.some((l) => l.n === n)) : -1; if (i >= 0) this.opened[i] = true; });
+        },
         names: { en: "English", my: "မြန်မာ", fr: "Français" },
         trLang: L.start_hidden ? "" : langs[0] || "", trOpen: {}, hasScript: all.some((l) => l.romaji || l.rom), script: all.some((l) => l.hangul) ? "both" : "romaji",   // Korean shows Hangul under the romanization from the start
         clip(n) { return media(clipUrl(n)); },
@@ -213,6 +231,7 @@
         more(l) { return Object.entries(l.more || {}).map(([k, v]) => [k, [].concat(v)]); },
         /* the learner used a line's own player: stop whatever else is playing and follow that line */
         init() {
+          if (L.fold) this.initFold();
           const others = (el) => document.querySelectorAll("audio[data-clip]").forEach((x) => { if (x !== el && !x.paused) x.pause(); });
           this.$root.addEventListener("play", (ev) => {
             const el = ev.target;
