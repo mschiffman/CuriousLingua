@@ -1,0 +1,781 @@
+{
+  "code": "E40",
+  "video": "https://youtu.be/xt3WCeUWUao",
+  "scene": 40,
+  "title": "Everyday Errands",
+  "subtitle": "Post office, bank, phone shop, hairdresser and more: nine short scenes for everyday errands",
+  "seo_title": "Slow English Conversations: Post Office, Bank, Hairdresser and More",
+  "level": "a2",
+  "topic": "Everyday errands",
+  "type": "dialogue",
+  "fold": true,
+  "review": "Script, notes and questions written by Claude on 26 December 2026, at Marissa's request, as the English lesson of F40 (`fr/speaking/f040_errands`); she read and approved the script (e040_errands.md) before this file was written. Recorded and uploaded, and the slow video made and put on YouTube, on 26 December 2026. No Burmese yet. Check the lines, the notes and the questions. It reuses F40's nine pictures, which are shop interiors with no words on them, so no town is named. Nine scenes, 127 lines; in each scene one word is said by the stranger, asked about and explained in simple English (signed for, ID, bank details, SIM-only, a trim, a stain, a spare, frames, borrow). British English on the line (first class, sort code, parcel, fill in), the American word in the note. The hairdresser says centimetres; the note gives the American inch. Five books for three weeks is this librarian's rule, and the last note says so; \"English in Ten Days\" is an invented title. The nine other speakers are read by the two voices of e039, one for the men (C, A, H, K) and one for the women (S, T, D, O, B). Made with slow_takes.bat and slow_video.bat, as for e039; the video_hook was recorded with the takes.",
+  "intro": "Nine short scenes at the post office, the bank, the hairdresser's, the dry cleaner's and more. Each has one small problem and one useful word, explained in simple English.",
+  "video_hook": "Which English words do you need to run errands?",
+  "aud_dir": "eng/speaking/e040_errands/",
+  "aud_ext": "mp3?v=2612260831",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "C": "Clerk",
+    "S": "Shopkeeper",
+    "A": "Adviser",
+    "T": "Assistant",
+    "H": "Hairdresser",
+    "D": "Dry cleaner",
+    "K": "Cobbler",
+    "O": "Optician",
+    "B": "Librarian"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI",
+    "C": "KImSbfszwPjEhg77C2Td",
+    "S": "TOWjK573x9w4MlmKG5BW",
+    "A": "KImSbfszwPjEhg77C2Td",
+    "T": "TOWjK573x9w4MlmKG5BW",
+    "H": "KImSbfszwPjEhg77C2Td",
+    "D": "TOWjK573x9w4MlmKG5BW",
+    "K": "KImSbfszwPjEhg77C2Td",
+    "O": "TOWjK573x9w4MlmKG5BW",
+    "B": "TOWjK573x9w4MlmKG5BW"
+  },
+  "related": ["eng/speaking/e039_getting_around"],
+  "keywords": [
+    "errands",
+    "everyday errands",
+    "post office",
+    "letter",
+    "signed for",
+    "parcel",
+    "package",
+    "ID",
+    "bank",
+    "bank details",
+    "sort code",
+    "account number",
+    "phone shop",
+    "phone plan",
+    "contract",
+    "SIM-only",
+    "hairdresser",
+    "haircut",
+    "trim",
+    "dry cleaner",
+    "stain",
+    "key",
+    "spare key",
+    "cobbler",
+    "optician",
+    "glasses",
+    "frames",
+    "library",
+    "borrow",
+    "slow English",
+    "listening"
+  ],
+  "sections": [
+    {
+      "title": "At the post office",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good morning. I'd like to send this letter.",
+          "note": "I'd like to: a polite way to say \"I want to\"."
+        },
+        {
+          "who": "C",
+          "text": "Good morning. First class?",
+          "note": "First class: the faster post. Second class is cheaper and slower."
+        },
+        {
+          "who": "E",
+          "text": "Yes, please. It's an important letter."
+        },
+        {
+          "who": "C",
+          "text": "Then I'd send it signed for.",
+          "note": "Signed for: the person must sign to get the letter. American: certified mail."
+        },
+        {
+          "who": "E",
+          "text": "Signed for? What does that mean?",
+          "note": "What does that mean?: the question to ask about any word you don't know."
+        },
+        {
+          "who": "C",
+          "text": "The person signs when the letter arrives.",
+          "note": "To sign: to write your name. To arrive: to get there."
+        },
+        {
+          "who": "E",
+          "text": "And do I know it arrived?"
+        },
+        {
+          "who": "C",
+          "text": "Yes. You get proof.",
+          "note": "Proof: something that shows it is true."
+        },
+        {
+          "who": "E",
+          "text": "Good. Signed for, then."
+        },
+        {
+          "who": "C",
+          "text": "Write the address here, please.",
+          "note": "The address: the street and town where a person lives."
+        },
+        {
+          "who": "E",
+          "text": "There. When will it arrive?",
+          "note": "There: here it is, it's done."
+        },
+        {
+          "who": "C",
+          "text": "Tomorrow, or the day after.",
+          "note": "The day after: the day after tomorrow."
+        },
+        {
+          "who": "E",
+          "text": "Perfect. It's for my landlord.",
+          "note": "A landlord: the person who owns the flat you rent."
+        },
+        {
+          "who": "C",
+          "text": "Good news, I hope?",
+          "note": "I hope: I want it to be true."
+        },
+        {
+          "who": "E",
+          "text": "For me, yes."
+        }
+      ]
+    },
+    {
+      "title": "Collecting a parcel",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Hello. I've come to collect a parcel.",
+          "note": "To collect: to come and take. A parcel: a box sent by post. American: to pick up a package."
+        },
+        {
+          "who": "S",
+          "text": "Hello. Do you have the code?"
+        },
+        {
+          "who": "L",
+          "text": "Yes, on my phone. Here."
+        },
+        {
+          "who": "S",
+          "text": "Thank you. And some ID, please.",
+          "note": "ID: short for identification. Say the two letters: I-D."
+        },
+        {
+          "who": "L",
+          "text": "ID? What's that?"
+        },
+        {
+          "who": "S",
+          "text": "Something with your name and your photo. A passport, for example.",
+          "note": "For example: here is one of them."
+        },
+        {
+          "who": "L",
+          "text": "Oh, I see. I have my passport.",
+          "note": "I see: I understand."
+        },
+        {
+          "who": "S",
+          "text": "Perfect. Sign here, please."
+        },
+        {
+          "who": "L",
+          "text": "There you are.",
+          "note": "There you are: it's done. Also what you say when you give something to someone."
+        },
+        {
+          "who": "S",
+          "text": "Thank you. It's this big box."
+        },
+        {
+          "who": "L",
+          "text": "It's enormous!",
+          "note": "Enormous: very, very big."
+        },
+        {
+          "who": "S",
+          "text": "Yes. And it's heavy.",
+          "note": "Heavy: hard to carry. The opposite is light."
+        },
+        {
+          "who": "L",
+          "text": "My wife ordered \"a small lamp\".",
+          "note": "To order: to ask a shop to send you something."
+        },
+        {
+          "who": "S",
+          "text": "Then it's a very big small lamp."
+        }
+      ]
+    },
+    {
+      "title": "At the bank",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good morning. My employer is asking for my bank details.",
+          "note": "An employer: the person or company you work for."
+        },
+        {
+          "who": "A",
+          "text": "Good morning. Yes, of course."
+        },
+        {
+          "who": "E",
+          "text": "But what are \"bank details\"?"
+        },
+        {
+          "who": "A",
+          "text": "Your sort code and your account number.",
+          "note": "A sort code: six numbers for your bank. An account number: eight numbers for your account. American: a routing number."
+        },
+        {
+          "who": "E",
+          "text": "I see. Are they for my salary?",
+          "note": "A salary: the money you get for your work."
+        },
+        {
+          "who": "A",
+          "text": "Exactly. Your employer sends the money to this account.",
+          "note": "Exactly: yes, that's right."
+        },
+        {
+          "who": "E",
+          "text": "Good. Can you give them to me?"
+        },
+        {
+          "who": "A",
+          "text": "Yes. Do you have your bank card?"
+        },
+        {
+          "who": "E",
+          "text": "Yes, here it is.",
+          "note": "Here it is: what you say when you show or give one thing."
+        },
+        {
+          "who": "A",
+          "text": "Thank you. I'll print them for you.",
+          "note": "To print: to put on paper with a machine."
+        },
+        {
+          "who": "E",
+          "text": "That's very simple.",
+          "note": "Simple: easy."
+        },
+        {
+          "who": "A",
+          "text": "It is. Here you are.",
+          "note": "It is: a short way to say \"yes, it is simple\"."
+        },
+        {
+          "who": "E",
+          "text": "Thank you. And to spend the money, do I need a paper too?",
+          "note": "To spend money: to use it to buy things."
+        },
+        {
+          "who": "A",
+          "text": "No, madam. That part is very easy.",
+          "note": "That part: that one of the two things."
+        }
+      ]
+    },
+    {
+      "title": "At the phone shop",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Hello. I'm looking for a cheap phone plan.",
+          "note": "I'm looking for: I want to find. Cheap: not expensive. A plan: what you pay each month for calls and data."
+        },
+        {
+          "who": "T",
+          "text": "Hello. Do you want a contract, or SIM-only?",
+          "note": "A contract: you agree to stay and pay for a year or two. SIM-only: a plan with no new phone."
+        },
+        {
+          "who": "L",
+          "text": "SIM-only? What does that mean?"
+        },
+        {
+          "who": "T",
+          "text": "You keep your phone. You only pay for the plan.",
+          "note": "To keep: not to change, not to give away."
+        },
+        {
+          "who": "L",
+          "text": "And with a contract?"
+        },
+        {
+          "who": "T",
+          "text": "You get a new phone. And you stay for two years.",
+          "note": "To stay: not to leave."
+        },
+        {
+          "who": "L",
+          "text": "Two years! That's a long time.",
+          "note": "A long time: many months or years."
+        },
+        {
+          "who": "T",
+          "text": "Yes, but the phone is new."
+        },
+        {
+          "who": "L",
+          "text": "I like my old phone. SIM-only, please."
+        },
+        {
+          "who": "T",
+          "text": "Of course. Do you make a lot of calls?",
+          "note": "To make a call: to phone someone."
+        },
+        {
+          "who": "L",
+          "text": "No. Almost never.",
+          "note": "Almost never: nearly never."
+        },
+        {
+          "who": "T",
+          "text": "Do you use the internet a lot?"
+        },
+        {
+          "who": "L",
+          "text": "No, not really.",
+          "note": "Not really: a soft way to say no."
+        },
+        {
+          "who": "T",
+          "text": "So what is the phone for?",
+          "note": "What is it for?: why do you need it?"
+        },
+        {
+          "who": "L",
+          "text": "For my mother. She calls every day.",
+          "note": "Every day: all seven days of the week."
+        }
+      ]
+    },
+    {
+      "title": "At the hairdresser's",
+      "lines": [
+        {
+          "who": "H",
+          "text": "Good morning. What are we doing today?",
+          "note": "What are we doing today?: the hairdresser's usual first question."
+        },
+        {
+          "who": "E",
+          "text": "Good morning. Not too short, please.",
+          "note": "Not too short: short, but only a little."
+        },
+        {
+          "who": "H",
+          "text": "Of course. Just a trim?",
+          "note": "A trim: a small haircut. Only the ends are cut."
+        },
+        {
+          "who": "E",
+          "text": "A trim? What's that?"
+        },
+        {
+          "who": "H",
+          "text": "I cut just a little. One or two centimetres.",
+          "note": "A little: a small amount. In America, a hairdresser says an inch (2.5 cm)."
+        },
+        {
+          "who": "E",
+          "text": "Yes, exactly. Two centimetres, no more.",
+          "note": "No more: that much, and stop."
+        },
+        {
+          "who": "H",
+          "text": "Lovely. I'll wash your hair first.",
+          "note": "Lovely: here, a friendly British way to say \"good\"."
+        },
+        {
+          "who": "E",
+          "text": "All right."
+        },
+        {
+          "who": "H",
+          "text": "Is the water all right? Not too hot?"
+        },
+        {
+          "who": "E",
+          "text": "No, it's perfect."
+        },
+        {
+          "who": "H",
+          "text": "There, all done. Do you like it?",
+          "note": "All done: it's finished."
+        },
+        {
+          "who": "E",
+          "text": "It's... short."
+        },
+        {
+          "who": "H",
+          "text": "Two centimetres, madam.",
+          "note": "Madam: a polite word for a woman customer. American: ma'am."
+        },
+        {
+          "who": "E",
+          "text": "Your centimetres are very big."
+        },
+        {
+          "who": "H",
+          "text": "Perhaps. But it grows back.",
+          "note": "Perhaps: maybe. To grow back: to get long again."
+        }
+      ]
+    },
+    {
+      "title": "At the dry cleaner's",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Hello. I have a shirt to clean.",
+          "note": "A shirt to clean: a shirt that needs cleaning."
+        },
+        {
+          "who": "D",
+          "text": "Hello. Let me see. Oh yes, there's a stain.",
+          "note": "Let me see: show me. A stain: a dirty mark that is hard to wash out."
+        },
+        {
+          "who": "L",
+          "text": "A stain?"
+        },
+        {
+          "who": "D",
+          "text": "Yes, here. A dirty mark. You see?",
+          "note": "A mark: a small spot of dirt."
+        },
+        {
+          "who": "L",
+          "text": "Oh yes. That one is coffee."
+        },
+        {
+          "who": "D",
+          "text": "Coffee comes out easily.",
+          "note": "To come out: here, to go away when you wash it. Easily: with no problem."
+        },
+        {
+          "who": "L",
+          "text": "And this one is red wine."
+        },
+        {
+          "who": "D",
+          "text": "Ah. That one is harder.",
+          "note": "Harder: more difficult."
+        },
+        {
+          "who": "L",
+          "text": "Can you try?",
+          "note": "To try: to do your best and see."
+        },
+        {
+          "who": "D",
+          "text": "Yes, of course. When do you need it?",
+          "note": "When do you need it?: on which day must it be ready?"
+        },
+        {
+          "who": "L",
+          "text": "On Saturday. I'm going to a wedding.",
+          "note": "A wedding: the day two people get married."
+        },
+        {
+          "who": "D",
+          "text": "Saturday is fine. Here's your ticket.",
+          "note": "Saturday is fine: Saturday is possible. A ticket: here, the paper you bring back to get your shirt."
+        },
+        {
+          "who": "L",
+          "text": "Thank you very much. See you on Saturday."
+        },
+        {
+          "who": "D",
+          "text": "See you then. And at the wedding, drink white wine.",
+          "note": "See you then: see you on that day."
+        }
+      ]
+    },
+    {
+      "title": "Getting a key cut",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good morning. Do you cut keys?",
+          "note": "To cut a key: to make a new key with a machine."
+        },
+        {
+          "who": "K",
+          "text": "Good morning. Yes. Do you need a spare?",
+          "note": "A spare: an extra one, to keep in case you need it."
+        },
+        {
+          "who": "E",
+          "text": "A spare?"
+        },
+        {
+          "who": "K",
+          "text": "A second key. The same as this one.",
+          "note": "The same as: not different from."
+        },
+        {
+          "who": "E",
+          "text": "Yes, that's it. A spare key, please.",
+          "note": "That's it: yes, that's right."
+        },
+        {
+          "who": "K",
+          "text": "Which door is it for?"
+        },
+        {
+          "who": "E",
+          "text": "The front door.",
+          "note": "The front door: the main door of a house or flat."
+        },
+        {
+          "who": "K",
+          "text": "Right. Five minutes.",
+          "note": "Right: here, \"OK\"."
+        },
+        {
+          "who": "E",
+          "text": "Fine. I'll wait.",
+          "note": "I'll wait: I'll stay here until it is ready."
+        },
+        {
+          "who": "K",
+          "text": "There. If it doesn't work, come back.",
+          "note": "If it doesn't work: if it doesn't open the door. Come back: return."
+        },
+        {
+          "who": "E",
+          "text": "Thank you. Actually, can you make two?",
+          "note": "Actually: here, \"I've changed my mind\"."
+        },
+        {
+          "who": "K",
+          "text": "Two? How many of you live there?",
+          "note": "How many of you: how many people."
+        },
+        {
+          "who": "E",
+          "text": "Two. But my husband loses everything.",
+          "note": "To lose: not to know where a thing is. Everything: all things."
+        }
+      ]
+    },
+    {
+      "title": "At the optician's",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Hello. I need new glasses.",
+          "note": "Glasses: always plural. You say \"a pair of glasses\"."
+        },
+        {
+          "who": "O",
+          "text": "Hello. Do you have your prescription?",
+          "note": "A prescription: the paper from the eye test, with the numbers for your eyes."
+        },
+        {
+          "who": "L",
+          "text": "Yes, here it is."
+        },
+        {
+          "who": "O",
+          "text": "Thank you. Have you chosen your frames?",
+          "note": "Frames: the part of the glasses that holds the lenses."
+        },
+        {
+          "who": "L",
+          "text": "Frames? What are they?"
+        },
+        {
+          "who": "O",
+          "text": "The part around the lenses.",
+          "note": "Lenses: the two pieces of glass you look through. Around: on all sides of."
+        },
+        {
+          "who": "L",
+          "text": "Oh, I see. No, not yet.",
+          "note": "Not yet: not now, but later."
+        },
+        {
+          "who": "O",
+          "text": "Try these. They're very light.",
+          "note": "Try these: put these on. Light: not heavy."
+        },
+        {
+          "who": "L",
+          "text": "They're nice. But I can't see anything.",
+          "note": "I can't see anything: I see nothing."
+        },
+        {
+          "who": "O",
+          "text": "That's normal. They're not your lenses yet.",
+          "note": "Normal: what usually happens."
+        },
+        {
+          "who": "L",
+          "text": "Oh yes. And those, the black ones?",
+          "note": "Those: the ones over there. These: the ones here."
+        },
+        {
+          "who": "O",
+          "text": "They really suit you.",
+          "note": "They suit you: you look good in them."
+        },
+        {
+          "who": "L",
+          "text": "Really? I can't see myself in the mirror.",
+          "note": "A mirror: the glass you look at yourself in."
+        },
+        {
+          "who": "O",
+          "text": "That is why you're here, sir.",
+          "note": "That is why: that is the reason. Sir: a polite word for a man customer."
+        }
+      ]
+    },
+    {
+      "title": "At the library",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good morning. I'd like to join the library.",
+          "note": "To join: to become a member."
+        },
+        {
+          "who": "B",
+          "text": "Good morning. Fill in this form, please.",
+          "note": "To fill in a form: to write your name and address on it. American: to fill out a form."
+        },
+        {
+          "who": "E",
+          "text": "There. Can I take some books today?"
+        },
+        {
+          "who": "B",
+          "text": "Yes. You can borrow five books.",
+          "note": "To borrow: to take something and give it back later."
+        },
+        {
+          "who": "E",
+          "text": "Borrow?"
+        },
+        {
+          "who": "B",
+          "text": "You take the book, and you bring it back later.",
+          "note": "To bring back: to return."
+        },
+        {
+          "who": "E",
+          "text": "Oh, I see. For how long?",
+          "note": "For how long?: for how many days or weeks?"
+        },
+        {
+          "who": "B",
+          "text": "Three weeks."
+        },
+        {
+          "who": "E",
+          "text": "And if I'm late?",
+          "note": "Late: after the right day."
+        },
+        {
+          "who": "B",
+          "text": "We send you a message."
+        },
+        {
+          "who": "E",
+          "text": "Fine. I'll take this one.",
+          "note": "This one: the book in my hand."
+        },
+        {
+          "who": "B",
+          "text": "\"English in Ten Days\"."
+        },
+        {
+          "who": "E",
+          "text": "Yes. I'll keep it for three weeks, to be sure.",
+          "note": "To be sure: so that there is no doubt."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Ways to ask what a word means: What does that mean? / What's that? / What are they? Or say the word again as a question: A spare?",
+    "The nine words: signed for (the person signs to get the letter), ID (a paper with your name and photo), bank details (your sort code and account number), SIM-only (a plan with no new phone), a trim (a small haircut), a stain (a dirty mark), a spare (an extra key), frames (the part that holds the lenses), to borrow (to take and give back).",
+    "Asking for things politely: I'd like to send this letter. I'm looking for a cheap phone plan. I need new glasses. I've come to collect a parcel. Do you cut keys?",
+    "This, that, these, those: one thing here is this one, one thing over there is that one. Glasses and frames are plural: these, those, the black ones.",
+    "When and how long: When will it arrive? Tomorrow, or the day after. When do you need it? On Saturday. For how long? Three weeks.",
+    "Shops with 's: the hairdresser's, the dry cleaner's, the optician's, the chemist's. It means the hairdresser's shop.",
+    "British and American words: a parcel / a package; signed for / certified mail; a sort code / a routing number; fill in a form / fill out a form; a flat / an apartment; the hairdresser's / the hair salon; madam / ma'am.",
+    "Every library has its own rules: how many books you can borrow, and for how long. Ask when you join."
+  ],
+  "questions": [
+    {
+      "q": "At the post office, what does \"signed for\" mean?",
+      "options": [
+        "The letter arrives the same day.",
+        "The person signs when the letter arrives.",
+        "The letter needs no stamp."
+      ],
+      "answer": 1,
+      "why": "The person signs when the letter arrives, and you get proof."
+    },
+    {
+      "q": "What ID does Lucas show?",
+      "options": ["His passport", "His bank card", "His phone"],
+      "answer": 0,
+      "why": "ID: something with your name and your photo. Lucas has his passport."
+    },
+    {
+      "q": "What are bank details for?",
+      "options": [
+        "To spend money",
+        "To get your salary",
+        "To open the door of the bank"
+      ],
+      "answer": 1,
+      "why": "Your employer sends the money to your account."
+    },
+    {
+      "q": "Lucas chooses SIM-only. What does he keep?",
+      "options": ["His old phone", "A two-year contract", "A new phone"],
+      "answer": 0,
+      "why": "SIM-only: you keep your phone. You only pay for the plan."
+    },
+    {
+      "q": "Which stain is harder to clean?",
+      "options": ["The coffee", "The red wine", "The white wine"],
+      "answer": 1,
+      "why": "Coffee comes out easily. Red wine is harder."
+    },
+    {
+      "q": "At the library, what does \"borrow\" mean?",
+      "options": [
+        "Buy a book",
+        "Take a book and bring it back later",
+        "Read a book in ten days"
+      ],
+      "answer": 1,
+      "why": "You take the book, and you bring it back later."
+    }
+  ]
+}

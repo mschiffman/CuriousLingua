@@ -253,7 +253,7 @@ Before step 2, check a new or changed chapter against the book it was planned fr
 4. `3_offline.bat`: the one-file copy, `eng\single\grammar__g001_present_simple.html`, with all five languages, the pictures and the clips inside.
 5. `5_publish.bat`: puts the page **and** its one-file copy online. The page's "Download for offline use" button appears once the copy is there.
 
-6. For the reel: `grammar_video.bat` joins each scene's recorded clips and writes the scene audio, captions and script into `G:\My Drive\_VIDEO\eng-g001_present_simple\` (no ElevenLabs characters). Put the tall (9:16) pictures in the folder `g001_present_simple` inside it, as `1.png` … `4.png`, then `make_video.bat`: tick the four parts, Stitch. The video shows `curiouslingua.com/g1` in the corner and "Free quiz + offline lesson" on its end card.
+6. For the reel: `grammar_video.bat` joins each scene's recorded clips and writes the scene audio, captions and script into `G:\My Drive\_VIDEO\eng-g001_present_simple\` (no ElevenLabs characters, but for the opening question of a chapter that has a `"video_hook"`: it asks before recording that one take, and puts it in front of scene 1). Put the tall (9:16) pictures in the folder `g001_present_simple` inside it, as `1.png` … `4.png`, then `make_video.bat`: tick the four parts, Stitch. The video shows `curiouslingua.com/g1` in the corner and "Free quiz + offline lesson" on its end card.
 
 A page that reads every line in one voice is still using the device's own voice: its audio has not been uploaded, or the page was not rewritten since (run `7_grammar.bat`), or the browser is showing a saved copy (Ctrl+F5).
 

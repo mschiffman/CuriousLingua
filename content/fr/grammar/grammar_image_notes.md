@@ -569,3 +569,22 @@ The kitchen table, later. Lucas sits hunched over his phone, thumb hovering abov
 **4. Tant de choses** (4.jpg)
 
 The living room again. Emma holds her own phone out at arm's length towards Lucas; its screen shows one picture: Lucas lying flat on his stomach on a beach, phone held out in front of him, photographing a seagull that stands a metre away and looks straight at him (no letters). Lucas, standing, points at the screen with a delighted smile, his own phone forgotten in his other hand. Emma is calm, the corner of her mouth just lifted.
+
+## C32: Savoir ou connaître : je sais réparer, je connais un plombier
+Folder: img\grammar\fr\c032_savoir_connaitre\
+
+**1. Je sais** (1.jpg)
+
+The kitchen, morning. A tap drips into the sink, where a saucepan has been set to catch the drops; three more full saucepans are lined up on the worktop. Emma stands by the sink pointing at the tap with one hand, the other on her hip. Lucas sits at the table with his coffee, perfectly calm, holding his phone up towards her: the screen shows only a large play triangle (no letters).
+
+**2. Je connais son chien** (2.jpg)
+
+The kitchen floor. The cupboard under the sink is open and everything from it is spread around: bottles and boxes with blank labels, sponges, a bucket. Lucas kneels among them with a wrench in one hand and a torch in the other, looking up over his shoulder with a hopeful face. Emma stands above him with her arms crossed. Through the window behind them, on the next balcony, a small scruffy dog watches with its head tilted.
+
+**3. Je connais quelqu'un** (3.jpg)
+
+The kitchen, a moment later. Water shoots straight up from the tap like a fountain and rains down over the sink. Lucas, soaked, hair flat on his forehead, holds the wrench in one hand and presses a tea towel against the jet with the other, with no effect. Emma stands in the doorway under an open umbrella, dry, her phone ready in her other hand (screen blank), looking at him without a word.
+
+**4. On sait jamais** (4.jpg)
+
+The kitchen, evening, dry again; the tap shines and does not drip. The cupboard under the sink stands open, and inside it a small red valve handle is plain to see. Emma sits at the table holding a sheet of paper, the plumber's bill (blank lines only, no letters or numbers), one eyebrow raised. Lucas, in dry clothes with a towel round his neck, leans on a mop and points with his free hand at his phone lying on the table, like a man defending an old friend.

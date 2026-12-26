@@ -1125,6 +1125,21 @@
   "quiz": true
  },
  {
+  "id": "fr/speaking/f040_errands",
+  "url": "fr/speaking/f040_errands.html",
+  "course": "fr",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday errands",
+  "type": "dialogue",
+  "title": "Les petites courses",
+  "clips": 127,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
   "id": "fr/vocabulary/carte_hotspots",
   "url": "fr/vocabulary/carte_hotspots.html",
   "course": "fr",
@@ -2697,6 +2712,21 @@
   "clips": 36,
   "images": 0,
   "audio": "wired",
+  "quiz": false
+ },
+ {
+  "id": "fr/grammar/c032_savoir_connaitre",
+  "url": "fr/grammar/c032_savoir_connaitre.html",
+  "course": "fr",
+  "strand": "grammar",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Grammar chapters",
+  "type": "game",
+  "title": "Savoir ou connaître : je sais réparer, je connais un plombier",
+  "clips": 36,
+  "images": 0,
+  "audio": "pending",
   "quiz": false
  },
  {
@@ -5109,6 +5139,21 @@
   "topic": "Getting around",
   "type": "dialogue",
   "title": "Getting Around",
+  "clips": 127,
+  "images": 0,
+  "audio": "wired",
+  "quiz": true
+ },
+ {
+  "id": "eng/speaking/e040_errands",
+  "url": "eng/speaking/e040_errands.html",
+  "course": "eng",
+  "strand": "speaking",
+  "level": "a2",
+  "level_provisional": false,
+  "topic": "Everyday errands",
+  "type": "dialogue",
+  "title": "Everyday Errands",
   "clips": 127,
   "images": 0,
   "audio": "wired",

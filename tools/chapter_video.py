@@ -1,5 +1,6 @@
 """The files make_video needs for a grammar chapter's reel, made from the clips already recorded: no new takes,
-no ElevenLabs characters. What grammar_video.bat runs.
+no ElevenLabs characters, but for the opening question of a chapter that has one (see "The hook" below).
+What grammar_video.bat runs.
 
     python -E tools/chapter_video.py                                   lists the chapters and asks which ones
     python -E tools/chapter_video.py eng/grammar/g001_present_simple   one chapter (or several)
@@ -20,19 +21,33 @@ It writes, in G:\\My Drive\\_VIDEO\\<course>-<slug>\\ (the folder record_scenes.
 
 Then make_video.bat: tick the parts, "Stitch for ...". The name (g001_...) puts curiouslingua.com/g1 on the video.
 Run it again after a new take of a line: the scene is joined again from the clips.
+
+The hook. A chapter may open its reel with a question, to give the viewer a reason to stay: "video_hook" in the lesson
+file, as for a speaking lesson (README.md, "The video's hook"). It is said and captioned at the start of part 1, over
+picture 1, then a short pause, then scene 1: make_video needs nothing new. The hook is not a clip of the page. Its take
+is made here, once, the first time the chapter's files are written: the tool shows the words and their number of
+characters and asks before recording. It is read by the voice named in "video_voice": { "question": "<voice id>" }
+(the course's voice when the lesson names none; name one when the hook is in another language than the course's),
+levelled like the clips, and kept beside the lesson's raw takes (media\elevenlabs-raw\<lesson>\hook.mp3), which is
+not uploaded. Answer n and the question is only shown, in silence, for HOOK_TIME seconds. A new take: --redo-hook.
+A chapter with no "video_hook" is written exactly as before.
 """
+import datetime
 import os
 import re
 import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import audio
 import grammar_chapter
 import lib
 
 REELS = r"G:\My Drive\_VIDEO"   # the same folder as in tools/scene.py
 GAP = 0.45                      # seconds of silence between two lines
 TAIL = 0.20                     # and after the last line
+HOOK_GAP = 0.90                 # after the opening question, before scene 1
+HOOK_TIME = 5.0                 # the opening question when it has no take: seconds it is shown, in silence
 
 
 def seconds(path):
@@ -45,7 +60,44 @@ def stamp(t):
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def one(L, home_root):
+def hook(L, redo=False):
+    """The chapter's opening question: (the words, its take or None), or None when the lesson has no "video_hook".
+    The take is made here the first time, after asking; with redo, a new one is made and the old one moved aside."""
+    shown = " ".join(str(L.get("video_hook") or "").split())
+    text = lib.spoken(shown)
+    if not text:
+        return None
+    raw = audio.paths(L)[1]
+    rawf, take = os.path.join(raw, "hook_raw.mp3"), os.path.join(raw, "hook.mp3")
+    if os.path.exists(take) and not redo:
+        return shown, take
+    voice = (L.get("video_voice") or {}).get("question") or audio.narrator(L)[0]
+    print(f"  {L['id']}: the opening question has no take yet ({len(text)} characters, voice {voice}):\n      {text}")
+    try:
+        yes = input("      Record it? (y/n; n = the question is only shown) ").strip().lower() in ("y", "yes", "o", "oui")
+    except EOFError:
+        yes = False
+    if not yes:
+        return shown, take if os.path.exists(take) else None
+    os.makedirs(raw, exist_ok=True)
+    if os.path.exists(take):   # a new take: the old one is kept
+        os.replace(take, os.path.join(raw, "hook_replaced_" + datetime.datetime.now().strftime("%y%m%d-%H%M%S") + ".mp3"))
+    audio.tts(text, voice, audio.narrator(L)[1], rawf)
+    audio.level(rawf, take, audio.VOICES[L["course"]]["lufs"], stereo=False)
+    return shown, take
+
+
+def hook_cues(text, d):
+    """the question's captions: one per sentence, each given its share of the d seconds"""
+    parts = [p for p in re.split(r"(?<=[.?!])\s+", text) if p] or [text]
+    size, t, out = sum(len(p) for p in parts), 0.0, []
+    for p in parts:
+        out.append((t, t + d * len(p) / size, p))
+        t = out[-1][1]
+    return out
+
+
+def one(L, home_root, redo_hook=False):
     ch = L["chapter"]
     number = {(w, t): n for n, (w, t) in enumerate(zip(L.get("clip_who", []), L.get("clips", [])), 1)}
     scenes, missing = [], []
@@ -63,6 +115,8 @@ def one(L, home_root):
         print(f"  {L['id']}: {len(missing)} line(s) not recorded yet, nothing written (first: {missing[0]})")
         return False
 
+    opening = hook(L, redo_hook)   # asked only once every line is known to be recorded
+
     home = os.path.join(home_root, f"{L['course']}-{L['slug']}")
     os.makedirs(os.path.join(home, L["slug"]), exist_ok=True)   # the pictures folder
     md = [f"# {L['title']}", ""] + ([f"Code: {str(L['code']).strip().upper()}", ""] if L.get("code") else [])
@@ -70,23 +124,34 @@ def one(L, home_root):
     for k, (title, lines) in enumerate(scenes, 1):
         name = os.path.join(home, f"{L['slug']}{k}")
         cmd, parts, t, cues = ["ffmpeg", "-v", "error", "-y"], [], 0.0, []
-        for i, (text, f) in enumerate(lines):
+        head = []   # the opening question, in front of scene 1
+        if k == 1 and opening:
+            shown, take = opening
+            d = seconds(take) if take else HOOK_TIME
+            cues += hook_cues(shown, d)
+            t += d + HOOK_GAP
+            cmd += ["-i", take] if take else ["-f", "lavfi", "-t", str(HOOK_TIME), "-i", "anullsrc=r=48000:cl=stereo"]
+            parts.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={HOOK_GAP}[a0]")
+            head = [c[2] for c in cues]
+        first = len(parts)
+        for i, (text, f) in enumerate(lines, first):
             d = seconds(f)
             cues.append((t, t + d, text))
-            pause = TAIL if i == len(lines) - 1 else GAP
+            pause = TAIL if i == first + len(lines) - 1 else GAP
             t += d + pause
             cmd += ["-i", f]
             parts.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={pause}[a{i}]")
-        graph = ";".join(parts) + ";" + "".join(f"[a{i}]" for i in range(len(lines))) + f"concat=n={len(lines)}:v=0:a=1[out]"
+        graph = ";".join(parts) + ";" + "".join(f"[a{i}]" for i in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1[out]"
         subprocess.run(cmd + ["-filter_complex", graph, "-map", "[out]", "-b:a", "192k", name + ".mp3"], check=True)
         with open(name + ".srt", "w", encoding="utf-8", newline="\r\n") as f:
             for i, (a, b, text) in enumerate(cues, 1):
                 f.write(f"{i}\n{stamp(a)} --> {stamp(b)}\n{text}\n\n")
-        md += [f"## Slide {k}", ""] + [text for text, _ in lines] + [""]
+        md += [f"## Slide {k}", ""] + head + [text for text, _ in lines] + [""]
         total += t
     open(os.path.join(home, L["slug"] + ".md"), "w", encoding="utf-8", newline="\n").write("\n".join(md))
     have = [p for p in os.listdir(os.path.join(home, L["slug"])) if p.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))]
-    print(f"  {L['id']:<44} {len(scenes)} scenes, {total:4.0f} s  ->  {home}" + ("" if len(have) >= len(scenes) else f"\n      pictures still to add: {L['slug']}\\1.png ... {len(scenes)}.png, tall (9:16)"))
+    said = "" if not opening else ", opens with its question (said)" if opening[1] else ", opens with its question (shown only)"
+    print(f"  {L['id']:<44} {len(scenes)} scenes, {total:4.0f} s{said}  ->  {home}" + ("" if len(have) >= len(scenes) else f"\n      pictures still to add: {L['slug']}\\1.png ... {len(scenes)}.png, tall (9:16)"))
     return True
 
 
@@ -122,11 +187,11 @@ if __name__ == "__main__":
     if "--to" in args:   # another folder than _VIDEO
         root = args[args.index("--to") + 1]
         del args[args.index("--to"):args.index("--to") + 2]
-    everything = "--all" in args
-    picks = [a.replace("\\", "/").removesuffix(".json") for a in args if a != "--all"]
+    everything, redo_hook = "--all" in args, "--redo-hook" in args
+    picks = [a.replace("\\", "/").removesuffix(".json") for a in args if a not in ("--all", "--redo-hook")]
     if not os.path.isdir(root):
         sys.exit(f"{root} is not there: the video folder is expected at {REELS} (or give one with --to)")
     chapters = [L for L in lib.lessons() if L.get("chapter")]
     chosen = [L for L in chapters if L["id"] in picks] if picks else chapters if everything else choose(chapters)
-    n = sum(one(L, root) for L in chosen)
+    n = sum(one(L, root, redo_hook) for L in chosen)
     print(f"{n} chapter(s). Next: put the tall pictures in each folder, then make_video.bat, tick the parts, Stitch.")
