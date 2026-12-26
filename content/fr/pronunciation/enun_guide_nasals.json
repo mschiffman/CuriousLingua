@@ -1,0 +1,247 @@
+{
+ "title": "Nasal vowels",
+ "subtitle": "an, on, in, un: vowels made through the nose and the mouth",
+ "level": "a1",
+ "topic": "Enunciation",
+ "type": "grammar",
+ "order": 2,
+ "review": "Rewritten by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/nasal.html, in our own words and with its errors corrected (examen is nasal, /ɛɡzamɛ̃/; vine is not a French word; in-, im-, il- and ir- do not make a nasal vowel before a doubled consonant, a handful of words apart; bon ami is /bɔn‿ami/). The examples and the pronunciations are mine: check them. No audio; the sound pages it goes with have the recordings. The old page's slide deck, video and infographic were not brought over.",
+ "intro": "Each sound has its own page of words to listen to: see \"Goes with this lesson\".",
+ "related": [
+  "fr/pronunciation/enun_nasal_in",
+  "fr/pronunciation/enun_nasal_un",
+  "fr/pronunciation/enun_nasal_an",
+  "fr/pronunciation/enun_nasal_on",
+  "fr/pronunciation/enun_guide_liaison"
+ ],
+ "sections": [
+  {
+   "title": "What a nasal vowel is",
+   "blocks": [
+    {
+     "text": "For most vowels the air goes out through the mouth only. For a nasal vowel it goes out through the nose and the mouth together. In spelling, a nasal vowel is a vowel followed by n or m; that n or m is **not pronounced**. It is only there to say that the vowel is nasal.",
+     "examples": [
+      {
+       "fr": "bon",
+       "en": "/bɔ̃/ · no /n/ at the end"
+      },
+      {
+       "fr": "chambre",
+       "en": "/ʃɑ̃bʀ/ · no /m/"
+      },
+      {
+       "fr": "vin",
+       "en": "/vɛ̃/ · no /n/"
+      }
+     ],
+     "note": "To check, pinch your nose while you say *beau*, then *bon*. *Beau* does not change. *Bon* does: you feel it buzz."
+    }
+   ]
+  },
+  {
+   "title": "The four sounds",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Sound",
+       "Spellings",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "/ɑ̃/",
+        "an, am, en, em",
+        "dans, chambre, vent, temps"
+       ],
+       [
+        "/ɔ̃/",
+        "on, om",
+        "bon, maison, nom, tomber"
+       ],
+       [
+        "/ɛ̃/",
+        "in, im, ain, aim, ein, yn, ym · en after i or é",
+        "vin, simple, pain, faim, plein, sympa · bien, européen"
+       ],
+       [
+        "/œ̃/",
+        "un, um",
+        "un, lundi, parfum"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "/ɑ̃/",
+     "title": "an, en",
+     "text": "Open your mouth wide, as for a deep *ah*, and let the air through the nose. The lips are relaxed, not rounded."
+    },
+    {
+     "label": "/ɔ̃/",
+     "title": "on",
+     "text": "Round your lips into a small circle, as for *eau*, and let the air through the nose. The rounded lips are what tell it apart from /ɑ̃/."
+    },
+    {
+     "label": "/ɛ̃/",
+     "title": "in, ain",
+     "text": "Start from the /ɛ/ of *père*, with the lips spread as if for a small smile, and let the air through the nose."
+    },
+    {
+     "label": "/œ̃/",
+     "title": "un",
+     "text": "By tradition, the /œ/ of *peur* said through the nose. Most speakers in France now say /ɛ̃/ instead, so that *brun* and *brin* sound the same. In practice you need three nasal vowels, not four.",
+     "note": "In words taken from Latin, -um is /ɔm/, with the m pronounced: *album* /albɔm/, *maximum* /maksimɔm/, *aquarium* /akwaʀjɔm/. *Parfum* is the exception that keeps the nasal vowel."
+    }
+   ]
+  },
+  {
+   "title": "Nasal or not?",
+   "blocks": [
+    {
+     "label": "The rule",
+     "text": "A vowel + n or m is **nasal** when the n or m ends the word or is followed by another consonant. It is **not nasal** when the n or m is followed by a vowel, or by a second n or m: then the vowel is an ordinary one and the n or m is pronounced.",
+     "table": {
+      "head": [
+       "Nasal",
+       "Not nasal"
+      ],
+      "rows": [
+       [
+        "bon /bɔ̃/",
+        "bonne /bɔn/"
+       ],
+       [
+        "an /ɑ̃/",
+        "année /ane/ · âne /ɑn/"
+       ],
+       [
+        "fin /fɛ̃/",
+        "fine /fin/"
+       ],
+       [
+        "plein /plɛ̃/",
+        "pleine /plɛn/"
+       ],
+       [
+        "un /œ̃/ · brun /bʀœ̃/",
+        "une /yn/ · brune /bʀyn/"
+       ],
+       [
+        "italien /italjɛ̃/",
+        "italienne /italjɛn/"
+       ],
+       [
+        "important /ɛ̃pɔʀtɑ̃/",
+        "inutile /inytil/ · immense /imɑ̃s/"
+       ]
+      ]
+     },
+     "note": "This is why so many adjectives change their vowel in the feminine: the added e brings the n back."
+    },
+    {
+     "label": "Exceptions",
+     "title": "A short list",
+     "points": [
+      "The prefix en- or em- stays nasal even before a second n or m: *emmener* /ɑ̃m(ə)ne/, *ennui* /ɑ̃nɥi/.",
+      "A few words in imm- too: *immangeable* /ɛ̃mɑ̃ʒabl/, *immanquable*. But *immense*, *immobile*, *innocent* and *illégal* follow the rule: no nasal vowel.",
+      "A few learned words end in /ɛn/, with the n pronounced: *abdomen* /abdɔmɛn/, *amen* /amɛn/. *Examen* is not one of them: it is /ɛɡzamɛ̃/.",
+      "The verb ending -ent is silent, not nasal: *ils parlent* is /il paʀl/."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "m before b and p",
+   "blocks": [
+    {
+     "text": "Before b or p the nasal vowel is written with m, not n. The sound is the same.",
+     "examples": [
+      {
+       "fr": "chambre · lampe",
+       "en": "/ʃɑ̃bʀ/ · /lɑ̃p/"
+      },
+      {
+       "fr": "tomber · nombre",
+       "en": "/tɔ̃be/ · /nɔ̃bʀ/"
+      },
+      {
+       "fr": "impossible · simple",
+       "en": "/ɛ̃pɔsibl/ · /sɛ̃pl/"
+      }
+     ],
+     "note": "*Bonbon* keeps its n: it is *bon* written twice."
+    }
+   ]
+  },
+  {
+   "title": "Nasal vowels and liaison",
+   "blocks": [
+    {
+     "text": "In a liaison the n is pronounced. After *un*, *mon*, *ton*, *son*, *on* and *en* the vowel stays nasal as well. After *bon* it does not.",
+     "examples": [
+      {
+       "fr": "mon‿ami",
+       "en": "/mɔ̃n‿ami/ · nasal vowel + /n/"
+      },
+      {
+       "fr": "un‿enfant",
+       "en": "/œ̃n‿ɑ̃fɑ̃/ · nasal vowel + /n/"
+      },
+      {
+       "fr": "bon‿appétit",
+       "en": "/bɔn‿apeti/ · the vowel is no longer nasal"
+      }
+     ],
+     "note": "The liaison guide has the rest."
+    }
+   ]
+  },
+  {
+   "title": "Pairs to practise",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Sounds",
+       "Pairs"
+      ],
+      "rows": [
+       [
+        "/ɑ̃/ – /ɔ̃/",
+        "banc – bon · temps – ton · sans – son · lent – long"
+       ],
+       [
+        "/ɑ̃/ – /ɛ̃/",
+        "vent – vin · cent – saint · banc – bain · temps – teint"
+       ],
+       [
+        "/ɔ̃/ – /ɛ̃/",
+        "pont – pain · son – sain · long – lin · bon – bain"
+       ],
+       [
+        "nasal – not nasal",
+        "bon – bonne · fin – fine · plein – pleine · an – âne"
+       ]
+      ]
+     },
+     "note": "*Cent*, *sans* and *sang* all sound the same: /sɑ̃/. So do *vin*, *vingt* and *vain*: /vɛ̃/."
+    }
+   ]
+  },
+  {
+   "title": "Common mistakes",
+   "blocks": [
+    {
+     "points": [
+      "Pronouncing the n or m: *bon* said /bɔn/. That is the feminine, *bonne*.",
+      "Adding the *ng* of English *song* at the end.",
+      "Keeping the vowel nasal where it is not: *année* is /ane/, *bonne* is /bɔn/.",
+      "Mixing up /ɑ̃/ and /ɔ̃/: *il est lent* (he is slow) and *il est long* (he is long). Round the lips for *on*.",
+      "Reading -ent on a verb as a nasal vowel: *ils chantent* ends in /t/."
+     ]
+    }
+   ]
+  }
+ ]
+}

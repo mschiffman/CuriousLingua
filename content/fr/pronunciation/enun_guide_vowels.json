@@ -1,0 +1,375 @@
+{
+ "title": "Oral vowels",
+ "subtitle": "The twelve vowel sounds made through the mouth",
+ "level": "a1",
+ "topic": "Enunciation",
+ "type": "grammar",
+ "order": 1,
+ "review": "Rewritten by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/vowel.html, in our own words and with its errors corrected (nez belongs with -ez; deux and d'eux sound the same; beau/bonne and peu/peur are not minimal pairs; in and im are also nasal at the end of a word). The examples and the pronunciations are mine: check them. No audio; the sound pages it goes with have the recordings. The old page's slide deck, video and infographic were not brought over.",
+ "intro": "Each sound has its own page of words to listen to: see \"Goes with this lesson\".",
+ "related": [
+  "fr/pronunciation/enun_i",
+  "fr/pronunciation/enun_e_closed",
+  "fr/pronunciation/enun_e_open",
+  "fr/pronunciation/enun_e_open_er",
+  "fr/pronunciation/enun_a",
+  "fr/pronunciation/enun_a_back",
+  "fr/pronunciation/enun_schwa",
+  "fr/pronunciation/enun_eu_open",
+  "fr/pronunciation/enun_eu_closed",
+  "fr/pronunciation/enun_o_open",
+  "fr/pronunciation/enun_o_closed",
+  "fr/pronunciation/enun_ou",
+  "fr/pronunciation/enun_u",
+  "fr/pronunciation/enun_ui",
+  "fr/pronunciation/enun_guide_nasals"
+ ],
+ "sections": [
+  {
+   "title": "Three habits to change",
+   "blocks": [
+    {
+     "points": [
+      "**No glide.** An English vowel often slides into another one: *go* ends in a little *oo*. A French vowel stays the same from start to finish: *beau* is /bo/, nothing more.",
+      "**The lips do the work.** Rounded or spread lips are the only difference between some pairs of sounds, such as /i/ and /y/. Round them more than feels natural.",
+      "**Every vowel is clear.** English swallows the vowels it does not stress. French gives each syllable its full vowel: *animal* is /a.ni.mal/, three clear vowels."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The twelve sounds",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Sound",
+       "Usual spellings",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "/i/",
+        "i, î, y",
+        "si, île, stylo"
+       ],
+       [
+        "/e/",
+        "é · -er, -ez at the end of a word",
+        "été, parler, nez"
+       ],
+       [
+        "/ɛ/",
+        "è, ê, ai, ei · e before two consonants, or before a final consonant that is pronounced",
+        "père, fête, maison, neige, belle, sec"
+       ],
+       [
+        "/a/",
+        "a, à",
+        "chat, table, là"
+       ],
+       [
+        "/ɑ/",
+        "â",
+        "pâte, âge"
+       ],
+       [
+        "/ə/",
+        "e with no accent, at the end of a syllable",
+        "je, le, petit, demain"
+       ],
+       [
+        "/ø/",
+        "eu, œu",
+        "peu, deux, vœu"
+       ],
+       [
+        "/œ/",
+        "eu, œu",
+        "peur, sœur, neuf"
+       ],
+       [
+        "/o/",
+        "ô, au, eau · o at the end of a word",
+        "hôtel, jaune, beau, vélo"
+       ],
+       [
+        "/ɔ/",
+        "o",
+        "porte, homme, bonne"
+       ],
+       [
+        "/u/",
+        "ou, où, oû",
+        "vous, où, goût"
+       ],
+       [
+        "/y/",
+        "u, û",
+        "tu, sûr"
+       ]
+      ]
+     },
+     "note": "Most speakers in France no longer make /ɑ/: they say *pâte* with the /a/ of *patte*. You will hear it, but you do not need to make it."
+    }
+   ]
+  },
+  {
+   "title": "The letter e",
+   "blocks": [
+    {
+     "label": "/e/",
+     "title": "Closed: é",
+     "text": "Lips spread, jaw nearly closed. Close to the vowel of English *day*, without the glide.",
+     "examples": [
+      {
+       "fr": "été · café · télé",
+       "en": "/ete/ · /kafe/ · /tele/"
+      },
+      {
+       "fr": "parler · chez · nez",
+       "en": "/paʀle/ · /ʃe/ · /ne/ · the endings -er and -ez"
+      },
+      {
+       "fr": "les · des · mes",
+       "en": "/le/ · /de/ · /me/"
+      }
+     ]
+    },
+    {
+     "label": "/ɛ/",
+     "title": "Open: è",
+     "text": "The mouth is more open, as for English *bed*.",
+     "examples": [
+      {
+       "fr": "père · fête · Noël",
+       "en": "/pɛʀ/ · /fɛt/ · /nɔɛl/"
+      },
+      {
+       "fr": "maison · neige",
+       "en": "/mɛzɔ̃/ · /nɛʒ/"
+      },
+      {
+       "fr": "belle · terre · merci",
+       "en": "/bɛl/ · /tɛʀ/ · /mɛʀsi/ · e before two consonants"
+      },
+      {
+       "fr": "sec · avec · chef",
+       "en": "/sɛk/ · /avɛk/ · /ʃɛf/ · e before a final consonant that is pronounced"
+      }
+     ]
+    },
+    {
+     "label": "/ə/",
+     "title": "The mute e",
+     "text": "Short and relaxed, with the lips lightly rounded. In everyday speech it is often dropped altogether.",
+     "examples": [
+      {
+       "fr": "je · le · de",
+       "en": "/ʒə/ · /lə/ · /də/"
+      },
+      {
+       "fr": "petit · demain",
+       "en": "/p(ə)ti/ · /d(ə)mɛ̃/ · often /pti/, /dmɛ̃/"
+      },
+      {
+       "fr": "table · porte",
+       "en": "/tabl/ · /pɔʀt/ · at the end of a word it is silent"
+      }
+     ]
+    },
+    {
+     "note": "At the end of a word, many speakers no longer keep /e/ and /ɛ/ apart: *j'irai* and *j'irais* often sound the same. Inside a word the difference is clear."
+    }
+   ]
+  },
+  {
+   "title": "Closed and open: three pairs",
+   "blocks": [
+    {
+     "text": "/e/ and /ɛ/, /ø/ and /œ/, /o/ and /ɔ/ are the same three vowels with the mouth a little more closed or a little more open. As a rule of thumb, the closed one is heard when the syllable ends on the vowel, and the open one when a consonant sound closes the syllable.",
+     "table": {
+      "head": [
+       "Syllable ends on the vowel",
+       "A consonant closes it"
+      ],
+      "rows": [
+       [
+        "peu /pø/ · deux /dø/",
+        "peur /pœʀ/ · neuf /nœf/"
+       ],
+       [
+        "beau /bo/ · vélo /velo/",
+        "bol /bɔl/ · porte /pɔʀt/"
+       ],
+       [
+        "été /ete/ · chez /ʃe/",
+        "sec /sɛk/ · belle /bɛl/"
+       ]
+      ]
+     },
+     "note": "The spelling can overrule this. *ô* and *au* are /o/ wherever they stand: *côte*, *jaune*, *gauche*. So is *o* before a /z/ sound: *rose*, *chose*. And *-euse* is /øz/: *heureuse*."
+    }
+   ]
+  },
+  {
+   "title": "u and ou",
+   "blocks": [
+    {
+     "label": "/u/",
+     "title": "ou",
+     "text": "Like the vowel of English *food*, shorter, with the lips firmly rounded all the way through.",
+     "examples": [
+      {
+       "fr": "vous · tout · rouge",
+       "en": "/vu/ · /tu/ · /ʀuʒ/"
+      }
+     ]
+    },
+    {
+     "label": "/y/",
+     "title": "u",
+     "text": "English does not have this sound. Say /i/ as in *si* and hold it. Without moving your tongue, round your lips as if for *ou*. What comes out is /y/.",
+     "examples": [
+      {
+       "fr": "tu · rue · sûr",
+       "en": "/ty/ · /ʀy/ · /syʀ/"
+      }
+     ]
+    },
+    {
+     "label": "Compare",
+     "title": "The lips are the same; the tongue moves",
+     "examples": [
+      {
+       "fr": "tu – tout",
+       "en": "/ty/ – /tu/ · you – all"
+      },
+      {
+       "fr": "vu – vous",
+       "en": "/vy/ – /vu/ · seen – you"
+      },
+      {
+       "fr": "rue – roue",
+       "en": "/ʀy/ – /ʀu/ · street – wheel"
+      },
+      {
+       "fr": "dessus – dessous",
+       "en": "/d(ə)sy/ – /d(ə)su/ · on top – underneath"
+      }
+     ],
+     "note": "*Dessus* and *dessous* mean opposite things. This is the pair worth practising."
+    }
+   ]
+  },
+  {
+   "title": "i before n or m",
+   "blocks": [
+    {
+     "text": "*in* and *im* are a nasal vowel, /ɛ̃/, at the end of a word or before another consonant. Before a vowel, or before a second n or m, the i is a plain /i/ and the n or m is pronounced.",
+     "table": {
+      "head": [
+       "Nasal /ɛ̃/",
+       "Plain /i/ + n or m"
+      ],
+      "rows": [
+       [
+        "vin /vɛ̃/ · matin /matɛ̃/",
+        "inutile /inytil/ · image /imaʒ/"
+       ],
+       [
+        "important /ɛ̃pɔʀtɑ̃/ · simple /sɛ̃pl/",
+        "immense /imɑ̃s/ · innocent /inɔsɑ̃/"
+       ]
+      ]
+     },
+     "note": "The guide to nasal vowels has the full rule."
+    }
+   ]
+  },
+  {
+   "title": "Glides: /j/, /ɥ/ and /w/",
+   "blocks": [
+    {
+     "text": "A glide is a very short vowel that slides into the vowel after it, in one syllable.",
+     "table": {
+      "head": [
+       "Sound",
+       "Spellings",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "/j/",
+        "i or y before a vowel · -il, -ille",
+        "piano /pjano/ · bien /bjɛ̃/ · yeux /jø/ · travail /tʀavaj/ · famille /famij/"
+       ],
+       [
+        "/ɥ/",
+        "u before a vowel",
+        "huit /ɥit/ · nuit /nɥi/ · lui /lɥi/"
+       ],
+       [
+        "/w/",
+        "ou before a vowel · oi = /wa/ · oin = /wɛ̃/",
+        "oui /wi/ · Louis /lwi/ · moi /mwa/ · trois /tʀwa/ · loin /lwɛ̃/"
+       ]
+      ]
+     },
+     "points": [
+      "Between two vowels, y counts twice: *voyage* is /vwa.jaʒ/, as if it were written *voi-iage*.",
+      "In *ville*, *mille* and *tranquille*, -ille is /il/, with no /j/."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pairs to practise",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Sounds",
+       "Pairs"
+      ],
+      "rows": [
+       [
+        "/i/ – /y/",
+        "si – su · dit – du · vie – vue"
+       ],
+       [
+        "/y/ – /u/",
+        "tu – tout · vu – vous · rue – roue"
+       ],
+       [
+        "/e/ – /ɛ/",
+        "pré – près · été – était"
+       ],
+       [
+        "/ø/ – /œ/",
+        "jeûne – jeune · veule – veulent"
+       ],
+       [
+        "/o/ – /ɔ/",
+        "paume – pomme · côte – cote · saute – sotte"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Common mistakes",
+   "blocks": [
+    {
+     "points": [
+      "Letting a vowel glide: *beau* said like English *bow*, *thé* like *tay*.",
+      "/u/ for /y/: *tu* said like *tout*, *dessus* like *dessous*.",
+      "Pronouncing a final e: *table* is /tabl/, one syllable.",
+      "Blurring the vowels that are not stressed: *animal* with a weak middle syllable, as in English."
+     ]
+    }
+   ]
+  }
+ ]
+}

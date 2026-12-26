@@ -35,6 +35,13 @@ Silence, in seconds: --pause after every line (1.8), plus --per-second for each 
 is the same after a short line and a long one), --beat more before a scene's last line (0.6: the punchline). The
 French line stays on the screen through its pause. Nothing is recorded again when these change.
 
+The hook. A lesson may open its video with a question that the scenes answer, to give the viewer a reason to stay:
+"video_hook": "Votre train est « supprimé ». C'est une bonne nouvelle ?" (and "video_hook_en", its English, for the
+English subtitles). It is shown in the middle of the first picture before scene 1, and said when it has a take:
+--record makes that take with the others (it is not one of the lesson's clips: it stays beside the raw takes, as
+hook.mp3), in the course's voice or the one named in "video_voice": { "question": "<voice id>" }, as for a panning
+video. --redo 0 makes the hook again. A lesson with no "video_hook" opens on scene 1, as before.
+
 Pictures: one per scene, in <course>-<slug>\\<slug>\\ (or in <course>-<slug>\\ itself), named 1, 2, 3 ... (1.png,
 2.jpg, "3 tram.png"), or in name order when no name begins with a number. A wide picture fills the frame; a tall one
 stands in the middle over a blurred copy of itself. A scene with no picture gets a plain dark frame, and it says so.
@@ -63,6 +70,9 @@ BEAT = 0.6          # more silence before a scene's last line
 LEAD = 1.0          # silence before the first title
 TITLE = 2.5         # a scene's title over its picture, before its first line
 GAP = 1.2           # silence after a scene's last pause, before the next picture
+HOOK_TIME = 4.0     # the hook, when it is only shown: seconds it stays up
+HOOK_TAIL = 1.5     # ... and when it is said: silence after it, the question still up
+HOOK_SIZE = 1.3     # the hook's size, against the captions'
 TITLE_SIZE = 1.7    # a title's size, against the captions'
 PICTURES = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -81,16 +91,26 @@ def pace(L, set_to=None):
         return 1.0
 
 
-def clip_from(L, n, rawf, stretch):
-    """the lesson's clip n from its raw take: slowed (the pitch kept), then levelled like every clip"""
+def hook(L):
+    """the video's opening question: (what is said, its raw take, its take as the video plays it), or None when the lesson has none"""
+    text = lib.spoken(L.get("video_hook") or "")
+    if not text:
+        return None
+    raw = audio.paths(L)[1]
+    return text, os.path.join(raw, "hook_raw.mp3"), os.path.join(raw, "hook.mp3")
+
+
+def clip_from(L, n, rawf, stretch, dest=None):
+    """the lesson's clip n (or dest) from its raw take: slowed (the pitch kept), then levelled like every clip"""
     v = audio.VOICES[L["course"]]
     stereo = L["course"] == "eng"
+    dest = dest or lib.clip_file(L, n)
     if abs(stretch - 1.0) < 0.001:
-        return audio.level(rawf, lib.clip_file(L, n), v["lufs"], stereo=stereo)
+        return audio.level(rawf, dest, v["lufs"], stereo=stereo)
     with tempfile.TemporaryDirectory() as tmp:
         slowed = os.path.join(tmp, "slow.wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", rawf, "-af", f"atempo={stretch:.3f}", slowed], check=True)
-        return audio.level(slowed, lib.clip_file(L, n), v["lufs"], stereo=stereo)
+        return audio.level(slowed, dest, v["lufs"], stereo=stereo)
 
 
 def restretch(L, stretch):
@@ -106,6 +126,9 @@ def restretch(L, stretch):
     for i, n in enumerate(have, 1):
         clip_from(L, n, os.path.join(raw, f"{n:02d}.mp3"), stretch)
         print(f"\r   {i} of {len(have)}", end="", flush=True)
+    h = hook(L)
+    if h and os.path.exists(h[1]):
+        clip_from(L, 0, h[1], stretch, h[2])
     audio.changed(L, have)
     after = sum(audio.duration(lib.clip_file(L, n)) for n in have)
     print(f"\r{L['id']}: {len(have)} clips made again at {stretch} of the recorded pace ({before:.0f} s of sound before, {after:.0f} s now). No characters used.")
@@ -123,21 +146,25 @@ def record(L, speed, redo, test):
     os.makedirs(media, exist_ok=True)
     os.makedirs(raw, exist_ok=True)
     tx, speaker, per, stretch = audio.texts(L), audio.who(L), L.get("voice", {}), pace(L)
-    unknown = [n for n in redo if n not in tx]
+    h = hook(L)
+    unknown = [n for n in redo if n not in tx and not (n == 0 and h)]
     if unknown:
-        sys.exit(f"--redo: no line {', '.join(map(str, unknown))} (the lesson has lines 1 to {len(tx)})")
+        sys.exit(f"--redo: no line {', '.join(map(str, unknown))} (the lesson has lines 1 to {len(tx)}" + ("; 0 is the hook)" if h else ")"))
     todo = [n for n in tx if n in redo or not os.path.exists(lib.clip_file(L, n))]
     if test:
         todo = todo[:1]
-    if not todo:
+    ask = bool(h) and not test and (0 in redo or not os.path.exists(h[1]))   # the opening question has a take of its own
+    if not todo and not ask:
         print(f"{L['id']}: every line has its take ({len(tx)}). A new one: --redo and the line's number.")
         return
-    size = sum(len(tx[n]) for n in todo)
+    size = sum(len(tx[n]) for n in todo) + (len(h[0]) if ask else 0)
     print(f"{L['id']}: {len(todo)} take(s) to make, about {size:,} characters" + (f"; each slowed to {stretch} of its pace afterwards" if abs(stretch - 1.0) > 0.001 else ""))
     for n in todo[:5]:
         print(f"   {n:02d}  {L['speakers'].get(speaker.get(n), speaker.get(n) or ''):<12} {tx[n]}")
     if len(todo) > 5:
         print(f"   ... and {len(todo) - 5} more")
+    if ask:
+        print(f"   and the hook: {h[0]}")
     try:
         left, limit = audio.balance()
         print(f"ElevenLabs: {left:,} characters left of {limit:,}")
@@ -162,10 +189,16 @@ def record(L, speed, redo, test):
         got = clip_from(L, n, rawf, stretch)
         audio.changed(L, [n])
         print(f"{n:02d}.mp3 {got:6.1f} LUFS  {tx[n]}")
+    if ask:
+        voice = (L.get("video_voice") or {}).get("question") or audio.narrator(L)[0]
+        audio.tts(h[0], voice, audio.narrator(L)[1], h[1], speed=None if abs(speed - 1.0) < 0.001 else speed)
+        got = clip_from(L, 0, h[1], stretch, h[2])
+        print(f"hook   {got:6.1f} LUFS  {h[0]}")
     if test:
         print(f"Listen to {lib.clip_file(L, todo[0])}. Good: run it again without --test. The pace is set afterwards, for all the takes at once: --stretch 0.8.")
         return
-    audio.whisper(L, todo)
+    if todo:
+        audio.whisper(L, todo)
     left = audio.missing(L)
     print(f"{L['id']}: {len(todo)} take(s) made, {len(left)} line(s) still without one.")
     if left:
@@ -263,6 +296,15 @@ def build(L, root, pause, per_second, beat, draft):
 
     tr, titles, starts, subs = pan_video.Track(), [], [], []
     tr.t = LEAD
+    h, opening, said = hook(L), None, False
+    if h:   # the opening question, over the first picture
+        a = tr.t
+        d = tr.say(h[2]) if os.path.exists(h[2]) else 0.0
+        said = d > 0
+        b = a + (d + HOOK_TAIL if said else HOOK_TIME)
+        opening = (a, b, L["video_hook"])
+        subs.append((a, b, L["video_hook"], L.get("video_hook_en", "")))
+        tr.t = b + 0.6
     for k, sec in enumerate(secs):
         starts.append(tr.t if k else 0.0)
         if sec.get("title"):
@@ -283,8 +325,10 @@ def build(L, root, pause, per_second, beat, draft):
     speech = tr.t
     total = speech + (mv.END_CARD if link else 0)
     look = mv.PLATFORMS["YouTube"]
-    print(f"  {L['id']:<44} {len(secs)} scenes, {len(subs)} lines, {clock(total)}, {W} x {H}")
+    print(f"  {L['id']:<44} {len(secs)} scenes, {sum(len(x['lines']) for x in secs)} lines, {clock(total)}, {W} x {H}")
     print(f"      pause {pause} s" + (f" + {per_second} s per second of speech" if per_second else "") + f", {beat} s more before each scene's last line")
+    if opening:
+        print("      hook: " + ("said and shown" if said else "shown only (slow_takes.bat makes its take)"))
     without = [str(k + 1) for k, p in enumerate(pics) if not p]
     if without:
         print(f"      no picture for scene {', '.join(without)}: a plain dark frame. Pictures go in {os.path.join(home, name)}, named 1, 2, 3 ...")
@@ -309,6 +353,8 @@ def build(L, root, pause, per_second, beat, draft):
         mv.write_captions(Path(tmp) / "captions.ass", tr.cues, W, H, look["bottom"][mv.SLIDES], look["box"][mv.SLIDES], look.get("side"), link, speech, total)
         size = round(H * mv.WIDE["font_size"] * TITLE_SIZE)
         with open(os.path.join(tmp, "captions.ass"), "a", encoding="utf-8") as f:   # the scene titles: the captions' own style, bigger, in the middle
+            if opening:
+                f.write(f"Dialogue: 2,{mv.ass_time(opening[0])},{mv.ass_time(opening[1])},Cap,,0,0,0,,{{\\an5\\pos({W // 2},{round(H * 0.45)})\\fs{round(H * mv.WIDE['font_size'] * HOOK_SIZE)}\\b1\\fad(300,300)}}{opening[2]}\n")
             for a, b, text in titles:
                 f.write(f"Dialogue: 2,{mv.ass_time(a)},{mv.ass_time(b)},Cap,,0,0,0,,{{\\an5\\pos({W // 2},{round(H * 0.42)})\\fs{size}\\b1\\fad(300,300)}}{text}\n")
         with wave.open(os.path.join(tmp, "sound.wav"), "wb") as w:

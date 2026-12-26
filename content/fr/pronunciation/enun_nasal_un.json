@@ -1,0 +1,107 @@
+{
+ "title": "The nasal sound /œ̃/",
+ "subtitle": "un, lundi, parfum",
+ "level": "a1",
+ "topic": "Enunciation",
+ "order": 18,
+ "type": "words",
+ "review": "Brought over by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/œ̃/index.html: the words, pronunciations, meanings and recordings are the old ones (m4a clips already in media\\phonetics\\œ̃\\). The notes on how to make the sound are new and mine. Not checked by ear: listen to the clips. The quiz shows spellings, so two words on a page that sound alike can both be offered.",
+ "intro": "Tap a word to hear it, and say it aloud. Then try the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "phonetics/œ̃/",
+ "listen_pick": "fr",
+ "notes": [
+  "A nasal vowel: the air goes out through the nose and the mouth together, and the n or m after the vowel is not pronounced.",
+  "By tradition it is /œ/ said through the nose. Most speakers in France now say /ɛ̃/ in these words, so that brun has the vowel of vin. Both are correct."
+ ],
+ "groups": [
+  {
+   "title": "un, um",
+   "words": [
+    {
+     "fr": "à jeun",
+     "ipa": "/aʒœ̃/",
+     "en": "on an empty stomach",
+     "audio": "01-à jeun.m4a"
+    },
+    {
+     "fr": "aucun",
+     "ipa": "/okœ̃/",
+     "en": "none, not any",
+     "audio": "02-aucun.m4a"
+    },
+    {
+     "fr": "brun",
+     "ipa": "/bʀœ̃/",
+     "en": "brown",
+     "audio": "03-brun.m4a"
+    },
+    {
+     "fr": "chacun",
+     "ipa": "/ʃakœ̃/",
+     "en": "each one",
+     "audio": "04-chacun.m4a"
+    },
+    {
+     "fr": "commun",
+     "ipa": "/kɔmœ̃/",
+     "en": "common",
+     "audio": "05-commun.m4a"
+    },
+    {
+     "fr": "défunt",
+     "ipa": "/defœ̃/",
+     "en": "deceased",
+     "audio": "06-défunt.m4a"
+    },
+    {
+     "fr": "emprunt",
+     "ipa": "/ɑ̃pʀœ̃/",
+     "en": "loan, borrowing",
+     "audio": "07-emprunt.m4a"
+    },
+    {
+     "fr": "humble",
+     "ipa": "/œ̃bl/",
+     "en": "humble",
+     "audio": "08-humble.m4a"
+    },
+    {
+     "fr": "importun",
+     "ipa": "/ɛ̃pɔʀtœ̃/",
+     "en": "bothersome",
+     "audio": "09-importun.m4a"
+    },
+    {
+     "fr": "lundi",
+     "ipa": "/lœ̃di/",
+     "en": "Monday",
+     "audio": "10-lundi.m4a"
+    },
+    {
+     "fr": "opportun",
+     "ipa": "/ɔpɔʀtœ̃/",
+     "en": "opportune",
+     "audio": "11-opportun.m4a"
+    },
+    {
+     "fr": "parfum",
+     "ipa": "/paʀfœ̃/",
+     "en": "perfume / flavor",
+     "audio": "12-parfum.m4a"
+    },
+    {
+     "fr": "quelqu'un",
+     "ipa": "/kɛlkœ̃/",
+     "en": "somebody / anybody",
+     "audio": "13-quelqu'un.m4a"
+    },
+    {
+     "fr": "un",
+     "ipa": "/œ̃/",
+     "en": "one",
+     "audio": "14-un.m4a"
+    }
+   ]
+  }
+ ]
+}

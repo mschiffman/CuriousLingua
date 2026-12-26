@@ -1,0 +1,345 @@
+{
+ "title": "Consonants",
+ "subtitle": "Silent letters, and the letters that do not sound as in English",
+ "level": "a1",
+ "topic": "Enunciation",
+ "type": "grammar",
+ "order": 3,
+ "review": "Rewritten by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/consonant.html, in our own words and with its errors corrected (ç is used before a, o and u because c is already soft before e, i and y; question is /kɛstjɔ̃/, and ti is /t/ in many common words). The examples and the pronunciations are mine: check them. No audio; the sound pages it goes with have the recordings. The old page's slide deck, video and infographic were not brought over.",
+ "intro": "The sounds /ʀ/ and /ɲ/ have their own pages of words to listen to: see \"Goes with this lesson\".",
+ "related": [
+  "fr/pronunciation/enun_r_front",
+  "fr/pronunciation/enun_r_middle",
+  "fr/pronunciation/enun_r_end",
+  "fr/pronunciation/enun_gn",
+  "fr/pronunciation/enun_guide_liaison"
+ ],
+ "sections": [
+  {
+   "title": "Silent letters",
+   "blocks": [
+    {
+     "label": "1",
+     "title": "A final consonant is usually silent",
+     "examples": [
+      {
+       "fr": "Paris · petit · grand",
+       "en": "/paʀi/ · /p(ə)ti/ · /ɡʀɑ̃/"
+      },
+      {
+       "fr": "trop · deux · nez",
+       "en": "/tʀo/ · /dø/ · /ne/"
+      },
+      {
+       "fr": "les amis · ils parlent",
+       "en": "/lez‿ami/ · /il paʀl/ · the s of the plural and the -ent of verbs are silent too"
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "title": "Except c, r, f and l",
+     "text": "The four consonants of the English word *CaReFuL* are usually pronounced at the end of a word.",
+     "examples": [
+      {
+       "fr": "avec · sac",
+       "en": "/avɛk/ · /sak/"
+      },
+      {
+       "fr": "pour · mer · hiver",
+       "en": "/puʀ/ · /mɛʀ/ · /ivɛʀ/"
+      },
+      {
+       "fr": "neuf · chef",
+       "en": "/nœf/ · /ʃɛf/"
+      },
+      {
+       "fr": "sel · avril",
+       "en": "/sɛl/ · /avʀil/"
+      }
+     ],
+     "points": [
+      "The -er of an infinitive is /e/, with no r: *parler*, *manger*. So is the -er of most longer words: *premier*, *boulanger*, *janvier*.",
+      "Silent c: *blanc*, *porc*, *estomac*, *tabac*.",
+      "Silent f and l: *clef* /kle/, *nerf* /nɛʀ/, *gentil* /ʒɑ̃ti/, *outil* /uti/."
+     ]
+    },
+    {
+     "label": "3",
+     "title": "A final e is silent, and wakes the consonant before it",
+     "examples": [
+      {
+       "fr": "petit – petite",
+       "en": "/p(ə)ti/ – /p(ə)tit/"
+      },
+      {
+       "fr": "grand – grande",
+       "en": "/ɡʀɑ̃/ – /ɡʀɑ̃d/"
+      },
+      {
+       "fr": "français – française",
+       "en": "/fʀɑ̃sɛ/ – /fʀɑ̃sɛz/"
+      }
+     ],
+     "note": "This is how you hear that an adjective is feminine."
+    },
+    {
+     "label": "4",
+     "title": "Short words that keep their last consonant",
+     "text": "There is no rule for these; they are common, so they are quickly learned.",
+     "examples": [
+      {
+       "fr": "bus · fils · sens",
+       "en": "/bys/ · /fis/ · /sɑ̃s/"
+      },
+      {
+       "fr": "sept · huit · net",
+       "en": "/sɛt/ · /ɥit/ · /nɛt/"
+      },
+      {
+       "fr": "sud · ouest · est",
+       "en": "/syd/ · /wɛst/ · /ɛst/ · south, west, east"
+      }
+     ]
+    },
+    {
+     "label": "5",
+     "title": "h is never pronounced",
+     "examples": [
+      {
+       "fr": "hôtel · homme · heure",
+       "en": "/otɛl/ · /ɔm/ · /œʀ/"
+      },
+      {
+       "fr": "thé · théâtre",
+       "en": "/te/ · /teatʀ/ · th is a plain /t/"
+      }
+     ],
+     "note": "Some words begin with an *h aspiré*, which is just as silent but blocks liaison: *les | héros*. The liaison guide has the list."
+    }
+   ]
+  },
+  {
+   "title": "Letters that do not sound as in English",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Written",
+       "Sound",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "ch",
+        "/ʃ/, the sh of *shoe*",
+        "chat, chose, acheter"
+       ],
+       [
+        "j",
+        "/ʒ/, the s of *pleasure*",
+        "je, déjà, jour"
+       ],
+       [
+        "qu",
+        "/k/, with no /w/",
+        "qui, quatre, musique"
+       ],
+       [
+        "th",
+        "/t/",
+        "thé, maths"
+       ],
+       [
+        "ph",
+        "/f/",
+        "photo, pharmacie"
+       ],
+       [
+        "gn",
+        "/ɲ/, the ny of *canyon*",
+        "montagne, gagner"
+       ],
+       [
+        "ç",
+        "/s/",
+        "ça, français, leçon"
+       ],
+       [
+        "x",
+        "/ks/, or /ɡz/ in ex- before a vowel",
+        "taxi /taksi/ · examen /ɛɡzamɛ̃/"
+       ],
+       [
+        "r",
+        "/ʀ/, at the back of the mouth",
+        "rouge, merci, pour"
+       ]
+      ]
+     },
+     "points": [
+      "In words that come from Greek, ch is /k/: *orchestre* /ɔʀkɛstʀ/, *écho*, *chorale*.",
+      "p, t and k are said without the little puff of air that follows them in English: *papa*, *thé*, *qui*. Hold a hand in front of your mouth: you should feel almost nothing."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "c and g: hard or soft",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Before a, o, u, or a consonant",
+       "Before e, i, y"
+      ],
+      "rows": [
+       [
+        "c",
+        "/k/ · café, comme, cuisine, clé",
+        "/s/ · ce, citron, cycle"
+       ],
+       [
+        "g",
+        "/ɡ/ · gare, gomme, légume, grand",
+        "/ʒ/ · genou, gilet, gym"
+       ]
+      ]
+     }
+    },
+    {
+     "label": "Keeping c soft",
+     "title": "ç",
+     "text": "A cedilla keeps c as /s/ before a, o and u. It is never written before e, i or y: there c is soft already.",
+     "examples": [
+      {
+       "fr": "ça · français · garçon · reçu",
+       "en": "/sa/ · /fʀɑ̃sɛ/ · /ɡaʀsɔ̃/ · /ʀ(ə)sy/"
+      }
+     ]
+    },
+    {
+     "label": "Keeping g soft",
+     "title": "ge",
+     "text": "An e that is not pronounced keeps g as /ʒ/ before a and o.",
+     "examples": [
+      {
+       "fr": "nous mangeons · Georges",
+       "en": "/mɑ̃ʒɔ̃/ · /ʒɔʀʒ/"
+      }
+     ]
+    },
+    {
+     "label": "Keeping g hard",
+     "title": "gu",
+     "text": "A u that is not pronounced keeps g as /ɡ/ before e and i.",
+     "examples": [
+      {
+       "fr": "guerre · guitare · longue",
+       "en": "/ɡɛʀ/ · /ɡitaʀ/ · /lɔ̃ɡ/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "s or ss",
+   "blocks": [
+    {
+     "text": "Between two vowels, one s is /z/ and two are /s/. Everywhere else, s is /s/: *sac*, *danser*, *rester*.",
+     "examples": [
+      {
+       "fr": "poison – poisson",
+       "en": "/pwazɔ̃/ – /pwasɔ̃/ · poison – fish"
+      },
+      {
+       "fr": "désert – dessert",
+       "en": "/dezɛʀ/ – /desɛʀ/ · desert – dessert"
+      },
+      {
+       "fr": "cousin – coussin",
+       "en": "/kuzɛ̃/ – /kusɛ̃/ · cousin – cushion"
+      },
+      {
+       "fr": "base – basse",
+       "en": "/baz/ – /bas/ · base – low"
+      }
+     ],
+     "note": "Worth getting right before ordering the fish."
+    }
+   ]
+  },
+  {
+   "title": "ti: /t/ or /s/",
+   "blocks": [
+    {
+     "label": "/s/",
+     "title": "In -tion, -tial, -tiel, -tient, -tieux",
+     "text": "The ending -tion is /sjɔ̃/, two sounds, not the *shun* of English.",
+     "examples": [
+      {
+       "fr": "nation · attention · solution",
+       "en": "/nasjɔ̃/ · /atɑ̃sjɔ̃/ · /sɔlysjɔ̃/"
+      },
+      {
+       "fr": "initial · partiel · patient · ambitieux",
+       "en": "/inisjal/ · /paʀsjɛl/ · /pasjɑ̃/ · /ɑ̃bisjø/"
+      },
+      {
+       "fr": "démocratie",
+       "en": "/demɔkʀasi/"
+      }
+     ]
+    },
+    {
+     "label": "/t/",
+     "title": "After s, and in many everyday words",
+     "text": "After an s, ti is always /t/. It is also /t/ in a good number of common words, which have to be learned one by one.",
+     "examples": [
+      {
+       "fr": "question · gestion",
+       "en": "/kɛstjɔ̃/ · /ʒɛstjɔ̃/ · after s"
+      },
+      {
+       "fr": "amitié · moitié · pitié",
+       "en": "/amitje/ · /mwatje/ · /pitje/"
+      },
+      {
+       "fr": "partie · sortie · métier · entier",
+       "en": "/paʀti/ · /sɔʀti/ · /metje/ · /ɑ̃tje/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Double consonants and -ill-",
+   "blocks": [
+    {
+     "text": "A doubled consonant is said once: *femme* /fam/, *belle* /bɛl/, *appeler* /ap(ə)le/, *arriver* /aʀive/.",
+     "points": [
+      "After a vowel, -il and -ill- are /j/: *travail* /tʀavaj/, *soleil* /sɔlɛj/, *feuille* /fœj/.",
+      "After a consonant, -ill- is /ij/: *fille* /fij/, *famille* /famij/, *billet* /bijɛ/.",
+      "Three common words keep an /l/: *ville* /vil/, *mille* /mil/, *tranquille* /tʀɑ̃kil/."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Common mistakes",
+   "blocks": [
+    {
+     "points": [
+      "Pronouncing a final consonant: *Paris* with an s, *trop* with a p, *ils parlent* with /ɑ̃/.",
+      "Pronouncing the r of an infinitive: *parler* is /paʀle/.",
+      "*qu* said /kw/: *qui* is /ki/, *quatre* is /katʀ/.",
+      "-tion said *shun*: *nation* is /nasjɔ̃/.",
+      "One s for two: *poisson* said like *poison*.",
+      "An English r, made with the tip of the tongue. The French one is made at the back of the mouth."
+     ]
+    }
+   ]
+  }
+ ]
+}

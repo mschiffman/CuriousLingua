@@ -1,0 +1,196 @@
+{
+ "title": "The sound /a/",
+ "subtitle": "ami, ça, baguette",
+ "level": "a1",
+ "topic": "Enunciation",
+ "order": 8,
+ "type": "words",
+ "review": "Brought over by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/a/index.html: the words, pronunciations, meanings and recordings are the old ones (m4a clips already in media\\phonetics\\a\\). The notes on how to make the sound are new and mine. Not checked by ear: listen to the clips. The quiz shows spellings, so two words on a page that sound alike can both be offered.",
+ "intro": "Tap a word to hear it, and say it aloud. Then try the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "phonetics/a/",
+ "listen_pick": "fr",
+ "notes": [
+  "An open vowel, between the vowels of English \"cat\" and \"father\". Open the jaw and keep the tongue low and forward."
+ ],
+ "groups": [
+  {
+   "title": "Words with /a/",
+   "words": [
+    {
+     "fr": "à",
+     "ipa": "/a/",
+     "en": "at / in / to / by",
+     "audio": "01-à.m4a"
+    },
+    {
+     "fr": "accord",
+     "ipa": "/akɔʀ/",
+     "en": "agreement",
+     "audio": "02-accord.m4a"
+    },
+    {
+     "fr": "adore",
+     "ipa": "/adɔʀ/",
+     "en": "to love",
+     "audio": "03-adore.m4a"
+    },
+    {
+     "fr": "ami",
+     "ipa": "/ami/",
+     "en": "friend",
+     "audio": "04-ami.m4a"
+    },
+    {
+     "fr": "appel",
+     "ipa": "/apɛl/",
+     "en": "call / phone call",
+     "audio": "05-appel.m4a"
+    },
+    {
+     "fr": "arrêt",
+     "ipa": "/aʀɛ/",
+     "en": "stop",
+     "audio": "06-arrêt.m4a"
+    },
+    {
+     "fr": "attends",
+     "ipa": "/atɑ̃/",
+     "en": "to wait",
+     "audio": "07-attends.m4a"
+    },
+    {
+     "fr": "avec",
+     "ipa": "/avɛk/",
+     "en": "with",
+     "audio": "08-avec.m4a"
+    },
+    {
+     "fr": "baguette",
+     "ipa": "/baɡɛt/",
+     "en": "stick of French bread",
+     "audio": "09-baguette.m4a"
+    },
+    {
+     "fr": "bateau",
+     "ipa": "/bato/",
+     "en": "boat",
+     "audio": "10-bateau.m4a"
+    },
+    {
+     "fr": "ça",
+     "ipa": "/sa/",
+     "en": "this / that / it",
+     "audio": "11-ça.m4a"
+    },
+    {
+     "fr": "date",
+     "ipa": "/dat/",
+     "en": "date",
+     "audio": "12-date.m4a"
+    },
+    {
+     "fr": "flasher",
+     "ipa": "/flaʃe/",
+     "en": "to fall for sb",
+     "audio": "13-flasher.m4a"
+    },
+    {
+     "fr": "garçon",
+     "ipa": "/ɡaʀsɔ̃/",
+     "en": "boy",
+     "audio": "14-garçon.m4a"
+    },
+    {
+     "fr": "grave",
+     "ipa": "/ɡʀav/",
+     "en": "serious / deep",
+     "audio": "15-grave.m4a"
+    },
+    {
+     "fr": "mal",
+     "ipa": "/mal/",
+     "en": "bad / wrong",
+     "audio": "16-mal.m4a"
+    },
+    {
+     "fr": "mandat",
+     "ipa": "/mɑ̃da/",
+     "en": "mandate / postal order / money order",
+     "audio": "17-mandat.m4a"
+    },
+    {
+     "fr": "match",
+     "ipa": "/matʃ/",
+     "en": "match",
+     "audio": "18-match.m4a"
+    },
+    {
+     "fr": "math",
+     "ipa": "/mat/",
+     "en": "math",
+     "audio": "19-math.m4a"
+    },
+    {
+     "fr": "naturel",
+     "ipa": "/natyʀɛl/",
+     "en": "natural",
+     "audio": "20-naturel.m4a"
+    },
+    {
+     "fr": "parent",
+     "ipa": "/paʀɑ̃/",
+     "en": "parent / relative",
+     "audio": "21-parent.m4a"
+    },
+    {
+     "fr": "parler",
+     "ipa": "/paʀle/",
+     "en": "to speak / talk",
+     "audio": "22-parler.m4a"
+    },
+    {
+     "fr": "place",
+     "ipa": "/plas/",
+     "en": "place",
+     "audio": "23-place.m4a"
+    },
+    {
+     "fr": "rater",
+     "ipa": "/ʀate/",
+     "en": "to miss / fail",
+     "audio": "24-rater.m4a"
+    },
+    {
+     "fr": "retard",
+     "ipa": "/ʀ(ə)taʀ/",
+     "en": "delay",
+     "audio": "25-retard.m4a"
+    },
+    {
+     "fr": "salon",
+     "ipa": "/salɔ̃/",
+     "en": "living room",
+     "audio": "26-salon.m4a"
+    },
+    {
+     "fr": "terrasse",
+     "ipa": "/teʀas/",
+     "en": "terrace",
+     "audio": "27-terrasse.m4a"
+    },
+    {
+     "fr": "travail",
+     "ipa": "/tʀavaj/",
+     "en": "work",
+     "audio": "28-travail.m4a"
+    },
+    {
+     "fr": "vacances",
+     "ipa": "/vakɑ̃s/",
+     "en": "vacation",
+     "audio": "29-vacances.m4a"
+    }
+   ]
+  }
+ ]
+}

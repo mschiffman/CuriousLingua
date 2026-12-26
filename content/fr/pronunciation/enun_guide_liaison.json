@@ -1,0 +1,533 @@
+{
+ "title": "Liaison",
+ "subtitle": "When a silent final consonant is pronounced",
+ "level": "a2",
+ "topic": "Enunciation",
+ "type": "grammar",
+ "order": 104,
+ "review": "Rewritten by Claude (Fable) on 26 December 2026 from the old LANGUAGES page fr/enunciation/liaison.html, in our own words and with its errors corrected (bien sûr and quel âge are not liaisons; bon ami is /bɔn‿ami/; premier étage is /pʀəmjɛʀ‿etaʒ/). The examples and the pronunciations are mine: check them. No audio. The old page's slide deck, video and infographic were not brought over.",
+ "intro": "In the examples, ‿ marks a liaison and | marks a place where there is none.",
+ "sections": [
+  {
+   "title": "What liaison is",
+   "blocks": [
+    {
+     "text": "Many French words end in a consonant that is not pronounced: *les*, *petit*, *nous*. When the next word begins with a vowel sound, that consonant is often pronounced after all, as the first sound of the next word. That is liaison.",
+     "examples": [
+      {
+       "fr": "les‿amis",
+       "en": "/le.za.mi/ · the friends"
+      },
+      {
+       "fr": "un petit‿ami",
+       "en": "/œ̃ p(ə).ti.ta.mi/ · a boyfriend"
+      },
+      {
+       "fr": "nous‿avons",
+       "en": "/nu.za.vɔ̃/ · we have"
+      }
+     ],
+     "points": [
+      "**Required**: in some places it is always made.",
+      "**Forbidden**: in some places it is never made.",
+      "**Optional**: everywhere else it is a matter of style. The more careful the speech, the more liaisons."
+     ]
+    },
+    {
+     "label": "Not the same thing",
+     "title": "A consonant that is always pronounced",
+     "text": "In *quel âge* and *avec elle*, the l and the c are pronounced whatever follows; they simply run on into the next word. Liaison is only about consonants that are silent the rest of the time."
+    }
+   ]
+  },
+  {
+   "title": "Which sound you hear",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Written",
+       "Heard",
+       "Example",
+       "Pronunciation"
+      ],
+      "rows": [
+       [
+        "s, x, z",
+        "/z/",
+        "les‿amis · deux‿ans · chez‿elle",
+        "/lez‿ami/ · /døz‿ɑ̃/ · /ʃez‿ɛl/"
+       ],
+       [
+        "t, d",
+        "/t/",
+        "petit‿ami · grand‿homme · quand‿il",
+        "/p(ə)tit‿ami/ · /ɡʀɑ̃t‿ɔm/ · /kɑ̃t‿il/"
+       ],
+       [
+        "n",
+        "/n/",
+        "un‿ami · on‿a · en‿été",
+        "/œ̃n‿ami/ · /ɔ̃n‿a/ · /ɑ̃n‿ete/"
+       ],
+       [
+        "r",
+        "/ʀ/",
+        "premier‿étage · dernier‿étage",
+        "/pʀəmjɛʀ‿etaʒ/ · /dɛʀnjɛʀ‿etaʒ/"
+       ]
+      ]
+     },
+     "note": "A written d is heard as /t/, never /d/: *un grand‿homme* is /ɡʀɑ̃t‿ɔm/. Liaison with r is rare: *premier*, *dernier*, *léger*."
+    },
+    {
+     "label": "After a nasal vowel",
+     "title": "mon ami, but bon ami",
+     "text": "After *un*, *mon*, *ton*, *son*, *on*, *en*, *bien* and *rien*, the vowel stays nasal and an /n/ is added. After *bon*, and after adjectives such as *plein*, *ancien*, *prochain*, *certain* and *moyen*, the vowel stops being nasal: *bon ami* sounds exactly like *bonne amie*.",
+     "examples": [
+      {
+       "fr": "mon‿ami",
+       "en": "/mɔ̃n‿ami/ · the vowel stays nasal"
+      },
+      {
+       "fr": "bon‿appétit",
+       "en": "/bɔn‿apeti/ · the vowel is no longer nasal"
+      },
+      {
+       "fr": "en plein‿air",
+       "en": "/ɑ̃ plɛn‿ɛʀ/ · outdoors"
+      },
+      {
+       "fr": "le Moyen‿Âge",
+       "en": "/mwajɛn‿ɑʒ/ · the Middle Ages"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Required",
+   "blocks": [
+    {
+     "label": "1",
+     "title": "A small word before its noun",
+     "text": "Articles, possessives, demonstratives and numbers, before a noun or an adjective.",
+     "examples": [
+      {
+       "fr": "les‿enfants",
+       "en": "the children"
+      },
+      {
+       "fr": "mes‿amis",
+       "en": "my friends"
+      },
+      {
+       "fr": "ces‿idées",
+       "en": "these ideas"
+      },
+      {
+       "fr": "un‿homme",
+       "en": "a man"
+      },
+      {
+       "fr": "trois‿heures",
+       "en": "three o'clock"
+      },
+      {
+       "fr": "aux‿États-Unis",
+       "en": "in the United States"
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "title": "An adjective before its noun",
+     "examples": [
+      {
+       "fr": "un petit‿effort",
+       "en": "a small effort"
+      },
+      {
+       "fr": "un grand‿arbre",
+       "en": "a big tree"
+      },
+      {
+       "fr": "de bons‿amis",
+       "en": "good friends"
+      },
+      {
+       "fr": "un gros‿orage",
+       "en": "a big storm"
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "title": "A pronoun and its verb",
+     "text": "Before the verb, and after it when the order is turned round.",
+     "examples": [
+      {
+       "fr": "nous‿avons",
+       "en": "we have"
+      },
+      {
+       "fr": "ils‿ont",
+       "en": "they have"
+      },
+      {
+       "fr": "on‿arrive",
+       "en": "we're coming"
+      },
+      {
+       "fr": "je les‿aime",
+       "en": "I love them"
+      },
+      {
+       "fr": "Vient‿elle ?",
+       "en": "Is she coming?"
+      },
+      {
+       "fr": "Allez‿y !",
+       "en": "Go ahead!"
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "title": "After a short preposition or adverb",
+     "text": "Words of one syllable: *en*, *dans*, *chez*, *sous*, *sans*, *très*, *plus*, *quand*.",
+     "examples": [
+      {
+       "fr": "en‿avion",
+       "en": "by plane"
+      },
+      {
+       "fr": "dans‿une heure",
+       "en": "in an hour"
+      },
+      {
+       "fr": "chez‿eux",
+       "en": "at their place"
+      },
+      {
+       "fr": "sans‿argent",
+       "en": "without money"
+      },
+      {
+       "fr": "très‿important",
+       "en": "very important"
+      },
+      {
+       "fr": "quand‿il arrive",
+       "en": "when he arrives"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forbidden",
+   "blocks": [
+    {
+     "label": "1",
+     "title": "After a singular noun",
+     "examples": [
+      {
+       "fr": "un étudiant | américain",
+       "en": "an American student"
+      },
+      {
+       "fr": "le train | arrive",
+       "en": "the train is coming"
+      },
+      {
+       "fr": "un enfant | adorable",
+       "en": "a lovely child"
+      }
+     ]
+    },
+    {
+     "label": "2",
+     "title": "After et",
+     "examples": [
+      {
+       "fr": "un café et | un thé",
+       "en": "a coffee and a tea"
+      },
+      {
+       "fr": "lui et | elle",
+       "en": "he and she"
+      },
+      {
+       "fr": "vingt et | un",
+       "en": "twenty-one"
+      }
+     ]
+    },
+    {
+     "label": "3",
+     "title": "Before an h aspiré",
+     "text": "See the section on h below.",
+     "examples": [
+      {
+       "fr": "les | héros",
+       "en": "the heroes"
+      },
+      {
+       "fr": "des | haricots",
+       "en": "beans"
+      },
+      {
+       "fr": "en | haut",
+       "en": "upstairs, at the top"
+      }
+     ]
+    },
+    {
+     "label": "4",
+     "title": "Before onze, huit and oui",
+     "text": "Inside a number the liaison comes back: *dix-huit* /diz‿ɥit/, *vingt-huit* /vɛ̃t‿ɥit/.",
+     "examples": [
+      {
+       "fr": "les | onze joueurs",
+       "en": "the eleven players"
+      },
+      {
+       "fr": "dans | huit jours",
+       "en": "in a week"
+      },
+      {
+       "fr": "mais | oui",
+       "en": "of course"
+      }
+     ]
+    },
+    {
+     "label": "5",
+     "title": "After ils, elles and on in a question",
+     "text": "When the pronoun comes after its verb, it does not link to what follows.",
+     "examples": [
+      {
+       "fr": "Sont-ils | arrivés ?",
+       "en": "Have they arrived?"
+      },
+      {
+       "fr": "A-t-on | essayé ?",
+       "en": "Has anyone tried?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optional",
+   "blocks": [
+    {
+     "text": "In all other places both are correct. The liaison is heard on the news, in speeches and in reading aloud; in conversation at home it is mostly left out. If you are not sure, leave it out: it is the natural choice in everyday French.",
+     "points": [
+      "After a plural noun: *des enfants (‿) adorables*",
+      "After a verb: *je suis (‿) allé*, *ils sont (‿) arrivés*, *il faut (‿) y aller*",
+      "After *pas* and *mais*: *pas (‿) encore*, *mais (‿) il est tard*",
+      "After a longer preposition or adverb: *pendant (‿) une heure*, *toujours (‿) aussi*"
+     ],
+     "note": "After *c'est* and *il est* most people do make it, even at home: *c'est‿un ami*, *il est‿ici*."
+    }
+   ]
+  },
+  {
+   "title": "The letter h",
+   "blocks": [
+    {
+     "text": "The letter h is never pronounced, but there are two kinds. An **h muet** behaves as if it were not there: liaison is made, and *le* and *la* become *l'*. An **h aspiré** behaves like a consonant: no liaison, and *le* and *la* stay whole. Nothing in the spelling tells them apart, so each word has to be learned; dictionaries mark the h aspiré.",
+     "table": {
+      "head": [
+       "h muet: liaison",
+       "h aspiré: none"
+      ],
+      "rows": [
+       [
+        "les‿hommes · l'homme",
+        "les | héros · le héros"
+       ],
+       [
+        "les‿heures · l'heure",
+        "les | haricots · le haricot"
+       ],
+       [
+        "un‿hôtel · l'hôtel",
+        "les | Hollandais · le Hollandais"
+       ],
+       [
+        "les‿habitudes · l'habitude",
+        "les | hiboux · le hibou"
+       ],
+       [
+        "les‿histoires · l'histoire",
+        "en | haut · la hauteur"
+       ]
+      ]
+     },
+     "note": "Other common words with an h aspiré: *la honte*, *le hasard*, *la haine*, *le hamac*, *la hache*, *la haie*, *le handicap*, *hors*, *huit*. With a liaison, *les héros* would sound like *les zéros*."
+    }
+   ]
+  },
+  {
+   "title": "Numbers",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Number",
+       "Before a vowel",
+       "Pronunciation"
+      ],
+      "rows": [
+       [
+        "deux",
+        "deux‿ans",
+        "/døz‿ɑ̃/"
+       ],
+       [
+        "trois",
+        "trois‿heures",
+        "/tʀwaz‿œʀ/"
+       ],
+       [
+        "six",
+        "six‿ans",
+        "/siz‿ɑ̃/"
+       ],
+       [
+        "dix",
+        "dix‿euros",
+        "/diz‿øʀo/"
+       ],
+       [
+        "neuf",
+        "neuf‿heures · neuf‿ans",
+        "/nœv‿œʀ/ · /nœv‿ɑ̃/"
+       ],
+       [
+        "vingt",
+        "vingt‿ans",
+        "/vɛ̃t‿ɑ̃/"
+       ],
+       [
+        "cent",
+        "cent‿euros",
+        "/sɑ̃t‿øʀo/"
+       ]
+      ]
+     },
+     "note": "The f of *neuf* is heard as /v/ only before *heures* and *ans*: *neuf enfants* is /nœf ɑ̃fɑ̃/."
+    },
+    {
+     "label": "six and dix",
+     "title": "Three pronunciations",
+     "points": [
+      "Alone, or at the end: *J'en ai six.* /sis/ · *Il y en a dix.* /dis/",
+      "Before a consonant: *six chats* /si ʃa/ · *dix jours* /di ʒuʀ/",
+      "Before a vowel: *six‿ans* /siz‿ɑ̃/ · *dix‿ans* /diz‿ɑ̃/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fixed expressions",
+   "blocks": [
+    {
+     "text": "In these the liaison is part of the expression. Learn each one as a single piece.",
+     "table": {
+      "head": [
+       "Expression",
+       "Pronunciation",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "Comment‿allez-vous ?",
+        "/kɔmɑ̃t‿ale vu/",
+        "How are you?"
+       ],
+       [
+        "de temps‿en temps",
+        "/də tɑ̃z‿ɑ̃ tɑ̃/",
+        "from time to time"
+       ],
+       [
+        "de plus‿en plus",
+        "/də plyz‿ɑ̃ ply/",
+        "more and more"
+       ],
+       [
+        "plus‿ou moins",
+        "/plyz‿u mwɛ̃/",
+        "more or less"
+       ],
+       [
+        "tout‿à fait",
+        "/tut‿a fɛ/",
+        "absolutely"
+       ],
+       [
+        "tout‿à l'heure",
+        "/tut‿a lœʀ/",
+        "in a moment, a moment ago"
+       ],
+       [
+        "tout‿à coup",
+        "/tut‿a ku/",
+        "suddenly"
+       ],
+       [
+        "petit‿à petit",
+        "/p(ə)tit‿a p(ə)ti/",
+        "little by little"
+       ],
+       [
+        "c'est-à-dire",
+        "/sɛt‿a diʀ/",
+        "that is to say"
+       ],
+       [
+        "avant‿hier",
+        "/avɑ̃t‿jɛʀ/",
+        "the day before yesterday"
+       ],
+       [
+        "peut-être",
+        "/pøt‿ɛtʀ/",
+        "maybe"
+       ],
+       [
+        "les‿États-Unis",
+        "/lez‿etaz‿yni/",
+        "the United States"
+       ],
+       [
+        "les Champs-Élysées",
+        "/le ʃɑ̃z‿elize/",
+        "the Champs-Élysées"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Common mistakes",
+   "blocks": [
+    {
+     "points": [
+      "A liaison after *et*: *lui et | elle*, never *et‿elle*.",
+      "A liaison before an h aspiré: *les | héros*, never *les‿héros*.",
+      "A /d/ for a written d: *un grand‿homme* is /ɡʀɑ̃t‿ɔm/, not /ɡʀɑ̃d‿ɔm/.",
+      "A required liaison left out: *les‿amis*, *ils‿ont*, *chez‿elle*.",
+      "Every optional liaison made, in a chat with friends: it sounds like reading the news aloud.",
+      "A sound that is not written at all: *quatre enfants* is /katʀ ɑ̃fɑ̃/, with no /z/, because *quatre* has no s."
+     ]
+    }
+   ]
+  }
+ ]
+}
