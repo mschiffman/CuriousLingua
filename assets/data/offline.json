@@ -359,9 +359,33 @@
   "bytes": 938008,
   "v": "05f5275e53"
  },
+ "eng/pronunciation/sounds_ar_or_er": {
+  "bytes": 1126097,
+  "v": "0329f5597a"
+ },
+ "eng/pronunciation/sounds_ay_eye_oy": {
+  "bytes": 1127519,
+  "v": "6d6cc1972d"
+ },
+ "eng/pronunciation/sounds_ear_air": {
+  "bytes": 912122,
+  "v": "7bc712917b"
+ },
+ "eng/pronunciation/sounds_ee_oo": {
+  "bytes": 1161061,
+  "v": "afb1ffcf9b"
+ },
  "eng/pronunciation/sounds_i_o_u": {
   "bytes": 1100397,
   "v": "7474886b61"
+ },
+ "eng/pronunciation/sounds_oh_ow": {
+  "bytes": 980415,
+  "v": "6a14a37192"
+ },
+ "eng/pronunciation/sounds_weak": {
+  "bytes": 926446,
+  "v": "753da6b853"
  },
  "eng/reading/1.10_iHave": {
   "bytes": 1417744,
@@ -1196,8 +1220,8 @@
   "v": "7b6053b165"
  },
  "eng/speaking/e039_getting_around": {
-  "bytes": 6248024,
-  "v": "b24f1e8287"
+  "bytes": 6246523,
+  "v": "206b66d883"
  },
  "eng/vocabulary/chores_exercises": {
   "bytes": 397928,

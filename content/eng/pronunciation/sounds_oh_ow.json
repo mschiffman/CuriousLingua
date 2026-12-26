@@ -1,0 +1,108 @@
+{
+ "title": "Two Sounds in One: oh and ow",
+ "subtitle": "go, nose, boat · cow, house, mouse",
+ "level": "pre-a1",
+ "topic": "Sounds in words",
+ "order": 7,
+ "type": "words",
+ "review": "Written by Claude (Fable) on 26 December 2026 for CEFR Pre-A1, in the design of Short Words: a and e: single short words, heard and repeated, with no rules to learn. Recorded and uploaded on 26 December 2026. Check the Burmese meanings (they are mine) and the IPA (British).",
+ "intro": "Listen to each word and say it. Then play the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "eng/pronunciation/sounds_oh_ow/",
+ "audio_ver": "2612260648",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "listen_pick": "fr",
+ "groups": [
+  {
+   "title": "oh, as in go",
+   "sub": "Your lips get rounder as you say it.",
+   "notes": [
+    "Listen: go, no. Only the first sound changes."
+   ],
+   "words": [
+    {
+     "fr": "go",
+     "ipa": "/ɡəʊ/",
+     "en": "သွားသည်",
+     "audio": "go.mp3"
+    },
+    {
+     "fr": "no",
+     "ipa": "/nəʊ/",
+     "en": "မဟုတ်ဘူး",
+     "audio": "no.mp3"
+    },
+    {
+     "fr": "nose",
+     "ipa": "/nəʊz/",
+     "en": "နှာခေါင်း",
+     "audio": "nose.mp3"
+    },
+    {
+     "fr": "boat",
+     "ipa": "/bəʊt/",
+     "en": "လှေ",
+     "audio": "boat.mp3"
+    },
+    {
+     "fr": "home",
+     "ipa": "/həʊm/",
+     "en": "နေအိမ်",
+     "audio": "home.mp3"
+    },
+    {
+     "fr": "snow",
+     "ipa": "/snəʊ/",
+     "en": "နှင်း",
+     "audio": "snow.mp3"
+    }
+   ]
+  },
+  {
+   "title": "ow, as in cow",
+   "sub": "Open your mouth, then make your lips round.",
+   "notes": [
+    "Listen: house, mouse. Only the first sound changes."
+   ],
+   "words": [
+    {
+     "fr": "cow",
+     "ipa": "/kaʊ/",
+     "en": "နွား",
+     "audio": "cow.mp3"
+    },
+    {
+     "fr": "house",
+     "ipa": "/haʊs/",
+     "en": "အိမ်",
+     "audio": "house.mp3"
+    },
+    {
+     "fr": "mouse",
+     "ipa": "/maʊs/",
+     "en": "ကြွက်",
+     "audio": "mouse.mp3"
+    },
+    {
+     "fr": "brown",
+     "ipa": "/braʊn/",
+     "en": "အညိုရောင်",
+     "audio": "brown.mp3"
+    },
+    {
+     "fr": "mouth",
+     "ipa": "/maʊθ/",
+     "en": "ပါးစပ်",
+     "audio": "mouth.mp3"
+    },
+    {
+     "fr": "down",
+     "ipa": "/daʊn/",
+     "en": "အောက်သို့",
+     "audio": "down.mp3"
+    }
+   ]
+  }
+ ]
+}

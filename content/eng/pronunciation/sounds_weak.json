@@ -1,0 +1,96 @@
+{
+ "title": "The Weak Sound",
+ "subtitle": "banana, sofa · teacher, mother",
+ "level": "a1",
+ "topic": "Sounds in words",
+ "order": 9,
+ "type": "words",
+ "review": "Written by Claude (Fable) on 26 December 2026 for CEFR A1, in the design of Short Words: a and e: single short words, heard and repeated, with no rules to learn. Recorded and uploaded on 26 December 2026. Check the Burmese meanings (they are mine) and the IPA (British).",
+ "intro": "Many English words have one loud part and one soft part. The soft part often has this weak sound. Listen to each word and say it. Then play the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "eng/pronunciation/sounds_weak/",
+ "audio_ver": "2612260648",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "listen_pick": "fr",
+ "groups": [
+  {
+   "title": "a, as in sofa",
+   "sub": "A very short, soft sound. Your mouth is relaxed.",
+   "notes": [
+    "Listen: ba-NA-na. The middle is loud. The first and last a are soft and quick."
+   ],
+   "words": [
+    {
+     "fr": "sofa",
+     "ipa": "/ˈsəʊfə/",
+     "en": "ဆိုဖာ",
+     "audio": "sofa.mp3"
+    },
+    {
+     "fr": "banana",
+     "ipa": "/bəˈnɑːnə/",
+     "en": "ငှက်ပျောသီး",
+     "audio": "banana.mp3"
+    },
+    {
+     "fr": "panda",
+     "ipa": "/ˈpændə/",
+     "en": "ပန်ဒါ",
+     "audio": "panda.mp3"
+    },
+    {
+     "fr": "zebra",
+     "ipa": "/ˈzebrə/",
+     "en": "မြင်းကျား",
+     "audio": "zebra.mp3"
+    }
+   ]
+  },
+  {
+   "title": "er, as in teacher",
+   "sub": "The same soft sound, at the end of the word.",
+   "notes": [
+    "Listen: TEA-cher, MO-ther. The first part is loud. You do not hear the letter r."
+   ],
+   "words": [
+    {
+     "fr": "teacher",
+     "ipa": "/ˈtiːtʃə/",
+     "en": "ဆရာ၊ ဆရာမ",
+     "audio": "teacher.mp3"
+    },
+    {
+     "fr": "mother",
+     "ipa": "/ˈmʌðə/",
+     "en": "မိခင်",
+     "audio": "mother.mp3"
+    },
+    {
+     "fr": "sister",
+     "ipa": "/ˈsɪstə/",
+     "en": "ညီအစ်မ",
+     "audio": "sister.mp3"
+    },
+    {
+     "fr": "water",
+     "ipa": "/ˈwɔːtə/",
+     "en": "ရေ",
+     "audio": "water.mp3"
+    },
+    {
+     "fr": "doctor",
+     "ipa": "/ˈdɒktə/",
+     "en": "ဆရာဝန်",
+     "audio": "doctor.mp3"
+    },
+    {
+     "fr": "tiger",
+     "ipa": "/ˈtaɪɡə/",
+     "en": "ကျား",
+     "audio": "tiger.mp3"
+    }
+   ]
+  }
+ ]
+}

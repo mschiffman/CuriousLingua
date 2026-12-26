@@ -1,0 +1,136 @@
+{
+ "title": "Long Sounds: ar, or and er",
+ "subtitle": "car, star · ball, door · bird, girl",
+ "level": "pre-a1",
+ "topic": "Sounds in words",
+ "order": 5,
+ "type": "words",
+ "review": "Written by Claude (Fable) on 26 December 2026 for CEFR Pre-A1, in the design of Short Words: a and e: single short words, heard and repeated, with no rules to learn. Recorded and uploaded on 26 December 2026. Check the Burmese meanings (they are mine) and the IPA (British).",
+ "intro": "Listen to each word and say it. Then play the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "eng/pronunciation/sounds_ar_or_er/",
+ "audio_ver": "2612260647",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "listen_pick": "fr",
+ "groups": [
+  {
+   "title": "ar, as in car",
+   "sub": "A long sound. Open your mouth wide.",
+   "notes": [
+    "Listen: car, star. You do not hear the letter r."
+   ],
+   "words": [
+    {
+     "fr": "car",
+     "ipa": "/kɑː/",
+     "en": "ကား",
+     "audio": "car.mp3"
+    },
+    {
+     "fr": "star",
+     "ipa": "/stɑː/",
+     "en": "ကြယ်",
+     "audio": "star.mp3"
+    },
+    {
+     "fr": "arm",
+     "ipa": "/ɑːm/",
+     "en": "လက်မောင်း",
+     "audio": "arm.mp3"
+    },
+    {
+     "fr": "farm",
+     "ipa": "/fɑːm/",
+     "en": "လယ်ယာခြံ",
+     "audio": "farm.mp3"
+    },
+    {
+     "fr": "park",
+     "ipa": "/pɑːk/",
+     "en": "ပန်းခြံ",
+     "audio": "park.mp3"
+    }
+   ]
+  },
+  {
+   "title": "or, as in door",
+   "sub": "A long sound. Make your mouth round.",
+   "notes": [
+    "Listen: door, four. They end with the same sound.",
+    "Ball and wall have the same sound, with the letter a."
+   ],
+   "words": [
+    {
+     "fr": "door",
+     "ipa": "/dɔː/",
+     "en": "တံခါး",
+     "audio": "door.mp3"
+    },
+    {
+     "fr": "four",
+     "ipa": "/fɔː/",
+     "en": "လေး",
+     "audio": "four.mp3"
+    },
+    {
+     "fr": "horse",
+     "ipa": "/hɔːs/",
+     "en": "မြင်း",
+     "audio": "horse.mp3"
+    },
+    {
+     "fr": "ball",
+     "ipa": "/bɔːl/",
+     "en": "ဘောလုံး",
+     "audio": "ball.mp3"
+    },
+    {
+     "fr": "wall",
+     "ipa": "/wɔːl/",
+     "en": "နံရံ",
+     "audio": "wall.mp3"
+    }
+   ]
+  },
+  {
+   "title": "er, as in bird",
+   "sub": "A long sound, with your mouth relaxed.",
+   "notes": [
+    "Listen: bird, girl, shirt. The letters are ir, the sound is the same as in her."
+   ],
+   "words": [
+    {
+     "fr": "bird",
+     "ipa": "/bɜːd/",
+     "en": "ငှက်",
+     "audio": "bird.mp3"
+    },
+    {
+     "fr": "girl",
+     "ipa": "/ɡɜːl/",
+     "en": "မိန်းကလေး",
+     "audio": "girl.mp3"
+    },
+    {
+     "fr": "shirt",
+     "ipa": "/ʃɜːt/",
+     "en": "ရှပ်အင်္ကျီ",
+     "audio": "shirt.mp3"
+    },
+    {
+     "fr": "her",
+     "ipa": "/hɜː/",
+     "en": "သူမ၏",
+     "audio": "her.mp3"
+    },
+    {
+     "fr": "nurse",
+     "ipa": "/nɜːs/",
+     "en": "သူနာပြု",
+     "audio": "nurse.mp3"
+    }
+   ]
+  }
+ ]
+}

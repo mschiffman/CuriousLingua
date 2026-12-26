@@ -1,0 +1,97 @@
+{
+ "title": "Two Sounds in One: ear and air",
+ "subtitle": "ear, here, near · hair, chair, bear",
+ "level": "pre-a1",
+ "topic": "Sounds in words",
+ "order": 8,
+ "type": "words",
+ "review": "Written by Claude (Fable) on 26 December 2026 for CEFR Pre-A1, in the design of Short Words: a and e: single short words, heard and repeated, with no rules to learn. Recorded and uploaded on 26 December 2026. Check the Burmese meanings (they are mine) and the IPA (British).",
+ "intro": "Listen to each word and say it. Then play the quiz: you hear a word, and you choose it.",
+ "glossary_dir": "eng/pronunciation/sounds_ear_air/",
+ "audio_ver": "2612260648",
+ "voices": [
+  "KImSbfszwPjEhg77C2Td"
+ ],
+ "listen_pick": "fr",
+ "groups": [
+  {
+   "title": "ear, as in here",
+   "sub": "Start with i and let your mouth relax.",
+   "notes": [
+    "Listen: ear, here, near. You do not hear the letter r."
+   ],
+   "words": [
+    {
+     "fr": "ear",
+     "ipa": "/ɪə/",
+     "en": "နား",
+     "audio": "ear.mp3"
+    },
+    {
+     "fr": "here",
+     "ipa": "/hɪə/",
+     "en": "ဒီမှာ",
+     "audio": "here.mp3"
+    },
+    {
+     "fr": "near",
+     "ipa": "/nɪə/",
+     "en": "အနီး",
+     "audio": "near.mp3"
+    },
+    {
+     "fr": "year",
+     "ipa": "/jɪə/",
+     "en": "နှစ်",
+     "audio": "year.mp3"
+    },
+    {
+     "fr": "deer",
+     "ipa": "/dɪə/",
+     "en": "သမင်",
+     "audio": "deer.mp3"
+    }
+   ]
+  },
+  {
+   "title": "air, as in hair",
+   "sub": "Start with e and let your mouth relax.",
+   "notes": [
+    "Listen: hair, chair. They end with the same sound.",
+    "Bear and pear have the same sound, with the letters ea."
+   ],
+   "words": [
+    {
+     "fr": "hair",
+     "ipa": "/heə/",
+     "en": "ဆံပင်",
+     "audio": "hair.mp3"
+    },
+    {
+     "fr": "chair",
+     "ipa": "/tʃeə/",
+     "en": "ကုလားထိုင်",
+     "audio": "chair.mp3"
+    },
+    {
+     "fr": "bear",
+     "ipa": "/beə/",
+     "en": "ဝက်ဝံ",
+     "audio": "bear.mp3"
+    },
+    {
+     "fr": "pear",
+     "ipa": "/peə/",
+     "en": "သစ်တော်သီး",
+     "audio": "pear.mp3"
+    },
+    {
+     "fr": "where",
+     "ipa": "/weə/",
+     "en": "ဘယ်မှာ",
+     "audio": "where.mp3"
+    }
+   ]
+  }
+ ]
+}
