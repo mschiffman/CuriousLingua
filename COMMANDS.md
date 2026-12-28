@@ -32,6 +32,7 @@ Everything is run from the site folder, `C:\LANGSITE`. The `.bat` files are in t
 | `record_scenes.bat` | **For a speaking lesson.** Record a dialogue scene by scene (one ElevenLabs dialogue request per section), level each scene, cut it into the lesson's clips in the real pauses between the lines, check, offer to upload. Also saves each whole scene with an `.srt` for the video, in `G:\My Drive\_VIDEO\<course>-<slug>\`, copies the lesson's script (`<slug>.md`) there for `make_video`, and makes an empty `<slug>` folder there for the pictures. It asks before using any characters | `tools\scene.py` |
 | `recut_scenes.bat` | Cut a dialogue's scene recordings into its clips again, from the takes already on this computer: nothing is recorded, no characters are used. For lessons recorded before the cuts were moved into the real pauses (clips that lost their first sound, or ended on a snippet of the next line). Then upload. Writes no video files for a lesson that has its video already; `recut_scenes.bat --video` writes them anyway | `tools\scene.py --recut` |
 | `pitch.bat` | Check the pitch of a Japanese lesson's clips: draws each clip's pitch curve beside the same line read by AivisSpeech (open it first), marks the lines to listen to, and opens the report | `tools\pitch.py` |
+| `vowel.bat` | Check your own English vowels: places the vowel of each word you recorded on a vowel chart beside the reference recordings of that sound (the private practice pages of `LANGUAGES\eng\enunciation`), marks the words to listen to, and opens the report. Your recordings go in `media\my_voice\<sound>\` | `tools\vowel.py` |
 | `aivis.bat` | Have AivisSpeech (open it first) read a Japanese lesson line by line before anything is recorded: the report shows the accent, the pitch curve and one recording per line, plus `all.wav`, every line with a pause between, for the voice changer. Works for dialogues, expression pages, grammar patterns and word lists; the lesson needs no clips | `tools\aivis.py` |
 | `split_words.bat` | Cut one long recording of a word list (Fundamentals, Sounds) into its word clips, at the pauses: for a recording made outside the audio tool, such as AivisSpeech passed through the ElevenLabs voice changer. Asks for the word list, the recording and which words it holds; `--dry` only shows the cuts | `tools\split_words.py` |
 | `kor_check.bat` | Check a Korean lesson's clips by ear: reads each line with Supertonic, a Korean-made voice on this computer, puts it beside the lesson's clip, and opens the report. Or type a Korean sentence to hear it | `tools\kor_check.py` |
@@ -177,6 +178,26 @@ Same as `kor_check.bat`. For every line it puts the lesson's clip beside the sam
 - Needs `pip install supertonic`; `kor_check.bat` installs it on the first run. Needs ffmpeg for the leveling; without it the reading keeps Supertonic's own, lower volume. The first run also downloads the voice model, about 400 MB, into the user folder (`.cache\supertonic3`), not into this one.
 - Supertonic is free, but its maker stopped updating it in September 2026, and its voices come under a licence (OpenRAIL-M) with conditions on use. It is here as a reference to listen to, not as a voice for the lessons.
 
+### Check your own English vowels
+
+```
+python -E tools\vowel.py ae
+python -E tools\vowel.py ae --only 4 12
+python -E tools\vowel.py ae --ref-only
+```
+
+Same as `vowel.bat`. The sound is the folder name of a practice page in `LANGUAGES\eng\enunciation` (the plain vowels `ae`, `i`, `ii`, `u`, `aa`, `o`, `aw`, `uh`, `uu`, `er`, `e`). The words are read from that page; the reference recordings are that page's clips in `LANGUAGES\media\eng\enunciation\<sound>\`, read where they are. For every word it finds the vowel in your recording and in the reference and places both on a vowel chart (front on the left, close at the top). `off by` is how far your vowel is from the centre of the reference recordings of that sound, in semitones, judged against the reference's own spread: "listen" means further out than nine in ten of the reference words. One word proves little; the whole page says more, and the ear decides. The report, with both recordings to play, is `_reports\vowel\<sound>\index.html`. Nothing is recorded with ElevenLabs, nothing is uploaded and no lesson file is changed.
+
+- Your recordings go in `media\my_voice\<sound>\`: either `take.wav`, one recording of all the page's words in page order with a clear pause between them (it is cut at the pauses), or one file per word (`01.wav`, `02.wav` … or `bad.wav`, `bag.wav` …). A word's own file wins over the take. Any format ffmpeg reads will do.
+- The reference clips are dictionary recordings: they stay private. The report copies them into `_reports\vowel\<sound>\` so the page can play them; `_reports` and `media` are not in git and are never published.
+- Two voices are not compared in Hz. Each vowel is placed by the intervals between its own formants (F1 up to F3, F2 up to F3), which a bigger or smaller mouth leaves alone. A high voice can still measure a little more open than it is: trust "Over all the words" and a word marked "unlike your other words" more than any single figure.
+- Measured on the reference clips themselves: the centres of /æ/ and /e/ are about 4.5 semitones apart, /e/ and /ɪ/ 8, /ɪ/ and /iː/ 6, and a single reference word is typically 2 to 3 from its own centre. So /ɪ/ said as /iː/ shows clearly; /æ/ said as /e/ shows on the page as a whole more than on each word.
+- It measures a word's stressed vowel, so schwa, the consonant pages and the word-ending pages are not for this tool.
+- The diphthong pages (`ei`, `ai`, `oi`, `ou`, `au`, `ea`, `ia`, `ua`) are refused for now: measured on the reference clips, where a diphthong starts and ends came out too unsteady to judge anyone by (`DIPH_READY` in `tools\vowel.py`).
+- `--ref-only` draws the reference alone: a map of the sound before you record.
+- The practice pages are looked for in `C:\Users\mschi\OneDrive\Desktop\LANGUAGES`; set `LANGUAGES_DIR` if that folder moves.
+- Needs `pip install praat-parselmouth matplotlib`, as `pitch.bat` does.
+
 ### Word lists and hotspot pictures
 
 ```
@@ -288,7 +309,7 @@ Page shells are in `tools\build.py`, behaviour in `assets\js\site.js`, colours a
 
 ## What the tools need
 
-- **Python**, with `boto3` and `truststore` for uploads. `praat-parselmouth` and `matplotlib` for the pitch check. `supertonic` for the Korean check.
+- **Python**, with `boto3` and `truststore` for uploads. `praat-parselmouth` and `matplotlib` for the pitch check and the vowel check. `supertonic` for the Korean check.
 - **ffmpeg** and **whisper** on the PATH, for leveling and checking clips.
 - **Node**, only for `tools\rebuild_css.bat`.
 - **User environment variables:** `ELEVENLABS_API_KEY`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_ACCOUNT_ID`.
