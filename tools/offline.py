@@ -205,6 +205,7 @@ def game(L):
     src = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>\n?', "", src)
     src = icon(src)
     src = re.sub(r'\s*<a class="back".*?</a>', "", src, flags=re.S)
+    src = re.sub(r"/\*pdf\*/.*?/\*pdf end\*/", "", src, flags=re.S)   # a chapter's Transcript button: the PDF is not beside the copy
     src = src.replace("<body>", "<body data-offline>\n<script>window.GAME_CLIPS=" + json.dumps(inside) + ";</script>", 1)
     out = single_file(L)
     os.makedirs(os.path.dirname(out), exist_ok=True)

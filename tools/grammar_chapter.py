@@ -20,6 +20,7 @@ A rule may have one picture of its own, shown above its points and opened full s
 "rule": {"figure": {"img": "in_on_at.jpg", "alt": "..."}}, a file in img/grammar/<course>/ (README, "Grammar chapters").
 A chapter may show its sentences changing word by word ("motion": {"items": [...]}): the widget at the end of Notice,
 written into the page from tools/grammar_motion.js and .css, with its drawings from img/grammar/<course>/<slug>/motion/.
+The page shows a "Transcript (PDF)" button when the chapter's PDF is beside it (made by 6_transcripts.bat, tools/transcript.py).
 Standard library only.
 """
 import base64, html, json, os, re, sys
@@ -177,6 +178,7 @@ def one(path):
     pages = {k: own if i == 0 else lib.lang_url(seen, k) for i, k in enumerate(langs)}
     template = open(os.path.join(ROOT, "tools", "grammar_chapter.html"), encoding="utf-8").read()
     wm_css, wm_js = motion(ch, rel, strand, course, name, keys)   # nothing at all for a chapter without "motion": its page is unchanged
+    has_pdf = os.path.exists(os.path.join(ROOT, course, strand, name + ".pdf"))   # the printable transcript, one for all the explanation languages
     made, total = 0, 0
     for k in langs or [None]:
         prel = pages.get(k, own)
@@ -201,6 +203,8 @@ def one(path):
                 .replace("__FONTS__", fonts(ch["langs"]))
                 .replace("/*__MOTION_CSS__*/", wm_css)
                 .replace("/*__MOTION_JS__*/", wm_js)
+                .replace("/*__PDF__*/", "/*pdf*/{const a=el(\"a\",\"dl\",\"&#11015; Transcript (PDF)\");a.href=" + json.dumps(f"{up}{name}.pdf")   # between two marks: tools/offline.py takes it out of the one-file copy
+                         + ";a.download=\"\";app.append(a)}/*pdf end*/" if has_pdf else "")
                 .replace("/*__DATA__*/null", json.dumps(L, ensure_ascii=False).replace("</", "<\\/"))
                 .replace("/*__KEYS__*/{}", json.dumps(keys))
                 .replace('/*__CLIPS__*/{local:"",base:"",ext:"mp3?v=pending"}', json.dumps({"local": "", "base": base,   # no clip folder beside a chapter's page: it plays from R2, its one-file copy has them inside

@@ -626,3 +626,22 @@ The bedroom, late afternoon. The wardrobe stands at last, plainly leaning to one
 **4. Je lui en veux** (4.jpg)
 
 The bedroom, evening, lamps on. The wardrobe stands perfectly straight against the wall, both doors closed, handsome. Emma holds up the instruction leaflet: a small clear bag with a single screw in it is taped to its corner (no letters on the leaflet). Lucas, his jacket half on, the hammer still in his hand, has stopped on his way to the door and stares at the little bag. Behind them in the doorway, the neighbour, a cheerful grey-haired man in a work apron, waves goodbye with a screwdriver.
+
+## C35: Y ou en : il m'en parle, il y en a, parle-lui-en
+Folder: img\grammar\fr\c035_y_ou_en\
+
+**1. Il y en a plus** (1.jpg)
+
+The laundry corner of the bathroom, a weekday evening. The washing machine door stands open. Emma holds up by the shoulders a shirt that is plainly pale pink; four more pink shirts hang over the edge of the laundry basket at her feet. Lucas stands beside the machine, calm, holding up between two fingers one small bright red sock, like a man showing a piece of evidence that clears him. Emma looks at the sock, not at him. No letters anywhere: the detergent box on the shelf is blank.
+
+**2. Je m'y connais** (2.jpg)
+
+The same laundry corner, a moment later. Lucas stands with one hand flat on his chest and the other raised, one finger up, like an expert about to give a lecture; he now wears the red sock tucked in his shirt pocket. Emma faces him with her arms crossed, a pink shirt folded over one arm, one eyebrow raised. On the shelf behind them an empty glass bottle lies on its side, its label blank.
+
+**3. Parle-lui-en** (3.jpg)
+
+The dining room, the same evening. A large tablecloth, pale pink, is spread on the table. Lucas, still in his coat, is covering it with dinner plates, edge to edge, with great care, one more plate in his hand; there is hardly any cloth left to see. Six identical glass bottles with blank labels stand in a row on the sideboard beside a paper shopping bag (no letters). Emma stands at the end of the table holding one of the bottles, watching the plates.
+
+**4. Je t'en prie** (4.jpg)
+
+The dining room, Sunday, after lunch. The pink tablecloth is in full view on the cleared table. Emma's mother, an elegant woman with short grey hair, bends over it and strokes the cloth with an open hand, delighted. Emma, in a pale pink shirt, stands beside her with her arms crossed, looking at Lucas. Lucas, in a pale pink T-shirt, holds up the single red sock between two fingers with a modest smile, like a craftsman showing his only tool.

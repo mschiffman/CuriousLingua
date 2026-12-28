@@ -297,7 +297,7 @@ function render(){DRAWN++;stopSound();document.body.dataset.l=LANG;const app=doc
   document.getElementById("code").textContent=L.code.toUpperCase();document.getElementById("title").textContent=L.title;
   app.append(el("p","sub"+(LANG!="en"?" my":""),esc(t(L.subtitle))+" · "+esc(L.level)));
   const dl=el("a","dl"+(LANG!="en"?" my":""),"&#11015; "+esc(u("dl")));dl.href=CLIPS.single||"#";dl.download=CLIPS.file||"";dl.hidden=!HASDL;app.append(dl);
-  if(!document.body.hasAttribute("data-offline"))(L.videos||[]).forEach(v=>{const a=el("a","dl"+(LANG!="en"?" my":""),"&#9654; "+esc(u("yt")));a.href=v;a.target="_blank";a.rel="noopener";app.append(a)});
+  if(!document.body.hasAttribute("data-offline"))(L.videos||[]).forEach(v=>{const a=el("a","dl"+(LANG!="en"?" my":""),"&#9654; "+esc(u("yt")));a.href=v;a.target="_blank";a.rel="noopener";app.append(a)});/*pdf*/{const a=el("a","dl","&#11015; Transcript (PDF)");a.href="g047_fewer_less.pdf";a.download="";app.append(a)}/*pdf end*/
   scenes(app);notice(app);rule(app);mistakes(app);practice(app);speak(app);quiz(app);
   document.getElementById("foot").textContent=`${L.code.toUpperCase()} · ${L.title} · curiouslingua.com/${L.code.toLowerCase()}`;
   if(LANG!="en")app.querySelectorAll(".my:not([lang])").forEach(e=>e.lang=LANG)}
