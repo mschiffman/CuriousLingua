@@ -588,3 +588,41 @@ The kitchen, a moment later. Water shoots straight up from the tap like a founta
 **4. On sait jamais** (4.jpg)
 
 The kitchen, evening, dry again; the tap shines and does not drip. The cupboard under the sink stands open, and inside it a small red valve handle is plain to see. Emma sits at the table holding a sheet of paper, the plumber's bill (blank lines only, no letters or numbers), one eyebrow raised. Lucas, in dry clothes with a towel round his neck, leans on a mop and points with his free hand at his phone lying on the table, like a man defending an old friend.
+
+## C33: Y : j'y vais, j'y pense, vas-y
+Folder: img\grammar\fr\c033_y\
+
+**1. J'y pense** (1.jpg)
+
+The living room, a December evening; a small Christmas tree with lights stands in the corner. Lucas lies full length on the sofa under a blanket, a bowl of crisps on his stomach, one finger raised like a man making a serious point. Emma stands beside the sofa holding up a sports bag by its strap: the bag is covered in dust and a cobweb hangs from it. On the wall, a calendar shows a snowy picture (no letters, no numbers).
+
+**2. Je lui ai envoyé un pouce** (2.jpg)
+
+The same sofa. Emma sits on the armrest holding Lucas's phone and showing him the screen: a column of three unanswered message bubbles on one side (grey, blank, no letters) and, on the other side, a single bubble holding one large thumbs-up. Lucas, still under the blanket, looks pleased with himself and points at the thumbs-up with a crisp.
+
+**3. On y est** (3.jpg)
+
+The gym, bright and nearly empty. Lucas lies on a bench in a brand-new tracksuit with the price tag still hanging from the sleeve, red in the face, both arms straining to push up a bar with no weights on it at all: the two ends of the bar are plainly bare, and the weight plates sit untouched on their rack behind. Emma stands at his head in sports clothes, arms crossed, looking down at him. In the background a tall coach in a polo shirt gives two thumbs up.
+
+**4. Je vais y réfléchir** (4.jpg)
+
+The living room again, the next evening. Lucas lies on the sofa stiff as a plank, an ice pack on each shoulder and a hot-water bottle on his knees, holding his phone above his face with one aching arm, his thumb raised over the screen. Emma sits in the armchair with a cup of tea, watching him over the rim. The sports bag sits by the door, clean now, the price-tagged tracksuit folded on top of it.
+
+## C34: En : j'en ai besoin, je m'en occupe, j'en viens
+Folder: img\grammar\fr\c034_en_de\
+
+**1. J'en ai pas besoin** (1.jpg)
+
+The bedroom, a Saturday morning. Long flat cardboard boxes lean against the wall and one lies open on the floor, with wooden panels and small clear bags of screws spread around it. Lucas kneels in the middle with a screwdriver in his hand, sleeves rolled up, full of confidence, and pushes away with a flat palm the instruction leaflet that Emma holds out to him (the leaflet shows only small drawings of panels and arrows: no letters, no numbers). Emma stands over him, one eyebrow raised.
+
+**2. J'en viens** (2.jpg)
+
+The same bedroom, three hours later. Panels lie everywhere and one side of the wardrobe stands alone, propped against the bed. Lucas sits on the floor in the middle of it all, hair on end, holding up a brand-new hammer with a blank shop tag still tied to the handle, like a man showing his one good decision of the day; an empty paper shop bag (no letters) lies beside him. Emma stands in the doorway with a cup of coffee in each hand, looking at the hammer.
+
+**3. T'en fais pas** (3.jpg)
+
+The bedroom, late afternoon. The wardrobe stands at last, plainly leaning to one side, with one door hanging open and the other lying flat on the floor in front of it. Lucas stands beside it with one hand resting on its side, as relaxed as a man leaning on a lamp post, the other hand open towards the wall as if the wall were to blame. Emma stands well back, pointing down at the fallen door.
+
+**4. Je lui en veux** (4.jpg)
+
+The bedroom, evening, lamps on. The wardrobe stands perfectly straight against the wall, both doors closed, handsome. Emma holds up the instruction leaflet: a small clear bag with a single screw in it is taped to its corner (no letters on the leaflet). Lucas, his jacket half on, the hammer still in his hand, has stopped on his way to the door and stares at the little bag. Behind them in the doorway, the neighbour, a cheerful grey-haired man in a work apron, waves goodbye with a screwdriver.
