@@ -3,7 +3,7 @@ rem A long, slow, wide (16:9) video of a speaking lesson written for it: each sc
 rem with a pause after every line. Written whole into G:\My Drive\_VIDEO\<course>-<slug>\ with its French and English
 rem subtitle files and the chapter times. Uses no ElevenLabs characters. The takes: slow_takes.bat.
 rem   slow_video.bat fr/speaking/f039_getting_around                     the video
-rem   slow_video.bat fr/speaking/f039_getting_around --draft             half size, quick: to hear the pace
+rem   With no pictures in the folder yet it makes no video: it writes the sound (.mp3) and the subtitle files, to hear the pace.
 rem   slow_video.bat fr/speaking/f039_getting_around --pause 2           seconds of silence after each line (1.8 if not said)
 rem   slow_video.bat fr/speaking/f039_getting_around --per-second 0.2    more silence for each second a line lasts (0)
 rem   slow_video.bat fr/speaking/f039_getting_around --beat 0.8          more silence before a scene's last line (0.6)

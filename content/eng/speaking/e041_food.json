@@ -1,0 +1,815 @@
+{
+  "code": "E41",
+  "video": "https://youtu.be/x1Or-Cij2-c",
+  "scene": 41,
+  "title": "Eating Out and Shopping for Food",
+  "subtitle": "Bakery, café, restaurant, supermarket and takeaway: nine short scenes for eating out and buying food",
+  "seo_title": "Slow English Conversations: Bakery, Café, Restaurant and Supermarket",
+  "level": "a2",
+  "topic": "Shops and food",
+  "type": "dialogue",
+  "fold": true,
+  "review": "Script, notes and questions written by Claude on 29 December 2026, at Marissa's request, as the English lesson of F41 (`fr/speaking/f041_food`), built like e040_errands; she read and approved the script (e041_food.md) before this file was written. No Burmese yet. Check the lines, the notes and the questions. It reuses F41's nine pictures, so each scene fits its picture (the baguette and the croissant, the café terrace, the blackboard, the walnuts on Lucas's cake, Emma's two coins, the cakes behind her, the queue, the very large pizza box) and no town is named. Nine scenes, 128 lines, the same count scene by scene as F41, and the same last-line jokes, rewritten and not translated. In each scene one word or phrase is said, asked about and explained in simple English (crusty, an americano, the specials board, the set menu, the service charge, an aisle, a loyalty card, eat in or take away); in scene 5 the phrase is Emma's own, \"Does it contain nuts?\", so nobody asks what it means and the note explains it. British English on the line (have you booked, a starter and a main, a jug, the bill, I haven't got, a queue, take away), the American word in the note. Prices are in pounds; the service charge figure (10 to 12.5 per cent), free tap water and the charge for bags are British practice, to be checked. Scene 7 differs from F41: the eggs are in the baking aisle next to the sugar, because British supermarkets keep them on a shelf. Scene 3 has no \"inside or on the terrace\", which scene 2 already uses. The six other speakers are read by the two voices of e039 and e040, one for the men (W, A, P) and one for the women (B, S, C); change a letter in \"voice\" if two people sound alike. \"aud_ext\" is plain mp3 until the audio is uploaded. To be made with slow_takes.bat and slow_video.bat, as for e040; the video_hook is recorded with the takes.",
+  "intro": "Nine short scenes at the bakery, the café, the restaurant, the supermarket and the pizza counter. Each has one useful word or phrase, explained in simple English.",
+  "video_hook": "The pizza man asks: \"Eat in or take away?\" What do you say?",
+  "aud_dir": "eng/speaking/e041_food/",
+  "aud_ext": "mp3?v=2612291333",
+  "speakers": {
+    "E": "Emma",
+    "L": "Lucas",
+    "B": "Baker",
+    "W": "Waiter",
+    "S": "Waitress",
+    "A": "Assistant",
+    "C": "Cashier",
+    "P": "Pizza maker"
+  },
+  "voice": {
+    "E": "MOAe6Ugu3k7GT4qGvdi6",
+    "L": "ZBsd5OXB9HVuWJ69YkCI",
+    "B": "TOWjK573x9w4MlmKG5BW",
+    "W": "KImSbfszwPjEhg77C2Td",
+    "S": "TOWjK573x9w4MlmKG5BW",
+    "A": "KImSbfszwPjEhg77C2Td",
+    "C": "TOWjK573x9w4MlmKG5BW",
+    "P": "KImSbfszwPjEhg77C2Td"
+  },
+  "related": [
+    "eng/speaking/e040_errands",
+    "eng/speaking/e039_getting_around",
+    "eng/speaking/e021_restaurant"
+  ],
+  "keywords": [
+    "food",
+    "eating out",
+    "bakery",
+    "baguette",
+    "crusty",
+    "croissant",
+    "pain au chocolat",
+    "café",
+    "coffee",
+    "espresso",
+    "americano",
+    "restaurant",
+    "book a table",
+    "reservation",
+    "table for two",
+    "menu",
+    "specials board",
+    "dish of the day",
+    "set menu",
+    "starter",
+    "main course",
+    "dessert",
+    "tap water",
+    "allergy",
+    "allergic to nuts",
+    "does it contain nuts",
+    "the bill",
+    "the check",
+    "service charge",
+    "tip",
+    "supermarket",
+    "aisle",
+    "checkout",
+    "loyalty card",
+    "carrier bag",
+    "contactless",
+    "queue",
+    "takeaway",
+    "takeout",
+    "eat in or take away",
+    "pizza",
+    "slow English",
+    "listening"
+  ],
+  "sections": [
+    {
+      "title": "At the bakery",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good morning. A baguette, please.",
+          "note": "A baguette: a long, thin loaf of French bread."
+        },
+        {
+          "who": "B",
+          "text": "Good morning. Do you like it crusty?",
+          "note": "Crusty: with a hard, brown outside (the crust) that cracks when you bite it."
+        },
+        {
+          "who": "E",
+          "text": "Crusty? What does that mean?",
+          "note": "What does that mean?: the question to ask about any word you don't know."
+        },
+        {
+          "who": "B",
+          "text": "Hard on the outside. Soft on the inside.",
+          "note": "The outside, the inside: the two parts of a loaf. Hard is the opposite of soft."
+        },
+        {
+          "who": "E",
+          "text": "Oh, I see. Yes, crusty, please.",
+          "note": "I see: I understand."
+        },
+        {
+          "who": "B",
+          "text": "Here you are. Anything else?",
+          "note": "Here you are: what you say when you give something to someone. Anything else?: do you want one more thing?"
+        },
+        {
+          "who": "E",
+          "text": "Two croissants, please."
+        },
+        {
+          "who": "B",
+          "text": "I've only got one left.",
+          "note": "I've got: I have. One left: one, and no more. American: I only have one left."
+        },
+        {
+          "who": "E",
+          "text": "Then one croissant and one pain au chocolat.",
+          "note": "A pain au chocolat: a pastry with chocolate inside. The name is French. American: a chocolate croissant."
+        },
+        {
+          "who": "B",
+          "text": "Lovely. Is that everything?",
+          "note": "Lovely: here, a friendly British way to say \"good\". Is that everything?: is that all you want?"
+        },
+        {
+          "who": "E",
+          "text": "Yes, thank you. How much is that?",
+          "note": "How much is that?: what is the price?"
+        },
+        {
+          "who": "B",
+          "text": "Four pounds sixty.",
+          "note": "Four pounds sixty: £4.60. People often leave out the word \"pence\"."
+        },
+        {
+          "who": "E",
+          "text": "Here you are. The pain au chocolat is for my husband."
+        },
+        {
+          "who": "B",
+          "text": "And the croissant?"
+        },
+        {
+          "who": "E",
+          "text": "The croissant never gets home.",
+          "note": "To get home: to arrive at the house. Emma eats the croissant on the way."
+        }
+      ]
+    },
+    {
+      "title": "At the café",
+      "lines": [
+        {
+          "who": "W",
+          "text": "Good morning, sir. What can I get you?",
+          "note": "What can I get you?: what would you like? Sir: a polite word for a man customer."
+        },
+        {
+          "who": "L",
+          "text": "Good morning. A coffee, please."
+        },
+        {
+          "who": "W",
+          "text": "An espresso or an americano?",
+          "note": "An espresso: a very small, strong coffee."
+        },
+        {
+          "who": "L",
+          "text": "An americano? What's that?",
+          "note": "What's that?: another way to ask what a word means."
+        },
+        {
+          "who": "W",
+          "text": "An espresso with hot water. It's bigger.",
+          "note": "An americano: an espresso with hot water added. It is black; ask for milk if you want some."
+        },
+        {
+          "who": "L",
+          "text": "Oh, I see. An americano, then.",
+          "note": "Then: here, \"so, in that case\"."
+        },
+        {
+          "who": "W",
+          "text": "Anything else?"
+        },
+        {
+          "who": "L",
+          "text": "A glass of water, please.",
+          "note": "A glass of water: tap water. In a British café it is usually free."
+        },
+        {
+          "who": "W",
+          "text": "Of course. Inside or outside?",
+          "note": "Inside: in the café. Outside: at a table in the street or the garden."
+        },
+        {
+          "who": "L",
+          "text": "Outside. It's sunny.",
+          "note": "Sunny: the sun is out."
+        },
+        {
+          "who": "W",
+          "text": "Very good. I'll bring it over.",
+          "note": "To bring it over: to carry it to your table."
+        },
+        {
+          "who": "L",
+          "text": "Thank you. Can I stay for a while?",
+          "note": "For a while: for some time."
+        },
+        {
+          "who": "W",
+          "text": "Of course. Are you waiting for someone?",
+          "note": "To wait for someone: to stay until the person arrives."
+        },
+        {
+          "who": "L",
+          "text": "Yes, my wife. She's coming \"in five minutes\".",
+          "note": "\"In five minutes\": that is what Emma says. Lucas knows it will be longer."
+        },
+        {
+          "who": "W",
+          "text": "Then I'll bring you the lunch menu too.",
+          "note": "The lunch menu: the list of food for the middle of the day. The waiter thinks it will be a long wait."
+        }
+      ]
+    },
+    {
+      "title": "Arriving at the restaurant",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Good evening. Have you booked?",
+          "note": "To book: to ask for a table before you come. American: Do you have a reservation?"
+        },
+        {
+          "who": "L",
+          "text": "Good evening. No. Do you have a table for two?",
+          "note": "A table for two: a table for two people."
+        },
+        {
+          "who": "S",
+          "text": "Yes. Is this table all right?",
+          "note": "All right: good enough, OK."
+        },
+        {
+          "who": "E",
+          "text": "Yes, it's perfect. Thank you."
+        },
+        {
+          "who": "S",
+          "text": "Here are the menus.",
+          "note": "A menu: the list of the food and its prices."
+        },
+        {
+          "who": "L",
+          "text": "Thank you. Is there a dish of the day?",
+          "note": "A dish: one kind of food, cooked and ready to eat. The dish of the day: the one the kitchen makes only today."
+        },
+        {
+          "who": "S",
+          "text": "Yes. It's on the specials board.",
+          "note": "The specials board: a board on the wall with the dishes of the day. They are not on the menu."
+        },
+        {
+          "who": "E",
+          "text": "The specials board? What's that?"
+        },
+        {
+          "who": "S",
+          "text": "The blackboard, over there. With today's dishes.",
+          "note": "A blackboard: a black board you write on with chalk. Over there: in that place, not near us."
+        },
+        {
+          "who": "E",
+          "text": "Oh, I see. Thank you."
+        },
+        {
+          "who": "L",
+          "text": "Can you read the board? I can't see a thing.",
+          "note": "I can't see a thing: I can't see anything."
+        },
+        {
+          "who": "E",
+          "text": "Have you got your glasses?",
+          "note": "Have you got...?: British. American: Do you have your glasses?"
+        },
+        {
+          "who": "L",
+          "text": "Yes. They're at home."
+        },
+        {
+          "who": "E",
+          "text": "Then I read, and you pay.",
+          "note": "To pay: to give the money."
+        }
+      ]
+    },
+    {
+      "title": "Ordering",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Are you ready to order?",
+          "note": "To order: to say what you want to eat and drink."
+        },
+        {
+          "who": "E",
+          "text": "Nearly. What's the special today?",
+          "note": "Nearly: almost, not yet. The special: the dish of the day."
+        },
+        {
+          "who": "S",
+          "text": "Roast chicken with vegetables.",
+          "note": "Roast: cooked in the oven."
+        },
+        {
+          "who": "E",
+          "text": "Lovely. I'll have the chicken, please.",
+          "note": "I'll have...: the usual way to order. It is more polite than \"I want\"."
+        },
+        {
+          "who": "S",
+          "text": "And for you, sir?"
+        },
+        {
+          "who": "L",
+          "text": "What's the set menu?",
+          "note": "The set menu: two or three courses for one price. You choose from a short list."
+        },
+        {
+          "who": "S",
+          "text": "Two courses for one price. A starter and a main, or a main and a dessert.",
+          "note": "A course: one part of a meal. A starter: the small first course; American: an appetizer. A main: the main course, the big one; American: an entrée."
+        },
+        {
+          "who": "L",
+          "text": "I see. A main and a dessert, please.",
+          "note": "A dessert: the sweet course at the end."
+        },
+        {
+          "who": "S",
+          "text": "Which main?"
+        },
+        {
+          "who": "L",
+          "text": "The fish, please."
+        },
+        {
+          "who": "S",
+          "text": "And to drink?",
+          "note": "And to drink?: what would you like to drink?"
+        },
+        {
+          "who": "E",
+          "text": "A jug of tap water, please.",
+          "note": "Tap water: water from the tap, not from a bottle. In a British restaurant it is free; just ask. A jug: American: a pitcher."
+        },
+        {
+          "who": "S",
+          "text": "Of course. And which dessert, sir?"
+        },
+        {
+          "who": "L",
+          "text": "I'll choose later. It's a big decision.",
+          "note": "A decision: what you choose after thinking."
+        }
+      ]
+    },
+    {
+      "title": "Dessert, and an allergy",
+      "lines": [
+        {
+          "who": "S",
+          "text": "Would you like a dessert, madam?",
+          "note": "Would you like...?: a polite \"do you want...?\". Madam: a polite word for a woman customer. American: ma'am."
+        },
+        {
+          "who": "E",
+          "text": "Maybe. But I'm allergic to nuts.",
+          "note": "Allergic to nuts: nuts make me ill. Say it before you order."
+        },
+        {
+          "who": "S",
+          "text": "I see. Then not the chocolate cake."
+        },
+        {
+          "who": "E",
+          "text": "Does it contain nuts?",
+          "note": "To contain: to have inside. Does it contain nuts?: are there nuts in it? Food labels say \"contains nuts\"."
+        },
+        {
+          "who": "S",
+          "text": "Yes, it does. The apple tart does too.",
+          "note": "Yes, it does: yes, it contains nuts. A tart: an open cake of pastry with fruit on top."
+        },
+        {
+          "who": "E",
+          "text": "And the vanilla ice cream? Does it contain nuts?"
+        },
+        {
+          "who": "S",
+          "text": "No nuts. I can check with the kitchen, if you like.",
+          "note": "To check: to ask and make sure. If you like: if you want."
+        },
+        {
+          "who": "E",
+          "text": "Yes, please. Thank you."
+        },
+        {
+          "who": "S",
+          "text": "It's fine. There are no nuts in it.",
+          "note": "It's fine: there is no problem."
+        },
+        {
+          "who": "E",
+          "text": "Perfect. A vanilla ice cream, please."
+        },
+        {
+          "who": "S",
+          "text": "And for you, sir?"
+        },
+        {
+          "who": "L",
+          "text": "The chocolate cake."
+        },
+        {
+          "who": "E",
+          "text": "With the nuts?"
+        },
+        {
+          "who": "L",
+          "text": "Yes. Then it's all mine.",
+          "note": "All mine: for me and nobody else. Emma can't eat any of it."
+        }
+      ]
+    },
+    {
+      "title": "The bill",
+      "lines": [
+        {
+          "who": "L",
+          "text": "Excuse me. Can we have the bill, please?",
+          "note": "The bill: the paper that says how much you pay. American: the check."
+        },
+        {
+          "who": "S",
+          "text": "Of course. Are you paying together?",
+          "note": "Together: one bill for the two of you. The other way: separately."
+        },
+        {
+          "who": "L",
+          "text": "Yes, together. Can I pay by card?",
+          "note": "By card: with a bank card. The other way: in cash."
+        },
+        {
+          "who": "S",
+          "text": "Of course. That's forty-six pounds."
+        },
+        {
+          "who": "L",
+          "text": "Here you are."
+        },
+        {
+          "who": "S",
+          "text": "Thank you. The service charge is included.",
+          "note": "A service charge: money added to the bill for the service, often 10 to 12.5 per cent. Included: already in the total."
+        },
+        {
+          "who": "L",
+          "text": "The service charge? What's that?"
+        },
+        {
+          "who": "S",
+          "text": "It's money for the service. It's already in the price.",
+          "note": "The service: the work of the people who bring your food. Already: before now."
+        },
+        {
+          "who": "L",
+          "text": "Oh, I see. And a tip?",
+          "note": "A tip: a little extra money you leave for the waiter or waitress."
+        },
+        {
+          "who": "S",
+          "text": "You don't have to. It's up to you.",
+          "note": "You don't have to: it is not necessary. It's up to you: you decide. In America there is usually no service charge, and people tip 15 to 20 per cent."
+        },
+        {
+          "who": "E",
+          "text": "Leave two pounds, Lucas.",
+          "note": "To leave: here, to put on the table when you go."
+        },
+        {
+          "who": "L",
+          "text": "I haven't got any coins. Have you got two pounds?",
+          "note": "Coins: money made of metal. American: I don't have any change. Do you have two dollars?"
+        },
+        {
+          "who": "E",
+          "text": "Yes. So I'm the kind one.",
+          "note": "Kind: good to other people. They are Emma's coins, so Emma is the kind one."
+        }
+      ]
+    },
+    {
+      "title": "At the supermarket",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Excuse me. I'm looking for the flour.",
+          "note": "I'm looking for...: I want to find. Flour: the white powder for making bread and cakes."
+        },
+        {
+          "who": "A",
+          "text": "The flour? It's in the baking aisle.",
+          "note": "An aisle: say \"ile\"; the s is silent. Baking: making bread and cakes."
+        },
+        {
+          "who": "E",
+          "text": "The aisle? What's that?"
+        },
+        {
+          "who": "A",
+          "text": "The long space between the shelves. You walk along it.",
+          "note": "Shelves: the long boards the food stands on. One shelf, two shelves."
+        },
+        {
+          "who": "E",
+          "text": "Oh, I see. And where's the baking aisle?"
+        },
+        {
+          "who": "A",
+          "text": "At the back, on the left. Aisle five.",
+          "note": "At the back: far from the door. Aisles have numbers: aisle five."
+        },
+        {
+          "who": "E",
+          "text": "Thank you. And the eggs?"
+        },
+        {
+          "who": "A",
+          "text": "In the same aisle. Next to the sugar.",
+          "note": "Next to: beside. In a British supermarket the eggs are on a shelf. In America they are in the fridge."
+        },
+        {
+          "who": "E",
+          "text": "And the butter?"
+        },
+        {
+          "who": "A",
+          "text": "In the fridges. With the yoghurts.",
+          "note": "The fridges: the cold part of the shop. Yoghurt: American spelling, yogurt."
+        },
+        {
+          "who": "E",
+          "text": "Perfect. And the chocolate?"
+        },
+        {
+          "who": "A",
+          "text": "Aisle three. Are you making a cake?"
+        },
+        {
+          "who": "E",
+          "text": "Yes. It's my first.",
+          "note": "My first: my first cake."
+        },
+        {
+          "who": "A",
+          "text": "Then the cake aisle is just behind you. Just in case.",
+          "note": "Just behind you: very near, at your back. Just in case: if something goes wrong. He means the cakes that are ready to eat."
+        }
+      ]
+    },
+    {
+      "title": "At the checkout",
+      "lines": [
+        {
+          "who": "C",
+          "text": "Hello. Have you got a loyalty card?",
+          "note": "A loyalty card: the shop's own card. You show it each time and get lower prices or points. American: often a rewards card."
+        },
+        {
+          "who": "L",
+          "text": "Hello. A loyalty card? What's that?"
+        },
+        {
+          "who": "C",
+          "text": "It's the shop's card. You get lower prices.",
+          "note": "Lower prices: you pay less."
+        },
+        {
+          "who": "L",
+          "text": "Oh. No, I haven't got one.",
+          "note": "I haven't got one: British. American: I don't have one."
+        },
+        {
+          "who": "C",
+          "text": "Would you like a bag?"
+        },
+        {
+          "who": "L",
+          "text": "Yes, please. Is it free?",
+          "note": "Free: you pay nothing."
+        },
+        {
+          "who": "C",
+          "text": "No. Thirty pence.",
+          "note": "Pence: 100 pence make one pound. People also say \"30p\" (thirty pee). British shops charge for bags."
+        },
+        {
+          "who": "L",
+          "text": "All right. One bag, then."
+        },
+        {
+          "who": "C",
+          "text": "That's twenty-three pounds forty.",
+          "note": "That's...: the total is. £23.40."
+        },
+        {
+          "who": "L",
+          "text": "By card, please."
+        },
+        {
+          "who": "C",
+          "text": "Go ahead. Contactless is fine.",
+          "note": "Go ahead: you can do it now. Contactless: you hold the card near the machine and don't put it in. Americans often say \"tap to pay\"."
+        },
+        {
+          "who": "L",
+          "text": "There. Oh no! I forgot the milk.",
+          "note": "I forgot: I did not remember. Forget, forgot."
+        },
+        {
+          "who": "C",
+          "text": "There's a queue behind you, sir.",
+          "note": "A queue: people waiting one behind the other. Say \"kyoo\". American: a line."
+        },
+        {
+          "who": "L",
+          "text": "Never mind. My wife drinks her coffee black. From today.",
+          "note": "Never mind: it doesn't matter. Black coffee: coffee with no milk. From today: starting today."
+        }
+      ]
+    },
+    {
+      "title": "A pizza to take away",
+      "lines": [
+        {
+          "who": "E",
+          "text": "Good evening. I'd like a pizza, please.",
+          "note": "I'd like: a polite way to say \"I want\"."
+        },
+        {
+          "who": "P",
+          "text": "Good evening. Eat in or take away?",
+          "note": "Eat in: eat here, at a table. Take away: take the food with you. American: For here or to go?"
+        },
+        {
+          "who": "E",
+          "text": "Take away? What does that mean?"
+        },
+        {
+          "who": "P",
+          "text": "You take the pizza and eat it at home."
+        },
+        {
+          "who": "E",
+          "text": "Oh yes. Take away, please.",
+          "note": "A takeaway (one word): the food you take home, or the shop that sells it. American: takeout."
+        },
+        {
+          "who": "P",
+          "text": "Which pizza?"
+        },
+        {
+          "who": "E",
+          "text": "The four cheese. The large one.",
+          "note": "The four cheese: a pizza with four kinds of cheese. The sizes are small, medium and large."
+        },
+        {
+          "who": "P",
+          "text": "Right. Anything else?",
+          "note": "Right: here, \"OK\"."
+        },
+        {
+          "who": "E",
+          "text": "No, thank you. How long will it be?",
+          "note": "How long will it be?: how many minutes must I wait?"
+        },
+        {
+          "who": "P",
+          "text": "Ten minutes. Here's your number: twelve.",
+          "note": "Your number: they call it when your pizza is ready."
+        },
+        {
+          "who": "E",
+          "text": "Thank you. Do I pay now?",
+          "note": "Do I pay now?: now, or when the pizza is ready?"
+        },
+        {
+          "who": "P",
+          "text": "Yes, please. Fourteen pounds."
+        },
+        {
+          "who": "E",
+          "text": "Here you are."
+        },
+        {
+          "who": "P",
+          "text": "The large one is for two people, you know.",
+          "note": "You know: here, \"I'm telling you, to be helpful\"."
+        },
+        {
+          "who": "E",
+          "text": "Yes. My husband thinks that too.",
+          "note": "Lucas thinks half the pizza is for him. Emma has other plans."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Ways to ask what a word means: What does that mean? / What's that? Or say the word again as a question: Crusty? The specials board?",
+    "The nine words: crusty (hard on the outside), an americano (an espresso with hot water), the specials board (the blackboard with today's dishes), the set menu (two courses for one price), Does it contain nuts? (are there nuts in it?), a service charge (money for the service, already on the bill), an aisle (the long space between the shelves), a loyalty card (the shop's card, for lower prices), eat in or take away (here, or at home).",
+    "Ordering politely: A baguette, please. I'd like a pizza, please. I'll have the chicken, please. Can we have the bill, please? In English, \"I want\" sounds rude in a shop or a restaurant.",
+    "What staff ask you: What can I get you? Anything else? Is that everything? Have you booked? Are you ready to order? And to drink? Are you paying together? Would you like a bag? Eat in or take away?",
+    "Have got: I've only got one left. Have you got a loyalty card? I haven't got one. It means \"have\", and British people use it all the time. American: I only have one. Do you have...? I don't have one.",
+    "Money: four pounds sixty (£4.60), twenty-three pounds forty (£23.40), thirty pence (30p). You can pay by card or in cash.",
+    "If you have an allergy, say so before you order: I'm allergic to nuts. Does it contain nuts? Can you check with the kitchen? Food labels say \"contains nuts\" or \"may contain nuts\".",
+    "British and American words: Have you booked? / Do you have a reservation?; a starter / an appetizer; a main / an entrée; a jug / a pitcher; the bill / the check; a queue / a line; a takeaway / takeout; eat in or take away? / for here or to go?; yoghurt / yogurt; a pain au chocolat / a chocolate croissant.",
+    "Tipping: in Britain, look at the bill. If there is a service charge, you don't have to leave a tip. If there isn't, about 10 per cent is usual in a restaurant. In America, people tip 15 to 20 per cent."
+  ],
+  "questions": [
+    {
+      "q": "At the bakery, what is a crusty baguette like?",
+      "options": [
+        "Soft on the outside",
+        "Hard on the outside and soft on the inside",
+        "Cut into slices"
+      ],
+      "answer": 1,
+      "why": "Hard on the outside. Soft on the inside."
+    },
+    {
+      "q": "What is an americano?",
+      "options": [
+        "An espresso with hot water",
+        "A coffee with milk",
+        "A cold coffee"
+      ],
+      "answer": 0,
+      "why": "An espresso with hot water. It's bigger."
+    },
+    {
+      "q": "Lucas has the set menu. What does he choose?",
+      "options": [
+        "A starter and a main",
+        "A main and a dessert",
+        "Three courses"
+      ],
+      "answer": 1,
+      "why": "Two courses for one price. Lucas takes a main, the fish, and a dessert."
+    },
+    {
+      "q": "Emma is allergic to nuts. Which dessert can she eat?",
+      "options": [
+        "The chocolate cake",
+        "The apple tart",
+        "The vanilla ice cream"
+      ],
+      "answer": 2,
+      "why": "The cake and the tart contain nuts. The kitchen checks: there are no nuts in the ice cream."
+    },
+    {
+      "q": "\"The service charge is included.\" What does that mean?",
+      "options": [
+        "You must leave a big tip.",
+        "The money for the service is already in the price.",
+        "The water is free."
+      ],
+      "answer": 1,
+      "why": "It's money for the service. It's already in the price. A tip is up to you."
+    },
+    {
+      "q": "At the checkout, what is a loyalty card for?",
+      "options": [
+        "To get lower prices",
+        "To pay for the shopping",
+        "To get a free bag"
+      ],
+      "answer": 0,
+      "why": "It's the shop's card. You get lower prices."
+    },
+    {
+      "q": "Emma says \"take away\". Where will she eat the pizza?",
+      "options": ["At a table in the shop", "At home", "In the supermarket"],
+      "answer": 1,
+      "why": "You take the pizza and eat it at home."
+    }
+  ]
+}

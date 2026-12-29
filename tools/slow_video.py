@@ -7,7 +7,6 @@ A1-A2, several related scenes: fr/speaking/f039_getting_around), not for the Emm
     python -E tools/slow_video.py fr/speaking/f039_getting_around --record --redo 3 17      new takes of lines 3 and 17
     python -E tools/slow_video.py fr/speaking/f039_getting_around --stretch 0.8     slower: see "The pace" below (no characters)
     python -E tools/slow_video.py fr/speaking/f039_getting_around                   the video, from the takes
-    python -E tools/slow_video.py fr/speaking/f039_getting_around --draft           a quick half-size look
     python -E tools/slow_video.py fr/speaking/f039_getting_around --pause 2 --per-second 0.2 --beat 0.8
 
 The takes. One take per line, in its speaker's voice (the lesson's "voice" line). They ARE the lesson's clips
@@ -45,6 +44,8 @@ video. --redo 0 makes the hook again. A lesson with no "video_hook" opens on sce
 Pictures: one per scene, in <course>-<slug>\\<slug>\\ (or in <course>-<slug>\\ itself), named 1, 2, 3 ... (1.png,
 2.jpg, "3 tram.png"), or in name order when no name begins with a number. A wide picture fills the frame; a tall one
 stands in the middle over a blurred copy of itself. A scene with no picture gets a plain dark frame, and it says so.
+With no picture at all (an empty folder) no video is made: it writes the sound, <slug>_slow.mp3, with the subtitle
+files and the chapter times, to hear the pace and read the captions before the pictures are there.
 The captions, the corner label and the end card are make_video's own, as in pan_video. Needs Pillow and ffmpeg.
 """
 import datetime
@@ -135,7 +136,7 @@ def restretch(L, stretch):
     if len(have) < len(tx):
         print(f"   {len(tx) - len(have)} line(s) have no raw take and were left alone.")
     print("   Listen to a few clips. Next:")
-    print(f"   slow_video.bat {L['id']} --draft      a quick look at the video")
+    print(f"   slow_video.bat {L['id']}      the video (with no pictures yet: the sound as .mp3, and the subtitles)")
     print("   2_audio.bat                              to upload the clips")
 
 
@@ -210,7 +211,7 @@ def record(L, speed, redo, test):
         print("Then:")
     else:
         print(f"These takes were slowed to {stretch} of their pace, like the others. Next:")
-    print(f"   slow_video.bat {L['id']} --draft      a quick look at the video")
+    print(f"   slow_video.bat {L['id']}      the video (with no pictures yet: the sound as .mp3, and the subtitles)")
     print("   2_audio.bat                              to upload the clips")
 
 
@@ -275,7 +276,7 @@ def clock(t):
     return f"{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60}:{s % 60:02d}"
 
 
-def build(L, root, pause, per_second, beat, draft):
+def build(L, root, pause, per_second, beat):
     sys.path.insert(0, root)
     try:
         import make_video as mv   # the captions, the corner label and the end card are its own
@@ -283,7 +284,7 @@ def build(L, root, pause, per_second, beat, draft):
         sys.exit(f"make_video.py is not in {root}: the captions are made by it")
     if L.get("type") != "dialogue" or not L.get("sections"):
         sys.exit(f"{L['id']}: a slow video is made from a dialogue with scenes")
-    W, H = (960, 540) if draft else (1920, 1080)
+    W, H = 1920, 1080
     name, secs = L["slug"], L["sections"]
     home = os.path.join(root, f"{L['course']}-{name}")
     os.makedirs(os.path.join(home, name), exist_ok=True)
@@ -330,7 +331,9 @@ def build(L, root, pause, per_second, beat, draft):
     if opening:
         print("      hook: " + ("said and shown" if said else "shown only (slow_takes.bat makes its take)"))
     without = [str(k + 1) for k, p in enumerate(pics) if not p]
-    if without:
+    if not any(pics):
+        print(f"      no pictures in {os.path.join(home, name)}: the sound and the subtitles only, no video")
+    elif without:
         print(f"      no picture for scene {', '.join(without)}: a plain dark frame. Pictures go in {os.path.join(home, name)}, named 1, 2, 3 ...")
     tall = [str(k + 1) for k, p in enumerate(pics) if p and shape(p) < 1.2]
     if tall:
@@ -347,7 +350,33 @@ def build(L, root, pause, per_second, beat, draft):
         for k, sec in enumerate(secs):
             f.write(f"{clock(starts[k])} {k + 1}. {sec.get('title', '')}".rstrip() + "\n")
 
-    mp4 = f"{stem}{'_draft' if draft else ''}.mp4"
+    def sound_to(path):
+        with wave.open(path, "wb") as w:
+            w.setnchannels(2)
+            w.setsampwidth(2)
+            w.setframerate(SOUND)
+            tr.sound.extend(bytes(max(0, round(total * SOUND) * 4 - len(tr.sound))))
+            w.writeframes(bytes(tr.sound))
+
+    if not any(pics):   # no pictures yet: the sound alone, to hear the pace
+        mp3 = f"{stem}.mp3"
+        with tempfile.TemporaryDirectory() as tmp:
+            sound_to(os.path.join(tmp, "sound.wav"))
+            cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", "sound.wav", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k", "sound.mp3"]
+            if subprocess.run(cmd, cwd=tmp).returncode:
+                sys.exit("\n  ffmpeg stopped: nothing usable was written")
+            try:
+                shutil.copyfile(os.path.join(tmp, "sound.mp3"), mp3)
+            except PermissionError:   # the last one is open in a player, or Google Drive is still sending it
+                old, mp3 = mp3, mp3[:-4] + datetime.datetime.now().strftime("_%H%M") + ".mp3"
+                shutil.copyfile(os.path.join(tmp, "sound.mp3"), mp3)
+                print(f"      {os.path.basename(old)} is open in another program and could not be replaced: the new one has another name.")
+        print(f"      ->  {mp3}")
+        print(f"          {os.path.basename(stem)}_fr.srt, _en.srt (subtitles), _chapters.txt (for the description)")
+        print("      Put the pictures in the folder (1, 2, 3 ...) and run it again for the video.")
+        return
+
+    mp4 = f"{stem}.mp4"
     with tempfile.TemporaryDirectory() as tmp:
         from pathlib import Path
         mv.write_captions(Path(tmp) / "captions.ass", tr.cues, W, H, look["bottom"][mv.SLIDES], look["box"][mv.SLIDES], look.get("side"), link, speech, total)
@@ -357,12 +386,7 @@ def build(L, root, pause, per_second, beat, draft):
                 f.write(f"Dialogue: 2,{mv.ass_time(opening[0])},{mv.ass_time(opening[1])},Cap,,0,0,0,,{{\\an5\\pos({W // 2},{round(H * 0.45)})\\fs{round(H * mv.WIDE['font_size'] * HOOK_SIZE)}\\b1\\fad(300,300)}}{opening[2]}\n")
             for a, b, text in titles:
                 f.write(f"Dialogue: 2,{mv.ass_time(a)},{mv.ass_time(b)},Cap,,0,0,0,,{{\\an5\\pos({W // 2},{round(H * 0.42)})\\fs{size}\\b1\\fad(300,300)}}{text}\n")
-        with wave.open(os.path.join(tmp, "sound.wav"), "wb") as w:
-            w.setnchannels(2)
-            w.setsampwidth(2)
-            w.setframerate(SOUND)
-            tr.sound.extend(bytes(max(0, round(total * SOUND) * 4 - len(tr.sound))))
-            w.writeframes(bytes(tr.sound))
+        sound_to(os.path.join(tmp, "sound.wav"))
         edges = [round(s * FPS) for s in starts] + [round(total * FPS)]
         cmd, chain = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-stats", "-y"], ""
         for k, p in enumerate(pics):
@@ -386,7 +410,7 @@ def build(L, root, pause, per_second, beat, draft):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    flags = {f: f in args for f in ("--record", "--test", "--draft")}
+    flags = {f: f in args for f in ("--record", "--test")}
     args = [a for a in args if a not in flags]
     opt, redo = {}, []
     for key in ("--to", "--speed", "--pause", "--per-second", "--beat", "--stretch"):
@@ -432,4 +456,4 @@ if __name__ == "__main__":
         root = opt.get("--to", REELS)
         if not os.path.isdir(root):
             sys.exit(f"{root} is not there: the video folder is expected at {REELS} (or give one with --to)")
-        build(L, root, pause, per_second, beat, flags["--draft"])
+        build(L, root, pause, per_second, beat)

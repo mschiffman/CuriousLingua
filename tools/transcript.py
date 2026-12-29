@@ -34,7 +34,7 @@ e = html.escape
 STRANDS = ("speaking",)      # the strands whose dialogues get transcripts; a grammar chapter gets one wherever it is
 AT_ONCE = 4                  # PDFs printed at the same time
 DOMAIN = "curiouslingua.com"
-TONE = ["#B45309", "#0E7490", "#9D174D", "#047857", "#6D28D9"]   # one colour per speaker, as on the lesson page
+TONE = ["#B45309", "#0E7490", "#6D28D9", "#047857", "#9D174D"]   # as on the lesson page: the first two speakers keep their colours to themselves, the others share the other three (tone() in assets/js/site.js)
 LANGS = {"en": "English", "my": "Burmese", "fr": "French", "es": "Spanish"}
 
 
@@ -85,7 +85,7 @@ def chapter_body(L):
         out += f'<h2>{i}. <span lang="{lang}">{e(s["title"])}</span>{gloss}</h2>'
         for l in s["lines"]:
             native = f'<span class="native">{e(l["kana"])}</span>' if l.get("kana") else ""
-            out += (f'<div class="row" style="--tone:{TONE[who.get(l["who"], 2)]}"><div class="who">{e(l["who"])}</div>'
+            out += (f'<div class="row" style="--tone:{TONE[who.get(l["who"], 4)]}"><div class="who">{e(l["who"])}</div>'
                     f'<div class="say" lang="{lang}">{mark(l["text"])}{native}</div>'
                     + (f'<div class="tr">{e((l.get("tr") or {}).get("en", ""))}</div>' if tr else "") + "</div>")
     rule = ch.get("rule") or {}
@@ -141,7 +141,7 @@ def page(L):
     lines = [l for sec in sections for l in sec["lines"]]
     tr = next((k for k in list(L.get("support", ())) + ["en", "my"] if any((l.get("tr") or {}).get(k) for l in lines)), None)   # the translation shown
     names = L.get("speakers", {})
-    who = {k: i for i, k in enumerate(names or sorted({l.get("who", "") for l in lines}))}
+    who = {k: i if i < 2 else 2 + (i - 2) % 3 for i, k in enumerate(names or sorted({l.get("who", "") for l in lines}))}
     body = ""
     for sec in sections:
         rows = ""
@@ -149,7 +149,7 @@ def page(L):
             k = l.get("who", "")
             nat = l.get("kana") or l.get("hangul")
             native = f'<span class="native">{e(nat)}</span>' if nat else ""
-            rows += (f'<div class="row" style="--tone:{TONE[who.get(k, 0) % len(TONE)]}"><div class="who">{e(names.get(k, k))}</div>'
+            rows += (f'<div class="row" style="--tone:{TONE[who.get(k, 0)]}"><div class="who">{e(names.get(k, k))}</div>'
                      f'<div class="say" lang="{c["lang"]}">{e(l.get("text") or l.get("romaji") or l.get("rom") or "")}{native}</div>'
                      + (f'<div class="tr" lang="{tr}">{e((l.get("tr") or {}).get(tr, ""))}</div>' if tr else "") + "</div>")
         body += (f'<h2>{e(sec["title"])}</h2>' if sec.get("title") else '<div class="gap"></div>') + rows
