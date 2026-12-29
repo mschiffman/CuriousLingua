@@ -81,6 +81,10 @@ caption{text-align:left;font-weight:700;color:var(--acc);padding-bottom:4px;font
 .zoom img{display:block;flex:none;width:max(100%,1000px);max-width:none;height:auto;margin:auto}   /* on a phone the picture is wider than the screen: slide it sideways */
 .zoom button{position:fixed;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;line-height:1;padding:0;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 td{border:1px solid var(--line);padding:7px 9px} td:first-child{background:#faf8f3;width:46%}
+table.reg th,table.reg td{width:auto} table.reg th{color:#fff;text-align:left;padding:8px 9px;font-size:14px;font-weight:700;border:1px solid var(--line)}   /* a table with "colors": true: one colour per column, as in c036 */
+table.reg th.c0{background:#4f46e5} table.reg th.c1{background:#0284c7} table.reg th.c2{background:#d97706} table.reg th.c3{background:#059669}
+table.reg td.c0{background:#eef2ff} table.reg td.c1{background:#f0f9ff} table.reg td.c2{background:#fffbeb} table.reg td.c3{background:#ecfdf5}
+table.reg .t{background:none;padding:0;font-weight:700} table.reg .c0 .t{color:#4338ca} table.reg .c1 .t{color:#0369a1} table.reg .c2 .t{color:#b45309} table.reg .c3 .t{color:#047857}
 @media(max-width:500px){td .t{white-space:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}}   /* in a table on a phone a highlight may wrap, or the table runs off the screen */
 .snd{display:flex;gap:8px;flex-wrap:wrap}
 .snd button{display:flex;flex-direction:column;align-items:center;min-width:86px}
@@ -320,7 +324,8 @@ function rule(root){const sec=el("section",null,`<h2><span class="n">3</span><sp
       z.onclick=shut;document.addEventListener("keydown",key);document.body.append(z);z.querySelector("button").focus()};
     sec.append(b,el("p","hint"+(LANG!="en"?" my":""),u("zoom")))}
   sec.append(el("ul","pts"+(LANG!="en"?" my":""),t(L.rule.points).map(p=>`<li>${mark(p)}</li>`).join("")));
-  (L.rule.tables||[]).forEach(tb=>{sec.append(el("table",null,`<caption>${esc(tb.title)}</caption>`+tb.rows.map(r=>`<tr>${r.map(c=>`<td>${mark(c)}</td>`).join("")}</tr>`).join("")))});
+  (L.rule.tables||[]).forEach(tb=>{const k=tb.colors;   // "colors": true: the first row is a coloured heading and each column keeps its colour (c036: everyday, neutral, formal)
+    sec.append(el("table",k?"reg":null,`<caption>${esc(tb.title)}</caption>`+tb.rows.map((r,i)=>`<tr>${r.map((c,j)=>k?(i?`<td class="c${j}">${mark(c)}</td>`:`<th class="c${j}">${mark(c)}</th>`):`<td>${mark(c)}</td>`).join("")}</tr>`).join("")))});
   if(L.sounds){sec.append(el("h3",LANG!="en"?"my":"",u("sounds")),el("p","hint"+(LANG!="en"?" my":""),mark(t(L.sounds.intro))));
     const box=el("div","snd");L.sounds.items.forEach(w=>{const b=el("button",null,`<b>${esc(w.word)}</b><small>${esc(w.ipa)}</small>`);b.onclick=()=>say("w_"+slug(w.word),w.word);box.append(b)});sec.append(box)}
   root.append(sec)}

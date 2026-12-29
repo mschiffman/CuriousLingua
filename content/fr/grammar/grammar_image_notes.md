@@ -645,3 +645,22 @@ The dining room, the same evening. A large tablecloth, pale pink, is spread on t
 **4. Je t'en prie** (4.jpg)
 
 The dining room, Sunday, after lunch. The pink tablecloth is in full view on the cleared table. Emma's mother, an elegant woman with short grey hair, bends over it and strokes the cloth with an open hand, delighted. Emma, in a pale pink shirt, stands beside her with her arms crossed, looking at Lucas. Lucas, in a pale pink T-shirt, holds up the single red sock between two fingers with a modest smile, like a craftsman showing his only tool.
+
+## C36: Où, quand, comment, combien, pourquoi : tu vas où ?
+Folder: img\grammar\fr\c036_ou_quand_comment_combien\
+
+**1. Tu vas où ?** (1.jpg)
+
+The hallway of the flat, very early on a Saturday morning, grey light. Lucas, in his coat and one shoe, is frozen on tiptoe with his hand on the front door handle, the other shoe in his hand. Emma stands in the bedroom doorway in a dressing gown, hair untidy, arms crossed, wide awake. A wall clock with no numbers shows seven o'clock. A set of van keys with a large plain tag hangs from Lucas's coat pocket. No letters anywhere.
+
+**2. Tu l'as payé combien ?** (2.jpg)
+
+The living room, midday. A long, narrow sea kayak, bright orange, lies across the whole room on the floor: its bow is under the window and its stern sticks out through the doorway into the hall. Lucas stands beside it, proud, one hand resting on it, holding a paddle upright in the other like a flag. Emma stands on the other side with her shopping bag still on her arm, looking along the full length of the kayak. No letters or logos on the kayak.
+
+**3. Comment tu l'as monté ?** (3.jpg)
+
+The stairwell of an old block of flats, seen from the landing of the third floor, looking down. On the wall at the turn of the stairs there is one long orange scrape, at the height of a kayak carried on two shoulders. Emma stands at the top of the stairs pointing down at the scrape. Lucas, beside her, looks at the ceiling. Behind them, through the open door of the flat, the orange tip of the kayak is just visible. No letters on the doors.
+
+**4. Pourquoi un kayak ?** (4.jpg)
+
+The living room, evening. The orange kayak is now behind the sofa: a good metre of it sticks out at each end, one end resting on a pot plant, the other blocking half the doorway. Lucas sits in the middle of the sofa wearing a bright life jacket over his jumper, perfectly at ease, holding a mug. Emma sits at the far end of the sofa, turned towards him, chin on her hand, studying him. No letters on the life jacket.
