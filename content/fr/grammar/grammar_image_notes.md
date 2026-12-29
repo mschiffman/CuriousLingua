@@ -740,3 +740,22 @@ The same sofa, later; the room is dark and the bluish light of the screen is on 
 **4. On verra** (4.jpg)
 
 The living room, the television off, the lamp on. Emma stands by the sofa with the empty popcorn bowl in her hands, on her way out of the room, and looks back over her shoulder. Lucas kneels on the sofa lifting a cushion to look under it. His glasses are on top of his head again. No letters anywhere.
+
+## C41: Écouter ou entendre : je t'écoute, mais je t'entends pas
+Folder: img\grammar\fr\c041_ecouter_entendre\
+
+**1. Tu m'écoutes ?** (1.jpg)
+
+The living room, daytime. Lucas sits on the sofa with big dark red headphones over his ears and his phone in his hand, looking up with a calm, agreeable smile and nodding. Emma stands in front of him with her arms folded and one eyebrow raised, waiting for an answer. No letters anywhere.
+
+**2. Je t'entends mal** (2.jpg)
+
+A crowded metro carriage. Emma stands holding a pole with one hand, her phone pressed to her ear, her other hand cupped beside her mouth, shouting into the phone. Three or four passengers around her have turned their heads to look at her; one of them holds a baguette under his arm. Lucas is not in the picture. No letters or numbers anywhere, no signs, no maps.
+
+**3. Tu entends ?** (3.jpg)
+
+The living room, evening, a lamp on. Emma stands near the window with one finger raised, her head tilted, listening. Lucas stands beside her, his head tilted the same way, his big dark red headphones round his neck. Through the window, across the courtyard, a neighbour stands at his own lit window blowing a trumpet, his cheeks puffed out. No letters anywhere, no music notes drawn in the air.
+
+**4. On s'entend bien** (4.jpg)
+
+The living room, evening, the same lamp. Emma sits on the sofa with Lucas's big dark red headphones over her ears, her eyes closed, perfectly serene. Lucas sits beside her with empty hands, his mouth open in the middle of a sentence nobody is listening to. Through the window, across the courtyard, the neighbour sits at his lit window behind a drum kit with both sticks raised high. No letters anywhere.
