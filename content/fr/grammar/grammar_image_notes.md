@@ -664,3 +664,79 @@ The stairwell of an old block of flats, seen from the landing of the third floor
 **4. Pourquoi un kayak ?** (4.jpg)
 
 The living room, evening. The orange kayak is now behind the sofa: a good metre of it sticks out at each end, one end resting on a pot plant, the other blocking half the doorway. Lucas sits in the middle of the sofa wearing a bright life jacket over his jumper, perfectly at ease, holding a mug. Emma sits at the far end of the sofa, turned towards him, chin on her hand, studying him. No letters on the life jacket.
+
+## C37: Quoi, qu'est-ce que, que, qu'est-ce qui : tu fais quoi ?
+Folder: img\grammar\fr\c037_quoi_quest_ce_que\
+
+**1. C'est quoi, ça ?** (1.jpg)
+
+The living room, early evening. An open cardboard box with plain sides sits on the coffee table, packing paper spilling out of it. Emma holds a round, flat robot vacuum cleaner at arm's length in both hands, like a dish she does not trust, eyebrows raised. The robot is a plain turquoise disc with one small round light on top. Lucas stands beside her, beaming, both arms out, presenting it. No letters or logos on the box or the robot.
+
+**2. Qu'est-ce qu'il a mangé ?** (2.jpg)
+
+The living room, the next afternoon. Lucas lies flat on his stomach on the rug, chin on his hands, watching the turquoise robot at work a little way in front of him, perfectly content. A long white cable trails out from under the robot like a strand of spaghetti. Emma stands over them both, her phone in one hand, pointing down at the cable with the other. The phone's screen is dark. No letters anywhere.
+
+**3. Qu'est-ce qui se passe ?** (3.jpg)
+
+The bedroom at night, dark blue, one bedside lamp just switched on. Emma sits bolt upright in bed, hair untidy, pointing at the closed bedroom door. Lucas lies face down in his pillow, one eye half open. Under the door there is a strip of light from the hall, and in it the turquoise edge of the robot, pressed against the door, its small light glowing. A wall clock with no numbers shows three o'clock. No letters anywhere.
+
+**4. Que faites-vous ?** (4.jpg)
+
+The bedroom, early evening, daylight. Emma, still in her coat, kneels beside the bed and lifts the edge of the bedspread to look underneath, speaking to what is there with great politeness, one finger raised. Under the bed, in the shadow, the turquoise robot sits quite still, its small light off. Lucas sits on the edge of the bed above it, holding his phone in both hands and looking at the screen with respect. The screen shows only plain shapes. No letters anywhere.
+
+## C38: Qui, à qui, de quoi : tu parles à qui ?
+Folder: img\grammar\fr\c038_qui_a_qui_de_quoi\
+
+**1. C'est à qui ?** (1.jpg)
+
+The bedroom, late afternoon. A black suitcase lies open on the bed. Emma holds up a flowery dress by the shoulders with both hands and looks at Lucas over the top of it. A pair of fluffy pink slippers sits on the bedspread beside the suitcase. Lucas stands in the doorway with his coat still on, one hand raised, as if the suitcase had nothing to do with him. No letters, labels or logos anywhere.
+
+**2. À quoi ça sert ?** (2.jpg)
+
+The bedroom, a little later. Lucas kneels on the floor beside the open black suitcase, a small metal box open on his knees and a dinner fork in his hand. In the box: a gold medal on a ribbon and a metal hand gripper (two handles joined by a spring). Emma stands over him with her arms folded, the flowery dress over one arm. The medal is plain. No letters anywhere.
+
+**3. Tu parles à qui ?** (3.jpg)
+
+The bedroom. Lucas stands very straight with his phone to his ear, nodding politely, his free hand raised to ask Emma for silence. Emma, close beside him, leans in towards the phone with her eyebrows up, mouthing a question. The black suitcase is on the bed behind them, closed now, with the fork lying on top of it. No letters anywhere.
+
+**4. De quoi tu as besoin ?** (4.jpg)
+
+The hall of the flat, by the front door, daytime. Emma has her coat on and holds the black suitcase by its handle, ready to leave. Lucas, in his coat too, reads from his phone, which he holds in both hands. On his feet is a pair of fluffy pink slippers far too small for him, his heels hanging over the back. The phone's screen shows only plain shapes. No letters anywhere.
+
+## C39: Quel, lequel : on prend quel bus ?
+Folder: img\grammar\fr\c039_quel_lequel\
+
+**1. C'est à quelle heure ?** (1.jpg)
+
+The hall of the flat, early evening. Emma stands at the hall mirror putting in an earring and looks at Lucas in the glass, one eyebrow up. Lucas, in a jacket, leans against the wall with his hands in his pockets, perfectly calm. On the console table beside him lies a bunch of yellow tulips wrapped in plain brown paper. A wall clock with no numbers shows seven o'clock. No letters or numbers anywhere.
+
+**2. On prend quel bus ?** (2.jpg)
+
+A bus shelter in a city street at dusk, the street lamps just on. Emma stands with her arms folded and looks at Lucas. Lucas holds his left hand out to her, palm up: on the palm there is only a pale blue smudge of ink, nothing that can be read. Behind them, on the bench of the shelter, lies the bunch of yellow tulips in brown paper. A bus is coming up the street, its headlights on, its front panel blank. No letters or numbers anywhere: the shelter, the bus and the hand show none.
+
+**3. C'est à quel étage ?** (3.jpg)
+
+The landing of an old block of flats, evening, a ceiling light on. Two front doors side by side. In front of the left one lies a cheerful doormat with a pattern of coloured stripes and no words. Lucas points at the doormat with an open hand, pleased with it. Emma bends towards the doorbell of that door and reads its small nameplate, which is shown blank. Neither of them is carrying anything. No letters or numbers anywhere, on the doors, the bells or the mat.
+
+**4. On est quel jour ?** (4.jpg)
+
+The same landing, in front of the right-hand door, which is shut; no light shows under it. Emma holds her phone in one hand and looks from it to Lucas, very still. The phone's screen shows only plain shapes. Lucas stands beside her with both hands open and empty, smiling as if things had turned out well. The striped doormat of the other door is at the edge of the picture. No flowers anywhere. No letters or numbers anywhere.
+
+## C40: Regarder ou voir : je regarde partout, je vois rien
+Folder: img\grammar\fr\c040_regarder_voir\
+
+**1. Je vois rien** (1.jpg)
+
+The hall of the flat, daytime. Lucas stands close to the hall mirror and peers into it, squinting, his nose almost on the glass. His glasses are pushed up on top of his head, plain to see. Emma stands beside him with one arm folded and points up at the top of his head with one finger, her face perfectly patient. No letters anywhere.
+
+**2. Tu l'as vu ?** (2.jpg)
+
+The living room, evening, a lamp on. Emma and Lucas sit side by side on the sofa, seen from the front; the television is out of the picture and its light falls on them. Emma points the remote control forward. Lucas, his glasses on his nose now, holds a big bowl of popcorn on his knees and raises his right hand like a man taking an oath. No letters anywhere.
+
+**3. Regarde !** (3.jpg)
+
+The same sofa, later; the room is dark and the bluish light of the screen is on their faces. Lucas leans forward and points at the screen with a piece of popcorn between his fingers, his mouth open, delighted with himself. Emma has turned her head slowly towards him and looks at him without any expression, the remote control lowered on her knee. No letters anywhere.
+
+**4. On verra** (4.jpg)
+
+The living room, the television off, the lamp on. Emma stands by the sofa with the empty popcorn bowl in her hands, on her way out of the room, and looks back over her shoulder. Lucas kneels on the sofa lifting a cushion to look under it. His glasses are on top of his head again. No letters anywhere.

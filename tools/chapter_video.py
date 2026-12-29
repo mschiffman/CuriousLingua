@@ -33,6 +33,7 @@ not uploaded. Answer n and the question is only shown, in silence, for HOOK_TIME
 A chapter with no "video_hook" is written exactly as before.
 """
 import datetime
+import json
 import os
 import re
 import subprocess
@@ -87,14 +88,40 @@ def hook(L, redo=False):
     return shown, take
 
 
-def hook_cues(text, d):
-    """the question's captions: one per sentence, each given its share of the d seconds"""
+def hook_cues(text, d, take=None):
+    """the question's captions: one per sentence. Each lasts as long as the voice takes to say it, read from the times
+    ElevenLabs sent with the take (hook_raw.json beside it); without them, each gets its share of the d seconds by its
+    length, which runs ahead of the voice when a sentence has pauses in it ("Look", "watch" and "see": ...)."""
     parts = [p for p in re.split(r"(?<=[.?!])\s+", text) if p] or [text]
-    size, t, out = sum(len(p) for p in parts), 0.0, []
-    for p in parts:
-        out.append((t, t + d * len(p) / size, p))
-        t = out[-1][1]
-    return out
+    ends = hook_ends(parts, take, d)
+    if not ends:
+        size, t, ends = sum(len(p) for p in parts), 0.0, []
+        for p in parts:
+            t += d * len(p) / size
+            ends.append(t)
+    return [(a, b, p) for a, b, p in zip([0.0] + ends[:-1], ends, parts)]
+
+
+def hook_ends(parts, take, d):
+    """when each sentence of the question ends in the take, or None when the take's times cannot be used"""
+    try:
+        al = json.load(open(os.path.join(os.path.dirname(take), "hook_raw.json"), encoding="utf-8"))
+        chars, start, end = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+        said = [p for p in re.split(r"(?<=[.?!])\s+", "".join(chars).strip()) if p]
+        if len(said) != len(parts) or not end or end[-1] <= 0:
+            return None
+        k = d / max(end[-1], seconds(os.path.join(os.path.dirname(take), "hook_raw.mp3")))   # the levelled take is as long as the raw one, or nearly
+        ends, i, whole = [], 0, "".join(chars)
+        for n, s in enumerate(said):
+            i = whole.index(s, i) + len(s)   # the place just after this sentence's last character
+            if n == len(said) - 1:
+                ends.append(d)
+            else:
+                j = next((x for x in range(i, len(chars)) if not chars[x].isspace()), i)   # where the next sentence starts
+                ends.append(k * (end[i - 1] + start[j]) / 2)   # half way through the silence between the two
+        return ends if all(a < b for a, b in zip([0.0] + ends[:-1], ends)) else None
+    except Exception:
+        return None
 
 
 def one(L, home_root, redo_hook=False):
@@ -128,7 +155,7 @@ def one(L, home_root, redo_hook=False):
         if k == 1 and opening:
             shown, take = opening
             d = seconds(take) if take else HOOK_TIME
-            cues += hook_cues(shown, d)
+            cues += hook_cues(shown, d, take)
             t += d + HOOK_GAP
             cmd += ["-i", take] if take else ["-f", "lavfi", "-t", str(HOOK_TIME), "-i", "anullsrc=r=48000:cl=stereo"]
             parts.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=pad_dur={HOOK_GAP}[a0]")
