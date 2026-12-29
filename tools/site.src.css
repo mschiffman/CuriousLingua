@@ -89,6 +89,7 @@ body[data-offline] [data-nav] { display: none !important; }
 .spk-1 { background: #D3EBEF; border-color: #1A9FB0; }  .dot-1 { background: #A9DCE4; border-color: #1A9FB0; }
 .spk-2 { background: #E9E1F5; border-color: #7A5CC0; }  .dot-2 { background: #CFC0EA; border-color: #7A5CC0; }
 .spk-3 { background: #DDEFD9; border-color: #3E9A4B; }  .dot-3 { background: #BFE2B8; border-color: #3E9A4B; }
+.spk-4 { background: #FBDFDC; border-color: #D9736B; }  .dot-4 { background: #F5BDB7; border-color: #D9736B; }
 
 /* ------------------------------------------------------------------ motion (assets/js/motion.js, assets/js/hero.js) */
 /* page to page: the content cross-fades, the header stays put (browsers without view transitions just load the page) */

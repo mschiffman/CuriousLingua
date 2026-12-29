@@ -282,7 +282,7 @@ LINES = '''<section x-data="lines" class="mt-6">
 </div>
 <div x-show="roles.length > 1" class="mt-3 flex flex-wrap items-center gap-2 text-sm">
 <span class="font-bold text-muted">Role play: I am</span>
-<template x-for="(k, i) in roles" :key="k"><button class="btn py-1.5" :class="role === k && 'btn-on'" @click="role = role === k ? '' : k; shown = {}"><span class="h-3 w-3 rounded-full border" :class="'dot-' + (i % 4)"></span><span x-text="speakers[k]"></span></button></template>
+<template x-for="(k, i) in roles" :key="k"><button class="btn py-1.5" :class="role === k && 'btn-on'" @click="role = role === k ? '' : k; shown = {}"><span class="h-3 w-3 rounded-full border" :class="'dot-' + (i < 2 ? i : 2 + (i - 2) % 3)"></span><span x-text="speakers[k]"></span></button></template>
 <span x-show="role" class="text-muted">Press Play all. Say your lines in the pauses.</span>
 </div>
 <template x-for="(sec, si) in sections" :key="si"><div class="mt-6">

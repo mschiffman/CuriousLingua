@@ -224,7 +224,7 @@
         names: { en: "English", my: "မြန်မာ", fr: "Français" },
         trLang: L.start_hidden ? "" : langs[0] || "", trOpen: {}, hasScript: all.some((l) => l.romaji || l.rom), script: all.some((l) => l.hangul) ? "both" : "romaji",   // Korean shows Hangul under the romanization from the start
         clip(n) { return media(clipUrl(n)); },
-        tone(l) { const i = Object.keys(this.speakers).indexOf(l.who); return i < 0 ? "spk-none" : "spk-" + (i % 4); },
+        tone(l) { const i = Object.keys(this.speakers).indexOf(l.who); return i < 0 ? "spk-none" : "spk-" + (i < 2 ? i : 2 + (i - 2) % 3); },   // the first two speakers keep their colours to themselves; the others share the other three
         hasTr(l) { return !!l.tr && langs.some((k) => l.tr[k]); },
         /* "more" on a line: a breakdown of its key expression, closed until asked for. { "Forms": [...], "Careful": "..." } */
         moreOpen: {},
@@ -572,7 +572,7 @@
         const k = this.chunks.indexOf(c), prev = this.chunks[k - 1];
         return c.who && (!prev || this.line(prev) !== this.line(c)) ? this.speakers[c.who] || c.who : "";
       },
-      dot(c) { const i = Object.keys(this.speakers).indexOf(c.who); return "dot-" + ((i < 0 ? 0 : i) % 4); },
+      dot(c) { const i = Object.keys(this.speakers).indexOf(c.who); return "dot-" + (i < 0 ? 0 : i < 2 ? i : 2 + (i - 2) % 3); },
       halt() { this.run++; this.busy = false; this.playing = 0; this.turn = 0; stop(); },
       setStep(k) { this.halt(); this.loop = 0; this.step = k; this.peek = false; this.finished = false; },
       /* the chunks, sentence by sentence: neighbours cut from the same clip are played as one stretch */
