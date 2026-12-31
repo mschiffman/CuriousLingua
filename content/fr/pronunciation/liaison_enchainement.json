@@ -16,9 +16,9 @@
  "level": "a2",
  "topic": "Enunciation",
  "type": "game",
- "review": "Written by Claude (Fable) on 30 December 2026 as a hand-made page, fr\\pronunciation\\liaison_enchainement.html, in the colour-panel look of the old LANGUAGES page fr/enunciation/liaison.html, from the corrected guide kept in _archive\\fr_enunciation\\enun_guide_liaison.json, with enchaînement added. The examples, the pronunciations and the rules were checked by Claude (Opus) on 30 December 2026, not by a native speaker. Recorded; Marissa listened to the clips on 30 December 2026. If a clip is recorded again, listen to it for the link it is there to show (a voice may add or drop a liaison of its own), above all the 'no liaison' ones (les héros, des haricots, les onze, et elle, Comment il s'appelle). The optional-liaison table has no audio on purpose: a voice cannot be told which one to make. Clips 23 and 24 are spelled 'le première étage' and 'le dernière étage' in the clips list on purpose: the voice read premier étage and dernier étage without their liaison, and the feminine spelling is said exactly as the liaison sounds (/pʀə.mjɛ.ʀe.taʒ/). The page shows the right spelling. After a new upload, copy the new aud_ext into the CLIPS line of the page by hand.",
+ "review": "Written by Claude (Fable) on 30 December 2026 as a hand-made page, fr\\pronunciation\\liaison_enchainement.html, in the colour-panel look of the old LANGUAGES page fr/enunciation/liaison.html, from the corrected guide kept in _archive\\fr_enunciation\\enun_guide_liaison.json, with enchaînement added. The examples, the pronunciations and the rules were checked by Claude (Opus) on 30 December 2026, not by a native speaker. Recorded; Marissa listened to the clips on 30 December 2026. If a clip is recorded again, listen to it for the link it is there to show (a voice may add or drop a liaison of its own), above all the 'no liaison' ones (les héros, des haricots, les onze, et elle, Comment il s'appelle). The optional-liaison table has no audio on purpose: a voice cannot be told which one to make. The recorded takes of clips 23 and 24 (le premier étage, le dernier étage) do make the liaison; it was the device's own voice that dropped it, so on the page those two examples carry a data-say with the feminine spelling (première, dernière), which a device voice reads as the liaison sounds. Clip 105 (Il a une amie.) was added later on 30 December for the opening demonstration and for Neon's video: not recorded yet. Clips 106 to 115 (neuf heures, neuf euros, six, dix, huit, six jours, dix jours, huit jours, dix-huit, vingt-huit) were added on 31 December 2026 for Neon's third video, liaison03 (numbers): recorded, and Marissa listened to them, on 31 December 2026; not uploaded and not on the page yet. If one is recorded again, listen for: /v/ in neuf heures and /f/ in neuf euros; the last consonant heard in six, dix and huit said alone (/sis/, /dis/, /ɥit/), and six not read as an English word; no /s/ and no /t/ in six jours, dix jours, huit jours; /z/ in dix-huit and /t/ in vingt-huit. After a new upload, copy the new aud_ext into the CLIPS line of the page by hand.",
  "aud_dir": "fr/pronunciation/liaison_enchainement/",
- "aud_ext": "mp3?v=2612300641",
+ "aud_ext": "mp3?v=2612310937",
  "clips": [
   "Elle arrive.",
   "avec elle",
@@ -42,8 +42,8 @@
   "un ami",
   "On arrive.",
   "en été",
-  "le première étage",
-  "le dernière étage",
+  "le premier étage",
+  "le dernier étage",
   "mon ami",
   "Bon appétit !",
   "en plein air",
@@ -123,6 +123,17 @@
   "vingt euros",
   "cent euros",
   "quatre-vingts euros",
-  "deux cents euros"
+  "deux cents euros",
+  "Il a une amie.",
+  "neuf heures",
+  "neuf euros",
+  "six",
+  "dix",
+  "huit",
+  "six jours",
+  "dix jours",
+  "huit jours",
+  "dix-huit",
+  "vingt-huit"
  ]
 }
