@@ -18,7 +18,7 @@ At the start of every session, read `G:\My Drive\_HANDOFFS\HANDOFFS.md` and pick
 4. **Nothing is published without her say.** `5_publish.bat` is hers to run.
 5. **Ask before anything that costs money**: ElevenLabs characters, paid image generation. Say how much first. `record_pending.bat` and `record_scenes.bat` ask before recording; the `2_audio.bat` menu starts as soon as Marissa chooses, at her request.
 6. **Never delete a lesson file.** Rename or remove it with `{"retired": true}`, as `README.md` describes; the build clears it away.
-7. **Every lesson has two forms**: the web page, and the offline single file built by `3_offline.bat`. Plan for both. A speaking lesson and a grammar chapter also have a printable transcript, made by `6_transcripts.bat`.
+7. **Offline files are for English only.** An English lesson has two forms: the web page, and the offline single file built by `3_offline.bat`; plan for both. For the other courses, do not plan offline copies or tell Marissa to run `3_offline.bat` (see `COMMANDS.md`). A speaking lesson and a grammar chapter also have a printable transcript, made by `6_transcripts.bat`.
 8. **File names use underscores, never dashes.**
 9. **One fact, one place.** Do not copy voice IDs, paths or settings into a second file. Point to the file that owns them.
 10. **English is British on the card, American in the note.** Where the American expression differs (my nose is plugged, I threw up, the stomach flu, a trash can), it goes in the note, in every explanation language. A lesson already written in American English keeps it, with the British form in the note: the Emma and Lucas speaking lessons set in America (the check, the DMV, the trash) and the kitchen and chores word lessons.
@@ -80,4 +80,4 @@ A lesson's `review` line says what nobody has checked yet. The Japanese and Kore
 
 ## Keeping this page true
 
-When a session changes how something is done, it updates the file that owns that subject before it finishes, and this page only if a place, a rule or an owner changed. Take a line out of "Not done yet" when it is done.
+When a session changes how something is done, it updates the file that owns that subject before it finishes, and this page only if a place, a rule or an owner changed. Take a line out of "Not done yet" when it is done. A rule is added or changed only at Marissa's word. Documenting how a tool works is fine; a new "always" or "never" is not. Say in your reply which lines of this page or of `README.md` you changed.
